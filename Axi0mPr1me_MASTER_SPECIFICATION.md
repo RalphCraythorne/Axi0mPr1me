@@ -1,10 +1,10 @@
 # Axi0mPr1me — Master System Specification
 
-**Specification version:** 1.0.0  
-**Status:** OWNER-RATIFIED MASTER SPECIFICATION — FINAL BUILD BASELINE; PRODUCTION AND RELEASE REMAIN GATED BY §22  
+**Specification version:** 1.0.1  
+**Status:** OWNER-RATIFIED MAINTENANCE REVISION 1.0.1 — FINAL BUILD BASELINE; PRODUCTION AND RELEASE REMAIN GATED BY §22  
 **Scope:** Complete Axi0mPr1me system: specification, runtime, records and storage, SPINES, SKILLS, ORCS, domains, ARC ORC, controlled artefacts, evidence, security, interfaces, observability, testing, qualification, deployment, backup, recovery and migration.  
 **Architecture:** 10 record fields · 6 SPINES · 29 SKILLS · 4 ORCS · 39 canonical engines · 39 execution positions · 128 domains · 15 families · 2 modes · 7 promotion gates · 1 ARC ORC controller.  
-**Source basis:** v1.0.0 canonical specification; the corrected v1.0.1 technical material; the Axi0mPr1me Library source set; the uploaded field-to-engine matrix; and the recorded owner decisions in this rebuild. This version is the single ratified Axi0mPr1me build authority. Superseded drafts are retained as historical evidence, not parallel authorities.  
+**Source basis:** the owner-ratified v1.0.0 specification; the earlier unratified corrected technical draft labelled v1.0.1; the Axi0mPr1me Library source set; the uploaded field-to-engine matrix; and the recorded owner decisions in this rebuild. This version is the single ratified Axi0mPr1me build authority. Superseded drafts are retained as historical evidence, not parallel authorities.  
 **Implementation status:** NOT ASSESSED. This is the build specification, not proof that software has been implemented, tested or released.
 
 ---
@@ -20,16 +20,25 @@
 | Item | Recorded disposition |
 |---|---|
 | Document | Axi0mPr1me Master System Specification |
-| Version | 1.0.0 |
+| Version | 1.0.1 (maintenance revision; supersedes v1.0.0) |
 | Approval authority | Axi0mPr1me repository owner |
 | Ratification date | 2026-12-20 |
-| Approval evidence | Explicit written owner instruction in this session to complete, ratify and finalise the master document and publish it to the repository. |
-| Ratification scope | The complete system architecture and requirements in this document, including the ten-field record, 39 canonical identities and positions, field mapping, domain catalogue, modes, promotion protocol, ARC lifecycle, integrity/security requirements, build sequence and build authorisation. |
+| Approval evidence | Explicit owner instruction in this session to apply the listed maintenance corrections and publish the revised master specification to Git. |
+| Ratification scope | The complete system architecture and requirements inherited from v1.0.0, plus the v1.0.1 corrections to identifier-keyed binding validation, pre-open diagnostic namespaces, deterministic held-claim/run-status aggregation, historical test evidence boundaries, early schema freezing and the Phase 1–3 build sequence. |
 | Build authority | Granted. Foundational implementation may begin against this specification, subject to the phase gates and fail-closed restrictions in §§15, 22 and 23. |
 | Production/release authority | Not granted by this ratification. Missing or unsigned production controlled artefacts, runtime qualification and independent release evidence remain blockers. |
 | Cryptographic approval receipt | NOT_AVAILABLE. This ratification records the owner's written approval; it does not claim a detached digital signature, trusted-key identity or cryptographically signed approval receipt. |
 
 This is the single normative Axi0mPr1me specification for the rebuild. Earlier working drafts and review reports are superseded. Their content may be consulted for historical provenance, but they do not override this document. The original source files are preserved under `archive/superseded/` in the repository and in the Library where available.
+
+### Revision lineage
+
+| Version | Status and relationship |
+|---|---|
+| `1.0.0` | Initial owner-ratified build baseline, published on 2026-12-20. Its exact published bytes are preserved at `archive/superseded/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_0.md`. |
+| `1.0.1` | Current owner-ratified maintenance revision. It preserves the v1.0.0 architecture and adds the explicit validation, audit-namespace, aggregation, schema-freeze and build-runner requirements recorded in this revision. |
+
+The earlier Library source file named `AXI0MPR1ME_MASTER_SPECIFICATION_v1_0_1_CORRECTED.md` was an unratified technical draft used as source material. It is not the repository-published v1.0.1 document and has no separate normative authority.
 
 ### Status labels
 
@@ -138,6 +147,8 @@ For any implementation registry:
 Controlled Artefacts include at least the domain ontology, 128 × 24 activation matrix, 39-position criticality table, canonical engine binding manifest, record/schema definitions, relation and quantity vocabularies, sentinel and skip-reason registries, evidence-method and link-kind registries, authority/key registry, ARC event schema, aggregation rules and migration policy.
 
 Every controlled artefact has a stable ID, version, canonical serialization, digest, owner, approval state, effective date, signature where required, revocation/supersession state and test vectors. A file's mere presence does not make it valid. ARC OPEN binds the exact artefact versions and digests used by a run.
+
+**Common registry-envelope contract:** each machine-readable controlled registry MUST expose `schema_id`, `schema_version`, `registry_id`, `registry_version`, `canonicalization_id`, `entries`, and `content_digest`. Each entry MUST have a stable `entry_id`; consumers MUST resolve entries by stable identifiers and MUST NOT infer identity from array position or display order. Lexicon/vocabulary registries MUST additionally expose `lexicon_version` as a distinct, immutable version identifier. `registry_version` identifies the complete registry artefact; `lexicon_version` identifies the term/alias set and its semantics. Both are pinned in adapter and run metadata where a lexicon is used. Version values are opaque identifiers; consumers MUST NOT infer compatibility by sorting or arithmetic comparison.
 
 ### 1.3 End-to-end operating model
 
@@ -456,6 +467,8 @@ All ten fields remain present. An inapplicable field uses an approved typed sent
 ### 5.1 Reconciled legacy field-to-engine matrix
 
 The owner-supplied `field_engine_matrix.png` uses legacy engine labels. Those labels have been mapped to the permanent canonical engine identities below. The matrix columns are in canonical engine-ID order, not firing-position order. `PRIME` in the image means the canonical `PACK` SPINE (engine ID `014`); it is not an additional engine. The six SPINES are the common record path and therefore appear for all ten fields. The four ORCS remain whole-record/collection operations and are not field-scoped SKILLS.
+
+The field-mapping validator MUST key every column/mapping by `canonical_engine_id`, not by column index, row index or array position. `canonical_engine_id` is the permanent identity key; `canonical_step_no` is a separate property resolved from the canonical position registry in §4. Validation MUST establish a bijection of exactly 39 unique engine IDs to exactly 39 unique firing positions, verify the ID/name/class tuple against §3, and verify the ID/step tuple against §4. Reordering the serialized rows or columns MUST NOT change the resolved engine identity or firing position.
 
 | Legacy image label | Canonical engine ID | Canonical engine | Class |
 |---|---:|---|---|
@@ -984,7 +997,6 @@ Required controls:
 14. **Fail closed:** missing keys, invalid signatures, stale/revoked receipts, bad hashes, missing chain entries or mismatched registries block success/promotion.
 
 Cryptographic algorithms are versioned. Algorithm migration creates new signed checkpoints and preserves old proof material; it does not rewrite old record content.
-
 ## 15. ARC ORC — canonical dispatcher and lifecycle
 
 ARC ORC is the sole controller authorized to open, dispatch, verify and close a canonical run. It MUST derive the result from persisted evidence, not an in-memory flag or arbitrary caller-supplied plan.
@@ -1006,6 +1018,8 @@ Every request MUST declare an execution profile: `PRODUCTION` or `TEST_ONLY`. Th
 7. reject the request before opening a run if any mandatory check for that profile fails.
 
 A pre-open rejection MUST produce a typed system-level diagnostic with `phase=PRE_OPEN`, `arc_open=false` and `canonical_mutation=false`. It is not an ARC run, has no 41-slot lifecycle, receives no ARC run status, and MUST NOT allocate a permanent record SEQUENCE. The diagnostic may be retained in the separately governed operational audit journal. The absence of that journal MUST NOT convert rejection into success.
+
+Every such diagnostic MUST be written, when journalling is available, under the separate operational namespace `OPS/PREOPEN` with `event_type=PRE_OPEN_REJECTED` and a unique `diagnostic_id` beginning `PREOPEN-`. It MUST NOT contain or allocate an `arc_run_id`. Every opened ARC run MUST use an `arc_run_id` beginning `ARC-`. The prefixes and namespaces are disjoint; validators MUST reject prefix crossover, identifier collision or an attempt to represent a `PREOPEN-` diagnostic as `ARC_OPEN`, an ARC run, or an UNSEALED run.
 
 **Post-preflight run opening and execution.** Only after preflight succeeds may ARC ORC:
 
@@ -1034,6 +1048,8 @@ A validly sealed run MUST contain exactly 41 persisted and independently verifie
 
 `ARC_OPEN` binds run ID, input identity/hash, idempotency key, mode, claim references, domain/family status, classifier and matrix versions/digests, schema version, engine registry digest, ruleset/policy versions, sequence reservation, prior checkpoint/root references and controller version.
 
+The bound run ID MUST be stored as `arc_run_id` and MUST use the `ARC-` namespace defined in §15.1. It is distinct from any operational diagnostic ID.
+
 Each step record binds step number, canonical engine ID/name, implementation binding/version, activation and criticality decision, one slot outcome, approved skip/failure reason, ordered field/per-claim sub-decisions, before/after state hashes, input/output hashes, log IDs/hashes and event-chain references.
 
 `ARC_CLOSE_AND_VERIFY` binds the 39 outcomes, fired/skipped/failed/aborted counts, final status, final state hash, log references, ledger head, character-chain heads, event-chain head, Merkle roots/proofs, receipt references, checkpoint signature/key ID and verification result.
@@ -1050,11 +1066,11 @@ else if execution_profile == TEST_ONLY:
 else:
     REJECT_UNKNOWN_EXECUTION_PROFILE()
 if preflight_failed:
-    WRITE_PRE_OPEN_SYSTEM_DIAGNOSTIC_IF_AUDIT_JOURNAL_AVAILABLE()
+    WRITE_PRE_OPEN_DIAGNOSTIC(namespace="OPS/PREOPEN", event_type="PRE_OPEN_REJECTED", diagnostic_id="PREOPEN-<opaque-unique-token>", arc_run_id=null)
     RETURN_REJECTED_WITHOUT_ARC_OPEN_OR_CANONICAL_MUTATION()
 
-run_id := ALLOCATE_UNIQUE_RUN_ID()
-run_envelope := BIND_INPUT_LEDGER_SNAPSHOT_IDEMPOTENCY_KEY_EXECUTION_PROFILE_AND_EXACT_ARTEFACT_DIGESTS()
+arc_run_id := ALLOCATE_ARC_RUN_ID(prefix="ARC-")
+run_envelope := BIND_ARC_RUN_ENVELOPE(arc_run_id, INPUT_LEDGER_SNAPSHOT, IDEMPOTENCY_KEY, EXECUTION_PROFILE, EXACT_ARTEFACT_DIGESTS)
 OPEN_AND_PERSIST(run_envelope)
 VERIFY_READBACK(ARC_OPEN)
 REVERIFY_EXACT_PINNED_ARTEFACT_BYTES_AND_TRUST_STATE()
@@ -1132,9 +1148,9 @@ Each canonical step still has exactly one run-level slot outcome. The aggregatio
 
 A held claim is not a run-stopping failure. Its domain-dependent per-claim operations remain `HELD`; the four universal mandatory controls at positions 11, 15, 31 and 32 still execute at run level and preserve its hold/structural state. Independent classified claims may continue. A mandatory/conditional failure is run-stopping: remaining run-level slots are ABORTED in canonical order. An OPTIONAL failure does not stop unrelated processing unless it compromises integrity, security or a mandatory control.
 
-A claim may end with a terminal verdict of `VERIFIED1`, `REJECTED1`, `PROVED0`, `CONSISTENT0`, `SIMULATED0`, `CONTESTED0`, `CONFLICT` or `UNRESOLVED`. A terminal `UNRESOLVED` verdict means the assessment is finished but inconclusive; it does not by itself make the run PARTIAL. A claim in `HELD` has not reached a terminal assessment and does make the run PARTIAL.
+A claim may end with a terminal verdict of `VERIFIED1`, `REJECTED1`, `PROVED0`, `CONSISTENT0`, `SIMULATED0`, `CONTESTED0`, `CONFLICT` or `UNRESOLVED`. A terminal `UNRESOLVED` verdict means the assessment is finished but inconclusive; it does not by itself make the run PARTIAL. A claim in `HELD` has not reached a terminal assessment and therefore satisfies the single run-level PARTIAL predicate defined in §15.6; it does not create an additional status transition.
 
-This algorithm is the ratified v1.0.0 aggregation baseline and is to be implemented with explicit test vectors for mixed claims, mixed skips, optional failure, mandatory failure, held claims, duplicate claims and empty/inapplicable claim sets.
+This algorithm is the ratified v1.0.1 aggregation baseline and is to be implemented with explicit test vectors for mixed claims, mixed skips, optional failure, mandatory failure, held claims, duplicate claims and empty/inapplicable claim sets.
 
 ### 15.5 Close-record integrity and seal verification
 
@@ -1166,6 +1182,15 @@ A close is trusted only after its complete payload is persisted, read back and v
 | `UNSEALED` | No trustworthy 41-position lifecycle and close can be established. | A required lifecycle position is missing/invalid, or the close is missing, unreadable, corrupt, incomplete, signature-invalid or fails independent read-back verification. The run has no valid 41-event seal. |
 
 A valid persisted failure close with all 41 lifecycle positions independently verified is FAILED, not UNSEALED. A validly sealed incomplete outcome is PARTIAL. A missing, invalid or untrustworthy lifecycle/close is UNSEALED, not FAILED or COMPLETE; an invalid close attempt is preserved only as separate recovery evidence and does not count as a valid close event. `PARTIAL`, `FAILED` and `UNSEALED` cannot create VERIFIED1. A run with a held claim is PARTIAL; the held claim cannot be promoted. Independent claims in the same run may continue. A mandatory or triggered conditional failure stops subsequent run-level execution and marks remaining slots ABORTED.
+
+Run status MUST be derived exactly once after close-integrity evaluation, using this precedence:
+
+1. `UNSEALED` if the required lifecycle or close cannot be independently verified.
+2. `FAILED` if the lifecycle is validly sealed and a MANDATORY/triggered-CONDITIONAL failure or a trust-invalidating run-level failure is recorded.
+3. `PARTIAL` if the lifecycle is validly sealed, no FAILED condition applies, and at least one claim is `HELD`, an OPTIONAL operation failed, or an approved non-critical omission remains.
+4. `COMPLETE` otherwise, only when all required work and integrity checks pass and no claim remains `HELD`.
+
+The `HELD` predicate is Boolean: one or more held claims yield one PARTIAL run status. The number of held claims or held per-claim slot results MUST NOT cause repeated status transitions or additive PARTIAL counts. An OPTIONAL slot may have slot outcome `FAILED` while the validly sealed run status is `PARTIAL`; slot outcome and run status are distinct fields.
 
 ### 15.7 Close-integrity verification versus execution-outcome evaluation
 
@@ -1207,9 +1232,10 @@ The exact error catalogue is versioned. It MUST include at least:
 - Review: `REVIEWER_UNAUTHENTICATED`, `REVIEWER_NOT_INDEPENDENT`, `REVIEWER_SCOPE_INVALID`, `RECEIPT_REPLAYED`, `RECEIPT_REVOKED`.
 - Integrity: `LOG_MISSING`, `LOG_HASH_MISMATCH`, `CHARACTER_CHAIN_MISMATCH`, `EVENT_CHAIN_MISMATCH`, `MERKLE_PROOF_INVALID`, `CHECKPOINT_SIGNATURE_INVALID`, `EXTERNAL_ANCHOR_MISSING`.
 - ARC: `ARC_OPEN_MISMATCH`, `ARC_CLOSE_MISMATCH`, `ARC_SEAL_READBACK_FAILED`, `ARC_UNSEALED`, `PROMOTION_GATE_FAILED`, `IDEMPOTENCY_CONFLICT`.
+- Pre-open/audit namespace: `PRE_OPEN_REJECTED`, `PRE_OPEN_AUDIT_WRITE_FAILED`, `AUDIT_NAMESPACE_INVALID`, `DIAGNOSTIC_ID_INVALID`, `ARC_RUN_ID_NAMESPACE_INVALID`, `DIAGNOSTIC_ID_COLLISION`.
 - Governance: `APPROVAL_MISSING`, `AUTHORITY_UNRESOLVED`, `KEY_NOT_TRUSTED`, `KEY_REVOKED`, `POLICY_VERSION_UNAPPROVED`, `CLAIM_AGGREGATION_UNDEFINED`, `HELD_CLAIM_UNRESOLVED`.
 
-An unknown error code is treated as `ENGINE_CONTRACT_VIOLATION` and fails closed. New codes require a versioned registry revision and tests.
+The namespace validator MUST require every `PRE_OPEN_REJECTED` operational diagnostic to use `OPS/PREOPEN`, a `PREOPEN-` `diagnostic_id`, and no `arc_run_id`; every opened run MUST use an `ARC-` `arc_run_id`. It MUST reject prefix crossover and diagnostic/run-ID collisions. A failed operational-journal write returns `PRE_OPEN_AUDIT_WRITE_FAILED` and MUST NOT open an ARC run. An unknown error code is treated as `ENGINE_CONTRACT_VIOLATION` and fails closed. New codes require a versioned registry revision and tests.
 
 ### 16.2 Status vocabulary is not an outcome shortcut
 
@@ -1218,6 +1244,8 @@ An unknown error code is treated as `ENGINE_CONTRACT_VIOLATION` and fails closed
 ## 17. Canonical engine-to-implementation binding
 
 The implementation binding is a controlled manifest, not an inference from names or directory structure. A proposed 10-PRIME-39 crosswalk is preserved below for compatibility analysis. It is not evidence that the present live dispatcher enforces it.
+
+The binding manifest MUST represent each canonical engine as an object keyed by the explicit `canonical_engine_id`, with the corresponding `canonical_step_no` stored as a separate required field. The validator MUST build lookup maps from these explicit keys, reject duplicate/missing/extra IDs and positions, and compare the resulting one-to-one pairs with §§3–4. It MUST NOT treat the manifest's row number, array index, display order or sorted position as either engine identity or firing order. A valid binding check therefore proves a 39-entry identity/position bijection, not merely 39 rows.
 
 | Step | Canonical ID | Engine | Proposed implementation class | Required adapter contract |
 |---:|---:|---|---|---|
@@ -1359,6 +1387,8 @@ Acceptance tests MUST run against the real registered implementations, dispatche
 17. PROVED0 does not become VERIFIED1 without a separate reality-evidence process.
 18. Unknown relations and unknown sentinels fail closed.
 19. Unicode canonicalization preserves a separately verifiable original byte stream.
+20. The canonical JSON decoder rejects duplicate object property names before constructing a language-level mapping.
+21. Binary floating-point values are rejected for fields/quantity kinds whose canonical representation requires exact decimal or rational values.
 20. Compound inputs split into atomic claims with exact parent/source spans.
 
 ### 18.4 Evidence, trust and governance tests
@@ -1423,10 +1453,18 @@ Acceptance tests MUST run against the real registered implementations, dispatche
 14. A held claim receives no committed-record SEQUENCE before adjudication.
 15. A run containing only held claims still represents all 39 slots and executes universal mandatory controls.
 16. A held claim cannot be silently changed to SKIPPED, ASSESSED or COMPLETE without the required adjudication event.
+17. One held claim and multiple held claims both yield exactly one run-level PARTIAL status after a valid close; no repeated status transition is emitted.
+18. A validly sealed OPTIONAL slot failure yields run status PARTIAL when no mandatory/trust-invalidating failure exists.
+19. A validly sealed MANDATORY/triggered-CONDITIONAL failure yields FAILED; an invalid/missing close yields UNSEALED regardless of slot results.
+20. A terminal UNRESOLVED verdict without HELD workflow state does not by itself yield PARTIAL.
+21. Pre-open diagnostics use `OPS/PREOPEN` / `PREOPEN-` and never acquire an `arc_run_id`; ARC run IDs use `ARC-`.
+22. Binding validators resolve identities by `canonical_engine_id` and positions by `canonical_step_no`, independent of row/array ordering.
 
 ### 18.7 Acceptance criterion
 
 No “fully connected”, “39 engines verified”, “complete lifecycle verified”, “production-ready” or equivalent claim is permitted until all applicable suites pass on the same release candidate with raw machine-readable test results, environment details, registry/matrix/criticality digests, source commit SHA, manifest hashes and independent QA sign-off. A test count alone does not prove coverage. Any NOT_TESTED, NOT_PROVED, UNKNOWN, CONFLICT or NOT_AVAILABLE result remains visible and blocks the claims that depend on it.
+
+For this v1.0.1 maintenance revision, each qualification run MUST produce a machine-readable test manifest tied to one exact source commit and controlled-artefact set. The manifest MUST record test IDs, test paths, collection and execution commands, runner/dependency versions, environment, commit SHA, artefact digests, collected/passed/failed/skipped counts, skip reasons, and raw result locations. Counts from different commits or test inventories MUST NOT be combined into one result.
 
 ## 19. Repository, migration and implementation evidence
 
@@ -1434,7 +1472,9 @@ No “fully connected”, “39 engines verified”, “complete lifecycle verif
 
 Repository inventory, branch comparison, file count, parser check, unit-test count and successful CI are different evidence types. None alone proves that all source has been reviewed, that all branches are reconciled, that a runtime is connected, or that Axi0mPr1me conforms to this document.
 
-Historical source evidence from 10-PRIME and 10-PRIME-39 describes separate implementation lineages. The historical 10-PRIME-39 baseline reported 68 implementation classes and a 2026-12-17 build report of 188 tests executed, 187 passed, zero failures, zero errors and one skipped, overall PARTIAL. That historical report is not a test result for this v1.0.1 specification or the acceptance tests in §18.
+Historical source evidence from 10-PRIME and 10-PRIME-39 describes separate implementation lineages. The historical 10-PRIME-39 baseline reported 68 implementation classes and a 2026-12-17 build report of 188 tests executed, 187 passed, zero failures, zero errors and one skipped, overall PARTIAL. That historical report is not a test result for this v1.0.1 maintenance revision or the acceptance tests in §18.
+
+Separate historical development runs have also been reported with 193 and 199 collected tests. Those counts are retained as distinct historical run claims; the corresponding exact commits and machine-readable test inventories have not been reconciled here. They MUST NOT replace, be added to, or be presented as a correction to the 188/187/1 report above. A fresh manifest MUST be generated for each exact release candidate after the new repository layout and test inventory are established.
 
 Historical review notes identified areas requiring live re-verification: arbitrary plan dispatch; ARC sealing from caller-supplied logs; text labels in place of cryptographic reviewer identity; self-hashed receipts; POSIX-only interprocess locking; mutable knowledge-store writes; incomplete source authentication; and absence of an approved signed 128-domain activation matrix. A later implementation may have changed; the exact candidate must be inspected and tested before any current claim is made.
 
@@ -1578,8 +1618,8 @@ The architecture, record contract, canonical identities/order, field-to-engine e
 |---|---|---|---|---|
 | B-01 | Signed domain ontology registry | Machine-readable 128-domain/15-family registry with definitions, aliases, family membership, classifier precedence, canonical serialization, version, owner, approval and required signature. The names, IDs and family counts are fixed in §6; the missing work is the controlled registry and classification policy. | Yes: build schema and fixture classifier. | Production claim classification and domain dispatch. |
 | B-02 | Signed 128 × 24 activation matrix | All 3,072 domain/position FIRE/SKIP values for steps 11–34, with field/claim scopes, conditions, reason codes, policy references, version, digest, approver, signature and revocation state. No source file inspected contains the production values. | Yes: build schema, validator and synthetic fixtures clearly labelled TEST-ONLY. | Production domain-dependent dispatch. |
-| B-03 | Machine-readable criticality artefact | Serialize the 39-row baseline in §4.2 exactly, add stable IDs/schema/version and test vectors, then obtain the required owner/authority approval and signature. The criticality decisions themselves are stated in this ratified specification; the signed artefact is not yet available. | Yes: build serializer and tests from §4.2. | Production dispatch until artefact is signed, current and bound. |
-| B-04 | Controlled vocabularies | Versioned relation, quantity-kind/unit, sentinel, skip-reason, record-type and link-kind registries, including validation rules and test vectors. | Yes: implement registry contracts and seeded development fixtures. | Affected record validation, valid skip processing and MODE 1 promotion. |
+| B-03 | Machine-readable criticality artefact | Freeze during Phase 2 the canonical serialized schema for the 39-row §4.2 baseline. Each row MUST carry explicit `canonical_step_no` and `canonical_engine_id` keys, criticality, trigger and failure consequence; the 39 unique pairs MUST reconcile to §§3–4. Add schema/version IDs, canonicalization rules and test vectors. The actual signed production artefact remains pending. | Yes: schema and validator are locked in Phase 2; signature and production binding follow when authority/key infrastructure is available. | Production dispatch until artefact is signed, current and bound. |
+| B-04 | Controlled vocabularies and lexicon schemas | Freeze during Phase 2 the common registry-envelope schema (`schema_id`, `schema_version`, `registry_id`, `registry_version`, `canonicalization_id`, `entries`, `content_digest`) and the lexicon-specific `lexicon_version` field. Define stable `entry_id` keys, registry-to-lexicon version binding, canonical serialization and validation rules. Populate and evolve approved entries as versioned artefacts; do not invent adapter-specific shapes. | Yes: schema contracts and TEST_ONLY fixtures are locked in Phase 2; production entries/approval/signatures remain separately gated. | Affected record validation, valid skip processing and MODE 1 promotion. |
 | B-05 | Canonical engine binding manifest | Bind each of the 39 canonical IDs/positions to one exact implementation, version, input/output schema, field scope, pre/postcondition, deterministic contract and event behaviour. Existing 10-PRIME-39 classes are candidates only; static mappings do not prove runtime conformance. | Yes: implement the binding format and adapter harness. | Claim that the live 39-engine runtime is connected or qualified; production dispatch. |
 | B-06 | Evidence and trust configuration | Evidence-method/source-independence policy; approver/reviewer principal identities; trusted public keys; scopes, validity, delegation, custody, rotation/revocation rules; independent checkpoint anchor and durable retention arrangement. | Yes: build verification interfaces with ephemeral test keys only. | Authenticated approvals, trusted MODE 1 promotion and VERIFIED1. |
 | B-07 | Deployment and durability profile | Owner-approved supported OS/Python matrix, storage durability and locking guarantees, packaging/install profile, backup/restore targets, operational retention and recovery objectives. The baseline selects Python 3.11+ and local-first SQLite; production support claims still require explicit platform qualification. | Yes: implement the local-first foundation and test harness. | Production deployment/continuity claims and cross-platform qualification. |
@@ -1588,7 +1628,9 @@ The architecture, record contract, canonical identities/order, field-to-engine e
 
 **What is genuinely not answerable from the current source set:** the 3,072 production matrix decisions and their domain-specific conditions; the operational identities/public keys and custody of the approving authorities; source-independence policy where it depends on actual organisations/principals; the external checkpoint/retention service; the complete migration roots/exclusions; and which operating systems are formally supported. None is derivable from the field-engine image, the prose specifications, the synthetic test fixtures or the existing code manifests. They must come from owner-approved policy sources or be authored and approved as new controlled artefacts.
 
-**Build start decision:** Phase 1 and Phase 2 in §23 may start immediately. Phase 3 may proceed using the ratified §6 domain catalogue, §4.2 criticality baseline and test-only fixtures while the signed artefacts are prepared. The 39-engine dispatcher and ARC ORC can be built against the canonical contracts and test doubles, but must fail closed for absent production bindings/matrix/trust artefacts. No production domain execution or VERIFIED1 promotion is permitted until its dependencies in this table are satisfied.
+**Build start decision:** Phase 1 and Phase 2 in §23 may start immediately against this v1.0.1 maintenance revision. Phase 3 may proceed using the ratified §6 domain catalogue, §4.2 criticality baseline and test-only fixtures while the signed artefacts are prepared. The 39-engine dispatcher and ARC ORC can be built against the canonical contracts and test doubles, but must fail closed for absent production bindings/matrix/trust artefacts. No production domain execution or VERIFIED1 promotion is permitted until its dependencies in this table are satisfied.
+
+**Early schema-freeze rule:** B-03 and B-04 are not deferred until production signatures are available. Their serialized schema contracts MUST be frozen and tested during Phase 2. Phase 3 and later adapters MUST consume those shared schemas. Only production population, approval, signing and binding remain gated by the relevant blockers.
 
 
 ## 23. Implementation sequence
@@ -1597,10 +1639,10 @@ Build in this order. Each phase delivers executable software and its tests; do n
 
 | Phase | Deliverable | Exit evidence |
 |---:|---|---|
-| 1 | Application skeleton, configuration, CLI, logging and repeatable build/test command | Clean install, CLI self-check, deterministic configuration report |
-| 2 | Ten-field record types, validators, canonical serialization, sequence allocator and append-only local store | Record schema tests, serialization vectors, concurrent sequence tests, crash/reopen tests |
-| 3 | Controlled Artefacts service: ontology, vocabularies, skip reasons, criticality, matrix schema and signature verification | Registry schema tests, signature tests, incomplete/stale/revoked artefact rejection |
-| 4 | 39 canonical engine contracts, engine registry and fixed 39-position dispatcher | Exact 39-ID binding tests, order enforcement, per-position FIRED/SKIPPED/FAILED/ABORTED tests |
+| 1 | Python 3.11+ application skeleton using `pyproject.toml` and a `src/axiompr1me/` package layout; configuration, CLI, logging, `PRODUCTION`/`TEST_ONLY` profile guard and repeatable pytest runner | Clean install; CLI self-check; deterministic configuration dump; tests prove TEST_ONLY isolation and reject profile bypass; standard runner `python -W error::ResourceWarning -m pytest` completes without ResourceWarning. |
+| 2 | Exact ten-field record types and validators; duplicate-aware JSON decoder; canonical serialization; monotonic atomic sequence allocator; append-only local SQLite store; Phase 2 freeze of B-03 criticality and B-04 registry/lexicon schema contracts | Reject missing, extra and duplicate keys; reject binary floats where canonical decimal/rational quantities are required; prove `UNOBSERVED` differs from numeric zero; enforce strictly increasing SEQUENCE across modes; verify atomic append/read-back, concurrency, crash/reopen recovery; validate the frozen 39-row criticality and common registry/`lexicon_version` schemas with positive and negative vectors. |
+| 3 | Controlled Artefacts service consuming the Phase 2 frozen schemas: ontology, vocabularies/lexicons, skip reasons, serialized criticality artefact, activation-matrix schema, registry version management and signature verification | Shared-schema conformance; version/digest pinning; positive and negative signature tests; incomplete, stale, revoked, mismatched and schema-drift artefacts rejected; TEST_ONLY synthetic fixtures kept separate from production artefacts. |
+| 4 | 39 canonical engine contracts, ID-keyed binding manifest, adapter registry and fixed 39-position dispatcher | Exactly 39 unique `canonical_engine_id` keys and 39 unique `canonical_step_no` values form the §3–§4 bijection; shuffled manifest rows produce identical lookup/dispatch; position order is enforced independently; all slot outcomes tested. |
 | 5 | ARC ORC: 41-position lifecycle, event chain, close read-back, recovery and claim aggregation | Lifecycle tests, mandatory failure tests, crash recovery and aggregation vectors |
 | 6 | Evidence/provenance store and seven-gate MODE 0 → MODE 1 promotion | Claim-bound signed receipt tests, replay/expiry/revocation/independence failures, no silent promotion |
 | 7 | ORCS knowledge operations, domain-aware processing, UI/API and operator reports | End-to-end use cases and persistence/readback evidence |
@@ -1722,13 +1764,13 @@ All execution-blocking artefacts are versioned, canonically serialized, hashed, 
 
 **Thought remains thought until a separate MODE 1 record passes the approved evidence, exact-claim match, source/reviewer independence, quantity, cause, new-record and durable-logging gates. Every ARC run represents all 39 fixed positions in order, records every skip/failure/abort explicitly, and may be considered COMPLETE only after the persisted close is independently verified under approved domain, criticality, claim-aggregation, held-claim, trust and integrity policies. A hash is not truth, a digest is not a signature, and an untested requirement is not PASS.**
 
-## Appendix E — v1.0.0 ratified baseline decisions
+## Appendix E — v1.0.1 ratified maintenance-revision decisions
 
 The following decisions are incorporated into this ratified build baseline:
 
 1. Controlled Artefacts is the seventh architectural element.
 2. A signed 39-position criticality table is separate from the 128 × 24 domain activation matrix.
-3. Specification version is `1.0.0`; this is the owner-ratified Axi0mPr1me master build specification.
+3. Specification version is `1.0.1`; this owner-ratified maintenance revision supersedes the v1.0.0 baseline without changing the ten-field model, 39 identities/positions, 128-domain catalogue, two modes or seven promotion gates.
 4. The only normative keywords are MUST, MUST NOT, SHOULD, SHOULD NOT and MAY.
 5. `SOURCE` means the proposition subject; `RELATION` is the predicate; `TARGET` is the object. Evidence origin and publisher are external provenance metadata.
 6. Domain assignment occurs after PACK at step 10 and before ORDER at step 11.
@@ -1740,8 +1782,13 @@ The following decisions are incorporated into this ratified build baseline:
 12. Static artefact/trust preflight precedes ARC_OPEN; claim-specific domain assignment occurs after the completed PACK slot (step 10) and before ORDER (step 11).
 13. Forty-one is the expected ARC lifecycle layout. Only a fully verified OPEN + 39 slots + CLOSE is a valid 41-position sealed run; an invalid/missing close remains UNSEALED and does not count as a valid close event.
 14. Owner ratification authorises the specification and build baseline, not the missing production matrix, trust identities, signatures, runtime qualification or release approval.
+15. Field/engine and implementation-binding validators key by explicit `canonical_engine_id` and resolve `canonical_step_no` separately; list/array position is never an identity or firing-order key.
+16. Pre-open diagnostics are isolated in `OPS/PREOPEN` with `PREOPEN-` IDs; ARC run IDs use the separate `ARC-` namespace.
+17. Run-level status is derived once using the precedence `UNSEALED`, `FAILED`, `PARTIAL`, `COMPLETE`; one or more held claims satisfy one Boolean PARTIAL condition.
+18. B-03 criticality and B-04 registry/lexicon schemas are frozen and tested during Phase 2, before production signatures or matrix values are available.
+19. Phase 1 uses the Python 3.11+ `src/axiompr1me/` layout, isolated execution profiles, deterministic configuration output and `python -W error::ResourceWarning -m pytest` as the standard test command.
 
-**Build status:** OWNER-AUTHORISED TO START. Phases 1 and 2 may begin immediately against this ratified baseline. Production domain dispatch, trusted MODE 1 promotion, migration completion and release remain blocked by the real artefacts and operational inputs listed in §22 until they are populated, approved, signed and tested.
+**Build status:** OWNER-AUTHORISED TO START. Phases 1 and 2 may begin immediately against this v1.0.1 maintenance baseline. Production domain dispatch, trusted MODE 1 promotion, migration completion and release remain blocked by the real artefacts and operational inputs listed in §22 until they are populated, approved, signed and tested.
 
 **Implementation status:** NOT ASSESSED. No software test or release claim is made by this specification.
 
@@ -1752,8 +1799,8 @@ This register records the principal source material used to assemble this specif
 | Source | Use in this specification | Evidence boundary |
 |---|---|---|
 | `10-PRIME-39_MASTER_SPECIFICATION.md`, `RalphCraythorne/10-PRIME-39`, main, commit `8b194457e9c9490051bfd49d0d757320cb4fafb17c4865d039c5b3825e2076e9` | Canonical ten-field, 39-engine, firing-order, domain, mode and promotion baseline | Source identity was previously fetched and its Git blob identity matched. It is not proof of Axi0mPr1me implementation. |
-| `AXI0MPR1ME_MASTER_SPECIFICATION_v1_0_1_CORRECTED.md` in the Library | Corrected technical material and issue reconciliation | A proposed technical draft; not treated as an independently signed or ratified authority. |
-| `Axi0mPr1me_MASTER_SPECIFICATION_v0_1_0.md` in the Library | Prior owner-directed full build baseline from which this v1.0.0 document was completed | Superseded by this document; retained as historical source evidence. |
+| `AXI0MPR1ME_MASTER_SPECIFICATION_v1_0_1_CORRECTED.md` in the Library | Earlier corrected technical material and issue reconciliation | An unratified source draft that used the v1.0.1 label before this repository-published maintenance revision. It is not this v1.0.1 document and has no independent normative authority. |
+| `Axi0mPr1me_MASTER_SPECIFICATION_v0_1_0.md` in the Library | Prior owner-directed full build baseline from which v1.0.0 was completed | Superseded first by v1.0.0 and now by this v1.0.1 maintenance revision; retained as historical source evidence. |
 | `PRIME39_PHASE2_DESIGN_20261219.zip` and `PRIME39_PHASE2_CONTRACT_DESIGN_DRAFT.zip` | Architecture gap register, draft schemas, contract tests and implementation blockers | Draft/static design. Schema fixture test results do not qualify the live runtime or production policies. |
 | `PRIME_V2_CANONICAL_REFERENCE_20261219.zip` and its apply report | Reference implementation patterns and adversarial test design | Reported test results use fixture engines, synthetic policy/matrix, ephemeral keys and an in-memory store; not production qualification. |
 | `PRIME39_ENGINE_BINDING_MANIFEST(4/5).json` and crosswalks | Candidate 39-to-implementation mapping against a 68-class pool | Static candidates only; 9 CONFLICT and 30 PARTIAL were reported. Runtime import, instantiation, adapter execution, dispatch and determinism remain NOT_TESTED. |
@@ -1762,4 +1809,3 @@ This register records the principal source material used to assemble this specif
 | TPR001 formal-research documents in the Library | Inventory context only | Separate workstream. Not silently merged into Axi0mPr1me requirements. |
 
 The repository archive retains previous working drafts byte-for-byte where those files were present in the repository. This register does not claim that a missing reviewer source was recovered in its original bytes. Any later recovered source must be added by a controlled appendix revision with its own identity and provenance record.
-
