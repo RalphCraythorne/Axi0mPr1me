@@ -1,10 +1,10 @@
 # Axi0mPr1me — Master System Specification
 
-**Specification version:** 1.0.1  
-**Status:** OWNER-RATIFIED MAINTENANCE REVISION 1.0.1 — FINAL BUILD BASELINE; PRODUCTION AND RELEASE REMAIN GATED BY §22  
+**Specification version:** 1.0.2 (documentation review candidate)  
+**Status:** OWNER-REVIEW CANDIDATE 1.0.2 — SOURCE-INTEGRATION DOCUMENTATION REVISION; v1.0.1 ON MAIN REMAINS THE ACTIVE OWNER-RATIFIED BASELINE UNTIL APPROVED AND MERGED  
 **Scope:** Complete Axi0mPr1me system: specification, runtime, records and storage, SPINES, SKILLS, ORCS, domains, ARC ORC, controlled artefacts, evidence, security, interfaces, observability, testing, qualification, deployment, backup, recovery and migration.  
 **Architecture:** 10 record fields · 6 SPINES · 29 SKILLS · 4 ORCS · 39 canonical engines · 39 execution positions · 128 domains · 15 families · 2 modes · 7 promotion gates · 1 ARC ORC controller.  
-**Source basis:** the owner-ratified v1.0.0 specification; the earlier unratified corrected technical draft labelled v1.0.1; the Axi0mPr1me Library source set; the uploaded field-to-engine matrix; and the recorded owner decisions in this rebuild. This version is the single ratified Axi0mPr1me build authority. Superseded drafts are retained as historical evidence, not parallel authorities.  
+**Source basis:** the owner-ratified v1.0.0 and v1.0.1 specifications; the inspected 10-PRIME, 10-PRIME-39, tRaXiOm, ACTION, CURN, M2M and PCO repositories and branch evidence recorded in docs/SOURCE_INTEGRATION_REVIEW.md; the uploaded field-to-engine matrix; and recorded owner decisions. This is a review candidate and does not replace v1.0.1 on main until approved and merged.  
 **Implementation status:** NOT ASSESSED. This is the build specification, not proof that software has been implemented, tested or released.
 
 ---
@@ -20,23 +20,24 @@
 | Item | Recorded disposition |
 |---|---|
 | Document | Axi0mPr1me Master System Specification |
-| Version | 1.0.1 (maintenance revision; supersedes v1.0.0) |
-| Approval authority | Axi0mPr1me repository owner |
-| Ratification date | 2026-12-20 |
-| Approval evidence | Explicit owner instruction in this session to apply the listed maintenance corrections and publish the revised master specification to Git. |
-| Ratification scope | The complete system architecture and requirements inherited from v1.0.0, plus the v1.0.1 corrections to identifier-keyed binding validation, pre-open diagnostic namespaces, deterministic held-claim/run-status aggregation, historical test evidence boundaries, early schema freezing and the Phase 1–3 build sequence. |
-| Build authority | Granted. Foundational implementation may begin against this specification, subject to the phase gates and fail-closed restrictions in §§15, 22 and 23. |
+| Version | 1.0.2 documentation review candidate; v1.0.1 remains the active ratified release on main |
+| Approval authority | Owner review requested; v1.0.2 ratification pending |
+| Ratification date | NOT_RATIFIED — review candidate only |
+| Approval evidence | Owner instruction to review related Git repositories and complete the Axi0mPr1me documentation. This authorises preparation of the review candidate, not ratification of v1.0.2. |
+| Ratification scope | The v1.0.1 ratified architecture remains unchanged. This candidate proposes cross-repository lineage reconciliation and separate semantic-interpretation/evidence-adjudication service contracts. Owner ratification of these additions is pending. |
+| Build authority | The v1.0.1 authority already on main remains in force. This candidate adds no new build or production authority until approved. |
 | Production/release authority | Not granted by this ratification. Missing or unsigned production controlled artefacts, runtime qualification and independent release evidence remain blockers. |
 | Cryptographic approval receipt | NOT_AVAILABLE. This ratification records the owner's written approval; it does not claim a detached digital signature, trusted-key identity or cryptographically signed approval receipt. |
 
-This is the single normative Axi0mPr1me specification for the rebuild. Earlier working drafts and review reports are superseded. Their content may be consulted for historical provenance, but they do not override this document. The original source files are preserved under `archive/superseded/` in the repository and in the Library where available.
+The active normative Axi0mPr1me specification on main remains v1.0.1. This v1.0.2 document is a review candidate only and becomes normative only after explicit owner approval and merge. Earlier working drafts and review reports remain historical source evidence.
 
 ### Revision lineage
 
 | Version | Status and relationship |
 |---|---|
 | `1.0.0` | Initial owner-ratified build baseline, published on 2026-12-20. Its exact published bytes are preserved at `archive/superseded/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_0.md`. |
-| `1.0.1` | Current owner-ratified maintenance revision. It preserves the v1.0.0 architecture and adds the explicit validation, audit-namespace, aggregation, schema-freeze and build-runner requirements recorded in this revision. |
+| `1.0.1` | Latest owner-ratified release on main. It preserves the v1.0.0 architecture and adds identity-keyed bindings, separated audit namespaces, deterministic status aggregation, early schema freezing and the Phase 1–3 build sequence. |
+| `1.0.2` | Source-integration documentation review candidate on a separate branch. It does not become active until owner approval and merge. |
 
 The earlier Library source file named `AXI0MPR1ME_MASTER_SPECIFICATION_v1_0_1_CORRECTED.md` was an unratified technical draft used as source material. It is not the repository-published v1.0.1 document and has no separate normative authority.
 
@@ -1464,6 +1465,11 @@ Acceptance tests MUST run against the real registered implementations, dispatche
 
 No “fully connected”, “39 engines verified”, “complete lifecycle verified”, “production-ready” or equivalent claim is permitted until all applicable suites pass on the same release candidate with raw machine-readable test results, environment details, registry/matrix/criticality digests, source commit SHA, manifest hashes and independent QA sign-off. A test count alone does not prove coverage. Any NOT_TESTED, NOT_PROVED, UNKNOWN, CONFLICT or NOT_AVAILABLE result remains visible and blocks the claims that depend on it.
 
+### 18.8 Semantic interpretation and evidence adjudication tests
+
+Separate Stage A and Stage B suites MUST test active/passive role preservation; explicit and scoped negation; quantifier differences; modality/frequency; temporal/conditional/comparative scope; unresolved coreference and multiple antecedents; polysemy and domain-sense splitting; quotation/attribution; shared-upstream source dependence; support, contradiction, refinement and non-overlapping scopes; insufficient evidence and abstention; raw-span/digest/transformation lineage; deterministic replay under pinned parsers/lexicons; and refusal to promote based on similarity, source count or convergence alone.
+
+Stage A MUST NOT produce a truth verdict. Stage B MUST NOT rewrite Stage A claims. Both MUST preserve ambiguity and provenance, and Stage B convergence MUST NOT create VERIFIED1. A PASS applies only to the named test cases and environment; unrestricted-language understanding remains NOT_PROVED.
 For this v1.0.1 maintenance revision, each qualification run MUST produce a machine-readable test manifest tied to one exact source commit and controlled-artefact set. The manifest MUST record test IDs, test paths, collection and execution commands, runner/dependency versions, environment, commit SHA, artefact digests, collected/passed/failed/skipped counts, skip reasons, and raw result locations. Counts from different commits or test inventories MUST NOT be combined into one result.
 
 ## 19. Repository, migration and implementation evidence
@@ -1645,9 +1651,11 @@ Build in this order. Each phase delivers executable software and its tests; do n
 | 4 | 39 canonical engine contracts, ID-keyed binding manifest, adapter registry and fixed 39-position dispatcher | Exactly 39 unique `canonical_engine_id` keys and 39 unique `canonical_step_no` values form the §3–§4 bijection; shuffled manifest rows produce identical lookup/dispatch; position order is enforced independently; all slot outcomes tested. |
 | 5 | ARC ORC: 41-position lifecycle, event chain, close read-back, recovery and claim aggregation | Lifecycle tests, mandatory failure tests, crash recovery and aggregation vectors |
 | 6 | Evidence/provenance store and seven-gate MODE 0 → MODE 1 promotion | Claim-bound signed receipt tests, replay/expiry/revocation/independence failures, no silent promotion |
-| 7 | ORCS knowledge operations, domain-aware processing, UI/API and operator reports | End-to-end use cases and persistence/readback evidence |
-| 8 | Security hardening, backup/restore, deployment and migration | Threat tests, restore verification, inventory reconciliation, platform tests |
-| 9 | Independent qualification of one exact release candidate | Full acceptance suite, environment details, hashes, signed independent report |
+| 7 | Stage A Semantic Interpretation service: source segmentation, syntactic/lexical analysis, coreference/sense alternatives, scope preservation and atomic candidate claims | Exact raw-span tests; negation/modality/quantifier/time/attribution preservation; ambiguity and abstention; deterministic replay under pinned parser/lexicon/ontology versions |
+| 8 | Stage B Evidence Adjudication service: source-lineage graph, claim alignment, support/contradiction/refinement/sense/scope relations, independence assessment and traceable report | Same-scope polarity tests; different-sense/scope partition; shared-upstream dependency tests; insufficient-evidence/CONTESTED tests; no promotion from convergence or source counts |
+| 9 | ORCS knowledge operations, domain-aware processing, UI/API and operator reports | End-to-end use cases and persistence/readback across record, claim and adjudication layers |
+| 10 | Security hardening, backup/restore, deployment and migration | Threat tests, restore verification, inventory reconciliation, platform tests |
+| 11 | Independent qualification of one exact release candidate | Full acceptance suite, environment details, hashes, signed independent report |
 
 **Initial implementation platform:** Python 3.11 or later; a local-first SQLite persistence adapter for the first working runtime; a storage interface that permits a later server database without changing the record/engine contracts; CLI first, then UI/API. The first development environment may use the owner’s current Windows workstation, but exact OS/build versions and support claims must be recorded in qualification evidence. Cryptographic baseline: SHA-256 for declared digests and Ed25519 signatures, with trust anchored outside the database. Platform-specific durability and locking must be demonstrated rather than assumed.
 
@@ -1665,6 +1673,101 @@ The first milestone is not all 39 engines. It is a runnable foundation that can:
 Once this milestone passes, add the 39-engine dispatcher and ARC ORC. Do not claim domain-based production execution until the signed matrix exists.
 
 # Appendices
+
+## 24. Cross-repository source integration and lineage control
+
+This section records the controlled interpretation of related 10-PRIME, 10-PRIME-39, tRaXiOm, AB0UT, CURN, M2M and PCO source material. Detailed evidence, branch commits, test runs, source dispositions and workstream statuses are recorded in docs/SOURCE_INTEGRATION_REVIEW.md, docs/WORKSTREAM_INTEGRATION_REGISTER.md, docs/CANONICAL_ENGINE_CANDIDATE_BINDINGS.csv and docs/SOURCE_REPOSITORY_REGISTER.csv.
+
+These records are source-review documentation. They do not claim that candidate code is integrated, imported, qualified or approved for production.
+
+### 24.1 Canonical identity and architecture precedence
+
+The Axi0mPr1me v1.0.1 ratified architecture remains exactly 39 canonical firing-engine identities and 39 immutable ordered firing positions, partitioned as six SPINES, 29 SKILLS and four ORCS. ARC ORC is the controller above them. No source count, directory count, registry count or workstream count changes that invariant.
+
+The related repositories contain distinct architecture lineages which MUST remain separate unless the owner approves a versioned architecture change:
+
+1. 10-PRIME describes ten primary plus 39 subordinate engines (49 coordinated components).
+2. 10-PRIME-39 defines 39 canonical firing identities and a 68-class implementation pool. Its 39-to-68 mapping is a candidate adapter crosswalk, not proof of runtime binding.
+3. A branch-only PRIME integration governance draft describes P01–P10 parent authorities and E01–E39 child capabilities (49 positions), with ARC/MDD as controllers. That draft is proposed and unmerged; it is not the ratified Axi0mPr1me model.
+4. AB0UT Pro materials report 40 implementation directories. This is a separate implementation structure, not 40 Axi0mPr1me firing identities.
+5. The 30 ACTION workstreams are engineering and governance workstreams, not 30 additional engines.
+
+No parent/child authority map, IDF/IDN alias change or 49-position architecture is adopted into Axi0mPr1me by this review.
+
+### 24.2 Field and mode semantic decisions
+
+The following source disagreements are resolved for Axi0mPr1me by the currently ratified field contract; historical inputs must be crosswalked, not silently reinterpreted:
+
+| Topic | Conflicting source convention | Axi0mPr1me rule |
+|---|---|---|
+| SOURCE | Some 10-PRIME/10-PRIME-39 documents use SOURCE for the statement supplier or origin. | SOURCE is the proposition subject in S–P–O. Supplier, author, witness, publisher and evidence provider belong in external provenance metadata. |
+| QUANTITY | Older PRIME V2/legacy mode documents reject all negative MODE 1 quantities. | Quantity validity is typed and domain-specific. Negative temperature, elevation, change and signed financial amounts may be valid. Intrinsically non-negative quantities remain constrained. |
+| OBSERVATION | Older prototypes permit zero to mean “not checked”. | Zero is a valid measured value. The exact sentinel UNOBSERVED represents absence of measurement. |
+| SEQUENCE | Older MODE 0 rules sometimes allow non-monotonic sequence. | Committed ledger SEQUENCE is strictly increasing across MODE 0 and MODE 1. Hypothetical time/order is stored separately. |
+| RESULT versus OBSERVATION | Older prototypes require direct equality. | They remain distinct. Any comparison requires a method and tolerance/precision policy fixed before evaluation. |
+| MODE assignment | Older family-level matrices impose blanket family prohibitions. | Mode/promotion is claim-specific and gate-controlled. No domain family alone proves a claim can or cannot become MODE 1. |
+
+When migrating legacy rows, an origin stored in old SOURCE MUST be preserved as provenance. A new proposition subject MUST NOT be guessed from the old value. If it cannot be recovered, the migrated claim remains unresolved pending review.
+
+### 24.3 Candidate implementation reuse policy
+
+Existing implementations take precedence over reinvention only after the exact source repository/ref/commit/blob is pinned; actual behaviour matches the declared responsibility; schemas, error semantics and dependencies match Axi0mPr1me contracts; licensing, ownership and secret exposure are reviewed; tests are tied to the exact code revision and environment; adapter and integration tests prove the interface to the canonical engine position; and independent review qualifies any security, authority or truth claim.
+
+The 10-PRIME-39 §17 mapping is recorded as a static candidate crosswalk in docs/CANONICAL_ENGINE_CANDIDATE_BINDINGS.csv. Its canonical_engine_id and canonical_step_no are separate fields. A validator MUST resolve both by explicit identifiers, never by row order. Every binding remains NOT_TESTED for Axi0mPr1me until the actual adapter, dispatcher and persistence path pass their contracts.
+
+### 24.4 Test evidence is scope-bound
+
+Test evidence MUST be cited with repository, exact commit, workflow run, runner, Python version, command and test scope. Do not merge counts from different commits, test inventories or projects. The 10-PRIME-39 process-safe storage branch has a successful nine-job OS/Python matrix and ten targeted process-safe storage tests in addition to its 203-test suite. Its separate qualification branch records 220 tests across Linux/Python 3.11 and 3.13 with release readiness explicitly NOT_RELEASE_READY. The tRaXiOm reasoning branch records 57 focused tests per Python 3.10–3.13 job; its own report leaves held-out benchmarks, persistence, source authenticity, ARC and MODE 1 qualification open. The ACTION authority candidate records 37 embedded tests per four CI environments; its own report leaves caller-forged MODE 1, identity, HMAC limits, candidate binding, durable authority audit and OS isolation NOT_PROVED. AB0UT opinion/reflection reports, M2M harness runs and older AVeriTeC work are separate historical test scopes and MUST NOT be combined into one Axi0mPr1me test total.
+
+The current state of each source candidate is recorded in docs/SOURCE_INTEGRATION_REVIEW.md. NOT_TESTED and NOT_PROVED remain distinct from PASS.
+
+### 24.5 Explicit source exclusions
+
+The shallow closed-world semantic_reasoner prototype, punctuation-only DEC decomposition, hash-only receipt helpers without trusted signature and key authority, HMAC-based caller-mode authority without independent identity and custody, PCO application-level Python restrictions as a secure OS sandbox, and CURN in-memory evidence stores/mutable JSON knowledge writes are not adopted as Axi0mPr1me production authorities by this review. They remain historical or experimental evidence and may be revisited through the candidate reuse process.
+
+## 25. Semantic interpretation and evidence adjudication
+
+Axi0mPr1me defines semantic interpretation and evidence adjudication as two separate services sharing one canonical claim/provenance envelope. Neither service creates an additional canonical firing engine or record field. Their full service contract and acceptance cases are defined in docs/SEMANTIC_INTERPRETATION_AND_EVIDENCE_ADJUDICATION.md.
+
+### 25.1 Stage separation
+
+Stage A — Semantic Interpretation asks what claim or claims a passage could express, preserving grammatical, logical, temporal, attribution and discourse scope. It creates candidate claims, alternatives and unresolved flags. It MUST NOT decide whether a claim is true or count corroborating sources.
+
+Stage B — Evidence Adjudication compares already-created claim records and independently acquired evidence. It determines whether claim pairs support, contradict, refine, concern different senses/scopes, remain ambiguous or lack sufficient evidence. It MUST NOT silently rewrite Stage A claims or infer truth from source count alone.
+
+A separate authority/promotion layer evaluates whether an adjudicated claim satisfies the approved seven-gate MODE 0 to MODE 1 protocol. A Stage B convergence result is not VERIFIED1 and is not by itself a truth verdict.
+
+### 25.2 Shared claim/provenance envelope
+
+The claim envelope is external metadata linked to the exact ten-field candidate/record. It includes a stable claim ID; record reference where committed; subject/predicate/object aligned with SOURCE/RELATION/TARGET; polarity and negation scope; modality, quantifier and hedge qualifiers; domain/sense, temporal and conditional scope; source attribution; raw source digest and exact span; parser, lexicon, ontology and normalization versions; alternative interpretations and unresolved flags; upstream source-lineage references; and transformation/review history.
+
+Original source bytes are immutable. Normalization, parsing, claim forms and compressed representations are derived artifacts, each with its own version and digest. They MUST be linked to, not substituted for, the raw source. Claim/provenance metadata MUST NOT be inserted as extra record fields.
+
+### 25.3 Interpretation rules
+
+A semantic interpreter MUST preserve negation, modality, quantifier, condition, comparison, attribution, time, scope and discourse relations. It MUST NOT infer universal or existential scope from word presence alone where grammar/context is unresolved. Coreference, word sense and idiom resolution may produce alternatives; unresolved candidates remain unresolved. Lexical similarity is retrieval assistance only, not proof of paraphrase equivalence or entailment.
+
+Deterministic parsers establish only syntactic/semantic facts within their declared grammar. Model-assisted interpretations are candidates requiring the designated review route. No parser claims complete understanding of unrestricted language.
+
+### 25.4 Adjudication rules
+
+Adjudication MUST distinguish support, contradiction, refinement, different sense, incompatible scope, ambiguous alignment, source independence not proved, insufficient evidence and unaligned/not adjudicated states.
+
+Two sources are not independent merely because they have different URLs or domains. Source lineage, shared upstream publications, common datasets, quotations, citations and syndication must be recorded where observable. Missing lineage data means independence is NOT_PROVED, not “independent by default”. A quorum or source-diversity rule must be domain/policy-specific and approved.
+
+Direct disagreement is retained as CONTESTED. Different senses or scopes are partitioned, not averaged. Missing evidence is INSUFFICIENT_EVIDENCE, not FALSE. A convergence label describes evidence agreement under a stated comparison policy; it does not prove objective truth.
+
+### 25.5 Engine and lifecycle boundaries
+
+The services use existing canonical capabilities through their approved adapters: READ, WORD, DEFINE, NAME, SORT, TRACE, LINK, COMPARE, DIFFER, DEDUCE, INFER, PROVE, RULE, CHECK, AGREE, CLASH, SEE, STATE, LOG and KNOW as applicable. This describes intended capability use, not a new identity assignment or certified engine binding. Canonical engine ID and position remain those in §§3–4.
+
+Stage A outputs candidate claim objects with provenance and uncertainty. Stage B outputs claim/evidence relations and an adjudication report. ARC ORC persists those results against the appropriate run and claim. Promotion remains a separate decision under §§14 and 21.
+
+### 25.6 Minimum acceptance conditions
+
+No implementation may claim a general semantic or evidence-adjudication capability until tests cover role preservation under active/passive voice; scoped negation; quantifier differences; modality/frequency differences; temporal/conditional/comparative scope; multiple coreference antecedents; polysemy and domain sense; quotations and attribution; compound clause decomposition; paraphrase candidates that remain unadjudicated until aligned; shared upstream citations and syndicated sources; independent support, contradiction and refinement; insufficient evidence and abstention; exact source-span/digest/transform lineage; deterministic replay under pinned rule/lexicon versions; and refusal to promote from similarity, source count or convergence alone.
+
+These tests qualify only the cases exercised. No finite test suite proves complete understanding of unrestricted language.
 
 ## Appendix A — Canonical counts and invariants
 
@@ -1809,3 +1912,44 @@ This register records the principal source material used to assemble this specif
 | TPR001 formal-research documents in the Library | Inventory context only | Separate workstream. Not silently merged into Axi0mPr1me requirements. |
 
 The repository archive retains previous working drafts byte-for-byte where those files were present in the repository. This register does not claim that a missing reviewer source was recovered in its original bytes. Any later recovered source must be added by a controlled appendix revision with its own identity and provenance record.
+
+## Appendix G — Cross-repository source evidence (2026-12-20)## Appendix H — v1.0.2 documentation review candidate
+
+1. The source-integration report covers selected repositories and branches; it is not an exhaustive audit of every archived file.
+2. The 10-PRIME 49-component and proposed P01–P10/E01–E39 lineages remain separate from Axi0mPr1me's 39 total firing identities.
+3. Candidate 10-PRIME-39 implementation classes are mapped by canonical_engine_id and canonical_step_no separately; all remain untested in Axi0mPr1me.
+4. Semantic Interpretation and Evidence Adjudication are distinct services sharing external claim/provenance metadata and do not create new record fields or engine positions.
+5. Historical test results remain tied to their exact repositories, commits, workflows and scopes; they are not aggregated into Axi0mPr1me qualification.
+6. The v1.0.2 document is a review candidate. v1.0.1 remains the active owner-ratified release on main until the owner explicitly approves and merges this revision.
+
+**Candidate implementation status:** NOT_IMPLEMENTED / NOT_ASSESSED in Axi0mPr1me. No source code was integrated by this documentation change.
+
+
+
+Exact branch heads, source paths, blob identities, test runs and dispositions are maintained in docs/SOURCE_REPOSITORY_REGISTER.csv and docs/SOURCE_INTEGRATION_REVIEW.md.
+
+| Source family | Reviewed baseline | Principal finding | Axi0mPr1me disposition |
+|---|---|---|---|
+| 10-PRIME | _1_0__P_R_I_M_E_, main, b846ec88cf2723a29f0d2675ec7a65a466131c7d7e3046c993a65ef3acd3fd93 | Ten-primary plus 39-subordinate lineage; AB0UT Pro material reports 40 implementation directories. | Historical lineage; do not add positions. |
+| 10-PRIME-39 | _1_0__P_R_I_M_E__3_9_, main, 8b194457e9c9490051bfd49d0d757320cb4fafb17c4865d039c5b3825e2076e9 | 39 canonical identities, 68 implementation classes, static 39-to-68 crosswalk and known runtime/security gaps. | Primary implementation candidate pool; bindings NOT_TESTED in Axi0mPr1me. |
+| PRIME39 process-safe branch | work/global/git-wide-improvement-20261218, commit 8cad6134738c6ee0de52b4fa2b4f8364feaf98684a2caccd3e7dd410c9bbba4a | Nine CI jobs passed; 203-test suite (one skipped) plus ten process-safe-storage tests. | Storage candidate; cross-store atomicity remains NOT_PROVED. |
+| PRIME39 qualification branch | work/10prime39/08-qualification-ci-20261218, commit 441d7b7fc2ae07dbf937e7b12b423a4687f39d3002064327ef77845acea736a5 | Two Linux jobs (Python 3.11 and 3.13) recorded 220 tests, zero skips/failures/errors; release readiness explicitly NOT_RELEASE_READY. | Historical branch qualification evidence only. |
+| tRaXiOm | main, 6278e31450cb38b1aeb1bf63f208419be46e0c01 | Large multi-branch source repository. | Source/research archive; each branch pinned independently. |
+| ACTION reasoning branch | work/traxiom/13-reasoning-capabilities-20261218-r4; tested code commit d7d53efef6edb9c64fb5a50409ea7885c410af5d | 57 focused tests passed on Python 3.10, 3.11, 3.12 and 3.13. | Bounded reasoning candidate; persistence, source authenticity, ARC and MODE 1 remain NOT_PROVED. |
+| ACTION authority branch | tested commit e813b6f96cc8eca71f9e7208f17c197cdc8b1e37; workflow 50266621696 | Four CI jobs passed 37 embedded tests each; caller-mode identity, HMAC limits, candidate binding and OS isolation not proved. | Do not use as production authority. |
+| ACTION AVeriTeC branch | work/traxiom/10-averitec-improvement-20261218, head 1169ee3a0c3673e4a0ccd074392173e42e9b18a7 | Active runner has 24 methods; execution NOT_TESTED; blind payload and independent scoring absent. | Evaluation adapter candidate only. |
+| _A_C_T_I_O_N_ | main, 1488595a38ccb6b1c5930276d8ad9f111a3a7ce6 | Ten legacy architecture documents and 30 programme workstreams. | Workstream index, not 30 engines. |
+| CURN | main, 00230b807aa5a0120fa5c522d75b031f7db8ecba | Separate CURN/KLETOS strategy and prototype lineage. | Architecture research only. |
+| curn-workbench | master, ff1ce40754368001c389e973444046e0149ccb6d | Standalone candidate workbench; 2026-11-03 manifest shows zero approved_build items and 110 candidates. | Candidate/research workbench, not approved Axi0m runtime. |
+| curn-discovery-archive | main, 465ee4c222685635f8deb734e370e47a48ac2bbe | Historical CURN/KLETOS, M2M and investigation archive. | Read-only lineage. |
+| M2M | main, e2c26e4dcb4b6e5101a30a06f23bb8278ffd06a3 | Exact-assertion versus verified separation; similarity retrieval only; unknown/negation handled conservatively. | Epistemic design pattern; narrow corpus; current main test run not established. |
+| PCO | main, 6b81a94adb5ea80f321421ecde2a0e83d7378b57 | Experimental; no demonstrated filesystem/network isolation or OS boundary. | Research only; not a secure sandbox. |
+| _tRaXiOm | main, f031828c5cf0fa0059705c0c391e0b57a1cee7d1 | Dated provisional architecture/recovery handover. | Historical handover only. |
+| CURN-SECURE-VAULT | main, 4e27a27cbb2033e1cdb03a8980eda1861b89c58a | Private evidence vault; no separate Axi0m architecture established. | Preserve separately; do not copy private vault contents. |
+| _A_B_0_U_T_ | main, 5973d78d61ea5d2880e6628a27c54b713dd78509 | Early AB0UT demonstrator and historical defect reports. | Prototype evidence only. |
+| 0about1 | main, be0d2484e980294c3f3a8af404458136cf2e7ec2 | Supporting scripts/prototypes. | Not canonical engine implementation. |
+| RTD-TUT0R1AL | main, abe1a89dc9aea4a8e4b61316aaef289874b2904a | Contains the same 10-PRIME-39 specification blob; no distinct architecture established. | Duplicate specification reference. |
+| _0_A_B_O_U_T_1_ | empty repository | No Git tree available. | NOT_AVAILABLE. |
+
+Review boundary: targeted source/branch review only. It is not a byte-for-byte review of every file in every archive or a runtime audit of all source repositories. Uninspected material remains NOT_REVIEWED.
+

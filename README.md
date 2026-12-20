@@ -1,11 +1,15 @@
 # Axi0mPr1me
 
-## Authoritative specification
+## Active release on main
 
-The single normative build authority is [Axi0mPr1me_MASTER_SPECIFICATION.md](Axi0mPr1me_MASTER_SPECIFICATION.md), version **1.0.1**, owner-ratified on **2026-12-20**.
+The active owner-ratified specification on main is [Axi0mPr1me_MASTER_SPECIFICATION.md](Axi0mPr1me_MASTER_SPECIFICATION.md), version **1.0.1**.
 
-Version 1.0.1 is the maintenance revision of the owner-ratified v1.0.0 build baseline. It tightens identity-keyed bindings, pre-open diagnostic namespaces, run-status aggregation, registry schema freezing, and the Phase 1–3 build sequence.
+## Source-integration review branch
 
-Previous versions and review records are preserved under [archive/superseded](archive/superseded/). They are historical evidence only and do not override the root specification.
+This branch prepares a v1.0.2 documentation review candidate. It adds cross-repository lineage reconciliation, the 30-workstream register, a static 39-engine candidate crosswalk, and separate semantic-interpretation/evidence-adjudication service contracts.
 
-**Build may begin** against the ratified baseline. Production domain dispatch, authenticated MODE 1 promotion, migration completion, and production release remain gated by §22. No implementation or release qualification is implied by this repository update.
+**This branch is not ratified.** The active owner-ratified main branch remains v1.0.1 until the owner explicitly approves and merges this candidate.
+
+Supporting documents are in [docs/README.md](docs/README.md). Code from other repositories is not represented as integrated or Axi0m-qualified merely because it appears in the source register.
+
+Production matrix decisions, trusted principals/keys, external anchor/retention, migration roots, platform support approval and independent qualification remain gated by §22.
