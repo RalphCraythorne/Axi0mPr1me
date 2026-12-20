@@ -2,7 +2,7 @@
 
 **Working status:** PROPOSED — NOT APPROVED. Part 0 and Part 1 only. Later parts are not yet written.  
 **Document label and version number:** to be decided by the owner. No number is assigned here.  
-**Scope:** this is a whole-system rebuild of Axi0mPr1me: specification, application/runtime, data and persistence, interfaces, security and trust, evidence and observability, testing and qualification, packaging and deployment, backup and recovery, and migration. This file covers Part 0 and Part 1 of the specification only; it does not claim that software or any other system component has been rebuilt or implemented. The owner has explicitly authorised these corrections and this report. No merge, deletion, rename, migration or release is authorised by this correction.
+**Scope:** the owner explicitly confirmed on 2026-12-20 that the rebuild covers the entire Axi0mPr1me system, not only its specification. The target includes the specification, application/runtime, data and persistence, interfaces, security and trust, evidence and observability, testing and qualification, packaging and deployment, backup and recovery, and migration. This file covers Part 0 and Part 1 of the specification only; it does not claim that software or any other system component has been rebuilt or implemented. The owner has explicitly authorised these corrections and this report. No merge, deletion, rename, migration or release is authorised by this correction.
 
 ---
 
@@ -46,7 +46,7 @@ A reviewer or assistant suggestion (REV or AST) is always DRAFT until the owner 
 
 ## 0.5 Decision register
 
-These are decision statements recorded in conversation history. Their provenance is not uniformly established. D-01 to D-16 are `UNCONFIRMED` unless the owner explicitly confirms that each was their own decision; they must not be represented as verified owner decisions merely because they appeared in conversation. D-17 to D-20 record later direct owner instructions. Provenance never equals approval.
+These are decision statements recorded in conversation history. Their provenance is not uniformly established. D-01 to D-16 are `UNCONFIRMED` unless the owner explicitly confirms that each was their own decision; they must not be represented as verified owner decisions merely because they appeared in conversation. D-17 to D-20 record the owner's earlier direct instructions. D-21 records the owner's explicit whole-system scope confirmation made on 2026-12-20 after clarification. Provenance never equals approval.
 
 | ID | Decision | Source message / provenance |
 |---|---|---|
@@ -66,10 +66,11 @@ These are decision statements recorded in conversation history. Their provenance
 | D-14 | The signed 128 × 24 domain matrix, the relation vocabulary, the key registry and the 39-engine binding manifest are required before execution. | 06:35 |
 | D-15 | Conflicts found in existing code are findings to investigate, not proof. `prime.py`, `test_prime.py` and the hardening-branch results are unverified. | 06:35 |
 | D-16 | At the time of the 06:35 message, no repository change, commit or rename was authorised. This restriction is superseded only to the extent of the later explicit instruction to make corrections and provide a report. | 06:35; superseded in part by the owner's 2026-12-20 instruction |
-| D-17 | Rebuild the entire Axi0mPr1me system from scratch; the master specification is one workstream within that rebuild. Do not treat a specification-only rewrite as completion of the system rebuild. | 07:21; direct owner clarification |
+| D-17 | Create one new master specification. This instruction alone did not establish whether the software system itself was also in scope. | 07:21; direct owner instruction |
 | D-18 | Preserve the original v1.0.0 baseline, the assistant's original v1.0.1 draft and the reviewer's corrected v1.0.1 draft unchanged. S3 is currently missing from this repository, so this requirement is NOT SATISFIED. | 07:21; direct owner instruction |
 | D-19 | Keep the new document PROPOSED. Do not convert reviewer suggestions into owner decisions. | 07:21 |
 | D-20 | Work from the architecture outward, section by section. | 07:21 |
+| D-21 | Rebuild the entire Axi0mPr1me system from scratch; the master specification is one workstream within that rebuild. | Explicit owner answer to the scope clarification on 2026-12-20: “B” (whole system and specification) |
 
 ## 0.6 Build order
 
@@ -157,7 +158,7 @@ The original 25-row register is retained, but disposition and provenance have be
 
 ## 1.8 Whole-system architecture boundary
 
-The rebuild target is the complete product, not this specification alone. The following are proposed system workstreams; their detailed architecture, interfaces, responsibilities, dependencies and acceptance criteria remain to be designed. This list does not assert that any component exists or is implemented.
+The rebuild target is the complete product, not this specification alone. The following workstreams are within the owner-confirmed rebuild scope. Their detailed architecture, interfaces, responsibilities, dependencies and acceptance criteria remain to be designed. This list does not assert that any component exists or is implemented.
 
 1. Product requirements and canonical specification.
 2. Application runtime and the 39-engine execution system.
@@ -177,7 +178,7 @@ A workstream may not be marked PASS, implemented, qualified or release-ready wit
 
 ## 1.9 Questions the owner must answer before Part 2
 
-## 1.8 Questions the owner must answer before Part 2
+## 1.9 Questions the owner must answer before Part 2
 
 1. **Controlled artefacts as an element (AX-A-002).** Should the signed registries, manifests and tables be a seventh architectural element, or stay outside the architecture as inputs?
 2. **Criticality (AX-A-008).** Should a table of mandatory, conditional and optional positions exist as its own signed artefact, separate from the activation matrix?

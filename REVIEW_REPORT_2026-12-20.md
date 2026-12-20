@@ -7,7 +7,7 @@
 - Scope: corrected Part 0–1 draft and this report only.
 
 ## 2. Corrections
-1. Whole-system scope is restored. The rebuild covers the specification, runtime, persistence, orchestration, domains/registries, evidence, security, interfaces, observability, testing, deployment, recovery and migration. The specification remains only one workstream.
+1. The earlier draft incorrectly attributed whole-system scope to the 07:21 instruction. That instruction is now recorded narrowly as the request for one new master specification (D-17). On 2026-12-20, after a direct clarification question, the owner explicitly answered “B”, confirming both the new master specification and a rebuild of the entire Axi0mPr1me system. This is recorded as a new decision, D-21, not retroactively attributed to 07:21. The whole-system workstreams include runtime, persistence, orchestration, domains/registries, evidence, security, interfaces, observability, testing, deployment, recovery and migration.
 2. The v1.0.0 baseline was fetched from `RalphCraythorne/10-PRIME-39`, `main`; returned Git blob SHA matched `7329e993a70a1908f3bd1ead85110df785825c40335106cdb9c9c3568d46e957`. This is a Git object ID, not a SHA-256 digest.
 3. S3 (reviewer's corrected v1.0.1 draft) is absent from the current Axi0mPr1me repository. The corrected draft now records this as NOT SATISFIED. No substitute was invented.
 4. D-01 through D-16 are treated as provenance-unconfirmed until individually confirmed. They are not silently promoted to owner decisions.
@@ -34,7 +34,12 @@ The three original files from the starting commit are retained unchanged in the 
 5. Complete the master specification section by section.
 6. Design, implement and independently test each whole-system workstream.
 
-## 6. Disposition
-**CORRECTED DRAFT — PROPOSED — NOT APPROVED — WHOLE-SYSTEM REBUILD INCOMPLETE — IMPLEMENTATION NOT ASSESSED.**
+## 6. Scope confirmation and disposition
+- Whole-system rebuild scope: **OWNER-CONFIRMED on 2026-12-20 (D-21)**.
+- The 07:21 instruction is not used as evidence of whole-system scope; it is recorded as the request for one new master specification (D-17).
+- Specification status: **PROPOSED — NOT APPROVED**.
+- Whole-system implementation: **NOT ASSESSED / NOT CLAIMED COMPLETE**.
+
+**CORRECTED DRAFT — PROPOSED — NOT APPROVED — WHOLE-SYSTEM REBUILD AUTHORISED BUT INCOMPLETE — IMPLEMENTATION NOT ASSESSED.**
 
 No merge, deletion, rename, migration or release was performed.
