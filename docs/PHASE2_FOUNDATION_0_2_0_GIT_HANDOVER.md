@@ -5,7 +5,7 @@
 **Branch:** `build/phase2-foundation-20261220`  
 **Base commit:** `6f764a1e643eefc5295d864fc0aaba6df2e57a60`  
 **Release package:** `Axi0mPr1me_PHASE2_FOUNDATION_0_2_0.zip`  
-**ZIP SHA-256:** `7d4a2d4fb954c9074644e391dcd81655f953d3eba5718f472dfb34a69e99c4cc`  
+**Final ZIP SHA-256:** `b2e409559e74d7ca4e39f476ebf01437d2676738ea189edd3e0b2d2d3d22d048`  
 **Source tarball SHA-256:** `49c480f060b07186b4b6e623683e343583a4a9da86ee332b786600c43b484119`
 
 ## What is delivered
@@ -23,6 +23,7 @@ The master specification v1.0.1 is not changed by this branch. The framing contr
 - No Windows/Python 3.11 qualification is claimed.
 - No production trust anchors, production identities/keys, signed domain matrix or production dispatch are supplied.
 - Phase 2 does not implement the 39-engine dispatcher, ARC ORC, evidence receipt issuance, MODE 1 promotion or production release.
+- The final ZIP passes archive integrity validation and contains no SQLite transient `-wal` / `-shm` sidecars.
 
 ## Frozen Phase 2 record-hash framing (implementation contract)
 
@@ -67,17 +68,22 @@ Resolved reconciliation items include: MODE 1 parent linkage is through the prom
 Download and extract `Axi0mPr1me_PHASE2_FOUNDATION_0_2_0.zip`, then in PowerShell:
 
 ```powershell
-Set-Location "<extracted-folder>"
-py -3.11 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install --upgrade pip
-.\.venv\Scripts\python.exe -m pip install .\dist\axiompr1me-0.2.0-py3-none-any.whl
-.\.venv\Scripts\python.exe -m axiompr1me self-check
-.\.venv\Scripts\python.exe -m axiompr1me record-demo --db .\evidence\pump_demo.sqlite
-.\.venv\Scripts\python.exe -m axiompr1me ledger-verify --db .\evidence\pump_demo.sqlite
-.\.venv\Scripts\python.exe -m pytest -q
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\INSTALL_AND_RUN_PHASE2.ps1
 ```
 
-The packaged wheel installs the CLI. The package's source tree and tests are included in the ZIP. Use a new database path; the app refuses to overwrite an existing database.
+The installer checks Python 3.11+, creates `.venv` only when absent, installs the package and test dependencies, runs the test suite, and writes timestamped reports under `evidence\`. Run it from a new extraction folder; it does not overwrite existing evidence reports.
+
+The source package can also be inspected with:
+
+```powershell
+.\.venv\Scripts\python.exe -m axiompr1me self-check
+.\.venv\Scripts\python.exe -m axiompr1me ledger-demo --db .\runtime\pump-demo.sqlite3
+.\.venv\Scripts\python.exe -m axiompr1me ledger-verify --db .\runtime\pump-demo.sqlite3
+.\.venv\Scripts\python.exe -W error::ResourceWarning -m pytest -q
+```
+
+Use a new database path; the app refuses to overwrite an existing database.
 
 ## Reconstruct the source archive from this Git branch
 
