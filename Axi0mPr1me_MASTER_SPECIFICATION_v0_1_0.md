@@ -617,7 +617,9 @@ The classifier is pinned to a versioned ontology and classifier/ruleset. Its per
 
 The classifier MUST NOT use the 128 × 24 activation matrix to decide the domain, and MUST NOT use results from steps 11–34 to classify retroactively. It emits one domain/family decision, confidence/ambiguity data, classifier and ontology digests, and reason codes as an auxiliary controller event.
 
-If the evidence supports more than one materially distinct claim, SPLIT must separate them where possible. If one atomic claim remains ambiguous, it receives `UNRESOLVED_DOMAIN` and is held. The system MUST NOT guess or assign multiple domains to one atomic claim. For that claim, positions 11–34 receive per-claim SKIPPED outcomes with reason `CLAIM_HELD_UNRESOLVED_DOMAIN`; the corresponding run-level slot may still be FIRED for other claims in the same run. LOG records the hold. A held claim does not enter domain-dependent dispatch until an authorised adjudication event and a new ARC run.
+If the evidence supports more than one materially distinct claim, SPLIT must separate them where possible. If one atomic claim remains ambiguous, it receives `UNRESOLVED_DOMAIN` and is held. The system MUST NOT guess or assign multiple domains to one atomic claim.
+
+A held claim does not receive a fabricated domain or matrix row. Its domain-dependent per-claim work is held with reason `CLAIM_HELD_UNRESOLVED_DOMAIN` until an authorised adjudication event and a new ARC run. The four universal mandatory middle-slot controls—ORDER (11), STATE (15), RULE (31) and CHECK (32)—still execute at run level using domain-independent contracts. They may record the held claim's ordering/hold state and structural/policy checks, but MUST NOT imply that the claim has been domain-classified or that domain-specific validation passed. ORDER MUST NOT allocate a committed-record SEQUENCE to a held claim. For other middle positions, held claims receive a per-claim `HELD` sub-result rather than a false domain-based SKIPPED decision. The run-level slot outcome is aggregated across claims; independent classified claims continue. LOG records each hold.
 
 This decision replaces the earlier post-SPLIT/pre-READ proposal.
 
@@ -967,26 +969,40 @@ VALIDATE_SIGNED_DOMAIN_PROFILE_AND_CRITICALITY_TABLE()
 state := initial_state_hash
 mandatory_failure := false
 
+for each atomic_claim:
+    if domain classification is unresolved:
+        mark atomic_claim HELD with CLAIM_HELD_UNRESOLVED_DOMAIN
+        do not look up or invent a domain-matrix row
+    else:
+        bind the signed domain profile for that atomic_claim
+
 for step in 01..39:
     binding := CANONICAL_BINDING[step]
-    slot_policy := APPROVED_CRITICALITY_AND_ACTIVATION[domain][step]
-    preconditions := CHECK_PRECONDITIONS(binding, state, claim_context)
+    criticality := SIGNED_CRITICALITY_TABLE[step]
+    per_claim_results := []
 
     if mandatory_failure or controller_stop_condition:
-        outcome := ABORTED
-    else if approved_policy_or_precondition_requires_skip:
-        outcome := SKIPPED(approved_reason_code)
-        output_state := state
+        run_level_outcome := ABORTED
     else:
-        engine := RESOLVE_EXACT_APPROVED_IMPLEMENTATION(binding)
-        result := EXECUTE_DECLARED_OPERATION(engine)
-        VALIDATE_ENGINE_CONTRACT(result)
-        output_state := APPLY_ONE_DECLARED_TRANSITION(state, result)
-        outcome := FIRED
-        if approved_mandatory_failure(result):
+        for atomic_claim in run_claims:
+            if atomic_claim is HELD and step not in {11, 15, 31, 32}:
+                per_claim_results.append(HELD(CLAIM_HELD_UNRESOLVED_DOMAIN))
+                continue
+            if atomic_claim is HELD and step in {11, 15, 31, 32}:
+                evaluate only the domain-independent control contract
+                retain the claim-level HELD state
+                continue
+            activation := SIGNED_DOMAIN_PROFILE[atomic_claim.domain][step]
+            evaluate trigger, activation and preconditions
+            execute or record a reasoned per-claim skip
+            append the per-claim result
+
+        run_level_outcome := AGGREGATE_SLOT(step, criticality, per_claim_results)
+        if a mandatory/triggered-conditional failure occurred:
             mandatory_failure := true
 
-    APPEND_AND_VERIFY_SLOT_EVENT(step, outcome, state, output_state, logs)
+    APPEND_AND_VERIFY_SLOT_EVENT(step, run_level_outcome, per_claim_results,
+                                 state, output_state, logs)
     state := output_state
 
 VERIFY_ALL_39_POSITIONS_AND_AUXILIARY_EVENT_REFERENCES()
@@ -1001,7 +1017,7 @@ A caller-supplied plan MUST NOT replace the canonical list. A sub-plan may provi
 
 ### 15.4 Per-claim decisions and run-level aggregation
 
-A run may contain one or more atomic claims. Each claim has a stable claim ID, source span, parent/child links, domain decision, ten-field candidate/record reference, per-claim slot results, evidence links, verdict/workflow state and reason codes. These are sub-decisions, not extra firing positions.
+A run may contain one or more atomic claims. Each claim has a stable claim ID, source span, parent/child links, domain decision, ten-field candidate/record reference, per-claim slot results, evidence links, verdict/workflow state and reason codes. `HELD` is a per-claim workflow/sub-result, not a fifth run-level slot outcome. These are sub-decisions, not extra firing positions.
 
 Each canonical step still has exactly one run-level slot outcome. The aggregation rule is deterministic:
 
@@ -1009,10 +1025,10 @@ Each canonical step still has exactly one run-level slot outcome. The aggregatio
 2. If any claim fails a MANDATORY or triggered CONDITIONAL operation, the slot outcome is `FAILED` and ARC ORC begins run-stopping failure handling.
 3. If all affected claims are aborted because an earlier run-stopping failure occurred, the slot outcome is `ABORTED`.
 4. If any claim fails an OPTIONAL operation, the slot outcome is `FAILED`; the run becomes PARTIAL if integrity remains trustworthy and no mandatory control is compromised.
-5. Otherwise, if at least one claim fired the engine successfully, the slot outcome is `FIRED`; claim-level skipped results remain attached to the slot event.
-6. Otherwise, if every claim was skipped or held, the slot outcome is `SKIPPED`, with the complete per-claim reason list. The aggregate reason is `ALL_CLAIMS_SKIPPED`.
+5. Otherwise, if at least one eligible claim fired the engine successfully, the slot outcome is `FIRED`; claim-level skipped and held results remain attached to the slot event.
+6. Otherwise, if no claim was eligible to fire and all per-claim results are skipped or held, the slot outcome is `SKIPPED`, with the complete per-claim reason list. The aggregate reason distinguishes `ALL_CLAIMS_SKIPPED` from `ALL_CLAIMS_HELD_OR_NOT_APPLICABLE`.
 
-A held claim is not a run-stopping failure. Its own later per-claim operations are skipped with the hold reason; independent claims may continue. A mandatory/conditional failure is run-stopping: remaining run-level slots are ABORTED in canonical order. An OPTIONAL failure does not stop unrelated processing unless it compromises integrity, security or a mandatory control.
+A held claim is not a run-stopping failure. Its domain-dependent per-claim operations remain `HELD`; the four universal mandatory controls at positions 11, 15, 31 and 32 still execute at run level and preserve its hold/structural state. Independent classified claims may continue. A mandatory/conditional failure is run-stopping: remaining run-level slots are ABORTED in canonical order. An OPTIONAL failure does not stop unrelated processing unless it compromises integrity, security or a mandatory control.
 
 A claim may end with a terminal verdict of `VERIFIED1`, `REJECTED1`, `PROVED0`, `CONSISTENT0`, `SIMULATED0`, `CONTESTED0`, `CONFLICT` or `UNRESOLVED`. A terminal `UNRESOLVED` verdict means the assessment is finished but inconclusive; it does not by itself make the run PARTIAL. A claim in `HELD` has not reached a terminal assessment and does make the run PARTIAL.
 
@@ -1055,7 +1071,7 @@ These are separate decisions. Close-integrity verification determines whether th
 
 ### 15.8 Failure propagation and recovery
 
-When a MANDATORY or triggered CONDITIONAL failure occurs, ARC ORC stops run-level engine execution and records ABORTED for every remaining slot in the original order. It retains all failure evidence and attempts to persist a failure close. An OPTIONAL failure is recorded and processing may continue if no mandatory safety, security or integrity control is compromised. A held claim is isolated: that claim's remaining per-claim work is held/skipped, while independent claims may continue. If the failure close itself cannot be persisted/read back/verified, the run is UNSEALED. No failure may be reclassified as a skip after the fact.
+When a MANDATORY or triggered CONDITIONAL failure occurs, ARC ORC stops run-level engine execution and records ABORTED for every remaining slot in the original order. It retains all failure evidence and attempts to persist a failure close. An OPTIONAL failure is recorded and processing may continue if no mandatory safety, security or integrity control is compromised. A held claim is isolated: that claim's remaining domain-dependent per-claim work remains `HELD`, not falsely labelled `SKIPPED`, while independent classified claims may continue. If the failure close itself cannot be persisted/read back/verified, the run is UNSEALED. No failure may be reclassified as a skip after the fact.
 
 Crash recovery MUST reconstruct from persisted evidence. Missing or partial writes are not promoted to success. Recovery may append a new recovery event but does not rewrite history. A run with unresolved chain gaps remains UNSEALED until a separately approved recovery policy permits a verifiable closure.
 
@@ -1216,6 +1232,8 @@ Acceptance tests MUST run against the real registered implementations, dispatche
 37. Recovery from interrupted writes distinguishes incomplete from committed records.
 38. A valid failure close is FAILED, not UNSEALED.
 39. A corrupt or missing close is UNSEALED, not FAILED or COMPLETE.
+40. An unresolved-domain claim does not receive a fabricated matrix row or domain decision.
+41. Universal mandatory controls at positions 11, 15, 31 and 32 still execute at run level for held claims.
 
 ### 18.3 Data and mode tests
 
@@ -1256,7 +1274,7 @@ Acceptance tests MUST run against the real registered implementations, dispatche
 12. Evidence that does not support the exact claim cannot pass the match gate.
 13. Unknown link kinds are rejected.
 14. An unresolved held claim cannot receive VERIFIED1.
-15. An unresolved held claim prevents COMPLETE until held-claim rule policy is approved.
+15. A held claim makes the run PARTIAL and can never be reported as successfully processed.
 16. Unsigned or unapproved registries/policies cannot authorize execution.
 17. Approval authority and delegation are verified against the signed authority register.
 18. Key custody, rotation, revocation and historical verification are tested.
@@ -1294,10 +1312,14 @@ Acceptance tests MUST run against the real registered implementations, dispatche
 6. Mixed claim outcomes follow the signed aggregation policy.
 7. A held claim never counts as successfully processed.
 8. A held claim never produces VERIFIED1.
-9. A held claim prevents COMPLETE while held-claim rule is open.
+9. A held claim makes the run PARTIAL and prevents COMPLETE; universal run-level controls still execute.
 10. No aggregate COMPLETE is permitted without an approved claim aggregation rule policy.
 11. Aggregation policy changes are versioned and invalidate prior approvals where required.
 12. Duplicate, missing or conflicting claim IDs are rejected or held under the approved policy.
+13. An unresolved-domain claim remains HELD while independent classified claims continue.
+14. A held claim receives no committed-record SEQUENCE before adjudication.
+15. A run containing only held claims still represents all 39 slots and executes universal mandatory controls.
+16. A held claim cannot be silently changed to SKIPPED, ASSESSED or COMPLETE without the required adjudication event.
 
 ### 18.7 Acceptance criterion
 
@@ -1443,7 +1465,7 @@ The system and its operators MUST NOT claim any of the following without the cor
 
 ### 21.4 Stop and hold conditions
 
-ARC ORC MUST stop or hold the affected claim/run when it encounters unresolved domain, unsupported relation/quantity, invalid matrix, absent criticality policy, missing binding, invalid signature, unresolved reviewer identity, untrusted evidence method, unresolved claim aggregation, held claim, corrupt chain, missing checkpoint or unsupported storage guarantee. The terminal status is derived from the rules in §15; no undocumented fallback status may be invented.
+ARC ORC MUST hold the affected claim when it encounters an unresolved domain, unsupported relation/quantity or claim-specific evidence problem. A hold MUST NOT stop unrelated claims. ARC ORC MUST stop the run for a mandatory/triggered-conditional failure or a security, authentication, integrity, binding or controller condition that invalidates the run as a whole. An invalid matrix, absent criticality policy, missing engine binding, invalid signature, corrupt chain, missing required checkpoint or unsupported storage guarantee blocks the affected execution. The terminal status is derived from §15; no undocumented fallback status may be invented.
 
 ## 22. Remaining implementation inputs
 
