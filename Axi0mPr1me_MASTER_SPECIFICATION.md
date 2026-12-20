@@ -1470,7 +1470,7 @@ No “fully connected”, “39 engines verified”, “complete lifecycle verif
 Separate Stage A and Stage B suites MUST test active/passive role preservation; explicit and scoped negation; quantifier differences; modality/frequency; temporal/conditional/comparative scope; unresolved coreference and multiple antecedents; polysemy and domain-sense splitting; quotation/attribution; shared-upstream source dependence; support, contradiction, refinement and non-overlapping scopes; insufficient evidence and abstention; raw-span/digest/transformation lineage; deterministic replay under pinned parsers/lexicons; and refusal to promote based on similarity, source count or convergence alone.
 
 Stage A MUST NOT produce a truth verdict. Stage B MUST NOT rewrite Stage A claims. Both MUST preserve ambiguity and provenance, and Stage B convergence MUST NOT create VERIFIED1. A PASS applies only to the named test cases and environment; unrestricted-language understanding remains NOT_PROVED.
-For this v1.0.1 maintenance revision, each qualification run MUST produce a machine-readable test manifest tied to one exact source commit and controlled-artefact set. The manifest MUST record test IDs, test paths, collection and execution commands, runner/dependency versions, environment, commit SHA, artefact digests, collected/passed/failed/skipped counts, skip reasons, and raw result locations. Counts from different commits or test inventories MUST NOT be combined into one result.
+For this v1.0.2 documentation review candidate, each qualification run MUST produce a machine-readable test manifest tied to one exact source commit and controlled-artefact set. The manifest MUST record test IDs, test paths, collection and execution commands, runner/dependency versions, environment, commit SHA, artefact digests, collected/passed/failed/skipped counts, skip reasons, and raw result locations. Counts from different commits or test inventories MUST NOT be combined into one result.
 
 ## 19. Repository, migration and implementation evidence
 
@@ -1478,7 +1478,7 @@ For this v1.0.1 maintenance revision, each qualification run MUST produce a mach
 
 Repository inventory, branch comparison, file count, parser check, unit-test count and successful CI are different evidence types. None alone proves that all source has been reviewed, that all branches are reconciled, that a runtime is connected, or that Axi0mPr1me conforms to this document.
 
-Historical source evidence from 10-PRIME and 10-PRIME-39 describes separate implementation lineages. The historical 10-PRIME-39 baseline reported 68 implementation classes and a 2026-12-17 build report of 188 tests executed, 187 passed, zero failures, zero errors and one skipped, overall PARTIAL. That historical report is not a test result for this v1.0.1 maintenance revision or the acceptance tests in §18.
+Historical source evidence from 10-PRIME and 10-PRIME-39 describes separate implementation lineages. The historical 10-PRIME-39 baseline reported 68 implementation classes and a 2026-12-17 build report of 188 tests executed, 187 passed, zero failures, zero errors and one skipped, overall PARTIAL. That historical report is not a test result for this v1.0.2 documentation review candidate or the acceptance tests in §18.
 
 Separate historical development runs have also been reported with 193 and 199 collected tests. Those counts are retained as distinct historical run claims; the corresponding exact commits and machine-readable test inventories have not been reconciled here. They MUST NOT replace, be added to, or be presented as a correction to the 188/187/1 report above. A fresh manifest MUST be generated for each exact release candidate after the new repository layout and test inventory are established.
 
@@ -1902,8 +1902,8 @@ This register records the principal source material used to assemble this specif
 | Source | Use in this specification | Evidence boundary |
 |---|---|---|
 | `10-PRIME-39_MASTER_SPECIFICATION.md`, `RalphCraythorne/10-PRIME-39`, main, commit `8b194457e9c9490051bfd49d0d757320cb4fafb17c4865d039c5b3825e2076e9` | Canonical ten-field, 39-engine, firing-order, domain, mode and promotion baseline | Source identity was previously fetched and its Git blob identity matched. It is not proof of Axi0mPr1me implementation. |
-| `AXI0MPR1ME_MASTER_SPECIFICATION_v1_0_1_CORRECTED.md` in the Library | Earlier corrected technical material and issue reconciliation | An unratified source draft that used the v1.0.1 label before this repository-published maintenance revision. It is not this v1.0.1 document and has no independent normative authority. |
-| `Axi0mPr1me_MASTER_SPECIFICATION_v0_1_0.md` in the Library | Prior owner-directed full build baseline from which v1.0.0 was completed | Superseded first by v1.0.0 and now by this v1.0.1 maintenance revision; retained as historical source evidence. |
+| `AXI0MPR1ME_MASTER_SPECIFICATION_v1_0_1_CORRECTED.md` in the Library | Earlier corrected technical material consulted for the v1.0.1 baseline | An unratified source draft that used the v1.0.1 label before the repository-published v1.0.1 maintenance revision. It is not that published document and has no independent normative authority. |
+| `Axi0mPr1me_MASTER_SPECIFICATION_v0_1_0.md` in the Library | Prior owner-directed full build baseline from which v1.0.0 was completed | Historical source for the v1.0.0/v1.0.1 ratified lineage; retained as evidence and not a parallel authority. |
 | `PRIME39_PHASE2_DESIGN_20261219.zip` and `PRIME39_PHASE2_CONTRACT_DESIGN_DRAFT.zip` | Architecture gap register, draft schemas, contract tests and implementation blockers | Draft/static design. Schema fixture test results do not qualify the live runtime or production policies. |
 | `PRIME_V2_CANONICAL_REFERENCE_20261219.zip` and its apply report | Reference implementation patterns and adversarial test design | Reported test results use fixture engines, synthetic policy/matrix, ephemeral keys and an in-memory store; not production qualification. |
 | `PRIME39_ENGINE_BINDING_MANIFEST(4/5).json` and crosswalks | Candidate 39-to-implementation mapping against a 68-class pool | Static candidates only; 9 CONFLICT and 30 PARTIAL were reported. Runtime import, instantiation, adapter execution, dispatch and determinism remain NOT_TESTED. |
@@ -1913,7 +1913,9 @@ This register records the principal source material used to assemble this specif
 
 The repository archive retains previous working drafts byte-for-byte where those files were present in the repository. This register does not claim that a missing reviewer source was recovered in its original bytes. Any later recovered source must be added by a controlled appendix revision with its own identity and provenance record.
 
-## Appendix G — Cross-repository source evidence (2026-12-20)## Appendix H — v1.0.2 documentation review candidate
+## Appendix G — Cross-repository source evidence (2026-12-20)
+
+## Appendix H — v1.0.2 documentation review candidate
 
 1. The source-integration report covers selected repositories and branches; it is not an exhaustive audit of every archived file.
 2. The 10-PRIME 49-component and proposed P01–P10/E01–E39 lineages remain separate from Axi0mPr1me's 39 total firing identities.
