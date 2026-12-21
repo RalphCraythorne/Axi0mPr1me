@@ -11,11 +11,11 @@
 
 ## 0. Authority and precedence — NON-NEGOTIABLE
 
-1. The owner has ratified Item 5, `MSS_V2`, as the operative system authority for current Axi0mPr1me work. Item 3 is historical only and MUST NOT govern new development.
+1. The owner has ratified Item 005, `MSS_V2`, as the operative system authority for current Axi0mPr1me work. Item 3 is historical only and MUST NOT govern new development.
 2. Item 3, Version 1.0.1, is retained for historical provenance only. It is not the governing architecture for new work under this owner direction.
-3. Item 5 governs system architecture and requirements. Item 1 governs numbering, naming and permanent file identity. This Item 14 governs execution, file handling, provenance, migration and Git operations. The execution manifest records what actually happened; it does not create competing rules.
-5. Where these documents conflict, stop and record the conflict. Apply this precedence: owner-approved direction for the specific issue; Item 5 for system requirements; Item 1 for numbering and naming; Item 14 for execution mechanics. Do not silently reconcile a material conflict by guessing.
-6. Item 002, the duplicate document map, is retired. Item 1 now contains the sole register, navigation index and status record. No separate document map or competing register may be recreated.
+3. Item 005 governs system architecture and requirements. Item 001 governs numbering, naming and permanent file identity. This Item 014 governs execution, file handling, provenance, migration and Git operations. The execution manifest records what actually happened; it does not create competing rules.
+5. Where these documents conflict, stop and record the conflict. Apply this precedence: owner-approved direction for the specific issue; Item 005 for system requirements; Item 001 for numbering and naming; Item 014 for execution mechanics. Do not silently reconcile a material conflict by guessing.
+6. Item 002, the duplicate document map, is retired. Item 001 now contains the sole register, navigation index and status record. No separate document map or competing register may be recreated.
 7. All requirements labelled NON-NEGOTIABLE in this document are mandatory. No agent, script, operator or workflow may waive them without explicit owner authorisation recorded in the execution record.
 
 ## 1. One shared execution and synchronisation controller
@@ -104,7 +104,7 @@ The manifest MUST include:
 
 The manifest MUST distinguish observed facts, intended actions, completed actions and unverified claims. A manifest is not proof that its recorded claims are true unless the underlying checks and evidence are retained.
 
-Manifest identity and numbering MUST be allocated under Item 1. Do not reuse an existing number or create a second numbering register. If the proposed number is already occupied, stop and resolve the register before assigning it.
+Manifest identity and numbering MUST be allocated under Item 001. Do not reuse an existing number or create a second numbering register. If the proposed number is already occupied, stop and resolve the register before assigning it.
 
 ## 5. Reports and generated artefacts
 
@@ -154,7 +154,7 @@ Git does not preserve every Windows filesystem property or act as a disk image. 
 Item 001 is the sole authority for numbering and naming. Item 000 is the explanatory history register and does not allocate numbers or duplicate the register. Every managed file and folder MUST use its registered permanent number padded to exactly three digits, followed by one underscore. This applies at the repository root and at every nested level. Unpadded names and mixed widths are NON-CONFORMING. The leading-zero format is mandatory because GitHub sorts names lexically.
 
 1. Permanent numeric identities MUST NOT change. Adding or changing zero-padding is a display-name change only and MUST preserve each item's identity.
-2. The owner has authorised the current repository structural rename. Apply the exact three-digit names registered in Item 1. After this migration, preserve names unless a separate approved rename plan exists.
+2. The owner has authorised the current repository structural rename. Apply the exact three-digit names registered in Item 001. After this migration, preserve names unless a separate approved rename plan exists.
 3. Allocate a new script's permanent sequence only after the other approved file operations and final inventory are complete, as required by the approved naming rule.
 4. If the script must save itself into its destination, use a temporary staging name, verify the staged bytes, complete other approved operations, then allocate and apply its final sequence as the last managed file operation.
 5. If the script cannot reliably identify its own source bytes or executing path, self-registration MUST be BLOCKED rather than guessed.
@@ -178,7 +178,7 @@ A rollback plan MUST identify the original path, destination path, preserved sou
 
 Every managed entry point MUST follow this lifecycle:
 
-1. Read current authoritative Item 1, Item 5 and Item 14 from the selected repository branch.
+1. Read current authoritative Item 001, Item 005 and Item 014 from the selected repository branch.
 2. Create the execution ID and initial manifest.
 3. Verify host, runtime, source scope, destination scope, repository identity and starting state.
 4. Inventory and record all declared roots and exclusions.
@@ -221,9 +221,9 @@ Until those components are implemented and qualified:
 
 Before creating, changing, generating, building, packaging, installing, migrating or running a managed artefact, an AI assistant or coding agent MUST:
 
-1. Read the current Item 1, Item 5 and complete Item 14 from the target branch.
+1. Read the current Item 001, Item 005 and complete Item 014 from the target branch.
 2. Confirm repository, branch, exact file path and current commit before editing.
-3. Check the Item 1 register and relevant dependent documents for conflicts.
+3. Check the Item 001 register and relevant dependent documents for conflicts.
 4. Preserve the authority distinction and owner direction in §0.
 5. Make related documentation changes together where a change affects shared rules.
 6. Never claim a file was changed, tested, committed, pushed or verified unless that action actually occurred and evidence is available.
