@@ -22,7 +22,7 @@ This document prepares two independent AI reviewers to conduct a rigorous, evide
 
 The goal is not to obtain agreement, praise or a superficial summary. The goal is to discover defects, contradictions, unsafe assumptions, missing requirements, implementation barriers, security weaknesses, untestable claims and taxonomy problems before Version 2 is considered for ratification or implementation qualification.
 
-Both reviewers must independently examine the full Version 2 specification and conduct their own research. Item 7 (REV-V2) is a useful list of earlier observations, not an answer key and not a limit on the review. Reviewers must challenge Item 7 (REV-V2) where they disagree and must report important issues that it missed.
+Both reviewers must independently examine the full Version 2 specification and conduct their own research. Item 007 (REV-V2) is a useful list of earlier observations, not an answer key and not a limit on the review. Reviewers must challenge Item 007 (REV-V2) where they disagree and must report important issues that it missed.
 
 **The prompts in this document have not been submitted to any external AI. No external review has been completed.**
 
@@ -36,12 +36,12 @@ Provide each reviewer with the same source set:
 | 2 | [Item 004 (MSS_V1 findings) — Findings prompting Version 2](004_MSS_V1_FINDINGS_PROMPTING_MSS_V2.md) | Original reasons for the successor |
 | 3 | [Item 005 (MSS_V2) — Version 2.0.0 master specification](005_MSS_V2.md) | Primary review target; complete owner-ratified specification |
 | 4 | [Item 006 (MSS_V2_DOMAIN_FINDINGS) — Version 2 domain/family findings](006_MSS_V2_DOMAIN_FINDINGS.md) | Earlier ontology and coverage findings |
-| 5 | [Item 7 (REV-V2) — Comprehensive review findings](7_COMPREHENSIVE_V2_SPECIFICATION_AND_ENGINEERING_REVIEW__REV_V2.md) | Recoverable earlier commentary and expanded internal review |
+| 5 | [Item 007 (REV-V2) — Comprehensive review findings](7_COMPREHENSIVE_V2_SPECIFICATION_AND_ENGINEERING_REVIEW__REV_V2.md) | Recoverable earlier commentary and expanded internal review |
 
 **Primary target:** Item 005 (MSS_V2), the owner-ratified operative specification.  
-**Context only:** Documents 1, 2, 4 and 5.  
+**Context only:** Items 001, 002, 004 and 005.  
 **Submission-format and self-contained source package:** `009_AI_REVIEW_WORK_PACKAGE.md` is the mandatory review assignment and contains complete snapshots of `005_MSS_V2.md` and `014_EXECUTION_AND_GIT_PROCEDURE.md`, together with repository-governance and operating-rule review questions. Give the complete package to each reviewer. The embedded specifications are review snapshots only; Items 005 and 014 remain the canonical authorities. A discrepancy must be resolved in favour of the canonical source, not the embedded copy.  
-**Rule:** Do not assume that an issue is real merely because Item 7 (REV-V2) says so. Verify it in the master and sources. Do not assume that an issue is absent merely because Item 7 (REV-V2) does not mention it.
+**Rule:** Do not assume that an issue is real merely because Item 007 (REV-V2) says so. Verify it in the master and sources. Do not assume that an issue is absent merely because Item 007 (REV-V2) does not mention it.
 
 The complete Version 2 specification is also embedded in Appendix Z of the mandatory report-template file. Reviewers must inspect all sections, appendices, inherited text and v2 successor amendments in that complete source. The canonical repository file remains the source of truth; compare the embedded copy with its recorded source blob SHA. If the AI platform cannot reliably process the entire file, the reviewer must say so, identify what was not read, and request or process the missing portions. It must not claim an exhaustive review of material it did not inspect.
 
@@ -55,7 +55,7 @@ Each reviewer must:
 4. Conduct its own research using primary and authoritative sources.
 5. Verify every issue against the exact text and section reference.
 6. Challenge the earlier findings rather than simply repeat them.
-7. Identify additional findings that are absent from Item 7 (REV-V2).
+7. Identify additional findings that are absent from Item 007 (REV-V2).
 8. Distinguish a confirmed defect from a risk, hypothesis, recommendation or unresolved question.
 9. Not invent tests, standards, clauses, quotations, source links, publication dates or implementation facts.
 10. Not claim that code or runtime tests were executed unless it actually executed them and can provide the exact command, environment, inputs and raw output.
@@ -418,9 +418,9 @@ Act as an independent senior systems architect, formal-specification engineer, A
 
 **MISSION**
 
-Conduct an exhaustive, independent and adversarial review of Axi0mPr1me Master System Specification Version 2.0.0. The complete v2 master is the primary target. Read all of it, including inherited predecessor clauses, appendices and the successor amendment. Also read the v1.0.1 predecessor, Documents 2 and 4, and Item 7 (REV-V2).
+Conduct an exhaustive, independent and adversarial review of Axi0mPr1me Master System Specification Version 2.0.0. The complete v2 master is the primary target. Read all of it, including inherited predecessor clauses, appendices and the successor amendment. Also read the v1.0.1 predecessor, Documents 2 and 4, and Item 007 (REV-V2).
 
-Item 7 (REV-V2) contains earlier review findings. Treat it only as context. Do not simply repeat it, agree with it, or limit your review to its list. Independently challenge every material statement in it. Find additional defects it missed.
+Item 007 (REV-V2) contains earlier review findings. Treat it only as context. Do not simply repeat it, agree with it, or limit your review to its list. Independently challenge every material statement in it. Find additional defects it missed.
 
 **MANDATORY INDEPENDENCE AND EVIDENCE RULES**
 
@@ -595,7 +595,7 @@ The following official sources were verified as useful starting points during pr
 2. Item 004 (MSS_V1 findings) — Findings prompting Version 2.
 3. Item 005 (MSS_V2) — Version 2.0.0 master specification (primary review target).
 4. Item 006 (MSS_V2_DOMAIN_FINDINGS) — Version 2 domain/family findings.
-5. Item 7 (REV-V2) — Comprehensive engineering, specification and assurance review findings.
+5. Item 007 (REV-V2) — Comprehensive engineering, specification and assurance review findings.
 6. **Item 8 (EIR-V2) — this external independent AI review brief and prompts.**
 
 Supporting artefacts (not extra numbered technical documents): specification-history README; archive README records; package-control note; and the mandatory Markdown reviewer-report template. The template controls report structure and embeds the full Version 2 draft as Appendix Z for reviewer convenience; it does not amend the specification or create system requirements.
