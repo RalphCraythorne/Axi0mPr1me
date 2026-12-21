@@ -54,6 +54,7 @@
 | Document 4 findings | [ ] | [ ] | [ ] | [ ] |
 | Document 5 review findings | [ ] | [ ] | [ ] | [ ] |
 | Document 6 review protocol | [ ] | [ ] | [ ] | [ ] |
+| Mandatory report template (format control only; not a normative specification source) | [ ] | [ ] | [ ] | [ ] |
 | Other artefacts / source materials | [ ] | [ ] | [ ] | [ ] |
 
 State exact repository refs, blob/commit hashes, attachments, tools, source cut-off and any material not inspected. Do not call the review exhaustive if the full target was not inspected.
