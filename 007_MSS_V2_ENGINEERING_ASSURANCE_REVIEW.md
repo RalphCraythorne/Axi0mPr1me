@@ -7,7 +7,7 @@
 
 **Document number:** 05  
 **Document type:** Internal comprehensive review findings  
-**Review subject:** Axi0mPr1me Master System Specification v2.0.0 DRAFT  
+**Review subject:** Axi0mPr1me MSS_V2 — pre-ratification draft snapshot  
 **Specification reviewed:** `005_MSS_V2.md` on `main`  
 **Specification blob at review start:** `b04a854fbc58d8fb5a659bdf5d49e8f238134ea0`  
 **Related documents:** Documents 1–4; especially Item 004 (MSS_V1 findings) (promotion findings) and Item 006 (MSS_V2_DOMAIN_FINDINGS) (domain/ontology findings)  
@@ -649,7 +649,7 @@ F05-02 through F05-26 remain findings for independent verification. No status is
 2. Item 004 (MSS_V1 findings) — Findings prompting Version 2.
 3. Item 005 (MSS_V2) — owner-ratified MSS_V2 master specification.
 4. Item 006 (MSS_V2_DOMAIN_FINDINGS) — Version 2 domain/family findings.
-5. **Item 7 (REV-V2) — this comprehensive engineering, specification and assurance review.**
+5. **Item 007 (REV-V2) — this comprehensive engineering, specification and assurance review.**
 6. Item 8 (EIR-V2) — external independent AI review brief and prompts.
 
 This document records findings only. It does not ratify Version 2, authorise production execution or certify implementation.
