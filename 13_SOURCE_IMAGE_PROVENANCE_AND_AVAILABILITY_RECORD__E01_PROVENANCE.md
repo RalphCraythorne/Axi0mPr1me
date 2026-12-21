@@ -1,0 +1,33 @@
+# 13_SOURCE_IMAGE_PROVENANCE_AND_AVAILABILITY_RECORD__E01_PROVENANCE
+
+**Item number:** 13  
+**Short reference:** `E01-PROVENANCE`  
+**Related item:** 12 — `E01`, original field-to-engine matrix source image  
+**Status:** PROVENANCE RECORDED — IMAGE NOT PRESENT IN THIS GIT TREE
+
+## Recorded source identity
+
+The owner-provided original image is recorded as retained in the ChatGPT Library at:
+
+`/Axi0mPr1me/archive/source-evidence/field_engine_matrix.png`
+
+- Dimensions: 2048 × 716 pixels.
+- Size: 191,825 bytes.
+- SHA-256: `aa2f6646148f0dd46b36b3f4efa132a66d156485e104ad4f4d5ce5145c2a10f2`.
+- Prior reconciliation record: 10/10 field rows match Section 5; 39/39 legacy engine labels are crosswalked in Section 5.1 of Item 5.
+
+## Evidence boundary
+
+The image is a field-to-engine eligibility design reference. It is not the 128 × 24 production domain activation matrix and is not proof of runtime qualification, implementation completeness, correctness or approval.
+
+The SHA-256 value identifies bytes when recalculated against the source image. It does not establish who created the image, whether it is authoritative, or whether its contents are correct.
+
+## Availability
+
+The source image is not present in the GitHub `main` tree inspected for this migration. Its recorded location is the ChatGPT Library. No image was fabricated, substituted or claimed to have been uploaded.
+
+If the original bytes are later made available for migration, verify the SHA-256 and byte length before adding them to Git. The image retains Item 12 and its registered name. Do not allocate a new number to the same logical asset merely because its storage location changes.
+
+---
+
+**End of Item 13 — E01-PROVENANCE.**

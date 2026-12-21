@@ -1,5 +1,10 @@
 # Axi0mPr1me — Version 2.0.0 DRAFT External Independent AI Review Brief and Prompts
 
+**Repository item:** 8  
+**Short reference:** `EIR-V2`  
+**Status:** Prepared for two independent reviewers — NOT SENT
+
+
 **Owner-declared authorship and permitted-use notice:** I, Ralph Craythorne, declare that I created and own the original Axi0mPr1me material authored by me, including the Version 2.0.0 DRAFT specification. Third-party materials remain subject to their respective rights and licences. The material is provided only for the requested independent technical review. No permission is granted for AI/ML training, pre-training, fine-tuning, model improvement, unrelated model-evaluation or benchmark datasets, scraping, crawling, indexing, harvesting, text-and-data mining, bulk extraction, dataset/corpus creation, republication, redistribution or unrelated commercial reuse. Check each AI service's current terms and settings before upload; this notice cannot technically control service-side retention or override provider terms or applicable law. Do not upload where prohibited training or reuse cannot be ruled out; declare any uncertainty in the review report.
 
 **Document number:** 06  
@@ -17,7 +22,7 @@ This document prepares two independent AI reviewers to conduct a rigorous, evide
 
 The goal is not to obtain agreement, praise or a superficial summary. The goal is to discover defects, contradictions, unsafe assumptions, missing requirements, implementation barriers, security weaknesses, untestable claims and taxonomy problems before Version 2 is considered for ratification or implementation qualification.
 
-Both reviewers must independently examine the full Version 2 specification and conduct their own research. Document 5 is a useful list of earlier observations, not an answer key and not a limit on the review. Reviewers must challenge Document 5 where they disagree and must report important issues that it missed.
+Both reviewers must independently examine the full Version 2 specification and conduct their own research. Item 7 (REV-V2) is a useful list of earlier observations, not an answer key and not a limit on the review. Reviewers must challenge Item 7 (REV-V2) where they disagree and must report important issues that it missed.
 
 **The prompts in this document have not been submitted to any external AI. No external review has been completed.**
 
@@ -27,16 +32,16 @@ Provide each reviewer with the same source set:
 
 | Sequence | Document | Purpose |
 |---|---|---|
-| 1 | [Document 1 — Version 1.0.1 predecessor](../archive/predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md) | Last ratified predecessor baseline and inherited requirements |
-| 2 | [Document 2 — Findings prompting Version 2](02_Axi0mPr1me_MASTER_SPECIFICATION_FINDINGS_PROMOTING_TO_V2.md) | Original reasons for the successor |
-| 3 | [Document 3 — Version 2.0.0 DRAFT master specification](../Axi0mPr1me_MASTER_SPECIFICATION.md) | Primary review target; complete draft specification |
-| 4 | [Document 4 — Version 2 domain/family findings](04_Axi0mPr1me_MASTER_SPECIFICATION_v2_FINDINGS.md) | Earlier ontology and coverage findings |
-| 5 | [Document 5 — Comprehensive review findings](05_Axi0mPr1me_MASTER_SPECIFICATION_v2_COMPREHENSIVE_REVIEW_FINDINGS.md) | Recoverable earlier commentary and expanded internal review |
+| 1 | [Item 3 (MSS-V1.0.1) — Version 1.0.1 predecessor](3_OLD_MASTER_SYSTEM_SPECIFICATION_V1_0_1_LAST_APPROVED_BUILD_BASELINE__MSS_V1_0_1.md) | Last ratified predecessor baseline and inherited requirements |
+| 2 | [Item 4 (FND-V1.0.1) — Findings prompting Version 2](4_FINDINGS_ON_MASTER_SYSTEM_SPECIFICATION_V1_0_1__FND_V1_0_1.md) | Original reasons for the successor |
+| 3 | [Item 5 (MSS-V2.0.0-DRAFT) — Version 2.0.0 DRAFT master specification](5_DRAFT_MASTER_SYSTEM_SPECIFICATION_V2_0_0_PROPOSED_SUCCESSOR__MSS_V2_0_0_DRAFT.md) | Primary review target; complete draft specification |
+| 4 | [Item 6 (FND-V2-DOMAIN) — Version 2 domain/family findings](6_V2_DOMAIN_FAMILY_AND_ACTIVATION_MATRIX_FINDINGS__FND_V2_DOMAIN.md) | Earlier ontology and coverage findings |
+| 5 | [Item 7 (REV-V2) — Comprehensive review findings](7_COMPREHENSIVE_V2_SPECIFICATION_AND_ENGINEERING_REVIEW__REV_V2.md) | Recoverable earlier commentary and expanded internal review |
 
-**Primary target:** Document 3.  
+**Primary target:** Item 5 (MSS-V2.0.0-DRAFT).  
 **Context only:** Documents 1, 2, 4 and 5.  
-**Submission-format and self-contained source package:** `Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md` is mandatory for report structure and contains the complete Version 2.0.0 DRAFT specification as Appendix Z, copied from `Axi0mPr1me_MASTER_SPECIFICATION.md`. Provide the same complete file to both reviewers. Appendix Z is supplied source material, not report content; do not reproduce it in the returned report. The embedded copy is identified by its source Git blob SHA. The canonical specification file remains authoritative if a discrepancy is found. The template is not itself a source of system requirements and MUST NOT be treated as normative system content.  
-**Rule:** Do not assume that an issue is real merely because Document 5 says so. Verify it in the master and sources. Do not assume that an issue is absent merely because Document 5 does not mention it.
+**Submission-format and self-contained source package:** `9_INDEPENDENT_REVIEW_REPORT_TEMPLATE__IR_TEMPLATE.md` is mandatory for report structure and contains the complete Version 2.0.0 DRAFT specification as Appendix Z, copied from `5_DRAFT_MASTER_SYSTEM_SPECIFICATION_V2_0_0_PROPOSED_SUCCESSOR__MSS_V2_0_0_DRAFT.md`. Provide the same complete file to both reviewers. Appendix Z is supplied source material, not report content; do not reproduce it in the returned report. The embedded copy is identified by its source Git blob SHA. The canonical specification file remains authoritative if a discrepancy is found. The template is not itself a source of system requirements and MUST NOT be treated as normative system content.  
+**Rule:** Do not assume that an issue is real merely because Item 7 (REV-V2) says so. Verify it in the master and sources. Do not assume that an issue is absent merely because Item 7 (REV-V2) does not mention it.
 
 The complete Version 2 specification is also embedded in Appendix Z of the mandatory report-template file. Reviewers must inspect all sections, appendices, inherited text and v2 successor amendments in that complete source. The canonical repository file remains the source of truth; compare the embedded copy with its recorded source blob SHA. If the AI platform cannot reliably process the entire file, the reviewer must say so, identify what was not read, and request or process the missing portions. It must not claim an exhaustive review of material it did not inspect.
 
@@ -50,7 +55,7 @@ Each reviewer must:
 4. Conduct its own research using primary and authoritative sources.
 5. Verify every issue against the exact text and section reference.
 6. Challenge the earlier findings rather than simply repeat them.
-7. Identify additional findings that are absent from Document 5.
+7. Identify additional findings that are absent from Item 7 (REV-V2).
 8. Distinguish a confirmed defect from a risk, hypothesis, recommendation or unresolved question.
 9. Not invent tests, standards, clauses, quotations, source links, publication dates or implementation facts.
 10. Not claim that code or runtime tests were executed unless it actually executed them and can provide the exact command, environment, inputs and raw output.
@@ -291,7 +296,7 @@ Each reviewer MUST submit one complete, standalone UTF-8 Markdown file (`.md`) a
 - Reviewer B: `Axi0mPr1me_V2_DRAFT_INDEPENDENT_REVIEW_B.md`
 - Cross-review adjudication: `Axi0mPr1me_V2_DRAFT_CROSS_REVIEW_ADJUDICATION.md`
 
-**Required structure:** use every numbered section in [the mandatory report template](../Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md), in order. Preserve all 15 numbered sections and the appendices heading. Do not substitute any summary outline; the standalone template is the single source of truth for report structure. Retain a non-applicable section and explain why; do not delete it.
+**Required structure:** use every numbered section in [the mandatory report template](9_INDEPENDENT_REVIEW_REPORT_TEMPLATE__IR_TEMPLATE.md), in order. Preserve all 15 numbered sections and the appendices heading. Do not substitute any summary outline; the standalone template is the single source of truth for report structure. Retain a non-applicable section and explain why; do not delete it.
 
 **Freedom to investigate:** this is a common reporting contract, not a restriction on methods, depth, creativity, length or discovery. Add any extra sections, subsections, diagrams, formal models, test catalogues, threat models, taxonomies, code, comparisons and appendices needed. Do not omit mandatory sections or finding fields.
 
@@ -299,7 +304,7 @@ Each reviewer MUST submit one complete, standalone UTF-8 Markdown file (`.md`) a
 
 ## 7. Required report format
 
-The sole canonical report outline is the standalone [Mandatory Independent Review Report Template](../Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md). Reviewers MUST preserve its 15 numbered sections, their order, the appendices heading and the required finding fields. This avoids maintaining two subtly different outlines. Section 7.1 below adds the minimum finding-record schema; it does not create a competing report outline.
+The sole canonical report outline is the standalone [Mandatory Independent Review Report Template](9_INDEPENDENT_REVIEW_REPORT_TEMPLATE__IR_TEMPLATE.md). Reviewers MUST preserve its 15 numbered sections, their order, the appendices heading and the required finding fields. This avoids maintaining two subtly different outlines. Section 7.1 below adds the minimum finding-record schema; it does not create a competing report outline.
 
 The template is a submission-format control, not a source of system requirements. If the template and this brief differ on report structure, the standalone template controls. If either differs from the master specification on system behaviour, the master specification is the review target and the reviewer must report the discrepancy rather than silently choosing one.
 
@@ -413,9 +418,9 @@ Act as an independent senior systems architect, formal-specification engineer, A
 
 **MISSION**
 
-Conduct an exhaustive, independent and adversarial review of Axi0mPr1me Master System Specification Version 2.0.0 DRAFT. The complete v2 master is the primary target. Read all of it, including inherited predecessor clauses, appendices and the successor amendment. Also read the v1.0.1 predecessor, Documents 2 and 4, and Document 5.
+Conduct an exhaustive, independent and adversarial review of Axi0mPr1me Master System Specification Version 2.0.0 DRAFT. The complete v2 master is the primary target. Read all of it, including inherited predecessor clauses, appendices and the successor amendment. Also read the v1.0.1 predecessor, Documents 2 and 4, and Item 7 (REV-V2).
 
-Document 5 contains earlier review findings. Treat it only as context. Do not simply repeat it, agree with it, or limit your review to its list. Independently challenge every material statement in it. Find additional defects it missed.
+Item 7 (REV-V2) contains earlier review findings. Treat it only as context. Do not simply repeat it, agree with it, or limit your review to its list. Independently challenge every material statement in it. Find additional defects it missed.
 
 **MANDATORY INDEPENDENCE AND EVIDENCE RULES**
 
@@ -435,7 +440,7 @@ Document 5 contains earlier review findings. Treat it only as context. Do not si
 
 Research current authoritative sources relevant to AI governance and risk, system/software engineering, formal specification, testing, secure development, cybersecurity, AI red teaming, cryptography, evidence provenance, ontology engineering, classification systems, measurement, causal inference, data quality and records management.
 
-Start with the sources listed in Document 6 §4, but independently identify additional sources. Prefer official standards bodies, government technical authorities, recognised public authorities, W3C/IETF, OWASP, MITRE, domain classification custodians and peer-reviewed research. Verify edition, publication date, status and scope. Cite exact clauses/pages where accessible. Distinguish mandatory law, published standards, voluntary frameworks, draft standards and research guidance.
+Start with the sources listed in Item 8 (EIR-V2) §4, but independently identify additional sources. Prefer official standards bodies, government technical authorities, recognised public authorities, W3C/IETF, OWASP, MITRE, domain classification custodians and peer-reviewed research. Verify edition, publication date, status and scope. Cite exact clauses/pages where accessible. Distinguish mandatory law, published standards, voluntary frameworks, draft standards and research guidance.
 
 Pay particular attention to the NIST SI RMF 2.0 initial public draft dated 9 December 2026. It is a draft open for comment until 8 February 2027; do not represent it as a final or binding standard.
 
@@ -586,12 +591,12 @@ The following official sources were verified as useful starting points during pr
 
 ## 17. Document sequence
 
-1. Document 1 — Version 1.0.1 predecessor specification (archived).
-2. Document 2 — Findings prompting Version 2.
-3. Document 3 — Version 2.0.0 DRAFT master specification (primary review target).
-4. Document 4 — Version 2 domain/family findings.
-5. Document 5 — Comprehensive engineering, specification and assurance review findings.
-6. **Document 6 — this external independent AI review brief and prompts.**
+1. Item 3 (MSS-V1.0.1) — Version 1.0.1 predecessor specification (archived).
+2. Item 4 (FND-V1.0.1) — Findings prompting Version 2.
+3. Item 5 (MSS-V2.0.0-DRAFT) — Version 2.0.0 DRAFT master specification (primary review target).
+4. Item 6 (FND-V2-DOMAIN) — Version 2 domain/family findings.
+5. Item 7 (REV-V2) — Comprehensive engineering, specification and assurance review findings.
+6. **Item 8 (EIR-V2) — this external independent AI review brief and prompts.**
 
 Supporting artefacts (not extra numbered technical documents): specification-history README; archive README records; package-control note; and the mandatory Markdown reviewer-report template. The template controls report structure and embeds the full Version 2 draft as Appendix Z for reviewer convenience; it does not amend the specification or create system requirements.
 

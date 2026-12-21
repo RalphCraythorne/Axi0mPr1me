@@ -1,5 +1,10 @@
 # Axi0mPr1me — Master System Specification — Version 2.0.0 DRAFT
 
+**Repository item:** 5  
+**Short reference:** `MSS-V2.0.0-DRAFT`  
+**Status:** DRAFT — NOT RATIFIED — NOT IMPLEMENTATION-QUALIFIED
+
+
 **Specification version:** 2.0.0  
 **Status:** DRAFT SUCCESSOR — ENGINEERING RESOLUTIONS INCORPORATED; NOT RATIFIED; NOT IMPLEMENTATION-QUALIFIED  
 **Scope:** Complete Axi0mPr1me system: specification, runtime, records and storage, SPINES, SKILLS, ORCS, domains, ARC ORC, controlled artefacts, evidence, security, interfaces, observability, testing, qualification, deployment, backup, recovery and migration.  
@@ -12,7 +17,7 @@
 **Document number:** 03 in the Version 2 document sequence  
 **Document ID:** AXI0MPR1ME-MASTER-SPECIFICATION-V2  
 **Proposed effective date:** NOT SET — pending owner ratification.  
-**Canonical repository file:** `Axi0mPr1me_MASTER_SPECIFICATION.md`
+**Canonical repository file:** `5_DRAFT_MASTER_SYSTEM_SPECIFICATION_V2_0_0_PROPOSED_SUCCESSOR__MSS_V2_0_0_DRAFT.md`
 
 ## Document control and interpretation
 
@@ -36,7 +41,7 @@ The preceding ratification record applies only to Version 1.0.1. It is historica
 
 | Version | Status and relationship |
 |---|---|
-| `1.0.0` | Initial owner-ratified build baseline, published on 2026-12-20. Its exact published bytes are preserved at `archive/superseded/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_0.md`. |
+| `1.0.0` | Initial owner-ratified build baseline, published on 2026-12-20. Its exact published bytes are preserved at `17_OLD_HISTORICAL_DOCUMENTS_REFERENCE_ONLY_NOT_CURRENT_AUTHORITY/19_OLD_MASTER_SYSTEM_SPECIFICATION_V1_0_0_REPLACED_BY_V1_0_1.md`. |
 | `1.0.1` | Owner-ratified predecessor and last ratified build baseline as of this draft. It preserves the v1.0.0 architecture and adds explicit validation, audit-namespace, aggregation, schema-freeze and build-runner requirements. This draft does not supersede it until Version 2.0.0 DRAFT is ratified. |
 
 The earlier Library source file named `AXI0MPR1ME_MASTER_SPECIFICATION_v1_0_1_CORRECTED.md` was an unratified technical draft used as source material. It is not the repository-published v1.0.1 document and has no separate normative authority.
@@ -1802,7 +1807,7 @@ This register records the principal source material used to assemble this specif
 | RFC 2119, *Key words for use in RFCs to Indicate Requirement Levels* (March 1997) | Defines the normative meanings of MUST, MUST NOT, SHOULD, SHOULD NOT and MAY used by this draft | IETF Best Current Practice; apply together with RFC 8174 for interpretation of all-capital usage. [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) |\n| RFC 8174, *Ambiguity of Uppercase vs Lowercase in RFC 2119 Key Words* (May 2017) | Clarifies that the RFC 2119 meanings apply when the key words appear in all capitals | IETF Best Current Practice. [RFC 8174](https://www.rfc-editor.org/rfc/rfc8174) |
 | `10-PRIME-39_MASTER_SPECIFICATION.md`, `RalphCraythorne/10-PRIME-39`, main, commit `8b194457e9c9490051bfd49d0d757320cb4fafb17c4865d039c5b3825e2076e9` | Canonical ten-field, 39-engine, firing-order, domain, mode and promotion baseline | Source identity was previously fetched and its Git blob identity matched. It is not proof of Axi0mPr1me implementation. |
 | `AXI0MPR1ME_MASTER_SPECIFICATION_v1_0_1_CORRECTED.md` in the Library | Earlier corrected technical material and issue reconciliation | An unratified source draft that used the v1.0.1 label before this repository-published maintenance revision. It is not this v1.0.1 document and has no independent normative authority. |
-| `Axi0mPr1me_MASTER_SPECIFICATION_v0_1_0.md` in the Library | Prior owner-directed full build baseline from which v1.0.0 was completed | Superseded first by v1.0.0 and then by the ratified v1.0.1 predecessor; retained as historical source evidence. |
+| `17_OLD_HISTORICAL_DOCUMENTS_REFERENCE_ONLY_NOT_CURRENT_AUTHORITY/18_OLD_MASTER_SYSTEM_SPECIFICATION_V0_1_0.md` in the Library | Prior owner-directed full build baseline from which v1.0.0 was completed | Superseded first by v1.0.0 and then by the ratified v1.0.1 predecessor; retained as historical source evidence. |
 | `PRIME39_PHASE2_DESIGN_20261219.zip` and `PRIME39_PHASE2_CONTRACT_DESIGN_DRAFT.zip` | Architecture gap register, draft schemas, contract tests and implementation blockers | Draft/static design. Schema fixture test results do not qualify the live runtime or production policies. |
 | `PRIME_V2_CANONICAL_REFERENCE_20261219.zip` and its apply report | Reference implementation patterns and adversarial test design | Reported test results use fixture engines, synthetic policy/matrix, ephemeral keys and an in-memory store; not production qualification. |
 | `PRIME39_ENGINE_BINDING_MANIFEST(4/5).json` and crosswalks | Candidate 39-to-implementation mapping against a 68-class pool | Static candidates only; 9 CONFLICT and 30 PARTIAL were reported. Runtime import, instantiation, adapter execution, dispatch and determinism remain NOT_TESTED. |
@@ -1820,8 +1825,8 @@ The repository archive retains previous working drafts byte-for-byte where those
 **Version:** 2.0.0  
 **Status:** DRAFT — ENGINEERING RESOLUTIONS INCORPORATED; NOT RATIFIED; NOT IMPLEMENTATION-QUALIFIED  
 **Predecessor:** Axi0mPr1me Master Specification v1.0.1  
-**Document sequence:** Document 3 of 6  
-**Change rationale:** See Document 2, *Axi0mPr1me Master Specification — Findings Prompting Version 2*.
+**Document sequence:** Item 5 (MSS-V2.0.0-DRAFT) of 6  
+**Change rationale:** See Item 4 (FND-V1.0.1), *Axi0mPr1me Master Specification — Findings Prompting Version 2*.
 
 ## V2.0.0 authority and precedence
 

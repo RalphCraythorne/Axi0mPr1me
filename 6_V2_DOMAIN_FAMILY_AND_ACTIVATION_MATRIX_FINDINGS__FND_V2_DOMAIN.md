@@ -1,8 +1,13 @@
 # Axi0mPr1me — Master Specification Version 2 Findings
 
+**Repository item:** 6  
+**Short reference:** `FND-V2-DOMAIN`  
+**Status:** Open Version 2 findings
+
+
 **Document number:** 04  
 **Document name:** Axi0mPr1me Master Specification v2 — Findings  
-**Related master document:** ../Axi0mPr1me_MASTER_SPECIFICATION.md  
+**Related master document:** 5_DRAFT_MASTER_SYSTEM_SPECIFICATION_V2_0_0_PROPOSED_SUCCESSOR__MSS_V2_0_0_DRAFT.md  
 **Review subject:** Domain and family completeness, ontology definition, activation-matrix readiness  
 **Status:** FINDINGS — OPEN ITEMS; NO PRODUCTION QUALIFICATION  
 **Evidence cut-off:** 2026-12-21
@@ -57,7 +62,7 @@ The existing family counts are:
 | FAM-15 | Checks & standards | 7 |
 | **Total** | **15 families** | **128** |
 
-The exact 128 canonical names and their stable IDs remain in Document 1 and are inherited unchanged in Document 3. This findings document does not reproduce or reassign those IDs.
+The exact 128 canonical names and their stable IDs remain in Item 3 (MSS-V1.0.1) and are inherited unchanged in Item 5 (MSS-V2.0.0-DRAFT). This findings document does not reproduce or reassign those IDs.
 
 ## 4. Taxonomy design risks requiring investigation
 
@@ -191,4 +196,4 @@ Therefore:
 
 ## 10. Relationship to the master specification
 
-This findings document is Document 4 and follows the v2.0.0 DRAFT master. It informs a later controlled revision if the ontology audit produces approved changes. It does not itself change the v2.0.0 DRAFT catalogue or authorize any production matrix entry.
+This findings document is Item 6 (FND-V2-DOMAIN) and follows the v2.0.0 DRAFT master. It informs a later controlled revision if the ontology audit produces approved changes. It does not itself change the v2.0.0 DRAFT catalogue or authorize any production matrix entry.

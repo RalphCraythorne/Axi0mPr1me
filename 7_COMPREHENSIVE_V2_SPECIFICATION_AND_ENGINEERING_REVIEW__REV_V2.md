@@ -1,11 +1,16 @@
 # Axi0mPr1me — Version 2.0.0 DRAFT Comprehensive Engineering, Specification and Assurance Review
 
+**Repository item:** 7  
+**Short reference:** `REV-V2`  
+**Status:** Comprehensive review findings; open items remain
+
+
 **Document number:** 05  
 **Document type:** Internal comprehensive review findings  
 **Review subject:** Axi0mPr1me Master System Specification v2.0.0 DRAFT  
-**Specification reviewed:** `Axi0mPr1me_MASTER_SPECIFICATION.md` on `main`  
+**Specification reviewed:** `5_DRAFT_MASTER_SYSTEM_SPECIFICATION_V2_0_0_PROPOSED_SUCCESSOR__MSS_V2_0_0_DRAFT.md` on `main`  
 **Specification blob at review start:** `b04a854fbc58d8fb5a659bdf5d49e8f238134ea0`  
-**Related documents:** Documents 1–4; especially Document 2 (promotion findings) and Document 4 (domain/ontology findings)  
+**Related documents:** Documents 1–4; especially Item 4 (FND-V1.0.1) (promotion findings) and Item 6 (FND-V2-DOMAIN) (domain/ontology findings)  
 **Status:** REVIEW FINDINGS — NOT NORMATIVE; NOT OWNER-RATIFIED; NO IMPLEMENTATION QUALIFICATION  
 **Review date / evidence cut-off:** 2026-12-21
 
@@ -13,20 +18,20 @@
 
 ## 1. Purpose
 
-This document consolidates the recoverable engineering commentary from the earlier review of Document 2, adds a broader static review of the current Version 2.0.0 DRAFT master, and records further work required before ratification or implementation qualification.
+This document consolidates the recoverable engineering commentary from the earlier review of Item 4 (FND-V1.0.1), adds a broader static review of the current Version 2.0.0 DRAFT master, and records further work required before ratification or implementation qualification.
 
 It is a review artefact, not a replacement specification. It does not amend the 10-field record, 39 canonical engines, 39 firing positions, 128-domain baseline, 15 families, two modes, seven promotion gates or ARC lifecycle.
 
-The earlier Document 2 and Document 4 remain unchanged. This document is deliberately placed after them in the history sequence.
+The earlier Item 4 (FND-V1.0.1) and Item 6 (FND-V2-DOMAIN) remain unchanged. This document is deliberately placed after them in the history sequence.
 
 ## 2. Evidence boundary and method
 
 The review inspected the live `main` branch versions of:
 
-- `Axi0mPr1me_MASTER_SPECIFICATION.md` (Version 2.0.0 DRAFT);
-- `specification-history/02_Axi0mPr1me_MASTER_SPECIFICATION_FINDINGS_PROMOTING_TO_V2.md`;
-- `specification-history/04_Axi0mPr1me_MASTER_SPECIFICATION_v2_FINDINGS.md`;
-- `archive/predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md`;
+- `5_DRAFT_MASTER_SYSTEM_SPECIFICATION_V2_0_0_PROPOSED_SUCCESSOR__MSS_V2_0_0_DRAFT.md` (Version 2.0.0 DRAFT);
+- `4_FINDINGS_ON_MASTER_SYSTEM_SPECIFICATION_V1_0_1__FND_V1_0_1.md`;
+- `6_V2_DOMAIN_FAMILY_AND_ACTIVATION_MATRIX_FINDINGS__FND_V2_DOMAIN.md`;
+- `3_OLD_MASTER_SYSTEM_SPECIFICATION_V1_0_1_LAST_APPROVED_BUILD_BASELINE__MSS_V1_0_1.md`;
 - repository README and specification-history index.
 
 The Version 2 master was read as a complete document in sectioned retrieval, including its inherited v1.0.1 body, appended v2.0.0 DRAFT successor amendments, appendices and source/evidence register. Findings below distinguish:
@@ -177,12 +182,12 @@ A confidence score is not automatically a probability that the classification is
 
 **Severity:** HIGH  
 **Category:** Ontology / data governance  
-**Status:** SPECIFICATION GAP; ALREADY RECOGNISED IN DOCUMENT 4  
-**Locations:** §6; V2.8 and V2.10; Document 4 §§2–9.
+**Status:** SPECIFICATION GAP; ALREADY RECOGNISED IN Item 6 (FND-V2-DOMAIN)  
+**Locations:** §6; V2.8 and V2.10; Item 6 (FND-V2-DOMAIN) §§2–9.
 
 The specification correctly distinguishes the catalogue, ontology registry and activation matrix. The 15-family counts reconcile arithmetically to 128, and the stable IDs are specified. Neither arithmetic nor the existence of 128 labels establishes comprehensive knowledge coverage, non-overlapping concepts, useful boundaries or reliable classification.
 
-Document 4 already identifies candidate overlaps and coverage areas. These remain hypotheses until checked against authoritative, scope-appropriate taxonomies and domain experts.
+Item 6 (FND-V2-DOMAIN) already identifies candidate overlaps and coverage areas. These remain hypotheses until checked against authoritative, scope-appropriate taxonomies and domain experts.
 
 **Required resolution:**
 1. Retain the 15/128 IDs as a compatibility baseline until an approved audit justifies change.
@@ -520,7 +525,7 @@ The migration section correctly requires declared roots, exclusions, hashes, con
 
 **Acceptance tests:** Independent rescan; no unexplained missing items; hash-verified copies; duplicate groups reconciled; excluded roots listed with reasons; all conflicts retained.
 
-## 5. Earlier Document 2 commentary — consolidated record
+## 5. Earlier Item 4 (FND-V1.0.1) commentary — consolidated record
 
 The following items preserve the earlier evaluation commentary in a durable form:
 
@@ -620,7 +625,7 @@ At the time this review was prepared, Version 2 contained the normative-text con
 
 The correct next step is independent adversarial review by two reviewers who receive the complete v2 master, the predecessor, the earlier findings and this consolidated review. They must perform their own analysis and research, challenge this document as well as the specification, and return evidence-backed findings. Their agreement is not itself proof; conflicts must be adjudicated and material findings converted into controlled specification changes and tests.
 
-**No external AI review has yet been submitted or completed.** Document 6 provides the review protocol and prompts.
+**No external AI review has yet been submitted or completed.** Item 8 (EIR-V2) provides the review protocol and prompts.
 
 ---
 
@@ -632,7 +637,7 @@ This ledger supplements the historical findings above. It does not erase or rewr
 
 **Current disposition:** RESOLVED IN CURRENT DRAFT TEXT; NOT YET INDEPENDENTLY VALIDATED.
 
-The current `Axi0mPr1me_MASTER_SPECIFICATION.md` adopts one five-keyword vocabulary throughout: MUST, MUST NOT, SHOULD, SHOULD NOT and MAY. Its V2.1 amendment explicitly rejects REQUIRED, SHALL and SHALL NOT as additional normative keywords and applies the same rule to inherited text and successor amendments. This is a textual correction only. A whole-document automated scan and independent reviewer confirmation remain required before the issue can be considered fully closed for ratification.
+The current `5_DRAFT_MASTER_SYSTEM_SPECIFICATION_V2_0_0_PROPOSED_SUCCESSOR__MSS_V2_0_0_DRAFT.md` adopts one five-keyword vocabulary throughout: MUST, MUST NOT, SHOULD, SHOULD NOT and MAY. Its V2.1 amendment explicitly rejects REQUIRED, SHALL and SHALL NOT as additional normative keywords and applies the same rule to inherited text and successor amendments. This is a textual correction only. A whole-document automated scan and independent reviewer confirmation remain required before the issue can be considered fully closed for ratification.
 
 ### 11.2 Findings that remain open
 
@@ -640,11 +645,11 @@ F05-02 through F05-26 remain findings for independent verification. No status is
 
 ## 10. Document sequence
 
-1. Document 1 — Version 1.0.1 predecessor specification (archived).
-2. Document 2 — Findings prompting Version 2.
-3. Document 3 — Version 2.0.0 DRAFT master specification (current draft).
-4. Document 4 — Version 2 domain/family findings.
-5. **Document 5 — this comprehensive engineering, specification and assurance review.**
-6. Document 6 — external independent AI review brief and prompts.
+1. Item 3 (MSS-V1.0.1) — Version 1.0.1 predecessor specification (archived).
+2. Item 4 (FND-V1.0.1) — Findings prompting Version 2.
+3. Item 5 (MSS-V2.0.0-DRAFT) — Version 2.0.0 DRAFT master specification (current draft).
+4. Item 6 (FND-V2-DOMAIN) — Version 2 domain/family findings.
+5. **Item 7 (REV-V2) — this comprehensive engineering, specification and assurance review.**
+6. Item 8 (EIR-V2) — external independent AI review brief and prompts.
 
 This document records findings only. It does not ratify Version 2, authorise production execution or certify implementation.

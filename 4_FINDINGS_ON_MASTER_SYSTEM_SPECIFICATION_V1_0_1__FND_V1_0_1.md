@@ -1,8 +1,13 @@
 # Axi0mPr1me — Master Specification Findings Prompting Version 2
 
+**Repository item:** 4  
+**Short reference:** `FND-V1.0.1`  
+**Status:** Historical findings; not a specification
+
+
 **Document number:** 02  
 **Document name:** Axi0mPr1me Master Specification — Findings Prompting Version 2  
-**Related master document:** ../archive/predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md  
+**Related master document:** 3_OLD_MASTER_SYSTEM_SPECIFICATION_V1_0_1_LAST_APPROVED_BUILD_BASELINE__MSS_V1_0_1.md  
 **Source version:** 1.0.1  
 **Target version:** 2.0.0  
 **Status:** ENGINEERING FINDINGS — VERSION 2 PROMOTION BASIS  
@@ -19,7 +24,7 @@ This document records why the existing Axi0mPr1me Master Specification v1.0.1 re
 - engineering resolutions proposed for v2.0.0 DRAFT;
 - items that remain unqualified and require implementation or independent testing.
 
-The source master is retained unchanged as Document 1. The successor master is Document 3 in the version sequence, and this findings document is placed between them to make the promotion rationale auditable.
+The source master is retained unchanged as Item 3 (MSS-V1.0.1). The successor master is Item 5 (MSS-V2.0.0-DRAFT) in the version sequence, and this findings document is placed between them to make the promotion rationale auditable.
 
 ## 2. Principal finding
 
@@ -138,9 +143,9 @@ The Version 2 master must explicitly identify which clauses are inherited unchan
 
 ## 7. Document sequence
 
-1. Document 1 — Axi0mPr1me Master Specification v1.0.1.
-2. Document 2 — Findings prompting promotion from v1.0.1 to v2.0.0 DRAFT.
-3. Document 3 — Axi0mPr1me Master Specification v2.0.0 DRAFT.
-4. Document 4 — Findings arising from the v2.0.0 DRAFT domain/family completeness review.
+1. Item 3 (MSS-V1.0.1) — Axi0mPr1me Master Specification v1.0.1.
+2. Item 4 (FND-V1.0.1) — Findings prompting promotion from v1.0.1 to v2.0.0 DRAFT.
+3. Item 5 (MSS-V2.0.0-DRAFT) — Axi0mPr1me Master Specification v2.0.0 DRAFT.
+4. Item 6 (FND-V2-DOMAIN) — Findings arising from the v2.0.0 DRAFT domain/family completeness review.
 
-This file is Document 2 in that sequence.
+This file is Item 4 (FND-V1.0.1) in that sequence.
