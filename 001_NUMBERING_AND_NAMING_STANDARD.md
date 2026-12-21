@@ -116,31 +116,31 @@ The register below records the Axi0mPr1me repository structure. Item 000 is a sp
 
 | Number | Short reference | Item and purpose | Canonical path or known location | Status |
 |---:|---|---|---|---|
-| 0 | Y-FILE | Historical rationale for every document and material structural action; explanatory, append-only | `000_PROJECT_HISTORY.md` | ACTIVE — HISTORICAL / EXPLANATORY |
-| 1 | UNR | Universal numbering and naming standard; sole register | `001_NUMBERING_AND_NAMING_STANDARD.md` | ACTIVE — NON-NEGOTIABLE |
-| 2 | MAP | Former document map; retired because it duplicated this register | Not present in current tree | RETIRED — NUMBER RESERVED |
-| 3 | MSS_V1 | Master System Specification V1 — predecessor baseline | `003_MSS_V1.md` | HISTORICAL — NOT CURRENT AUTHORITY |
-| 4 | MSS_V1_FINDINGS | Findings prompting the successor MSS_V2 | `004_MSS_V1_FINDINGS_PROMPTING_MSS_V2.md` | HISTORICAL FINDINGS |
-| 5 | MSS_V2 | Master System Specification V2 | `005_MSS_V2.md` | OWNER-RATIFIED — OPERATIVE AUTHORITY |
-| 6 | FND-V2-DOMAIN | Version 2 domain, family and activation-matrix findings | `006_MSS_V2_DOMAIN_FINDINGS.md` | OPEN FINDINGS |
-| 7 | REV-V2 | Version 2 specification, engineering and assurance review | `007_MSS_V2_ENGINEERING_ASSURANCE_REVIEW.md` | REVIEW FINDINGS — NON-NORMATIVE |
-| 8 | EIR-V2 | External independent review brief and prompts | `008_MSS_V2_EXTERNAL_REVIEW_BRIEF.md` | PREPARED — NOT SENT; TARGET IS OWNER-RATIFIED MSS_V2 |
-| 9 | AI-REVIEW | Master AI review work package, including complete review snapshots of Items 005 and 014 | `009_AI_REVIEW_WORK_PACKAGE.md` | ACTIVE — NON-NORMATIVE REVIEW PACKAGE |
-| 10 | PROJECT-REVIEW | Research review of other Git projects and their capabilities | `010_OTHER_PROJECTS_REVIEW.md` | INFORMATIVE — NON-NORMATIVE |
-| 11 | PROJECT-INTEGRATION | Former unapproved, duplicated integration package | Not present in current tree | RETIRED — NUMBER RESERVED |
-| 12 | E01 | Original field-to-engine matrix source image | ChatGPT Library: `/Axi0mPr1me/archive/source-evidence/field_engine_matrix.png` | EXTERNAL — NOT IN THIS GIT TREE |
-| 13 | E01-PROVENANCE | Source image provenance and availability record | `013_SOURCE_IMAGE_PROVENANCE.md` | PROVENANCE RECORD |
-| 14 | OPS-GIT-EXEC | File/Git execution, manifest, migration and synchronisation procedure | `014_EXECUTION_AND_GIT_PROCEDURE.md` | ACTIVE — NON-NEGOTIABLE |
-| 15 | FORMER-TOOLS-CONTAINER | Former numbered tools container; no longer an item | Retired; current folder is `TOOLS/` | RETIRED — NUMBER RESERVED |
-| 16 | TOOLS-INFO | Tools location and purpose | `TOOLS/016_TOOLS_GUIDE.md` | OPERATING GUIDE |
-| 17 | FORMER-HISTORY-CONTAINER | Former numbered historical-reference container; no longer an item | Retired; current folder is `HISTORICAL_REFERENCE/` | RETIRED — NUMBER RESERVED |
-| 18 | MSS_V0 | Historical Master System Specification V0 | `HISTORICAL_REFERENCE/018_MSS_V0.md` | HISTORICAL |
-| 19 | MSS_V1_OLD | Historical Master System Specification V1 predecessor | `HISTORICAL_REFERENCE/019_MSS_V1_PREDECESSOR.md` | HISTORICAL — SUPERSEDED |
-| 20 | ARCH-DRAFT-01 | Original Part 0–1 architecture draft | `HISTORICAL_REFERENCE/020_ARCHITECTURE_DRAFT_ORIGINAL.md` | HISTORICAL |
-| 21 | ARCH-DRAFT-02 | Corrected Part 0–1 architecture draft | `HISTORICAL_REFERENCE/021_ARCHITECTURE_DRAFT_CORRECTED.md` | HISTORICAL |
-| 22 | REVIEW-2026-12-20 | Git correction review report | `HISTORICAL_REFERENCE/022_GIT_CORRECTION_REVIEW_2026_12_20.md` | HISTORICAL EVIDENCE |
-| 23 | REVIEW-S2 | Independent reviewer S2 MSS_V1 original draft | `HISTORICAL_REFERENCE/023_INDEPENDENT_REVIEW_S2_V1.md` | HISTORICAL SOURCE |
-| 24 | REVIEW-S4 | Independent reviewer S4 MSS_V1 revised draft | `HISTORICAL_REFERENCE/024_INDEPENDENT_REVIEW_S4_V1.md` | HISTORICAL SOURCE |
+| 000 | Y-FILE | Historical rationale for every document and material structural action; explanatory, append-only | `000_PROJECT_HISTORY.md` | ACTIVE — HISTORICAL / EXPLANATORY |
+| 001 | UNR | Universal numbering and naming standard; sole register | `001_NUMBERING_AND_NAMING_STANDARD.md` | ACTIVE — NON-NEGOTIABLE |
+| 002 | MAP | Former document map; retired because it duplicated this register | Not present in current tree | RETIRED — NUMBER RESERVED |
+| 003 | MSS_V1 | Master System Specification V1 — predecessor baseline | `003_MSS_V1.md` | HISTORICAL — NOT CURRENT AUTHORITY |
+| 004 | MSS_V1_FINDINGS | Findings prompting the successor MSS_V2 | `004_MSS_V1_FINDINGS_PROMPTING_MSS_V2.md` | HISTORICAL FINDINGS |
+| 005 | MSS_V2 | Master System Specification V2 | `005_MSS_V2.md` | OWNER-RATIFIED — OPERATIVE AUTHORITY |
+| 006 | FND-V2-DOMAIN | Version 2 domain, family and activation-matrix findings | `006_MSS_V2_DOMAIN_FINDINGS.md` | OPEN FINDINGS |
+| 007 | REV-V2 | Version 2 specification, engineering and assurance review | `007_MSS_V2_ENGINEERING_ASSURANCE_REVIEW.md` | REVIEW FINDINGS — NON-NORMATIVE |
+| 008 | EIR-V2 | External independent review brief and prompts | `008_MSS_V2_EXTERNAL_REVIEW_BRIEF.md` | PREPARED — NOT SENT; TARGET IS OWNER-RATIFIED MSS_V2 |
+| 009 | AI-REVIEW | Master AI review work package, including complete review snapshots of Items 005 and 014 | `009_AI_REVIEW_WORK_PACKAGE.md` | ACTIVE — NON-NORMATIVE REVIEW PACKAGE |
+| 010 | PROJECT-REVIEW | Research review of other Git projects and their capabilities | `010_OTHER_PROJECTS_REVIEW.md` | INFORMATIVE — NON-NORMATIVE |
+| 011 | PROJECT-INTEGRATION | Former unapproved, duplicated integration package | Not present in current tree | RETIRED — NUMBER RESERVED |
+| 012 | E01 | Original field-to-engine matrix source image | ChatGPT Library: `/Axi0mPr1me/archive/source-evidence/field_engine_matrix.png` | EXTERNAL — NOT IN THIS GIT TREE |
+| 013 | E01-PROVENANCE | Source image provenance and availability record | `013_SOURCE_IMAGE_PROVENANCE.md` | PROVENANCE RECORD |
+| 014 | OPS-GIT-EXEC | File/Git execution, manifest, migration and synchronisation procedure | `014_EXECUTION_AND_GIT_PROCEDURE.md` | ACTIVE — NON-NEGOTIABLE |
+| 015 | FORMER-TOOLS-CONTAINER | Former numbered tools container; no longer an item | Retired; current folder is `TOOLS/` | RETIRED — NUMBER RESERVED |
+| 016 | TOOLS-INFO | Tools location and purpose | `TOOLS/016_TOOLS_GUIDE.md` | OPERATING GUIDE |
+| 017 | FORMER-HISTORY-CONTAINER | Former numbered historical-reference container; no longer an item | Retired; current folder is `HISTORICAL_REFERENCE/` | RETIRED — NUMBER RESERVED |
+| 018 | MSS_V0 | Historical Master System Specification V0 | `HISTORICAL_REFERENCE/018_MSS_V0.md` | HISTORICAL |
+| 019 | MSS_V1_OLD | Historical Master System Specification V1 predecessor | `HISTORICAL_REFERENCE/019_MSS_V1_PREDECESSOR.md` | HISTORICAL — SUPERSEDED |
+| 020 | ARCH-DRAFT-01 | Original Part 0–1 architecture draft | `HISTORICAL_REFERENCE/020_ARCHITECTURE_DRAFT_ORIGINAL.md` | HISTORICAL |
+| 021 | ARCH-DRAFT-02 | Corrected Part 0–1 architecture draft | `HISTORICAL_REFERENCE/021_ARCHITECTURE_DRAFT_CORRECTED.md` | HISTORICAL |
+| 022 | REVIEW-2026-12-20 | Git correction review report | `HISTORICAL_REFERENCE/022_GIT_CORRECTION_REVIEW_2026_12_20.md` | HISTORICAL EVIDENCE |
+| 023 | REVIEW-S2 | Independent reviewer S2 MSS_V1 original draft | `HISTORICAL_REFERENCE/023_INDEPENDENT_REVIEW_S2_V1.md` | HISTORICAL SOURCE |
+| 024 | REVIEW-S4 | Independent reviewer S4 MSS_V1 revised draft | `HISTORICAL_REFERENCE/024_INDEPENDENT_REVIEW_S4_V1.md` | HISTORICAL SOURCE |
 
 **Next available ordinary number in this repository register:** 026. Special identity `000` is reserved for the Y-file and is not part of the ordinary allocation sequence. The external Item 12 remains part of the permanent sequence. Retired numbers 002 and 011 are not available for reuse.
 
