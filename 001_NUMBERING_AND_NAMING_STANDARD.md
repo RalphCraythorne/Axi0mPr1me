@@ -1,10 +1,10 @@
-# 001_UNIVERSAL_NUMBERING_AND_NAMING_STANDARD__UNR
+# 001_NUMBERING_AND_NAMING_STANDARD
 
 **Item number:** 001  
 **Short reference:** `UNR`  
 **Status:** ACTIVE — SOLE NUMBERING REGISTER AND NAMING AUTHORITY  
 **Rule class:** NON-NEGOTIABLE  
-**Purpose:** One permanent identity sequence, one naming format and one authoritative register for all managed Axi0mPr1me files and folders.
+**Purpose:** One permanent identity sequence, one concise naming format and one authoritative register for all managed Axi0mPr1me files.
 
 ## 1. Non-negotiable naming rule
 
@@ -23,13 +23,13 @@ Every managed name MUST begin with its identity, padded to exactly three decimal
 
 Names such as `1_DESCRIPTION`, `9_DESCRIPTION`, `10_DESCRIPTION` or `16_DESCRIPTION` are non-conforming. Never mix padded and unpadded forms.
 
-The same sequence applies across the project, all file types, repositories and approved storage locations. Never restart numbering inside a folder or repository. A child does not inherit its parent's number; every folder and every file receives its own number.
+The same sequence applies across the project, all file types, repositories and approved storage locations. Never restart numbering inside a folder or repository. Container folders are unnumbered and do not consume identities. Container folders do not receive item numbers. Every numbered file has one unique permanent identity, regardless of its containing folder.
 
 ## 2. Canonical format
 
 Use:
 
-`NNN_MEANINGFUL_DESCRIPTION[__SHORT_REFERENCE].extension`
+`NNN_MEANINGFUL_DESCRIPTION.extension`
 
 Rules:
 
@@ -38,8 +38,8 @@ Rules:
 3. Follow the number with exactly one underscore.
 4. Use a clear, relevant description that identifies the item's actual purpose.
 5. Use underscores between words; preserve deliberate project spelling and capitalization.
-6. Put an optional short reference at the end, preceded by a double underscore.
-7. Keep meaningful version numbers in the descriptive portion.
+6. Keep filenames concise; do not append redundant abbreviations or duplicate descriptions.
+7. Use simple specification labels such as `MSS_V1` and `MSS_V2` in canonical filenames; do not encode patch-level strings such as `V1_0_1` in the filename.
 8. Preserve the correct extension.
 9. Do not use category letters or a second numbering sequence in place of the numeric identity.
 
@@ -104,7 +104,7 @@ There is no separate document map and no second numbering register.
 
 - **Item 000 — Y-FILE:** historical explanation and rationale register; explanatory only and not a second current register.
 - **Item 001 — UNR:** sole authority for numbering, naming, permanent identities and the complete document/file register.
-- **Item 005 — MSS-V2.0.0:** operative, owner-ratified master system specification for current Axi0mPr1me architecture and requirements.
+- **Item 005 — MSS_V2:** operative, owner-ratified master system specification for current Axi0mPr1me architecture and requirements.
 - **Item 014 — OPS-GIT-EXEC:** mandatory execution, provenance, manifest, migration and Git operating procedure.
 - Other documents are findings, reviews, templates, evidence, research, proposals or historical records only to the extent stated in this register and in the document itself.
 
@@ -119,21 +119,21 @@ The register below records the Axi0mPr1me repository structure. Item 000 is a sp
 | 0 | Y-FILE | Historical rationale for every document and material structural action; explanatory, append-only | `000_PROJECT_HISTORY.md` | ACTIVE — HISTORICAL / EXPLANATORY |
 | 1 | UNR | Universal numbering and naming standard; sole register | `001_NUMBERING_AND_NAMING_STANDARD.md` | ACTIVE — NON-NEGOTIABLE |
 | 2 | MAP | Former document map; retired because it duplicated this register | Not present in current tree | RETIRED — NUMBER RESERVED |
-| 3 | MSS-V1.0.1 | Master System Specification Version 1.0.1 — predecessor baseline | `003_MSS_V1.md` | HISTORICAL — NOT CURRENT AUTHORITY |
-| 4 | FND-V1.0.1 | Findings that prompted the Version 2 successor | `004_MSS_V1_FINDINGS_PROMPTING_MSS_V2.md` | HISTORICAL FINDINGS |
-| 5 | MSS-V2.0.0 | Master System Specification Version 2.0.0 | `005_MSS_V2.md` | OWNER-RATIFIED — OPERATIVE AUTHORITY |
+| 3 | MSS_V1 | Master System Specification V1 — predecessor baseline | `003_MSS_V1.md` | HISTORICAL — NOT CURRENT AUTHORITY |
+| 4 | MSS_V1_FINDINGS | Findings prompting the successor MSS_V2 | `004_MSS_V1_FINDINGS_PROMPTING_MSS_V2.md` | HISTORICAL FINDINGS |
+| 5 | MSS_V2 | Master System Specification V2 | `005_MSS_V2.md` | OWNER-RATIFIED — OPERATIVE AUTHORITY |
 | 6 | FND-V2-DOMAIN | Version 2 domain, family and activation-matrix findings | `006_MSS_V2_DOMAIN_FINDINGS.md` | OPEN FINDINGS |
 | 7 | REV-V2 | Version 2 specification, engineering and assurance review | `007_MSS_V2_ENGINEERING_ASSURANCE_REVIEW.md` | REVIEW FINDINGS — NON-NORMATIVE |
 | 8 | EIR-V2 | External independent review brief and prompts | `008_MSS_V2_EXTERNAL_REVIEW_BRIEF.md` | PREPARED — NOT SENT; TARGET IS OWNER-RATIFIED VERSION 2.0.0 |
-| 9 | IR-TEMPLATE | Independent review report template; no embedded specification copy | `009_AI_REVIEW_WORK_PACKAGE.md` | ACTIVE TEMPLATE |
+| 9 | AI-REVIEW | Master AI review work package, including complete review snapshots of Items 005 and 014 | `009_AI_REVIEW_WORK_PACKAGE.md` | ACTIVE — NON-NORMATIVE REVIEW PACKAGE |
 | 10 | PROJECT-REVIEW | Research review of other Git projects and their capabilities | `010_OTHER_PROJECTS_REVIEW.md` | INFORMATIVE — NON-NORMATIVE |
 | 11 | PROJECT-INTEGRATION | Former unapproved, duplicated integration package | Not present in current tree | RETIRED — NUMBER RESERVED |
 | 12 | E01 | Original field-to-engine matrix source image | ChatGPT Library: `/Axi0mPr1me/archive/source-evidence/field_engine_matrix.png` | EXTERNAL — NOT IN THIS GIT TREE |
 | 13 | E01-PROVENANCE | Source image provenance and availability record | `013_SOURCE_IMAGE_PROVENANCE.md` | PROVENANCE RECORD |
 | 14 | OPS-GIT-EXEC | File/Git execution, manifest, migration and synchronisation procedure | `014_EXECUTION_AND_GIT_PROCEDURE.md` | ACTIVE — NON-NEGOTIABLE |
-| 15 | TOOLS-DIR | Repository tools directory | `TOOLS/` | ACTIVE LOCATION |
+| 15 | FORMER-TOOLS-CONTAINER | Former numbered tools container; no longer an item | Retired; current folder is `TOOLS/` | RETIRED — NUMBER RESERVED |
 | 16 | TOOLS-INFO | Tools location and purpose | `TOOLS/016_TOOLS_GUIDE.md` | OPERATING GUIDE |
-| 17 | HISTORY-DIR | Historical source and review archive | `HISTORICAL_REFERENCE/` | REFERENCE ONLY |
+| 17 | FORMER-HISTORY-CONTAINER | Former numbered historical-reference container; no longer an item | Retired; current folder is `HISTORICAL_REFERENCE/` | RETIRED — NUMBER RESERVED |
 | 18 | MSS-V0.1.0 | Historical Master System Specification Version 0.1.0 | `HISTORICAL_REFERENCE/018_MSS_V0.md` | HISTORICAL |
 | 19 | MSS-V1.0.0 | Historical Master System Specification Version 1.0.0 | `HISTORICAL_REFERENCE/019_MSS_V1_PREDECESSOR.md` | HISTORICAL — SUPERSEDED |
 | 20 | ARCH-DRAFT-01 | Original Part 0–1 architecture draft | `HISTORICAL_REFERENCE/020_ARCHITECTURE_DRAFT_ORIGINAL.md` | HISTORICAL |
@@ -142,11 +142,11 @@ The register below records the Axi0mPr1me repository structure. Item 000 is a sp
 | 23 | REVIEW-S2 | Independent reviewer S2 Version 1.0.1 original draft | `HISTORICAL_REFERENCE/023_INDEPENDENT_REVIEW_S2_V1.md` | HISTORICAL SOURCE |
 | 24 | REVIEW-S4 | Independent reviewer S4 Version 1.0.1 revised draft | `HISTORICAL_REFERENCE/024_INDEPENDENT_REVIEW_S4_V1.md` | HISTORICAL SOURCE |
 
-**Next available ordinary number in this repository register:** 025. Special identity `000` is reserved for the Y-file and is not part of the ordinary allocation sequence. The external Item 12 remains part of the permanent sequence. Retired numbers 002 and 011 are not available for reuse.
+**Next available ordinary number in this repository register:** 026. Special identity `000` is reserved for the Y-file and is not part of the ordinary allocation sequence. The external Item 12 remains part of the permanent sequence. Retired numbers 002 and 011 are not available for reuse.
 
 ## 9. Migration status
 
-The three-digit, leading-zero naming rule applies to numbered files. Container folders are unnumbered. The complete tracked Git tree on this branch has been renamed to the registered file format and read back from GitHub. The former container identities 015 and 017 are retired/reserved and are not reused.
+The three-digit, leading-zero naming rule applies to numbered files. Container folders are unnumbered. The complete tracked Git tree on this branch has been renamed to the concise registered file format and read back from GitHub. The former container identities 015 and 017 are retired/reserved and are not reused.
 
 This repository migration does not prove that the owner's local Z-drive, other Git repositories, external Library files or other storage roots have been inventoried or renamed. Those locations remain pending until separately inventoried, reconciled and migrated under Item 14. Do not claim global migration completion from a Git-only change.
 
@@ -155,7 +155,7 @@ This repository migration does not prove that the owner's local Z-drive, other G
 **Plain rule: one managed item, one permanent number, one three-digit name, one registered identity and one verified location record.**
 
 
-## 10. New allocation — Item 025
+## 10. Existing allocation — Item 025
 
 | Number | Short reference | Item and purpose | Canonical path | Status |
 |---|---|---|---|---|
