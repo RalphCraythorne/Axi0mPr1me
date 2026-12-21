@@ -137,7 +137,7 @@ Version 2 is to add or consolidate:
 
 **Decision:** Prepare Master Specification Version 2 DRAFT as a successor engineering baseline, preserving Version 1.0.1 as an immutable historical source.
 
-**Version 2 status:** DRAFT — ENGINEERING RESOLUTIONS INCORPORATED; NOT RATIFIED; NOT IMPLEMENTATION-QUALIFIED.
+**Historical status at the time this findings document was written:** MSS_V2 was DRAFT — ENGINEERING RESOLUTIONS INCORPORATED; NOT RATIFIED; NOT IMPLEMENTATION-QUALIFIED. **Current status:** Item 005 (`MSS_V2`) is owner-ratified and is the operative authority; implementation qualification remains separate.
 
 The Version 2 master must explicitly identify which clauses are inherited unchanged, which clauses are clarified, and which clauses are superseded. No silent change is permitted.
 
