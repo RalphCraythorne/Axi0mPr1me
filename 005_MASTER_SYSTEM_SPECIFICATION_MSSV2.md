@@ -2,10 +2,11 @@
 
 **Repository item:** 005  
 **Short reference:** `MSSV2`  
-**Status:** OWNER-RATIFIED — OPERATIVE SYSTEM AUTHORITY — IMPLEMENTATION NOT QUALIFIED
+**Status:** V2.0.0 OWNER-RATIFIED — V2.1.0 OWNER-DIRECTED REVISION CANDIDATE — IMPLEMENTATION NOT QUALIFIED
 
 
-**Specification version:** 2.0.0  
+**Last ratified specification version:** 2.0.0  
+**Current revision candidate:** 2.1.0 (2026-12-22; not yet ratified)  
 **Status:** OWNER-RATIFIED VERSION 2.0.0 — ENGINEERING RESOLUTIONS INCORPORATED; IMPLEMENTATION NOT QUALIFIED  
 **Scope:** Complete Axi0mPr1me system: specification, runtime, records and storage, SPINES, SKILLS, ORCS, domains, ARC ORC, controlled artefacts, evidence, security, interfaces, observability, testing, qualification, deployment, backup, recovery and migration.  
 **Architecture:** 10 record fields · 6 SPINES · 29 SKILLS · 4 ORCS · 39 canonical engines · 39 execution positions · 128 domains · 15 families · 2 modes · 7 promotion gates · 1 ARC ORC controller.  
@@ -1895,7 +1896,7 @@ A claim held for unresolved domain, insufficient evidence, invalid structure, mi
 
 Independent claims MAY continue where doing so cannot contaminate the held claim or bypass a shared prerequisite. The run-level result MUST reflect the held claim and MUST NOT be reported as wholly successful.
 
-A held claim MUST NOT be promoted to MODE 1. A claim processed in a run whose aggregate result is PARTIAL MAY only be considered for promotion if its own complete qualifying evidence path is independently verified and the promotion authority explicitly permits claim-isolated promotion. The safer default is to require a separate complete qualifying ARC run for the claim. No partial-run rule may waive any of the seven promotion gates.
+A held claim MUST NOT be promoted to MODE 1. No claim from a run whose final status is PARTIAL, FAILED, UNSEALED or BLOCKED may be promoted. A fresh ARC run is required. The fresh run MUST execute and verify every required position and all seven promotion gates for that claim. No authority may waive this rule by labelling promotion claim-isolated. No partial-run rule may waive any of the seven promotion gates.
 
 ## V2.6 Skip eligibility and trigger semantics
 
@@ -2101,3 +2102,142 @@ This Version 2.0.0 specification does not claim that:
 - the system is production-qualified or released.
 
 Those claims require separate evidence and approval. This section is part of the successor master and MUST remain visible until each limitation is closed by a controlled revision.
+
+
+# VERSION 2.1.0 SUCCESSOR AMENDMENTS — OWNER-DIRECTED REVISION CANDIDATE
+
+**Revision date:** 2026-12-22  
+**Status:** PROPOSED FOR OWNER RATIFICATION — NOT YET RATIFIED  
+**Relationship:** Resolves or bounds the 26 findings in the former Item 007 engineering review. If ratified, this amendment takes precedence over conflicting inherited 2.0.0 text.
+
+## V2.1.0-01 — Normative language and authority
+
+The only normative terms are MUST, MUST NOT, SHOULD, SHOULD NOT and MAY. They have the meanings in RFC 2119 and RFC 8174 when written in capitals. REQUIRED, SHALL and SHALL NOT are not additional normative terms.
+
+V1.0.1 approval applies only to V1.0.1. V2.0.0 approval applies only to V2.0.0. Neither approval ratifies V2.1.0. Inherited implementation-start statements are historical V1.0.1 statements unless restated in a ratified V2 version.
+
+This specification defines PRIME system behaviour. It does not define daily naming, creation, saving, headers, local execution or Git publishing for project documents and scripts. Those rules belong only in Item 002.
+
+## V2.1.0-02 — Closed outcome vocabulary
+
+Slot outcome, one value for each of the 39 positions: EXECUTED_PASS, EXECUTED_FAIL, SKIPPED_OPTIONAL, SKIPPED_CONDITIONAL_FALSE, HELD, BLOCKED, NOT_REACHED or OUTCOME_UNKNOWN.
+
+Claim outcome, one value per claim and applicable position: PASS, FAIL, HELD, NOT_APPLICABLE, NOT_REACHED or UNKNOWN. A claim outcome is never inferred from a run-level slot outcome.
+
+Final run status, exactly one value: SEALED_SUCCESS, SEALED_PARTIAL, SEALED_FAILED, UNSEALED or REJECTED_PRE_OPEN. SEALED_SUCCESS requires verified close integrity, all required work passed or lawfully skipped, and no failure, hold, block or unknown. SEALED_PARTIAL means close integrity passed but a claim is held/unresolved or a non-blocking operation did not complete. SEALED_FAILED means close integrity passed but a mandatory/triggered conditional position or shared security prerequisite failed. UNSEALED means close persistence, read-back or integrity verification failed or is unknown. REJECTED_PRE_OPEN means rejection before ARC_OPEN and no normal ARC run exists.
+
+BLOCKED is a slot/claim state, not a final run status. Before ARC_OPEN it produces REJECTED_PRE_OPEN; after ARC_OPEN it produces SEALED_FAILED only if close integrity passes, otherwise UNSEALED.
+
+## V2.1.0-03 — Deterministic aggregation
+
+Apply this precedence and stop at the first match:
+1. Missing, failed or unknown close persistence/read-back/integrity: UNSEALED.
+2. Failed mandatory or triggered conditional position, shared prerequisite, authentication or integrity control: SEALED_FAILED.
+3. Any held, unresolved, not-reached or unknown claim, or failed non-blocking/optional operation: SEALED_PARTIAL.
+4. Otherwise, if all required work passed and every skip is lawful: SEALED_SUCCESS.
+
+A run cannot be SEALED_SUCCESS if any claim or required position is FAIL, HELD, NOT_REACHED, UNKNOWN or BLOCKED. Retain the complete slot and claim vectors. Aggregation must be a pure function of pinned persisted inputs and have exhaustive test vectors and property tests.
+
+## V2.1.0-04 — Empty claim set
+
+An ordinary claim-processing run with zero atomic claims is rejected before ARC_OPEN with CLAIM_SET_EMPTY. It creates no normal ARC run and no successful close. A non-claim administrative run requires a separate run type and schema.
+
+## V2.1.0-05 — Partial-run promotion is prohibited
+
+A claim from a PARTIAL, FAILED, UNSEALED or rejected run is not eligible for MODE 1. A fresh ARC run must satisfy all 39 positions, approved activation and criticality rules, applicable evidence requirements and all seven promotion gates. Promotion creates a new immutable MODE 1 record; the MODE 0 record remains unchanged.
+
+## V2.1.0-06 — Skip and trigger rules
+
+Only OPTIONAL positions and CONDITIONAL positions with a deterministically evaluated FALSE trigger may be skipped. Missing, invalid, unavailable, ambiguous or unevaluated triggers are UNKNOWN and cannot authorise a skip. The criticality artefact and domain matrix are separate; both must permit dispatch. A conflict blocks dispatch.
+
+## V2.1.0-07 — Domain classification
+
+Classification occurs once, after PACK and before ORDER. It is an ARC controller checkpoint, not an engine. Each atomic claim receives exactly one primary domain and family, or is held unresolved. Interdisciplinary links may be secondary relations but do not create multiple primary domains. If SPLIT cannot separate materially distinct assertions and no unique primary domain is justified, hold the claim.
+
+Classifier scores are ranking aids, not probabilities, and cannot authorise a domain decision. A probability may be reported only with a pinned calibration method, validation set, version, error bounds and threshold. Ties, unknown domains and unresolved boundaries produce HELD.
+
+## V2.1.0-08 — Catalogue, ontology, matrix and criticality
+
+The catalogue fixes IDs and names. The ontology registry defines meaning and boundaries. The activation matrix defines FIRE/SKIP decisions for positions 11–34. The criticality table defines mandatory/conditional/optional status for all 39 positions. These are separate, versioned and signed artefacts.
+
+The 15-family/128-domain list is a baseline, not proof of complete coverage. Every active domain requires a definition, inclusions, exclusions, aliases, relations, boundary examples, classifier rules, owner, version and tests. Every family requires a definition, inclusion/exclusion rules and membership rationale.
+
+The production matrix requires exactly 3,072 explicit decisions for the exact catalogue version. Production domain-dependent dispatch is blocked until every cell is populated, semantically reviewed, signed, current and tested. Synthetic matrices are TEST_ONLY.
+
+## V2.1.0-09 — Evidence matching and independence
+
+Each evidence item identifies the exact claim supported/contradicted, source and location, original/derived status, derivation chain, acquisition method/time/actor, digest and verification method, limitations, scope and independence group. Copies, mirrors and summaries from one source are one evidence origin. Different URLs do not prove independence. Evidence must match the exact claim wording, time, location and scope.
+
+## V2.1.0-10 — Reviewer identity and signatures
+
+A reviewer receipt binds reviewer identity and public-key fingerprint, exact claim ID/digest, evidence set, method, decision, limitations, timestamp, nonce, specification/registry versions and ARC run ID. The reviewer signs the canonical receipt. The baseline signature profile is Ed25519. Public keys have identity, role, validity, verification basis, revocation state and permitted scope. A signature proves key use, not correctness or independence. Invalid, expired, revoked, replayed or misbound receipts are rejected.
+
+## V2.1.0-11 — Replay, time and concurrency
+
+Pin all behaviour-affecting inputs, including specification, schema, bindings, ontology, classifier, matrix, criticality, policies, evidence methods, runtime, libraries, model/version, configuration and external snapshots. Every event has a monotonic sequence, UTC timestamp, actor/run identity, input/output digests, pinned versions, causal predecessor where applicable and idempotency key/nonce where replay is possible.
+
+Wall-clock time is metadata unless a rule uses it as an input. If it affects a result, pin the time source and value. Record random seeds or declare nondeterminism. Retain external service responses. Use atomic sequence allocation and transactional/concurrent-write control. Duplicate sequence assignment is a fatal integrity error. Replay reruns the same declared inputs and compares canonical outputs; it does not assume future external responses remain the same.
+
+## V2.1.0-12 — ARC persistence and sealing
+
+ARC close calculates status from complete vectors, creates an immutable close event, commits it and its references atomically, reads it in a separate operation, verifies digest/sequence/event chain/claim and slot vectors/signatures/checkpoints, then marks SEALED. Each backend profile states transaction isolation, durability, locking, crash recovery, backup and restore behaviour. Unsupported guarantees block production qualification.
+
+## V2.1.0-13 — Ten-field interchange
+
+The PRIME record remains exactly ten fields in the order in §2. No status, timestamp, evidence, engine, signature or provenance field is added. The interchange layer defines a versioned schema and canonical serialization, UTF-8 handling, sentinel/null rules, numeric representation, normalization, duplicate-key rejection, unknown-key rejection, field validation and round-trip vectors. Metadata remains external and binds to record sequence and digest.
+
+## V2.1.0-14 — Time, location and measurement
+
+Every quantity has a declared kind, numeric representation, unit ID, method, precision/uncertainty where relevant, observation time and source. Unit conversion preserves original and converted values and units. Time values are typed as instant, duration, interval or calendar date. Canonical instants use UTC; original offset/timezone is retained where relevant. Local civil time pins a named timezone database/version. Ambiguous daylight-saving times are held. Spatial values declare coordinate reference system, axis order, units, precision and source. Unknown units/timezones/coordinate systems are not guessed.
+
+## V2.1.0-15 — CAUSE
+
+CAUSE is NONE or the SEQUENCE of an earlier record asserted to be a direct causal predecessor. It is not a timestamp, narrative, source link, correlation, workflow dependency or general relation. Causal assertions require causal evidence and method. Chronology, provenance, derivation and dependency use typed links outside the ten-field record. Co-occurrence alone never establishes causation.
+
+## V2.1.0-16 — Security and AI threat model
+
+The threat model covers prompt injection and malicious input; poisoned/forged evidence; source impersonation and reviewer collusion; key theft, replay and revocation failure; privilege escalation and unauthorised promotion; record/log/registry/checkpoint tampering; data exfiltration, privacy breach and unsafe retention; denial of service and parser abuse; model/tool manipulation and supply-chain compromise; and unsafe recovery, backup and migration. Each threat maps to owner, attack path, control, test, residual risk and disposition.
+
+## V2.1.0-17 — Test oracles and coverage
+
+Every requirement has a stable ID and an acceptance test, or a documented reason why it cannot yet be tested. Every test defines setup, input, expected output, oracle, environment, command, raw result and evidence location. Coverage is reported separately for requirements, domains, matrix cells, engines/positions, state transitions, adversarial cases and platforms/backends. Test count is not coverage. Self-test is not independent verification. Use property, metamorphic, negative, boundary, replay, fault-injection and independent tests where applicable.
+
+## V2.1.0-18 — Requirement traceability
+
+Link each requirement to design element, controlled artefact, implementation component, test, result and release decision. Missing links are NOT_TRACED. Changes identify affected requirements, artefacts, code, tests and records. Traceability does not prove correctness.
+
+## V2.1.0-19 — Learning, memory and retention
+
+Declare what is stored, why, source/authority, retention, permitted use, update rule and forgetting behaviour. Model-generated inference is not verified fact. Append new knowledge with provenance and uncertainty metadata outside the ten-field record. Preserve contradictions. Record controlled tombstones/access restrictions where law prevents physical erasure.
+
+## V2.1.0-20 — Capability measurement
+
+There is no single general-intelligence score. Each capability has an operational definition, task boundary, versioned benchmark and held-out set, sample size, scoring rule, baseline, threshold fixed before test, adversarial cases, environment, raw outputs, independent evaluator and uncertainty where meaningful. Report tested/passed/failed/skipped/untested counts, coverage and pass rate separately. Results apply only to tested tasks and environment.
+
+## V2.1.0-21 — Jurisdiction
+
+No blanket legal-compliance claim is made. Each deployment declares jurisdictions, sectors, data classes, intended use and user groups. A qualified authority maps obligations to controls and tests. Unknown jurisdiction blocks the corresponding compliance claim.
+
+## V2.1.0-22 — Standards register
+
+A standards claim identifies issuer, exact document ID, edition/version, status date, applicable clauses, retrieval date, scope, mapping rationale and reviewer. Drafts are labelled. A citation does not prove compliance. Verify current editions before release.
+
+## V2.1.0-23 — Platform profiles
+
+Each supported profile identifies operating system, runtime, storage backend, cryptographic provider, key store, locking model, backup/restore method and portability limits. Each profile has its own conformance suite. Library support is not qualification.
+
+## V2.1.0-24 — System migration boundary
+
+System migration covers PRIME source, data, schemas, registries, evidence and runtime dependencies. It is not daily project-file or script handling. Declare every repository, branch, tag, submodule, release, external store and local working copy in scope. Uninspected roots are OUT_OF_SCOPE or UNKNOWN, never assumed empty. Completion requires source/destination inventories, dependency checks, conflict decisions, recovery and independent re-enumeration.
+
+## V2.1.0-25 — Supersession
+
+If ratified, V2.1.0-02/-03 supersede incomplete enum/aggregation wording in §§8, 15 and 16; -05 supersedes discretionary partial-run promotion; -07 supersedes uncalibrated probability and multiple-primary-domain interpretations; -10 supersedes generic reviewer-name or unsigned-receipt language; -11/-12 supersede incomplete replay, concurrency and close wording; -13 to -15 supersede ambiguous interchange, measurement and CAUSE wording; -16 to -23 add security, testing, traceability, learning, capability, jurisdiction, standards and platform controls; -24 clarifies that Item 002 alone governs daily project-file handling.
+
+## V2.1.0-26 — Qualification boundary
+
+This revision does not manufacture missing artefacts or test results. The following remain NOT_PROVED until supplied and independently checked: all 128 domain definitions and boundary tests; all 3,072 signed production matrix decisions; signed 39-position criticality table; complete engine bindings and live dispatcher proof; final schemas and exhaustive aggregation vectors; evidence/key trust registries; backend durability and recovery; threat/control/test results; complete traceability; jurisdiction/platform profiles; full migration inventory; runtime implementation and independent capability results.
+
+The production system remains NOT QUALIFIED and NOT RELEASED until applicable gates pass. Architecture counts, source files, scores, parser results, self-tests and commits do not change that status.
+
+**End of Version 2.1.0 revision candidate.**

@@ -116,7 +116,7 @@ The canonical comparison target is Item 005 — [MSSV2](https://github.com/Ralph
 
 The Version 2 baseline fixes the core at ten record fields, six SPINES, 29 SKILLS, four ORCS, 39 canonical engines, 39 execution positions, 128 domains, 15 families, two modes, seven promotion gates and one ARC ORC controller. Its 128 × 24 activation matrix and 39-position criticality table are separate controlled artefacts. Those invariants are retained.
 
-### 7.2 What the current v2 draft already covers
+### 7.2 What the current V2.0.0 was owner-ratified; V2.1.0 is a revision candidate already covers
 
 Version 2 already provides substantial coverage of the common architecture: the ten-field record and external metadata; the 39-engine registry and fixed-order dispatch; domain and family classification; evidence, provenance and promotion; deterministic event and run-state handling; the ARC lifecycle; implementation binding; security controls; acceptance and regression tests; migration classifications; release governance; deployment; backup and recovery.
 
@@ -199,3 +199,8 @@ The existing repository-purpose review covers the connected account's 25 visible
 ## 10. Status and evidence boundary
 
 This review proposes an integration design. It does not ratify Version 2.0.0, prove implementation, certify the security of PCO, prove that S0036 or any other project is production-ready, or claim that code has been transferred. The v2 package and its existing master specification remain unchanged. The separate unified integration draft records the proposed amendments for review.
+
+
+## Repository status correction — 2026-12-22
+
+This review is informative research, not a competing architecture. V2.0.0 is owner-ratified. V2.1.0 is not ratified. Review the exact source commit rather than relying on old embedded status statements. Day-to-day project file and Git handling is governed only by Item 002; this research document does not set those rules.

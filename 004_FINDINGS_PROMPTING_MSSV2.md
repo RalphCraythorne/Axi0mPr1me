@@ -17,14 +17,14 @@
 
 ## 1. Purpose
 
-This document records why the existing Axi0mPr1me Master Specification V1 requires a successor version. It is a findings and change-rationale document, not a replacement specification. It preserves the distinction between:
+The filename is intentional: 004_FINDINGS_PROMPTING_MSSV2.md means “findings that prompted MSSV2”. MSSV2 identifies the successor these findings prompted; this file is not the V2 specification and is not a findings report produced after V2. This document records why the existing Axi0mPr1me Master Specification V1 requires a successor version. It is a findings and change-rationale document, not a replacement specification. It preserves the distinction between:
 
 - requirements explicitly stated in v1.0.1;
 - gaps or ambiguities found during review;
 - engineering resolutions proposed for V2 DRAFT;
 - items that remain unqualified and require implementation or independent testing.
 
-The source master is retained unchanged as Item 003 (MSSV1). The successor master is Item 005 (MSSV2) in the version sequence, and this findings document is placed between them to make the promotion rationale auditable.
+The source master is retained unchanged as Item 003 (MSSV1). The successor master is Item 005 (MSSV2). This findings document sits between V1 and V2 so the promotion rationale is auditable. It is explanatory, not normative.
 
 ## 2. Principal finding
 
@@ -149,3 +149,8 @@ The Version 2 master must explicitly identify which clauses are inherited unchan
 4. Item 006 — domain, family and activation-matrix findings arising from the MSSV2 review.
 
 This file is Item 004 (`MSSV1_FINDINGS_PROMPTING_MSSV2`) in that sequence.
+
+
+## 8. Filename meaning — explicit clarification
+
+004_FINDINGS_PROMPTING_MSSV2.md is the permanent filename. “FINDINGS_PROMPTING_MSSV2” means findings that prompted the creation of MSSV2. The source is MSSV1; the intended successor is MSSV2. Do not rename this file to imply that it is the V2 specification or that its findings were produced after V2.
