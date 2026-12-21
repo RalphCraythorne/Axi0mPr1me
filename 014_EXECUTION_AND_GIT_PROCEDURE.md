@@ -6,12 +6,12 @@
 **Status:** OWNER-DIRECTED NON-NEGOTIABLE OPERATING PROCEDURE  
 **Effective owner direction:** 2026-12-21  
 **Repository:** `RalphCraythorne/Axi0mPr1me`  
-**Canonical repository path:** `014_FILE_GIT_EXECUTION_AND_SYNCHRONISATION_PROCEDURE__OPS_GIT_EXEC.md`  
+**Canonical repository path:** `014_EXECUTION_AND_GIT_PROCEDURE.md`  
 **Scope:** All managed files, folders, scripts, executables, generated artefacts, migration operations and Git synchronisation workflows.
 
 ## 0. Authority and precedence — NON-NEGOTIABLE
 
-1. The owner has ratified Item 5, `MSS-V2.0.0`, as the operative system authority for current Axi0mPr1me work. Item 3 is historical only and MUST NOT govern new development.
+1. The owner has ratified Item 5, `MSS_V2`, as the operative system authority for current Axi0mPr1me work. Item 3 is historical only and MUST NOT govern new development.
 2. Item 3, Version 1.0.1, is retained for historical provenance only. It is not the governing architecture for new work under this owner direction.
 3. Item 5 governs system architecture and requirements. Item 1 governs numbering, naming and permanent file identity. This Item 14 governs execution, file handling, provenance, migration and Git operations. The execution manifest records what actually happened; it does not create competing rules.
 5. Where these documents conflict, stop and record the conflict. Apply this precedence: owner-approved direction for the specific issue; Item 5 for system requirements; Item 1 for numbering and naming; Item 14 for execution mechanics. Do not silently reconcile a material conflict by guessing.
@@ -235,10 +235,10 @@ A chat summary, remembered filename or stale local copy is not a substitute for 
 
 Repository: `RalphCraythorne/Axi0mPr1me`  
 Repository URL: `https://github.com/RalphCraythorne/Axi0mPr1me`  
-Numbering rule/register: `001_UNIVERSAL_NUMBERING_AND_NAMING_STANDARD__UNR.md`  
-Document map: `000_PROJECT_HISTORY_AND_DOCUMENT_RATIONALE__Y_FILE.md` (history) and `001_UNIVERSAL_NUMBERING_AND_NAMING_STANDARD__UNR.md` (sole register)  
-Operative master specification by owner direction: `005_MASTER_SYSTEM_SPECIFICATION_V2_0_0__MSS_V2_0_0.md`  
-Execution procedure: `014_FILE_GIT_EXECUTION_AND_SYNCHRONISATION_PROCEDURE__OPS_GIT_EXEC.md`
+Numbering rule/register: `001_NUMBERING_AND_NAMING_STANDARD.md`  
+Document map: `000_PROJECT_HISTORY.md` (history) and `001_NUMBERING_AND_NAMING_STANDARD.md` (sole register)  
+Operative master specification by owner direction: `005_MSS_V2.md`  
+Execution procedure: `014_EXECUTION_AND_GIT_PROCEDURE.md`
 
 
 ## 14. Complete script authoring and local execution standard — NON-NEGOTIABLE
