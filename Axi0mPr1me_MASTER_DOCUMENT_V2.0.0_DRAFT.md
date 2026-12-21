@@ -63,13 +63,17 @@ The consolidated master document reproduces Documents 1–6 in full and includes
 - Reviewer B: `Axi0mPr1me_V2_DRAFT_INDEPENDENT_REVIEW_B.md`
 - Later cross-review: `Axi0mPr1me_V2_DRAFT_CROSS_REVIEW_ADJUDICATION.md`
 
-All three must be complete UTF-8 Markdown files using the mandatory report template. Reviewers may add relevant analysis, tables, diagrams and appendices; the common format does not restrict investigative creativity or scope. A chat-only answer is not a complete submission.
+All three must be complete UTF-8 Markdown files using the mandatory report template. The template is the sole canonical report outline; Document 6 supplies the review mission and finding-record details, not a competing outline. Reviewers may add relevant analysis, tables, diagrams and appendices; the common format does not restrict investigative creativity or scope. A chat-only answer is not a complete submission.
 
 ## Implementation and release status
 
 Publication of these documents does not certify implementation, tests, independent qualification, production dispatch, MODE 1 promotion, migration completion or production release. Those statuses require separate current evidence and the gates in the applicable ratified specification.
 
----
+
+## Final pre-submission quality-control status
+
+The latest editorial pass reconciles the five-keyword normative vocabulary, makes the standalone Markdown report template the single report-outline authority, and records the disposition of the earlier normative-language finding. These are textual/document-control corrections only. They do not establish implementation correctness, independent review, production qualification or ratification.
+
 
 # 2. NORMATIVE MASTER SYSTEM SPECIFICATION — VERSION 2.0.0 DRAFT
 
@@ -137,7 +141,7 @@ The earlier Library source file named `AXI0MPR1ME_MASTER_SPECIFICATION_v1_0_1_CO
 
 ### Normative language
 
-Only five normative words are used: **MUST**, **MUST NOT**, **SHOULD**, **SHOULD NOT**, and **MAY**. They have their ordinary standards meanings. No other word is a defined normative keyword in this specification.
+Exactly five normative keywords are permitted throughout this specification: **MUST**, **MUST NOT**, **SHOULD**, **SHOULD NOT**, and **MAY**. They have the meanings assigned by RFC 2119 and RFC 8174 when, and only when, they appear in all capitals. The terms **REQUIRED**, **SHALL**, and **SHALL NOT** are not normative keywords in this specification and MUST NOT be used as substitutes. Ordinary-language uses, quotations and historical source text do not create additional normative keywords; where they could be mistaken for a requirement, they MUST be clearly identified as quoted or historical.
 
 ### Governing principles
 
@@ -1907,7 +1911,7 @@ This document is a draft. It does not become the ratified production authority u
 
 ## V2.1 Normative terms
 
-The terms MUST, MUST NOT, REQUIRED, SHALL, SHALL NOT, SHOULD, SHOULD NOT and MAY are normative. MUST/MUST NOT indicate mandatory conformance. SHOULD/SHOULD NOT indicate a justified recommendation. MAY indicates an allowed option. A deviation from a MUST requires an explicitly approved versioned exception and cannot silently alter canonical architecture.
+The single normative vocabulary for this complete successor specification is **MUST**, **MUST NOT**, **SHOULD**, **SHOULD NOT**, and **MAY**. These terms are interpreted in accordance with RFC 2119 and RFC 8174 when used in all capitals. `REQUIRED`, `SHALL` and `SHALL NOT` are not normative keywords here and MUST NOT be used to express a requirement or recommendation. This rule applies to inherited text and successor amendments alike; the v2 amendment does not introduce a second vocabulary. A deviation from a MUST requires an explicitly approved, versioned exception and cannot silently alter canonical architecture. The inherited Version 1.0.1 decision recorded in Appendix E is retained as historical lineage and is also the vocabulary adopted by this successor draft.
 
 ## V2.2 Frozen architecture
 
@@ -2157,7 +2161,6 @@ This v2.0.0 DRAFT does not claim that:
 
 Those claims require separate evidence and approval. This section is part of the successor master and MUST remain visible until each limitation is closed by a controlled revision.
 
----
 
 # 3. DOCUMENT 1 — VERSION 1.0.1 PREDECESSOR SPECIFICATION (LAST RATIFIED BASELINE)
 
@@ -4394,7 +4397,7 @@ The strongest improvements are:
 
 However, Version 2 is **not yet ready for ratification or implementation qualification**. The most important immediate defect is a confirmed conflict in normative-language rules between the inherited body and the v2 amendment. Several other rules remain insufficiently operationalized: closed status enums and their aggregation, classifier confidence/ambiguity policy, source/reviewer independence, receipt trust, exact causal/evidence semantics, deterministic replay under concurrency and time, and the complete threat model.
 
-The current status remains: **DRAFT — NOT RATIFIED — NOT IMPLEMENTATION-QUALIFIED.**
+The current status remains: **DRAFT — NOT RATIFIED — NOT IMPLEMENTATION-QUALIFIED.** This assessment is a dated review snapshot; later controlled revisions may resolve individual findings without changing the historical record of what was found.
 
 ## 4. Consolidated findings
 
@@ -4402,7 +4405,8 @@ The current status remains: **DRAFT — NOT RATIFIED — NOT IMPLEMENTATION-QUAL
 
 **Severity:** HIGH  
 **Category:** Normative consistency / specification governance  
-**Status:** CONFIRMED TEXTUAL ISSUE  
+**Status at original review:** CONFIRMED TEXTUAL ISSUE  
+**Current disposition (2026-12-21):** RESOLVED IN THE CURRENT DRAFT REVISION; see §11.1. The finding remains in this document as historical evidence.
 **Locations:** Document control, “Normative language”; Appendix E; §V2.1.
 
 The inherited master says only five normative words are used: MUST, MUST NOT, SHOULD, SHOULD NOT and MAY. The inherited Appendix E records the same five-word rule as a predecessor decision. The v2 amendment §V2.1 then declares eight normative terms by adding REQUIRED, SHALL and SHALL NOT.
@@ -4952,13 +4956,27 @@ The following cannot be settled by this document review alone:
 
 ## 9. Conclusion
 
-Version 2 has a stronger and more explicit engineering structure than v1.0.1, but it still contains at least one confirmed normative-text conflict and multiple material specification gaps. The production ontology, production activation matrix, trust configuration, runtime implementation and independent qualification remain unproved or unavailable.
+At the time this review was prepared, Version 2 contained the normative-text conflict recorded in F05-01 and multiple material specification gaps. The current draft revision records a proposed resolution to F05-01; reviewers must verify that resolution in the exact reviewed commit. The production ontology, production activation matrix, trust configuration, runtime implementation and independent qualification remain unproved or unavailable.
 
 The correct next step is independent adversarial review by two reviewers who receive the complete v2 master, the predecessor, the earlier findings and this consolidated review. They must perform their own analysis and research, challenge this document as well as the specification, and return evidence-backed findings. Their agreement is not itself proof; conflicts must be adjudicated and material findings converted into controlled specification changes and tests.
 
 **No external AI review has yet been submitted or completed.** Document 6 provides the review protocol and prompts.
 
 ---
+
+## 11. Current disposition ledger — 2026-12-21
+
+This ledger supplements the historical findings above. It does not erase or rewrite what was observed at the original review date.
+
+### 11.1 F05-01 — normative keyword conflict
+
+**Current disposition:** RESOLVED IN CURRENT DRAFT TEXT; NOT YET INDEPENDENTLY VALIDATED.
+
+The current `Axi0mPr1me_MASTER_SPECIFICATION.md` adopts one five-keyword vocabulary throughout: MUST, MUST NOT, SHOULD, SHOULD NOT and MAY. Its V2.1 amendment explicitly rejects REQUIRED, SHALL and SHALL NOT as additional normative keywords and applies the same rule to inherited text and successor amendments. This is a textual correction only. A whole-document automated scan and independent reviewer confirmation remain required before the issue can be considered fully closed for ratification.
+
+### 11.2 Findings that remain open
+
+F05-02 through F05-26 remain findings for independent verification. No status is upgraded merely because this package was edited. In particular, the enum/aggregation model, partial-run promotion policy, classifier ambiguity, ontology completeness, 3,072-cell production matrix, source independence, cryptographic trust profile, replay/concurrency, persistence/recovery, record interchange schema, security threat model, test oracles, traceability, learning/data governance, capability thresholds, jurisdictional applicability, platform qualification and migration completeness remain open unless separately evidenced and formally dispositioned.
 
 ## 10. Document sequence
 
@@ -4971,7 +4989,6 @@ The correct next step is independent adversarial review by two reviewers who rec
 
 This document records findings only. It does not ratify Version 2, authorise production execution or certify implementation.
 
----
 
 # 7. DOCUMENT 6 — VERSION 2.0.0 DRAFT EXTERNAL INDEPENDENT AI REVIEW BRIEF
 
@@ -5012,6 +5029,7 @@ Provide each reviewer with the same source set:
 
 **Primary target:** Document 3.  
 **Context only:** Documents 1, 2, 4 and 5.  
+**Submission-format control:** `Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md` is mandatory for report structure but is not a specification requirement source and MUST NOT be treated as normative system content. Provide the same template to both reviewers.  
 **Rule:** Do not assume that an issue is real merely because Document 5 says so. Verify it in the master and sources. Do not assume that an issue is absent merely because Document 5 does not mention it.
 
 The canonical Version 2 file is the complete repository file, not an excerpt. Reviewers should inspect all sections, appendices, inherited text and the v2 successor amendments. If the AI platform cannot reliably process the entire file, the reviewer must say so, identify what was not read, and request or process the missing portions. It must not claim an exhaustive review of material it did not inspect.
@@ -5265,7 +5283,7 @@ Each reviewer MUST submit one complete, standalone UTF-8 Markdown file (`.md`) a
 - Reviewer B: `Axi0mPr1me_V2_DRAFT_INDEPENDENT_REVIEW_B.md`
 - Cross-review adjudication: `Axi0mPr1me_V2_DRAFT_CROSS_REVIEW_ADJUDICATION.md`
 
-**Required structure:** use every numbered section in [the mandatory report template](../Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md), in order. Preserve all 15 numbered sections and the appendices heading. Retain a non-applicable section and explain why; do not delete it.
+**Required structure:** use every numbered section in [the mandatory report template](../Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md), in order. Preserve all 15 numbered sections and the appendices heading. Do not substitute any summary outline; the standalone template is the single source of truth for report structure. Retain a non-applicable section and explain why; do not delete it.
 
 **Freedom to investigate:** this is a common reporting contract, not a restriction on methods, depth, creativity, length or discovery. Add any extra sections, subsections, diagrams, formal models, test catalogues, threat models, taxonomies, code, comparisons and appendices needed. Do not omit mandatory sections or finding fields.
 
@@ -5273,23 +5291,9 @@ Each reviewer MUST submit one complete, standalone UTF-8 Markdown file (`.md`) a
 
 ## 7. Required report format
 
-Each reviewer must return a report with these sections:
+The sole canonical report outline is the standalone [Mandatory Independent Review Report Template](../Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md). Reviewers MUST preserve its 15 numbered sections, their order, the appendices heading and the required finding fields. This avoids maintaining two subtly different outlines. Section 7.1 below adds the minimum finding-record schema; it does not create a competing report outline.
 
-1. **Executive decision:** coherent / partially coherent / not coherent; implementable / partially implementable / not implementable; ratification readiness; confidence and review limitations.
-2. **Scope actually inspected:** exact files, versions, sections, attachments and sources read; any material not inspected.
-3. **Top 10 blockers:** ordered by severity and rationale.
-4. **Confirmed defects:** exact section, quoted short text, defect explanation, consequence and proposed correction.
-5. **Specification gaps:** missing schema, algorithm, state, policy, threshold, trust rule, test oracle or operational definition.
-6. **Security and red-team findings:** threat, attack path, impact, existing control, missing control, test and residual risk.
-7. **Ontology/domain findings:** taxonomy references, crosswalk, boundary analysis, ambiguity, overlap, missing coverage and recommended disposition.
-8. **Architecture and data-model findings:** 10-field semantics, 39-engine contracts, 68-to-39 mapping, ARC lifecycle and data integrity.
-9. **Evidence and epistemic findings:** exact-claim matching, evidence admissibility, source/reviewer independence, causality and promotion.
-10. **Verification/validation plan:** concrete tests, expected results, test data, coverage and acceptance thresholds.
-11. **Standards and authoritative-source register:** exact citations, edition/status, clauses/pages and relevance.
-12. **Recommended corrections:** minimal amendments first; larger architectural changes separately justified.
-13. **Proposed revised specification:** optional, separate file or clearly separated appendix; never silently overwrite the supplied Version 2.
-14. **Unresolved questions:** decisions that require the owner, domain experts, legal counsel, security authority or implementation evidence.
-15. **Limitations and confidence:** what could not be tested, verified or sourced.
+The template is a submission-format control, not a source of system requirements. If the template and this brief differ on report structure, the standalone template controls. If either differs from the master specification on system behaviour, the master specification is the review target and the reviewer must report the discrepancy rather than silently choosing one.
 
 ### 7.1 Finding record schema
 
@@ -5449,7 +5453,7 @@ For every test, state:
 
 Return one complete UTF-8 Markdown report named `Axi0mPr1me_V2_DRAFT_INDEPENDENT_REVIEW_A.md` (Reviewer A) or `Axi0mPr1me_V2_DRAFT_INDEPENDENT_REVIEW_B.md` (Reviewer B). Use every numbered section in the mandatory report template linked in §7. This common format does not limit investigative methods, creativity, scope or additional analysis. Add sections and appendices as needed, but do not omit required sections; mark non-applicable items with a reason. A chat-only response is not a complete submission.
 
-Return the report format in Document 6 §7. Provide a top 10 blocker list. For each finding include exact section, severity, status, evidence, reasoning, impact, correction, tests, citations and confidence. Provide a standards applicability matrix, domain-taxonomy crosswalk, threat/control/test matrix and requirement/test traceability matrix.
+Use the standalone mandatory report template as the only report outline. Section 7.1 of this brief supplies the required finding-record fields. Provide a top 10 blocker list. For each finding include exact section, severity, status, evidence, reasoning, impact, correction, tests, citations and confidence. Provide a standards applicability matrix, domain-taxonomy crosswalk, threat/control/test matrix and requirement/test traceability matrix.
 
 Give a direct conclusion on:
 1. internal consistency;
@@ -5583,7 +5587,6 @@ Supporting artefacts (not extra numbered technical documents): specification-his
 **Review status:** PREPARED — NOT SENT — NOT COMPLETED.  
 **Version 2 status:** DRAFT — NOT RATIFIED — NOT IMPLEMENTATION-QUALIFIED.
 
----
 
 # 8. SPECIFICATION HISTORY README
 
@@ -5608,7 +5611,11 @@ This directory contains supporting findings and the independent-review protocol 
 
 The root [README](../README.md) and consolidated [master document](../Axi0mPr1me_MASTER_DOCUMENT_V2.0.0_DRAFT.md) index the complete package. Archive indexes are supporting navigation records, not additional numbered technical documents.
 
----
+
+## Current document-control note — 2026-12-21
+
+The current Version 2.0.0 DRAFT master adopts one five-keyword normative vocabulary. The former conflict between the inherited five-keyword rule and the v2 amendment's eight-term list is recorded historically in Document 5 and marked as textually resolved in its disposition ledger, pending independent verification. The standalone Markdown report template is the sole canonical outline for external reviewer submissions; Document 6 points to it rather than defining a competing outline.
+
 
 # 9. ARCHIVE README RECORDS
 
@@ -5669,9 +5676,188 @@ This consolidated file is a convenience and review package. The standalone canon
 
 ---
 
+**Final editorial review record (2026-12-21):** The normative vocabulary is unified to five terms (MUST, MUST NOT, SHOULD, SHOULD NOT, MAY); the independent reviewer report template is the sole canonical report outline; Document 5 records the textual disposition of the earlier normative-language finding. The review template is a format control, not a normative specification. These edits do not establish runtime implementation, independent qualification or ratification.
+
 # 11. MANDATORY INDEPENDENT REVIEW REPORT TEMPLATE
 
 **Source file:** `Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md`
+
+# Axi0mPr1me Version 2.0.0 DRAFT — Independent Review Report
+
+**Required file type:** Markdown (`.md`)  
+**Reviewer:** [Reviewer A / Reviewer B / Adjudicator]  
+**Report ID:** [stable identifier]  
+**Review date:** [YYYY-MM-DD]  
+**Specification version:** Axi0mPr1me Master System Specification Version 2.0.0 DRAFT  
+**Repository:** https://github.com/RalphCraythorne/Axi0mPr1me  
+**Reviewed commit / blob SHA:** [exact immutable identifier]  
+**Report status:** [DRAFT / COMPLETE / PARTIAL]  
+**Confidentiality / disclosure note:** [if applicable]
+
+## Instructions for completing this report
+
+1. Submit the complete report as a standalone UTF-8 Markdown file. Do not submit only a chat response. PDF, DOCX, spreadsheets, slide decks or other formats may be supplementary, but the `.md` report is the primary required deliverable.
+2. Preserve every numbered heading below, in the same order. If a heading does not apply, retain it and write `NOT APPLICABLE` with a reason. If evidence is unavailable, write `NOT AVAILABLE`; do not silently omit the section.
+3. Use Markdown tables where supplied. Long technical material may be placed in clearly numbered subsections, fenced code blocks or appendices.
+4. This is a unified reporting structure, not a limit on investigation. Add any extra headings, analyses, diagrams (Mermaid is acceptable), test cases, threat models, taxonomies, citations, code excerpts or appendices needed. Preserve mandatory sections and finding fields.
+5. Review independently. Do not treat prior findings as an answer key or a ceiling on discovery. Challenge the specification, prior findings and your own conclusions.
+6. Distinguish facts, source-backed findings, assumptions, hypotheses, recommendations and owner decisions. Cite exact specification locations and reliable external sources. Never invent sources, clauses, test results, quotations, hashes, dates or repository facts.
+7. Proposed corrections are not adopted merely because they appear in this report. Do not silently overwrite the supplied specification. Clearly label proposed replacement text and identify consequences.
+8. Do not state that tests passed unless executed. If not executed, use `NOT EXECUTED` and provide a proposed test plan. Distinguish static inspection, model-based analysis, synthetic tests, implementation tests and independent qualification.
+9. Use evidence statuses consistently: `PASS`, `FAIL`, `NOT_TESTED`, `NOT_PROVED`, `UNKNOWN`, `NOT_AVAILABLE`, `CONFLICT`, `BLOCKED`, `NOT_ENOUGH` and `PARTIAL`. Explain statuses where ambiguity is possible.
+10. The report may be as long and technically detailed as necessary. Completeness, traceability and evidence quality take priority over brevity.
+
+## 1. Executive decision
+
+### 1.1 Overall conclusion
+[State whether the specification is coherent, implementable, testable, secure enough for its intended stage, and ready for ratification. Do not collapse these into one score.]
+
+### 1.2 Decision summary
+
+| Dimension | Decision | Confidence | Main reason |
+|---|---|---|---|
+| Internal consistency | [ ] | [ ] | [ ] |
+| Requirements completeness | [ ] | [ ] | [ ] |
+| Implementability | [ ] | [ ] | [ ] |
+| Testability | [ ] | [ ] | [ ] |
+| Security and evidence integrity | [ ] | [ ] | [ ] |
+| Ontology/domain adequacy | [ ] | [ ] | [ ] |
+| Operational readiness | [ ] | [ ] | [ ] |
+| Ratification readiness | [ ] | [ ] | [ ] |
+
+### 1.3 Critical decision and conditions
+[Direct recommendation and conditions before the next lifecycle stage.]
+
+## 2. Scope actually inspected
+
+| Item | Exact identifier / version / path | Inspected? | Depth / sections | Limitation |
+|---|---|---|---|---|
+| Version 2.0.0 DRAFT master | [ ] | [ ] | [ ] | [ ] |
+| Version 1.0.1 predecessor | [ ] | [ ] | [ ] | [ ] |
+| Document 2 findings | [ ] | [ ] | [ ] | [ ] |
+| Document 4 findings | [ ] | [ ] | [ ] | [ ] |
+| Document 5 review findings | [ ] | [ ] | [ ] | [ ] |
+| Document 6 review protocol | [ ] | [ ] | [ ] | [ ] |
+| Mandatory report template (format control only; not a normative specification source) | [ ] | [ ] | [ ] | [ ] |
+| Other artefacts / source materials | [ ] | [ ] | [ ] | [ ] |
+
+State exact repository refs, blob/commit hashes, attachments, tools, source cut-off and any material not inspected. Do not call the review exhaustive if the full target was not inspected.
+
+## 3. Top 10 blockers
+
+Rank by severity and practical blocking effect. If fewer than ten are supported, do not invent the balance.
+
+| Rank | Finding ID | Blocker | Severity | Why it blocks | Minimum resolution |
+|---:|---|---|---|---|---|
+| 1 | [ ] | [ ] | [ ] | [ ] | [ ] |
+
+## 4. Confirmed defects and detailed findings
+
+Provide one complete finding record per issue.
+
+### Finding [ID] — [short specific title]
+
+| Field | Required content |
+|---|---|
+| Finding ID | Stable unique ID, e.g. REV-A-F001 |
+| Title | Short, specific statement |
+| Severity | Critical / High / Medium / Low / Informational |
+| Category | Normative / architecture / data / ontology / evidence / security / testing / operations / governance / other |
+| Status | Confirmed defect / gap / risk / hypothesis / open decision / not reproduced |
+| Exact location | Version, section, subsection, table, appendix and line/page if available |
+| Evidence | Short quotation or precise paraphrase with exact citation |
+| Reasoning | Why it is a defect, gap or risk |
+| Impact | What can fail or be misunderstood |
+| Reproducibility | Exact steps or conditions, if applicable |
+| Proposed correction | Precise text, schema, algorithm or policy change |
+| Required tests | Concrete test cases and expected outcomes |
+| External references | Exact authoritative citations |
+| Confidence | High / Medium / Low, with explanation |
+
+Repeat for every finding. Distinguish confirmed defects from potential risks and unresolved policy choices.
+
+## 5. Specification gaps and unresolved requirements
+
+[Identify missing schemas, algorithms, state transitions, policies, thresholds, trust rules, test oracles, operational definitions, lifecycle rules and authority decisions.]
+
+| Gap ID | Exact location | Missing element | Consequence | Proposed resolution | Owner / authority |
+|---|---|---|---|---|---|
+
+## 6. Security and adversarial / red-team findings
+
+[Include threat model, assets, trust boundaries, attacker capabilities, abuse cases, mitigations, detection, recovery and residual risk.]
+
+| Threat ID | Asset | Adversary / capability | Attack path | Impact | Existing control | Gap | Mitigation | Test ID | Residual risk |
+|---|---|---|---|---|---|---|---|---|---|
+
+## 7. Ontology, domain and classification findings
+
+[Include reference taxonomies, edition/version, coverage, crosswalk, boundary analysis, ambiguity, overlap, missing categories, classifier behaviour and recommended disposition.]
+
+| External taxonomy | Edition/version | Domain scope | Axi0mPr1me family/domain mapping | Unmapped categories | Overlap / limitations | Recommended action | Source |
+|---|---|---|---|---|---|---|---|
+
+## 8. Architecture, engine, record and data-model findings
+
+[Review the ten record fields, 39 canonical engines, 39 firing positions, 68-to-39 implementation mapping, ARC lifecycle, serialization, state, concurrency, persistence and integrity.]
+
+## 9. Evidence, provenance, epistemic and promotion findings
+
+[Review claim/evidence matching, admissibility, reviewer/source independence, receipt binding, signatures, causality, uncertainty, MODE 0/MODE 1 separation, seven gates and promotion failure semantics.]
+
+## 10. Verification and validation plan
+
+Give reproducible tests with stable identifiers. Include setup, inputs, actions, expected outcomes, evidence retention and execution status.
+
+| Test ID | Requirement / section | Setup and inputs | Action | Expected result | Actual result | Evidence retained | Execution status |
+|---|---|---|---|---|---|---|---|
+
+Include boundary, negative, adversarial, property-based, state-machine, concurrency, recovery, migration, regression and interoperability tests as applicable. State coverage limits and oracle quality.
+
+## 11. Standards and authoritative-source register
+
+| Source / standard | Edition and status | Exact clause / page | Relevant requirement | Applicability rationale | Mandatory / voluntary / guidance | Verified URL |
+|---|---|---|---|---|---|---|
+
+Distinguish legislation, binding regulation, published standards, draft standards, voluntary frameworks and research. Do not claim conformity without an applicable conformity assessment.
+
+## 12. Recommended corrections and change priorities
+
+Separate minimal corrections from substantial redesign. Explain rationale, trade-offs, dependencies, migration impact and affected artefacts.
+
+| Priority | Change ID | Proposed change | Rationale | Affected sections / artefacts | Risk / dependency |
+|---|---|---|---|---|---|
+
+## 13. Proposed revised specification (optional)
+
+[If useful, provide a separate file or clearly separated proposal. Mark it UNAPPROVED PROPOSAL. Preserve the supplied source. Include a complete change log and traceability to findings.]
+
+## 14. Unresolved questions and owner decisions
+
+| Decision ID | Question | Options | Evidence / trade-off | Required decision authority | Blocking? |
+|---|---|---|---|---|---|
+
+## 15. Limitations, confidence and declaration
+
+State what could not be inspected, researched, tested or verified; tool and access limits; assumptions; conflicts; and confidence by major conclusion.
+
+Declare explicitly whether the full specification was read, external research performed, code executed, tests actually run, proposed corrections independently checked, and whether the review is complete or partial.
+
+## Appendices
+
+Add as many appendices as needed. Suggested appendices:
+
+- A. Full requirements-to-findings traceability matrix
+- B. Requirement-to-test traceability matrix
+- C. Detailed domain and taxonomy crosswalk
+- D. Full threat model and attack tree
+- E. Test case catalogue and raw outputs
+- F. Glossary and terminology conflicts
+- G. Proposed normative replacement clauses
+- H. Additional research, diagrams and source extracts
+
+**End of report.**
+
 
 # Axi0mPr1me Version 2.0.0 DRAFT — Independent Review Report
 
