@@ -10,22 +10,24 @@ The last ratified build baseline is Version 1.0.1, preserved byte-for-byte at [a
 
 ## Consolidated master document
 
-For the complete, logically separated package, see [Axi0mPr1me_MASTER_DOCUMENT_V2.0.0_DRAFT.md](Axi0mPr1me_MASTER_DOCUMENT_V2.0.0_DRAFT.md). It contains ten numbered package sections. Only the standalone Version 2 master specification is the proposed normative authority; findings, readmes, prompts and the report template are informative/supporting material.
+For the complete, logically separated package, see [Axi0mPr1me_MASTER_DOCUMENT_V2.0.0_DRAFT.md](Axi0mPr1me_MASTER_DOCUMENT_V2.0.0_DRAFT.md). It reproduces Documents 1–6 in full, then provides the supporting indexes, package status and mandatory reviewer report template. Only the standalone Version 2 master specification is the proposed normative authority; Version 1.0.1 is included as the historical ratified predecessor.
 
-## Complete package contents — numbered 1–10
+## Numbered technical document sequence
 
-1. **Package README** — this repository overview and status.
-2. **Document 3: Version 2.0.0 DRAFT master specification** — [Axi0mPr1me_MASTER_SPECIFICATION.md](Axi0mPr1me_MASTER_SPECIFICATION.md), the canonical draft successor and primary review target.
-3. **Document 1: Version 1.0.1 predecessor specification** — [archived predecessor](archive/predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md), the last ratified baseline.
-4. **Document 2: Findings prompting Version 2** — [promotion findings](specification-history/02_Axi0mPr1me_MASTER_SPECIFICATION_FINDINGS_PROMOTING_TO_V2.md).
-5. **Document 4: Version 2 findings** — [domain and ontology findings](specification-history/04_Axi0mPr1me_MASTER_SPECIFICATION_v2_FINDINGS.md).
-6. **Document 5: Comprehensive engineering, specification and assurance findings** — [comprehensive review](specification-history/05_Axi0mPr1me_MASTER_SPECIFICATION_v2_COMPREHENSIVE_REVIEW_FINDINGS.md).
-7. **Document 6: External independent AI review brief and prompts** — [review protocol](specification-history/06_Axi0mPr1me_V2_EXTERNAL_INDEPENDENT_AI_REVIEW_BRIEF.md); prepared but not yet submitted.
-8. **Specification history README** — [history index](specification-history/README.md).
-9. **Archive README records** — [archive index](archive/README.md), [superseded archive index](archive/superseded/README.md) and [source-evidence index](archive/source-evidence/README.md).
-10. **Mandatory reviewer report template** — [Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md](Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md), the unified Markdown submission format for both independent reviewers and the later adjudication.
+1. **Document 1 — Version 1.0.1 predecessor specification:** [archived predecessor](archive/predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md), last ratified baseline.
+2. **Document 2 — Findings prompting Version 2:** [promotion findings](specification-history/02_Axi0mPr1me_MASTER_SPECIFICATION_FINDINGS_PROMOTING_TO_V2.md).
+3. **Document 3 — Version 2.0.0 DRAFT master specification:** [canonical draft](Axi0mPr1me_MASTER_SPECIFICATION.md), primary review target.
+4. **Document 4 — Version 2 findings:** [domain and ontology findings](specification-history/04_Axi0mPr1me_MASTER_SPECIFICATION_v2_FINDINGS.md).
+5. **Document 5 — Comprehensive engineering, specification and assurance findings:** [comprehensive review](specification-history/05_Axi0mPr1me_MASTER_SPECIFICATION_v2_COMPREHENSIVE_REVIEW_FINDINGS.md).
+6. **Document 6 — External independent AI review brief and prompts:** [review protocol](specification-history/06_Axi0mPr1me_V2_EXTERNAL_INDEPENDENT_AI_REVIEW_BRIEF.md); prepared but not yet submitted.
 
-The consolidated master document reproduces these package components in Sections 1–10. The numbered technical-document sequence remains Documents 1–6; Sections 8–10 are supporting indexes and submission artefacts, not extra normative specifications.
+## Supporting package artefacts
+
+7. [Specification history README](specification-history/README.md).
+8. Archive README records: [archive index](archive/README.md), [superseded archive index](archive/superseded/README.md) and [source-evidence index](archive/source-evidence/README.md).
+9. [Mandatory reviewer report template](Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md).
+
+The consolidated master document gives these technical documents and supporting artefacts their own numbered package sections. Package numbering is distinct from technical Document numbering.
 
 ## Required external-review deliverables
 
