@@ -1880,6 +1880,7 @@ This register records the principal source material used to assemble this specif
 
 | Source | Use in this specification | Evidence boundary |
 |---|---|---|
+| RFC 2119, *Key words for use in RFCs to Indicate Requirement Levels* (March 1997) | Defines the normative meanings of MUST, MUST NOT, SHOULD, SHOULD NOT and MAY used by this draft | IETF Best Current Practice; apply together with RFC 8174 for interpretation of all-capital usage. [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119) |\n| RFC 8174, *Ambiguity of Uppercase vs Lowercase in RFC 2119 Key Words* (May 2017) | Clarifies that the RFC 2119 meanings apply when the key words appear in all capitals | IETF Best Current Practice. [RFC 8174](https://www.rfc-editor.org/rfc/rfc8174) |
 | `10-PRIME-39_MASTER_SPECIFICATION.md`, `RalphCraythorne/10-PRIME-39`, main, commit `8b194457e9c9490051bfd49d0d757320cb4fafb17c4865d039c5b3825e2076e9` | Canonical ten-field, 39-engine, firing-order, domain, mode and promotion baseline | Source identity was previously fetched and its Git blob identity matched. It is not proof of Axi0mPr1me implementation. |
 | `AXI0MPR1ME_MASTER_SPECIFICATION_v1_0_1_CORRECTED.md` in the Library | Earlier corrected technical material and issue reconciliation | An unratified source draft that used the v1.0.1 label before this repository-published maintenance revision. It is not this v1.0.1 document and has no independent normative authority. |
 | `Axi0mPr1me_MASTER_SPECIFICATION_v0_1_0.md` in the Library | Prior owner-directed full build baseline from which v1.0.0 was completed | Superseded first by v1.0.0 and then by the ratified v1.0.1 predecessor; retained as historical source evidence. |
@@ -1900,7 +1901,7 @@ The repository archive retains previous working drafts byte-for-byte where those
 **Version:** 2.0.0  
 **Status:** DRAFT — ENGINEERING RESOLUTIONS INCORPORATED; NOT RATIFIED; NOT IMPLEMENTATION-QUALIFIED  
 **Predecessor:** Axi0mPr1me Master Specification v1.0.1  
-**Document sequence:** Document 3 of 4  
+**Document sequence:** Document 3 of 6  
 **Change rationale:** See Document 2, *Axi0mPr1me Master Specification — Findings Prompting Version 2*.
 
 ## V2.0.0 authority and precedence
