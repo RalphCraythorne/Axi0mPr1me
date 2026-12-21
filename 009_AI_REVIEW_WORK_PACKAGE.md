@@ -110,7 +110,7 @@ The complete canonical Item 005 source follows. It is embedded verbatim as a rev
 | Version | 2.0.0 |
 | Approval authority | Axi0mPr1me repository owner |
 | Ratification/effective date | 2026-12-21 |
-| Approval evidence | Explicit owner direction in the ChatGPT conversation to treat Item 5, MSS_V2, as the operative ratified authority for current Axi0mPr1me work. |
+| Approval evidence | Explicit owner direction in the ChatGPT conversation to treat Item 005, MSS_V2, as the operative ratified authority for current Axi0mPr1me work. |
 | Ratification scope | Version 2.0.0 is the governing system specification for current development and supersedes Version 1.0.1 as the current architecture/requirements authority. |
 | Implementation authority | Development may proceed against this specification, subject to its normative requirements and phase gates. |
 | Production/release authority | Not granted by this ratification. Runtime qualification, controlled artefacts, independent evidence and release gates remain mandatory. |
@@ -2203,10 +2203,10 @@ The complete canonical Item 014 source follows. It is embedded verbatim as a rev
 
 ## 0. Authority and precedence — NON-NEGOTIABLE
 
-1. The owner has ratified Item 5, `MSS_V2`, as the operative system authority for current Axi0mPr1me work. Item 3 is historical only and MUST NOT govern new development.
-2. Item 3, Version 1.0.1, is retained for historical provenance only. It is not the governing architecture for new work under this owner direction.
-3. Item 5 governs system architecture and requirements. Item 1 governs numbering, naming and permanent file identity. This Item 14 governs execution, file handling, provenance, migration and Git operations. The execution manifest records what actually happened; it does not create competing rules.
-5. Where these documents conflict, stop and record the conflict. Apply this precedence: owner-approved direction for the specific issue; Item 5 for system requirements; Item 1 for numbering and naming; Item 14 for execution mechanics. Do not silently reconcile a material conflict by guessing.
+1. The owner has ratified Item 005, `MSS_V2`, as the operative system authority for current Axi0mPr1me work. Item 003 is historical only and MUST NOT govern new development.
+2. Item 003, Version 1.0.1, is retained for historical provenance only. It is not the governing architecture for new work under this owner direction.
+3. Item 005 governs system architecture and requirements. Item 1 governs numbering, naming and permanent file identity. This Item 014 governs execution, file handling, provenance, migration and Git operations. The execution manifest records what actually happened; it does not create competing rules.
+5. Where these documents conflict, stop and record the conflict. Apply this precedence: owner-approved direction for the specific issue; Item 005 for system requirements; Item 1 for numbering and naming; Item 014 for execution mechanics. Do not silently reconcile a material conflict by guessing.
 6. Item 002, the duplicate document map, is retired. Item 1 now contains the sole register, navigation index and status record. No separate document map or competing register may be recreated.
 7. All requirements labelled NON-NEGOTIABLE in this document are mandatory. No agent, script, operator or workflow may waive them without explicit owner authorisation recorded in the execution record.
 
@@ -2370,7 +2370,7 @@ A rollback plan MUST identify the original path, destination path, preserved sou
 
 Every managed entry point MUST follow this lifecycle:
 
-1. Read current authoritative Item 1, Item 5 and Item 14 from the selected repository branch.
+1. Read current authoritative Item 1, Item 005 and Item 014 from the selected repository branch.
 2. Create the execution ID and initial manifest.
 3. Verify host, runtime, source scope, destination scope, repository identity and starting state.
 4. Inventory and record all declared roots and exclusions.
@@ -2413,7 +2413,7 @@ Until those components are implemented and qualified:
 
 Before creating, changing, generating, building, packaging, installing, migrating or running a managed artefact, an AI assistant or coding agent MUST:
 
-1. Read the current Item 1, Item 5 and complete Item 14 from the target branch.
+1. Read the current Item 1, Item 005 and complete Item 014 from the target branch.
 2. Confirm repository, branch, exact file path and current commit before editing.
 3. Check the Item 1 register and relevant dependent documents for conflicts.
 4. Preserve the authority distinction and owner direction in §0.
