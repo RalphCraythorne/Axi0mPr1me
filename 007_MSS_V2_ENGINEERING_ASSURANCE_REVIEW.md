@@ -30,7 +30,7 @@ The review inspected the live `main` branch versions of:
 
 - `005_MSS_V2.md` (Version 2.0.0 DRAFT);
 - `004_MSS_V1_FINDINGS_PROMPTING_MSS_V2.md`;
-- `6_V2_DOMAIN_FAMILY_AND_ACTIVATION_MATRIX_FINDINGS__FND_V2_DOMAIN.md`;
+- `006_MSS_V2_DOMAIN_FINDINGS.md`;
 - `003_MSS_V1.md`;
 - repository README and specification-history index.
 
@@ -62,7 +62,7 @@ The strongest improvements are:
 
 However, Version 2 is **not yet ready for ratification or implementation qualification**. The most important immediate defect is a confirmed conflict in normative-language rules between the inherited body and the v2 amendment. Several other rules remain insufficiently operationalized: closed status enums and their aggregation, classifier confidence/ambiguity policy, source/reviewer independence, receipt trust, exact causal/evidence semantics, deterministic replay under concurrency and time, and the complete threat model.
 
-The current status remains: **DRAFT — NOT RATIFIED — NOT IMPLEMENTATION-QUALIFIED.** This assessment is a dated review snapshot; later controlled revisions may resolve individual findings without changing the historical record of what was found.
+At the time of this review, the status was **DRAFT — NOT RATIFIED — NOT IMPLEMENTATION-QUALIFIED.** This is a dated review snapshot. Item 005 is now owner-ratified; implementation qualification remains separate.
 
 ## 4. Consolidated findings
 
@@ -647,7 +647,7 @@ F05-02 through F05-26 remain findings for independent verification. No status is
 
 1. Item 003 (MSS_V1) — Version 1.0.1 predecessor specification (archived).
 2. Item 004 (MSS_V1 findings) — Findings prompting Version 2.
-3. Item 005 (MSS_V2) — Version 2.0.0 DRAFT master specification (current draft).
+3. Item 005 (MSS_V2) — owner-ratified MSS_V2 master specification.
 4. Item 006 (MSS_V2_DOMAIN_FINDINGS) — Version 2 domain/family findings.
 5. **Item 7 (REV-V2) — this comprehensive engineering, specification and assurance review.**
 6. Item 8 (EIR-V2) — external independent AI review brief and prompts.
