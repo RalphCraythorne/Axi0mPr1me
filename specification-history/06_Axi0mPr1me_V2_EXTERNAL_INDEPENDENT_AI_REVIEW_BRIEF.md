@@ -33,6 +33,7 @@ Provide each reviewer with the same source set:
 
 **Primary target:** Document 3.  
 **Context only:** Documents 1, 2, 4 and 5.  
+**Submission-format control:** `Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md` is mandatory for report structure but is not a specification requirement source and MUST NOT be treated as normative system content. Provide the same template to both reviewers.  
 **Rule:** Do not assume that an issue is real merely because Document 5 says so. Verify it in the master and sources. Do not assume that an issue is absent merely because Document 5 does not mention it.
 
 The canonical Version 2 file is the complete repository file, not an excerpt. Reviewers should inspect all sections, appendices, inherited text and the v2 successor amendments. If the AI platform cannot reliably process the entire file, the reviewer must say so, identify what was not read, and request or process the missing portions. It must not claim an exhaustive review of material it did not inspect.
@@ -286,7 +287,7 @@ Each reviewer MUST submit one complete, standalone UTF-8 Markdown file (`.md`) a
 - Reviewer B: `Axi0mPr1me_V2_DRAFT_INDEPENDENT_REVIEW_B.md`
 - Cross-review adjudication: `Axi0mPr1me_V2_DRAFT_CROSS_REVIEW_ADJUDICATION.md`
 
-**Required structure:** use every numbered section in [the mandatory report template](../Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md), in order. Preserve all 15 numbered sections and the appendices heading. Retain a non-applicable section and explain why; do not delete it.
+**Required structure:** use every numbered section in [the mandatory report template](../Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md), in order. Preserve all 15 numbered sections and the appendices heading. Do not substitute any summary outline; the standalone template is the single source of truth for report structure. Retain a non-applicable section and explain why; do not delete it.
 
 **Freedom to investigate:** this is a common reporting contract, not a restriction on methods, depth, creativity, length or discovery. Add any extra sections, subsections, diagrams, formal models, test catalogues, threat models, taxonomies, code, comparisons and appendices needed. Do not omit mandatory sections or finding fields.
 
@@ -294,23 +295,9 @@ Each reviewer MUST submit one complete, standalone UTF-8 Markdown file (`.md`) a
 
 ## 7. Required report format
 
-Each reviewer must return a report with these sections:
+The sole canonical report outline is the standalone [Mandatory Independent Review Report Template](../Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md). Reviewers MUST preserve its 15 numbered sections, their order, the appendices heading and the required finding fields. This avoids maintaining two subtly different outlines. Section 7.1 below adds the minimum finding-record schema; it does not create a competing report outline.
 
-1. **Executive decision:** coherent / partially coherent / not coherent; implementable / partially implementable / not implementable; ratification readiness; confidence and review limitations.
-2. **Scope actually inspected:** exact files, versions, sections, attachments and sources read; any material not inspected.
-3. **Top 10 blockers:** ordered by severity and rationale.
-4. **Confirmed defects:** exact section, quoted short text, defect explanation, consequence and proposed correction.
-5. **Specification gaps:** missing schema, algorithm, state, policy, threshold, trust rule, test oracle or operational definition.
-6. **Security and red-team findings:** threat, attack path, impact, existing control, missing control, test and residual risk.
-7. **Ontology/domain findings:** taxonomy references, crosswalk, boundary analysis, ambiguity, overlap, missing coverage and recommended disposition.
-8. **Architecture and data-model findings:** 10-field semantics, 39-engine contracts, 68-to-39 mapping, ARC lifecycle and data integrity.
-9. **Evidence and epistemic findings:** exact-claim matching, evidence admissibility, source/reviewer independence, causality and promotion.
-10. **Verification/validation plan:** concrete tests, expected results, test data, coverage and acceptance thresholds.
-11. **Standards and authoritative-source register:** exact citations, edition/status, clauses/pages and relevance.
-12. **Recommended corrections:** minimal amendments first; larger architectural changes separately justified.
-13. **Proposed revised specification:** optional, separate file or clearly separated appendix; never silently overwrite the supplied Version 2.
-14. **Unresolved questions:** decisions that require the owner, domain experts, legal counsel, security authority or implementation evidence.
-15. **Limitations and confidence:** what could not be tested, verified or sourced.
+The template is a submission-format control, not a source of system requirements. If the template and this brief differ on report structure, the standalone template controls. If either differs from the master specification on system behaviour, the master specification is the review target and the reviewer must report the discrepancy rather than silently choosing one.
 
 ### 7.1 Finding record schema
 
@@ -470,7 +457,7 @@ For every test, state:
 
 Return one complete UTF-8 Markdown report named `Axi0mPr1me_V2_DRAFT_INDEPENDENT_REVIEW_A.md` (Reviewer A) or `Axi0mPr1me_V2_DRAFT_INDEPENDENT_REVIEW_B.md` (Reviewer B). Use every numbered section in the mandatory report template linked in §7. This common format does not limit investigative methods, creativity, scope or additional analysis. Add sections and appendices as needed, but do not omit required sections; mark non-applicable items with a reason. A chat-only response is not a complete submission.
 
-Return the report format in Document 6 §7. Provide a top 10 blocker list. For each finding include exact section, severity, status, evidence, reasoning, impact, correction, tests, citations and confidence. Provide a standards applicability matrix, domain-taxonomy crosswalk, threat/control/test matrix and requirement/test traceability matrix.
+Use the standalone mandatory report template as the only report outline. Section 7.1 of this brief supplies the required finding-record fields. Provide a top 10 blocker list. For each finding include exact section, severity, status, evidence, reasoning, impact, correction, tests, citations and confidence. Provide a standards applicability matrix, domain-taxonomy crosswalk, threat/control/test matrix and requirement/test traceability matrix.
 
 Give a direct conclusion on:
 1. internal consistency;
