@@ -1,11 +1,22 @@
 # Axi0mPr1me
 
-## Authoritative specification
+## Current specification set
 
-The single normative build authority is [Axi0mPr1me_MASTER_SPECIFICATION.md](Axi0mPr1me_MASTER_SPECIFICATION.md), version **1.0.1**, owner-ratified on **2026-12-20**.
+The current successor candidate is [Axi0mPr1me Master System Specification v2.0.0](Axi0mPr1me_MASTER_SPECIFICATION.md).
 
-Version 1.0.1 is the maintenance revision of the owner-ratified v1.0.0 build baseline. It tightens identity-keyed bindings, pre-open diagnostic namespaces, run-status aggregation, registry schema freezing, and the Phase 1–3 build sequence.
+**Status: DRAFT — NOT RATIFIED — NOT IMPLEMENTATION-QUALIFIED.** Version 2.0.0 is published here for review and controlled development of the specification. It is not yet an approved replacement for the predecessor build baseline.
 
-Previous versions and review records are preserved under [archive/superseded](archive/superseded/). They are historical evidence only and do not override the root specification.
+The last ratified build baseline is Version 1.0.1, preserved byte-for-byte at [archive/predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md](archive/predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md). Until Version 2.0.0 is formally ratified, Version 1.0.1 remains the last ratified specification. Its archive location does not erase its historical approval status.
 
-**Build may begin** against the ratified baseline. Production domain dispatch, authenticated MODE 1 promotion, migration completion, and production release remain gated by §22. No implementation or release qualification is implied by this repository update.
+## Version 2 document sequence
+
+1. [Version 1.0.1 predecessor specification](archive/predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md) — preserved source.
+2. [Findings prompting Version 2](specification-history/02_Axi0mPr1me_MASTER_SPECIFICATION_FINDINGS_PROMOTING_TO_V2.md) — explains the successor changes.
+3. [Version 2.0.0 master specification](Axi0mPr1me_MASTER_SPECIFICATION.md) — current draft successor.
+4. [Version 2 findings](specification-history/04_Axi0mPr1me_MASTER_SPECIFICATION_v2_FINDINGS.md) — domain/family completeness and ontology review findings.
+
+Earlier drafts, predecessor specifications and review records are preserved under [archive/](archive/). They are historical evidence and must not be treated as parallel current specifications.
+
+## Implementation and release status
+
+No implementation, test, independent qualification, production dispatch, MODE 1 promotion, migration completion or production release is certified by publication of these documents. Those statuses must be established from separate, current evidence and the gates in the applicable ratified specification.
