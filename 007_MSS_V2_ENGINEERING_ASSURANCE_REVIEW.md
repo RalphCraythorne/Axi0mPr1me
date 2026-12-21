@@ -10,7 +10,7 @@
 **Review subject:** Axi0mPr1me Master System Specification v2.0.0 DRAFT  
 **Specification reviewed:** `005_MSS_V2.md` on `main`  
 **Specification blob at review start:** `b04a854fbc58d8fb5a659bdf5d49e8f238134ea0`  
-**Related documents:** Documents 1–4; especially Item 004 (MSS_V1 findings) (promotion findings) and Item 6 (FND-V2-DOMAIN) (domain/ontology findings)  
+**Related documents:** Documents 1–4; especially Item 004 (MSS_V1 findings) (promotion findings) and Item 006 (MSS_V2_DOMAIN_FINDINGS) (domain/ontology findings)  
 **Status:** NON-NORMATIVE REVIEW FINDINGS ON THE PRE-RATIFICATION VERSION 2.0.0 DRAFT; OPEN ITEMS REMAIN; NO IMPLEMENTATION QUALIFICATION  
 **Review date / evidence cut-off:** 2026-12-21
 
@@ -18,20 +18,20 @@
 
 ## 1. Purpose
 
-This document consolidates the recoverable engineering commentary from the earlier review of Item 4 (FND-V1.0.1), adds a broader static review of the current Version 2.0.0 DRAFT master, and records further work required before ratification or implementation qualification.
+This document consolidates the recoverable engineering commentary from the earlier review of Item 004 (MSS_V1 findings), adds a broader static review of the Version 2 draft master as it stood before owner ratification, and records further work required for assurance and implementation qualification.
 
 It is a review artefact, not a replacement specification. It does not amend the 10-field record, 39 canonical engines, 39 firing positions, 128-domain baseline, 15 families, two modes, seven promotion gates or ARC lifecycle.
 
-The earlier Item 4 (FND-V1.0.1) and Item 6 (FND-V2-DOMAIN) remain unchanged. This document is deliberately placed after them in the history sequence.
+The earlier Item 004 (MSS_V1 findings) and Item 006 (MSS_V2_DOMAIN_FINDINGS) remain unchanged. This document is deliberately placed after them in the history sequence.
 
 ## 2. Evidence boundary and method
 
 The review inspected the live `main` branch versions of:
 
 - `005_MSS_V2.md` (Version 2.0.0 DRAFT);
-- `4_FINDINGS_ON_MASTER_SYSTEM_SPECIFICATION_V1_0_1__FND_V1_0_1.md`;
+- `004_MSS_V1_FINDINGS_PROMPTING_MSS_V2.md`;
 - `6_V2_DOMAIN_FAMILY_AND_ACTIVATION_MATRIX_FINDINGS__FND_V2_DOMAIN.md`;
-- `3_OLD_MASTER_SYSTEM_SPECIFICATION_V1_0_1_LAST_APPROVED_BUILD_BASELINE__MSS_V1_0_1.md`;
+- `003_MSS_V1.md`;
 - repository README and specification-history index.
 
 The Version 2 master was read as a complete document in sectioned retrieval, including its inherited v1.0.1 body, appended v2.0.0 DRAFT successor amendments, appendices and source/evidence register. Findings below distinguish:
@@ -143,7 +143,7 @@ This leaves a production-critical choice unresolved: is claim-isolated promotion
 **Status:** PARTLY RESOLVED; RESIDUAL REVIEW REQUIRED  
 **Locations:** Header, predecessor ratification record, §§20–23, Appendix E, V2.0 authority and precedence.
 
-The current header correctly says Version 2 is draft, not ratified and not implementation-qualified. The predecessor ratification record is explicitly labelled historical. Appendix E is also now explicitly labelled inherited Version 1.0.1 historical material, and its build-start decision is labelled historical rather than v2 authority. These corrections are important.
+At the time of that review, the header correctly said Version 2 was draft and not ratified. Item 005 is now owner-ratified; implementation qualification remains separate. The predecessor ratification record is explicitly labelled historical. Appendix E is also now explicitly labelled inherited Version 1.0.1 historical material, and its build-start decision is labelled historical rather than v2 authority. These corrections are important.
 
 However, the inherited main body still contains language such as “final for this build baseline”, “ready to guide the first implementation milestone”, and “build in this order”. The v2 authority paragraph explains that the complete successor is not authoritative until approved, but an implementer reading isolated sections may mistake inherited implementation sequence text for current v2 authorisation.
 
@@ -182,12 +182,12 @@ A confidence score is not automatically a probability that the classification is
 
 **Severity:** HIGH  
 **Category:** Ontology / data governance  
-**Status:** SPECIFICATION GAP; ALREADY RECOGNISED IN Item 6 (FND-V2-DOMAIN)  
-**Locations:** §6; V2.8 and V2.10; Item 6 (FND-V2-DOMAIN) §§2–9.
+**Status:** SPECIFICATION GAP; ALREADY RECOGNISED IN Item 006 (MSS_V2_DOMAIN_FINDINGS)  
+**Locations:** §6; V2.8 and V2.10; Item 006 (MSS_V2_DOMAIN_FINDINGS) §§2–9.
 
 The specification correctly distinguishes the catalogue, ontology registry and activation matrix. The 15-family counts reconcile arithmetically to 128, and the stable IDs are specified. Neither arithmetic nor the existence of 128 labels establishes comprehensive knowledge coverage, non-overlapping concepts, useful boundaries or reliable classification.
 
-Item 6 (FND-V2-DOMAIN) already identifies candidate overlaps and coverage areas. These remain hypotheses until checked against authoritative, scope-appropriate taxonomies and domain experts.
+Item 006 (MSS_V2_DOMAIN_FINDINGS) already identifies candidate overlaps and coverage areas. These remain hypotheses until checked against authoritative, scope-appropriate taxonomies and domain experts.
 
 **Required resolution:**
 1. Retain the 15/128 IDs as a compatibility baseline until an approved audit justifies change.
@@ -525,7 +525,7 @@ The migration section correctly requires declared roots, exclusions, hashes, con
 
 **Acceptance tests:** Independent rescan; no unexplained missing items; hash-verified copies; duplicate groups reconciled; excluded roots listed with reasons; all conflicts retained.
 
-## 5. Earlier Item 4 (FND-V1.0.1) commentary — consolidated record
+## 5. Earlier Item 004 (MSS_V1 findings) commentary — consolidated record
 
 The following items preserve the earlier evaluation commentary in a durable form:
 
@@ -646,9 +646,9 @@ F05-02 through F05-26 remain findings for independent verification. No status is
 ## 10. Document sequence
 
 1. Item 003 (MSS_V1) — Version 1.0.1 predecessor specification (archived).
-2. Item 4 (FND-V1.0.1) — Findings prompting Version 2.
+2. Item 004 (MSS_V1 findings) — Findings prompting Version 2.
 3. Item 005 (MSS_V2) — Version 2.0.0 DRAFT master specification (current draft).
-4. Item 6 (FND-V2-DOMAIN) — Version 2 domain/family findings.
+4. Item 006 (MSS_V2_DOMAIN_FINDINGS) — Version 2 domain/family findings.
 5. **Item 7 (REV-V2) — this comprehensive engineering, specification and assurance review.**
 6. Item 8 (EIR-V2) — external independent AI review brief and prompts.
 
