@@ -1,8 +1,8 @@
-# Axi0mPr1me — Version 2.0.0 Comprehensive Engineering, Specification and Assurance Review
+# Axi0mPr1me — Version 2.0.0 DRAFT Comprehensive Engineering, Specification and Assurance Review
 
 **Document number:** 05  
 **Document type:** Internal comprehensive review findings  
-**Review subject:** Axi0mPr1me Master System Specification v2.0.0  
+**Review subject:** Axi0mPr1me Master System Specification v2.0.0 DRAFT  
 **Specification reviewed:** `Axi0mPr1me_MASTER_SPECIFICATION.md` on `main`  
 **Specification blob at review start:** `b04a854fbc58d8fb5a659bdf5d49e8f238134ea0`  
 **Related documents:** Documents 1–4; especially Document 2 (promotion findings) and Document 4 (domain/ontology findings)  
@@ -13,7 +13,7 @@
 
 ## 1. Purpose
 
-This document consolidates the recoverable engineering commentary from the earlier review of Document 2, adds a broader static review of the current Version 2.0.0 master, and records further work required before ratification or implementation qualification.
+This document consolidates the recoverable engineering commentary from the earlier review of Document 2, adds a broader static review of the current Version 2.0.0 DRAFT master, and records further work required before ratification or implementation qualification.
 
 It is a review artefact, not a replacement specification. It does not amend the 10-field record, 39 canonical engines, 39 firing positions, 128-domain baseline, 15 families, two modes, seven promotion gates or ARC lifecycle.
 
@@ -23,13 +23,13 @@ The earlier Document 2 and Document 4 remain unchanged. This document is deliber
 
 The review inspected the live `main` branch versions of:
 
-- `Axi0mPr1me_MASTER_SPECIFICATION.md` (Version 2.0.0 draft);
+- `Axi0mPr1me_MASTER_SPECIFICATION.md` (Version 2.0.0 DRAFT);
 - `specification-history/02_Axi0mPr1me_MASTER_SPECIFICATION_FINDINGS_PROMOTING_TO_V2.md`;
 - `specification-history/04_Axi0mPr1me_MASTER_SPECIFICATION_v2_FINDINGS.md`;
 - `archive/predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md`;
 - repository README and specification-history index.
 
-The Version 2 master was read as a complete document in sectioned retrieval, including its inherited v1.0.1 body, appended v2.0.0 successor amendments, appendices and source/evidence register. Findings below distinguish:
+The Version 2 master was read as a complete document in sectioned retrieval, including its inherited v1.0.1 body, appended v2.0.0 DRAFT successor amendments, appendices and source/evidence register. Findings below distinguish:
 
 - **CONFIRMED TEXTUAL ISSUE** — directly visible in the current specification text;
 - **SPECIFICATION GAP** — the document requires a control but does not yet define enough detail to implement or test it unambiguously;
@@ -627,7 +627,7 @@ The correct next step is independent adversarial review by two reviewers who rec
 
 1. Document 1 — Version 1.0.1 predecessor specification (archived).
 2. Document 2 — Findings prompting Version 2.
-3. Document 3 — Version 2.0.0 master specification (current draft).
+3. Document 3 — Version 2.0.0 DRAFT master specification (current draft).
 4. Document 4 — Version 2 domain/family findings.
 5. **Document 5 — this comprehensive engineering, specification and assurance review.**
 6. Document 6 — external independent AI review brief and prompts.
