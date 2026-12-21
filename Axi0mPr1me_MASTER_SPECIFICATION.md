@@ -1788,7 +1788,7 @@ The following decisions were incorporated into the ratified Version 1.0.1 predec
 18. B-03 criticality and B-04 registry/lexicon schemas are frozen and tested during Phase 2, before production signatures or matrix values are available.
 19. Phase 1 uses the Python 3.11+ `src/axiompr1me/` layout, isolated execution profiles, deterministic configuration output and `python -W error::ResourceWarning -m pytest` as the standard test command.
 
-**Build status:** OWNER-AUTHORISED TO START. Phases 1 and 2 may begin immediately against this v1.0.1 maintenance baseline. Production domain dispatch, trusted MODE 1 promotion, migration completion and release remain blocked by the real artefacts and operational inputs listed in §22 until they are populated, approved, signed and tested.
+**Historical Version 1.0.1 build status:** OWNER-AUTHORISED TO START under the predecessor ratification only. Phases 1 and 2 were authorised against the v1.0.1 maintenance baseline. This historical approval is not a Version 2.0.0 implementation authorisation. Production domain dispatch, trusted MODE 1 promotion, migration completion and release remained blocked by the real artefacts and operational inputs listed in §22 until they were populated, approved, signed and tested.
 
 **Implementation status:** NOT ASSESSED. No software test or release claim is made by this specification.
 
@@ -1800,7 +1800,7 @@ This register records the principal source material used to assemble this specif
 |---|---|---|
 | `10-PRIME-39_MASTER_SPECIFICATION.md`, `RalphCraythorne/10-PRIME-39`, main, commit `8b194457e9c9490051bfd49d0d757320cb4fafb17c4865d039c5b3825e2076e9` | Canonical ten-field, 39-engine, firing-order, domain, mode and promotion baseline | Source identity was previously fetched and its Git blob identity matched. It is not proof of Axi0mPr1me implementation. |
 | `AXI0MPR1ME_MASTER_SPECIFICATION_v1_0_1_CORRECTED.md` in the Library | Earlier corrected technical material and issue reconciliation | An unratified source draft that used the v1.0.1 label before this repository-published maintenance revision. It is not this v1.0.1 document and has no independent normative authority. |
-| `Axi0mPr1me_MASTER_SPECIFICATION_v0_1_0.md` in the Library | Prior owner-directed full build baseline from which v1.0.0 was completed | Superseded first by v1.0.0 and now by this v1.0.1 maintenance revision; retained as historical source evidence. |
+| `Axi0mPr1me_MASTER_SPECIFICATION_v0_1_0.md` in the Library | Prior owner-directed full build baseline from which v1.0.0 was completed | Superseded first by v1.0.0 and then by the ratified v1.0.1 predecessor; retained as historical source evidence. |
 | `PRIME39_PHASE2_DESIGN_20261219.zip` and `PRIME39_PHASE2_CONTRACT_DESIGN_DRAFT.zip` | Architecture gap register, draft schemas, contract tests and implementation blockers | Draft/static design. Schema fixture test results do not qualify the live runtime or production policies. |
 | `PRIME_V2_CANONICAL_REFERENCE_20261219.zip` and its apply report | Reference implementation patterns and adversarial test design | Reported test results use fixture engines, synthetic policy/matrix, ephemeral keys and an in-memory store; not production qualification. |
 | `PRIME39_ENGINE_BINDING_MANIFEST(4/5).json` and crosswalks | Candidate 39-to-implementation mapping against a 68-class pool | Static candidates only; 9 CONFLICT and 30 PARTIAL were reported. Runtime import, instantiation, adapter execution, dispatch and determinism remain NOT_TESTED. |
