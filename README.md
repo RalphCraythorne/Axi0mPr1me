@@ -36,8 +36,13 @@ The consolidated master document reproduces Documents 1–6 in full and includes
 - Reviewer B: `Axi0mPr1me_V2_DRAFT_INDEPENDENT_REVIEW_B.md`
 - Later cross-review: `Axi0mPr1me_V2_DRAFT_CROSS_REVIEW_ADJUDICATION.md`
 
-All three must be complete UTF-8 Markdown files using the mandatory report template. Reviewers may add relevant analysis, tables, diagrams and appendices; the common format does not restrict investigative creativity or scope. A chat-only answer is not a complete submission.
+All three must be complete UTF-8 Markdown files using the mandatory report template. The template is the sole canonical report outline; Document 6 supplies the review mission and finding-record details, not a competing outline. Reviewers may add relevant analysis, tables, diagrams and appendices; the common format does not restrict investigative creativity or scope. A chat-only answer is not a complete submission.
 
 ## Implementation and release status
 
 Publication of these documents does not certify implementation, tests, independent qualification, production dispatch, MODE 1 promotion, migration completion or production release. Those statuses require separate current evidence and the gates in the applicable ratified specification.
+
+
+## Final pre-submission quality-control status
+
+The latest editorial pass reconciles the five-keyword normative vocabulary, makes the standalone Markdown report template the single report-outline authority, and records the disposition of the earlier normative-language finding. These are textual/document-control corrections only. They do not establish implementation correctness, independent review, production qualification or ratification.
