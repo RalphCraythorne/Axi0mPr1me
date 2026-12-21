@@ -1,4 +1,4 @@
-# Axi0mPr1me — Version 2.0.0 External Independent AI Review Brief and Prompts
+# Axi0mPr1me — MSS_V2 External Independent AI Review Brief
 
 **Repository item:** 8  
 **Short reference:** `EIR-V2`  
@@ -32,13 +32,13 @@ Provide each reviewer with the same source set:
 
 | Sequence | Document | Purpose |
 |---|---|---|
-| 1 | [Item 003 (MSS_V1) — Version 1.0.1 predecessor](3_OLD_MASTER_SYSTEM_SPECIFICATION_V1_0_1_LAST_APPROVED_BUILD_BASELINE__MSS_V1_0_1.md) | Last ratified predecessor baseline and inherited requirements |
-| 2 | [Item 004 (MSS_V1 findings) — Findings prompting Version 2](4_FINDINGS_ON_MASTER_SYSTEM_SPECIFICATION_V1_0_1__FND_V1_0_1.md) | Original reasons for the successor |
+| 1 | [Item 003 (MSS_V1) — Version 1.0.1 predecessor](003_MSS_V1.md) | Last ratified predecessor baseline and inherited requirements |
+| 2 | [Item 004 (MSS_V1 findings) — Findings prompting Version 2](004_MSS_V1_FINDINGS_PROMPTING_MSS_V2.md) | Original reasons for the successor |
 | 3 | [Item 005 (MSS_V2) — Version 2.0.0 master specification](005_MSS_V2.md) | Primary review target; complete draft specification |
-| 4 | [Item 6 (FND-V2-DOMAIN) — Version 2 domain/family findings](6_V2_DOMAIN_FAMILY_AND_ACTIVATION_MATRIX_FINDINGS__FND_V2_DOMAIN.md) | Earlier ontology and coverage findings |
+| 4 | [Item 006 (MSS_V2_DOMAIN_FINDINGS) — Version 2 domain/family findings](6_V2_DOMAIN_FAMILY_AND_ACTIVATION_MATRIX_FINDINGS__FND_V2_DOMAIN.md) | Earlier ontology and coverage findings |
 | 5 | [Item 7 (REV-V2) — Comprehensive review findings](7_COMPREHENSIVE_V2_SPECIFICATION_AND_ENGINEERING_REVIEW__REV_V2.md) | Recoverable earlier commentary and expanded internal review |
 
-**Primary target:** Item 5 (MSS-V2.0.0).  
+**Primary target:** Item 005 (MSS_V2), the owner-ratified operative specification.  
 **Context only:** Documents 1, 2, 4 and 5.  
 **Submission-format and self-contained source package:** `9_INDEPENDENT_REVIEW_REPORT_TEMPLATE__IR_TEMPLATE.md` is mandatory for report structure and contains the complete Version 2.0.0 specification as Appendix Z, copied from `005_MSS_V2.md`. Provide the same complete file to both reviewers. Appendix Z is supplied source material, not report content; do not reproduce it in the returned report. The embedded copy is identified by its source Git blob SHA. The canonical specification file remains authoritative if a discrepancy is found. The template is not itself a source of system requirements and MUST NOT be treated as normative system content.  
 **Rule:** Do not assume that an issue is real merely because Item 7 (REV-V2) says so. Verify it in the master and sources. Do not assume that an issue is absent merely because Item 7 (REV-V2) does not mention it.
@@ -591,10 +591,10 @@ The following official sources were verified as useful starting points during pr
 
 ## 17. Document sequence
 
-1. Item 3 (MSS-V1.0.1) — Version 1.0.1 predecessor specification (archived).
-2. Item 4 (FND-V1.0.1) — Findings prompting Version 2.
-3. Item 5 (MSS-V2.0.0) — Version 2.0.0 master specification (primary review target).
-4. Item 6 (FND-V2-DOMAIN) — Version 2 domain/family findings.
+1. Item 003 (MSS_V1) — Version 1.0.1 predecessor specification (archived).
+2. Item 004 (MSS_V1 findings) — Findings prompting Version 2.
+3. Item 005 (MSS_V2) — Version 2.0.0 master specification (primary review target).
+4. Item 006 (MSS_V2_DOMAIN_FINDINGS) — Version 2 domain/family findings.
 5. Item 7 (REV-V2) — Comprehensive engineering, specification and assurance review findings.
 6. **Item 8 (EIR-V2) — this external independent AI review brief and prompts.**
 
