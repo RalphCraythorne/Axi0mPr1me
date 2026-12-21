@@ -1,7 +1,4 @@
-# _C_O_G_2_
+# COG2 Migration Status
 
-COG2-related files were found in PCO and other project material. Standalone project source location not yet confirmed.
-
-Status: NOT_MIGRATED
-
-Original source repositories remain unchanged.
+A source location was found at `RalphCraythorne/tRaXiOm/__P_R_O_J_E_C_T_S__/COG_ITEMS/`.
+Imported: 4 files, preserving the `COG_ITEMS` subfolder. Additional COG2 source copies also exist in the PCO and CURN workbench repositories. Full migration: PARTIAL / NOT DONE.

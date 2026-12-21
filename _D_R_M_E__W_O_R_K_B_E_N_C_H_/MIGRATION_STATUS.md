@@ -1,7 +1,4 @@
-# _D_R_M_E__W_O_R_K_B_E_N_C_H_
+# DRME Workbench Migration Status
 
-Source project location not yet confirmed. Search remaining GitHub repositories before classifying as NOT_FOUND.
-
-Status: NOT_MIGRATED
-
-Original source repositories remain unchanged.
+A reconstruction source was found at `RalphCraythorne/tRaXiOm/__P_R_O_J_E_C_T_S__/PRECOG_DRME_V1.3/CURN_UNIFIED_WORKBENCH_V1_3_RECONSTRUCTION/`.
+Imported: 7 files, preserving the reconstruction subfolder. Full migration: PARTIAL / NOT DONE.

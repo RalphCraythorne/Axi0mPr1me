@@ -1,7 +1,4 @@
-# _10__P_R_I_M_E_
+# 10-PRIME Migration Status
 
-Source repository: RalphCraythorne/_1_0__P_R_I_M_E_. Migration has not yet been verified.
-
-Status: NOT_MIGRATED
-
-Original source repositories remain unchanged.
+Source: `RalphCraythorne/_1_0__P_R_I_M_E_` (632 Git tree entries observed).
+Imported: 4 files. Full migration: PARTIAL / NOT DONE.
