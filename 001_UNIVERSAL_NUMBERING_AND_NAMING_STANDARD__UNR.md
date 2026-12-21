@@ -8,10 +8,11 @@
 
 ## 1. Non-negotiable naming rule
 
-Every managed file and every managed folder MUST have one permanent whole-number identity from a single continuous sequence.
+Every managed file and every managed folder MUST have one permanent whole-number identity from a single controlled sequence. The special front-matter identity `000` is reserved exclusively for the project history/rationale Y-file. The ordinary managed-item sequence begins at `001`.
 
-Every managed name MUST begin with that identity, padded to exactly three decimal digits, followed by one underscore:
+Every managed name MUST begin with its identity, padded to exactly three decimal digits, followed by one underscore:
 
+- `000_PROJECT_HISTORY_AND_DOCUMENT_RATIONALE__Y_FILE.md` (reserved special front-matter item)
 - `001_DESCRIPTION.ext`
 - `002_DESCRIPTION.ext`
 - `009_DESCRIPTION/`
@@ -32,7 +33,7 @@ Use:
 
 Rules:
 
-1. `NNN` is exactly three digits, from `001` through `999`.
+1. `NNN` is exactly three digits. `000` is reserved only for the Y-file; ordinary item allocation is from `001` through `999`.
 2. Put the number at the very beginning of the name.
 3. Follow the number with exactly one underscore.
 4. Use a clear, relevant description that identifies the item's actual purpose.
@@ -101,6 +102,7 @@ No partial renumbering or mixed-width state is permitted at the completion of a 
 
 There is no separate document map and no second numbering register.
 
+- **Item 0 — Y-FILE:** historical explanation and rationale register; explanatory only and not a second current register.
 - **Item 1 — UNR:** sole authority for numbering, naming, permanent identities and the complete document/file register.
 - **Item 5 — MSS-V2.0.0:** operative, owner-ratified master system specification for current Axi0mPr1me architecture and requirements.
 - **Item 14 — OPS-GIT-EXEC:** mandatory execution, provenance, manifest, migration and Git operating procedure.
@@ -110,10 +112,11 @@ A filename or number does not grant authority. If a conflict exists, stop and re
 
 ## 8. Current repository register
 
-The register below records the Axi0mPr1me repository structure. Item 12 is an external source image and is not currently a Git-tracked file. Items 2 and 11 have been retired from the current tree; their identities remain reserved and MUST NOT be reused.
+The register below records the Axi0mPr1me repository structure. Item 000 is a special front-matter history/rationale file; it does not replace this register or create a second numbering authority. Item 12 is an external source image and is not currently a Git-tracked file. Items 2 and 11 have been retired from the current tree; their identities remain reserved and MUST NOT be reused.
 
 | Number | Short reference | Item and purpose | Canonical path or known location | Status |
 |---:|---|---|---|---|
+| 0 | Y-FILE | Historical rationale for every document and material structural action; explanatory, append-only | `000_PROJECT_HISTORY_AND_DOCUMENT_RATIONALE__Y_FILE.md` | ACTIVE — HISTORICAL / EXPLANATORY |
 | 1 | UNR | Universal numbering and naming standard; sole register | `001_UNIVERSAL_NUMBERING_AND_NAMING_STANDARD__UNR.md` | ACTIVE — NON-NEGOTIABLE |
 | 2 | MAP | Former document map; retired because it duplicated this register | Not present in current tree | RETIRED — NUMBER RESERVED |
 | 3 | MSS-V1.0.1 | Master System Specification Version 1.0.1 — predecessor baseline | `003_MASTER_SYSTEM_SPECIFICATION_V1_0_1_HISTORICAL_BUILD_BASELINE__MSS_V1_0_1.md` | HISTORICAL — NOT CURRENT AUTHORITY |
@@ -139,7 +142,7 @@ The register below records the Axi0mPr1me repository structure. Item 12 is an ex
 | 23 | REVIEW-S2 | Independent reviewer S2 Version 1.0.1 original draft | `017_HISTORICAL_REFERENCE/023_INDEPENDENT_REVIEWER_S2_V1_0_1_ORIGINAL_DRAFT_HISTORICAL__REVIEW_S2.md` | HISTORICAL SOURCE |
 | 24 | REVIEW-S4 | Independent reviewer S4 Version 1.0.1 revised draft | `017_HISTORICAL_REFERENCE/024_INDEPENDENT_REVIEWER_S4_V1_0_1_REVISED_DRAFT_HISTORICAL__REVIEW_S4.md` | HISTORICAL SOURCE |
 
-**Next available number in this repository register:** 025. The external Item 12 remains part of the permanent sequence. Retired numbers 002 and 011 are not available for reuse.
+**Next available ordinary number in this repository register:** 025. Special identity `000` is reserved for the Y-file and is not part of the ordinary allocation sequence. The external Item 12 remains part of the permanent sequence. Retired numbers 002 and 011 are not available for reuse.
 
 ## 9. Migration status
 
