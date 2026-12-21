@@ -32,15 +32,15 @@ Provide each reviewer with the same source set:
 
 | Sequence | Document | Purpose |
 |---|---|---|
-| 1 | [Item 3 (MSS-V1.0.1) — Version 1.0.1 predecessor](3_OLD_MASTER_SYSTEM_SPECIFICATION_V1_0_1_LAST_APPROVED_BUILD_BASELINE__MSS_V1_0_1.md) | Last ratified predecessor baseline and inherited requirements |
-| 2 | [Item 4 (FND-V1.0.1) — Findings prompting Version 2](4_FINDINGS_ON_MASTER_SYSTEM_SPECIFICATION_V1_0_1__FND_V1_0_1.md) | Original reasons for the successor |
-| 3 | [Item 5 (MSS-V2.0.0) — Version 2.0.0 master specification](005_MASTER_SYSTEM_SPECIFICATION_V2_0_0__MSS_V2_0_0.md) | Primary review target; complete draft specification |
+| 1 | [Item 003 (MSS_V1) — Version 1.0.1 predecessor](3_OLD_MASTER_SYSTEM_SPECIFICATION_V1_0_1_LAST_APPROVED_BUILD_BASELINE__MSS_V1_0_1.md) | Last ratified predecessor baseline and inherited requirements |
+| 2 | [Item 004 (MSS_V1 findings) — Findings prompting Version 2](4_FINDINGS_ON_MASTER_SYSTEM_SPECIFICATION_V1_0_1__FND_V1_0_1.md) | Original reasons for the successor |
+| 3 | [Item 005 (MSS_V2) — Version 2.0.0 master specification](005_MSS_V2.md) | Primary review target; complete draft specification |
 | 4 | [Item 6 (FND-V2-DOMAIN) — Version 2 domain/family findings](6_V2_DOMAIN_FAMILY_AND_ACTIVATION_MATRIX_FINDINGS__FND_V2_DOMAIN.md) | Earlier ontology and coverage findings |
 | 5 | [Item 7 (REV-V2) — Comprehensive review findings](7_COMPREHENSIVE_V2_SPECIFICATION_AND_ENGINEERING_REVIEW__REV_V2.md) | Recoverable earlier commentary and expanded internal review |
 
 **Primary target:** Item 5 (MSS-V2.0.0).  
 **Context only:** Documents 1, 2, 4 and 5.  
-**Submission-format and self-contained source package:** `9_INDEPENDENT_REVIEW_REPORT_TEMPLATE__IR_TEMPLATE.md` is mandatory for report structure and contains the complete Version 2.0.0 specification as Appendix Z, copied from `005_MASTER_SYSTEM_SPECIFICATION_V2_0_0__MSS_V2_0_0.md`. Provide the same complete file to both reviewers. Appendix Z is supplied source material, not report content; do not reproduce it in the returned report. The embedded copy is identified by its source Git blob SHA. The canonical specification file remains authoritative if a discrepancy is found. The template is not itself a source of system requirements and MUST NOT be treated as normative system content.  
+**Submission-format and self-contained source package:** `9_INDEPENDENT_REVIEW_REPORT_TEMPLATE__IR_TEMPLATE.md` is mandatory for report structure and contains the complete Version 2.0.0 specification as Appendix Z, copied from `005_MSS_V2.md`. Provide the same complete file to both reviewers. Appendix Z is supplied source material, not report content; do not reproduce it in the returned report. The embedded copy is identified by its source Git blob SHA. The canonical specification file remains authoritative if a discrepancy is found. The template is not itself a source of system requirements and MUST NOT be treated as normative system content.  
 **Rule:** Do not assume that an issue is real merely because Item 7 (REV-V2) says so. Verify it in the master and sources. Do not assume that an issue is absent merely because Item 7 (REV-V2) does not mention it.
 
 The complete Version 2 specification is also embedded in Appendix Z of the mandatory report-template file. Reviewers must inspect all sections, appendices, inherited text and v2 successor amendments in that complete source. The canonical repository file remains the source of truth; compare the embedded copy with its recorded source blob SHA. If the AI platform cannot reliably process the entire file, the reviewer must say so, identify what was not read, and request or process the missing portions. It must not claim an exhaustive review of material it did not inspect.
