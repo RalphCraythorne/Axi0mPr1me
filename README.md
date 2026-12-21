@@ -26,7 +26,7 @@ For the complete, logically separated package, see [Axi0mPr1me_MASTER_DOCUMENT_V
 8. [Specification history README](specification-history/README.md).
 9. Archive README records: [archive index](archive/README.md), [superseded archive index](archive/superseded/README.md) and [source-evidence index](archive/source-evidence/README.md).
 10. Package control and status — recorded in Section 10 of the consolidated master document.
-11. [Mandatory reviewer report template](Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md) — required Markdown format for both independent reports and adjudication.
+11. [Mandatory reviewer report template and complete source package](Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md) — required Markdown format, owner-declared IP/limited-use notice, and complete Version 2.0.0 DRAFT specification embedded verbatim in Appendix Z.
 12. [Execution Procedures](file_git_execution_procedures/README.md) — mandatory execution and Git synchronisation conventions for all managed executable and automation artefacts, including mandatory shared two-way Git synchronisation after every managed executable or automation run; see [File Git Execution Procedures](file_git_execution_procedures/FILE_GIT_EXECUTION_PROCEDURES.md).
 13. [Repository Tools](tools/README.md) — managed PowerShell tools stored under `tools/\` and mirrored to local `Z:\tools\`.
 
@@ -38,7 +38,7 @@ The consolidated master document reproduces Documents 1–6 in full and includes
 - Reviewer B: `Axi0mPr1me_V2_DRAFT_INDEPENDENT_REVIEW_B.md`
 - Later cross-review: `Axi0mPr1me_V2_DRAFT_CROSS_REVIEW_ADJUDICATION.md`
 
-All three must be complete UTF-8 Markdown files using the mandatory report template. The template is the sole canonical report outline; Document 6 supplies the review mission and finding-record details, not a competing outline. Reviewers may add relevant analysis, tables, diagrams and appendices; the common format does not restrict investigative creativity or scope. A chat-only answer is not a complete submission.
+All three must be complete UTF-8 Markdown files using the mandatory report template. The template is the sole canonical report outline and is now a self-contained review package: Appendix Z contains the complete Version 2.0.0 DRAFT specification, with its source Git blob SHA recorded. The owner-declared authorship, ownership and limited-use notice applies. Reviewers must not reproduce Appendix Z in their submitted report. Document 6 supplies the review mission and finding-record details, not a competing outline. Reviewers may add relevant analysis, tables, diagrams and appendices; the common format does not restrict investigative creativity or scope. A chat-only answer is not a complete submission.
 
 ## Implementation and release status
 
