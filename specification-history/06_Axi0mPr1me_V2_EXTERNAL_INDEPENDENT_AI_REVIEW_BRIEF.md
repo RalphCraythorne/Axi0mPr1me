@@ -1,8 +1,8 @@
-# Axi0mPr1me — Version 2.0.0 External Independent AI Review Brief and Prompts
+# Axi0mPr1me — Version 2.0.0 DRAFT External Independent AI Review Brief and Prompts
 
 **Document number:** 06  
 **Document type:** External review protocol, evidence instructions and copy-ready prompts  
-**Review target:** Axi0mPr1me Master System Specification v2.0.0  
+**Review target:** Axi0mPr1me Master System Specification v2.0.0 DRAFT  
 **Review status:** REVIEW REQUEST PREPARED — NOT YET SENT; NO EXTERNAL REVIEW COMPLETED  
 **Prepared:** 2026-12-21  
 **Related documents:** Documents 1–5 in this repository sequence
@@ -11,7 +11,7 @@
 
 ## 1. Purpose
 
-This document prepares two independent AI reviewers to conduct a rigorous, evidence-backed review of Axi0mPr1me Version 2.0.0.
+This document prepares two independent AI reviewers to conduct a rigorous, evidence-backed review of Axi0mPr1me Version 2.0.0 DRAFT.
 
 The goal is not to obtain agreement, praise or a superficial summary. The goal is to discover defects, contradictions, unsafe assumptions, missing requirements, implementation barriers, security weaknesses, untestable claims and taxonomy problems before Version 2 is considered for ratification or implementation qualification.
 
@@ -27,7 +27,7 @@ Provide each reviewer with the same source set:
 |---|---|---|
 | 1 | [Document 1 — Version 1.0.1 predecessor](../archive/predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md) | Last ratified predecessor baseline and inherited requirements |
 | 2 | [Document 2 — Findings prompting Version 2](02_Axi0mPr1me_MASTER_SPECIFICATION_FINDINGS_PROMOTING_TO_V2.md) | Original reasons for the successor |
-| 3 | [Document 3 — Version 2.0.0 master specification](../Axi0mPr1me_MASTER_SPECIFICATION.md) | Primary review target; complete draft specification |
+| 3 | [Document 3 — Version 2.0.0 DRAFT master specification](../Axi0mPr1me_MASTER_SPECIFICATION.md) | Primary review target; complete draft specification |
 | 4 | [Document 4 — Version 2 domain/family findings](04_Axi0mPr1me_MASTER_SPECIFICATION_v2_FINDINGS.md) | Earlier ontology and coverage findings |
 | 5 | [Document 5 — Comprehensive review findings](05_Axi0mPr1me_MASTER_SPECIFICATION_v2_COMPREHENSIVE_REVIEW_FINDINGS.md) | Recoverable earlier commentary and expanded internal review |
 
@@ -407,7 +407,7 @@ Act as an independent senior systems architect, formal-specification engineer, A
 
 **MISSION**
 
-Conduct an exhaustive, independent and adversarial review of Axi0mPr1me Master System Specification Version 2.0.0. The complete v2 master is the primary target. Read all of it, including inherited predecessor clauses, appendices and the successor amendment. Also read the v1.0.1 predecessor, Documents 2 and 4, and Document 5.
+Conduct an exhaustive, independent and adversarial review of Axi0mPr1me Master System Specification Version 2.0.0 DRAFT. The complete v2 master is the primary target. Read all of it, including inherited predecessor clauses, appendices and the successor amendment. Also read the v1.0.1 predecessor, Documents 2 and 4, and Document 5.
 
 Document 5 contains earlier review findings. Treat it only as context. Do not simply repeat it, agree with it, or limit your review to its list. Independently challenge every material statement in it. Find additional defects it missed.
 
@@ -575,7 +575,7 @@ The following official sources were verified as useful starting points during pr
 
 1. Document 1 — Version 1.0.1 predecessor specification (archived).
 2. Document 2 — Findings prompting Version 2.
-3. Document 3 — Version 2.0.0 master specification (primary review target).
+3. Document 3 — Version 2.0.0 DRAFT master specification (primary review target).
 4. Document 4 — Version 2 domain/family findings.
 5. Document 5 — Comprehensive engineering, specification and assurance review findings.
 6. **Document 6 — this external independent AI review brief and prompts.**
