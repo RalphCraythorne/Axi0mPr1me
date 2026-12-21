@@ -57,7 +57,7 @@ The strongest improvements are:
 
 However, Version 2 is **not yet ready for ratification or implementation qualification**. The most important immediate defect is a confirmed conflict in normative-language rules between the inherited body and the v2 amendment. Several other rules remain insufficiently operationalized: closed status enums and their aggregation, classifier confidence/ambiguity policy, source/reviewer independence, receipt trust, exact causal/evidence semantics, deterministic replay under concurrency and time, and the complete threat model.
 
-The current status remains: **DRAFT — NOT RATIFIED — NOT IMPLEMENTATION-QUALIFIED.**
+The current status remains: **DRAFT — NOT RATIFIED — NOT IMPLEMENTATION-QUALIFIED.** This assessment is a dated review snapshot; later controlled revisions may resolve individual findings without changing the historical record of what was found.
 
 ## 4. Consolidated findings
 
@@ -65,7 +65,8 @@ The current status remains: **DRAFT — NOT RATIFIED — NOT IMPLEMENTATION-QUAL
 
 **Severity:** HIGH  
 **Category:** Normative consistency / specification governance  
-**Status:** CONFIRMED TEXTUAL ISSUE  
+**Status at original review:** CONFIRMED TEXTUAL ISSUE  
+**Current disposition (2026-12-21):** RESOLVED IN THE CURRENT DRAFT REVISION; see §11.1. The finding remains in this document as historical evidence.
 **Locations:** Document control, “Normative language”; Appendix E; §V2.1.
 
 The inherited master says only five normative words are used: MUST, MUST NOT, SHOULD, SHOULD NOT and MAY. The inherited Appendix E records the same five-word rule as a predecessor decision. The v2 amendment §V2.1 then declares eight normative terms by adding REQUIRED, SHALL and SHALL NOT.
@@ -615,13 +616,27 @@ The following cannot be settled by this document review alone:
 
 ## 9. Conclusion
 
-Version 2 has a stronger and more explicit engineering structure than v1.0.1, but it still contains at least one confirmed normative-text conflict and multiple material specification gaps. The production ontology, production activation matrix, trust configuration, runtime implementation and independent qualification remain unproved or unavailable.
+At the time this review was prepared, Version 2 contained the normative-text conflict recorded in F05-01 and multiple material specification gaps. The current draft revision records a proposed resolution to F05-01; reviewers must verify that resolution in the exact reviewed commit. The production ontology, production activation matrix, trust configuration, runtime implementation and independent qualification remain unproved or unavailable.
 
 The correct next step is independent adversarial review by two reviewers who receive the complete v2 master, the predecessor, the earlier findings and this consolidated review. They must perform their own analysis and research, challenge this document as well as the specification, and return evidence-backed findings. Their agreement is not itself proof; conflicts must be adjudicated and material findings converted into controlled specification changes and tests.
 
 **No external AI review has yet been submitted or completed.** Document 6 provides the review protocol and prompts.
 
 ---
+
+## 11. Current disposition ledger — 2026-12-21
+
+This ledger supplements the historical findings above. It does not erase or rewrite what was observed at the original review date.
+
+### 11.1 F05-01 — normative keyword conflict
+
+**Current disposition:** RESOLVED IN CURRENT DRAFT TEXT; NOT YET INDEPENDENTLY VALIDATED.
+
+The current `Axi0mPr1me_MASTER_SPECIFICATION.md` adopts one five-keyword vocabulary throughout: MUST, MUST NOT, SHOULD, SHOULD NOT and MAY. Its V2.1 amendment explicitly rejects REQUIRED, SHALL and SHALL NOT as additional normative keywords and applies the same rule to inherited text and successor amendments. This is a textual correction only. A whole-document automated scan and independent reviewer confirmation remain required before the issue can be considered fully closed for ratification.
+
+### 11.2 Findings that remain open
+
+F05-02 through F05-26 remain findings for independent verification. No status is upgraded merely because this package was edited. In particular, the enum/aggregation model, partial-run promotion policy, classifier ambiguity, ontology completeness, 3,072-cell production matrix, source independence, cryptographic trust profile, replay/concurrency, persistence/recovery, record interchange schema, security threat model, test oracles, traceability, learning/data governance, capability thresholds, jurisdictional applicability, platform qualification and migration completeness remain open unless separately evidenced and formally dispositioned.
 
 ## 10. Document sequence
 
