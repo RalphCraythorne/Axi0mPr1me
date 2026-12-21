@@ -112,7 +112,7 @@ The review covered the 25 repositories visible to the connected GitHub account: 
 
 ### 7.1 Exact comparison target
 
-The canonical comparison target is Item 5 — [MSS_V2](https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/005_MSS_V2.md). This standalone file is the proposed normative Version 2.0.0 master specification. Its status remains DRAFT, NOT RATIFIED and NOT IMPLEMENTATION-QUALIFIED. Item 3 — MSS_V1 remains the last approved build baseline. The former consolidated reading package used in the initial comparison has been removed from the current tree because it duplicated the source documents; its historical Git objects remain in repository history.
+The canonical comparison target is Item 005 — [MSS_V2](https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/005_MSS_V2.md). This standalone file is the proposed normative Version 2.0.0 master specification. Its status remains DRAFT, NOT RATIFIED and NOT IMPLEMENTATION-QUALIFIED. Item 003 — MSS_V1 remains the last approved build baseline. The former consolidated reading package used in the initial comparison has been removed from the current tree because it duplicated the source documents; its historical Git objects remain in repository history.
 
 The Version 2 baseline fixes the core at ten record fields, six SPINES, 29 SKILLS, four ORCS, 39 canonical engines, 39 execution positions, 128 domains, 15 families, two modes, seven promotion gates and one ARC ORC controller. Its 128 × 24 activation matrix and 39-position criticality table are separate controlled artefacts. Those invariants are retained.
 
