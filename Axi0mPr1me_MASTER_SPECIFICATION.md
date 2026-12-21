@@ -60,7 +60,7 @@ The earlier Library source file named `AXI0MPR1ME_MASTER_SPECIFICATION_v1_0_1_CO
 
 ### Normative language
 
-Only five normative words are used: **MUST**, **MUST NOT**, **SHOULD**, **SHOULD NOT**, and **MAY**. They have their ordinary standards meanings. No other word is a defined normative keyword in this specification.
+Exactly five normative keywords are permitted throughout this specification: **MUST**, **MUST NOT**, **SHOULD**, **SHOULD NOT**, and **MAY**. They have the meanings assigned by RFC 2119 and RFC 8174 when, and only when, they appear in all capitals. The terms **REQUIRED**, **SHALL**, and **SHALL NOT** are not normative keywords in this specification and MUST NOT be used as substitutes. Ordinary-language uses, quotations and historical source text do not create additional normative keywords; where they could be mistaken for a requirement, they MUST be clearly identified as quoted or historical.
 
 ### Governing principles
 
@@ -1830,7 +1830,7 @@ This document is a draft. It does not become the ratified production authority u
 
 ## V2.1 Normative terms
 
-The terms MUST, MUST NOT, REQUIRED, SHALL, SHALL NOT, SHOULD, SHOULD NOT and MAY are normative. MUST/MUST NOT indicate mandatory conformance. SHOULD/SHOULD NOT indicate a justified recommendation. MAY indicates an allowed option. A deviation from a MUST requires an explicitly approved versioned exception and cannot silently alter canonical architecture.
+The single normative vocabulary for this complete successor specification is **MUST**, **MUST NOT**, **SHOULD**, **SHOULD NOT**, and **MAY**. These terms are interpreted in accordance with RFC 2119 and RFC 8174 when used in all capitals. `REQUIRED`, `SHALL` and `SHALL NOT` are not normative keywords here and MUST NOT be used to express a requirement or recommendation. This rule applies to inherited text and successor amendments alike; the v2 amendment does not introduce a second vocabulary. A deviation from a MUST requires an explicitly approved, versioned exception and cannot silently alter canonical architecture. The inherited Version 1.0.1 decision recorded in Appendix E is retained as historical lineage and is also the vocabulary adopted by this successor draft.
 
 ## V2.2 Frozen architecture
 
