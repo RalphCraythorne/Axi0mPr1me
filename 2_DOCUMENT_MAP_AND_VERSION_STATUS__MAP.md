@@ -69,6 +69,8 @@ The numbered migration covers all tracked entries in the Axi0mPr1me `main` tree 
 
 The wider local drive and other Git repositories have not yet been migrated. Do not claim that the entire operating structure is numbered or synchronised until that separate inventory and reconciliation is complete.
 
+**Fixed-width numbering transition:** Item 1 now permits and requires one global fixed-width, zero-padded numeric format (minimum three digits). The final digit width, complete Z-drive ordering and protected-name exceptions remain pending a full read-only inventory and owner approval. Existing paths are not to be partially renamed before that plan is approved.
+
 ---
 
 **Start with Item 1. Use this page to navigate.**
