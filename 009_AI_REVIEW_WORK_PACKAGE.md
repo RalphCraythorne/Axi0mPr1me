@@ -2190,7 +2190,7 @@ Those claims require separate evidence and approval. This section is part of the
 
 The complete canonical Item 014 source follows. It is embedded verbatim as a review input. Its canonical location remains 014_EXECUTION_AND_GIT_PROCEDURE.md.
 
-# 014_FILE_GIT_EXECUTION_AND_SYNCHRONISATION_PROCEDURE__OPS_GIT_EXEC
+# 014_EXECUTION_AND_GIT_PROCEDURE
 
 **Item number:** 014  
 **Short reference:** `OPS-GIT-EXEC`  
