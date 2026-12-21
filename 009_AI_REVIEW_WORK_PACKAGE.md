@@ -110,7 +110,7 @@ The complete canonical Item 005 source follows. It is embedded verbatim as a rev
 | Version | 2.0.0 |
 | Approval authority | Axi0mPr1me repository owner |
 | Ratification/effective date | 2026-12-21 |
-| Approval evidence | Explicit owner direction in the ChatGPT conversation to treat Item 5, MSS-V2.0.0, as the operative ratified authority for current Axi0mPr1me work. |
+| Approval evidence | Explicit owner direction in the ChatGPT conversation to treat Item 5, MSS_V2, as the operative ratified authority for current Axi0mPr1me work. |
 | Ratification scope | Version 2.0.0 is the governing system specification for current development and supersedes Version 1.0.1 as the current architecture/requirements authority. |
 | Implementation authority | Development may proceed against this specification, subject to its normative requirements and phase gates. |
 | Production/release authority | Not granted by this ratification. Runtime qualification, controlled artefacts, independent evidence and release gates remain mandatory. |
@@ -138,7 +138,7 @@ The preceding ratification record applies only to Version 1.0.1 and is retained 
 
 | Version | Status and relationship |
 |---|---|
-| `1.0.0` | Initial owner-ratified build baseline, published on 2026-12-20. Its exact published bytes are preserved at `HISTORICAL_REFERENCE/19_OLD_MASTER_SYSTEM_SPECIFICATION_V1_0_0_REPLACED_BY_V1_0_1.md`. |
+| `1.0.0` | Initial owner-ratified build baseline, published on 2026-12-20. Its exact published bytes are preserved at `HISTORICAL_REFERENCE/019_MSS_V1_PREDECESSOR.md`. |
 | `1.0.1` | Owner-ratified predecessor baseline. It preserves the v1.0.0 architecture and adds explicit validation, audit-namespace, aggregation, schema-freeze and build-runner requirements. It is superseded as the current governing specification by owner-ratified Version 2.0.0. |
 
 The earlier Library source file named `AXI0MPR1ME_MASTER_SPECIFICATION_v1_0_1_CORRECTED.md` was an unratified technical draft used as source material. It is not the repository-published v1.0.1 document and has no separate normative authority.
@@ -1922,7 +1922,7 @@ The repository archive retains previous working drafts byte-for-byte where those
 **Version:** 2.0.0  
 **Status:** OWNER-RATIFIED — ENGINEERING RESOLUTIONS INCORPORATED; IMPLEMENTATION NOT QUALIFIED  
 **Predecessor:** Axi0mPr1me Master Specification v1.0.1  
-**Repository item:** Item 5 (MSS-V2.0.0). This document supersedes the prior Version 2.0.0 status.  
+**Repository item:** Item 005 (MSS_V2). This document supersedes the prior Version 2.0.0 status.  
 **Change rationale:** See Item 004 (MSS_V1 findings), *Axi0mPr1me Master Specification — Findings Prompting Version 2*.
 
 ## V2.0.0 authority and precedence
@@ -2203,7 +2203,7 @@ The complete canonical Item 014 source follows. It is embedded verbatim as a rev
 
 ## 0. Authority and precedence — NON-NEGOTIABLE
 
-1. The owner has ratified Item 5, `MSS-V2.0.0`, as the operative system authority for current Axi0mPr1me work. Item 3 is historical only and MUST NOT govern new development.
+1. The owner has ratified Item 5, `MSS_V2`, as the operative system authority for current Axi0mPr1me work. Item 3 is historical only and MUST NOT govern new development.
 2. Item 3, Version 1.0.1, is retained for historical provenance only. It is not the governing architecture for new work under this owner direction.
 3. Item 5 governs system architecture and requirements. Item 1 governs numbering, naming and permanent file identity. This Item 14 governs execution, file handling, provenance, migration and Git operations. The execution manifest records what actually happened; it does not create competing rules.
 5. Where these documents conflict, stop and record the conflict. Apply this precedence: owner-approved direction for the specific issue; Item 5 for system requirements; Item 1 for numbering and naming; Item 14 for execution mechanics. Do not silently reconcile a material conflict by guessing.
