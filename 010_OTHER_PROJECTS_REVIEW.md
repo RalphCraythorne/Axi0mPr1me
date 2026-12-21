@@ -112,7 +112,7 @@ The review covered the 25 repositories visible to the connected GitHub account: 
 
 ### 7.1 Exact comparison target
 
-The canonical comparison target is Item 005 — [MSS_V2](https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/005_MSS_V2.md). This standalone file is the proposed normative Version 2.0.0 master specification. Its status remains DRAFT, NOT RATIFIED and NOT IMPLEMENTATION-QUALIFIED. Item 003 — MSS_V1 remains the last approved build baseline. The former consolidated reading package used in the initial comparison has been removed from the current tree because it duplicated the source documents; its historical Git objects remain in repository history.
+The canonical comparison target is Item 005 — [MSS_V2](https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/005_MSS_V2.md). This standalone file is the owner-ratified operative MSS_V2 master specification. Implementation qualification remains separate. Item 003 — MSS_V1 is the historical predecessor only. The former consolidated reading package used in the initial comparison has been removed from the current tree because it duplicated the source documents; its historical Git objects remain in repository history.
 
 The Version 2 baseline fixes the core at ten record fields, six SPINES, 29 SKILLS, four ORCS, 39 canonical engines, 39 execution positions, 128 domains, 15 families, two modes, seven promotion gates and one ARC ORC controller. Its 128 × 24 activation matrix and 39-position criticality table are separate controlled artefacts. Those invariants are retained.
 
@@ -169,7 +169,7 @@ Selected primary repository documents were read to validate the integration patt
 - [S0036 control-plane README](https://github.com/RalphCraythorne/tRaXiOm/blob/main/__P_R_O_J_E_C_T_S__/tRaXiOm/S0036_AB0UT_COGNITIVE_CONTROL_PLANE/README_FIRST.md): one entry point, one shared store, approvals, tasks, memory and optional research connectors.
 - [CURN Workbench manifest](https://github.com/RalphCraythorne/curn-workbench/blob/master/CURN_MANIFEST.json): candidate staging, blind testing, qualification, evidence verification and protected-baseline intent.
 - [PCO Execution Gate README](https://github.com/RalphCraythorne/PCO-integrity-suite/blob/main/README.md): AST checks, runtime restrictions and process supervision, together with explicit sandbox limitations.
-- [Axi0mPr1me v2.0.0 draft package](https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/005_MSS_V2.md): exact comparison baseline.
+- [Axi0mPr1me MSS_V2 review package](https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/005_MSS_V2.md): exact comparison baseline.
 
 The current package also includes Section 12, a local-machine execution procedure. That section explicitly classifies itself as an operational workflow instruction, not part of the normative PRIME product specification. Its Git two-way synchronisation instructions are therefore kept separate from the product architecture in this integration review.
 
