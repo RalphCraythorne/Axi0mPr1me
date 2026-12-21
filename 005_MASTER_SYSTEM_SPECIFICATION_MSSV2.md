@@ -1,4 +1,4 @@
-# Axi0mPr1me — Master System Specification V2
+# MASTER SYSTEM SPECIFICATION MSSV2
 
 **Repository item:** 005  
 **Short reference:** `MSSV2`  
