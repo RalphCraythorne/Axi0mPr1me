@@ -11,7 +11,7 @@
 
 ## 1. Purpose and scope
 
-This document records the domain/family findings that prompted and follow the v2.0.0 successor work. It is intentionally separate from the master specification. It does not silently modify the catalogue, create new domains, or approve a production ontology.
+This document records the domain/family findings that prompted and follow the v2.0.0 DRAFT successor work. It is intentionally separate from the master specification. It does not silently modify the catalogue, create new domains, or approve a production ontology.
 
 The review inspected the v1.0.1 master catalogue and its stable-ID table, including §6. The catalogue explicitly labels the 128 names and 15 family counts as the owner-ratified v1.0.0 baseline. IDs are assigned in listed order as FAM-01–FAM-15 and DOM-001–DOM-128. The source itself states that definitions, aliases, classifier precedence and changes belong in a signed ontology registry.
 
@@ -191,4 +191,4 @@ Therefore:
 
 ## 10. Relationship to the master specification
 
-This findings document is Document 4 and follows the v2.0.0 master. It informs a later controlled revision if the ontology audit produces approved changes. It does not itself change the v2.0.0 catalogue or authorize any production matrix entry.
+This findings document is Document 4 and follows the v2.0.0 DRAFT master. It informs a later controlled revision if the ontology audit produces approved changes. It does not itself change the v2.0.0 DRAFT catalogue or authorize any production matrix entry.
