@@ -2,7 +2,7 @@
 
 **Repository item:** 8  
 **Short reference:** `EIR-V2`  
-**Status:** PREPARED FOR TWO INDEPENDENT REVIEWERS — NOT SENT; TARGET IS OWNER-RATIFIED VERSION 2.0.0
+**Status:** PREPARED FOR TWO INDEPENDENT REVIEWERS — NOT SENT; TARGET IS OWNER-RATIFIED MSS_V2
 
 
 **Owner-declared authorship and permitted-use notice:** I, Ralph Craythorne, declare that I created and own the original Axi0mPr1me material authored by me, including the Version 2.0.0 specification. Third-party materials remain subject to their respective rights and licences. The material is provided only for the requested independent technical review. No permission is granted for AI/ML training, pre-training, fine-tuning, model improvement, unrelated model-evaluation or benchmark datasets, scraping, crawling, indexing, harvesting, text-and-data mining, bulk extraction, dataset/corpus creation, republication, redistribution or unrelated commercial reuse. Check each AI service's current terms and settings before upload; this notice cannot technically control service-side retention or override provider terms or applicable law. Do not upload where prohibited training or reuse cannot be ruled out; declare any uncertainty in the review report.
@@ -34,13 +34,13 @@ Provide each reviewer with the same source set:
 |---|---|---|
 | 1 | [Item 003 (MSS_V1) — Version 1.0.1 predecessor](003_MSS_V1.md) | Last ratified predecessor baseline and inherited requirements |
 | 2 | [Item 004 (MSS_V1 findings) — Findings prompting Version 2](004_MSS_V1_FINDINGS_PROMPTING_MSS_V2.md) | Original reasons for the successor |
-| 3 | [Item 005 (MSS_V2) — Version 2.0.0 master specification](005_MSS_V2.md) | Primary review target; complete draft specification |
-| 4 | [Item 006 (MSS_V2_DOMAIN_FINDINGS) — Version 2 domain/family findings](6_V2_DOMAIN_FAMILY_AND_ACTIVATION_MATRIX_FINDINGS__FND_V2_DOMAIN.md) | Earlier ontology and coverage findings |
+| 3 | [Item 005 (MSS_V2) — Version 2.0.0 master specification](005_MSS_V2.md) | Primary review target; complete owner-ratified specification |
+| 4 | [Item 006 (MSS_V2_DOMAIN_FINDINGS) — Version 2 domain/family findings](006_MSS_V2_DOMAIN_FINDINGS.md) | Earlier ontology and coverage findings |
 | 5 | [Item 7 (REV-V2) — Comprehensive review findings](7_COMPREHENSIVE_V2_SPECIFICATION_AND_ENGINEERING_REVIEW__REV_V2.md) | Recoverable earlier commentary and expanded internal review |
 
 **Primary target:** Item 005 (MSS_V2), the owner-ratified operative specification.  
 **Context only:** Documents 1, 2, 4 and 5.  
-**Submission-format and self-contained source package:** `9_INDEPENDENT_REVIEW_REPORT_TEMPLATE__IR_TEMPLATE.md` is mandatory for report structure and contains the complete Version 2.0.0 specification as Appendix Z, copied from `005_MSS_V2.md`. Provide the same complete file to both reviewers. Appendix Z is supplied source material, not report content; do not reproduce it in the returned report. The embedded copy is identified by its source Git blob SHA. The canonical specification file remains authoritative if a discrepancy is found. The template is not itself a source of system requirements and MUST NOT be treated as normative system content.  
+**Submission-format and self-contained source package:** `009_AI_REVIEW_WORK_PACKAGE.md` is the mandatory review assignment and contains complete snapshots of `005_MSS_V2.md` and `014_EXECUTION_AND_GIT_PROCEDURE.md`, together with repository-governance and operating-rule review questions. Give the complete package to each reviewer. The embedded specifications are review snapshots only; Items 005 and 014 remain the canonical authorities. A discrepancy must be resolved in favour of the canonical source, not the embedded copy.  
 **Rule:** Do not assume that an issue is real merely because Item 7 (REV-V2) says so. Verify it in the master and sources. Do not assume that an issue is absent merely because Item 7 (REV-V2) does not mention it.
 
 The complete Version 2 specification is also embedded in Appendix Z of the mandatory report-template file. Reviewers must inspect all sections, appendices, inherited text and v2 successor amendments in that complete source. The canonical repository file remains the source of truth; compare the embedded copy with its recorded source blob SHA. If the AI platform cannot reliably process the entire file, the reviewer must say so, identify what was not read, and request or process the missing portions. It must not claim an exhaustive review of material it did not inspect.
@@ -601,4 +601,4 @@ The following official sources were verified as useful starting points during pr
 Supporting artefacts (not extra numbered technical documents): specification-history README; archive README records; package-control note; and the mandatory Markdown reviewer-report template. The template controls report structure and embeds the full Version 2 draft as Appendix Z for reviewer convenience; it does not amend the specification or create system requirements.
 
 **Review status:** PREPARED — NOT SENT — NOT COMPLETED.  
-**Version 2 status:** DRAFT — NOT RATIFIED — NOT IMPLEMENTATION-QUALIFIED.
+**Historical Version 2 status at preparation:** DRAFT — NOT RATIFIED. Current status: Item 005 (MSS_V2) is owner-ratified; implementation qualification remains separate.
