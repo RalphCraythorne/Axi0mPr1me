@@ -6251,6 +6251,16 @@ The procedure is an operational workflow instruction. It does not amend the norm
 Every managed execution performs a pre-execution reconciliation check and invokes the shared two-way synchronisation controller after its work completes, including handled failure. Compiled or third-party executables use an integrated source-level hook or a verified launcher. Unresolved conflicts, unavailable credentials or missing repository mappings are reported as BLOCKED, PARTIAL or CONFLICT; they are never presented as successful synchronisation.
 
 
+## Mandatory AI/agent instruction
+
+Any AI assistant or coding agent working in Axi0mPr1me MUST first fetch and read the complete canonical procedure from the main branch:
+
+- Repository: RalphCraythorne/Axi0mPr1me
+- Path: file_git_execution_procedures/FILE_GIT_EXECUTION_PROCEDURES.md
+
+This applies before creating, generating, modifying, compiling, packaging, installing, launching or executing managed executable or automation artefacts. A chat summary or cached copy is not a substitute for the current Git document. If it cannot be read, or if the sync controller/repository mapping is unavailable, report BLOCKED/PENDING_SYNC and do not claim automatic synchronisation.
+
+
 ## 12.2 File Git Execution Procedures
 
 **Source file:** `file_git_execution_procedures/FILE_GIT_EXECUTION_PROCEDURES.md`
@@ -6842,6 +6852,34 @@ Before an executable or automation artefact is accepted, classify it as one of:
 - BLOCKED — integration cannot proceed because required controller, mapping, permissions or credentials are unavailable.
 
 No owner-managed executable or automation artefact may be described as fully integrated merely because a sync-related string appears in its source or configuration. The actual finalisation path, return-code handling, conflict behaviour and runtime invocation MUST be inspected and tested. Until the shared controller has been implemented and tested in the target environment, this document defines the required design; it does not prove that existing programs already comply.
+
+
+
+## 17. Mandatory AI/agent discovery and operating instruction
+
+Every AI assistant, coding agent, automation agent or human operator performing managed work in the Axi0mPr1me repository MUST locate and read the current canonical procedure before creating, generating, editing, compiling, packaging, installing, launching or executing an owner-managed executable or automation artefact.
+
+The canonical repository location is:
+
+- Repository: RalphCraythorne/Axi0mPr1me
+- Branch: main
+- Folder: file_git_execution_procedures/
+- Canonical document: FILE_GIT_EXECUTION_PROCEDURES.md
+- Full repository path: file_git_execution_procedures/FILE_GIT_EXECUTION_PROCEDURES.md
+
+The agent MUST:
+
+1. Fetch and read the current document from the repository's main branch, rather than relying only on a previous chat summary, remembered instructions, cached copy or partial excerpt.
+2. Apply the current procedure to all executable and automation artefacts within the requested task scope, including generated child scripts and chain-reaction processes.
+3. Confirm that the shared controller and authoritative repository mapping are actually available and verified before claiming that automatic synchronisation is operational.
+4. Include the required pre-execution reconciliation and post-execution synchronisation call/hook in every managed executable entry point or orchestrator it creates or changes.
+5. Preserve the task's original result and the separate synchronisation result; never hide one with the other.
+6. If the canonical document cannot be fetched/read, the controller is unavailable, a path is unmapped or a permission/credential is missing, stop the affected managed execution or explicitly request an authorised offline exception. Record BLOCKED/PENDING_SYNC; do not silently proceed and claim compliance.
+7. Report which revision/document SHA was read, what files were changed, which executable entry points received sync integration, and whether the sync controller's invocation was actually tested.
+
+The owner may give an instruction such as "Read the File Git Execution Procedures in Axi0mPr1me before doing this work." That instruction identifies this canonical path. It does not replace the requirement for the agent to retrieve and follow the current document from GitHub.
+
+This section is an operating instruction for AI agents and human operators. It is not a claim that all existing repository code has already been updated or that the shared synchronisation controller has already been implemented.
 
 
 ---
