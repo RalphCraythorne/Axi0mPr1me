@@ -23,11 +23,12 @@ For the complete, logically separated package, see [Axi0mPr1me_MASTER_DOCUMENT_V
 
 ## Supporting package artefacts
 
-7. [Specification history README](specification-history/README.md).
-8. Archive README records: [archive index](archive/README.md), [superseded archive index](archive/superseded/README.md) and [source-evidence index](archive/source-evidence/README.md).
-9. [Mandatory reviewer report template](Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md).
+8. [Specification history README](specification-history/README.md).
+9. Archive README records: [archive index](archive/README.md), [superseded archive index](archive/superseded/README.md) and [source-evidence index](archive/source-evidence/README.md).
+10. Package control and status — recorded in Section 10 of the consolidated master document.
+11. [Mandatory reviewer report template](Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md) — required Markdown format for both independent reports and adjudication.
 
-The consolidated master document gives these technical documents and supporting artefacts their own numbered package sections. Package numbering is distinct from technical Document numbering.
+The consolidated master document reproduces Documents 1–6 in full and includes supporting package sections 8–11. Package numbering is distinct from technical Document numbering.
 
 ## Required external-review deliverables
 
