@@ -1,12 +1,12 @@
-# 14_FILE_GIT_EXECUTION_AND_SYNCHRONISATION_PROCEDURE__OPS_GIT_EXEC
+# 014_FILE_GIT_EXECUTION_AND_SYNCHRONISATION_PROCEDURE__OPS_GIT_EXEC
 
-**Item number:** 14  
+**Item number:** 014  
 **Short reference:** `OPS-GIT-EXEC`  
 **Version:** 2.0.0  
 **Status:** OWNER-DIRECTED NON-NEGOTIABLE OPERATING PROCEDURE  
 **Effective owner direction:** 2026-12-21  
 **Repository:** `RalphCraythorne/Axi0mPr1me`  
-**Canonical repository path:** `0014_FILE_GIT_EXECUTION_AND_SYNCHRONISATION_PROCEDURE__OPS_GIT_EXEC.md`  
+**Canonical repository path:** `014_FILE_GIT_EXECUTION_AND_SYNCHRONISATION_PROCEDURE__OPS_GIT_EXEC.md`  
 **Scope:** All managed files, folders, scripts, executables, generated artefacts, migration operations and Git synchronisation workflows.
 
 ## 0. Authority and precedence — NON-NEGOTIABLE
@@ -14,9 +14,9 @@
 1. The owner has ratified Item 5, `MSS-V2.0.0`, as the operative system authority for current Axi0mPr1me work. Item 3 is historical only and MUST NOT govern new development.
 2. Item 3, Version 1.0.1, is retained for historical provenance only. It is not the governing architecture for new work under this owner direction.
 3. Item 5 governs system architecture and requirements. Item 1 governs numbering, naming and permanent file identity. This Item 14 governs execution, file handling, provenance, migration and Git operations. The execution manifest records what actually happened; it does not create competing rules.
-4. Where these documents conflict, stop and record the conflict. Apply this precedence: owner-approved direction for the specific issue; Item 5 for system requirements; Item 1 for numbering and naming; Item 14 for execution mechanics. Do not silently reconcile a material conflict by guessing.
-5. Item 2, the duplicate document map, is retired. Item 1 now contains the sole register, navigation index and status record. No separate document map or competing register may be recreated.
-6. All requirements labelled NON-NEGOTIABLE in this document are mandatory. No agent, script, operator or workflow may waive them without explicit owner authorisation recorded in the execution record.
+5. Where these documents conflict, stop and record the conflict. Apply this precedence: owner-approved direction for the specific issue; Item 5 for system requirements; Item 1 for numbering and naming; Item 14 for execution mechanics. Do not silently reconcile a material conflict by guessing.
+6. Item 002, the duplicate document map, is retired. Item 1 now contains the sole register, navigation index and status record. No separate document map or competing register may be recreated.
+7. All requirements labelled NON-NEGOTIABLE in this document are mandatory. No agent, script, operator or workflow may waive them without explicit owner authorisation recorded in the execution record.
 
 ## 1. One shared execution and synchronisation controller
 
@@ -35,7 +35,7 @@ Do not duplicate divergent Git synchronisation implementations across scripts. A
 
 The shared controller MUST:
 
-1. Read the authoritative Item 1 numbering register and repository mapping.
+1. Read the explanatory Item 000 Y-file where history/rationale matters, then read the authoritative Item 001 numbering register and repository mapping.
 2. Verify repository identity, branch, configured remote, credentials availability and working-tree state without exposing secret values.
 3. Fetch remote changes and compare local and remote states.
 4. Recursively inspect all mapped paths within the declared scope.
@@ -151,7 +151,7 @@ Git does not preserve every Windows filesystem property or act as a disk image. 
 
 ## 7. Numbering and naming
 
-Item 1 is the sole authority for numbering and naming. Every managed file and folder MUST use its registered permanent number padded to exactly three digits, followed by one underscore. This applies at the repository root and at every nested level. Unpadded names and mixed widths are NON-CONFORMING. The leading-zero format is mandatory because GitHub sorts names lexically.
+Item 001 is the sole authority for numbering and naming. Item 000 is the explanatory history register and does not allocate numbers or duplicate the register. Every managed file and folder MUST use its registered permanent number padded to exactly three digits, followed by one underscore. This applies at the repository root and at every nested level. Unpadded names and mixed widths are NON-CONFORMING. The leading-zero format is mandatory because GitHub sorts names lexically.
 
 1. Permanent numeric identities MUST NOT change. Adding or changing zero-padding is a display-name change only and MUST preserve each item's identity.
 2. The owner has authorised the current repository structural rename. Apply the exact three-digit names registered in Item 1. After this migration, preserve names unless a separate approved rename plan exists.
@@ -236,10 +236,244 @@ A chat summary, remembered filename or stale local copy is not a substitute for 
 Repository: `RalphCraythorne/Axi0mPr1me`  
 Repository URL: `https://github.com/RalphCraythorne/Axi0mPr1me`  
 Numbering rule/register: `001_UNIVERSAL_NUMBERING_AND_NAMING_STANDARD__UNR.md`  
-Document map: `2_DOCUMENT_MAP_AND_VERSION_STATUS__MAP.md`  
+Document map: `000_PROJECT_HISTORY_AND_DOCUMENT_RATIONALE__Y_FILE.md` (history) and `001_UNIVERSAL_NUMBERING_AND_NAMING_STANDARD__UNR.md` (sole register)  
 Operative master specification by owner direction: `005_MASTER_SYSTEM_SPECIFICATION_V2_0_0__MSS_V2_0_0.md`  
-Execution procedure: `0014_FILE_GIT_EXECUTION_AND_SYNCHRONISATION_PROCEDURE__OPS_GIT_EXEC.md`
+Execution procedure: `014_FILE_GIT_EXECUTION_AND_SYNCHRONISATION_PROCEDURE__OPS_GIT_EXEC.md`
+
+
+## 14. Complete script authoring and local execution standard — NON-NEGOTIABLE
+
+This section governs the complete lifecycle of every managed script, not merely its Git publication. It applies to PowerShell, Python, Bash/sh, batch/CMD and other executable formats. Language-specific rules MUST be adapted to the runtime without weakening the common controls.
+
+### 14.1 Before writing a script
+
+The authoring agent/operator MUST:
+
+1. Read current Items 000 (history where relevant), 001 (identity/naming), 005 (system requirements where applicable) and this complete Item 014 from the target branch.
+2. Establish the actual operating system, shell/runtime and version. Do not assume PowerShell 7 when Windows PowerShell 5.1 compatibility is required.
+3. Identify the script's purpose, inputs, outputs, side effects, privilege needs, execution roots, exclusions and dependencies.
+4. Identify whether the script is a one-off, reusable tool, generator, migration utility, validator, synchronisation component or child process.
+5. Define the failure states, recovery path, logging, verification method and exit-code contract before implementing mutation.
+6. Check the Item 001 register before allocating the script's permanent identity. Do not invent or reuse a number.
+7. Produce a complete runnable script and invocation example. Do not provide disconnected fragments where a complete executable is requested.
+
+### 14.2 Script filename and path
+
+Every managed script MUST:
+
+- Use its permanent Item 001 identity as exactly three leading digits, one underscore, then a meaningful description.
+- Retain the correct language extension, such as `.ps1`, `.py`, `.sh` or `.cmd`.
+- Use a name that describes its actual job, not a vague label such as `script`, `final`, `new` or `latest`.
+- Be saved only to an approved, recorded local path and, when Git-managed, an explicitly recorded repository-relative path.
+- Have one canonical maintained source. Copies in other locations MUST be identified as mirrors, deployment copies or generated instances; they must not become competing authorities.
+- Never overwrite an existing different script merely because the filename matches. Preserve both and report CONFLICT.
+
+Do not add an unapproved second sequence, category prefix or ad hoc version counter. If multiple versions must coexist, allocate distinct permanent identities or use a documented version field within the filename as permitted by Item 001.
+
+### 14.3 Required script header
+
+Every managed script MUST begin with a structured header, expressed in comments using the syntax of its language. At minimum it MUST state:
+
+- Canonical script name and permanent item number.
+- Purpose and scope.
+- Version/revision.
+- Status (for example, DRAFT, ACTIVE, DEPRECATED).
+- Authoring/ownership attribution when known; otherwise UNKNOWN.
+- Creation date and last substantive update date, where known.
+- Supported operating system, shell/runtime and minimum version.
+- Compatibility target (PowerShell 5.1 by default on Windows unless a justified exception is approved).
+- Exact invocation examples and required parameters.
+- Inputs, outputs and side effects.
+- Required permissions and dependencies.
+- Local canonical path and Git repository-relative path, with UNKNOWN/NOT_REGISTERED where not yet established.
+- Applicable authority documents and their versions/commit references when available.
+- Logging and manifest locations/policy.
+- Synchronisation-controller integration point.
+- Safety statement describing destructive or externally visible operations and approval requirements.
+
+A header MUST describe the actual script. Do not claim compatibility, tests, approvals or capabilities that have not been verified.
+
+### 14.4 Required body structure and explanatory comments
+
+A managed script MUST be organised into clearly labelled functional sections appropriate to its language. A typical structure is:
+
+1. Header and purpose.
+2. Strict mode/runtime configuration and encoding.
+3. Parameters and validated configuration.
+4. Prerequisite and environment checks.
+5. Authority, repository and path discovery.
+6. Execution ID, logging and initial manifest.
+7. Pre-run inventory and dry-run/preview.
+8. Approval gate for mutation.
+9. Core operations, divided into named functions.
+10. Per-operation verification and evidence capture.
+11. Error handling and recovery.
+12. Final reconciliation and synchronisation.
+13. Manifest/report finalisation.
+14. Exit-code/result summary.
+
+Each non-trivial function MUST have a comment-based explanation stating its purpose, inputs, outputs, side effects and important failure behaviour. Comments MUST explain why a non-obvious decision exists, not merely restate the next line of code.
+
+Use meaningful variable and function names. Avoid unexplained magic values, hidden global state, opaque abbreviations, silent exception suppression and broad catch blocks that conceal failure. Keep configuration separate from operational logic. Validate untrusted paths and input data. Quote/escape paths and arguments correctly for the target runtime.
+
+### 14.5 Runtime, safety and execution behaviour
+
+Scripts MUST:
+
+- Declare or enforce the expected runtime and fail early with a clear diagnostic when prerequisites are absent.
+- Use deterministic input handling and explicit character encoding.
+- Validate paths, permissions, free space where relevant, repository identity and expected starting state.
+- Default to non-destructive preview/dry-run when an operation could overwrite, delete, move or publish user data.
+- Require explicit approval for destructive or externally visible mutations unless a previously approved unattended policy explicitly covers the exact operation.
+- Use structured error handling and preserve the original error details.
+- Avoid writing secrets, tokens, credentials or sensitive values to console output, logs, manifests or Git.
+- Use bounded retries only for transient failures and re-check state before retrying.
+- Return documented exit codes that distinguish success, partial completion, validation failure, conflict, blocked prerequisites and execution failure.
+- Run finalisation/reconciliation on success and on handled failure; do not let a cleanup error conceal the primary failure.
+- Never convert an incomplete scan or failed verification into PASS.
+
+### 14.6 Required footer and end-of-script contract
+
+Every managed script MUST end with a clearly identified finalisation section. It MUST:
+
+1. Capture the final status and preserve the primary failure if one occurred.
+2. Close/flush logs and persist the final manifest.
+3. Record generated files and their exact paths.
+4. Record verification results and outstanding differences.
+5. Attempt the authorised synchronisation/reconciliation step, or record why it was BLOCKED/NOT_AVAILABLE.
+6. Print a concise human-readable result with execution ID, status, key output paths and unresolved work.
+7. Return the documented process exit code.
+
+A footer comment MUST identify the end of the canonical script and, where practical, repeat its permanent item number and version. The footer is not a substitute for executable finalisation logic. Do not place important cleanup or synchronisation only in a comment.
+
+### 14.7 Commentary, explanations and operator-facing messages
+
+Console commentary and generated documentation MUST be useful to an operator who did not write the script.
+
+- Explain what stage is running and what it is checking or changing.
+- Distinguish preview from mutation.
+- State the scope and destination before consequential operations.
+- Report counts and exact paths where available.
+- Explain why an item was skipped, blocked or treated as a conflict.
+- Identify whether a result is observed, intended or unverified.
+- Do not print success messages before verification.
+- Avoid vague messages such as "done" when only one phase completed.
+- Do not flood the console with every low-level event; keep detailed diagnostics in logs and provide a concise summary.
+- Use consistent status vocabulary: PASS, FAIL/FAILED, PARTIAL, BLOCKED, CONFLICT, NOT_TESTED, NOT_PROVED, UNKNOWN and NOT_AVAILABLE.
+- Human-readable commentary MUST agree with the machine-readable manifest and exit code.
+
+### 14.8 Logs, manifests and generated reports
+
+Each non-trivial run MUST create a unique execution ID and durable manifest before mutation. Logs and reports MUST be collision-safe and MUST NOT overwrite prior evidence. They MUST identify the generating script, version, execution ID, timestamp/time zone, source scope, output path, repository mapping and verification status.
+
+Use structured machine-readable output (for example JSON or CSV) when downstream processing is expected, and a readable summary for operators. Record errors and skipped items, not only successful operations. A generated report MUST not imply that a test, remote read-back or full scan occurred unless it did.
+
+### 14.9 Generated scripts and chained automation — NON-NEGOTIABLE
+
+A script that creates, modifies or emits another executable is a **generator** and MUST preserve the current operating contract in every generated child.
+
+The generator MUST:
+
+1. Read the current Item 001 naming register and Item 014 rules before generating.
+2. Allocate or reserve each child's permanent identity through the controlled register process; never independently invent a sequence.
+3. Emit the child's correct three-digit filename, extension, header, body structure, explanatory comments and footer.
+4. Include runtime checks, input validation, logging, execution ID and manifest behaviour appropriate to the child's scope.
+5. Include the shared synchronisation-controller integration at the required pre-run and post-run/finalisation points.
+6. Include safe failure handling, conflict preservation and truthful status reporting.
+7. Embed or reference the current approved template/version in a way that can be traced. A generated child MUST NOT silently use an obsolete template.
+8. Record the parent generator identity/version and the template/authority version used to create the child.
+9. Verify the generated file's name, content, parse/static validity where appropriate, and required integration markers before declaring generation complete.
+10. Record generated-child paths and hashes in the parent's manifest.
+
+Every generated child that itself generates another script MUST repeat this process. The rule is transitive through the entire generation chain: parent → child → grandchild. A generated script MUST carry the same current rules forward, not merely the first-generation script.
+
+If the generator cannot read the current rules, allocate a valid identity, or include the shared controller, it MUST stop or emit a clearly marked non-executable draft. It MUST NOT emit an apparently production-ready script that bypasses mandatory controls.
+
+A template update MUST be versioned and applied to future generated outputs. Existing generated scripts MUST be inventoried and assessed for migration; they are not silently assumed to have inherited later template changes.
+
+### 14.10 Shared two-way Git synchronisation contract
+
+The intended operating model is automatic two-way reconciliation between each registered local working repository and its configured Git remote. "Two-way" means both directions are handled:
+
+- **Remote → local:** fetch and safely integrate remote commits/changes into the local repository.
+- **Local → remote:** preserve approved local changes, commit them under the configured policy, push normally and verify the remote read-back.
+
+The controller MUST NOT equate two-way synchronisation with blindly copying one directory over another.
+
+For every run it MUST:
+
+1. Confirm repository identity, local root, remote URL identity (without exposing credentials), branch, current HEAD and upstream tracking.
+2. Inspect staged, unstaged, untracked and ignored state; do not discard or overwrite local uncommitted work.
+3. Fetch remote refs and compare local HEAD, remote-tracking HEAD and merge base.
+4. Identify local-only commits, remote-only commits, shared commits and divergent histories.
+5. Integrate clean fast-forward or non-conflicting changes only under the approved integration policy.
+6. Preserve and report conflicts. Same-path files with different content, case-only collisions and rename/add/delete conflicts MUST never be silently resolved by choosing a side.
+7. Never use force push, hard reset, destructive clean, or implicit checkout that discards user work.
+8. Stage and commit only changes within the declared and authorised scope. Do not automatically commit secrets, credentials, generated noise or unrelated working-tree changes.
+9. Push using normal non-force semantics.
+10. Read back the remote branch and affected file/tree state, then verify commit ancestry and content.
+11. Report local-to-remote and remote-to-local results separately, including files/commits transferred, pending differences and conflicts.
+12. Recover safely after interruption using the execution manifest and a fresh state inspection.
+13. Use a repository-level lock or equivalent concurrency control to prevent two controllers racing.
+14. Operate per repository independently; one successful repository MUST NOT hide another repository's failure.
+
+A clean synchronised state may be reported only when local and remote references are reconciled under the approved policy, no unaccounted changes remain in the declared scope, and remote read-back verification succeeds. Uncommitted local changes may remain preserved, but then the repository is not fully synchronised and the result must say so.
+
+### 14.11 Automatic invocation and coverage
+
+Every managed executable MUST call the shared controller before its work and in finalisation after its work. The controller itself MUST avoid recursive self-invocation and MUST have a documented bootstrap path. Child processes MUST be covered by the controlling execution chain; independently launched child tools MUST invoke the controller themselves.
+
+The design MUST include an independent reconciliation/safety-net mechanism for missed events or interrupted runs. Event-triggered sync alone is insufficient: a scheduled or next-launch reconciliation MUST detect changes missed while the device was offline or the process was terminated.
+
+Do not create multiple inconsistent copies of the controller. Generated tools MUST use the same canonical controller interface/version. If it is unavailable, scripts MUST apply the fail-closed rule in §11 and record the sync as BLOCKED/PENDING_IMPLEMENTATION unless an explicitly approved offline mode applies.
+
+### 14.12 Required synchronisation test matrix
+
+The controller is NOT QUALIFIED until evidence exists for at least these scenarios on a disposable test repository:
+
+| Scenario | Required safe result |
+|---|---|
+| Local clean; remote clean | Confirm reconciled state and read-back. |
+| Local-only committed change | Push normally; verify remote commit and content. |
+| Remote-only committed change | Fetch/integrate locally; verify local content. |
+| Local and remote non-overlapping changes | Integrate both without loss; verify both directions. |
+| Same file changed differently on both sides | Preserve both histories/working data; report CONFLICT; no silent overwrite. |
+| Same filename, different byte content in file migration | Preserve both versions and report conflict. |
+| Uncommitted local modification | Preserve it; do not reset or overwrite. |
+| Untracked local file | Preserve it; stage only if explicitly in approved scope. |
+| Local deletion versus remote modification | Preserve evidence and report conflict. |
+| Network unavailable/offline device | Preserve local work; mark sync BLOCKED/PENDING and retry safely later. |
+| Process interruption during fetch/merge/push | Recover from fresh state and manifest without data loss. |
+| Two concurrent controller starts | Lock/serialize safely; no racing writes. |
+| Authentication failure | No credential disclosure; preserve work; report BLOCKED. |
+| Remote push accepted but read-back fails | PUSHED_NOT_READBACK_VERIFIED; never report full PASS. |
+| Multiple repositories, one failing | Per-repository results; overall PARTIAL/BLOCKED as appropriate. |
+
+Each test record MUST include the exact fixture setup, command, runtime, raw output, resulting local/remote commit IDs, content comparisons and outcome. Tests against a disposable fixture do not by themselves prove production deployment or all-host reliability.
+
+### 14.13 Implementation state and authority to claim completion
+
+The requirements in §§14.1–14.12 define the target operating contract. They do not prove that templates, generators, controller, hooks, scheduler or tests currently exist.
+
+Until implementation is inspected and the test matrix is executed with retained evidence:
+
+- script-template coverage: NOT_PROVED;
+- generated-child propagation: NOT_PROVED;
+- automatic two-way synchronisation: BLOCKED/PENDING_IMPLEMENTATION or NOT_PROVED;
+- independent reconciliation safety net: NOT_PROVED;
+- production-wide reliability: NOT_PROVED.
+
+An implementation report MUST identify the exact source paths, versions, commits, test commands and raw outputs. Static inspection, a successful parse, a zero exit code, or a single happy-path run is not sufficient.
+
+## 15. Required relationship with Item 000 and Item 001
+
+1. Item 000 records why this procedure and its amendments exist. It does not replace operational rules.
+2. Item 001 allocates permanent identities and controls the exact naming format. Item 014 MUST follow it and MUST NOT invent an alternative sequence.
+3. Every material change to this procedure MUST be recorded in Item 000, including the reason, affected sections, authority and resulting commit.
+4. Every newly generated managed script or document MUST be registered according to Item 001 and explained in Item 000 where it is a new numbered item.
+5. Every generator MUST ensure its generated child follows the current Item 001 and Item 014 requirements.
+
 
 ---
 
-**Non-negotiable summary:** every managed file and folder uses the registered three-digit leading-zero name; Item 1 is the sole register; identify every file; record exact local and Git locations separately; inventory before mutation; obtain approval; preserve conflicts; verify before deleting; keep a durable manifest; never claim an unverified operation or synchronisation passed.
+**Non-negotiable summary:** every managed file and folder uses the registered three-digit leading-zero name; Item 001 is the sole register; Item 000 explains history; every script has a documented identity, header, explanatory body, safe execution and finalisation footer; generated scripts propagate the current rules and controller integration transitively; local and remote Git states are reconciled in both directions without data loss; identify every file; record exact local and Git locations separately; inventory before mutation; obtain approval; preserve conflicts; verify before deleting; keep a durable manifest; never claim an unverified operation or synchronisation passed.
