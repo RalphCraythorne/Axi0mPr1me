@@ -1,4 +1,4 @@
-# Axi0mPr1me — Master Specification
+# INDEPENDENT REVIEW S2 — MSSV1 SOURCE
 
 **Document type:** Historical reviewer source — normative system architecture and conformance specification  
 **Version:** MSSV1 (specification text version 1.0.1)  
