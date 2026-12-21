@@ -11,7 +11,7 @@ This is the repository-side location for reusable, owner-managed tools associate
 | Side | Location |
 |---|---|
 | Local Windows tool root | `Z:\tools\` |
-| Repository tool root | `015_TOOLS/\` |
+| Repository tool root | `TOOLS/\` |
 
 The local `Z:\\tools\\` folder and repository Item 15 are intended to represent the same logical tools collection. When the local structure is migrated, both mirrored folder names and their managed contents must use the same registered numbers. Keep matching tool copies at the corresponding relative path and keep their bytes identical. A conflict is preserved and reported; neither side silently overwrites the other.
 
