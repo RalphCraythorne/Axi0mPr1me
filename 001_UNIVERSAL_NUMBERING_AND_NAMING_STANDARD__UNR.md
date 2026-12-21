@@ -1,6 +1,6 @@
 # 001_UNIVERSAL_NUMBERING_AND_NAMING_STANDARD__UNR
 
-**Item number:** 1  
+**Item number:** 001  
 **Short reference:** `UNR`  
 **Status:** ACTIVE — SOLE NUMBERING REGISTER AND NAMING AUTHORITY  
 **Rule class:** NON-NEGOTIABLE  
@@ -102,10 +102,10 @@ No partial renumbering or mixed-width state is permitted at the completion of a 
 
 There is no separate document map and no second numbering register.
 
-- **Item 0 — Y-FILE:** historical explanation and rationale register; explanatory only and not a second current register.
-- **Item 1 — UNR:** sole authority for numbering, naming, permanent identities and the complete document/file register.
-- **Item 5 — MSS-V2.0.0:** operative, owner-ratified master system specification for current Axi0mPr1me architecture and requirements.
-- **Item 14 — OPS-GIT-EXEC:** mandatory execution, provenance, manifest, migration and Git operating procedure.
+- **Item 000 — Y-FILE:** historical explanation and rationale register; explanatory only and not a second current register.
+- **Item 001 — UNR:** sole authority for numbering, naming, permanent identities and the complete document/file register.
+- **Item 005 — MSS-V2.0.0:** operative, owner-ratified master system specification for current Axi0mPr1me architecture and requirements.
+- **Item 014 — OPS-GIT-EXEC:** mandatory execution, provenance, manifest, migration and Git operating procedure.
 - Other documents are findings, reviews, templates, evidence, research, proposals or historical records only to the extent stated in this register and in the document itself.
 
 A filename or number does not grant authority. If a conflict exists, stop and record it; do not silently guess.
@@ -125,7 +125,7 @@ The register below records the Axi0mPr1me repository structure. Item 000 is a sp
 | 6 | FND-V2-DOMAIN | Version 2 domain, family and activation-matrix findings | `006_VERSION_2_DOMAIN_FAMILY_AND_ACTIVATION_MATRIX_FINDINGS__FND_V2_DOMAIN.md` | OPEN FINDINGS |
 | 7 | REV-V2 | Version 2 specification, engineering and assurance review | `007_VERSION_2_SPECIFICATION_ENGINEERING_AND_ASSURANCE_REVIEW__REV_V2.md` | REVIEW FINDINGS — NON-NORMATIVE |
 | 8 | EIR-V2 | External independent review brief and prompts | `008_EXTERNAL_INDEPENDENT_REVIEW_BRIEF_AND_PROMPTS__EIR_V2.md` | PREPARED — NOT SENT; TARGET IS OWNER-RATIFIED VERSION 2.0.0 |
-| 9 | IR-TEMPLATE | Independent review report template; no embedded specification copy | `009_INDEPENDENT_REVIEW_REPORT_TEMPLATE__IR_TEMPLATE.md` | ACTIVE TEMPLATE |
+| 9 | IR-TEMPLATE | Independent review report template; no embedded specification copy | `009_MASTER_AI_REVIEW_WORK_PACKAGE_AND_COMPLETE_SPECIFICATION__AI_REVIEW.md` | ACTIVE TEMPLATE |
 | 10 | PROJECT-REVIEW | Research review of other Git projects and their capabilities | `010_OTHER_GIT_PROJECTS_REVIEW_PURPOSE_AND_CAPABILITIES__PROJECT_REVIEW.md` | INFORMATIVE — NON-NORMATIVE |
 | 11 | PROJECT-INTEGRATION | Former unapproved, duplicated integration package | Not present in current tree | RETIRED — NUMBER RESERVED |
 | 12 | E01 | Original field-to-engine matrix source image | ChatGPT Library: `/Axi0mPr1me/archive/source-evidence/field_engine_matrix.png` | EXTERNAL — NOT IN THIS GIT TREE |
@@ -153,3 +153,12 @@ This repository migration does not prove that the owner's local Z-drive, other G
 ---
 
 **Plain rule: one managed item, one permanent number, one three-digit name, one registered identity and one verified location record.**
+
+
+## 10. New allocation — Item 025
+
+| Number | Short reference | Item and purpose | Canonical path | Status |
+|---|---|---|---|---|
+| 025 | TWO-WAY-SYNC | Shared PowerShell 5.1-compatible controller for local/remote Git reconciliation, safe merge, push and remote read-back | 025_TWO_WAY_GIT_SYNCHRONISATION_CONTROLLER.ps1 | ACTIVE — controller source |
+
+Item 025 is permanently allocated. The next ordinary identity is 026, subject to checking this register before allocation. The controller is mandatory for managed scripts under Item 014.
