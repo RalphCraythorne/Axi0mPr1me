@@ -3760,7 +3760,53 @@ The original Version 1.0.1 master is preserved in [archive/predecessors/](../arc
 
 ---
 
-# 8. PACKAGE CONTROL AND STATUS
+# 8. ARCHIVE README RECORDS
+
+## 8.1 Archive README — `archive/README.md`
+
+# Archive index
+
+The archive preserves predecessor specifications and historical source material. It is not a deletion area.
+
+- [predecessors/](predecessors/) contains Version 1.0.1, the last ratified predecessor build baseline. It remains the last ratified baseline until Version 2.0.0 DRAFT is separately ratified.
+- [superseded/](superseded/) contains Version 1.0.0 and earlier drafts/review material superseded by the Version 1.0.1 ratified baseline.
+- [source-evidence/](source-evidence/) contains provenance notes for the owner-provided field-to-engine source image. The source image itself is recorded as retained in the ChatGPT Library.
+
+The current Version 2.0.0 DRAFT successor candidate is the repository-root [Axi0mPr1me_MASTER_SPECIFICATION.md](../Axi0mPr1me_MASTER_SPECIFICATION.md). It is a draft, not ratified or implementation-qualified.
+
+
+## 8.2 Superseded archive README — `archive/superseded/README.md`
+
+# Superseded specification material
+
+This directory preserves prior working specifications and review records for provenance. They are **not normative**. Version 1.0.1 remains the last ratified build baseline until the Version 2.0.0 DRAFT successor draft is separately ratified; its exact predecessor file is preserved at [../predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md](../predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md).
+
+- `Axi0mPr1me_MASTER_SPECIFICATION_v1_0_0.md` is the exact byte-for-byte copy of the previously published owner-ratified v1.0.0 root specification. It is superseded by v1.0.1.
+- The corrected technical draft labelled v1.0.1 remains historical source material only; it is not the repository-published v1.0.1 maintenance revision.
+- The original reviewer S3 source was not recovered as an exact-byte artifact and is not included here.
+- The prior v0.1.0 owner-directed build baseline and earlier draft/review files remain preserved in this directory. They are historical evidence, not parallel authorities.
+
+The Version 2.0.0 DRAFT document at the repository root is a draft successor, not a ratified authority.
+
+
+## 8.3 Source-evidence archive README — `archive/source-evidence/README.md`
+
+# Field-to-engine source evidence
+
+The owner-provided original `field_engine_matrix.png` is preserved in the ChatGPT Library at:
+
+`/Axi0mPr1me/archive/source-evidence/field_engine_matrix.png`
+
+- Dimensions: 2048 × 716 pixels
+- Size: 191,825 bytes
+- SHA-256: `aa2f6646148f0dd46b36b3f4efa132a66d156485e104ad4f4d5ce5145c2a10f2`
+- Reconciliation: 10/10 field rows match §5; 39/39 legacy engine labels are crosswalked in §5.1.
+- Evidence boundary: this is a field-to-engine eligibility design reference, not the 128 × 24 domain activation matrix and not runtime qualification.
+
+
+---
+
+# 9. PACKAGE CONTROL AND STATUS
 
 This consolidated file is a convenience and review package. The standalone canonical specification at the repository root remains the normative master. If this package and a standalone source document differ, the standalone source document controls until an explicitly approved revision establishes otherwise.
 
