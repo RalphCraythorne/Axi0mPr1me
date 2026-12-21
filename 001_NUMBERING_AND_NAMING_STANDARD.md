@@ -124,7 +124,7 @@ The register below records the Axi0mPr1me repository structure. Item 000 is a sp
 | 5 | MSS_V2 | Master System Specification V2 | `005_MSS_V2.md` | OWNER-RATIFIED — OPERATIVE AUTHORITY |
 | 6 | FND-V2-DOMAIN | Version 2 domain, family and activation-matrix findings | `006_MSS_V2_DOMAIN_FINDINGS.md` | OPEN FINDINGS |
 | 7 | REV-V2 | Version 2 specification, engineering and assurance review | `007_MSS_V2_ENGINEERING_ASSURANCE_REVIEW.md` | REVIEW FINDINGS — NON-NORMATIVE |
-| 8 | EIR-V2 | External independent review brief and prompts | `008_MSS_V2_EXTERNAL_REVIEW_BRIEF.md` | PREPARED — NOT SENT; TARGET IS OWNER-RATIFIED VERSION 2.0.0 |
+| 8 | EIR-V2 | External independent review brief and prompts | `008_MSS_V2_EXTERNAL_REVIEW_BRIEF.md` | PREPARED — NOT SENT; TARGET IS OWNER-RATIFIED MSS_V2 |
 | 9 | AI-REVIEW | Master AI review work package, including complete review snapshots of Items 005 and 014 | `009_AI_REVIEW_WORK_PACKAGE.md` | ACTIVE — NON-NORMATIVE REVIEW PACKAGE |
 | 10 | PROJECT-REVIEW | Research review of other Git projects and their capabilities | `010_OTHER_PROJECTS_REVIEW.md` | INFORMATIVE — NON-NORMATIVE |
 | 11 | PROJECT-INTEGRATION | Former unapproved, duplicated integration package | Not present in current tree | RETIRED — NUMBER RESERVED |
@@ -134,13 +134,13 @@ The register below records the Axi0mPr1me repository structure. Item 000 is a sp
 | 15 | FORMER-TOOLS-CONTAINER | Former numbered tools container; no longer an item | Retired; current folder is `TOOLS/` | RETIRED — NUMBER RESERVED |
 | 16 | TOOLS-INFO | Tools location and purpose | `TOOLS/016_TOOLS_GUIDE.md` | OPERATING GUIDE |
 | 17 | FORMER-HISTORY-CONTAINER | Former numbered historical-reference container; no longer an item | Retired; current folder is `HISTORICAL_REFERENCE/` | RETIRED — NUMBER RESERVED |
-| 18 | MSS-V0.1.0 | Historical Master System Specification Version 0.1.0 | `HISTORICAL_REFERENCE/018_MSS_V0.md` | HISTORICAL |
-| 19 | MSS-V1.0.0 | Historical Master System Specification Version 1.0.0 | `HISTORICAL_REFERENCE/019_MSS_V1_PREDECESSOR.md` | HISTORICAL — SUPERSEDED |
+| 18 | MSS_V0 | Historical Master System Specification V0 | `HISTORICAL_REFERENCE/018_MSS_V0.md` | HISTORICAL |
+| 19 | MSS_V1_OLD | Historical Master System Specification V1 predecessor | `HISTORICAL_REFERENCE/019_MSS_V1_PREDECESSOR.md` | HISTORICAL — SUPERSEDED |
 | 20 | ARCH-DRAFT-01 | Original Part 0–1 architecture draft | `HISTORICAL_REFERENCE/020_ARCHITECTURE_DRAFT_ORIGINAL.md` | HISTORICAL |
 | 21 | ARCH-DRAFT-02 | Corrected Part 0–1 architecture draft | `HISTORICAL_REFERENCE/021_ARCHITECTURE_DRAFT_CORRECTED.md` | HISTORICAL |
 | 22 | REVIEW-2026-12-20 | Git correction review report | `HISTORICAL_REFERENCE/022_GIT_CORRECTION_REVIEW_2026_12_20.md` | HISTORICAL EVIDENCE |
-| 23 | REVIEW-S2 | Independent reviewer S2 Version 1.0.1 original draft | `HISTORICAL_REFERENCE/023_INDEPENDENT_REVIEW_S2_V1.md` | HISTORICAL SOURCE |
-| 24 | REVIEW-S4 | Independent reviewer S4 Version 1.0.1 revised draft | `HISTORICAL_REFERENCE/024_INDEPENDENT_REVIEW_S4_V1.md` | HISTORICAL SOURCE |
+| 23 | REVIEW-S2 | Independent reviewer S2 MSS_V1 original draft | `HISTORICAL_REFERENCE/023_INDEPENDENT_REVIEW_S2_V1.md` | HISTORICAL SOURCE |
+| 24 | REVIEW-S4 | Independent reviewer S4 MSS_V1 revised draft | `HISTORICAL_REFERENCE/024_INDEPENDENT_REVIEW_S4_V1.md` | HISTORICAL SOURCE |
 
 **Next available ordinary number in this repository register:** 026. Special identity `000` is reserved for the Y-file and is not part of the ordinary allocation sequence. The external Item 12 remains part of the permanent sequence. Retired numbers 002 and 011 are not available for reuse.
 
@@ -148,7 +148,7 @@ The register below records the Axi0mPr1me repository structure. Item 000 is a sp
 
 The three-digit, leading-zero naming rule applies to numbered files. Container folders are unnumbered. The complete tracked Git tree on this branch has been renamed to the concise registered file format and read back from GitHub. The former container identities 015 and 017 are retired/reserved and are not reused.
 
-This repository migration does not prove that the owner's local Z-drive, other Git repositories, external Library files or other storage roots have been inventoried or renamed. Those locations remain pending until separately inventoried, reconciled and migrated under Item 14. Do not claim global migration completion from a Git-only change.
+This repository migration does not prove that the owner's local Z-drive, other Git repositories, external Library files or other storage roots have been inventoried or renamed. Those locations remain pending until separately inventoried, reconciled and migrated under Item 014. Do not claim global migration completion from a Git-only change.
 
 ---
 
