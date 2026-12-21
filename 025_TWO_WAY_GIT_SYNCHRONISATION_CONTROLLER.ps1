@@ -14,7 +14,7 @@
     No automated denylist can identify every possible secret.
 
 .PARAMETER RepositoryPath
-    Local Git repository path. Defaults to the parent of the script directory.
+    Local Git repository path. Defaults to the directory containing this script.
 
 .PARAMETER RemoteName
     Git remote. Defaults to origin.
@@ -35,7 +35,7 @@
 param(
     [string]$RepositoryPath = $PSScriptRoot,
     [ValidateNotNullOrEmpty()][string]$RemoteName = 'origin',
-    [string]$ExpectedRemotePattern = '(?i)github\\.com[:/]RalphCraythorne/Axi0mPr1me(?:\\.git)?
+        [string]$ExpectedRemotePattern = '(?i)github\.com[:/]RalphCraythorne/Axi0mPr1me(?:\.git)?$'
 )
 Set-StrictMode -Version 2.0
 $ErrorActionPreference = 'Stop'
