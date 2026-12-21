@@ -2,7 +2,7 @@
 
 **Item:** 009  
 **Status:** ACTIVE — COMPLETE AI REVIEW WORK PACKAGE  
-**Purpose:** One self-contained assignment for AI review of repository governance, Item 014 operations and the complete Item 005 master system specification (MSS_V2).  
+**Purpose:** One self-contained assignment for AI review of repository governance, Item 014 operations and the complete Item 005 master system specification (MSSV2).  
 **Canonical authorities:** Item 001 (naming), Item 005 (system specification), Item 014 (execution/Git).  
 **Snapshot:** Embedded canonical source copies are reproduced below. The canonical files remain Items 005 and 014.
 
@@ -77,14 +77,14 @@ Required output: technical verdict, traceability matrix, prioritised findings wi
 
 # PART C — COMPLETE EMBEDDED ITEM 005 MASTER SYSTEM SPECIFICATION
 
-The following is the complete canonical Item 005 source, embedded verbatim as a review snapshot. Canonical authority remains `005_MSS_V2.md`. Refresh this section whenever Item 005 changes.
+The following is the complete canonical Item 005 source, embedded verbatim as a review snapshot. Canonical authority remains `005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md`. Refresh this section whenever Item 005 changes.
 
-**Source blob SHA:** `056c94a03fe537d44c879c6d7abedfdeadeff4a3`
+**Source blob SHA:** `015c1c61462ad20d5db241fcb09e9abe849c0b71`
 
 # Axi0mPr1me — Master System Specification V2
 
 **Repository item:** 005  
-**Short reference:** `MSS_V2`  
+**Short reference:** `MSSV2`  
 **Status:** OWNER-RATIFIED — OPERATIVE SYSTEM AUTHORITY — IMPLEMENTATION NOT QUALIFIED
 
 
@@ -100,7 +100,7 @@ The following is the complete canonical Item 005 source, embedded verbatim as a 
 **Document number:** 03 in the Version 2 document sequence  
 **Document ID:** AXI0MPR1ME-MASTER-SPECIFICATION-V2  
 **Effective date:** 2026-12-21 — owner ratification direction.  
-**Canonical repository file:** `005_MSS_V2.md`
+**Canonical repository file:** `005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md`
 
 ## Document control and interpretation
 
@@ -112,7 +112,7 @@ The following is the complete canonical Item 005 source, embedded verbatim as a 
 | Version | 2.0.0 |
 | Approval authority | Axi0mPr1me repository owner |
 | Ratification/effective date | 2026-12-21 |
-| Approval evidence | Explicit owner direction in the ChatGPT conversation to treat Item 005, MSS_V2, as the operative ratified authority for current Axi0mPr1me work. |
+| Approval evidence | Explicit owner direction in the ChatGPT conversation to treat Item 005, MSSV2, as the operative ratified authority for current Axi0mPr1me work. |
 | Ratification scope | Version 2.0.0 is the governing system specification for current development and supersedes Version 1.0.1 as the current architecture/requirements authority. |
 | Implementation authority | Development may proceed against this specification, subject to its normative requirements and phase gates. |
 | Production/release authority | Not granted by this ratification. Runtime qualification, controlled artefacts, independent evidence and release gates remain mandatory. |
@@ -140,7 +140,7 @@ The preceding ratification record applies only to Version 1.0.1 and is retained 
 
 | Version | Status and relationship |
 |---|---|
-| `1.0.0` | Initial owner-ratified build baseline, published on 2026-12-20. Its exact published bytes are preserved at `HISTORICAL_REFERENCE/019_MSS_V1_PREDECESSOR.md`. |
+| `1.0.0` | Initial owner-ratified build baseline, published on 2026-12-20. Its exact published bytes are preserved at `HISTORICAL_REFERENCE/019_MASTER_SYSTEM_SPECIFICATION_PREDECESSOR_MSSV1.md`. |
 | `1.0.1` | Owner-ratified predecessor baseline. It preserves the v1.0.0 architecture and adds explicit validation, audit-namespace, aggregation, schema-freeze and build-runner requirements. It is superseded as the current governing specification by owner-ratified Version 2.0.0. |
 
 The earlier Library source file named `AXI0MPR1ME_MASTER_SPECIFICATION_v1_0_1_CORRECTED.md` was an unratified technical draft used as source material. It is not the repository-published v1.0.1 document and has no separate normative authority.
@@ -1924,8 +1924,8 @@ The repository archive retains previous working drafts byte-for-byte where those
 **Version:** 2.0.0  
 **Status:** OWNER-RATIFIED — ENGINEERING RESOLUTIONS INCORPORATED; IMPLEMENTATION NOT QUALIFIED  
 **Predecessor:** Axi0mPr1me Master Specification v1.0.1  
-**Repository item:** Item 005 (MSS_V2). This document supersedes the prior Version 2.0.0 status.  
-**Change rationale:** See Item 004 (`MSS_V1_FINDINGS_PROMPTING_MSS_V2`), *Axi0mPr1me Master Specification — Findings Prompting Version 2*.
+**Repository item:** Item 005 (MSSV2). This document supersedes the prior Version 2.0.0 status.  
+**Change rationale:** See Item 004 (`MSSV1_FINDINGS_PROMPTING_MSSV2`), *Axi0mPr1me Master Specification — Findings Prompting Version 2*.
 
 ## V2.0.0 authority and precedence
 
@@ -2191,7 +2191,7 @@ Those claims require separate evidence and approval. This section is part of the
 
 The following is the complete canonical Item 014 source, embedded verbatim as a review snapshot. Canonical authority remains `014_EXECUTION_AND_GIT_PROCEDURE.md`. Refresh this section whenever Item 014 changes.
 
-**Source blob SHA:** `17cff4ad4ac98b4bb32ba669c541971f8a7056b8`
+**Source blob SHA:** `105952742c5bfa5cf7e62a6f8cf1f08b5891d308`
 
 # 014_EXECUTION_AND_GIT_PROCEDURE
 
@@ -2206,7 +2206,7 @@ The following is the complete canonical Item 014 source, embedded verbatim as a 
 
 ## 0. Authority and precedence — NON-NEGOTIABLE
 
-1. The owner has ratified Item 005, `MSS_V2`, as the operative system authority for current Axi0mPr1me work. Item 003 is historical only and MUST NOT govern new development.
+1. The owner has ratified Item 005, `MSSV2`, as the operative system authority for current Axi0mPr1me work. Item 003 is historical only and MUST NOT govern new development.
 2. Item 003, Version 1.0.1, is retained for historical provenance only. It is not the governing architecture for new work under this owner direction.
 3. Item 005 governs system architecture and requirements. Item 001 governs numbering, naming and permanent file identity. This Item 014 governs execution, file handling, provenance, migration and Git operations. The execution manifest records what actually happened; it does not create competing rules.
 5. Where these documents conflict, stop and record the conflict. Apply this precedence: owner-approved direction for the specific issue; Item 005 for system requirements; Item 001 for numbering and naming; Item 014 for execution mechanics. Do not silently reconcile a material conflict by guessing.
@@ -2432,7 +2432,7 @@ Repository: `RalphCraythorne/Axi0mPr1me`
 Repository URL: `https://github.com/RalphCraythorne/Axi0mPr1me`  
 Numbering rule/register: `001_NUMBERING_AND_NAMING_STANDARD.md`  
 Document map: `000_PROJECT_HISTORY.md` (history) and `001_NUMBERING_AND_NAMING_STANDARD.md` (sole register)  
-Operative master specification by owner direction: `005_MSS_V2.md`  
+Operative master specification by owner direction: `005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md`  
 Execution procedure: `014_EXECUTION_AND_GIT_PROCEDURE.md`
 
 

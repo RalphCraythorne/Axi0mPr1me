@@ -1,7 +1,7 @@
 # Axi0mPr1me — Master System Specification V2
 
 **Repository item:** 005  
-**Short reference:** `MSS_V2`  
+**Short reference:** `MSSV2`  
 **Status:** OWNER-RATIFIED — OPERATIVE SYSTEM AUTHORITY — IMPLEMENTATION NOT QUALIFIED
 
 
@@ -17,7 +17,7 @@
 **Document number:** 03 in the Version 2 document sequence  
 **Document ID:** AXI0MPR1ME-MASTER-SPECIFICATION-V2  
 **Effective date:** 2026-12-21 — owner ratification direction.  
-**Canonical repository file:** `005_MSS_V2.md`
+**Canonical repository file:** `005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md`
 
 ## Document control and interpretation
 
@@ -29,7 +29,7 @@
 | Version | 2.0.0 |
 | Approval authority | Axi0mPr1me repository owner |
 | Ratification/effective date | 2026-12-21 |
-| Approval evidence | Explicit owner direction in the ChatGPT conversation to treat Item 005, MSS_V2, as the operative ratified authority for current Axi0mPr1me work. |
+| Approval evidence | Explicit owner direction in the ChatGPT conversation to treat Item 005, MSSV2, as the operative ratified authority for current Axi0mPr1me work. |
 | Ratification scope | Version 2.0.0 is the governing system specification for current development and supersedes Version 1.0.1 as the current architecture/requirements authority. |
 | Implementation authority | Development may proceed against this specification, subject to its normative requirements and phase gates. |
 | Production/release authority | Not granted by this ratification. Runtime qualification, controlled artefacts, independent evidence and release gates remain mandatory. |
@@ -57,7 +57,7 @@ The preceding ratification record applies only to Version 1.0.1 and is retained 
 
 | Version | Status and relationship |
 |---|---|
-| `1.0.0` | Initial owner-ratified build baseline, published on 2026-12-20. Its exact published bytes are preserved at `HISTORICAL_REFERENCE/019_MSS_V1_PREDECESSOR.md`. |
+| `1.0.0` | Initial owner-ratified build baseline, published on 2026-12-20. Its exact published bytes are preserved at `HISTORICAL_REFERENCE/019_MASTER_SYSTEM_SPECIFICATION_PREDECESSOR_MSSV1.md`. |
 | `1.0.1` | Owner-ratified predecessor baseline. It preserves the v1.0.0 architecture and adds explicit validation, audit-namespace, aggregation, schema-freeze and build-runner requirements. It is superseded as the current governing specification by owner-ratified Version 2.0.0. |
 
 The earlier Library source file named `AXI0MPR1ME_MASTER_SPECIFICATION_v1_0_1_CORRECTED.md` was an unratified technical draft used as source material. It is not the repository-published v1.0.1 document and has no separate normative authority.
@@ -1841,8 +1841,8 @@ The repository archive retains previous working drafts byte-for-byte where those
 **Version:** 2.0.0  
 **Status:** OWNER-RATIFIED — ENGINEERING RESOLUTIONS INCORPORATED; IMPLEMENTATION NOT QUALIFIED  
 **Predecessor:** Axi0mPr1me Master Specification v1.0.1  
-**Repository item:** Item 005 (MSS_V2). This document supersedes the prior Version 2.0.0 status.  
-**Change rationale:** See Item 004 (`MSS_V1_FINDINGS_PROMPTING_MSS_V2`), *Axi0mPr1me Master Specification — Findings Prompting Version 2*.
+**Repository item:** Item 005 (MSSV2). This document supersedes the prior Version 2.0.0 status.  
+**Change rationale:** See Item 004 (`MSSV1_FINDINGS_PROMPTING_MSSV2`), *Axi0mPr1me Master Specification — Findings Prompting Version 2*.
 
 ## V2.0.0 authority and precedence
 

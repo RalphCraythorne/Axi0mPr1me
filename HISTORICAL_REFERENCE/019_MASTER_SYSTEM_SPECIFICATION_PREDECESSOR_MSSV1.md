@@ -1,4 +1,4 @@
-# Axi0mPr1me — Master System Specification
+# Axi0mPr1me — Master System Specification Predecessor MSSV1
 
 **Specification version:** 1.0.0  
 **Status:** OWNER-RATIFIED MASTER SPECIFICATION — FINAL BUILD BASELINE; PRODUCTION AND RELEASE REMAIN GATED BY §22  

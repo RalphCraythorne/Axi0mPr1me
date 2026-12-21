@@ -21,27 +21,30 @@ Every managed numbered file name MUST begin with its identity, padded to exactly
 
 **Three-digit zero-padding is mandatory.** It is not optional styling. It MUST be used for every managed numbered file in this project, including files inside unnumbered container folders. This makes ordinary alphabetical listings, including GitHub's file view, sort in numerical order.
 
-Names such as `1_DESCRIPTION`, `9_DESCRIPTION`, `10_DESCRIPTION` or `16_DESCRIPTION` are non-conforming. Never mix padded and unpadded forms.
+Names such as `1_DESCRIPTION`, `9_DESCRIPTION`, `10_DESCRIPTION` or `16_DESCRIPTION` are non-conforming. Never mix padded and unpadded forms. A version-specific filename such as `003_MASTER_SYSTEM_SPECIFICATION_MSSV1.md` is conforming; `003_MSS_V1.md`, `003_MSSV1_MASTER_SYSTEM_SPECIFICATION.md`, and `003_MASTER_SYSTEM_SPECIFICATION_MSS_V1.md` are non-conforming.
 
 The same sequence applies across the project, all file types, repositories and approved storage locations. Never restart numbering inside a repository. Container folders are unnumbered and do not consume identities. Every numbered file has one unique permanent identity, regardless of its containing folder.
 
 ## 2. Canonical format
 
-Use:
+Use one of these two forms:
 
-`NNN_MEANINGFUL_DESCRIPTION.extension`
+- Version-specific master-specification document: `NNN_MEANINGFUL_DOCUMENT_PURPOSE_MSSVn.extension`
+- Other managed document: `NNN_MEANINGFUL_DOCUMENT_PURPOSE.extension`
+
+The purpose is mandatory and MUST immediately follow the numeric identity. The version token, where applicable, MUST come after the purpose and immediately before the extension.
 
 Rules:
 
 1. `NNN` is exactly three digits. `000` is reserved only for the Y-file; ordinary item allocation is from `001` through `999`.
 2. Put the number at the very beginning of the name.
 3. Follow the number with exactly one underscore.
-4. Use a clear, relevant description that identifies the item's actual purpose.
-5. Use underscores between words; preserve deliberate project spelling and capitalization.
-6. Keep filenames concise; do not append redundant abbreviations or duplicate descriptions.
-7. Use simple specification labels such as `MSS_V1` and `MSS_V2` in canonical filenames; do not encode patch-level strings such as `V1_0_1` in the filename.
-8. Preserve the correct extension.
-9. Do not use category letters or a second numbering sequence in place of the numeric identity.
+4. Immediately after the number, write the full meaningful purpose of the file. Do not put a version token or abbreviation in place of the purpose.
+5. Use underscores between words in the purpose; preserve deliberate project spelling and capitalization.
+6. For documents tied to a master specification version, append the version token after the purpose: `..._MSSV1.md`, `..._MSSV2.md`, etc.
+7. The token MUST be written `MSSV1`, `MSSV2` with no underscore between `MSS` and `V`.
+8. The version token MUST be the final filename component before the extension. Do not encode patch-level strings such as `V1_0_1` in the filename.
+9. For documents not tied to a master specification version, use the purpose without an MSSV token. Preserve the correct extension and do not use category letters or a second numbering sequence in place of the numeric identity.
 
 If the managed collection approaches 999 identities, stop allocation and obtain owner approval for a wider common format before assigning another number. Do not independently change digit width or mix widths.
 
@@ -104,7 +107,7 @@ There is no separate document map and no second numbering register.
 
 - **Item 000 — Y-FILE:** historical explanation and rationale register; explanatory only and not a second current register.
 - **Item 001 — UNR:** sole authority for numbering, naming, permanent identities and the complete document/file register.
-- **Item 005 — MSS_V2:** operative, owner-ratified master system specification for current Axi0mPr1me architecture and requirements.
+- **Item 005 — MSSV2:** operative, owner-ratified master system specification for current Axi0mPr1me architecture and requirements.
 - **Item 014 — OPS-GIT-EXEC:** mandatory execution, provenance, manifest, migration and Git operating procedure.
 - Other documents are findings, reviews, templates, evidence, research, proposals or historical records only to the extent stated in this register and in the document itself.
 
@@ -119,28 +122,28 @@ The register below records the Axi0mPr1me repository structure. Item 000 is a sp
 | 000 | Y-FILE | Historical rationale for every document and material structural action; explanatory, append-only | `000_PROJECT_HISTORY.md` | ACTIVE — HISTORICAL / EXPLANATORY |
 | 001 | UNR | Universal numbering and naming standard; sole register | `001_NUMBERING_AND_NAMING_STANDARD.md` | ACTIVE — NON-NEGOTIABLE |
 | 002 | MAP | Former document map; retired because it duplicated this register | Not present in current tree | RETIRED — NUMBER RESERVED |
-| 003 | MSS_V1 | Master System Specification V1 — predecessor baseline | `003_MSS_V1.md` | HISTORICAL — NOT CURRENT AUTHORITY |
-| 004 | MSS_V1_FINDINGS | Findings prompting the successor MSS_V2 | `004_MSS_V1_FINDINGS_PROMPTING_MSS_V2.md` | HISTORICAL FINDINGS |
-| 005 | MSS_V2 | Master System Specification V2 | `005_MSS_V2.md` | OWNER-RATIFIED — OPERATIVE AUTHORITY |
-| 006 | FND-V2-DOMAIN | Version 2 domain, family and activation-matrix findings | `006_MSS_V2_DOMAIN_FINDINGS.md` | OPEN FINDINGS |
-| 007 | REV-V2 | Version 2 specification, engineering and assurance review | `007_MSS_V2_ENGINEERING_ASSURANCE_REVIEW.md` | REVIEW FINDINGS — NON-NORMATIVE |
-| 008 | EIR-V2 | External independent review brief and prompts | `008_MSS_V2_EXTERNAL_REVIEW_BRIEF.md` | PREPARED — NOT SENT; TARGET IS OWNER-RATIFIED MSS_V2 |
-| 009 | AI-REVIEW | Master AI review work package, including complete review snapshots of Items 005 and 014 | `009_AI_REVIEW_WORK_PACKAGE.md` | ACTIVE — NON-NORMATIVE REVIEW PACKAGE |
+| 003 | MSSV1 | Master System Specification V1 — predecessor baseline | `003_MASTER_SYSTEM_SPECIFICATION_MSSV1.md` | HISTORICAL — NOT CURRENT AUTHORITY |
+| 004 | MSSV1_FINDINGS | Findings prompting the successor MSSV2 | `004_FINDINGS_PROMPTING_MSSV2.md` | HISTORICAL FINDINGS |
+| 005 | MSSV2 | Master System Specification V2 | `005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md` | OWNER-RATIFIED — OPERATIVE AUTHORITY |
+| 006 | FND-V2-DOMAIN | Version 2 domain, family and activation-matrix findings | `006_DOMAIN_FAMILY_ACTIVATION_MATRIX_FINDINGS_MSSV2.md` | OPEN FINDINGS |
+| 007 | REV-V2 | Version 2 specification, engineering and assurance review | `007_SPECIFICATION_ENGINEERING_ASSURANCE_REVIEW_MSSV2.md` | REVIEW FINDINGS — NON-NORMATIVE |
+| 008 | EIR-V2 | External independent review brief and prompts | `008_EXTERNAL_INDEPENDENT_REVIEW_BRIEF_MSSV2.md` | PREPARED — NOT SENT; TARGET IS OWNER-RATIFIED MSSV2 |
+| 009 | AI-REVIEW | Master AI review work package, including complete review snapshots of Items 005 and 014 | `009_MASTER_AI_REVIEW_WORK_PACKAGE_MSSV2.md` | ACTIVE — NON-NORMATIVE REVIEW PACKAGE |
 | 010 | PROJECT-REVIEW | Research review of other Git projects and their capabilities | `010_OTHER_PROJECTS_REVIEW.md` | INFORMATIVE — NON-NORMATIVE |
 | 011 | PROJECT-INTEGRATION | Former unapproved, duplicated integration package | Not present in current tree | RETIRED — NUMBER RESERVED |
 | 012 | E01 | Original field-to-engine matrix source image | ChatGPT Library: `/Axi0mPr1me/archive/source-evidence/field_engine_matrix.png` | EXTERNAL — NOT IN THIS GIT TREE |
 | 013 | E01-PROVENANCE | Source image provenance and availability record | `013_SOURCE_IMAGE_PROVENANCE.md` | PROVENANCE RECORD |
 | 014 | OPS-GIT-EXEC | File/Git execution, manifest, migration and synchronisation procedure | `014_EXECUTION_AND_GIT_PROCEDURE.md` | ACTIVE — NON-NEGOTIABLE |
 | 015 | FORMER-TOOLS-CONTAINER | Former numbered tools container; no longer an item | Retired; current folder is `TOOLS/` | RETIRED — NUMBER RESERVED |
-| 016 | TOOLS-INFO | Tools location and purpose | `TOOLS/016_TOOLS_GUIDE.md` | OPERATING GUIDE |
+| 016 | TOOLS-INFO | Tools location and purpose | `TOOLS/016_TOOLS_LOCATION_AND_PURPOSE.md` | OPERATING GUIDE |
 | 017 | FORMER-HISTORY-CONTAINER | Former numbered historical-reference container; no longer an item | Retired; current folder is `HISTORICAL_REFERENCE/` | RETIRED — NUMBER RESERVED |
-| 018 | MSS_V0 | Historical Master System Specification V0 | `HISTORICAL_REFERENCE/018_MSS_V0.md` | HISTORICAL |
-| 019 | MSS_V1_OLD | Historical Master System Specification V1 predecessor | `HISTORICAL_REFERENCE/019_MSS_V1_PREDECESSOR.md` | HISTORICAL — SUPERSEDED |
+| 018 | MSSV0 | Historical Master System Specification V0 | `HISTORICAL_REFERENCE/018_MASTER_SYSTEM_SPECIFICATION_MSSV0.md` | HISTORICAL |
+| 019 | MSSV1_OLD | Historical Master System Specification V1 predecessor | `HISTORICAL_REFERENCE/019_MASTER_SYSTEM_SPECIFICATION_PREDECESSOR_MSSV1.md` | HISTORICAL — SUPERSEDED |
 | 020 | ARCH-DRAFT-01 | Original Part 0–1 architecture draft | `HISTORICAL_REFERENCE/020_ARCHITECTURE_DRAFT_ORIGINAL.md` | HISTORICAL |
 | 021 | ARCH-DRAFT-02 | Corrected Part 0–1 architecture draft | `HISTORICAL_REFERENCE/021_ARCHITECTURE_DRAFT_CORRECTED.md` | HISTORICAL |
 | 022 | REVIEW-2026-12-20 | Git correction review report | `HISTORICAL_REFERENCE/022_GIT_CORRECTION_REVIEW_2026_12_20.md` | HISTORICAL EVIDENCE |
-| 023 | REVIEW-S2 | Independent reviewer S2 MSS_V1 original draft | `HISTORICAL_REFERENCE/023_INDEPENDENT_REVIEW_S2_V1.md` | HISTORICAL SOURCE |
-| 024 | REVIEW-S4 | Independent reviewer S4 MSS_V1 revised draft | `HISTORICAL_REFERENCE/024_INDEPENDENT_REVIEW_S4_V1.md` | HISTORICAL SOURCE |
+| 023 | REVIEW-S2 | Independent reviewer S2 MSSV1 original draft | `HISTORICAL_REFERENCE/023_INDEPENDENT_REVIEW_S2_MSSV1.md` | HISTORICAL SOURCE |
+| 024 | REVIEW-S4 | Independent reviewer S4 MSSV1 revised draft | `HISTORICAL_REFERENCE/024_INDEPENDENT_REVIEW_S4_MSSV1.md` | HISTORICAL SOURCE |
 
 **Next available ordinary number in this repository register:** 026. Special identity `000` is reserved for the Y-file and is not part of the ordinary allocation sequence. The external Item 12 remains part of the permanent sequence. Retired numbers 002 and 011 are not available for reuse.
 
@@ -159,6 +162,6 @@ This repository migration does not prove that the owner's local Z-drive, other G
 
 | Number | Short reference | Item and purpose | Canonical path | Status |
 |---|---|---|---|---|
-| 025 | TWO-WAY-SYNC | Shared PowerShell 5.1-compatible controller for local/remote Git reconciliation, safe merge, push and remote read-back | 025_TWO_WAY_GIT_SYNC.ps1 | ACTIVE — controller source |
+| 025 | TWO-WAY-SYNC | Shared PowerShell 5.1-compatible controller for local/remote Git reconciliation, safe merge, push and remote read-back | 025_TWO_WAY_GIT_SYNCHRONISATION_CONTROLLER.ps1 | ACTIVE — controller source |
 
 Item 025 is permanently allocated. The next ordinary identity is 026, subject to checking this register before allocation. The controller is mandatory for managed scripts under Item 014.

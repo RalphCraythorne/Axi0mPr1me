@@ -1,6 +1,6 @@
-# 10_OTHER_GIT_PROJECTS_REVIEW_PURPOSE_AND_CAPABILITIES__PROJECT_REVIEW
+# Axi0mPr1me — Other Git Projects: Purpose and Capabilities Review
 
-**Repository item:** 10  
+**Repository item:** 010  
 **Short reference:** `PROJECT-REVIEW`  
 **Status:** Informative research; not normative
 
@@ -98,7 +98,7 @@ The review covered the 25 repositories visible to the connected GitHub account: 
 - [PRIME 10-PRIME-39 overview](https://github.com/RalphCraythorne/_A_C_T_I_O_N_/blob/main/README.md)
 - [PRIME 39 engines](https://github.com/RalphCraythorne/_A_C_T_I_O_N_/blob/main/02_ENGINES.md)
 - [PRIME workstream index](https://github.com/RalphCraythorne/_A_C_T_I_O_N_/blob/main/00_MASTER_INDEX.md)
-- [Axi0mPr1me master specification](https://github.com/RalphCraythorne/Axi0mPr1me/blob/work/axiomprime/structure-cleanup-zero-padding-20261221-r1/005_MSS_V2.md)
+- [Axi0mPr1me master specification](https://github.com/RalphCraythorne/Axi0mPr1me/blob/work/axiomprime/structure-cleanup-zero-padding-20261221-r1/005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md)
 - [CURN architecture decision](https://github.com/RalphCraythorne/CURN/blob/main/CURN_ARCHITECTURE_DECISION_v1.md)
 - [CURN workbench manifest](https://github.com/RalphCraythorne/curn-workbench/blob/master/CURN_MANIFEST.json)
 - [tRaXiOm S0036 cognitive control plane](https://github.com/RalphCraythorne/tRaXiOm/blob/main/__P_R_O_J_E_C_T_S__/tRaXiOm/S0036_AB0UT_COGNITIVE_CONTROL_PLANE/README_FIRST.md)
@@ -112,7 +112,7 @@ The review covered the 25 repositories visible to the connected GitHub account: 
 
 ### 7.1 Exact comparison target
 
-The canonical comparison target is Item 005 — [MSS_V2](https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/005_MSS_V2.md). This standalone file is the owner-ratified operative MSS_V2 master specification. Implementation qualification remains separate. Item 003 — MSS_V1 is the historical predecessor only. The former consolidated reading package used in the initial comparison has been removed from the current tree because it duplicated the source documents; its historical Git objects remain in repository history.
+The canonical comparison target is Item 005 — [MSSV2](https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md). This standalone file is the owner-ratified operative MSSV2 master specification. Implementation qualification remains separate. Item 003 — MSSV1 is the historical predecessor only. The former consolidated reading package used in the initial comparison has been removed from the current tree because it duplicated the source documents; its historical Git objects remain in repository history.
 
 The Version 2 baseline fixes the core at ten record fields, six SPINES, 29 SKILLS, four ORCS, 39 canonical engines, 39 execution positions, 128 domains, 15 families, two modes, seven promotion gates and one ARC ORC controller. Its 128 × 24 activation matrix and 39-position criticality table are separate controlled artefacts. Those invariants are retained.
 
@@ -169,7 +169,7 @@ Selected primary repository documents were read to validate the integration patt
 - [S0036 control-plane README](https://github.com/RalphCraythorne/tRaXiOm/blob/main/__P_R_O_J_E_C_T_S__/tRaXiOm/S0036_AB0UT_COGNITIVE_CONTROL_PLANE/README_FIRST.md): one entry point, one shared store, approvals, tasks, memory and optional research connectors.
 - [CURN Workbench manifest](https://github.com/RalphCraythorne/curn-workbench/blob/master/CURN_MANIFEST.json): candidate staging, blind testing, qualification, evidence verification and protected-baseline intent.
 - [PCO Execution Gate README](https://github.com/RalphCraythorne/PCO-integrity-suite/blob/main/README.md): AST checks, runtime restrictions and process supervision, together with explicit sandbox limitations.
-- [Axi0mPr1me MSS_V2 review package](https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/005_MSS_V2.md): exact comparison baseline.
+- [Axi0mPr1me MSSV2 review package](https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md): exact comparison baseline.
 
 The current package also includes Section 12, a local-machine execution procedure. That section explicitly classifies itself as an operational workflow instruction, not part of the normative PRIME product specification. Its Git two-way synchronisation instructions are therefore kept separate from the product architecture in this integration review.
 

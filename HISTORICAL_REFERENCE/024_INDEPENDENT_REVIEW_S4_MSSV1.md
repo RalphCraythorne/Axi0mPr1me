@@ -1,8 +1,9 @@
 # Axi0mPr1me — Master Specification
 
-**Document type:** Normative system architecture and conformance specification  
-**Version:** 1.0.1  
-**Revision baseline:** v1.0.0 (not approved; this revision corrects identified defects)  
+**Document type:** Historical reviewer source — normative system architecture and conformance specification  
+**Version:** MSSV1 (specification text version 1.0.1)  
+**Revision baseline:** v1.0.0 (not approved; this revision corrects identified defects). A reviewer reports that the baseline is `10-PRIME-39_MASTER_SPECIFICATION.md` on `main` of `RalphCraythorne/10-PRIME-39` (Git blob `7329e993a70a1908f3bd1ead85110df785825c40335106cdb9c9c3568d46e957`). This revision has not independently verified that identity.  
+**Revision line:** this file is the single v1.0.1 revision. It supersedes the earlier text of v1.0.1 whose SHA-256 was `d65608955d641bb941c23382b912bd51bd017e037ec63b6bd21c2edfe03654db` (80,883 bytes).  
 **Status:** PROPOSED — awaiting approval. This document is NOT the final authority.  
 **Implementation status:** NOT ASSESSED against v1.0.1. Findings about existing code are unverified and are not part of this specification.  
 **Canonical architecture:** 10 record fields · 39 firing engines · 128 domains · 15 families · 2 modes · 1 master controller
@@ -11,9 +12,14 @@
 
 **Marking conventions used in this revision**
 
-- `[CHANGED v1.0.1]` marks a clause changed by an explicit decision of the document owner.
-- `[DRAFT — requires approval]` marks wording added to make a decision operable. It was not decided by the owner and must be approved or replaced.
-- `[BLOCKER B-nn]` marks a missing definition or registry. It is listed in section 22. Nothing marked as a blocker may be filled in by implementers or tools; the content must be supplied and approved.
+Every changed or new rule in this document is exactly one of the following. A `[CHANGED]` tag alone never implies approval.
+
+- `[CHANGED v1.0.1 · proposed]` is informational. It marks text modified in this revision. The text is a proposed requirement. It is not approved.
+- `[PROPOSED NORMATIVE]` marks a rule decided by the document owner. It becomes binding only when this document is approved.
+- `[DRAFT — requires approval]` marks wording added to make a decision operable. It was not decided by the owner. It is not binding, even if the document is approved, until the owner approves that item or replaces it.
+- `[BLOCKER B-nn]` marks a missing definition or registry, listed in section 22. Nothing marked as a blocker may be filled in by implementers or tools. The content must be supplied and approved.
+
+Text carrying none of these tags is unchanged from v1.0.0 and is likewise not approved.
 
 ---
 
@@ -76,8 +82,8 @@ This document defines required behaviour. It does not claim that the required so
 8. A failed mandatory check must prevent successful completion.
 9. Historical records must not be silently rewritten.
 10. A claim must not be described as verified without satisfying its evidence requirements.
-11. `[CHANGED v1.0.1]` A missing, unsigned or invalid required registry must prevent execution. It must never be replaced by a default, a guess or generated content.
-12. `[CHANGED v1.0.1]` A failure to close or seal a run must propagate. It must never be swallowed, downgraded or reported as success.
+11. `[CHANGED v1.0.1 · proposed]` A missing, unsigned or invalid required registry must prevent execution. It must never be replaced by a default, a guess or generated content.
+12. `[CHANGED v1.0.1 · proposed]` A failure to close or seal a run must propagate. It must never be swallowed, downgraded or reported as success.
 
 ---
 
@@ -121,7 +127,7 @@ A supporting component may assist an engine. It must not silently take over anot
 
 The canonical engine identity and execution position must remain independently identifiable.
 
-## 1.3 Two separate identifiers `[CHANGED v1.0.1]`
+## 1.3 Two separate identifiers `[CHANGED v1.0.1 · proposed]`
 
 An engine ID identifies an engine. A step number identifies an execution position.
 
@@ -140,9 +146,9 @@ The fields must appear in the following logical order.
 | 1 | SEQUENCE | Positive integer |
 | 2 | LOCATION | One location value or identifier |
 | 3 | MODE | Integer 0 or 1 |
-| 4 | SOURCE | `[CHANGED v1.0.1]` For a CLAIM record: the subject of the proposition |
-| 5 | RELATION | `[CHANGED v1.0.1]` For a CLAIM record: the predicate, one approved relation token |
-| 6 | TARGET | `[CHANGED v1.0.1]` For a CLAIM record: the object of the proposition |
+| 4 | SOURCE | `[CHANGED v1.0.1 · proposed]` For a CLAIM record: the subject of the proposition |
+| 5 | RELATION | `[CHANGED v1.0.1 · proposed]` For a CLAIM record: the predicate, one approved relation token |
+| 6 | TARGET | `[CHANGED v1.0.1 · proposed]` For a CLAIM record: the object of the proposition |
 | 7 | QUANTITY | One typed numeric value or approved sentinel |
 | 8 | RESULT | One atomic claim or result |
 | 9 | OBSERVATION | One observed value or the sentinel UNOBSERVED |
@@ -175,7 +181,7 @@ External metadata must identify the record to which it belongs by SEQUENCE and c
 
 ## 2.2 Field definitions
 
-### SEQUENCE `[CHANGED v1.0.1]`
+### SEQUENCE `[CHANGED v1.0.1 · proposed]`
 
 SEQUENCE identifies the record's position in the append-only ledger.
 
@@ -206,7 +212,7 @@ MODE must be the integer `0` or `1`.
 
 Booleans, strings, null values and other numbers are invalid.
 
-### SOURCE `[CHANGED v1.0.1]`
+### SOURCE `[CHANGED v1.0.1 · proposed]`
 
 For a CLAIM record, SOURCE identifies the subject of the proposition.
 
@@ -214,7 +220,7 @@ SOURCE does NOT identify who asserted the claim, who observed it, what evidence 
 
 SOURCE MUST NOT be silently treated as the evidence source, author, observer or reviewer. The subject of a proposition and the provenance of the evidence for it are different things and MUST be recorded separately (section 2.6).
 
-### RELATION `[CHANGED v1.0.1]`
+### RELATION `[CHANGED v1.0.1 · proposed]`
 
 For a CLAIM record, RELATION identifies the predicate: the approved relationship between SOURCE (subject) and TARGET (object).
 
@@ -222,13 +228,13 @@ It must use a token from a versioned controlled vocabulary. `[BLOCKER B-04]`
 
 Unknown relations must not be silently replaced with a different relation.
 
-### TARGET `[CHANGED v1.0.1]`
+### TARGET `[CHANGED v1.0.1 · proposed]`
 
 For a CLAIM record, TARGET identifies the object of the proposition: the entity, object, event, concept or proposition to which the predicate points.
 
 A record must not hide multiple unrelated targets inside one field.
 
-### QUANTITY `[CHANGED v1.0.1]`
+### QUANTITY `[CHANGED v1.0.1 · proposed]`
 
 QUANTITY stores one typed numeric value or an approved sentinel.
 
@@ -256,7 +262,7 @@ RESULT stores the claim, calculation or conclusion.
 
 RESULT does not prove that the claim is true.
 
-### OBSERVATION `[CHANGED v1.0.1]`
+### OBSERVATION `[CHANGED v1.0.1 · proposed]`
 
 OBSERVATION stores what was actually observed or measured.
 
@@ -320,13 +326,13 @@ Canonical record serialization MUST:
 8. Avoid locale-dependent number conversion.
 9. Preserve original input separately.
 10. Record the applicable schema and ruleset versions.
-11. `[CHANGED v1.0.1]` Serialize numeric zero and the sentinel `UNOBSERVED` as distinct values.
+11. `[CHANGED v1.0.1 · proposed]` Serialize numeric zero and the sentinel `UNOBSERVED` as distinct values.
 
 Binary floating-point values must not be used as authoritative financial or measurement values where exact decimal or rational arithmetic is required.
 
 Normalization must never destroy the original input.
 
-## 2.6 Record types and evidence provenance `[CHANGED v1.0.1]`
+## 2.6 Record types and evidence provenance `[CHANGED v1.0.1 · proposed]`
 
 The record type of every committed record MUST be stored in external metadata, bound to the record's SEQUENCE and content hash. It is not an eleventh field.
 
@@ -336,17 +342,28 @@ The record type of every committed record MUST be stored in external metadata, b
 - RELATION holds the predicate.
 - TARGET holds the object.
 
-**Evidence provenance.** Evidence provenance is recorded separately from the CLAIM record, as external metadata, and MUST be explicitly linked to the claim by the claim's SEQUENCE and content hash.
+**Evidence provenance.** Evidence provenance is recorded separately from the CLAIM record, as external metadata, and MUST be explicitly linked to the claim by an evidence link. `[PROPOSED NORMATIVE]`
 
-An evidence-provenance link MUST identify at least:
+**Evidence link.** An evidence link is an immutable metadata object. `[PROPOSED NORMATIVE]` It MUST contain:
 
-- The claim (SEQUENCE and content hash).
-- The evidence receipt or source artifact (section 13.1).
-- The link kind. `[DRAFT — requires approval]` The permitted kinds are not yet defined. `[BLOCKER B-07]`
-- The identity that created the link.
+- A link identity: unique, assigned once, never reused, never changed. Its format is not yet defined. `[BLOCKER B-07]`
+- The claim: SEQUENCE and content hash.
+- The receipt: receipt ID and receipt hash (section 13.1).
+- The link kind. The permitted kinds are not yet defined. `[BLOCKER B-07]`
+- The identity that created the link and its verified digital signature (section 13.4).
 - The time the link was created.
 
-A claim MUST NOT be treated as supported, verified or rejected on the basis of its SOURCE field. Support, verification and rejection are established only through evidence links and the gates in section 9.
+**Binding and verification.** `[PROPOSED NORMATIVE]` A link is valid only if all of the following are verified:
+
+1. The claim exists and its content hash matches the link.
+2. The receipt exists, its hash matches the link, its signature verifies, and it is not expired or revoked.
+3. The claim hash and SEQUENCE inside the receipt equal those in the link.
+4. The link's signature verifies and its signing key is authorized for that purpose (section 13.5).
+5. The link identity is unique and the link is unmodified.
+
+A link MUST NOT be edited or deleted. A mistaken or superseded link is changed only by appending a new link or a signed revocation record that references it. Earlier links remain retrievable.
+
+A claim MUST NOT be treated as supported, verified or rejected on the basis of its SOURCE field. Support, verification and rejection are established only through valid evidence links and the gates in section 9.
 
 **Reports and statements.** A statement that "document D reports proposition P" is itself a CLAIM record in which D is the subject and P is the object. It does not verify P. Whether P is verified depends on separate evidence for P.
 
@@ -429,7 +446,7 @@ No additional implementation class may be counted as a canonical firing engine.
 
 Engine IDs identify engines. Step numbers identify execution positions. They are separate identifiers (section 1.3).
 
-The following order is fixed and mandatory. `[CHANGED v1.0.1]` It MUST NOT be reordered, merged, renumbered or replaced by a caller-supplied plan.
+The following order is fixed and mandatory. `[CHANGED v1.0.1 · proposed]` It MUST NOT be reordered, merged, renumbered or replaced by a caller-supplied plan.
 
 | Step | Engine ID | Engine |
 |---:|---:|---|
@@ -490,15 +507,17 @@ Step number equals engine ID only for steps 01–04, 25, 26, 31–34 and 39. For
 
 The block counts are 4 + 5 + 1 + 10 + 9 + 5 + 1 + 4 = 39.
 
-## 4.2 Fixed and selectable positions
+## 4.2 Fixed positions and selectable operations `[CHANGED v1.0.1 · proposed]`
 
-**Fixed head: steps 01–10.** These positions must be represented in every run.
+**All 39 position identities are fixed.** Steps 01–39, their numbers, their order and their engine bindings are present and unchanged in every run. `[PROPOSED NORMATIVE]`
 
-**Domain-controlled middle: steps 11–34.** The signed domain activation matrix determines which operations are applicable to each atomic claim, using the domain and family assigned under section 6.3.
+Whether a given position must fire is a separate question. It is decided by the approved step criticality table, not by this section. `[PROPOSED NORMATIVE]` `[BLOCKER B-08]`
 
-A permitted skip does not remove or renumber a position.
+A position that does not fire still exists and still carries exactly one recorded outcome (section 4.4). A skip never removes or renumbers a position.
 
-**Fixed tail: steps 35–39.** These positions must also be represented in every run.
+**Fixed head: steps 01–10; fixed tail: steps 35–39.** The domain activation matrix cannot override these positions (section 6.4). Whether each must fire is decided by the criticality table.
+
+**Domain-controlled middle: steps 11–34.** The signed domain activation matrix determines which operations are applicable to each atomic claim, using the domain and family assigned under section 6.3. The matrix determines firing and skipping. It does not classify.
 
 If an earlier mandatory failure prevents execution, remaining positions must be recorded as ABORTED. They must not disappear.
 
@@ -522,7 +541,7 @@ An engine must not silently perform another engine's responsibility.
 
 Supporting operations must be attributed to the canonical engine or controller that invoked them.
 
-## 4.4 Slot outcomes `[CHANGED v1.0.1]`
+## 4.4 Slot outcomes `[CHANGED v1.0.1 · proposed]`
 
 Every execution position must have exactly one outcome:
 
@@ -573,7 +592,7 @@ All ten fields remain present even when a field is not applicable.
 
 An approved sentinel must be used where necessary. `[BLOCKER B-06]`
 
-**Note `[CHANGED v1.0.1]`.** The SOURCE row (TRACE, PROVE, NAME, READ) was written before SOURCE was defined as the subject of the proposition. It is retained unchanged from v1.0.0 pending review. Evidence-related engines (TRACE, PROVE) operate on evidence provenance (section 2.6), not on SOURCE as such. `[BLOCKER B-09]`
+**Note `[CHANGED v1.0.1 · proposed]`.** The SOURCE row (TRACE, PROVE, NAME, READ) was written before SOURCE was defined as the subject of the proposition. It is retained unchanged from v1.0.0 pending review. Evidence-related engines (TRACE, PROVE) operate on evidence provenance (section 2.6), not on SOURCE as such. `[BLOCKER B-09]`
 
 ---
 
@@ -626,25 +645,25 @@ If the correct domain remains unclear, the result MUST be `UNRESOLVED_DOMAIN`.
 
 The system must not invent a domain or choose one arbitrarily.
 
-`[BLOCKER B-05]` The classifier's permitted inputs are not yet defined. Classification runs before steps 05–10 (READ, WORD, DEFINE, NAME, PLACE, PACK), which are the engines that identify subject, relation and target. The specification does not yet say what information is available to the classifier at that point, or how it may use it without performing another engine's responsibility (section 1.2).
+`[BLOCKER B-05]` The classifier's permitted inputs are not yet defined. See section 6.3 for what is already fixed.
 
-## 6.3 Domain assignment `[CHANGED v1.0.1]`
+## 6.3 Domain assignment `[CHANGED v1.0.1 · proposed]`
 
-ARC ORC assigns each atomic claim its domain and family.
+**Who classifies and what decides firing.** `[PROPOSED NORMATIVE]`
 
-Timing:
+- ARC ORC assigns each atomic claim its domain and family, using the signed domain registry. The registry classifies.
+- The signed domain activation matrix determines which positions fire or are skipped for the assigned domain. The matrix does not classify, and the registry does not decide firing.
+- No other component may assign or change a domain or family.
 
-1. Assignment occurs immediately after step 04 (SPLIT) completes.
-2. Assignment is complete before step 11 begins.
-3. `[DRAFT — requires approval]` Assignment occurs before step 05 begins, because the owner decision places it immediately after SPLIT.
+**Timing.** `[PROPOSED NORMATIVE]` Assignment occurs after step 04 (SPLIT) completes and is complete before step 11 begins.
 
-Authority:
+**Placement within that window.** `[DRAFT — requires approval]` Assignment occurs immediately after step 04 and before step 05 begins. This is the earliest point and follows the owner decision "immediately after SPLIT". Steps 05–10 (READ, WORD, DEFINE, NAME, PLACE, PACK) then run after assignment. If the owner decides that assignment must follow step 10 instead, sections 6.3, 15.1 and 15.3 must be revised together. That choice is part of B-05.
 
-1. ARC ORC assigns the domain and family using the signed domain registry and the signed domain activation matrix.
-2. No other component may assign a domain or family.
-3. `[DRAFT — requires approval]` SORT (step 20) classifies information and MUST NOT assign or change a domain or family.
+**Limit on the classifier.** `[PROPOSED NORMATIVE]` The classifier MUST NOT perform the work of READ, WORD, DEFINE, NAME, PLACE or PACK. It must not parse the claim into subject, relation and target, resolve vocabulary or definitions, identify entities, resolve locations, or build the ten-field record. Any information it uses must be a declared input, and its permitted inputs are not yet defined. `[BLOCKER B-05]`
 
-Outcomes, one per atomic claim:
+`[DRAFT — requires approval]` SORT (step 20) classifies information and MUST NOT assign or change a domain or family.
+
+**Outcomes, one per atomic claim:** `[PROPOSED NORMATIVE]`
 
 - `ASSIGNED`: one domain and its family were assigned.
 - `HELD_FOR_ADJUDICATION`: the domain is ambiguous or unresolved. The result is `UNRESOLVED_DOMAIN`. Ambiguous claims MUST NOT be guessed.
@@ -654,10 +673,11 @@ A held claim:
 - MUST keep its identity and its link to the original input.
 - MUST NOT enter the domain-controlled middle (steps 11–34).
 - MUST remain held until adjudicated.
+- MUST NOT be counted as successfully processed and MUST NOT produce VERIFIED1 (section 15.6).
 
 The adjudication authority, the adjudication process, how a decision is recorded and signed, and the effect of a held claim on the run status are not yet defined. `[BLOCKER B-11]`
 
-Recording `[DRAFT — requires approval]`: each assignment is recorded as a controller event in the event chain, attributed to ARC ORC, between the step 04 event and the step 05 event. Controller events are not execution positions and do not change the 41 lifecycle positions in section 15.2. Each event binds:
+**Recording.** `[DRAFT — requires approval]` Each assignment is recorded as a controller event in the event chain, attributed to ARC ORC, between the step 04 event and the step 05 event. Controller events are not execution positions and do not change the 41 lifecycle positions in section 15.2. Each event binds:
 
 - Claim identity and content hash.
 - Outcome.
@@ -667,7 +687,7 @@ Recording `[DRAFT — requires approval]`: each assignment is recorded as a cont
 - Classifier identity and version.
 - Reason code, if held. `[BLOCKER B-03]`
 
-A missing, invalid or unsigned domain registry or matrix prevents assignment and prevents execution.
+A missing, invalid or unsigned domain registry or matrix prevents assignment and prevents execution. `[PROPOSED NORMATIVE]`
 
 ## 6.4 Domain activation matrix
 
@@ -735,7 +755,7 @@ It must record:
 
 Division by zero, invalid dimensions, unsupported operations and non-finite results must fail closed.
 
-## 7.3 Quantity rules `[CHANGED v1.0.1]`
+## 7.3 Quantity rules `[CHANGED v1.0.1 · proposed]`
 
 There is no universal non-negative rule for all quantities.
 
@@ -847,7 +867,7 @@ The new MODE 1 record must link to the original record where appropriate.
 
 The original record must remain unchanged.
 
-## 8.5 Verdicts `[CHANGED v1.0.1]`
+## 8.5 Verdicts `[CHANGED v1.0.1 · proposed]`
 
 There are exactly eight verdicts. A verdict is external metadata bound to a record by SEQUENCE and content hash. It is not a record field and it is not a lifecycle status.
 
@@ -868,7 +888,7 @@ A verdict must be applicable to the record's mode as shown. A VERIFIED1 or REJEC
 
 PROVED0 is not VERIFIED1. A verdict may change only by appending a new verdict to the metadata history. Earlier verdicts remain retrievable.
 
-## 8.6 Lifecycle statuses `[CHANGED v1.0.1]`
+## 8.6 Lifecycle statuses `[CHANGED v1.0.1 · proposed]`
 
 Lifecycle statuses are a separate vocabulary from verdicts. They describe the state of a record in its history. They are external metadata. They are not modes, not verdicts, and not record fields.
 
@@ -964,7 +984,7 @@ An expired, revoked, invalid, mismatched or unverifiable receipt blocks promotio
 
 A failed gate leaves the original claim in MODE 0.
 
-`[CHANGED v1.0.1]` A VERIFIED1 record MUST be created only by a run whose final status is COMPLETE (section 15.6).
+`[CHANGED v1.0.1 · proposed]` A VERIFIED1 record MUST be created only by a run whose final status is COMPLETE (section 15.6).
 
 ---
 
@@ -1190,9 +1210,9 @@ An evidence receipt must bind:
 - Receipt ID.
 - Source artifact hash.
 - Claim hash.
-- Claim SEQUENCE. `[CHANGED v1.0.1]`
+- Claim SEQUENCE. `[CHANGED v1.0.1 · proposed]`
 - Relevant source passage or data reference.
-- Evidence source identity. `[CHANGED v1.0.1]` (the origin of the evidence; never the claim's SOURCE field)
+- Evidence source identity. `[CHANGED v1.0.1 · proposed]` (the origin of the evidence; never the claim's SOURCE field)
 - Evidence source location.
 - Acquisition method.
 - Acquisition time.
@@ -1219,7 +1239,7 @@ If the method cannot support the claim, the result must be:
 
 Model-assisted assessment is advisory unless separately qualified and authorized.
 
-## 13.3 Reviewer authentication `[CHANGED v1.0.1]`
+## 13.3 Reviewer authentication `[CHANGED v1.0.1 · proposed]`
 
 A reviewer MUST be authenticated by a verified digital signature made with a key listed in the signed key registry. `[BLOCKER B-13]`
 
@@ -1237,7 +1257,7 @@ The system must check:
 
 A reviewer name, a text label, an identifier string or a hash is NOT authentication and MUST be rejected as such.
 
-## 13.4 Signatures `[CHANGED v1.0.1]`
+## 13.4 Signatures `[CHANGED v1.0.1 · proposed]`
 
 A SHA-256 digest is not a digital signature.
 
@@ -1259,6 +1279,49 @@ The signature scheme must be approved and versioned. Ed25519 is proposed as the 
 The system must maintain a trusted public-key registry.
 
 It must support key rotation, revocation and historical verification.
+
+## 13.5 Approval authority and key governance `[CHANGED v1.0.1 · proposed]`
+
+This section defines rules and roles. It does not name any trusted identity, key or custodian. Those are owner decisions. `[BLOCKER B-13]` `[BLOCKER B-15]`
+
+**Roles.** `[PROPOSED NORMATIVE]`
+
+- **Approving authority:** approves a registry, manifest or binding for use.
+- **Signing authority:** signs an approved artefact with a registered key.
+- **Key custodian:** holds control of a private key and the procedure for its use.
+- **Independent verifier:** verifies signatures and approvals and holds no signing role for the artefact under verification.
+
+Each role assignment for each artefact class MUST be recorded in the signed key registry, with the identity, scope, start time and end time.
+
+**Approval.** `[PROPOSED NORMATIVE]`
+
+1. Every registry, manifest, binding and matrix required by section 21 needs a recorded approval by its approving authority before use.
+2. An approval records: the artefact, version and digest; the approver; the time; and the scope.
+3. The author of an artefact MUST NOT be its only approver.
+4. An approval or signature granted by an AI assistant, tool or automated process without a registered human or organisational authority is invalid.
+
+**Key custody.** `[PROPOSED NORMATIVE]`
+
+1. A private key MUST NOT be stored in the repository, the ledger, logs, specifications, prompts or chat.
+2. The key registry records custody metadata (custodian, class of storage, and purpose), never secret material.
+3. A key is used only within its registered scope.
+
+**Key states.** A key is in exactly one state at a time: `ACTIVE`, `ROTATED`, `REVOKED` or `EXPIRED`. State changes are appended to the key registry with an effective time and reason. `[PROPOSED NORMATIVE]`
+
+**Rotation.** `[PROPOSED NORMATIVE]` A new key is registered by a signed registry update before the old key is retired. Signatures made under a rotated key remain verifiable under its historical state. The length of any overlap period is an owner decision. `[BLOCKER B-13]`
+
+**Revocation.** `[PROPOSED NORMATIVE]`
+
+1. A revocation is a signed, appended record with an effective time and a reason.
+2. An artefact signed before the effective time remains historically verifiable as valid at its time of signing.
+3. A signature made after the effective time fails verification.
+4. Where a key is declared compromised, the affected artefacts MUST be flagged and re-approved before further use. How the start of a compromise window is determined is an owner decision. `[BLOCKER B-13]`
+
+**Replacement.** `[PROPOSED NORMATIVE]` A registry, manifest or binding is replaced only by a new version that is approved and signed, that references the digest of the version it replaces, and that records the reason. Previous versions remain retrievable. A run is bound to the exact version digests it used.
+
+**Historical verification.** `[PROPOSED NORMATIVE]` A verifier evaluates a signature against the key and approval state at the time of signing, established from a trusted time source or an anchored checkpoint. It does not rely only on current state.
+
+**Root of trust.** `[PROPOSED NORMATIVE]` The first key registry cannot validate itself. Its root of trust MUST be established by an owner decision made outside the system, and the independent anchor mechanism MUST be approved. `[BLOCKER B-15]`
 
 ---
 
@@ -1310,7 +1373,7 @@ It is not an additional firing engine.
 
 It is responsible for enforcing the 39-step execution contract.
 
-## 15.1 ARC ORC responsibilities `[CHANGED v1.0.1]`
+## 15.1 ARC ORC responsibilities `[CHANGED v1.0.1 · proposed]`
 
 ARC ORC must:
 
@@ -1322,7 +1385,7 @@ ARC ORC must:
 6. Allocate a unique run ID.
 7. Persist ARC_OPEN and read it back.
 8. Dispatch steps 01–04 in order.
-9. Assign a domain and family to each atomic claim immediately after step 04, using the signed domain registry and matrix (section 6.3). Hold ambiguous claims for adjudication.
+9. Assign a domain and family to each atomic claim after step 04 and before step 11, using the signed domain registry (section 6.3). The matrix then determines firing and skipping. Hold ambiguous claims for adjudication. The classifier must not perform the work of READ, WORD, DEFINE, NAME, PLACE or PACK.
 10. Validate the record mode of each claim.
 11. Dispatch steps 05–39 in order.
 12. Record every step outcome.
@@ -1331,7 +1394,7 @@ ARC ORC must:
 15. Record remaining positions as ABORTED.
 16. Verify all records, logs and receipts.
 17. Re-read persisted data.
-18. Verify the complete execution manifest.
+18. Perform close-integrity verification (section 15.7A) and then execution-outcome evaluation (section 15.7B), in that order.
 19. Persist ARC_CLOSE_AND_VERIFY.
 20. Read back and verify the close event.
 21. Return a status derived from persisted evidence.
@@ -1355,7 +1418,7 @@ No step may be silently omitted.
 
 Controller events, such as domain assignment (section 6.3), are not lifecycle positions. They are additional events in the event chain and do not change the count of 41.
 
-## 15.3 ARC_OPEN `[CHANGED v1.0.1]`
+## 15.3 ARC_OPEN `[CHANGED v1.0.1 · proposed]`
 
 ARC_OPEN must bind:
 
@@ -1424,62 +1487,98 @@ The close event must bind:
 - Receipt verification results.
 - Checkpoint signature.
 - Independent anchor reference.
+- Close-integrity result (section 15.7A).
+- Execution-outcome evaluation result (section 15.7B).
 - Final verification result.
 
 The close status must be derived from persisted evidence.
 
 An in-memory success flag is not sufficient.
 
-## 15.6 Run statuses `[CHANGED v1.0.1]`
+## 15.6 Close integrity, outcome evaluation and run status `[CHANGED v1.0.1 · proposed]`
 
-A **valid close event** is an ARC_CLOSE_AND_VERIFY event that has been persisted, read back, and verified against the persisted run (hash chain, step outcomes, bound references).
+Run status is derived in two separate stages, in this order. They answer different questions. `[PROPOSED NORMATIVE]`
 
-Statuses are derived from persisted evidence by verification. They MUST NOT be taken from an in-memory flag or from the run's own claim about itself.
+**Stage 1 — close-integrity verification (section 15.7A).** Question: can the persisted record of this run be trusted? The result is one of:
+
+- `CLOSE_TRUSTWORTHY`: a close event exists, has been persisted and read back, and every integrity check passed.
+- `CLOSE_UNTRUSTWORTHY`: a close event exists, but at least one integrity check failed.
+- `CLOSE_ABSENT`: no close event exists, or it was not read back.
+
+**Stage 2 — execution-outcome evaluation (section 15.7B).** Question: what happened in the run? It is performed only on a `CLOSE_TRUSTWORTHY` run. It evaluates step outcomes against the approved criticality table, and it evaluates held claims.
+
+Statuses are derived from persisted evidence. They MUST NOT be taken from an in-memory flag or from the run's own claim about itself.
+
+A trustworthy record of a failed run (FAILED) is different from a missing or untrustworthy close (UNSEALED). A failed integrity check is never reported as an ordinary execution failure.
 
 | Status | Precise meaning |
 |---|---|
-| COMPLETE | A valid close event exists and every one of the following holds: ARC_OPEN was persisted and read back; the 39 positions each have exactly one outcome in order; every outcome is FIRED or an approved SKIPPED_* outcome; no position is FAILED or ABORTED; every check in section 15.7 passed. Whether a run containing a held claim can be COMPLETE is not yet defined. `[BLOCKER B-11]` |
-| PARTIAL | A valid close event exists; every check in section 15.7 passed; no mandatory position is FAILED or ABORTED; and at least one non-mandatory position has outcome FAILED. The set of mandatory positions is not yet defined. `[BLOCKER B-08]` |
-| FAILED | A valid close event exists and at least one of the following holds: a mandatory position is FAILED or ABORTED; any check in section 15.7 failed. The failure evidence is retained. |
-| UNSEALED | No valid close event exists for the run: the close event was never written, was not read back, or fails verification. This includes interruption and crash. An UNSEALED run's outcome is unknown, its persisted events are retained, and it is never treated as success. |
-| NO_MUTATION | `[DRAFT — requires approval]` The run was authorised as non-mutating and, as verified from persisted state, committed no records, verdicts, receipts or checkpoints. Its ARC events are still persisted. |
+| COMPLETE | Stage 1 result is `CLOSE_TRUSTWORTHY`, and in stage 2 all 39 positions have exactly one outcome in order, every outcome is FIRED or an approved SKIPPED_*, and no position is FAILED or ABORTED. The effect of held claims is not yet defined. `[BLOCKER B-11]` |
+| PARTIAL | Stage 1 result is `CLOSE_TRUSTWORTHY`, and in stage 2 no mandatory position is FAILED or ABORTED and at least one non-mandatory position has outcome FAILED. Which positions are mandatory is decided only by the approved criticality table. `[BLOCKER B-08]` |
+| FAILED | Stage 1 result is `CLOSE_TRUSTWORTHY`, and in stage 2 at least one mandatory position is FAILED or ABORTED. The close records the failure and its evidence. |
+| UNSEALED | Stage 1 result is `CLOSE_UNTRUSTWORTHY` or `CLOSE_ABSENT`. This includes interruption and crash. The run's outcome is unknown. Its persisted events and the integrity-failure evidence are retained. It is never treated as success. |
+| NO_MUTATION | `[DRAFT — requires approval]` See below. |
 
-Rules:
+**Blocked derivation.** `[PROPOSED NORMATIVE]` While B-08 is open, PARTIAL and FAILED cannot be derived, because the set of mandatory positions does not exist. Execution is already blocked by section 21, so no status may be derived from a guessed criticality assignment.
+
+**Held claims.** `[PROPOSED NORMATIVE]` A held claim:
+
+- Is never counted as successfully processed.
+- Cannot produce a VERIFIED1 record.
+- Must be listed in the close event with its identity.
+
+How a held claim changes the run status is not yet defined. `[BLOCKER B-11]` `[DRAFT — requires approval]` Interim fail-closed rule: until B-11 is approved, an implementation MUST NOT report COMPLETE for a run that contains a held claim.
+
+**NO_MUTATION.** `[DRAFT — requires approval]` NO_MUTATION is a draft run status. Its lifecycle position, its relationship to the 39 step positions, and whether it counts as success are not decided. `[BLOCKER B-12]` Until approved: it MUST NOT be reported as COMPLETE or as a successful run, and it cannot create a VERIFIED1 record. Drafted meaning, subject to approval: the run was authorised as non-mutating and, as verified from persisted state, committed no records, verdicts, receipts or checkpoints. Its ARC events are still persisted.
+
+**Rules.** `[PROPOSED NORMATIVE]`
 
 1. Only a COMPLETE run may create a VERIFIED1 record.
-2. A PARTIAL run cannot create a VERIFIED1 record.
-3. A FAILED, UNSEALED or NO_MUTATION run cannot create a VERIFIED1 record.
-4. An UNSEALED run cannot be treated as successful.
-5. A FAILED run must retain its failure evidence.
-6. A status may be changed only by appending a new verified close or recovery record. Earlier evidence remains retrievable.
+2. A PARTIAL, FAILED, UNSEALED or NO_MUTATION run cannot create a VERIFIED1 record.
+3. An UNSEALED run cannot be treated as successful.
+4. A FAILED run must retain its failure evidence.
+5. A status may be changed only by appending a new verified close or recovery record. Earlier evidence remains retrievable.
 
-## 15.7 Close verification
+## 15.7 Close verification `[CHANGED v1.0.1 · proposed]`
 
-Before sealing, ARC ORC must independently verify:
+Before writing a close event, ARC ORC performs 15.7A first and then 15.7B. `[PROPOSED NORMATIVE]`
 
-1. ARC_OPEN.
-2. The exact 39 ordered step positions.
-3. Engine identity and implementation bindings.
-4. Step outcomes and skip reasons against the approved skip-reason registry.
-5. Engine log ownership.
-6. Input and output hashes.
-7. Record integrity.
-8. Character integrity.
-9. Event-chain integrity.
-10. Merkle proofs.
-11. Evidence signatures.
-12. Reviewer identity and authorization.
-13. Receipt expiry and revocation.
-14. Final status derivation.
-15. Signed checkpoint and external anchor.
-16. Domain assignment events for every atomic claim.
+### 15.7A Close-integrity verification
 
-A close event with status COMPLETE or PARTIAL may be written only after these checks pass. A close event with status FAILED records which check failed.
+These checks determine whether the close, and the persisted record behind it, can be trusted. A failure here yields `CLOSE_UNTRUSTWORTHY`, or `CLOSE_ABSENT` if no close can be written.
 
-## 15.8 Failure propagation `[CHANGED v1.0.1]`
+1. ARC_OPEN was persisted and read back.
+2. The exact 39 ordered step positions are present, each exactly once.
+3. Engine identity and implementation bindings match the signed binding manifest.
+4. Engine log ownership is correct.
+5. Input and output hashes match.
+6. Record integrity.
+7. Character integrity.
+8. Event-chain integrity.
+9. Merkle proofs.
+10. Evidence and receipt signatures verify.
+11. A domain-assignment controller event exists for every atomic claim.
+12. The signed checkpoint and external anchor verify.
+13. The close event itself was persisted, read back and verified.
+
+### 15.7B Execution-outcome evaluation
+
+These checks determine what happened. They are evaluated only when stage 1 is `CLOSE_TRUSTWORTHY`.
+
+1. Step outcomes against the approved criticality table. `[BLOCKER B-08]`
+2. Skip reasons against the approved skip-reason registry. `[BLOCKER B-03]`
+3. Held claims and their listing in the close event. `[BLOCKER B-11]`
+4. Reviewer identity and authorization, and receipt expiry and revocation, where promotion gates were evaluated.
+5. Final run-status derivation (section 15.6).
+
+A close event with status COMPLETE or PARTIAL may be written only when 15.7A passes and 15.7B supports that status. A close event with status FAILED records the failing outcomes. When 15.7A fails, the run is UNSEALED and the integrity-failure evidence is retained.
+
+## 15.8 Failure propagation `[CHANGED v1.0.1 · proposed]`
+
+`[PROPOSED NORMATIVE]`
 
 1. An error or exception raised while computing, persisting, reading back or verifying ARC_CLOSE_AND_VERIFY, or while sealing, MUST NOT be swallowed, ignored or converted to success.
-2. If such a failure occurs, the run's status MUST NOT be COMPLETE or PARTIAL. It is FAILED if a valid FAILED close event can still be persisted, read back and verified. Otherwise it is UNSEALED.
+2. If such a failure occurs, the run's status MUST NOT be COMPLETE or PARTIAL. If the close can still be persisted, read back and verified as trustworthy, the status is FAILED. Otherwise it is UNSEALED.
 3. The failure MUST be recorded with an error code from section 16 and MUST be returned or raised to the caller in a form the caller cannot mistake for success.
 4. The same rule applies to engine exceptions, log-write failures and integrity-check exceptions.
 5. A handler that records a close or seal failure and then reports success is non-conformant.
@@ -1580,6 +1679,13 @@ An engine must not read unpinned mutable state without recording its identity or
 | OBSERVATION_SENTINEL_INVALID | Observation sentinel or zero was misused or conflated |
 | SIGNATURE_REQUIRED | A hash or name was supplied where a verified signature is required |
 | STATUS_NOT_DERIVED | A run status was not derived from persisted evidence |
+| EVIDENCE_LINK_INVALID | An evidence link failed verification (section 2.6) |
+| EVIDENCE_LINK_BINDING_MISMATCH | Claim hash or SEQUENCE in the link does not match the claim or the receipt |
+| CLOSE_INTEGRITY_FAILED | Close-integrity verification (section 15.7A) failed |
+| CRITICALITY_TABLE_MISSING | The approved step criticality table is missing, so status cannot be derived |
+| HELD_CLAIM_COUNTED_SUCCESS | A held claim was counted as successfully processed |
+| APPROVAL_MISSING | A required approval record is missing or invalid (section 13.5) |
+| KEY_REVOKED_OR_UNAUTHORIZED | A signature used a revoked, expired or unauthorized key |
 
 The error catalogue must be versioned.
 
@@ -1623,7 +1729,7 @@ It must define:
 6. A binding change requires a new signed manifest.
 7. A changed binding requires regression testing.
 8. A proposed binding is not a verified binding.
-9. `[CHANGED v1.0.1]` The binding records engine ID and execution position as separate values.
+9. `[CHANGED v1.0.1 · proposed]` The binding records engine ID and execution position as separate values.
 
 ## 17.2 Qualification
 
@@ -1655,7 +1761,7 @@ Mocks may be used for unit tests.
 
 Mocks alone cannot prove production integration.
 
-Tests marked `[CHANGED v1.0.1]` are new or changed in this revision.
+Tests marked `[CHANGED v1.0.1 · proposed]` are new or changed in this revision.
 
 ## 18.1 Registry tests
 
@@ -1666,9 +1772,9 @@ Tests marked `[CHANGED v1.0.1]` are new or changed in this revision.
 5. Missing or stale bindings fail closed.
 6. Supporting classes do not execute as additional canonical steps.
 7. ARC_OPEN records the validated registry digest.
-8. `[CHANGED v1.0.1]` A missing, unsigned or invalid domain registry, matrix, quantity-type registry, skip-reason registry, relation vocabulary, key registry or binding manifest prevents execution.
-9. `[CHANGED v1.0.1]` No component substitutes a default or generated registry when one is missing.
-10. `[CHANGED v1.0.1]` Engine ID and step number are stored and tested as separate values, and a test fails if code assumes they are equal.
+8. `[CHANGED v1.0.1 · proposed]` A missing, unsigned or invalid domain registry, matrix, quantity-type registry, skip-reason registry, relation vocabulary, key registry or binding manifest prevents execution.
+9. `[CHANGED v1.0.1 · proposed]` No component substitutes a default or generated registry when one is missing.
+10. `[CHANGED v1.0.1 · proposed]` Engine ID and step number are stored and tested as separate values, and a test fails if code assumes they are equal.
 
 ## 18.2 Lifecycle tests
 
@@ -1686,12 +1792,20 @@ Tests marked `[CHANGED v1.0.1]` are new or changed in this revision.
 12. An in-memory success flag cannot override persisted failure.
 13. Corrupt events prevent successful closure.
 14. Crash recovery cannot create a phantom successful run.
-15. `[CHANGED v1.0.1]` An exception during close or seal is not swallowed and the run is not reported COMPLETE or PARTIAL.
-16. `[CHANGED v1.0.1]` A run with no valid close event is UNSEALED.
-17. `[CHANGED v1.0.1]` A skip with a code absent from the approved registry is rejected.
-18. `[CHANGED v1.0.1]` Domain assignment occurs after step 04 and before step 11, once per atomic claim, and is recorded as a controller event.
-19. `[CHANGED v1.0.1]` An ambiguous claim is held for adjudication, is not guessed, and does not enter steps 11–34.
-20. `[CHANGED v1.0.1]` No component other than ARC ORC assigns or changes a domain.
+15. `[CHANGED v1.0.1 · proposed]` An exception during close or seal is not swallowed and the run is not reported COMPLETE or PARTIAL.
+16. `[CHANGED v1.0.1 · proposed]` A run with no valid close event is UNSEALED.
+17. `[CHANGED v1.0.1 · proposed]` A skip with a code absent from the approved registry is rejected.
+18. `[CHANGED v1.0.1 · proposed]` Domain assignment occurs after step 04 and before step 11, once per atomic claim, and is recorded as a controller event.
+19. `[CHANGED v1.0.1 · proposed]` An ambiguous claim is held for adjudication, is not guessed, and does not enter steps 11–34.
+20. `[CHANGED v1.0.1 · proposed]` No component other than ARC ORC assigns or changes a domain.
+21. `[CHANGED v1.0.1 · proposed]` The domain classifier does not perform the work of READ, WORD, DEFINE, NAME, PLACE or PACK.
+22. `[CHANGED v1.0.1 · proposed]` The domain registry classifies and the activation matrix decides firing. Neither performs the other's function.
+23. `[CHANGED v1.0.1 · proposed]` All 39 position identities are present in every run, whether or not the position fires.
+24. `[CHANGED v1.0.1 · proposed]` A close that fails an integrity check yields UNSEALED, not FAILED. A trustworthy close of a run with a mandatory failure yields FAILED.
+25. `[CHANGED v1.0.1 · proposed]` Close-integrity verification runs before execution-outcome evaluation.
+26. `[CHANGED v1.0.1 · proposed]` Without an approved criticality table, no PARTIAL or FAILED status is derived.
+27. `[CHANGED v1.0.1 · proposed]` A held claim is never counted as successfully processed and never produces VERIFIED1. A run containing a held claim is not reported COMPLETE while B-11 is open.
+28. `[CHANGED v1.0.1 · proposed]` NO_MUTATION is never reported as COMPLETE or as success.
 
 ## 18.3 Record and mode tests
 
@@ -1699,13 +1813,13 @@ Tests marked `[CHANGED v1.0.1]` are new or changed in this revision.
 2. Missing fields are rejected.
 3. Additional fields are rejected.
 4. Duplicate fields are rejected.
-5. `[CHANGED v1.0.1]` SEQUENCE values for committed records are unique and strictly increasing in both modes.
-6. `[CHANGED v1.0.1]` A gap in SEQUENCE is accepted. A repeated or non-increasing SEQUENCE is rejected.
+5. `[CHANGED v1.0.1 · proposed]` SEQUENCE values for committed records are unique and strictly increasing in both modes.
+6. `[CHANGED v1.0.1 · proposed]` A gap in SEQUENCE is accepted. A repeated or non-increasing SEQUENCE is rejected.
 7. CAUSE references only an earlier existing record or NONE.
 8. MODE accepts only integer 0 or 1.
-9. `[CHANGED v1.0.1]` Numeric zero in OBSERVATION is accepted as an observed value and is distinct from UNOBSERVED.
-10. `[CHANGED v1.0.1]` Quantity validity is decided by the signed quantity-type registry. Signed values are accepted where the registered type permits them, and invalid negative values are rejected where it does not.
-11. `[CHANGED v1.0.1]` An unregistered quantity type is not accepted.
+9. `[CHANGED v1.0.1 · proposed]` Numeric zero in OBSERVATION is accepted as an observed value and is distinct from UNOBSERVED.
+10. `[CHANGED v1.0.1 · proposed]` Quantity validity is decided by the signed quantity-type registry. Signed values are accepted where the registered type permits them, and invalid negative values are rejected where it does not.
+11. `[CHANGED v1.0.1 · proposed]` An unregistered quantity type is not accepted.
 12. Unit mismatches are rejected.
 13. Undefined tolerances are rejected.
 14. Non-finite calculations are rejected.
@@ -1715,11 +1829,14 @@ Tests marked `[CHANGED v1.0.1]` are new or changed in this revision.
 18. Invalid or revoked receipts block promotion.
 19. A report's existence is not treated as proof of its allegations.
 20. PROVED0 is not automatically VERIFIED1.
-21. `[CHANGED v1.0.1]` In a CLAIM record SOURCE is the subject, RELATION the predicate and TARGET the object.
-22. `[CHANGED v1.0.1]` A claim's SOURCE is never accepted as its evidence source. Evidence enters only through an explicit evidence-provenance link.
-23. `[CHANGED v1.0.1]` A record whose type is not in the approved record-type registry is rejected.
-24. `[CHANGED v1.0.1]` Only the eight verdicts are accepted. Lifecycle statuses are rejected as verdicts. A verdict that does not match the record's mode is rejected.
-25. `[CHANGED v1.0.1]` A PARTIAL, FAILED, UNSEALED or NO_MUTATION run cannot create a VERIFIED1 record.
+21. `[CHANGED v1.0.1 · proposed]` In a CLAIM record SOURCE is the subject, RELATION the predicate and TARGET the object.
+22. `[CHANGED v1.0.1 · proposed]` A claim's SOURCE is never accepted as its evidence source. Evidence enters only through an explicit evidence-provenance link.
+23. `[CHANGED v1.0.1 · proposed]` A record whose type is not in the approved record-type registry is rejected.
+24. `[CHANGED v1.0.1 · proposed]` Only the eight verdicts are accepted. Lifecycle statuses are rejected as verdicts. A verdict that does not match the record's mode is rejected.
+25. `[CHANGED v1.0.1 · proposed]` A PARTIAL, FAILED, UNSEALED or NO_MUTATION run cannot create a VERIFIED1 record.
+26. `[CHANGED v1.0.1 · proposed]` An evidence link has an immutable identity. Editing or deleting a link is rejected, and a replacement is an appended link or revocation.
+27. `[CHANGED v1.0.1 · proposed]` A link whose claim hash, SEQUENCE or receipt hash does not match is rejected.
+28. `[CHANGED v1.0.1 · proposed]` A link to an expired, revoked or unsigned receipt is rejected.
 
 ## 18.4 Integrity and security tests
 
@@ -1743,8 +1860,12 @@ Tests marked `[CHANGED v1.0.1]` are new or changed in this revision.
 18. Concurrent writers cannot duplicate sequence numbers.
 19. Partial writes cannot create successful records.
 20. Key rotation and revocation are tested.
-21. `[CHANGED v1.0.1]` A reviewer identified only by a name or label is rejected.
-22. `[CHANGED v1.0.1]` An unsigned registry or manifest is rejected.
+21. `[CHANGED v1.0.1 · proposed]` A reviewer identified only by a name or label is rejected.
+22. `[CHANGED v1.0.1 · proposed]` An unsigned registry or manifest is rejected.
+23. `[CHANGED v1.0.1 · proposed]` A signature or approval made by an AI assistant, tool or unregistered identity is rejected.
+24. `[CHANGED v1.0.1 · proposed]` A signature made after its key's revocation time fails. A signature made before it verifies historically.
+25. `[CHANGED v1.0.1 · proposed]` A replaced registry or manifest keeps its earlier version retrievable and runs remain bound to the digest they used.
+26. `[CHANGED v1.0.1 · proposed]` No private key material appears in the repository, ledger or logs.
 
 ## 18.5 Platform tests
 
@@ -1821,6 +1942,15 @@ No file may be deleted or overwritten merely because another file has the same n
 
 A matching hash proves byte identity, not that a file is the correct canonical version.
 
+## 19.3A Inventory scope and definitions `[CHANGED v1.0.1 · proposed]`
+
+These definitions are proposed so that migration completeness can be checked objectively. The list of inventory roots and any exclusion rules are owner decisions and are not defined here. `[DRAFT — requires approval]`
+
+- **Inventory root:** a directory, repository or storage location declared in the approved migration manifest. Nothing outside a declared root is inventoried or claimed complete.
+- **Relevant file:** every file under an inventory root, unless it is excluded by an exclusion rule that is listed in the approved migration manifest and approved by the owner. No file is excluded by default and none is excluded by assumption. `[PROPOSED NORMATIVE]`
+- **Active project file:** a relevant file whose classification is `CANONICAL`, `MIGRATION_INPUT` or `UNRESOLVED`. A file classified `HISTORICAL`, `DUPLICATE` or `OBSOLETE` is not active, and `DIVERGENT` is active until the divergence is resolved or explicitly retained. `[PROPOSED NORMATIVE]`
+- **Inventory manifest:** a list, for every relevant file, of its path, size, SHA-256, classification, and, where under Git, its repository, branch and commit identity. `[PROPOSED NORMATIVE]`
+
 ## 19.4 Migration requirements
 
 The migration process must:
@@ -1851,20 +1981,23 @@ The proposal is that Axi0mPr1me be the only permanent project repository. Its st
 
 New canonical files would use Axi0mPr1me naming once a rename is approved. Legacy names may be retained in historical records, migration manifests and compatibility references.
 
-## 19.7 Migration completion
+## 19.7 Migration completion `[CHANGED v1.0.1 · proposed]`
 
-Migration is complete only when:
+`[PROPOSED NORMATIVE]` Migration is complete only when all of the following are verified:
 
-- All source repositories have been inventoried.
-- Every relevant file has been classified.
-- Every approved file has been migrated.
-- Every migrated file has been verified.
-- Divergent versions have been resolved or explicitly retained.
-- Required historical evidence is preserved.
-- No active project file remains outside the approved repository structure.
-- The resulting repository passes its acceptance checks.
+1. Every declared inventory root has been inventoried, and the inventory manifest lists every relevant file.
+2. An independent re-enumeration of each root, by a different person or tool from the one that produced the manifest, yields the same set of relevant files. The count and a digest over the sorted list of paths and hashes match the manifest.
+3. Every relevant file has exactly one classification, and none is `UNRESOLVED` unless that deferral is recorded and approved.
+4. Every active project file is inside the approved repository structure with a matching SHA-256, or has a recorded and approved disposition.
+5. Every branch and commit of every source repository is accounted for. Each branch tip is recorded, and an unmerged branch is retained as `HISTORICAL` and not deleted.
+6. Every unreadable, denied or error path is listed, and none is silently skipped.
+7. Symbolic links and reparse points are recorded and not silently followed.
+8. Divergent versions are resolved or explicitly retained with a recorded reason.
+9. Required historical evidence is preserved.
+10. The resulting repository passes its acceptance checks.
+11. The migration report is bound to the inventory manifest by digest.
 
-An incomplete inventory must be reported as `PARTIAL`, not complete.
+An inventory that fails any item must be reported as `PARTIAL`, not complete.
 
 ---
 
@@ -1925,7 +2058,7 @@ Implementation qualification means the software has demonstrated compliance.
 
 One must not be reported as the other.
 
-## 20.4 Approval path for this revision `[CHANGED v1.0.1]`
+## 20.4 Approval path for this revision `[CHANGED v1.0.1 · proposed]`
 
 v1.0.0 is the revision baseline. It is not an approved authority.
 
@@ -1933,7 +2066,7 @@ v1.0.1 corrects the defects identified in review. It remains PROPOSED until the 
 
 ---
 
-# 21. Execution preconditions `[CHANGED v1.0.1]`
+# 21. Execution preconditions `[CHANGED v1.0.1 · proposed]`
 
 A run MUST NOT start unless every artefact marked "Blocks execution: YES" in Appendix B is present, readable, schema-valid, signed with a verified signature, and matches the digest pinned by the run.
 
@@ -1943,7 +2076,7 @@ No tool, engineer or AI assistant may create the content of a blocked registry o
 
 ---
 
-# 22. Blocker register `[CHANGED v1.0.1]`
+# 22. Blocker register `[CHANGED v1.0.1 · proposed]`
 
 Every blocker is OPEN in this revision. Nothing below has been defined, approved or implemented.
 
@@ -1953,17 +2086,17 @@ Every blocker is OPEN in this revision. Nothing below has been defined, approved
 | B-02 | Signed quantity-type registry | Quantity types with sign, range, units, precision and comparison rules; signing; approval |
 | B-03 | Skip-reason registry | Reason codes, which outcome and position each is permitted for, signing, approval. Also needed for held-claim reasons |
 | B-04 | Relation vocabulary | Versioned, signed list of approved predicate tokens |
-| B-05 | Domain classifier definition | What inputs the classifier may use after step 04 and before READ, WORD, DEFINE, NAME, PLACE and PACK, and how it avoids doing those engines' work |
+| B-05 | Domain classifier definition | What inputs the classifier may use after step 04, how it avoids doing the work of READ, WORD, DEFINE, NAME, PLACE and PACK, and whether assignment occurs before step 05 (drafted) or after step 10. Section 6.3 fixes only that the registry classifies and the matrix decides firing |
 | B-06 | Sentinel registry | Approved sentinels for QUANTITY and for non-applicable fields |
-| B-07 | Record-type registry and evidence-link kinds | Definitions beyond CLAIM; permitted evidence-provenance link kinds |
-| B-08 | Step criticality table | Which of the 39 positions are mandatory and which are not |
+| B-07 | Record-type registry and evidence-link definition | Definitions beyond CLAIM; the permitted evidence-link kinds; the format of the link identity (section 2.6 fixes that one exists and is immutable) |
+| B-08 | Step criticality table | Which of the 39 positions are mandatory and which are not. PARTIAL and FAILED cannot be derived without it (section 15.6) |
 | B-09 | SOURCE follow-on review | Review of the SOURCE row in the field-to-engine mapping and of any document that describes SOURCE as who or what said it (for example 01_FIELDS and 04_MAPPING in the PRIME v2 docs) |
 | B-10 | Per-claim aggregation | How per-claim decisions in steps 11–34 produce one outcome per step in a run with several claims |
-| B-11 | Held-claim adjudication | Who adjudicates, the process, how decisions are signed and recorded, and the effect of a held claim on run status |
-| B-12 | Lifecycle status meanings | Approval or replacement of the drafted meanings in section 8.6 |
-| B-13 | Signed key registry | Trusted identities and public keys, scopes, rotation and revocation rules |
+| B-11 | Held-claim adjudication and status effect | Who adjudicates, the process, how decisions are signed and recorded, and the effect of a held claim on run status. Section 15.6 fixes only that a held claim is never counted as successfully processed and cannot produce VERIFIED1 |
+| B-12 | Lifecycle status and NO_MUTATION meanings | Approval or replacement of the drafted lifecycle-status meanings in section 8.6, and a decision on NO_MUTATION's lifecycle position, relationship to the 39 positions and success semantics (section 15.6) |
+| B-13 | Signed key registry and approval authority | Trusted identities and public keys, role assignments, custody records, the rotation overlap period and the compromise-window rule. Section 13.5 defines the governance rules but names no identities or keys |
 | B-14 | Signed 39-engine binding manifest | One approved implementation binding per canonical engine, with signing and approval |
-| B-15 | Signature scheme and trust anchor | Approved scheme (Ed25519 proposed) and the independently controlled anchor |
+| B-15 | Signature scheme and trust anchor | Approved scheme (Ed25519 proposed), the owner-established root of trust, and the independently controlled anchor (section 13.5) |
 
 ---
 
@@ -1990,7 +2123,7 @@ Every blocker is OPEN in this revision. Nothing below has been defined, approved
 
 ---
 
-# Appendix B — Required machine-readable artefacts `[CHANGED v1.0.1]`
+# Appendix B — Required machine-readable artefacts `[CHANGED v1.0.1 · proposed]`
 
 "Blocks execution: YES" means section 21 applies. "Promotion" means the artefact is required before any MODE 0 to MODE 1 promotion. "Release" means required before release qualification. Rows marked `(draft)` were classified by this revision and need approval.
 
@@ -2078,7 +2211,27 @@ In particular:
 | 14 | Section 19 restated as proposed rules only, authorising nothing | 19 | Owner decision |
 | 15 | Blocker register added | 22 | Required by owner |
 | 16 | New error codes, new acceptance tests, a lifecycle-status draft, record-type and sentinel registries, the controller-event recording of domain assignment, a SORT restriction and NO_MUTATION wording | 8.6, 16.1, 18, 6.3, 15.6 | Drafted by this revision; marked `[DRAFT — requires approval]` |
+| 17 | Section 4.2 restated: all 39 position identities are fixed in every run; the criticality table decides whether each fires | 4.2 | Reviewer finding; owner-confirmed correction |
+| 18 | Domain assignment: registry classifies, matrix decides firing; classifier must not do the work of READ, WORD, DEFINE, NAME, PLACE or PACK; timing wording reconciled between 6.3 and 15.1; placement within the window left as a draft choice under B-05 | 6.2, 6.3, 15.1 | Owner-confirmed correction |
+| 19 | Close-integrity verification (15.7A) separated from execution-outcome evaluation (15.7B); trustworthy failed close (FAILED) distinguished from an untrustworthy or missing close (UNSEALED) | 15.1, 15.5, 15.6, 15.7, 15.8 | Owner-confirmed correction |
+| 20 | Held claims never counted as successfully processed and cannot produce VERIFIED1; status effect left to B-11; interim fail-closed rule drafted | 6.3, 15.6 | Owner-confirmed correction; interim rule is a draft |
+| 21 | NO_MUTATION kept explicitly draft; not success; folded into B-12 | 15.6, 22 | Owner-confirmed correction |
+| 22 | Evidence link: immutable identity, claim-to-receipt binding and verification requirements | 2.6 | Owner-confirmed correction |
+| 23 | Approval authority, key custody, rotation, revocation, replacement and historical-verification governance, naming no identities or keys | 13.5, 22 | Owner-confirmed correction |
+| 24 | Objective definitions of relevant file and active project file; verifiable migration completeness criteria | 19.3A, 19.7 | Owner-confirmed correction; roots and exclusions left to the owner |
+| 25 | Marking audit: every changed rule is tagged proposed normative or draft; the CHANGED tag is informational only | Header, 0 | Owner-confirmed correction |
+| 26 | New error codes and acceptance tests for the above | 16.1, 18 | Drafted by this revision |
 
 **Unchanged from v1.0.0:** the ten fields and their order, the 39 engines and their responsibilities, the 128 domains in 15 families and their counts, the two modes, the seven gates and their order, the security requirements, and the evidence status vocabulary.
 
 **Not decided by this revision:** every item in section 22.
+
+---
+
+# Appendix F — Reconciliation items (not blockers)
+
+These items are open work, not definitions. None is closed by this revision.
+
+1. **Baseline identity.** A reviewer reports that the v1.0.0 baseline is `10-PRIME-39_MASTER_SPECIFICATION.md` on `main` of `RalphCraythorne/10-PRIME-39`, and that the same file exists in other repositories. This revision was built from the v1.0.0 text supplied in conversation and has not been compared with that file by this revision.
+2. **Baseline material not carried here.** The reviewer reports that the baseline file contains implementation-crosswalk and readiness material. That material is not in this text. It must be reconciled explicitly and not silently discarded.
+3. **Repository remediation.** Exposed credentials, branch reconciliation and repository reorganisation are separate work. They are outside this specification and are not authorised by it.

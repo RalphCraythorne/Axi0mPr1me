@@ -1,16 +1,16 @@
-# Axi0mPr1me — Version 2.0.0 Specification, Engineering and Assurance Review
+# Axi0mPr1me — Specification, Engineering and Assurance Review — MSSV2
 
-**Repository item:** 7  
+**Repository item:** 007  
 **Short reference:** `REV-V2`  
 **Status:** Comprehensive review findings; open items remain
 
 
 **Document number:** 05  
 **Document type:** Internal comprehensive review findings  
-**Review subject:** Axi0mPr1me MSS_V2 — pre-ratification draft snapshot  
-**Specification reviewed:** `005_MSS_V2.md` on `main`  
+**Review subject:** Axi0mPr1me MSSV2 — pre-ratification draft snapshot  
+**Specification reviewed:** `005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md` on `main`  
 **Specification blob at review start:** `b04a854fbc58d8fb5a659bdf5d49e8f238134ea0`  
-**Related documents:** Documents 1–4; especially Item 004 (MSS_V1 findings) (promotion findings) and Item 006 (MSS_V2_DOMAIN_FINDINGS) (domain/ontology findings)  
+**Related documents:** Documents 1–4; especially Item 004 (MSSV1 findings) (promotion findings) and Item 006 (MSSV2_DOMAIN_FINDINGS) (domain/ontology findings)  
 **Status:** NON-NORMATIVE REVIEW FINDINGS ON THE PRE-RATIFICATION VERSION 2.0.0 DRAFT; OPEN ITEMS REMAIN; NO IMPLEMENTATION QUALIFICATION  
 **Review date / evidence cut-off:** 2026-12-21
 
@@ -18,20 +18,20 @@
 
 ## 1. Purpose
 
-This document consolidates the recoverable engineering commentary from the earlier review of Item 004 (MSS_V1 findings), adds a broader static review of the Version 2 draft master as it stood before owner ratification, and records further work required for assurance and implementation qualification.
+This document consolidates the recoverable engineering commentary from the earlier review of Item 004 (MSSV1 findings), adds a broader static review of the Version 2 draft master as it stood before owner ratification, and records further work required for assurance and implementation qualification.
 
 It is a review artefact, not a replacement specification. It does not amend the 10-field record, 39 canonical engines, 39 firing positions, 128-domain baseline, 15 families, two modes, seven promotion gates or ARC lifecycle.
 
-The earlier Item 004 (MSS_V1 findings) and Item 006 (MSS_V2_DOMAIN_FINDINGS) remain unchanged. This document is deliberately placed after them in the history sequence.
+The earlier Item 004 (MSSV1 findings) and Item 006 (MSSV2_DOMAIN_FINDINGS) remain unchanged. This document is deliberately placed after them in the history sequence.
 
 ## 2. Evidence boundary and method
 
 The review inspected the live `main` branch versions of:
 
-- `005_MSS_V2.md` (Version 2.0.0 DRAFT);
-- `004_MSS_V1_FINDINGS_PROMPTING_MSS_V2.md`;
-- `006_MSS_V2_DOMAIN_FINDINGS.md`;
-- `003_MSS_V1.md`;
+- `005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md` (Version 2.0.0 DRAFT);
+- `004_FINDINGS_PROMPTING_MSSV2.md`;
+- `006_DOMAIN_FAMILY_ACTIVATION_MATRIX_FINDINGS_MSSV2.md`;
+- `003_MASTER_SYSTEM_SPECIFICATION_MSSV1.md`;
 - repository README and specification-history index.
 
 The Version 2 master was read as a complete document in sectioned retrieval, including its inherited v1.0.1 body, appended v2.0.0 DRAFT successor amendments, appendices and source/evidence register. Findings below distinguish:
@@ -182,12 +182,12 @@ A confidence score is not automatically a probability that the classification is
 
 **Severity:** HIGH  
 **Category:** Ontology / data governance  
-**Status:** SPECIFICATION GAP; ALREADY RECOGNISED IN Item 006 (MSS_V2_DOMAIN_FINDINGS)  
-**Locations:** §6; V2.8 and V2.10; Item 006 (MSS_V2_DOMAIN_FINDINGS) §§2–9.
+**Status:** SPECIFICATION GAP; ALREADY RECOGNISED IN Item 006 (MSSV2_DOMAIN_FINDINGS)  
+**Locations:** §6; V2.8 and V2.10; Item 006 (MSSV2_DOMAIN_FINDINGS) §§2–9.
 
 The specification correctly distinguishes the catalogue, ontology registry and activation matrix. The 15-family counts reconcile arithmetically to 128, and the stable IDs are specified. Neither arithmetic nor the existence of 128 labels establishes comprehensive knowledge coverage, non-overlapping concepts, useful boundaries or reliable classification.
 
-Item 006 (MSS_V2_DOMAIN_FINDINGS) already identifies candidate overlaps and coverage areas. These remain hypotheses until checked against authoritative, scope-appropriate taxonomies and domain experts.
+Item 006 (MSSV2_DOMAIN_FINDINGS) already identifies candidate overlaps and coverage areas. These remain hypotheses until checked against authoritative, scope-appropriate taxonomies and domain experts.
 
 **Required resolution:**
 1. Retain the 15/128 IDs as a compatibility baseline until an approved audit justifies change.
@@ -525,7 +525,7 @@ The migration section correctly requires declared roots, exclusions, hashes, con
 
 **Acceptance tests:** Independent rescan; no unexplained missing items; hash-verified copies; duplicate groups reconciled; excluded roots listed with reasons; all conflicts retained.
 
-## 5. Earlier Item 004 (MSS_V1 findings) commentary — consolidated record
+## 5. Earlier Item 004 (MSSV1 findings) commentary — consolidated record
 
 The following items preserve the earlier evaluation commentary in a durable form:
 
@@ -637,7 +637,7 @@ This ledger supplements the historical findings above. It does not erase or rewr
 
 **Current disposition:** RESOLVED IN CURRENT DRAFT TEXT; NOT YET INDEPENDENTLY VALIDATED.
 
-The current `005_MSS_V2.md` adopts one five-keyword vocabulary throughout: MUST, MUST NOT, SHOULD, SHOULD NOT and MAY. Its V2.1 amendment explicitly rejects REQUIRED, SHALL and SHALL NOT as additional normative keywords and applies the same rule to inherited text and successor amendments. This is a textual correction only. A whole-document automated scan and independent reviewer confirmation remain required before the issue can be considered fully closed for ratification.
+The current `005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md` adopts one five-keyword vocabulary throughout: MUST, MUST NOT, SHOULD, SHOULD NOT and MAY. Its V2.1 amendment explicitly rejects REQUIRED, SHALL and SHALL NOT as additional normative keywords and applies the same rule to inherited text and successor amendments. This is a textual correction only. A whole-document automated scan and independent reviewer confirmation remain required before the issue can be considered fully closed for ratification.
 
 ### 11.2 Findings that remain open
 
@@ -645,10 +645,10 @@ F05-02 through F05-26 remain findings for independent verification. No status is
 
 ## 10. Document sequence
 
-1. Item 003 (MSS_V1) — Version 1.0.1 predecessor specification (archived).
-2. Item 004 (MSS_V1 findings) — Findings prompting Version 2.
-3. Item 005 (MSS_V2) — owner-ratified MSS_V2 master specification.
-4. Item 006 (MSS_V2_DOMAIN_FINDINGS) — Version 2 domain/family findings.
+1. Item 003 (MSSV1) — Version 1.0.1 predecessor specification (archived).
+2. Item 004 (MSSV1 findings) — Findings prompting Version 2.
+3. Item 005 (MSSV2) — owner-ratified MSSV2 master specification.
+4. Item 006 (MSSV2_DOMAIN_FINDINGS) — Version 2 domain/family findings.
 5. **Item 007 (REV-V2) — this comprehensive engineering, specification and assurance review.**
 6. Item 8 (EIR-V2) — external independent AI review brief and prompts.
 

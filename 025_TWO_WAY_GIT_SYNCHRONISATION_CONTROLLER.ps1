@@ -1,4 +1,4 @@
-# 025_TWO_WAY_GIT_SYNC.ps1
+# 025_TWO_WAY_GIT_SYNCHRONISATION_CONTROLLER.ps1
 <#
 .SYNOPSIS
     Shared two-way Git synchronisation controller for Axi0mPr1me.
@@ -23,7 +23,7 @@
     Explicitly permit pushing main/master. Refused by default.
 
 .EXAMPLE
-    .\025_TWO_WAY_GIT_SYNC.ps1 -RepositoryPath 'C:\Work\Axi0mPr1me'
+    .\025_TWO_WAY_GIT_SYNCHRONISATION_CONTROLLER.ps1 -RepositoryPath 'C:\Work\Axi0mPr1me'
 
 .NOTES
     Item 025 | Version 1.0.0 | Windows PowerShell 5.1+
@@ -162,4 +162,4 @@ catch {
     Write-RunLog -Level 'ERROR' -Message 'Sync did not complete. Inspect Git status and preserve this log before retrying.'
     exit 1
 }
-# END OF FILE — 025_TWO_WAY_GIT_SYNC.ps1 — Version 1.0.0
+# END OF FILE — 025_TWO_WAY_GIT_SYNCHRONISATION_CONTROLLER.ps1 — Version 1.0.0

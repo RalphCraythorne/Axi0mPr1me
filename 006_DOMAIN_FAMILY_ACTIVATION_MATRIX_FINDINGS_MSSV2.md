@@ -1,13 +1,13 @@
-# Axi0mPr1me — Master Specification Version 2 Findings
+# Axi0mPr1me — Domain, Family and Activation Matrix Findings — MSSV2
 
-**Repository item:** 6  
+**Repository item:** 006  
 **Short reference:** `FND-V2-DOMAIN`  
 **Status:** Open Version 2 findings
 
 
 **Document number:** 04  
 **Document name:** Axi0mPr1me Master Specification v2 — Findings  
-**Related master document:** 005_MSS_V2.md  
+**Related master document:** 005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md  
 **Review subject:** Domain and family completeness, ontology definition, activation-matrix readiness  
 **Status:** FINDINGS — OPEN ITEMS; NO PRODUCTION QUALIFICATION  
 **Evidence cut-off:** 2026-12-21
@@ -62,7 +62,7 @@ The existing family counts are:
 | FAM-15 | Checks & standards | 7 |
 | **Total** | **15 families** | **128** |
 
-The exact 128 canonical names and their stable IDs remain in Item 003 (MSS_V1) and are inherited unchanged in Item 005 (MSS_V2). This findings document does not reproduce or reassign those IDs.
+The exact 128 canonical names and their stable IDs remain in Item 003 (MSSV1) and are inherited unchanged in Item 005 (MSSV2). This findings document does not reproduce or reassign those IDs.
 
 ## 4. Taxonomy design risks requiring investigation
 

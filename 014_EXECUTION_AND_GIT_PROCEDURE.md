@@ -11,7 +11,7 @@
 
 ## 0. Authority and precedence — NON-NEGOTIABLE
 
-1. The owner has ratified Item 005, `MSS_V2`, as the operative system authority for current Axi0mPr1me work. Item 003 is historical only and MUST NOT govern new development.
+1. The owner has ratified Item 005, `MSSV2`, as the operative system authority for current Axi0mPr1me work. Item 003 is historical only and MUST NOT govern new development.
 2. Item 003, Version 1.0.1, is retained for historical provenance only. It is not the governing architecture for new work under this owner direction.
 3. Item 005 governs system architecture and requirements. Item 001 governs numbering, naming and permanent file identity. This Item 014 governs execution, file handling, provenance, migration and Git operations. The execution manifest records what actually happened; it does not create competing rules.
 5. Where these documents conflict, stop and record the conflict. Apply this precedence: owner-approved direction for the specific issue; Item 005 for system requirements; Item 001 for numbering and naming; Item 014 for execution mechanics. Do not silently reconcile a material conflict by guessing.
@@ -237,7 +237,7 @@ Repository: `RalphCraythorne/Axi0mPr1me`
 Repository URL: `https://github.com/RalphCraythorne/Axi0mPr1me`  
 Numbering rule/register: `001_NUMBERING_AND_NAMING_STANDARD.md`  
 Document map: `000_PROJECT_HISTORY.md` (history) and `001_NUMBERING_AND_NAMING_STANDARD.md` (sole register)  
-Operative master specification by owner direction: `005_MSS_V2.md`  
+Operative master specification by owner direction: `005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md`  
 Execution procedure: `014_EXECUTION_AND_GIT_PROCEDURE.md`
 
 

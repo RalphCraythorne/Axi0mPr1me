@@ -1,8 +1,8 @@
-# 16_TOOLS_LOCATION_AND_PURPOSE__TOOLS
+# TOOLS LOCATION AND PURPOSE
 
-**Item number:** 16  
+**Item number:** 016  
 **Short reference:** `TOOLS-INFO`  
-**Parent folder:** Item 15 — `TOOLS-DIR`
+**Parent folder:** Unnumbered organisational container `TOOLS/`
 
 ## Purpose
 

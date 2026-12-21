@@ -39,7 +39,7 @@ This file is explanatory. It does not override or replace the operative authorit
 |---|---|
 | Item 000 — Y-file | Historical explanation and append-only rationale record. It explains decisions; it does not make technical requirements. |
 | Item 001 — UNR | Sole authority for permanent item identities, numbering, naming and the current repository register. |
-| Item 005 — MSS_V2 | Owner-ratified operative Axi0mPr1me system specification. |
+| Item 005 — MSSV2 | Owner-ratified operative Axi0mPr1me system specification. |
 | Item 009 — master AI review work package | Review material only, to the extent stated in its current contents; it is not the master specification. |
 | Item 014 — OPS-GIT-EXEC | Mandatory operating authority for local execution, script lifecycle, file handling, generated artefacts, evidence, Git and synchronisation. |
 | Historical items | Retained as source/history/evidence; they do not silently regain current authority. |
@@ -124,7 +124,7 @@ The following entries describe the current known item sequence. They are deliber
 - **Status:** HISTORICAL — NOT CURRENT AUTHORITY.
 - **Related:** 004, 005, 018, 019.
 
-### Item 004 — MSS_V1 FINDINGS PROMPTING MSS_V2
+### Item 004 — MSSV1 FINDINGS PROMPTING MSSV2
 
 - **Purpose:** Preserve findings that motivated or informed the move from the Version 1.0.1 baseline toward Version 2.
 - **Known motivation:** Record deficiencies, gaps or improvement requirements identified against the predecessor specification.
@@ -134,7 +134,7 @@ The following entries describe the current known item sequence. They are deliber
 - **Status:** HISTORICAL FINDINGS.
 - **Related:** 003, 005, 006, 007.
 
-### Item 005 — MASTER SYSTEM SPECIFICATION V2 (MSS_V2)
+### Item 005 — MASTER SYSTEM SPECIFICATION V2 (MSSV2)
 
 - **Purpose:** Define the complete Axi0mPr1me system architecture, requirements, records, execution engines, domains, modes, gates, evidence, security, interfaces, testing, qualification, deployment and recovery.
 - **Known motivation:** Establish the successor architecture and consolidate engineering resolutions into the current system specification.
@@ -419,13 +419,13 @@ This entry records the creation decision and design. It does not claim that Item
 
 ## 6. Naming and container-folder correction — 2026-12-21
 
-**Owner direction:** Canonical master-specification filenames must use short labels such as `MSS_V1` and `MSS_V2`, not patch-level filename strings such as `V1_0_1` or `V2_0_0`. Descriptive suffixes must be concise and must not repeat the same information in multiple forms.
+**Owner direction:** Canonical master-specification filenames must use short labels such as `MSSV1` and `MSSV2`, not patch-level filename strings such as `V1_0_1` or `V2_0_0`. Descriptive suffixes must be concise and must not repeat the same information in multiple forms.
 
 **Repository change:** The current branch filenames were simplified while preserving permanent document identities:
 
-- Item 003: `003_MSS_V1.md`.
-- Item 004: `004_MSS_V1_FINDINGS_PROMPTING_MSS_V2.md`.
-- Item 005: `005_MSS_V2.md`.
+- Item 003: `003_MASTER_SYSTEM_SPECIFICATION_MSSV1.md`.
+- Item 004: `004_FINDINGS_PROMPTING_MSSV2.md`.
+- Item 005: `005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md`.
 - Items 006–010, 013–014 and 025 were renamed to concise purpose-based filenames recorded in Item 001.
 - Item 016 remains a numbered file inside the unnumbered `TOOLS/` container.
 - Items 018–024 remain numbered historical files inside the unnumbered `HISTORICAL_REFERENCE/` container.

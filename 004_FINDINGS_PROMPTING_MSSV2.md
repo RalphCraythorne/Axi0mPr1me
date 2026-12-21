@@ -1,16 +1,16 @@
 # Axi0mPr1me — Master Specification Findings Prompting Version 2
 
 **Repository item:** 004  
-**Short reference:** `MSS_V1_FINDINGS_PROMPTING_MSS_V2`  
+**Short reference:** `MSSV1_FINDINGS_PROMPTING_MSSV2`  
 **Status:** Historical findings; not a specification
 
 
 **Document number:** 02  
 **Document name:** Axi0mPr1me Master Specification — Findings Prompting Version 2  
-**Related master document:** 003_MSS_V1.md  
-**Source specification:** MSS_V1  
-**Target specification:** MSS_V2  
-**Status:** HISTORICAL ENGINEERING FINDINGS — MSS_V1 TO MSS_V2 PROMOTION BASIS  
+**Related master document:** 003_MASTER_SYSTEM_SPECIFICATION_MSSV1.md  
+**Source specification:** MSSV1  
+**Target specification:** MSSV2  
+**Status:** HISTORICAL ENGINEERING FINDINGS — MSSV1 TO MSSV2 PROMOTION BASIS  
 **Evidence cut-off:** 2026-12-21
 
 ---
@@ -24,7 +24,7 @@ This document records why the existing Axi0mPr1me Master Specification V1 requir
 - engineering resolutions proposed for V2 DRAFT;
 - items that remain unqualified and require implementation or independent testing.
 
-The source master is retained unchanged as Item 003 (MSS_V1). The successor master is Item 005 (MSS_V2) in the version sequence, and this findings document is placed between them to make the promotion rationale auditable.
+The source master is retained unchanged as Item 003 (MSSV1). The successor master is Item 005 (MSSV2) in the version sequence, and this findings document is placed between them to make the promotion rationale auditable.
 
 ## 2. Principal finding
 
@@ -137,15 +137,15 @@ Version 2 is to add or consolidate:
 
 **Decision:** Prepare Master Specification Version 2 DRAFT as a successor engineering baseline, preserving Version 1.0.1 as an immutable historical source.
 
-**Historical status at the time this findings document was written:** MSS_V2 was DRAFT — ENGINEERING RESOLUTIONS INCORPORATED; NOT RATIFIED; NOT IMPLEMENTATION-QUALIFIED. **Current status:** Item 005 (`MSS_V2`) is owner-ratified and is the operative authority; implementation qualification remains separate.
+**Historical status at the time this findings document was written:** MSSV2 was DRAFT — ENGINEERING RESOLUTIONS INCORPORATED; NOT RATIFIED; NOT IMPLEMENTATION-QUALIFIED. **Current status:** Item 005 (`MSSV2`) is owner-ratified and is the operative authority; implementation qualification remains separate.
 
 The Version 2 master must explicitly identify which clauses are inherited unchanged, which clauses are clarified, and which clauses are superseded. No silent change is permitted.
 
 ## 7. Document sequence
 
-1. Item 003 (`MSS_V1`) — predecessor Master System Specification.
-2. Item 004 (`MSS_V1_FINDINGS_PROMPTING_MSS_V2`) — findings explaining why the successor was required.
-3. Item 005 (`MSS_V2`) — successor Master System Specification and current operative authority.
-4. Item 006 — domain, family and activation-matrix findings arising from the MSS_V2 review.
+1. Item 003 (`MSSV1`) — predecessor Master System Specification.
+2. Item 004 (`MSSV1_FINDINGS_PROMPTING_MSSV2`) — findings explaining why the successor was required.
+3. Item 005 (`MSSV2`) — successor Master System Specification and current operative authority.
+4. Item 006 — domain, family and activation-matrix findings arising from the MSSV2 review.
 
-This file is Item 004 (`MSS_V1_FINDINGS_PROMPTING_MSS_V2`) in that sequence.
+This file is Item 004 (`MSSV1_FINDINGS_PROMPTING_MSSV2`) in that sequence.
