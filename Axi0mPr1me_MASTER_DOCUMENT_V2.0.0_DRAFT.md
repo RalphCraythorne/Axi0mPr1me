@@ -38,7 +38,7 @@ The last ratified build baseline is Version 1.0.1, preserved byte-for-byte at [a
 
 ## Consolidated master document
 
-For the complete, logically separated package, see [Axi0mPr1me_MASTER_DOCUMENT_V2.0.0_DRAFT.md](Axi0mPr1me_MASTER_DOCUMENT_V2.0.0_DRAFT.md). It reproduces Documents 1–6 in full, then provides the supporting indexes, package status and mandatory reviewer report template. Only the standalone Version 2 master specification is the proposed normative authority; Version 1.0.1 is included as the historical ratified predecessor.
+For the complete, logically separated package, see [Axi0mPr1me_MASTER_DOCUMENT_V2.0.0_DRAFT.md](Axi0mPr1me_MASTER_DOCUMENT_V2.0.0_DRAFT.md). It reproduces Documents 1–6 in full, then provides the supporting indexes, package status, mandatory reviewer report template and the local-machine execution procedure. The execution procedure is an operational workflow document, not part of the normative product specification. Only the standalone Version 2 master specification is the proposed normative authority; Version 1.0.1 is included as the historical ratified predecessor.
 
 ## Numbered technical document sequence
 
@@ -55,8 +55,10 @@ For the complete, logically separated package, see [Axi0mPr1me_MASTER_DOCUMENT_V
 9. Archive README records: [archive index](archive/README.md), [superseded archive index](archive/superseded/README.md) and [source-evidence index](archive/source-evidence/README.md).
 10. Package control and status — recorded in Section 10 of the consolidated master document.
 11. [Mandatory reviewer report template](Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md) — required Markdown format for both independent reports and adjudication.
+12. [Execution Procedures](execution-procedures/README.md) — local-machine PowerShell delivery conventions; see [Laptop PowerShell Creation Rules](execution-procedures/LAPTOP_PS1_CREATION_RULES.md).
+13. [Repository Tools](tools/README.md) — managed PowerShell tools stored under `tools/\` and mirrored to local `Z:\tools\`.
 
-The consolidated master document reproduces Documents 1–6 in full and includes supporting package sections 8–11. Package numbering is distinct from technical Document numbering.
+The consolidated master document reproduces Documents 1–6 in full and includes supporting package sections 8–12, including the local laptop PowerShell creation rules. Package numbering is distinct from technical Document numbering.
 
 ## Required external-review deliverables
 
@@ -74,7 +76,6 @@ Publication of these documents does not certify implementation, tests, independe
 ## Final pre-submission quality-control status
 
 The latest editorial pass reconciles the five-keyword normative vocabulary, makes the standalone Markdown report template the single report-outline authority, and records the disposition of the earlier normative-language finding. These are textual/document-control corrections only. They do not establish implementation correctness, independent review, production qualification or ratification.
-
 
 # 2. NORMATIVE MASTER SYSTEM SPECIFICATION — VERSION 2.0.0 DRAFT
 
@@ -6221,303 +6222,410 @@ Add as many appendices as needed. Suggested appendices:
 
 ---
 
-# 12. EXECUTION PROCEDURES — LOCAL-MACHINE SCRIPT DELIVERY
+# 12. LAPTOP POWERSHELL CREATION RULES AND REPOSITORY TOOLS
 
-**Source folder:** `execution-procedures/`  
-**Folder README:** `execution-procedures/README.md`  
-**Canonical document:** `execution-procedures/LOCAL_MACHINE_EXECUTION_PROCEDURES.md`  
-**Document ID:** AXI0MPR1ME-OPS-LOCAL-EXECUTION  
-**Status:** ACTIVE WORKFLOW INSTRUCTION — NOT PART OF THE NORMATIVE PRIME PRODUCT SPECIFICATION
+**Procedure folder:** `execution-procedures/`  
+**Canonical procedure:** `execution-procedures/LAPTOP_PS1_CREATION_RULES.md`  
+**Tools folder:** `tools/`  
+**Local mirrored tools folder:** `Z:\tools\`  
+**Status:** ACTIVE OWNER WORKFLOW INSTRUCTION — NOT PART OF THE NORMATIVE PRIME PRODUCT SPECIFICATION
 
-This section reproduces the repository's standing local-machine execution procedure. It governs how local PowerShell scripts are prepared and delivered for the owner. It does not amend the normative Axi0mPr1me product architecture or specification.
+This section records the owner's standing workflow for laptop PowerShell scripts and the matching repository tool store. The procedure does not change the Axi0mPr1me normative architecture.
 
-## 12.1 Folder README
+## 12.1 Execution Procedures folder index
+
+**Source file:** `execution-procedures/README.md`
 
 # Execution Procedures
 
-This folder holds repository operating procedures for creating and running local-machine scripts.
+This folder contains operating instructions for creating, saving, running and synchronising local-machine tools.
 
-## Primary procedure
+## Canonical procedure
 
-- [Local-Machine Execution Procedures](LOCAL_MACHINE_EXECUTION_PROCEDURES.md) — the standing delivery contract for PowerShell scripts, including copy/paste execution, automatic saving under `Z:\tools`, numbered menus, safety controls, Git reconciliation and truthful reporting.
+- [Laptop PowerShell Creation Rules](LAPTOP_PS1_CREATION_RULES.md) — standing instructions for copy/paste/run-ready laptop PowerShell scripts, automatic saving, menus, atomic naming, mirrored tool storage, two-way synchronisation and direct publication to repository `main`.
 
-**Scope:** workflow and tool-delivery conventions. These documents do not amend the normative Axi0mPr1me product specification.
+The procedure is an operational workflow instruction. It does not amend the normative Axi0mPr1me product specification.
 
 
-## 12.2 Canonical Local-Machine Execution Procedures
+## 12.2 Laptop PowerShell Creation Rules
 
-**Source file:** `execution-procedures/LOCAL_MACHINE_EXECUTION_PROCEDURES.md`
+**Source file:** `execution-procedures/LAPTOP_PS1_CREATION_RULES.md`
 
-# Axi0mPr1me — Local-Machine Execution Procedures
+# Laptop PowerShell Creation Rules
 
-**Document ID:** AXI0MPR1ME-OPS-LOCAL-EXECUTION  
-**Document type:** Repository operating procedure and user delivery convention  
-**Location:** `execution-procedures/LOCAL_MACHINE_EXECUTION_PROCEDURES.md`  
-**Status:** ACTIVE WORKFLOW INSTRUCTION — NOT PART OF THE NORMATIVE PRIME PRODUCT SPECIFICATION  
-**Applies to:** Future local-machine scripts and execution procedures prepared for this project and its owner  
-**Default shell:** Windows PowerShell 5.1 unless PowerShell 7 or another runtime is technically necessary  
-**Default script directory:** `Z:\tools`
+**Document ID:** AXI0MPR1ME-OPS-LAPTOP-PS1  
+**Document type:** Standing local-tool creation, execution and synchronisation procedure  
+**Folder:** `execution-procedures/`  
+**Canonical filename:** `LAPTOP_PS1_CREATION_RULES.md`  
+**Status:** ACTIVE OWNER WORKFLOW INSTRUCTION — NOT PART OF THE NORMATIVE PRIME PRODUCT SPECIFICATION  
+**Default runtime:** Windows PowerShell 5.1  
+**Local tool root:** `Z:\tools\`  
+**Repository tool root:** `tools/\` at the root of the local Axi0mPr1me Git checkout  
+**Git publication target:** `main` — direct commit/push; no feature branch unless the owner explicitly changes this rule
 
 ---
 
-## 1. Purpose
+## 1. Purpose and scope
 
-This document records the owner's standing instructions for preparing executable procedures and scripts intended to run on the owner's local Windows machine.
+This document defines the standing rules for creating, saving, running, publishing and synchronising PowerShell scripts intended to run on the owner's Windows laptop.
 
-The central delivery requirement is:
+The short rule is:
 
-> A requested PowerShell script must be copy-and-paste-run-ready, must save its own executable `.ps1` file under `Z:\tools`, and must then execute that saved file. The script must provide a numbered interactive menu by default.
+> Every requested laptop PowerShell script must be delivered as one complete copy/paste/run-ready launcher. The launcher creates and saves the complete `.ps1` file under `Z:\tools\`, mirrors the same relative path and identical file bytes into the Axi0mPr1me repository's `tools/\` folder, verifies both copies, commits and pushes the tool to `main` when authorised and technically possible, then runs the saved script and reports the result.
 
-These rules govern the preparation and delivery of future local-machine PowerShell scripts unless the owner explicitly changes them for a particular task.
+The local and repository tool folders are intended to be two-way mirrors. Neither side may silently overwrite a different version on the other side.
 
-This document is a workflow and delivery convention. It does not modify the Axi0mPr1me ten-field record, 39-engine architecture, ARC lifecycle, modes, evidence rules or other normative product requirements.
+This is an operational workflow instruction. It does not modify the Axi0mPr1me product specification, canonical record, engine count, firing order, modes, ARC lifecycle, evidence rules or release authority.
 
-## 2. Mandatory delivery contract for PowerShell scripts
+## 2. Canonical locations and path mirroring
 
-Every delivered PowerShell script MUST follow this contract.
+There are two corresponding roots:
 
-### 2.1 Copy, paste, save and execute
+| Purpose | Canonical location |
+|---|---|
+| Local Windows tools | `Z:\tools\` |
+| Axi0mPr1me repository tools | `<Axi0mPr1me repository root>\tools\` |
+| This procedure document | `execution-procedures/LAPTOP_PS1_CREATION_RULES.md` |
 
-The response MUST contain one complete PowerShell code block that the owner can paste into a PowerShell terminal.
+For every managed tool, its relative path below each root MUST be identical.
 
-That pasted block MUST:
+Example:
 
-1. Check that the intended drive and required destination are available.
-2. Create `Z:\tools` when it does not already exist.
-3. Construct the complete script source in the launcher, normally using a PowerShell single-quoted here-string.
-4. Save the script as a clearly named `.ps1` file in `Z:\tools`.
-5. Confirm that the saved script exists and is non-empty.
-6. Execute the saved script from `Z:\tools`.
-7. Propagate the script's exit code and show the saved script path.
+| Local copy | Git repository copy |
+|---|---|
+| `Z:\tools\SYNC_GIT_REPOSITORIES.ps1` | `tools/SYNC_GIT_REPOSITORIES.ps1` |
+| `Z:\tools\PRIME\VALIDATE_PRIME_RECORDS.ps1` | `tools/PRIME/VALIDATE_PRIME_RECORDS.ps1` |
+| `Z:\tools\GIT\RECONCILE_REPOSITORIES.ps1` | `tools/GIT/RECONCILE_REPOSITORIES.ps1` |
 
-The owner must not have to open an editor, manually create a file, copy a second code block, or guess where to save the script.
+The script MUST preserve subfolders and filenames. It MUST NOT flatten folder structures or create duplicate copies under guessed names.
 
-A response may show supplementary commands or explanations, but the primary delivery MUST be one complete paste-ready launcher.
+### 2.1 Repository discovery
 
-### 2.2 Script naming
+Do not guess the local Axi0mPr1me checkout path. The launcher or tool MUST:
 
-Use a short, descriptive, operation-specific filename, for example:
+1. Detect whether its current directory is inside the Axi0mPr1me Git worktree and use `git rev-parse --show-toplevel` only after verifying the repository origin.
+2. Otherwise check an explicitly configured `AXIOMPRIME_REPO_ROOT` environment variable, if present, and verify it.
+3. Otherwise present a menu to browse for or enter the actual local repository root.
+4. Verify the repository origin is `RalphCraythorne/Axi0mPr1me` before writing to it.
+5. Verify that the target branch is `main` before committing or pushing.
 
-- `SYNC_REPOSITORIES.ps1`
-- `AUDIT_FILES.ps1`
-- `VALIDATE_PRIME.ps1`
-- `BACKUP_PROJECTS.ps1`
+A same-named folder is not proof that it is the correct repository. If origin, branch or repository identity is uncertain, stop without writing.
 
-Use uppercase words separated by underscores. Do not overwrite a different existing script without first checking its identity and preserving the old version. When a same-name script already exists, use a safe versioned or timestamped filename unless the owner explicitly requests replacement.
+### 2.2 Exact folder reuse
 
-### 2.3 PowerShell compatibility
+Before creating any target folder, inspect the selected target and its parents. Reuse the exact existing folder when it is the intended destination. Do not create alternate spellings, case variants, duplicate numbered folders or near-identical directory names.
 
-PowerShell 5.1 is the default target.
+For a selected project folder, show its full path and repository-relative path. If no unambiguous match exists, ask the user to select the correct location from a numbered menu. Never infer the destination from a partial folder name.
 
-If a feature requires PowerShell 7 or later, the response MUST say so before execution, check the installed version, and stop with an actionable message when the required runtime is unavailable. Do not silently assume a newer PowerShell version.
+## 3. Mandatory response format: one paste-ready launcher
 
-### 2.4 Menu is the default interface
+When the owner asks for a PowerShell script, the response MUST provide one complete PowerShell code block that can be pasted directly into a PowerShell terminal.
 
-Every interactive `.ps1` MUST present a clear numbered menu before carrying out the main operation.
+The launcher MUST do all preparation automatically. The owner MUST NOT need to open an editor, manually create a file, combine code fragments or guess a save location.
 
-The menu MUST:
+The launcher MUST:
 
-- identify the script and its purpose;
-- list only actions the script actually supports;
-- explain whether each option is read-only, dry-run or mutating;
-- accept a numeric selection and reject invalid input safely;
+1. Set safe error handling.
+2. Check that `Z:\` is available. If it is unavailable, stop; do not silently use another drive.
+3. Create `Z:\tools\` if it does not exist.
+4. Identify and verify the local Axi0mPr1me repository when the script is a managed repository tool.
+5. Create the repository `tools\` folder if it does not exist.
+6. Check whether the exact target filename and folder already exist in either location.
+7. Avoid overwriting a different existing file without an explicit replacement path, backup and confirmation.
+8. Write the complete script source to the local tools root.
+9. Write the same script bytes to the corresponding repository tools path.
+10. Calculate SHA-256 for both copies and require an exact match.
+11. Verify that both files exist, are non-empty and are byte-identical.
+12. Commit and push the repository copy directly to `main` when the change is authorised and all Git checks pass.
+13. Execute the saved local script, not an unsaved or separately copied version.
+14. Report the saved paths, hashes, commit and push result, execution result, output paths and any blockers.
+
+If the operation is intentionally a one-time disposable snippet rather than a reusable tool, the response MUST say so. The script still saves to `Z:\tools\`; it need not be published to the repository unless the owner has requested it or it has reusable value. The default classification is a managed tool and therefore both copies are required.
+
+## 4. Tool naming and atomicity
+
+Every tool name MUST describe one clear action and target.
+
+Preferred pattern:
+
+`VERB_OBJECT[_SCOPE].ps1`
+
+Examples:
+
+- `AUDIT_GIT_REPOSITORIES.ps1`
+- `SYNC_AXIOMPRIME_TOOLS.ps1`
+- `VALIDATE_PRIME_RECORDS.ps1`
+- `BACKUP_PROJECT_FOLDER.ps1`
+
+Naming rules:
+
+1. Use uppercase words separated by underscores.
+2. Start with a precise verb such as `AUDIT`, `SYNC`, `VALIDATE`, `BACKUP`, `EXPORT`, `COMPARE` or `RESTORE`.
+3. Name the object being acted on.
+4. Add a scope suffix only when it disambiguates the tool.
+5. One tool should perform one coherent responsibility. Do not combine unrelated maintenance operations into a single script.
+6. Before choosing a name, inspect the repository `tools/` folder and local `Z:\tools\` for an existing exact or equivalent tool.
+7. Reuse or extend the existing tool where appropriate. Do not create near-duplicates.
+8. Prefer a reusable generic tool when the same operation applies to multiple project folders. Add a specialised variant only when it requires genuinely different rules, permissions, interfaces or validation.
+
+## 5. Mandatory interactive menu
+
+The saved `.ps1` MUST provide a numbered interactive menu by default.
+
+The menu MUST be task-specific and MUST:
+
+- show the tool name and purpose;
+- list only real supported actions;
+- identify which actions are read-only, preview-only or mutating;
+- validate numeric input;
 - include an Exit option;
-- return to the menu after a completed action where that is useful;
-- show a clear completion, failure or blocked result.
+- show the selected target in full before a mutation;
+- return to the menu after an operation when useful;
+- give a clear `PASS`, `FAIL`, `PARTIAL` or `BLOCKED` result.
 
-Where appropriate, include options such as:
+For tools that operate on project folders, the menu SHOULD provide:
 
-1. Audit / inspect.
-2. Dry-run / preview.
-3. Execute the selected operation.
-4. View or open the generated report/log.
-5. Exit.
+1. List and inspect available project folders.
+2. Select a project folder by number.
+3. Enter or browse to a different folder.
+4. Audit or preview the operation.
+5. Execute the selected operation.
+6. View the report or log.
+7. Exit.
 
-The menu MUST be adapted to the real task. Do not add meaningless menu entries merely to fill a standard layout. A non-interactive mode may be added for automation, but the interactive menu remains the default unless the owner explicitly requests headless execution.
+Do not silently pick the first folder. Show full paths and make the selected target visible before execution.
 
-### 2.5 Parameters and safe defaults
+For tools that modify data, provide an audit or dry-run option where practical. A dry-run MUST NOT be reported as an executed operation.
 
-Use parameters for meaningful inputs such as source paths, destination paths, branch names, filters and execution mode. Provide sensible defaults only when supported by the request or verified environment.
+## 6. PowerShell version and code quality
 
-A script MUST NOT silently choose a potentially destructive target or expand its scope beyond the owner's request.
+Windows PowerShell 5.1 is the default target.
 
-## 3. File placement and output handling
+If PowerShell 7 or later is genuinely necessary:
 
-### 3.1 Script placement
+- explain why before the launcher is run;
+- detect the installed version;
+- stop with a precise requirement if unavailable;
+- do not silently change the user's execution environment.
 
-The executable script itself MUST be saved under:
+Scripts MUST use explicit error handling, check external-command exit codes, quote paths safely, support spaces and non-ASCII path names where practical, and avoid reliance on the current working directory unless explicitly set.
 
-`Z:\tools\<SCRIPT_NAME>.ps1`
+Use functions for meaningful operations, validate inputs, and include comments for non-obvious behaviour. Avoid external modules when built-in PowerShell/.NET functionality is sufficient. If a dependency is required, check for it and explain installation requirements.
 
-The directory MUST be created when absent. If the Z: drive is unavailable, the script MUST stop and explain the problem. It MUST NOT silently save to another drive.
+## 7. Two-way synchronisation rules for the tool folders
 
-### 3.2 Operational outputs
+The managed tool set under `Z:\tools\` and repository `tools/\` MUST remain mirrored by relative path and content.
 
-Reports, exports, backups, generated source files and other task outputs MUST be written to the destination specified by the owner or to a clearly justified task-specific location.
+Synchronisation is two-way. It is not a one-directional copy from Git to the laptop or from the laptop to Git.
 
-Do not put all generated output into `Z:\tools` merely because the script lives there. Keep executable tools separate from the data they process.
+### 7.1 Required per-file reconciliation
 
-Before running, state the intended output paths. Create required output directories when safe and appropriate. Do not create unrelated folders.
+A synchroniser SHOULD retain the last-common SHA-256 for each managed relative path in a local sync-state manifest, for example:
 
-### 3.3 Logs and evidence
+`Z:\tools\.axiomprime-sync\manifest.json`
 
-Where an operation changes files, repositories or system state, retain a timestamped log or report in the operation's output directory.
+For each relative tool path, compare:
 
-The report SHOULD include:
+- last-common hash;
+- current local hash;
+- current repository hash.
 
-- script name and version;
-- start and finish times;
-- machine/runtime details relevant to reproducibility;
+Apply these rules:
+
+| Local state | Repository state | Required action |
+|---|---|---|
+| Both match last-common hash | Both unchanged | No action |
+| Local changed; repository still matches last-common | Local is the only changed side | Copy local to repository; verify; commit/push |
+| Repository changed; local still matches last-common | Repository is the only changed side | Copy repository to local; verify |
+| Both changed to identical bytes | Same resulting content | Update manifest; no conflict |
+| Both changed to different bytes | Concurrent divergent edits | Preserve both; mark `CONFLICT`; stop for user resolution |
+| No manifest entry; only one side exists | Single initial copy | Copy to missing side after verification |
+| No manifest entry; both exist and are identical | Same initial content | Establish common baseline |
+| No manifest entry; both exist but differ | Unknown history | Preserve both; stop for user choice |
+
+File timestamps alone MUST NOT decide which side wins. A newer timestamp is not proof that a file is the intended version.
+
+The manifest MUST be updated only after successful copy, hash verification and any required Git commit/push. Back up the previous manifest before replacing it.
+
+### 7.2 Folder structure
+
+Preserve matching relative directory structures. Create a missing corresponding directory only when a managed tool needs it. Do not create or mirror unrelated user folders.
+
+A tool may create task-specific subfolders inside `Z:\tools\` and repository `tools/\`, but the relative paths MUST match exactly.
+
+### 7.3 Conflict behaviour
+
+When both sides changed differently, or the last-common hash is missing and contents differ:
+
+- do not overwrite either copy;
+- preserve both versions;
+- report both full paths and hashes;
+- identify the last-common hash if available;
+- stop synchronisation for that file;
+- ask the owner to select, merge or retain both versions under distinct unambiguous names.
+
+Never use `git reset --hard`, `git clean`, force-push or an automatic "take local" / "take remote" policy to resolve a tool conflict.
+
+## 8. Direct publication to GitHub main
+
+The owner's requested publication target for managed tools is the repository's `main` branch. Do not create a feature branch by default.
+
+Before committing a tool, the launcher or synchronisation tool MUST:
+
+1. Verify repository origin and root.
+2. Verify the current branch is `main`.
+3. Fetch `origin/main`.
+4. Confirm the worktree and index state are understood.
+5. Check whether the target path already exists and whether it is the same tool.
+6. Back up the existing local/repository tool before replacement.
+7. Review staged changes and file sizes.
+8. Run available secret scanning. A heuristic scan alone is not proof that no secrets exist.
+9. Run syntax/static checks where appropriate.
+10. Verify the staged tool file is exactly the same as the local copy.
+11. Commit only the intended tool files and required manifest/index updates.
+12. Push normally to `origin main`.
+13. Fetch/read back the remote commit and verify the resulting blob hash.
+
+Use a normal non-force push only. If the branch is protected, credentials are unavailable, GitHub rejects the push or history has diverged, stop and report the exact reason. Do not silently fall back to another branch.
+
+Direct-to-main publication is the default requested workflow, but it does not override repository branch protection, access controls, required checks or GitHub policy.
+
+## 9. Execution order
+
+For a new or updated managed tool, the normal order is:
+
+1. Determine the exact operation and target scope.
+2. Inspect existing tools and target folders.
+3. Select or confirm the atomic filename and relative path.
+4. Generate the complete PowerShell 5.1 script.
+5. Save it under `Z:\tools\<relative path>`.
+6. Save identical bytes under repository `tools/<relative path>`.
+7. Verify both copies and SHA-256 equality.
+8. Review secrets, dependencies, size and unintended content.
+9. Commit and push to `main` using normal Git operations.
+10. Fetch/read back and verify the remote file identity.
+11. Execute the saved local script.
+12. Retain logs/reports in the task's output directory.
+13. Report Git publication and execution outcomes separately.
+
+If the requested script is itself responsible for synchronising tool folders, it MUST explain whether it is synchronising the version currently running or a newly generated version. It MUST NOT replace the running executable while it is in use if the platform or script behaviour makes that unsafe; use a staged replacement and restart where necessary.
+
+## 10. Target-folder selection for project operations
+
+When a tool operates on project directories, it MUST provide a menu to select among the requested or discovered target folders.
+
+The script MUST:
+
+- use only the directories in the requested scope or a clearly displayed discovery root;
+- show each candidate's full path;
+- distinguish repositories from ordinary folders;
+- check that the selected path is the intended target;
+- reuse the exact existing folder instead of creating a near-duplicate;
+- ask before creating a missing target folder;
+- never recurse into unrelated large repositories or archives merely because they are nearby;
+- provide a preview of affected files before mutation.
+
+Where a specific project folder is supplied in the prompt, that folder is the default target. The menu may allow the owner to change it.
+
+## 11. Output, logs and evidence
+
+Keep executable tools separate from the data they process.
+
+- Tool source belongs in `Z:\tools\` and the corresponding repository `tools/` path.
+- Reports, exports, backups and task outputs belong in the task's specified output directory.
+- Temporary files belong in a clearly identified temporary directory and SHOULD be cleaned only when their ownership and safety are clear.
+
+For material operations, retain a timestamped report containing:
+
+- tool name and version;
+- execution date/time and PowerShell version;
+- selected menu item and target path;
 - source and destination paths;
-- selected menu option and parameters;
 - actions attempted and completed;
-- exact commands for significant external operations;
-- exit codes and errors;
-- per-item results and final summary;
-- paths to backups and recovery material.
+- commands and exit codes for significant external operations;
+- per-item outcomes and error diagnostics;
+- local and repository file hashes where mirroring is involved;
+- Git branch, commit SHA and push/read-back result;
+- backup and report paths;
+- final status for each requested operation.
 
-Do not print credentials, tokens, private keys or other secrets into logs.
+Never log secrets, passwords, access tokens or private keys.
 
-## 4. Execution safety and change control
+## 12. Error handling and truthful status
 
-### 4.1 Inspect before changing
+Use status labels accurately:
 
-For work involving existing files, repositories or data, the script SHOULD offer an audit or preview before mutation.
+- `PASS` — the named operation was executed and its acceptance checks passed.
+- `FAIL` — the operation was executed and failed.
+- `PARTIAL` — some work completed but the full requested operation did not.
+- `BLOCKED` — a prerequisite, permission, conflict or safety rule prevented execution.
+- `NOT_TESTED` — no test was performed.
+- `NOT_PROVED` — available evidence does not establish the claim.
+- `UNKNOWN` — state could not be determined.
+- `NOT_AVAILABLE` — a required resource or capability was unavailable.
+- `CONFLICT` — local and repository changes disagree and require resolution.
 
-It MUST verify that paths exist and refer to the expected objects. It MUST distinguish files from directories, repositories from ordinary folders, and the intended repository from an unrelated repository.
+A zero exit code alone is not proof of success. A successful local save is not proof of Git publication. A successful push is not proof that the local and remote copies are identical. Read-back, hashes and task-specific acceptance checks are required.
 
-### 4.2 Destructive operations
+When an operation fails, retain the exact diagnostics and do not report it as complete.
 
-The following MUST NOT happen silently:
+## 13. Standard response to the owner
 
-- deleting, truncating or replacing user data;
-- overwriting an existing file or repository;
-- removing branches, tags, commits or Git history;
-- `git reset --hard`, `git clean`, force-push or history rewriting;
-- resolving a merge conflict by choosing one side automatically;
-- changing repository remotes or branch protections;
-- changing permissions, credentials, keys or security settings;
-- bulk-moving or renaming source folders.
+When providing a laptop PowerShell script, the response MUST contain:
 
-Destructive actions require a specific explanation, a preview, and explicit confirmation. Prefer backups and reversible operations. If a safe recovery path cannot be established, stop and report the blocker.
+1. One complete copy/paste/run-ready PowerShell launcher.
+2. The exact path where the script will be saved under `Z:\tools\`.
+3. The exact matching path under the repository `tools/\`.
+4. The numbered menu options and default safe behaviour.
+5. The target folders or a menu to select them.
+6. Any required permissions, dependencies or PowerShell version.
+7. The expected report/backup locations.
+8. A concise account of whether saving, Git commit, push, read-back and execution were actually completed.
 
-### 4.3 Git two-way synchronisation
+Do not give multiple fragments that the owner must assemble. Do not say a script was saved or pushed unless the operation actually happened and the result was verified.
 
-When the owner requests two-way Git synchronisation, the intended outcome is reconciliation of local and remote committed histories—not a one-way overwrite.
+## 14. Change control and precedence
 
-The procedure MUST:
+These are standing owner workflow instructions for future laptop PowerShell script requests.
 
-1. Identify the repository root, current branch, remote, upstream and current commit.
-2. Detect unfinished merge, rebase, cherry-pick or revert operations.
-3. Inventory tracked modifications, staged changes, untracked files, ignored files, submodules and Git LFS state as applicable.
-4. Preserve recoverable local state before mutation.
-5. Inspect changes for likely secrets, private keys, oversized files and unintended data.
-6. Commit eligible local changes only within the scope the owner has authorised.
-7. Fetch the intended remote and compare local/remote history.
-8. Fast-forward when possible; otherwise use a normal merge that preserves both histories.
-9. Stop on content conflicts, ambiguous branch mappings, missing upstreams, protected-branch restrictions or unsafe conditions. Never guess a conflict resolution.
-10. Push using a normal non-force push.
-11. Verify the resulting commit relationship and working-tree status.
-12. Report repositories that are clean, synchronised, blocked, conflicted, unavailable or not repositories.
+A task-specific explicit instruction may refine the procedure. It does not authorise unrelated destructive actions or bypass safety checks.
 
-Ignored files MUST NOT be assumed to be synchronised. A clean Git working tree does not prove that ignored files, external data, Git LFS objects or untracked data outside the repository are backed up.
-
-### 4.4 Secrets and large files
-
-A filename or text-pattern scan is only a heuristic. It is not proof that a repository contains no secrets.
-
-Scripts MUST NOT knowingly commit credentials, private keys, tokens, personal secrets or unrelated confidential material. If possible secret content is detected, stop the commit and require manual review.
-
-Respect GitHub and Git LFS size limits. Do not silently omit large files or claim they were synchronised when they were not. Report every skipped or unresolved large item.
-
-## 5. Error handling and truthful reporting
-
-Every script MUST:
-
-- use explicit error handling;
-- check the exit status of external commands such as Git;
-- stop when a prerequisite fails;
-- distinguish `PASS`, `FAIL`, `BLOCKED`, `PARTIAL`, `NOT_TESTED`, `UNKNOWN` and `NOT_AVAILABLE` where relevant;
-- preserve diagnostic output for failed operations;
-- avoid reporting success solely because a command returned exit code zero;
-- perform read-back or independent verification appropriate to the operation;
-- return a meaningful non-zero exit code when the requested operation fails.
-
-A script MUST NOT claim that a task is complete when it only created a plan, inspected metadata, ran a dry-run, skipped files or encountered unresolved errors.
-
-If an operation is only partially completed, report the completed and incomplete parts separately.
-
-## 6. Standard launcher pattern
-
-The response to the owner should use this overall structure. The actual script source replaces the illustrative payload below.
-
-```powershell
-$ErrorActionPreference = 'Stop'
-
-$ToolsRoot = 'Z:\tools'
-$ScriptName = 'EXAMPLE_OPERATION.ps1'
-$ScriptPath = Join-Path $ToolsRoot $ScriptName
-
-if (-not (Test-Path -LiteralPath 'Z:\')) {
-    throw 'The Z: drive is unavailable. No alternate save location will be used.'
-}
-
-if (-not (Test-Path -LiteralPath $ToolsRoot)) {
-    New-Item -ItemType Directory -Path $ToolsRoot -Force |
-        Out-Null
-}
-
-$ScriptContent = @'
-# Complete PowerShell 5.1-compatible script body goes here.
-# The script body includes its own numbered interactive menu.
-'@
-
-Set-Content -LiteralPath $ScriptPath -Value $ScriptContent -Encoding UTF8
-
-if (-not (Test-Path -LiteralPath $ScriptPath -PathType Leaf)) {
-    throw "Script was not saved: $ScriptPath"
-}
-
-if ((Get-Item -LiteralPath $ScriptPath).Length -eq 0) {
-    throw "Saved script is empty: $ScriptPath"
-}
-
-Write-Host "Saved script: $ScriptPath"
-
-& $ScriptPath
-$ExitCode = $LASTEXITCODE
-
-if ($null -eq $ExitCode) {
-    $ExitCode = 0
-}
-
-if ($ExitCode -ne 0) {
-    throw "Script exited with code $ExitCode"
-}
-```
-
-This is a structural example, not a reusable operational script. The delivered launcher MUST contain the complete task-specific script body. If the script needs arguments, the launcher MUST pass them explicitly to the saved script.
-
-## 7. Standard response layout when delivering a script
-
-When responding to a request for a local PowerShell procedure, provide:
-
-1. One complete copy/paste-run-ready launcher code block.
-2. The exact saved script path under `Z:\tools`.
-3. A brief statement of the menu choices and the default safe behaviour.
-4. The intended locations for reports, backups or generated outputs.
-5. Any material prerequisites, permissions or runtime requirements.
-
-Do not make the owner assemble the script from fragments. Do not provide a script that must be manually copied into an editor and saved by the owner.
-
-## 8. Change to this procedure
-
-These are standing workflow instructions. If the owner gives a more specific instruction for a particular task, follow the more specific instruction where it does not conflict with safety or technical constraints.
-
-Changes to this document MUST be deliberate and version-controlled. Do not silently weaken the save-to-`Z:\tools`, copy/paste-run-ready, interactive-menu or safe-execution requirements.
+This document is not a ratified Axi0mPr1me product requirement and must remain separate from the normative Version 2 specification. Changes to this procedure must be version-controlled and reflected in the folder README and consolidated documentation.
 
 ---
 
 **End of procedure.**
+
+
+## 12.3 Repository Tools folder index
+
+**Source file:** `tools/README.md`
+
+# Axi0mPr1me Tools
+
+This is the repository-side root for managed local Windows PowerShell tools.
+
+## Mirrored location
+
+| Side | Root |
+|---|---|
+| Local Windows tools | `Z:\tools\` |
+| Repository tools | `tools/\` |
+
+Managed tool files preserve the same relative paths and identical bytes on both sides. Two-way reconciliation uses a last-common hash manifest. Divergent changes are preserved and reported as conflicts; they are never silently overwritten.
+
+## Tool conventions
+
+- Use atomic, unambiguous filenames, normally `VERB_OBJECT[_SCOPE].ps1`.
+- Each tool has one coherent responsibility.
+- Interactive numbered menus are the default.
+- Windows PowerShell 5.1 is the default runtime.
+- Tools intended for general reuse belong here and in the matching local `Z:\tools\` path.
+- Commit and push authorised tool changes directly to `main`, using a normal non-force push.
+- Never commit secrets or private keys.
+
+See [Laptop PowerShell Creation Rules](../execution-procedures/LAPTOP_PS1_CREATION_RULES.md) for the complete creation, execution, mirroring and Git publication procedure.
+
+This folder README makes the directory version-controllable; it is not an executable tool.
 
 
