@@ -12,8 +12,10 @@ The last ratified build baseline is Version 1.0.1, preserved byte-for-byte at [a
 
 1. [Version 1.0.1 predecessor specification](archive/predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md) — preserved source.
 2. [Findings prompting Version 2](specification-history/02_Axi0mPr1me_MASTER_SPECIFICATION_FINDINGS_PROMOTING_TO_V2.md) — explains the successor changes.
-3. [Version 2.0.0 master specification](Axi0mPr1me_MASTER_SPECIFICATION.md) — current draft successor.
+3. [Version 2.0.0 master specification](Axi0mPr1me_MASTER_SPECIFICATION.md) — current draft successor and primary external-review target.
 4. [Version 2 findings](specification-history/04_Axi0mPr1me_MASTER_SPECIFICATION_v2_FINDINGS.md) — domain/family completeness and ontology review findings.
+5. [Version 2 comprehensive review findings](specification-history/05_Axi0mPr1me_MASTER_SPECIFICATION_v2_COMPREHENSIVE_REVIEW_FINDINGS.md) — consolidated earlier commentary and expanded engineering/assurance review.
+6. [External independent AI review brief and prompts](specification-history/06_Axi0mPr1me_V2_EXTERNAL_INDEPENDENT_AI_REVIEW_BRIEF.md) — copy-ready prompts and review protocol for two independent reviewers; prepared but not yet submitted.
 
 Earlier drafts, predecessor specifications and review records are preserved under [archive/](archive/). They are historical evidence and must not be treated as parallel current specifications.
 
