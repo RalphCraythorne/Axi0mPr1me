@@ -1,4 +1,4 @@
-# Axi0mPr1me — Master System Specification — Version 2.0.0
+# Axi0mPr1me — Master System Specification — Version 2.0.0 DRAFT
 
 **Specification version:** 2.0.0  
 **Status:** DRAFT SUCCESSOR — ENGINEERING RESOLUTIONS INCORPORATED; NOT RATIFIED; NOT IMPLEMENTATION-QUALIFIED  
@@ -29,14 +29,14 @@
 | Production/release authority | Not granted by this ratification. Missing or unsigned production controlled artefacts, runtime qualification and independent release evidence remain blockers. |
 | Cryptographic approval receipt | NOT_AVAILABLE. This ratification records the owner's written approval; it does not claim a detached digital signature, trusted-key identity or cryptographically signed approval receipt. |
 
-The preceding ratification record applies only to Version 1.0.1. It is historical predecessor approval evidence, not ratification of this Version 2.0.0 draft. Until Version 2.0.0 is separately ratified, this draft does not displace the last ratified Version 1.0.1 baseline. Earlier working drafts and review reports remain historical evidence. The original source files are preserved in the repository archive and in the Library where available.
+The preceding ratification record applies only to Version 1.0.1. It is historical predecessor approval evidence, not ratification of this Version 2.0.0 DRAFT. Until Version 2.0.0 DRAFT is separately ratified, this draft does not displace the last ratified Version 1.0.1 baseline. Earlier working drafts and review reports remain historical evidence. The original source files are preserved in the repository archive and in the Library where available.
 
 ### Revision lineage
 
 | Version | Status and relationship |
 |---|---|
 | `1.0.0` | Initial owner-ratified build baseline, published on 2026-12-20. Its exact published bytes are preserved at `archive/superseded/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_0.md`. |
-| `1.0.1` | Owner-ratified predecessor and last ratified build baseline as of this draft. It preserves the v1.0.0 architecture and adds explicit validation, audit-namespace, aggregation, schema-freeze and build-runner requirements. This draft does not supersede it until Version 2.0.0 is ratified. |
+| `1.0.1` | Owner-ratified predecessor and last ratified build baseline as of this draft. It preserves the v1.0.0 architecture and adds explicit validation, audit-namespace, aggregation, schema-freeze and build-runner requirements. This draft does not supersede it until Version 2.0.0 DRAFT is ratified. |
 
 The earlier Library source file named `AXI0MPR1ME_MASTER_SPECIFICATION_v1_0_1_CORRECTED.md` was an unratified technical draft used as source material. It is not the repository-published v1.0.1 document and has no separate normative authority.
 
@@ -1628,7 +1628,7 @@ The architecture, record contract, canonical identities/order, field-to-engine e
 
 **What is genuinely not answerable from the current source set:** the 3,072 production matrix decisions and their domain-specific conditions; the operational identities/public keys and custody of the approving authorities; source-independence policy where it depends on actual organisations/principals; the external checkpoint/retention service; the complete migration roots/exclusions; and which operating systems are formally supported. None is derivable from the field-engine image, the prose specifications, the synthetic test fixtures or the existing code manifests. They must come from owner-approved policy sources or be authored and approved as new controlled artefacts.
 
-**Historical Version 1.0.1 build-start decision (predecessor text):** This instruction records the approval scope of Version 1.0.1 only. It is not approval to begin a Version 2.0.0 implementation. Any Version 2 implementation must be governed by the explicit Version 2 draft status, owner ratification, and qualification/release gates.
+**Historical Version 1.0.1 build-start decision (predecessor text):** This instruction records the approval scope of Version 1.0.1 only. It is not approval to begin a Version 2.0.0 DRAFT implementation. Any Version 2 implementation must be governed by the explicit Version 2 draft status, owner ratification, and qualification/release gates.
 
 **Early schema-freeze rule:** B-03 and B-04 are not deferred until production signatures are available. Their serialized schema contracts MUST be frozen and tested during Phase 2. Phase 3 and later adapters MUST consume those shared schemas. Only production population, approval, signing and binding remain gated by the relevant blockers.
 
@@ -1788,7 +1788,7 @@ The following decisions were incorporated into the ratified Version 1.0.1 predec
 18. B-03 criticality and B-04 registry/lexicon schemas are frozen and tested during Phase 2, before production signatures or matrix values are available.
 19. Phase 1 uses the Python 3.11+ `src/axiompr1me/` layout, isolated execution profiles, deterministic configuration output and `python -W error::ResourceWarning -m pytest` as the standard test command.
 
-**Historical Version 1.0.1 build status:** OWNER-AUTHORISED TO START under the predecessor ratification only. Phases 1 and 2 were authorised against the v1.0.1 maintenance baseline. This historical approval is not a Version 2.0.0 implementation authorisation. Production domain dispatch, trusted MODE 1 promotion, migration completion and release remained blocked by the real artefacts and operational inputs listed in §22 until they were populated, approved, signed and tested.
+**Historical Version 1.0.1 build status:** OWNER-AUTHORISED TO START under the predecessor ratification only. Phases 1 and 2 were authorised against the v1.0.1 maintenance baseline. This historical approval is not a Version 2.0.0 DRAFT implementation authorisation. Production domain dispatch, trusted MODE 1 promotion, migration completion and release remained blocked by the real artefacts and operational inputs listed in §22 until they were populated, approved, signed and tested.
 
 **Implementation status:** NOT ASSESSED. No software test or release claim is made by this specification.
 
@@ -1823,7 +1823,7 @@ The repository archive retains previous working drafts byte-for-byte where those
 
 ## V2.0.0 authority and precedence
 
-This file preserves the complete v1.0.1 master text as its inherited baseline and appends the following successor amendments. The inherited clauses remain applicable unless this delta explicitly clarifies or supersedes them. Where an inherited clause conflicts with a v2.0.0 amendment, the v2.0.0 amendment takes precedence for this draft. The predecessor remains unchanged and historically identifiable.
+This file preserves the complete v1.0.1 master text as its inherited baseline and appends the following successor amendments. The inherited clauses remain applicable unless this delta explicitly clarifies or supersedes them. Where an inherited clause conflicts with a v2.0.0 DRAFT amendment, the v2.0.0 DRAFT amendment takes precedence for this draft. The predecessor remains unchanged and historically identifiable.
 
 This document is a draft. It does not become the ratified production authority until the owner approves the complete version, all controlled artefacts required for the relevant scope are approved, and the required qualification gates pass.
 
@@ -1833,7 +1833,7 @@ The terms MUST, MUST NOT, REQUIRED, SHALL, SHALL NOT, SHOULD, SHOULD NOT and MAY
 
 ## V2.2 Frozen architecture
 
-Unless a later owner-approved version explicitly changes them, v2.0.0 preserves:
+Unless a later owner-approved version explicitly changes them, v2.0.0 DRAFT preserves:
 
 - exactly ten canonical record fields and their fixed order;
 - exactly 39 canonical engine identities and 39 firing positions;
@@ -2039,7 +2039,7 @@ The system MUST distinguish architecture, implemented functionality, demonstrate
 
 ## V2.14 Conformance and release gate
 
-A v2.0.0 implementation is not conformant merely because it parses this document or passes synthetic self-tests. Qualification requires exact source revision, environment, pinned artefacts, test commands, raw outputs, independent review and explicit status for each requirement.
+A v2.0.0 DRAFT implementation is not conformant merely because it parses this document or passes synthetic self-tests. Qualification requires exact source revision, environment, pinned artefacts, test commands, raw outputs, independent review and explicit status for each requirement.
 
 The following remain NOT QUALIFIED until separately evidenced:
 - the complete production ontology registry;
@@ -2068,7 +2068,7 @@ The following remain NOT QUALIFIED until separately evidenced:
 
 ## V2.16 Explicit limitations
 
-This v2.0.0 draft does not claim that:
+This v2.0.0 DRAFT does not claim that:
 - the current 128-domain taxonomy is complete;
 - the production 3,072-cell matrix exists or is approved;
 - the classifier has been independently validated;
