@@ -76,7 +76,7 @@ Before creating, importing, generating or admitting a managed item:
 2. Check this sole register and confirm the next available number.
 3. Reserve the number before using it.
 4. Record the exact name, purpose, source, location and status.
-5. Prefix the name with the reserved number in exactly three-digit form.
+5. Compose the complete filename using §2: begin with the reserved three-digit number, put the meaningful purpose immediately after it, and append the final unbroken `MSSVn` token after the purpose when the file is tied to a master-specification version.
 6. Update the item and this register in the same controlled change.
 7. Verify uniqueness, path correctness and all affected references.
 8. Record the resulting commit and remote read-back state where Git is used.
@@ -155,7 +155,7 @@ This repository migration does not prove that the owner's local Z-drive, other G
 
 ---
 
-**Plain rule: one managed item, one permanent number, one three-digit name, one registered identity and one verified location record.**
+**Plain rule: one managed file, one permanent three-digit identity, one meaningful purpose immediately after the number, one final unbroken `MSSVn` token where applicable, one registered path and one verified location record.**
 
 
 ## 10. Existing allocation — Item 025
