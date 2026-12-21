@@ -1,15 +1,15 @@
 # Axi0mPr1me — Master Specification Findings Prompting Version 2
 
 **Repository item:** 4  
-**Short reference:** `FND-V1.0.1`  
+**Short reference:** `MSS_V1_FINDINGS_PROMPTING_MSS_V2`  
 **Status:** Historical findings; not a specification
 
 
 **Document number:** 02  
 **Document name:** Axi0mPr1me Master Specification — Findings Prompting Version 2  
-**Related master document:** 003_MASTER_SYSTEM_SPECIFICATION_V1_0_1_HISTORICAL_BUILD_BASELINE__MSS_V1_0_1.md  
-**Source version:** 1.0.1  
-**Target version:** 2.0.0  
+**Related master document:** 003_MSS_V1.md  
+**Source specification:** MSS_V1  
+**Target specification:** MSS_V2  
 **Status:** ENGINEERING FINDINGS — VERSION 2 PROMOTION BASIS  
 **Evidence cut-off:** 2026-12-21
 
@@ -17,18 +17,18 @@
 
 ## 1. Purpose
 
-This document records why the existing Axi0mPr1me Master Specification v1.0.1 requires a successor version. It is a findings and change-rationale document, not a replacement specification. It preserves the distinction between:
+This document records why the existing Axi0mPr1me Master Specification V1 requires a successor version. It is a findings and change-rationale document, not a replacement specification. It preserves the distinction between:
 
 - requirements explicitly stated in v1.0.1;
 - gaps or ambiguities found during review;
-- engineering resolutions proposed for v2.0.0 DRAFT;
+- engineering resolutions proposed for V2 DRAFT;
 - items that remain unqualified and require implementation or independent testing.
 
-The source master is retained unchanged as Item 3 (MSS-V1.0.1). The successor master is Item 5 (MSS-V2.0.0) in the version sequence, and this findings document is placed between them to make the promotion rationale auditable.
+The source master is retained unchanged as Item 003 (MSS_V1). The successor master is Item 005 (MSS_V2) in the version sequence, and this findings document is placed between them to make the promotion rationale auditable.
 
 ## 2. Principal finding
 
-Version 1.0.1 is a substantial build baseline, but it leaves several system behaviours dependent on interpretation or on controlled artefacts that are not yet populated and approved. A successor is needed to make the operational contract more deterministic and to prevent an implementation from silently filling gaps with assumptions.
+Version 1 is a substantial build baseline, but it leaves several system behaviours dependent on interpretation or on controlled artefacts that are not yet populated and approved. A successor is needed to make the operational contract more deterministic and to prevent an implementation from silently filling gaps with assumptions.
 
 The promotion is not evidence that the software is implemented, qualified, production-authorised, or generally intelligent.
 
@@ -135,7 +135,7 @@ Version 2 is to add or consolidate:
 
 ## 6. Promotion decision
 
-**Decision:** Prepare Master Specification Version 2.0.0 DRAFT as a successor engineering baseline, preserving Version 1.0.1 as an immutable historical source.
+**Decision:** Prepare Master Specification Version 2 DRAFT as a successor engineering baseline, preserving Version 1.0.1 as an immutable historical source.
 
 **Version 2 status:** DRAFT — ENGINEERING RESOLUTIONS INCORPORATED; NOT RATIFIED; NOT IMPLEMENTATION-QUALIFIED.
 
