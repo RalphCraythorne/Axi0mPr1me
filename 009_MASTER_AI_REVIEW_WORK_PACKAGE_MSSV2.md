@@ -46,6 +46,11 @@ Give an executive verdict; exact repository snapshot; naming/path defect table; 
 
 ---
 
+
+
+### Mandatory filename-conformance review
+
+Review every managed filename against Item 001. The required version-specific structure is `NNN_MEANINGFUL_DOCUMENT_PURPOSE_MSSVn.extension`; the version token is unbroken (`MSSV1`, `MSSV2`) and appears after the meaningful purpose immediately before the extension. Non-version-specific files use `NNN_MEANINGFUL_DOCUMENT_PURPOSE.extension`. Container folders are unnumbered. Check every registered path, heading/canonical-path field, internal link, manifest reference, generated filename and embedded snapshot. Report any exception, stale path, missing purpose, misplaced token, duplicate identity or non-conforming name as a finding. Item 001 controls; Item 014 must enforce it in all execution and generation workflows.
 # PART B — MASTER SYSTEM SPECIFICATION REVIEW
 
 Review the full Item 005 specification embedded below as the owner-ratified operative system authority. Ratification is not proof of implementation or qualification.
@@ -2191,7 +2196,7 @@ Those claims require separate evidence and approval. This section is part of the
 
 The following is the complete canonical Item 014 source, embedded verbatim as a review snapshot. Canonical authority remains `014_EXECUTION_AND_GIT_PROCEDURE.md`. Refresh this section whenever Item 014 changes.
 
-**Source blob SHA:** `105952742c5bfa5cf7e62a6f8cf1f08b5891d308`
+**Source blob SHA:** `a0cfa0dc39b9495e891190df0c8f3b8142bad509`
 
 # 014_EXECUTION_AND_GIT_PROCEDURE
 
@@ -2344,9 +2349,41 @@ For copy/move operations:
 
 Git does not preserve every Windows filesystem property or act as a disk image. Any exclusion from ordinary Git MUST be explicit and covered by a separately verified backup. Exclusion from Git does not mean deletion or abandonment. Git does not track empty directories; use a documented placeholder only when required by the naming rules.
 
-## 7. Numbering and naming
+## 7. Numbering and naming — NON-NEGOTIABLE
 
-Item 001 is the sole authority for numbering and naming. Item 000 is the explanatory history register and does not allocate numbers or duplicate the register. Every managed file and folder MUST use its registered permanent number padded to exactly three digits, followed by one underscore. This applies at the repository root and at every nested level. Unpadded names and mixed widths are NON-CONFORMING. The leading-zero format is mandatory because GitHub sorts names lexically.
+Item 001 is the sole authority for numbering, naming, permanent identities and the complete register. Item 000 is explanatory history only and MUST NOT allocate numbers or create a competing register. Container folders are organisational paths and MUST NOT receive item numbers.
+
+Every managed numbered FILE MUST use its registered permanent identity as exactly three leading digits, followed by exactly one underscore, followed immediately by a meaningful, purpose-specific description. The description is mandatory; a short reference or version token MUST NOT replace it.
+
+For a document tied to a master-specification version, the exact filename structure is:
+
+`NNN_MEANINGFUL_DOCUMENT_PURPOSE_MSSVn.extension`
+
+Examples:
+- `003_MASTER_SYSTEM_SPECIFICATION_MSSV1.md`
+- `004_FINDINGS_PROMPTING_MSSV2.md`
+- `005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md`
+
+For other managed files, use:
+
+`NNN_MEANINGFUL_DOCUMENT_PURPOSE.extension`
+
+The version token MUST be written as one unbroken token: `MSSV1`, `MSSV2`, and so on. Never write `MSS_V1`, `MSS_V2`, or place the version token before the purpose. Where used, the version token MUST be the final filename component immediately before the extension. Do not put patch-level values such as `V1_0_1` into the filename.
+
+This rule applies to every managed file type, including scripts, generated files, historical documents, evidence, reports and files inside unnumbered containers. A historical file is not exempt. File headings, canonical-path metadata, links, manifests, generated outputs and references MUST agree with the registered exact path.
+
+Unpadded names, missing purpose descriptions, version tokens in the wrong position, `MSS_Vn` tokens, duplicate identities and mixed widths are NON-CONFORMING. The leading-zero format is mandatory because GitHub sorts names lexically.
+
+Before any creation, rename, generation, migration or publication:
+1. Read the current Item 001 naming rules and register from the target branch.
+2. Determine whether the file is version-specific; if so, identify its MSSV token.
+3. Write the meaningful purpose immediately after the numeric identity.
+4. Append the MSSV token after the purpose only when applicable.
+5. Check the exact final filename against Item 001 and the register.
+6. Update all affected references and the register in the same controlled change.
+7. Verify the final Git tree for uniqueness, naming conformance and stale paths.
+
+If Item 001 does not explicitly cover a naming case, stop and obtain an owner decision; do not invent a competing pattern.
 
 1. Permanent numeric identities MUST NOT change. Adding or changing zero-padding is a display-name change only and MUST preserve each item's identity.
 2. The owner has authorised the current repository structural rename. Apply the exact three-digit names registered in Item 001. After this migration, preserve names unless a separate approved rename plan exists.
@@ -2456,7 +2493,7 @@ The authoring agent/operator MUST:
 
 Every managed script MUST:
 
-- Use its permanent Item 001 identity as exactly three leading digits, one underscore, then a meaningful description.
+- Follow the complete Item 001 filename structure: three-digit identity, underscore, full meaningful purpose, optional final `MSSVn` token only for a master-specification-version-specific file, then the correct language extension.
 - Retain the correct language extension, such as `.ps1`, `.py`, `.sh` or `.cmd`.
 - Use a name that describes its actual job, not a vague label such as `script`, `final`, `new` or `latest`.
 - Be saved only to an approved, recorded local path and, when Git-managed, an explicitly recorded repository-relative path.
@@ -2671,7 +2708,7 @@ An implementation report MUST identify the exact source paths, versions, commits
 
 ---
 
-**Non-negotiable summary:** every managed file and folder uses the registered three-digit leading-zero name; Item 001 is the sole register; Item 000 explains history; every script has a documented identity, header, explanatory body, safe execution and finalisation footer; generated scripts propagate the current rules and controller integration transitively; local and remote Git states are reconciled in both directions without data loss; identify every file; record exact local and Git locations separately; inventory before mutation; obtain approval; preserve conflicts; verify before deleting; keep a durable manifest; never claim an unverified operation or synchronisation passed.
+**Non-negotiable summary:** every managed numbered file uses the Item 001 format: three-digit identity, meaningful purpose immediately after the number, optional final `MSSVn` token where applicable, and correct extension; organisational folders are unnumbered; Item 001 is the sole register; Item 000 explains history; every script has a documented identity, header, explanatory body, safe execution and finalisation footer; generated scripts propagate the current rules and controller integration transitively; local and remote Git states are reconciled in both directions without data loss; identify every file; record exact local and Git locations separately; inventory before mutation; obtain approval; preserve conflicts; verify before deleting; keep a durable manifest; never claim an unverified operation or synchronisation passed.
 
 
 ---
@@ -2682,7 +2719,7 @@ Item 014 is the single operational rulebook for all maintained scripts and scrip
 
 ### 18.1 Script identity and filename
 
-Every managed script receives a permanent number from Item 001. Use exactly three digits, one underscore, a meaningful action-oriented description and the correct runtime extension. Do not invent a number, reuse a retired number, overwrite a different file or create a second numbering sequence. A version suffix is used only when distinct versions must coexist. Update Items 000 and 001 in the same controlled change that creates a new numbered script.
+Every managed script receives a permanent number from Item 001. Use the exact Item 001 structure: three digits, one underscore, a meaningful action-oriented purpose, an optional final `MSSVn` token only when the script is specifically tied to that master-specification version, and the correct runtime extension. Do not place version labels before the purpose or write `MSS_Vn`. Do not invent a number, reuse a retired number, overwrite a different file or create a second numbering sequence. An `MSSVn` suffix is used only when the file is specifically tied to a master-specification version; it comes after the purpose and immediately before the extension. For other version coexistence, use the versioning approach expressly registered in Item 001; do not improvise a suffix. Update Items 000 and 001 in the same controlled change that creates a new numbered script.
 
 ### 18.2 Mandatory header
 
