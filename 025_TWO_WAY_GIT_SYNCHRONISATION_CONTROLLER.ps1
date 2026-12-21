@@ -35,7 +35,7 @@
 param(
     [string]$RepositoryPath = $PSScriptRoot,
     [ValidateNotNullOrEmpty()][string]$RemoteName = 'origin',
-            [string]$ExpectedRemotePattern = '(?i)github\.com[:/]RalphCraythorne/Axi0mPr1me(?:\.git)?$'
+            [string]$ExpectedRemotePattern = '(?i)github\.com[:/]RalphCraythorne/Axi0mPr1me(?:\.git)?$,
     [switch]$AllowMainPush
 )
 Set-StrictMode -Version 2.0
