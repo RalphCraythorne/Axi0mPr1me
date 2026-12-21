@@ -68,7 +68,7 @@ This declaration concerns the original material created by me. Third-party works
 | Document 4 findings | [ ] | [ ] | [ ] | [ ] |
 | Document 5 review findings | [ ] | [ ] | [ ] | [ ] |
 | Document 6 review protocol | [ ] | [ ] | [ ] | [ ] |
-| Mandatory report template (format control only; not a normative specification source) | [ ] | [ ] | [ ] | [ ] |
+| Report-template instructions (format control only; Appendix Z contains the embedded specification source) | [ ] | [ ] | [ ] | [ ] |
 | Other artefacts / source materials | [ ] | [ ] | [ ] | [ ] |
 
 State exact repository refs, blob/commit hashes, attachments, tools, source cut-off and any material not inspected. Appendix Z below contains the complete canonical Version 2.0.0 DRAFT specification copied from `Axi0mPr1me_MASTER_SPECIFICATION.md`; verify its source SHA above and report any discrepancy. Do not call the review exhaustive if the full target was not inspected.
