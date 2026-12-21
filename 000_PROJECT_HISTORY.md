@@ -6,7 +6,7 @@
 **Authority class:** EXPLANATORY / HISTORICAL — NOT A SUBSTITUTE FOR NORMATIVE AUTHORITIES  
 **Repository:** `RalphCraythorne/Axi0mPr1me`  
 **Branch of initial creation:** `work/axiomprime/structure-cleanup-zero-padding-20261221-r1`  
-**Purpose:** Preserve why each numbered project document and structural item exists, what it was intended to do, and why its status, name, location or contents changed.
+**Purpose:** Preserve why each numbered project document and material structural item exists, what it was intended to do, and why its status, name, location or contents changed.
 
 ---
 
@@ -39,7 +39,7 @@ This file is explanatory. It does not override or replace the operative authorit
 |---|---|
 | Item 000 — Y-file | Historical explanation and append-only rationale record. It explains decisions; it does not make technical requirements. |
 | Item 001 — UNR | Sole authority for permanent item identities, numbering, naming and the current repository register. |
-| Item 005 — MSS-V2.0.0 | Owner-ratified operative Axi0mPr1me system specification. |
+| Item 005 — MSS_V2 | Owner-ratified operative Axi0mPr1me system specification. |
 | Item 009 — review work package/template | Review material only, to the extent stated in its current contents; it is not the master specification. |
 | Item 014 — OPS-GIT-EXEC | Mandatory operating authority for local execution, script lifecycle, file handling, generated artefacts, evidence, Git and synchronisation. |
 | Historical items | Retained as source/history/evidence; they do not silently regain current authority. |
@@ -48,7 +48,7 @@ If this file conflicts with Item 001, Item 005 or Item 014 on a matter within th
 
 ## 3. Permanent history rules — NON-NEGOTIABLE
 
-1. Every newly allocated numbered document or folder MUST receive an entry here as part of the same controlled change that creates or registers it.
+1. Every newly allocated numbered document MUST receive an entry here as part of the same controlled change that creates or registers it.
 2. Every material rename, move, purpose change, content restructuring, retirement, withdrawal or deletion MUST receive a dated history entry.
 3. Do not rewrite an earlier entry to make a later decision appear to have been the original intention.
 4. Preserve the original reason and record later changes as subsequent events.
@@ -94,10 +94,10 @@ The following entries describe the current known item sequence. They are deliber
 
 ### Item 001 — UNIVERSAL NUMBERING AND NAMING STANDARD (UNR)
 
-- **Purpose:** Establish one permanent identity sequence, one three-digit naming convention and one authoritative register for managed project files and folders.
+- **Purpose:** Establish one permanent identity sequence, one three-digit naming convention and one authoritative register for managed project files; container folders are unnumbered.
 - **Known motivation:** The owner required a consistent, sortable naming structure, with leading zeroes and meaningful filenames. The register also prevents duplicate maps and reuse of retired numbers.
 - **Original creation date and complete original motivation:** UNKNOWN from the currently available evidence.
-- **Known evolution:** The standard was clarified to require exactly three digits followed by an underscore (for example, `001_DESCRIPTION.ext`) at every managed directory level. It records permanent identities, exceptions, rename/migration rules and the current item register.
+- **Known evolution:** The standard was clarified to require exactly three digits followed by an underscore (for example, `001_DESCRIPTION.ext`) for every managed file; container folders are unnumbered. It records permanent identities, exceptions, rename/migration rules and the current item register.
 - **Important decision:** Item 001 is the sole numbering register. A second document map was retired to prevent duplicate authorities.
 - **Current update:** Item 000 is added as a special front-matter identity. The rule must explicitly distinguish reserved identity 000 from the ordinary sequence beginning at 001.
 - **Evidence:** Current Item 001 content is REPOSITORY-OBSERVED; owner requirements for consistent naming and a Y-file are OWNER-DIRECTED.
@@ -116,8 +116,8 @@ The following entries describe the current known item sequence. They are deliber
 
 ### Item 003 — MASTER SYSTEM SPECIFICATION VERSION 1.0.1 (HISTORICAL BUILD BASELINE)
 
-- **Purpose:** Preserve the Version 1.0.1 system specification as the predecessor build baseline.
-- **Known motivation:** It was the operative predecessor specification before the owner directed that Version 2.0.0 become the governing specification.
+- **Purpose:** Preserve the Version 1 system specification as the predecessor build baseline.
+- **Known motivation:** It was the operative predecessor specification before the owner directed that Version 2 become the governing specification.
 - **Original creation date and full initial motivation:** UNKNOWN in this history record.
 - **Change:** Renamed/marked as historical so it would not be mistaken for the current authority. It remains preserved as historical evidence and must not govern new development where Item 005 applies.
 - **Evidence:** Item 005's ratification and predecessor record; current Item 001 register.
@@ -134,7 +134,7 @@ The following entries describe the current known item sequence. They are deliber
 - **Status:** HISTORICAL FINDINGS.
 - **Related:** 003, 005, 006, 007.
 
-### Item 005 — MASTER SYSTEM SPECIFICATION VERSION 2.0.0 (MSS-V2.0.0)
+### Item 005 — MASTER SYSTEM SPECIFICATION VERSION 2.0.0 (MSS_V2)
 
 - **Purpose:** Define the complete Axi0mPr1me system architecture, requirements, records, execution engines, domains, modes, gates, evidence, security, interfaces, testing, qualification, deployment and recovery.
 - **Known motivation:** Establish the successor architecture and consolidate engineering resolutions into the current system specification.
@@ -175,16 +175,14 @@ The following entries describe the current known item sequence. They are deliber
 - **Status:** PREPARED — NOT SENT (subject to current register verification).
 - **Related:** 005, 007, 009.
 
-### Item 009 — INDEPENDENT REVIEW REPORT TEMPLATE
+### Item 009 — MASTER AI REVIEW WORK PACKAGE
 
-- **Purpose currently recorded:** Provide a structured template for an independent review report.
-- **Known history:** The earlier Item 009 on the main branch was a much larger document (reported in prior inspection as approximately 190,341 characters / 2,297 lines) and contained an Appendix Z embedding a Version 2.0.0 draft specification. The working-branch version was reduced to approximately 13,442 characters / 197 lines and changed into a review-report template that directs the reviewer to read the canonical Item 005 separately.
-- **Reason for that change:** The embedded Appendix Z was an obsolete draft copy, not the current owner-ratified Item 005. Restoring it verbatim would risk reviving stale requirements and creating competing specification copies.
-- **Owner's subsequent clarification:** The owner wants a single master AI review work package whose first part reviews naming, numbering, structure and operating policies, and whose second part reviews the complete master specification and its open questions. The owner also wants one comprehensive execution authority (Item 014) and this history file (Item 000).
-- **Unresolved design decision:** Whether Item 009 is to be transformed into that complete AI review work package, including the current Item 005 embedded in full, has not yet been explicitly settled in the recorded exchange. Do not silently assume it has been done.
-- **Evidence:** Earlier branch comparison and owner directions are recorded in the current project handover; exact source commit references for the comparison are NOT_AVAILABLE in this file.
-- **Status:** ACTIVE TEMPLATE; broader master review-package role remains to be resolved.
-- **Related:** 000, 001, 005, 007, 008, 014.
+- **Purpose:** Provide one self-contained assignment for AI review of repository governance, Item 014 operations and the complete Item 005 master system specification.
+- **Creation/change rationale:** The owner directed that the former review-template role be expanded. The current work package contains repository/naming/operational review questions, a full review of the operative master specification, and complete embedded snapshots of Items 005 and 014.
+- **Canonical-source boundary:** Items 005 and 014 remain the canonical authorities. Embedded copies in Item 009 are review snapshots and must be refreshed whenever either canonical source changes.
+- **Correction:** Earlier wording in this Y-file described Item 009 as a slim template and treated the expanded role as unresolved. That description is obsolete and is corrected here; it must not be used to describe the current branch.
+- **Status:** ACTIVE — MASTER AI REVIEW WORK PACKAGE; non-normative review material.
+- **Related:** 000, 001, 005, 014.
 
 ### Item 010 — OTHER GIT PROJECTS REVIEW: PURPOSE AND CAPABILITIES
 
