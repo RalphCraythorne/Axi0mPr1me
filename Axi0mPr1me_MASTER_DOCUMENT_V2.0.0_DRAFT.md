@@ -4,7 +4,7 @@
 **Purpose:** A single, logically separated package containing the complete Version 2 draft, the complete ratified Version 1.0.1 predecessor, all numbered findings/review documents, supporting README records and the mandatory Markdown report template.  
 **Authority rule:** Section 2 contains the proposed normative Version 2 specification. Section 3 reproduces the historical Version 1.0.1 predecessor. All other sections are informative, historical, navigation or submission-support material. Standalone source documents remain preserved in the repository.
 
-## Contents — package sections 1–12
+## Contents — package sections 1–11
 
 1. Package README.
 2. Document 3 — Version 2.0.0 DRAFT master specification.
@@ -17,9 +17,8 @@
 9. Archive README records: archive index, superseded archive index and source-evidence index.
 10. Package control and status.
 11. Mandatory independent reviewer report template — unified UTF-8 Markdown submission format.
-12. Package control note and evidence boundary.
 
-**Numbering clarification:** Technical document numbers are 1–6. Package section numbers 1–12 are positions in this consolidated reading file. Documents 1–6 are reproduced in full; Sections 8–12 are supporting package material, not additional normative specifications.
+**Numbering clarification:** Technical document numbers are 1–6. Package section numbers 1–11 are positions in this consolidated reading file. Documents 1–6 are reproduced in full; Sections 8–11 are supporting package material, not additional normative specifications.
 ---
 
 # 1. PACKAGE README
@@ -5645,6 +5644,12 @@ The owner-provided original `field_engine_matrix.png` is preserved in the ChatGP
 
 ---
 
+# 10. PACKAGE CONTROL AND STATUS
+
+This consolidated file is a convenience and review package. The standalone canonical specification at the repository root remains the normative master. If this package and a standalone source document differ, the standalone source document controls until an explicitly approved revision establishes otherwise.
+
+**Version 2.0.0 DRAFT remains NOT RATIFIED and NOT IMPLEMENTATION-QUALIFIED.** The external review protocol has been prepared but not submitted. No independent AI report has yet been received. No runtime qualification is claimed.
+
 # 11. MANDATORY INDEPENDENT REVIEW REPORT TEMPLATE
 
 **Source file:** `Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md`
@@ -5826,8 +5831,3 @@ Add as many appendices as needed. Suggested appendices:
 
 **End of report.**
 
-# 12. PACKAGE CONTROL AND STATUS
-
-This consolidated file is a convenience and review package. The standalone canonical specification at the repository root remains the normative master. If this package and a standalone source document differ, the standalone source document controls until an explicitly approved revision establishes otherwise.
-
-**Version 2.0.0 DRAFT remains NOT RATIFIED and NOT IMPLEMENTATION-QUALIFIED.** The external review protocol has been prepared but not submitted. No independent AI report has yet been received. No runtime qualification is claimed.
