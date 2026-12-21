@@ -31,3 +31,8 @@ If the original bytes are later made available for migration, verify the SHA-256
 ---
 
 **End of Item 13 — E01-PROVENANCE.**
+
+
+## Repository path clarification — 2026-12-22
+
+Numbered project files are kept at repository root. Item 012 remains an external Library source and is not claimed to be present in Git. The original image bytes and digest have not been reverified in this change. The historical path recorded above is provenance information, not proof of current availability.

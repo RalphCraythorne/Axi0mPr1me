@@ -1,3 +1,6 @@
+> **Current repository path:** `019_MASTER_SYSTEM_SPECIFICATION_PREDECESSOR_MSSV1.md`  
+> **Historical content:** retained as source evidence; path references updated only.
+
 # Axi0mPr1me — Master System Specification Predecessor MSSV1
 
 **Specification version:** 1.0.0  
