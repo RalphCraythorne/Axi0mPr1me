@@ -9,12 +9,12 @@
 
 Every managed file and every managed folder receives the next whole number in one continuous sequence:
 
-**1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 ...**
+**001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012 ...**
 
 Put the number at the very beginning of the name, followed by one underscore.
 
-- File: `5_DRAFT_MASTER_SYSTEM_SPECIFICATION_V2_0_0_PROPOSED_SUCCESSOR__MSS_V2_0_0_DRAFT.md`
-- Folder: `17_OLD_HISTORICAL_DOCUMENTS_REFERENCE_ONLY_NOT_CURRENT_AUTHORITY/`
+- File: `005_DRAFT_MASTER_SYSTEM_SPECIFICATION_V2_0_0_PROPOSED_SUCCESSOR__MSS_V2_0_0_DRAFT.md`
+- Folder: `017_OLD_HISTORICAL_DOCUMENTS_REFERENCE_ONLY_NOT_CURRENT_AUTHORITY/`
 
 There is one sequence only. Never restart it inside a folder, repository, project, file type, branch or computer.
 
@@ -32,25 +32,44 @@ A logical item mirrored in two locations keeps the same number in both copies. A
 
 Use:
 
-`NUMBER_DESCRIPTION[__SHORT_REFERENCE].extension`
+`PADDED_NUMBER_DESCRIPTION[__SHORT_REFERENCE].extension`
 
-Use ordinary decimal integers, with no leading zeroes, letters or category prefixes. Use underscores between words. Retain meaningful version numbers in the descriptive part.
+Use ordinary decimal integers left-padded with zeroes to one fixed width across the entire managed collection. The minimum width is three digits. The final width must be selected only after the complete in-scope inventory has been counted, with sufficient capacity for the highest allocated number and the owner-approved growth reserve. Do not mix widths between folders, files, projects, repositories or file types. Do not use letters or category prefixes in the numeric identifier. Use underscores between words. Retain meaningful version numbers in the descriptive part.
 
 The short reference is optional, memorable and unique. Put it at the end of the descriptive filename. It is an alias, not another identifier or numbering sequence.
 
 Examples:
 
-- `3_OLD_MASTER_SYSTEM_SPECIFICATION_V1_0_1_LAST_APPROVED_BUILD_BASELINE__MSS_V1_0_1.md`
-- `5_DRAFT_MASTER_SYSTEM_SPECIFICATION_V2_0_0_PROPOSED_SUCCESSOR__MSS_V2_0_0_DRAFT.md`
-- `14_FILE_GIT_EXECUTION_AND_SYNCHRONISATION_PROCEDURE__OPS_GIT_EXEC.md`
+- `003_OLD_MASTER_SYSTEM_SPECIFICATION_V1_0_1_LAST_APPROVED_BUILD_BASELINE__MSS_V1_0_1.md`
+- `005_DRAFT_MASTER_SYSTEM_SPECIFICATION_V2_0_0_PROPOSED_SUCCESSOR__MSS_V2_0_0_DRAFT.md`
+- `014_FILE_GIT_EXECUTION_AND_SYNCHRONISATION_PROCEDURE__OPS_GIT_EXEC.md`
 
 In prose, use the item number and short reference, for example **Item 5 — MSS-V2.0.0-DRAFT**. Avoid vague references such as “the old master” when a registered item can be named.
+
+### 3.1 Fixed width, display order and protected-name exceptions
+
+The fixed numeric width is a global property of the managed collection, not a local folder setting. Determine it after the read-only inventory identifies the complete in-scope population. Until that inventory is complete and the owner approves the width, existing paths remain unchanged; do not partially rename files or folders.
+
+For a bulk tree migration, establish and record one deterministic depth-first pre-order before allocating numbers:
+
+1. List the approved top-level roots in the owner-approved order.
+2. Give each managed parent folder its number before numbering its contents.
+3. Within a folder, process child folders in the approved stable sort order; recursively complete each child subtree before moving to the next sibling.
+4. Number files in that folder in the approved stable sort order after its child-folder subtrees.
+5. Continue the same sequence across every selected root. Never restart inside a folder, project or repository.
+
+The descriptive part of a name preserves the owner's deliberate spelling, capitalization and underscore styling. Do not normalize stylized names merely to make them conventional. The numeric prefix is added without silently changing the descriptive stem.
+
+**Protected-name exception:** An operating-system, application, runtime, dependency or repository-discovery path may retain its exact required name only when changing it would demonstrably break a dependency, tool, runtime, service or required discovery convention. Every exception must still appear in this one register with its assigned numeric identity, exact path, reason, dependency or consumer, evidence, and status PROTECTED_NAME_EXCEPTION. An assumption or preference alone is not sufficient. Do not apply the exception to unrelated user-created files or folders beside the protected item.
+
+A deliberately excluded root is outside the migration scope only when the owner explicitly records that exclusion. Excluded roots are not scanned, renamed, committed or deleted by the migration tool.
 
 ## 4. Permanent identity
 
 Once allocated, a number never changes and is never reused.
 
 - Renaming or moving an item does not change its number.
+- Adding or changing zero-padding is a display-format change only; it does not change the underlying numeric identity.
 - Editing an item does not change its number.
 - A new version that must coexist with its predecessor receives a new number.
 - A deleted, superseded, withdrawn or abandoned number remains in the register.
@@ -67,7 +86,7 @@ Before creating, importing or admitting a managed item:
 2. Check the register and confirm the next available number.
 3. Reserve that number before using it.
 4. Record the item's name, purpose, source, location and status.
-5. Prefix its filename or folder name with that number and one underscore.
+5. Prefix its filename or folder name with that number, zero-padded to the currently approved common width, followed by one underscore.
 6. Update the item and this register in the same controlled change.
 7. Verify that no number is duplicated, skipped or reused.
 
@@ -122,7 +141,9 @@ This register covers every tracked item in the Axi0mPr1me `main` tree inspected 
 | 23 | REVIEW-S2 | Reviewer S2 Version 1.0.1 original draft | `17_OLD_HISTORICAL_DOCUMENTS_REFERENCE_ONLY_NOT_CURRENT_AUTHORITY/23_OLD_REVIEWER_S2_V1_0_1_ORIGINAL_DRAFT.md` | HISTORICAL |
 | 24 | REVIEW-S4 | Reviewer S4 Version 1.0.1 revised draft | `17_OLD_HISTORICAL_DOCUMENTS_REFERENCE_ONLY_NOT_CURRENT_AUTHORITY/24_OLD_REVIEWER_S4_V1_0_1_REVISED_DRAFT.md` | HISTORICAL |
 
-**Next number in this repository after this migration:** 25. Do not use it for the wider managed collection until the remaining repositories and local roots have been inventoried and reconciled into this same register. No separate counters are permitted.
+**Next number in this repository after this migration:** 025 (numeric value 25). Do not use it for the wider managed collection until the remaining repositories and local roots have been inventoried and reconciled into this same register. No separate counters are permitted.
+
+**Fixed-width transition status:** The no-leading-zero restriction is withdrawn. Fixed-width zero-padding is now the required target format, with a minimum width of three digits. The final common width, full global order, protected-name exceptions and physical path renames are PENDING the complete Z-drive inventory and owner approval. Existing repository paths and links have not been renamed by this rule amendment. Keep the current paths intact until the coordinated migration plan is approved.
 
 ---
 
