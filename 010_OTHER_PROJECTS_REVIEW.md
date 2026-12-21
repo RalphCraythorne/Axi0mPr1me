@@ -98,7 +98,7 @@ The review covered the 25 repositories visible to the connected GitHub account: 
 - [PRIME 10-PRIME-39 overview](https://github.com/RalphCraythorne/_A_C_T_I_O_N_/blob/main/README.md)
 - [PRIME 39 engines](https://github.com/RalphCraythorne/_A_C_T_I_O_N_/blob/main/02_ENGINES.md)
 - [PRIME workstream index](https://github.com/RalphCraythorne/_A_C_T_I_O_N_/blob/main/00_MASTER_INDEX.md)
-- [Axi0mPr1me master specification](https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/005_MSS_V2.md)
+- [Axi0mPr1me master specification](https://github.com/RalphCraythorne/Axi0mPr1me/blob/work/axiomprime/structure-cleanup-zero-padding-20261221-r1/005_MSS_V2.md)
 - [CURN architecture decision](https://github.com/RalphCraythorne/CURN/blob/main/CURN_ARCHITECTURE_DECISION_v1.md)
 - [CURN workbench manifest](https://github.com/RalphCraythorne/curn-workbench/blob/master/CURN_MANIFEST.json)
 - [tRaXiOm S0036 cognitive control plane](https://github.com/RalphCraythorne/tRaXiOm/blob/main/__P_R_O_J_E_C_T_S__/tRaXiOm/S0036_AB0UT_COGNITIVE_CONTROL_PLANE/README_FIRST.md)
