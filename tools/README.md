@@ -1,6 +1,6 @@
 # Axi0mPr1me Tools
 
-This is the repository-side root for managed local Windows PowerShell tools.
+This is the repository-side root for managed local executable tools.
 
 ## Mirrored location
 
@@ -21,6 +21,6 @@ Managed tool files preserve the same relative paths and identical bytes on both 
 - Commit and push authorised tool changes directly to `main`, using a normal non-force push.
 - Never commit secrets or private keys.
 
-See [Laptop PowerShell Creation Rules](../execution-procedures/LAPTOP_PS1_CREATION_RULES.md) for the complete creation, execution, mirroring and Git publication procedure.
+See [File Git Execution Procedures](../file_git_execution_procedures/FILE_GIT_EXECUTION_PROCEDURES.md) for the complete executable creation, execution, finalisation, mirroring and Git synchronisation procedure.
 
 This folder README makes the directory version-controllable; it is not an executable tool.
