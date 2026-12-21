@@ -1,9 +1,10 @@
-# Predecessor specifications and historical material
+# Superseded specification material
 
-This directory preserves prior specifications and source records. Files here are not deleted or rewritten merely because a successor is published.
+This directory preserves prior working specifications and review records for provenance. They are **not normative**. Version 1.0.1 remains the last ratified build baseline until the Version 2.0.0 successor draft is separately ratified; its exact predecessor file is preserved at [../predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md](../predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md).
 
-- [Version 1.0.1](Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md) is the exact predecessor master specification that was owner-ratified on 2026-12-20. It remains the last ratified build baseline until Version 2.0.0 is separately ratified. Its location here is archival organisation, not a claim that its approval never existed.
-- Version 1.0.0 and earlier drafts/review records are preserved under [superseded/](../superseded/). They are historical and do not supersede Version 1.0.1.
-- Source-evidence material is preserved separately under [source-evidence/](../source-evidence/).
+- `Axi0mPr1me_MASTER_SPECIFICATION_v1_0_0.md` is the exact byte-for-byte copy of the previously published owner-ratified v1.0.0 root specification. It is superseded by v1.0.1.
+- The corrected technical draft labelled v1.0.1 remains historical source material only; it is not the repository-published v1.0.1 maintenance revision.
+- The original reviewer S3 source was not recovered as an exact-byte artifact and is not included here.
+- The prior v0.1.0 owner-directed build baseline and earlier draft/review files remain preserved in this directory. They are historical evidence, not parallel authorities.
 
-The Version 2.0.0 successor candidate is the repository-root [Axi0mPr1me_MASTER_SPECIFICATION.md](../../Axi0mPr1me_MASTER_SPECIFICATION.md). It is explicitly a draft and is not ratified or implementation-qualified.
+The Version 2.0.0 document at the repository root is a draft successor, not a ratified authority.
