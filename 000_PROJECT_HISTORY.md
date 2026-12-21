@@ -243,9 +243,9 @@ The following entries describe the current known item sequence. They are deliber
 - **Purpose:** Provide a repository location for managed tools.
 - **Known motivation:** Separate tool assets from the master specification and other documentation.
 - **Original creation date, exact initial contents and full motivation:** UNKNOWN here.
-- **Change:** Registered as a numbered folder; folder identity is distinct from the identities of files inside it.
-- **Evidence:** Current Item 001 register.
-- **Status:** ACTIVE LOCATION.
+- **Change:** It was initially assigned a numbered-folder identity. The owner later clarified that container folders MUST NOT consume item numbers. Identity 015 is now retired/reserved; the current organisational folder is the unnumbered `TOOLS/`.
+- **Evidence:** Current Item 001 register and owner-directed naming correction.
+- **Status:** RETIRED CONTAINER IDENTITY; `TOOLS/` remains an active unnumbered location.
 - **Related:** 014, 016.
 
 ### Item 016 — TOOLS LOCATION AND PURPOSE
@@ -253,26 +253,26 @@ The following entries describe the current known item sequence. They are deliber
 - **Purpose:** Explain the tools directory's location and purpose.
 - **Known motivation:** Make the tool location understandable and discoverable.
 - **Original creation date and exact initial prompt:** UNKNOWN here.
-- **Change:** Registered within Item 015.
+- **Change:** Item 016 is a numbered file located inside the unnumbered `TOOLS/` container. It does not inherit or require a folder number.
 - **Evidence:** Current Item 001 register.
 - **Status:** OPERATING GUIDE.
-- **Related:** 014, 015.
+- **Related:** 014, `TOOLS/`.
 
 ### Former folder identity 017 — HISTORICAL REFERENCE DIRECTORY
 
 - **Purpose:** Group historical specifications, architecture drafts and review evidence away from current operative documents.
 - **Known motivation:** Preserve historical material while reducing the risk that old drafts are mistaken for current authority.
 - **Original creation date and exact initial rationale:** UNKNOWN here.
-- **Change:** Registered as a numbered folder containing Items 018–024.
-- **Evidence:** Current Item 001 register.
-- **Status:** REFERENCE ONLY.
+- **Change:** It was initially assigned a numbered-folder identity. The owner later clarified that container folders MUST NOT consume item numbers. Identity 017 is now retired/reserved; the current organisational folder is the unnumbered `HISTORICAL_REFERENCE/`, containing Items 018–024.
+- **Evidence:** Current Item 001 register and owner-directed naming correction.
+- **Status:** RETIRED CONTAINER IDENTITY; `HISTORICAL_REFERENCE/` remains an active unnumbered archive.
 - **Related:** 003, 018–024.
 
 ### Item 018 — MASTER SYSTEM SPECIFICATION VERSION 0.1.0 (HISTORICAL)
 
 - **Purpose:** Preserve the early Version 0.1.0 specification.
 - **Original motivation/date:** UNKNOWN in this history record.
-- **Change:** Retained under the historical-reference directory; no current authority.
+- **Change:** Retained under the unnumbered `HISTORICAL_REFERENCE/` directory; no current authority.
 - **Evidence:** Current Item 001 register.
 - **Status:** HISTORICAL.
 - **Related:** 019, 020, 021, 003, 005.
@@ -309,7 +309,7 @@ The following entries describe the current known item sequence. They are deliber
 - **Purpose:** Preserve a review report concerning Git corrections.
 - **Known motivation:** Record findings from a Git correction/review activity.
 - **Original prompt, author and exact scope:** UNKNOWN here; inspect the report itself.
-- **Change:** Archived under Item 017.
+- **Change:** Archived under the unnumbered `HISTORICAL_REFERENCE/` directory.
 - **Evidence:** Current Item 001 register.
 - **Status:** HISTORICAL EVIDENCE.
 - **Related:** 001, 014, 017.
@@ -318,7 +318,7 @@ The following entries describe the current known item sequence. They are deliber
 
 - **Purpose:** Preserve an independent reviewer's S2 assessment of the original Version 1.0.1 draft.
 - **Original reviewer identity, date, prompt and provenance:** UNKNOWN here; inspect the preserved report.
-- **Change:** Archived as historical review evidence, not current authority.
+- **Change:** Archived under the unnumbered `HISTORICAL_REFERENCE/` directory as historical review evidence, not current authority.
 - **Evidence:** Current Item 001 register.
 - **Status:** HISTORICAL SOURCE.
 - **Related:** 003, 004, 005, 017.
@@ -327,7 +327,7 @@ The following entries describe the current known item sequence. They are deliber
 
 - **Purpose:** Preserve an independent reviewer's S4 assessment of the revised Version 1.0.1 draft.
 - **Original reviewer identity, date, prompt and provenance:** UNKNOWN here; inspect the preserved report.
-- **Change:** Archived separately from Item 023 to preserve the distinction between the S2 original-draft review and S4 revised-draft review.
+- **Change:** Archived separately from Item 023 in the unnumbered `HISTORICAL_REFERENCE/` directory to preserve the distinction between the S2 original-draft review and S4 revised-draft review.
 - **Evidence:** Current Item 001 register.
 - **Status:** HISTORICAL SOURCE.
 - **Related:** 003, 004, 005, 017, 023.
@@ -438,3 +438,25 @@ This entry records the creation decision and design. It does not claim that Item
 **Historical correction:** Earlier wording in this file that described Item 009 as an unresolved slim template was inaccurate for the current branch. Item 009 is the expanded master AI review work package; Items 005 and 014 remain canonical, and their copies embedded in Item 009 are review snapshots.
 
 **Evidence:** OWNER-DIRECTED for naming and container rules; REPOSITORY-OBSERVED for the renamed tree and current paths; current branch commit chain records the changes. Local Z-drive and other repositories have not been migrated by this GitHub change.
+
+
+## 7. Owner-directed filename-format correction — 2026-12-21
+
+**Owner direction:** A filename must not consist merely of the item number and an abbreviated version label. The meaningful purpose of the document must immediately follow the three-digit identity. Where the document is tied to a master-specification version, its version token must follow the purpose as the final filename component before the extension. The exact token is `MSSV1`, `MSSV2`, etc.; there is no underscore between `MSS` and `V1`/ `V2`.
+
+**Mandatory forms now recorded in Item 001 and Item 014:**
+
+- Version-specific: `NNN_MEANINGFUL_DOCUMENT_PURPOSE_MSSVn.extension`.
+- Other managed files: `NNN_MEANINGFUL_DOCUMENT_PURPOSE.extension`.
+
+**Corrected canonical examples:**
+
+- Item 003: `003_MASTER_SYSTEM_SPECIFICATION_MSSV1.md`.
+- Item 004: `004_FINDINGS_PROMPTING_MSSV2.md`.
+- Item 005: `005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md`.
+
+**Repository migration:** Version-specific review documents and historical master specifications were also renamed so the purpose precedes the final MSSV token. The tools guide was renamed to state its actual purpose. Item 025 was given its full synchronisation-controller purpose. All affected internal paths, canonical-path fields and references were updated. Item 009's embedded Items 005 and 014 snapshots were refreshed from their canonical source contents.
+
+**Authority propagation:** Item 001 is the sole naming authority. Item 014 now reproduces the exact pattern as a mandatory execution rule for creation, renaming, generation, migration and publication. Item 009 explicitly requires filename-conformance review. Any generator must apply the same rules to every generated child and descendant.
+
+**Evidence:** OWNER-DIRECTED for the exact pattern; REPOSITORY-OBSERVED for the committed branch tree and source snapshots. Local Z-drive and other repositories are not covered by this GitHub-only migration.
