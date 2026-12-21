@@ -23,7 +23,7 @@ Every managed name MUST begin with its identity, padded to exactly three decimal
 
 Names such as `1_DESCRIPTION`, `9_DESCRIPTION`, `10_DESCRIPTION` or `16_DESCRIPTION` are non-conforming. Never mix padded and unpadded forms.
 
-The same sequence applies across the project, all file types, repositories and approved storage locations. Never restart numbering inside a folder or repository. Container folders are unnumbered and do not consume identities. Container folders do not receive item numbers. Every numbered file has one unique permanent identity, regardless of its containing folder.
+The same sequence applies across the project, all file types, repositories and approved storage locations. Never restart numbering inside a repository. Container folders are unnumbered and do not consume identities. Every numbered file has one unique permanent identity, regardless of its containing folder.
 
 ## 2. Canonical format
 
