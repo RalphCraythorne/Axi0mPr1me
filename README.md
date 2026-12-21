@@ -27,7 +27,7 @@ For the complete, logically separated package, see [Axi0mPr1me_MASTER_DOCUMENT_V
 9. Archive README records: [archive index](archive/README.md), [superseded archive index](archive/superseded/README.md) and [source-evidence index](archive/source-evidence/README.md).
 10. Package control and status — recorded in Section 10 of the consolidated master document.
 11. [Mandatory reviewer report template](Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md) — required Markdown format for both independent reports and adjudication.
-12. [Execution Procedures](file_git_execution_procedures/README.md) — local-machine PowerShell and Python execution conventions, including mandatory shared two-way Git synchronisation after every managed executable or automation run; see [File Git Execution Procedures](file_git_execution_procedures/FILE_GIT_EXECUTION_PROCEDURES.md).
+12. [Execution Procedures](file_git_execution_procedures/README.md) — mandatory execution and Git synchronisation conventions for all managed executable and automation artefacts, including mandatory shared two-way Git synchronisation after every managed executable or automation run; see [File Git Execution Procedures](file_git_execution_procedures/FILE_GIT_EXECUTION_PROCEDURES.md).
 13. [Repository Tools](tools/README.md) — managed PowerShell tools stored under `tools/\` and mirrored to local `Z:\tools\`.
 
 The consolidated master document reproduces Documents 1–6 in full and includes supporting package sections 8–12, including the local laptop PowerShell creation rules. Package numbering is distinct from technical Document numbering.
