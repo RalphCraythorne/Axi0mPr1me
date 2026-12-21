@@ -58,7 +58,7 @@ For the complete, logically separated package, see [5_DRAFT_MASTER_SYSTEM_SPECIF
 ## Supporting package artefacts
 
 8. [Specification history README](2_DOCUMENT_MAP_AND_VERSION_STATUS__MAP.md).
-9. Archive README records: [archive index](2_DOCUMENT_MAP_AND_VERSION_STATUS__MAP.md), [superseded archive index](2_DOCUMENT_MAP_AND_VERSION_STATUS__MAP.md) and [source-evidence index](14_SOURCE_IMAGE_PROVENANCE_AND_AVAILABILITY_RECORD__E01_PROVENANCE.md).
+9. Archive README records: [archive index](2_DOCUMENT_MAP_AND_VERSION_STATUS__MAP.md), [superseded archive index](2_DOCUMENT_MAP_AND_VERSION_STATUS__MAP.md) and [source-evidence index](13_SOURCE_IMAGE_PROVENANCE_AND_AVAILABILITY_RECORD__E01_PROVENANCE.md).
 10. Package control and status — recorded in Section 10 of the consolidated master document.
 11. [Mandatory reviewer report template](9_INDEPENDENT_REVIEW_REPORT_TEMPLATE__IR_TEMPLATE.md) — required Markdown format for both independent reports and adjudication.
 
@@ -5733,7 +5733,7 @@ The current Version 2.0.0 DRAFT master adopts one five-keyword normative vocabul
 
 **Source file:** `archive README records`
 
-**Source files:** `2_DOCUMENT_MAP_AND_VERSION_STATUS__MAP.md`, `2_DOCUMENT_MAP_AND_VERSION_STATUS__MAP.md`, `14_SOURCE_IMAGE_PROVENANCE_AND_AVAILABILITY_RECORD__E01_PROVENANCE.md`
+**Source files:** `2_DOCUMENT_MAP_AND_VERSION_STATUS__MAP.md`, `2_DOCUMENT_MAP_AND_VERSION_STATUS__MAP.md`, `13_SOURCE_IMAGE_PROVENANCE_AND_AVAILABILITY_RECORD__E01_PROVENANCE.md`
 
 ### 9.1 Archive README — `2_DOCUMENT_MAP_AND_VERSION_STATUS__MAP.md`
 
@@ -5741,9 +5741,9 @@ The current Version 2.0.0 DRAFT master adopts one five-keyword normative vocabul
 
 The archive preserves predecessor specifications and historical source material. It is not a deletion area.
 
-- [predecessors/](predecessors/) contains Version 1.0.1, the last ratified predecessor build baseline. It remains the last ratified baseline until Version 2.0.0 DRAFT is separately ratified.
-- [superseded/](superseded/) contains Version 1.0.0 and earlier drafts/review material superseded by the Version 1.0.1 ratified baseline.
-- [source-evidence/](source-evidence/) contains provenance notes for the owner-provided field-to-engine source image. The source image itself is recorded as retained in the ChatGPT Library.
+- [3_OLD_MASTER_SYSTEM_SPECIFICATION_V1_0_1_LAST_APPROVED_BUILD_BASELINE__MSS_V1_0_1.md](3_OLD_MASTER_SYSTEM_SPECIFICATION_V1_0_1_LAST_APPROVED_BUILD_BASELINE__MSS_V1_0_1.md) contains Version 1.0.1, the last ratified predecessor build baseline. It remains the last ratified baseline until Version 2.0.0 DRAFT is separately ratified.
+- [17_OLD_HISTORICAL_DOCUMENTS_REFERENCE_ONLY_NOT_CURRENT_AUTHORITY/](17_OLD_HISTORICAL_DOCUMENTS_REFERENCE_ONLY_NOT_CURRENT_AUTHORITY/) contains Version 1.0.0 and earlier drafts/review material superseded by the Version 1.0.1 ratified baseline.
+- [13_SOURCE_IMAGE_PROVENANCE_AND_AVAILABILITY_RECORD__E01_PROVENANCE.md](13_SOURCE_IMAGE_PROVENANCE_AND_AVAILABILITY_RECORD__E01_PROVENANCE.md) contains provenance notes for the owner-provided field-to-engine source image. The source image itself is recorded as retained in the ChatGPT Library.
 
 The current Version 2.0.0 DRAFT successor candidate is the repository-root [5_DRAFT_MASTER_SYSTEM_SPECIFICATION_V2_0_0_PROPOSED_SUCCESSOR__MSS_V2_0_0_DRAFT.md](5_DRAFT_MASTER_SYSTEM_SPECIFICATION_V2_0_0_PROPOSED_SUCCESSOR__MSS_V2_0_0_DRAFT.md). It is a draft, not ratified or implementation-qualified.
 
@@ -5751,7 +5751,7 @@ The current Version 2.0.0 DRAFT successor candidate is the repository-root [5_DR
 
 # Superseded specification material
 
-This directory preserves prior working specifications and review records for provenance. They are **not normative**. Version 1.0.1 remains the last ratified build baseline until the Version 2.0.0 DRAFT successor draft is separately ratified; its exact predecessor file is preserved at [3_OLD_MASTER_SYSTEM_SPECIFICATION_V1_0_1_LAST_APPROVED_BUILD_BASELINE__MSS_V1_0_1.md](../predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md).
+This directory preserves prior working specifications and review records for provenance. They are **not normative**. Version 1.0.1 remains the last ratified build baseline until the Version 2.0.0 DRAFT successor draft is separately ratified; its exact predecessor file is preserved at [3_OLD_MASTER_SYSTEM_SPECIFICATION_V1_0_1_LAST_APPROVED_BUILD_BASELINE__MSS_V1_0_1.md](3_OLD_MASTER_SYSTEM_SPECIFICATION_V1_0_1_LAST_APPROVED_BUILD_BASELINE__MSS_V1_0_1.md).
 
 - `18_OLD_HISTORICAL_DOCUMENTS_REFERENCE_ONLY_NOT_CURRENT_AUTHORITY/20_OLD_MASTER_SYSTEM_SPECIFICATION_V1_0_0_REPLACED_BY_V1_0_1.md` is the exact byte-for-byte copy of the previously published owner-ratified v1.0.0 root specification. It is superseded by v1.0.1.
 - The corrected technical draft labelled v1.0.1 remains historical source material only; it is not the repository-published v1.0.1 maintenance revision.
@@ -5760,13 +5760,13 @@ This directory preserves prior working specifications and review records for pro
 
 The Version 2.0.0 DRAFT document at the repository root is a draft successor, not a ratified authority.
 
-### 9.3 Source-evidence archive README — `14_SOURCE_IMAGE_PROVENANCE_AND_AVAILABILITY_RECORD__E01_PROVENANCE.md`
+### 9.3 Source-evidence archive README — `13_SOURCE_IMAGE_PROVENANCE_AND_AVAILABILITY_RECORD__E01_PROVENANCE.md`
 
 # Field-to-engine source evidence
 
 The owner-provided original `field_engine_matrix.png` is preserved in the ChatGPT Library at:
 
-`/Axi0mPr1me/archive/source-evidence/field_engine_matrix.png`
+`/Axi0mPr1me/archive/13_SOURCE_IMAGE_PROVENANCE_AND_AVAILABILITY_RECORD__E01_PROVENANCE.mdfield_engine_matrix.png`
 
 - Dimensions: 2048 × 716 pixels
 - Size: 191,825 bytes
@@ -6349,7 +6349,7 @@ This folder holds repository operating procedures for creating and running local
 
 ## Primary procedure
 
-- [Local-Machine Execution Procedures](LOCAL_MACHINE_EXECUTION_PROCEDURES.md) — the standing delivery contract for PowerShell scripts, including copy/paste execution, automatic saving under `Z:\tools`, numbered menus, safety controls, Git reconciliation and truthful reporting.
+- [Local-Machine Execution Procedures](14_FILE_GIT_EXECUTION_AND_SYNCHRONISATION_PROCEDURE__OPS_GIT_EXEC.md) — the standing delivery contract for PowerShell scripts, including copy/paste execution, automatic saving under `Z:\tools`, numbered menus, safety controls, Git reconciliation and truthful reporting.
 
 **Scope:** workflow and tool-delivery conventions. These documents do not amend the normative Axi0mPr1me product specification.
 
