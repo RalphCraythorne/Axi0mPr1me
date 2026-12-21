@@ -62,7 +62,13 @@ On 2026-12-22 the owner directed a compact core document set and authorised the 
 
 This is a one-time owner-directed reallocation. It is not standing permission to reuse retired numbers.
 
-## 6. Evidence and limitations
+## 6. Change log
+
+| Date | Change | Reason | Status |
+|---|---|---|---|
+| 2026-12-22 | Expand Item 002 with run-manifest fields, paste-and-run authorisation and two-way sync test matrix | Make generated files, local execution and Git publication traceable and testable | OWNER-DIRECTED |
+
+## 7. Evidence and limitations
 
 OWNER-DIRECTED means the owner explicitly instructed the change. REPOSITORY-OBSERVED means the exact file or Git state was inspected. TESTED means the exact test ran and its output is retained.
 

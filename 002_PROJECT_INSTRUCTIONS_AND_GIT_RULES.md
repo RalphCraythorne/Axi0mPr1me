@@ -3,6 +3,7 @@
 **Item:** 002  
 **Status:** ACTIVE — NON-NEGOTIABLE PROJECT OPERATING AUTHORITY  
 **Version:** 1.0.0  
+**Last revised:** 2026-12-22  
 **Created:** 2026-12-22  
 **Project:** Axi0mPr1me / PRIME  
 **Repository:** `RalphCraythorne/Axi0mPr1me`  

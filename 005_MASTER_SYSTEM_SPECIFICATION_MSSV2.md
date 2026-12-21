@@ -7,15 +7,15 @@
 
 **Last ratified specification version:** 2.0.0  
 **Current revision candidate:** 2.1.0 (2026-12-22; not yet ratified)  
-**Status:** OWNER-RATIFIED VERSION 2.0.0 — ENGINEERING RESOLUTIONS INCORPORATED; IMPLEMENTATION NOT QUALIFIED  
+**Status:** V2.0.0 IS THE LAST OWNER-RATIFIED VERSION. V2.1.0 IS A REVISION CANDIDATE — NOT YET RATIFIED. IMPLEMENTATION NOT QUALIFIED.  
 **Scope:** Complete Axi0mPr1me system: specification, runtime, records and storage, SPINES, SKILLS, ORCS, domains, ARC ORC, controlled artefacts, evidence, security, interfaces, observability, testing, qualification, deployment, backup, recovery and migration.  
 **Architecture:** 10 record fields · 6 SPINES · 29 SKILLS · 4 ORCS · 39 canonical engines · 39 execution positions · 128 domains · 15 families · 2 modes · 7 promotion gates · 1 ARC ORC controller.  
-**Source basis:** the owner-ratified v1.0.0 and v1.0.1 predecessor specifications; the Axi0mPr1me Library source set; the uploaded field-to-engine matrix; and recorded owner decisions in this rebuild. Version 2.0.0 was separately ratified by explicit owner direction on 2026-12-21 and is the operative system authority for current Axi0mPr1me work. It supersedes Version 1.0.1 as the governing specification for new development. Version 1.0.1 remains unchanged as historical predecessor evidence. Superseded drafts are retained only as historical evidence, not parallel authorities.  
+**Source basis:** the owner-ratified v1.0.0 and v1.0.1 predecessor specifications; the Axi0mPr1me Library source set; the uploaded field-to-engine matrix; and recorded owner decisions in this rebuild. Version 2.0.0 was separately ratified by explicit owner direction on 2026-12-21 and remains the last ratified system authority. The Version 2.1.0 amendment at the end of this file is an owner-directed revision candidate and is not operative until separately ratified. Version 2.0.0 supersedes Version 1.0.1 for new development until a later version is ratified. Version 1.0.1 remains unchanged as historical predecessor evidence. Superseded drafts are retained only as historical evidence, not parallel authorities.  
 **Implementation status:** NOT ASSESSED. This is the build specification, not proof that software has been implemented, tested or released.
 
 ---
 
-**Document number:** 03 in the Version 2 document sequence  
+**Internal document number:** 03 in the Version 2 document sequence (separate from repository Item 005)  
 **Document ID:** AXI0MPR1ME-MASTER-SPECIFICATION-V2  
 **Effective date:** 2026-12-21 — owner ratification direction.  
 **Canonical repository file:** `005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md`

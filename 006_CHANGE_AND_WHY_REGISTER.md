@@ -24,6 +24,7 @@ Every material change to a specification, project instruction, numbered file, sc
 | CHG-008 | 2026-12-22 | 001, 018–024 | Move numbered historical files to repository root | One repository, visibly ordered | OWNER-DIRECTED |
 | CHG-009 | 2026-12-22 | 000–009 | Reallocate former Item 002 map identity and consolidate 006–009 roles | Restore intended core sequence | OWNER-DIRECTED; one-time reallocation |
 | CHG-010 | 2026-12-22 | 010, 013 | Correct stale authority and repository-path references | Remove obsolete claims | OWNER-DIRECTED |
+| CHG-011 | 2026-12-22 | 002 | Add complete run-manifest fields, paste-and-run authorisation and explicit two-way sync test matrix | Ensure generated files, local execution and Git publication are fully traceable | OWNER-DIRECTED |
 
 ## 3. V2 engineering finding disposition
 
