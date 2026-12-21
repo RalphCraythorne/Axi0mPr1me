@@ -37,22 +37,25 @@ The last ratified build baseline is Version 1.0.1, preserved byte-for-byte at [a
 
 ## Consolidated master document
 
-For the complete, logically separated package, see [Axi0mPr1me_MASTER_DOCUMENT_V2.0.0_DRAFT.md](Axi0mPr1me_MASTER_DOCUMENT_V2.0.0_DRAFT.md). It contains ten numbered package sections. Only the standalone Version 2 master specification is the proposed normative authority; findings, readmes, prompts and the report template are informative/supporting material.
+For the complete, logically separated package, see [Axi0mPr1me_MASTER_DOCUMENT_V2.0.0_DRAFT.md](Axi0mPr1me_MASTER_DOCUMENT_V2.0.0_DRAFT.md). It reproduces Documents 1–6 in full, then provides the supporting indexes, package status and mandatory reviewer report template. Only the standalone Version 2 master specification is the proposed normative authority; Version 1.0.1 is included as the historical ratified predecessor.
 
-## Complete package contents — numbered 1–10
+## Numbered technical document sequence
 
-1. **Package README** — this repository overview and status.
-2. **Document 3: Version 2.0.0 DRAFT master specification** — [Axi0mPr1me_MASTER_SPECIFICATION.md](Axi0mPr1me_MASTER_SPECIFICATION.md), the canonical draft successor and primary review target.
-3. **Document 1: Version 1.0.1 predecessor specification** — [archived predecessor](archive/predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md), the last ratified baseline.
-4. **Document 2: Findings prompting Version 2** — [promotion findings](specification-history/02_Axi0mPr1me_MASTER_SPECIFICATION_FINDINGS_PROMOTING_TO_V2.md).
-5. **Document 4: Version 2 findings** — [domain and ontology findings](specification-history/04_Axi0mPr1me_MASTER_SPECIFICATION_v2_FINDINGS.md).
-6. **Document 5: Comprehensive engineering, specification and assurance findings** — [comprehensive review](specification-history/05_Axi0mPr1me_MASTER_SPECIFICATION_v2_COMPREHENSIVE_REVIEW_FINDINGS.md).
-7. **Document 6: External independent AI review brief and prompts** — [review protocol](specification-history/06_Axi0mPr1me_V2_EXTERNAL_INDEPENDENT_AI_REVIEW_BRIEF.md); prepared but not yet submitted.
-8. **Specification history README** — [history index](specification-history/README.md).
-9. **Archive README records** — [archive index](archive/README.md), [superseded archive index](archive/superseded/README.md) and [source-evidence index](archive/source-evidence/README.md).
-10. **Mandatory reviewer report template** — [Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md](Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md), the unified Markdown submission format for both independent reviewers and the later adjudication.
+1. **Document 1 — Version 1.0.1 predecessor specification:** [archived predecessor](archive/predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md), last ratified baseline.
+2. **Document 2 — Findings prompting Version 2:** [promotion findings](specification-history/02_Axi0mPr1me_MASTER_SPECIFICATION_FINDINGS_PROMOTING_TO_V2.md).
+3. **Document 3 — Version 2.0.0 DRAFT master specification:** [canonical draft](Axi0mPr1me_MASTER_SPECIFICATION.md), primary review target.
+4. **Document 4 — Version 2 findings:** [domain and ontology findings](specification-history/04_Axi0mPr1me_MASTER_SPECIFICATION_v2_FINDINGS.md).
+5. **Document 5 — Comprehensive engineering, specification and assurance findings:** [comprehensive review](specification-history/05_Axi0mPr1me_MASTER_SPECIFICATION_v2_COMPREHENSIVE_REVIEW_FINDINGS.md).
+6. **Document 6 — External independent AI review brief and prompts:** [review protocol](specification-history/06_Axi0mPr1me_V2_EXTERNAL_INDEPENDENT_AI_REVIEW_BRIEF.md); prepared but not yet submitted.
 
-The consolidated master document reproduces these package components in Sections 1–10. The numbered technical-document sequence remains Documents 1–6; Sections 8–10 are supporting indexes and submission artefacts, not extra normative specifications.
+## Supporting package artefacts
+
+8. [Specification history README](specification-history/README.md).
+9. Archive README records: [archive index](archive/README.md), [superseded archive index](archive/superseded/README.md) and [source-evidence index](archive/source-evidence/README.md).
+10. Package control and status — recorded in Section 10 of the consolidated master document.
+11. [Mandatory reviewer report template](Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md) — required Markdown format for both independent reports and adjudication.
+
+The consolidated master document reproduces Documents 1–6 in full and includes supporting package sections 8–11. Package numbering is distinct from technical Document numbering.
 
 ## Required external-review deliverables
 
@@ -83,6 +86,7 @@ Publication of these documents does not certify implementation, tests, independe
 
 ---
 
+**Document number:** 03 in the Version 2 document sequence  
 **Document ID:** AXI0MPR1ME-MASTER-SPECIFICATION-V2  
 **Proposed effective date:** NOT SET — pending owner ratification.  
 **Canonical repository file:** `Axi0mPr1me_MASTER_SPECIFICATION.md`
@@ -2153,18 +2157,11 @@ This v2.0.0 DRAFT does not claim that:
 
 Those claims require separate evidence and approval. This section is part of the successor master and MUST remain visible until each limitation is closed by a controlled revision.
 
-
-
-
----
-
 ---
 
 # 3. DOCUMENT 1 — VERSION 1.0.1 PREDECESSOR SPECIFICATION (LAST RATIFIED BASELINE)
 
-**Source file:** `archive/predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md`  
-**Status:** Historical predecessor; last ratified baseline. Included byte-for-byte as retrieved from GitHub at this package build.  
-**Authority boundary:** This predecessor remains the last ratified specification until Version 2.0.0 DRAFT is separately ratified. Its inclusion here does not make it current Version 2 normative text.
+**Source file:** `archive/predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md`
 
 # Axi0mPr1me — Master System Specification
 
@@ -4131,9 +4128,6 @@ The Version 2 master must explicitly identify which clauses are inherited unchan
 
 This file is Document 2 in that sequence.
 
-
-
-
 ---
 
 # 5. DOCUMENT 4 — VERSION 2.0.0 DRAFT FINDINGS
@@ -4334,9 +4328,6 @@ Therefore:
 ## 10. Relationship to the master specification
 
 This findings document is Document 4 and follows the v2.0.0 DRAFT master. It informs a later controlled revision if the ontology audit produces approved changes. It does not itself change the v2.0.0 DRAFT catalogue or authorize any production matrix entry.
-
-
-
 
 ---
 
@@ -4980,9 +4971,6 @@ The correct next step is independent adversarial review by two reviewers who rec
 
 This document records findings only. It does not ratify Version 2, authorise production execution or certify implementation.
 
-
-
-
 ---
 
 # 7. DOCUMENT 6 — VERSION 2.0.0 DRAFT EXTERNAL INDEPENDENT AI REVIEW BRIEF
@@ -5268,6 +5256,21 @@ Do not limit the review to these scenarios. Add further cases based on the speci
 
 For each scenario, state the expected safe result and the exact requirement that enforces it. If the specification does not define the result, report a gap rather than inventing a behaviour.
 
+## Mandatory reviewer submission format — Markdown report
+
+Each reviewer MUST submit one complete, standalone UTF-8 Markdown file (`.md`) as the primary deliverable. A chat response alone is not an acceptable final submission. Other formats may be supplementary but do not replace the Markdown report.
+
+**Required filenames**
+- Reviewer A: `Axi0mPr1me_V2_DRAFT_INDEPENDENT_REVIEW_A.md`
+- Reviewer B: `Axi0mPr1me_V2_DRAFT_INDEPENDENT_REVIEW_B.md`
+- Cross-review adjudication: `Axi0mPr1me_V2_DRAFT_CROSS_REVIEW_ADJUDICATION.md`
+
+**Required structure:** use every numbered section in [the mandatory report template](../Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md), in order. Preserve all 15 numbered sections and the appendices heading. Retain a non-applicable section and explain why; do not delete it.
+
+**Freedom to investigate:** this is a common reporting contract, not a restriction on methods, depth, creativity, length or discovery. Add any extra sections, subsections, diagrams, formal models, test catalogues, threat models, taxonomies, code, comparisons and appendices needed. Do not omit mandatory sections or finding fields.
+
+**Evidence discipline:** identify the exact reviewed commit/blob SHA; cite exact specification locations and external sources; separate fact from inference; distinguish static analysis from executed tests; never invent a test result, citation or source. Preserve original reviewer reports unchanged. A proposed revised specification must be a separate, clearly labelled unapproved proposal.
+
 ## 7. Required report format
 
 Each reviewer must return a report with these sections:
@@ -5444,6 +5447,8 @@ For every test, state:
 
 **REQUIRED OUTPUT**
 
+Return one complete UTF-8 Markdown report named `Axi0mPr1me_V2_DRAFT_INDEPENDENT_REVIEW_A.md` (Reviewer A) or `Axi0mPr1me_V2_DRAFT_INDEPENDENT_REVIEW_B.md` (Reviewer B). Use every numbered section in the mandatory report template linked in §7. This common format does not limit investigative methods, creativity, scope or additional analysis. Add sections and appendices as needed, but do not omit required sections; mark non-applicable items with a reason. A chat-only response is not a complete submission.
+
 Return the report format in Document 6 §7. Provide a top 10 blocker list. For each finding include exact section, severity, status, evidence, reasoning, impact, correction, tests, citations and confidence. Provide a standards applicability matrix, domain-taxonomy crosswalk, threat/control/test matrix and requirement/test traceability matrix.
 
 Give a direct conclusion on:
@@ -5496,6 +5501,8 @@ Provide an explicit red-team test plan and a blue-team control/remediation plan.
 After both reports are received, keep them separate initially. Then provide both reports and the original source set to a third review pass (which may be performed by the owner or another reviewer) using this prompt:
 
 **CROSS-REVIEW AND ADJUDICATION**
+
+Submit the adjudication as `Axi0mPr1me_V2_DRAFT_CROSS_REVIEW_ADJUDICATION.md`, using the same mandatory template and retaining every required section. Add comparison-specific sections as needed.
 
 Compare Reviewer A and Reviewer B findings against the complete Version 2 master and primary sources. Do not decide by majority vote. For each finding:
 1. identify whether both reviewers found it;
@@ -5571,11 +5578,10 @@ The following official sources were verified as useful starting points during pr
 5. Document 5 — Comprehensive engineering, specification and assurance review findings.
 6. **Document 6 — this external independent AI review brief and prompts.**
 
+Supporting artefacts (not extra numbered technical documents): specification-history README; archive README records; package-control note; and the mandatory Markdown reviewer-report template. The template controls submission format only and does not amend the specification.
+
 **Review status:** PREPARED — NOT SENT — NOT COMPLETED.  
 **Version 2 status:** DRAFT — NOT RATIFIED — NOT IMPLEMENTATION-QUALIFIED.
-
-
-
 
 ---
 
@@ -5585,22 +5591,32 @@ The following official sources were verified as useful starting points during pr
 
 # Axi0mPr1me specification history
 
-This directory contains supporting findings and review documents for the Version 2.0.0 DRAFT successor sequence. The canonical Version 2.0.0 DRAFT master is at the repository root: [Axi0mPr1me_MASTER_SPECIFICATION.md](../Axi0mPr1me_MASTER_SPECIFICATION.md).
+This directory contains supporting findings and the independent-review protocol for the Version 2.0.0 DRAFT successor sequence. The canonical Version 2.0.0 DRAFT master is at the repository root: [Axi0mPr1me_MASTER_SPECIFICATION.md](../Axi0mPr1me_MASTER_SPECIFICATION.md).
 
-1. [Findings prompting Version 2](02_Axi0mPr1me_MASTER_SPECIFICATION_FINDINGS_PROMOTING_TO_V2.md) — predecessor review and promotion rationale.
-2. [Version 2 findings](04_Axi0mPr1me_MASTER_SPECIFICATION_v2_FINDINGS.md) — domain/family completeness, ontology and activation-matrix findings.
-3. [Version 2 comprehensive review findings](05_Axi0mPr1me_MASTER_SPECIFICATION_v2_COMPREHENSIVE_REVIEW_FINDINGS.md) — consolidated earlier commentary and expanded engineering/assurance review.
-4. [External independent AI review brief and prompts](06_Axi0mPr1me_V2_EXTERNAL_INDEPENDENT_AI_REVIEW_BRIEF.md) — detailed protocol and copy-ready prompts for two independent AI reviewers; not yet submitted.
+## Numbered technical document sequence
 
-The original Version 1.0.1 master is preserved in [archive/predecessors/](../archive/predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md). The complete six-document sequence is indexed in the repository [README](../README.md).
+1. [Document 1 — Version 1.0.1 predecessor specification](../archive/predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md) — last ratified predecessor baseline; reproduced in full in Section 3 of the consolidated master document.
+2. [Document 2 — Findings prompting Version 2](02_Axi0mPr1me_MASTER_SPECIFICATION_FINDINGS_PROMOTING_TO_V2.md) — predecessor review and promotion rationale.
+3. [Document 3 — Version 2.0.0 DRAFT master specification](../Axi0mPr1me_MASTER_SPECIFICATION.md) — canonical draft successor and primary review target.
+4. [Document 4 — Version 2 findings](04_Axi0mPr1me_MASTER_SPECIFICATION_v2_FINDINGS.md) — domain/family completeness, ontology and activation-matrix findings.
+5. [Document 5 — Version 2 comprehensive review findings](05_Axi0mPr1me_MASTER_SPECIFICATION_v2_COMPREHENSIVE_REVIEW_FINDINGS.md) — consolidated earlier commentary and expanded engineering/assurance review.
+6. [Document 6 — External independent AI review brief and prompts](06_Axi0mPr1me_V2_EXTERNAL_INDEPENDENT_AI_REVIEW_BRIEF.md) — protocol and copy-ready prompts for two independent reviewers; prepared but not yet submitted.
 
+## Supporting submission artefact
 
+- [Mandatory independent review report template](../Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md) — unified Markdown (`.md`) output structure for Reviewer A, Reviewer B and the later adjudication report. It standardises the deliverable without restricting investigative methods or additional analysis.
+
+The root [README](../README.md) and consolidated [master document](../Axi0mPr1me_MASTER_DOCUMENT_V2.0.0_DRAFT.md) index the complete package. Archive indexes are supporting navigation records, not additional numbered technical documents.
 
 ---
 
 # 9. ARCHIVE README RECORDS
 
-## 8.1 Archive README — `archive/README.md`
+**Source file:** `archive README records`
+
+**Source files:** `archive/README.md`, `archive/superseded/README.md`, `archive/source-evidence/README.md`
+
+### 9.1 Archive README — `archive/README.md`
 
 # Archive index
 
@@ -5612,8 +5628,7 @@ The archive preserves predecessor specifications and historical source material.
 
 The current Version 2.0.0 DRAFT successor candidate is the repository-root [Axi0mPr1me_MASTER_SPECIFICATION.md](../Axi0mPr1me_MASTER_SPECIFICATION.md). It is a draft, not ratified or implementation-qualified.
 
-
-## 8.2 Superseded archive README — `archive/superseded/README.md`
+### 9.2 Superseded archive README — `archive/superseded/README.md`
 
 # Superseded specification material
 
@@ -5626,8 +5641,7 @@ This directory preserves prior working specifications and review records for pro
 
 The Version 2.0.0 DRAFT document at the repository root is a draft successor, not a ratified authority.
 
-
-## 8.3 Source-evidence archive README — `archive/source-evidence/README.md`
+### 9.3 Source-evidence archive README — `archive/source-evidence/README.md`
 
 # Field-to-engine source evidence
 
@@ -5641,16 +5655,202 @@ The owner-provided original `field_engine_matrix.png` is preserved in the ChatGP
 - Reconciliation: 10/10 field rows match §5; 39/39 legacy engine labels are crosswalked in §5.1.
 - Evidence boundary: this is a field-to-engine eligibility design reference, not the 128 × 24 domain activation matrix and not runtime qualification.
 
+---
 
 ---
 
 # 10. PACKAGE CONTROL AND STATUS
 
-This consolidated file is a convenience and review package. The standalone canonical specification at the repository root remains the normative master. If this package and a standalone source document differ, the standalone source document controls until an explicitly approved revision establishes otherwise.
+**Source file:** `package-control/status`
+
+This consolidated file is a convenience and review package. The standalone canonical specification at the repository root remains the normative Version 2 master. If this package and a standalone source document differ, the standalone source document controls until an explicitly approved revision establishes otherwise.
 
 **Version 2.0.0 DRAFT remains NOT RATIFIED and NOT IMPLEMENTATION-QUALIFIED.** The external review protocol has been prepared but not submitted. No independent AI report has yet been received. No runtime qualification is claimed.
 
+---
+
 # 11. MANDATORY INDEPENDENT REVIEW REPORT TEMPLATE
+
+**Source file:** `Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md`
+
+# Axi0mPr1me Version 2.0.0 DRAFT — Independent Review Report
+
+**Required file type:** Markdown (`.md`)  
+**Reviewer:** [Reviewer A / Reviewer B / Adjudicator]  
+**Report ID:** [stable identifier]  
+**Review date:** [YYYY-MM-DD]  
+**Specification version:** Axi0mPr1me Master System Specification Version 2.0.0 DRAFT  
+**Repository:** https://github.com/RalphCraythorne/Axi0mPr1me  
+**Reviewed commit / blob SHA:** [exact immutable identifier]  
+**Report status:** [DRAFT / COMPLETE / PARTIAL]  
+**Confidentiality / disclosure note:** [if applicable]
+
+## Instructions for completing this report
+
+1. Submit the complete report as a standalone UTF-8 Markdown file. Do not submit only a chat response. PDF, DOCX, spreadsheets, slide decks or other formats may be supplementary, but the `.md` report is the primary required deliverable.
+2. Preserve every numbered heading below, in the same order. If a heading does not apply, retain it and write `NOT APPLICABLE` with a reason. If evidence is unavailable, write `NOT AVAILABLE`; do not silently omit the section.
+3. Use Markdown tables where supplied. Long technical material may be placed in clearly numbered subsections, fenced code blocks or appendices.
+4. This is a unified reporting structure, not a limit on investigation. Add any extra headings, analyses, diagrams (Mermaid is acceptable), test cases, threat models, taxonomies, citations, code excerpts or appendices needed. Preserve mandatory sections and finding fields.
+5. Review independently. Do not treat prior findings as an answer key or a ceiling on discovery. Challenge the specification, prior findings and your own conclusions.
+6. Distinguish facts, source-backed findings, assumptions, hypotheses, recommendations and owner decisions. Cite exact specification locations and reliable external sources. Never invent sources, clauses, test results, quotations, hashes, dates or repository facts.
+7. Proposed corrections are not adopted merely because they appear in this report. Do not silently overwrite the supplied specification. Clearly label proposed replacement text and identify consequences.
+8. Do not state that tests passed unless executed. If not executed, use `NOT EXECUTED` and provide a proposed test plan. Distinguish static inspection, model-based analysis, synthetic tests, implementation tests and independent qualification.
+9. Use evidence statuses consistently: `PASS`, `FAIL`, `NOT_TESTED`, `NOT_PROVED`, `UNKNOWN`, `NOT_AVAILABLE`, `CONFLICT`, `BLOCKED`, `NOT_ENOUGH` and `PARTIAL`. Explain statuses where ambiguity is possible.
+10. The report may be as long and technically detailed as necessary. Completeness, traceability and evidence quality take priority over brevity.
+
+## 1. Executive decision
+
+### 1.1 Overall conclusion
+[State whether the specification is coherent, implementable, testable, secure enough for its intended stage, and ready for ratification. Do not collapse these into one score.]
+
+### 1.2 Decision summary
+
+| Dimension | Decision | Confidence | Main reason |
+|---|---|---|---|
+| Internal consistency | [ ] | [ ] | [ ] |
+| Requirements completeness | [ ] | [ ] | [ ] |
+| Implementability | [ ] | [ ] | [ ] |
+| Testability | [ ] | [ ] | [ ] |
+| Security and evidence integrity | [ ] | [ ] | [ ] |
+| Ontology/domain adequacy | [ ] | [ ] | [ ] |
+| Operational readiness | [ ] | [ ] | [ ] |
+| Ratification readiness | [ ] | [ ] | [ ] |
+
+### 1.3 Critical decision and conditions
+[Direct recommendation and conditions before the next lifecycle stage.]
+
+## 2. Scope actually inspected
+
+| Item | Exact identifier / version / path | Inspected? | Depth / sections | Limitation |
+|---|---|---|---|---|
+| Version 2.0.0 DRAFT master | [ ] | [ ] | [ ] | [ ] |
+| Version 1.0.1 predecessor | [ ] | [ ] | [ ] | [ ] |
+| Document 2 findings | [ ] | [ ] | [ ] | [ ] |
+| Document 4 findings | [ ] | [ ] | [ ] | [ ] |
+| Document 5 review findings | [ ] | [ ] | [ ] | [ ] |
+| Document 6 review protocol | [ ] | [ ] | [ ] | [ ] |
+| Other artefacts / source materials | [ ] | [ ] | [ ] | [ ] |
+
+State exact repository refs, blob/commit hashes, attachments, tools, source cut-off and any material not inspected. Do not call the review exhaustive if the full target was not inspected.
+
+## 3. Top 10 blockers
+
+Rank by severity and practical blocking effect. If fewer than ten are supported, do not invent the balance.
+
+| Rank | Finding ID | Blocker | Severity | Why it blocks | Minimum resolution |
+|---:|---|---|---|---|---|
+| 1 | [ ] | [ ] | [ ] | [ ] | [ ] |
+
+## 4. Confirmed defects and detailed findings
+
+Provide one complete finding record per issue.
+
+### Finding [ID] — [short specific title]
+
+| Field | Required content |
+|---|---|
+| Finding ID | Stable unique ID, e.g. REV-A-F001 |
+| Title | Short, specific statement |
+| Severity | Critical / High / Medium / Low / Informational |
+| Category | Normative / architecture / data / ontology / evidence / security / testing / operations / governance / other |
+| Status | Confirmed defect / gap / risk / hypothesis / open decision / not reproduced |
+| Exact location | Version, section, subsection, table, appendix and line/page if available |
+| Evidence | Short quotation or precise paraphrase with exact citation |
+| Reasoning | Why it is a defect, gap or risk |
+| Impact | What can fail or be misunderstood |
+| Reproducibility | Exact steps or conditions, if applicable |
+| Proposed correction | Precise text, schema, algorithm or policy change |
+| Required tests | Concrete test cases and expected outcomes |
+| External references | Exact authoritative citations |
+| Confidence | High / Medium / Low, with explanation |
+
+Repeat for every finding. Distinguish confirmed defects from potential risks and unresolved policy choices.
+
+## 5. Specification gaps and unresolved requirements
+
+[Identify missing schemas, algorithms, state transitions, policies, thresholds, trust rules, test oracles, operational definitions, lifecycle rules and authority decisions.]
+
+| Gap ID | Exact location | Missing element | Consequence | Proposed resolution | Owner / authority |
+|---|---|---|---|---|---|
+
+## 6. Security and adversarial / red-team findings
+
+[Include threat model, assets, trust boundaries, attacker capabilities, abuse cases, mitigations, detection, recovery and residual risk.]
+
+| Threat ID | Asset | Adversary / capability | Attack path | Impact | Existing control | Gap | Mitigation | Test ID | Residual risk |
+|---|---|---|---|---|---|---|---|---|---|
+
+## 7. Ontology, domain and classification findings
+
+[Include reference taxonomies, edition/version, coverage, crosswalk, boundary analysis, ambiguity, overlap, missing categories, classifier behaviour and recommended disposition.]
+
+| External taxonomy | Edition/version | Domain scope | Axi0mPr1me family/domain mapping | Unmapped categories | Overlap / limitations | Recommended action | Source |
+|---|---|---|---|---|---|---|---|
+
+## 8. Architecture, engine, record and data-model findings
+
+[Review the ten record fields, 39 canonical engines, 39 firing positions, 68-to-39 implementation mapping, ARC lifecycle, serialization, state, concurrency, persistence and integrity.]
+
+## 9. Evidence, provenance, epistemic and promotion findings
+
+[Review claim/evidence matching, admissibility, reviewer/source independence, receipt binding, signatures, causality, uncertainty, MODE 0/MODE 1 separation, seven gates and promotion failure semantics.]
+
+## 10. Verification and validation plan
+
+Give reproducible tests with stable identifiers. Include setup, inputs, actions, expected outcomes, evidence retention and execution status.
+
+| Test ID | Requirement / section | Setup and inputs | Action | Expected result | Actual result | Evidence retained | Execution status |
+|---|---|---|---|---|---|---|---|
+
+Include boundary, negative, adversarial, property-based, state-machine, concurrency, recovery, migration, regression and interoperability tests as applicable. State coverage limits and oracle quality.
+
+## 11. Standards and authoritative-source register
+
+| Source / standard | Edition and status | Exact clause / page | Relevant requirement | Applicability rationale | Mandatory / voluntary / guidance | Verified URL |
+|---|---|---|---|---|---|---|
+
+Distinguish legislation, binding regulation, published standards, draft standards, voluntary frameworks and research. Do not claim conformity without an applicable conformity assessment.
+
+## 12. Recommended corrections and change priorities
+
+Separate minimal corrections from substantial redesign. Explain rationale, trade-offs, dependencies, migration impact and affected artefacts.
+
+| Priority | Change ID | Proposed change | Rationale | Affected sections / artefacts | Risk / dependency |
+|---|---|---|---|---|---|
+
+## 13. Proposed revised specification (optional)
+
+[If useful, provide a separate file or clearly separated proposal. Mark it UNAPPROVED PROPOSAL. Preserve the supplied source. Include a complete change log and traceability to findings.]
+
+## 14. Unresolved questions and owner decisions
+
+| Decision ID | Question | Options | Evidence / trade-off | Required decision authority | Blocking? |
+|---|---|---|---|---|---|
+
+## 15. Limitations, confidence and declaration
+
+State what could not be inspected, researched, tested or verified; tool and access limits; assumptions; conflicts; and confidence by major conclusion.
+
+Declare explicitly whether the full specification was read, external research performed, code executed, tests actually run, proposed corrections independently checked, and whether the review is complete or partial.
+
+## Appendices
+
+Add as many appendices as needed. Suggested appendices:
+
+- A. Full requirements-to-findings traceability matrix
+- B. Requirement-to-test traceability matrix
+- C. Detailed domain and taxonomy crosswalk
+- D. Full threat model and attack tree
+- E. Test case catalogue and raw outputs
+- F. Glossary and terminology conflicts
+- G. Proposed normative replacement clauses
+- H. Additional research, diagrams and source extracts
+
+**End of report.**
+
+---
+
+
 
 **Source file:** `Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md`
 
