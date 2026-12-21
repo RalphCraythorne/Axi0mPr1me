@@ -172,7 +172,13 @@ Until then, use only a separately reviewed and explicitly authorised Git procedu
 
 Inventory before moving, renaming, merging or deleting. Show the plan. Preserve both versions when same-name content differs. Verify destination bytes before any authorised source removal. Do not delete a source merely because a copy exists. Record conflicts, exclusions, errors and recovery paths.
 
-## 12. Required end report
+## 12. Run manifest and sync tests
+
+Every non-trivial run creates a manifest before changing files. It records the run ID; script ID/version/hash; owner/initiator; host and runtime; start/end time and timezone; local repository root; remote identity without credentials; branch and starting commit; exact inputs, outputs and exclusions; pre-run inventory; planned actions; approval; each file's old/new local path and Git path; hashes and sizes where relevant; child files; tests and raw outputs; errors, conflicts, skipped items; final inventory; commit/push/read-back state; and recovery instructions.
+
+The two-way Git workflow is not qualified until it passes a disposable-repository test for: clean sync; local-only commit; remote-only commit; non-overlapping changes in both directions; same-file conflict; pre-existing staged/unstaged/untracked work; rename/delete conflict; offline operation; authentication failure; interrupted merge/push; concurrent controller starts; failed push; and push accepted but remote read-back mismatch. Retain exact commands, raw outputs and resulting commit IDs. Item 025 is NOT QUALIFIED until this evidence exists.
+
+## 13. Required end report
 
 Every managed run reports:
 - result: PASS / FAIL / PARTIAL / BLOCKED / NOT_TESTED;
