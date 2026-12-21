@@ -1,6 +1,6 @@
 # Axi0mPr1me — Master Specification Findings Prompting Version 2
 
-**Repository item:** 4  
+**Repository item:** 004  
 **Short reference:** `MSS_V1_FINDINGS_PROMPTING_MSS_V2`  
 **Status:** Historical findings; not a specification
 
@@ -10,7 +10,7 @@
 **Related master document:** 003_MSS_V1.md  
 **Source specification:** MSS_V1  
 **Target specification:** MSS_V2  
-**Status:** ENGINEERING FINDINGS — VERSION 2 PROMOTION BASIS  
+**Status:** HISTORICAL ENGINEERING FINDINGS — MSS_V1 TO MSS_V2 PROMOTION BASIS  
 **Evidence cut-off:** 2026-12-21
 
 ---
@@ -143,9 +143,9 @@ The Version 2 master must explicitly identify which clauses are inherited unchan
 
 ## 7. Document sequence
 
-1. Item 3 (MSS-V1.0.1) — Axi0mPr1me Master Specification v1.0.1.
-2. Item 4 (FND-V1.0.1) — Findings prompting promotion from v1.0.1 to v2.0.0 DRAFT.
-3. Item 5 (MSS-V2.0.0) — Axi0mPr1me Master Specification v2.0.0 DRAFT.
-4. Item 6 (FND-V2-DOMAIN) — Findings arising from the v2.0.0 DRAFT domain/family completeness review.
+1. Item 003 (`MSS_V1`) — predecessor Master System Specification.
+2. Item 004 (`MSS_V1_FINDINGS_PROMPTING_MSS_V2`) — findings explaining why the successor was required.
+3. Item 005 (`MSS_V2`) — successor Master System Specification and current operative authority.
+4. Item 006 — domain, family and activation-matrix findings arising from the MSS_V2 review.
 
-This file is Item 4 (FND-V1.0.1) in that sequence.
+This file is Item 004 (`MSS_V1_FINDINGS_PROMPTING_MSS_V2`) in that sequence.
