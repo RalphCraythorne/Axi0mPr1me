@@ -84,9 +84,9 @@ Required output: technical verdict, traceability matrix, prioritised findings wi
 
 The following is the complete canonical Item 005 source, embedded verbatim as a review snapshot. Canonical authority remains `005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md`. Refresh this section whenever Item 005 changes.
 
-**Source blob SHA:** `015c1c61462ad20d5db241fcb09e9abe849c0b71`
+**Source blob SHA:** `c9b17f2a155a8fa56bff4f27ad200b9d06d397e1`
 
-# Axi0mPr1me — Master System Specification V2
+# MASTER SYSTEM SPECIFICATION MSSV2
 
 **Repository item:** 005  
 **Short reference:** `MSSV2`  
