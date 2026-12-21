@@ -385,3 +385,35 @@ Future entries MUST use a unique entry ID, date, affected item(s), exact action/
 ---
 
 **End of Y-file.** This is the explanatory history register. Item 001 remains the sole numbering register; Item 005 remains the operative system specification; Item 014 remains the execution and Git operating authority.
+
+
+---
+
+## 6. Controlled history update — 2026-12-21
+
+The owner directed a coherent update of the numbered document set, a complete AI review package at Item 009, a self-contained operational authority at Item 014, and a shared two-way Git synchronisation controller.
+
+### Changes in this release
+
+- Item 009 is replaced by a complete AI review work package. It contains full embedded source snapshots of canonical Items 005 and 014, together with separate review instructions and questions. The embedded text is a review snapshot, not a second authority.
+- Item 014 is expanded to govern the entire local script lifecycle: naming, headers, body structure, commentary, comments, explanations, footers, execution, generated outputs, recursive child-script inheritance, logging, evidence, errors, recovery and two-way Git synchronisation.
+- Item 014 receives its own AI review questionnaire.
+- Item 025 is allocated to the shared PowerShell 5.1-compatible two-way Git synchronisation controller.
+- Item 001 is updated to register the new Item 009 name and Item 025.
+
+**Reason:** The former Item 009 was only a report template and did not contain the complete authorities being reviewed. The former Item 014 did not fully specify the complete script authoring and generated-script lifecycle. The owner requires automatic two-way local/remote synchronisation.
+
+**Evidence:** OWNER-DIRECTED in the project conversation dated 2026-12-21; REPOSITORY-OBSERVED from the inspected branch files.
+
+**Execution boundary:** Adding the controller to GitHub does not run it on the owner's local computer. The controller must be run from the local working copy. Its first run requires review of the proposed staged files and local repository identity.
+
+### Item 025 — TWO-WAY GIT SYNCHRONISATION CONTROLLER
+
+- **Purpose:** Shared PowerShell 5.1-compatible controller for local/remote Git reconciliation.
+- **Required behaviour:** Commit approved local changes, fetch remote changes, merge remote history without rebase or force-push, push the integrated branch, and verify remote read-back.
+- **Conflict behaviour:** Preserve the local commit on a separate conflict branch, leave the target remote branch unchanged, and report the conflict for deliberate resolution.
+- **Security boundary:** The script uses a conservative sensitive-path denylist, but no automated pattern can identify every secret. Repository contents and ignore rules must be reviewed before the first run.
+- **Status:** ACTIVE — controller source allocated and added; local execution is a separate action.
+- **Related:** 000, 001, 009, 014.
+
+This entry records the creation decision and design. It does not claim that Item 025 has run on the owner's local computer. Record any later execution, failure, repair or adoption in a new dated entry with the exact command, local path, branch, commit and observed result.
