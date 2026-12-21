@@ -4,7 +4,7 @@ This directory contains supporting findings and the independent-review protocol 
 
 ## Numbered technical document sequence
 
-1. [Document 1 — Version 1.0.1 predecessor specification](../archive/predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md) — last ratified predecessor baseline; preserved historical source.
+1. [Document 1 — Version 1.0.1 predecessor specification](../archive/predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md) — last ratified predecessor baseline; reproduced in full in Section 3 of the consolidated master document.
 2. [Document 2 — Findings prompting Version 2](02_Axi0mPr1me_MASTER_SPECIFICATION_FINDINGS_PROMOTING_TO_V2.md) — predecessor review and promotion rationale.
 3. [Document 3 — Version 2.0.0 DRAFT master specification](../Axi0mPr1me_MASTER_SPECIFICATION.md) — canonical draft successor and primary review target.
 4. [Document 4 — Version 2 findings](04_Axi0mPr1me_MASTER_SPECIFICATION_v2_FINDINGS.md) — domain/family completeness, ontology and activation-matrix findings.
