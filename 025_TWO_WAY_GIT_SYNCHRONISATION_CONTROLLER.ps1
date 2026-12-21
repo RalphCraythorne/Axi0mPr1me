@@ -162,6 +162,3 @@ catch {
     exit 1
 }
 # END OF FILE — 025_TWO_WAY_GIT_SYNCHRONISATION_CONTROLLER.ps1 — Version 1.0.0
-,
-    [switch]$AllowMainPush
-)
