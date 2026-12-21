@@ -8,6 +8,10 @@ The current successor candidate is [Axi0mPr1me Master System Specification v2.0.
 
 The last ratified build baseline is Version 1.0.1, preserved byte-for-byte at [archive/predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md](archive/predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md). Until Version 2.0.0 DRAFT is formally ratified, Version 1.0.1 remains the last ratified specification. Its archive location does not erase its historical approval status.
 
+## Consolidated master document
+
+For a single continuous reading copy containing the README, complete Version 2.0.0 DRAFT specification, findings and independent AI review brief, see [Axi0mPr1me_MASTER_DOCUMENT_V2.0.0_DRAFT.md](Axi0mPr1me_MASTER_DOCUMENT_V2.0.0_DRAFT.md). The standalone specification remains the normative source; the consolidated file separates normative specification text from informative supporting material.
+
 ## Version 2 document sequence
 
 1. [Version 1.0.1 predecessor specification](archive/predecessors/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md) — preserved source.
