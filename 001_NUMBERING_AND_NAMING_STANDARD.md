@@ -8,9 +8,9 @@
 
 ## 1. Non-negotiable naming rule
 
-Every managed document/file MUST have one permanent whole-number identity from a single controlled sequence. Container folders are organisational paths only and MUST NOT receive item numbers. The special front-matter identity `000` is reserved exclusively for the project history/rationale Y-file. The ordinary managed-item sequence begins at `001`.
+Every managed document/file MUST have one permanent whole-number identity from a single controlled sequence. Container folders are organisational paths only and MUST NOT receive item numbers. The special front-matter identity `000` is reserved exclusively for the project history/rationale Y-file. The ordinary managed-file sequence begins at `001`.
 
-Every managed name MUST begin with its identity, padded to exactly three decimal digits, followed by one underscore:
+Every managed numbered file name MUST begin with its identity, padded to exactly three decimal digits, followed by one underscore:
 
 - `000_PROJECT_HISTORY.md` (reserved special front-matter item)
 - `001_DESCRIPTION.ext`
@@ -49,7 +49,7 @@ If the managed collection approaches 999 identities, stop allocation and obtain 
 
 Number every managed file regardless of extension, age, size, origin or purpose, including source code, scripts, documents, images, evidence, data, archives, reports, logs and generated artefacts. Container folders such as `TOOLS/` and `HISTORICAL_REFERENCE/` are not numbered and do not consume item identities.
 
-Git does not track empty directories. If a numbered empty directory must exist after checkout, place an approved explanatory placeholder file inside it and register that file separately.
+Git does not track empty directories. If a container folder must exist after checkout, place an approved explanatory placeholder file inside it and register/number that file separately; do not assign an identity to the container folder.
 
 An operating-system, application, runtime, dependency or repository-discovery path may retain an exact required name only where changing it would demonstrably break a dependency, tool, runtime, service or required discovery convention. Each exception MUST be recorded here with its identity, exact path, reason, affected consumer, supporting evidence and status `PROTECTED_NAME_EXCEPTION`. Convenience or assumption is not sufficient.
 
