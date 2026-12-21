@@ -1,0 +1,29 @@
+COMMAND: python -m unittest discover -s tests -v
+RETURN_CODE: 0
+
+STDOUT:
+
+STDERR:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_ast_parse_and_syntax_error (test_workbench.WorkbenchTests.test_ast_parse_and_syntax_error) ... ok
+test_contract_validation (test_workbench.WorkbenchTests.test_contract_validation) ... ok
+test_diagnosis_is_not_root_cause_claim (test_workbench.WorkbenchTests.test_diagnosis_is_not_root_cause_claim) ... ok
+test_initialise_is_repeatable (test_workbench.WorkbenchTests.test_initialise_is_repeatable) ... ok
+test_inventory_hashes (test_workbench.WorkbenchTests.test_inventory_hashes) ... ok
+test_ledger_chain (test_workbench.WorkbenchTests.test_ledger_chain) ... ok
+test_ledger_detects_tamper (test_workbench.WorkbenchTests.test_ledger_detects_tamper) ... ok
+test_missing_source_is_blocked (test_workbench.WorkbenchTests.test_missing_source_is_blocked) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.017s
+
+OK

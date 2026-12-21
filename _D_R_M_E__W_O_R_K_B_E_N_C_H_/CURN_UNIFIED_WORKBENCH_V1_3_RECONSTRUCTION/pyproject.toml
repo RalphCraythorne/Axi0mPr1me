@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "curn-unified-workbench-reconstruction"
+version = "1.3.0"
+description = "Evidence-first local Python project workbench (reconstruction)"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+curn-workbench = "workbench.cli:main"
+
+[tool.setuptools]
+packages = ["workbench"]
