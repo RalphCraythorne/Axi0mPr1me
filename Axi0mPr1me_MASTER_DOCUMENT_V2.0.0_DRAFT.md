@@ -55,7 +55,7 @@ For the complete, logically separated package, see [Axi0mPr1me_MASTER_DOCUMENT_V
 9. Archive README records: [archive index](archive/README.md), [superseded archive index](archive/superseded/README.md) and [source-evidence index](archive/source-evidence/README.md).
 10. Package control and status — recorded in Section 10 of the consolidated master document.
 11. [Mandatory reviewer report template](Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md) — required Markdown format for both independent reports and adjudication.
-12. [Execution Procedures](execution-procedures/README.md) — local-machine PowerShell delivery conventions; see [Laptop PowerShell Creation Rules](execution-procedures/LAPTOP_PS1_CREATION_RULES.md).
+12. [Execution Procedures](file_git_execution_procedures/README.md) — local-machine PowerShell delivery conventions; see [File Git Execution Procedures](file_git_execution_procedures/FILE_GIT_EXECUTION_PROCEDURES.md).
 13. [Repository Tools](tools/README.md) — managed PowerShell tools stored under `tools/\` and mirrored to local `Z:\tools\`.
 
 The consolidated master document reproduces Documents 1–6 in full and includes supporting package sections 8–12, including the local laptop PowerShell creation rules. Package numbering is distinct from technical Document numbering.
@@ -6224,41 +6224,45 @@ Add as many appendices as needed. Suggested appendices:
 
 # 12. LAPTOP POWERSHELL CREATION RULES AND REPOSITORY TOOLS
 
-**Procedure folder:** `execution-procedures/`  
-**Canonical procedure:** `execution-procedures/LAPTOP_PS1_CREATION_RULES.md`  
+**Procedure folder:** `file_git_execution_procedures/`  
+**Canonical procedure:** `file_git_execution_procedures/FILE_GIT_EXECUTION_PROCEDURES.md`  
 **Tools folder:** `tools/`  
 **Local mirrored tools folder:** `Z:\tools\`  
 **Status:** ACTIVE OWNER WORKFLOW INSTRUCTION — NOT PART OF THE NORMATIVE PRIME PRODUCT SPECIFICATION
 
 This section records the owner's standing workflow for laptop PowerShell scripts and the matching repository tool store. The procedure does not change the Axi0mPr1me normative architecture.
 
-## 12.1 Execution Procedures folder index
+## 12.1 File Git Execution Procedures folder index
 
-**Source file:** `execution-procedures/README.md`
+**Source file:** `file_git_execution_procedures/README.md`
 
-# Execution Procedures
+# File Git Execution Procedures
 
-This folder contains operating instructions for creating, saving, running and synchronising local-machine tools.
+This folder contains the standing operating rules for creating, generating, running, packaging and synchronising owner-managed executable and automation artefacts.
 
 ## Canonical procedure
 
-- [Laptop PowerShell Creation Rules](LAPTOP_PS1_CREATION_RULES.md) — standing instructions for copy/paste/run-ready laptop PowerShell scripts, automatic saving, menus, atomic naming, mirrored tool storage, two-way synchronisation and direct publication to repository `main`.
+- [File Git Execution Procedures](FILE_GIT_EXECUTION_PROCEDURES.md) — mandatory two-way Git synchronisation for every managed executable entry point and orchestration runner, including shell scripts, batch files, PowerShell, Python, compiled programs, launchers, installers, macros, build/package hooks, scheduled jobs, services and CI/CD workflows.
 
 The procedure is an operational workflow instruction. It does not amend the normative Axi0mPr1me product specification.
 
+## Core completion rule
 
-## 12.2 Laptop PowerShell Creation Rules
+Every managed execution performs a pre-execution reconciliation check and invokes the shared two-way synchronisation controller after its work completes, including handled failure. Compiled or third-party executables use an integrated source-level hook or a verified launcher. Unresolved conflicts, unavailable credentials or missing repository mappings are reported as BLOCKED, PARTIAL or CONFLICT; they are never presented as successful synchronisation.
 
-**Source file:** `execution-procedures/LAPTOP_PS1_CREATION_RULES.md`
 
-# Laptop PowerShell Creation Rules
+## 12.2 File Git Execution Procedures
 
-**Document ID:** AXI0MPR1ME-OPS-LAPTOP-PS1  
-**Document type:** Standing local-tool creation, execution and synchronisation procedure  
-**Folder:** `execution-procedures/`  
-**Canonical filename:** `LAPTOP_PS1_CREATION_RULES.md`  
+**Source file:** `file_git_execution_procedures/FILE_GIT_EXECUTION_PROCEDURES.md`
+
+# File Git Execution Procedures
+
+**Document ID:** AXI0MPR1ME-OPS-FILE-GIT-EXECUTION  
+**Document type:** Standing executable creation, execution, automation and Git synchronisation procedure  
+**Folder:** `file_git_execution_procedures/`  
+**Canonical filename:** `FILE_GIT_EXECUTION_PROCEDURES.md`  
 **Status:** ACTIVE OWNER WORKFLOW INSTRUCTION — NOT PART OF THE NORMATIVE PRIME PRODUCT SPECIFICATION  
-**Default runtime:** Windows PowerShell 5.1  
+**Default runtime:** Windows PowerShell 5.1 for PowerShell tools; use the approved runtime for each other executable type  
 **Local tool root:** `Z:\tools\`  
 **Repository tool root:** `tools/\` at the root of the local Axi0mPr1me Git checkout  
 **Git publication target:** `main` — direct commit/push; no feature branch unless the owner explicitly changes this rule
@@ -6267,11 +6271,11 @@ The procedure is an operational workflow instruction. It does not amend the norm
 
 ## 1. Purpose and scope
 
-This document defines the standing rules for creating, saving, running, publishing and synchronising PowerShell scripts intended to run on the owner's Windows laptop.
+This document defines the standing rules for creating, saving, running, publishing and synchronising every owner-managed executable or automation entry point used on the owner's machines and within the managed operating structure. It covers interpreted scripts, shell and command files, compiled programs, launchers, installers, macros, build and package hooks, scheduled jobs, services and CI/CD workflows. The execution-completion synchronisation rule applies to the actual entry point or orchestrator that controls each run, not merely to files stored under Z:\tools\.
 
 The short rule is:
 
-> Every requested laptop PowerShell script must be delivered as one complete copy/paste/run-ready launcher. The launcher creates and saves the complete `.ps1` file under `Z:\tools\`, mirrors the same relative path and identical file bytes into the Axi0mPr1me repository's `tools/\` folder, verifies both copies, commits and pushes the tool to `main` when authorised and technically possible, then runs the saved script and reports the result.
+> Every owner-managed executable or automation entry point must explicitly invoke the approved shared two-way Git synchronisation controller when its work finishes, including handled failure paths. This applies to scripts, shell and batch files, compiled programs, launchers, installers, macros, build/package hooks, scheduled tasks, services and CI/CD workflows. The PowerShell-specific copy/paste launcher and mirrored-tool rules below remain the delivery standard for reusable laptop PowerShell tools.
 
 The local and repository tool folders are intended to be two-way mirrors. Neither side may silently overwrite a different version on the other side.
 
@@ -6285,7 +6289,7 @@ There are two corresponding roots:
 |---|---|
 | Local Windows tools | `Z:\tools\` |
 | Axi0mPr1me repository tools | `<Axi0mPr1me repository root>\tools\` |
-| This procedure document | `execution-procedures/LAPTOP_PS1_CREATION_RULES.md` |
+| This procedure document | `file_git_execution_procedures/FILE_GIT_EXECUTION_PROCEDURES.md` |
 
 For every managed tool, its relative path below each root MUST be identical.
 
@@ -6595,7 +6599,7 @@ This document is not a ratified Axi0mPr1me product requirement and must remain s
 
 ## 15. Mandatory two-way synchronisation after every executable run
 
-This section is a standing requirement for every owner-managed PowerShell (.ps1) and Python (.py) executable used to perform work in the managed operating structure. It applies regardless of which project folder contains the script and regardless of whether the script was created by the owner or generated by another tool.
+This section is a standing requirement for every owner-managed executable entry point and automation runner used to perform work in the managed operating structure. It applies regardless of operating system, file extension, programming language, project folder, packaging format or whether the executable was created by the owner, generated by another tool or built from source.
 
 ### 15.1 Non-optional execution-completion rule
 
@@ -6603,7 +6607,13 @@ Every executable entry point MUST explicitly invoke the approved shared two-way 
 
 The invocation MUST be part of the script's own source and control flow. It is not sufficient to rely on the owner remembering to sync, a separate manual instruction, a scheduled background job, a Git hook, or an undocumented side effect.
 
-The requirement applies after successful execution, handled execution failure, partial completion, cancellation or interruption when the script still has an opportunity to run its cleanup/finalisation path, and dry-run or read-only execution. For a dry-run or read-only run, the controller may perform a no-change reconciliation and report that no repository changes were required.
+The requirement applies after:
+
+- successful execution;
+- handled execution failure;
+- partial completion;
+- cancellation or interruption when the script still has an opportunity to run its cleanup/finalisation path;
+- a dry-run or read-only run (the controller may perform a no-change reconciliation and report that no repository changes were required).
 
 The synchronisation call MUST occur after the script has finished creating, changing, deleting or generating its intended outputs, reports and logs. It is normally placed in a finally/finalisation path so that an ordinary exception does not bypass it.
 
@@ -6613,13 +6623,18 @@ The operation and synchronisation outcomes MUST be reported separately. A task f
 
 Use one centrally maintained synchronisation controller and one authoritative repository-mapping configuration. Do not embed a different hand-written Git implementation in every project script.
 
-Every .ps1 and .py executable MUST contain an explicit call to that controller. PowerShell MUST invoke the controller through its documented interface and check its returned exit code/result. Python MUST invoke the same controller through a checked process call (for example, subprocess.run followed by explicit return-code handling). Both languages MUST pass enough context to identify the originating script, operation, affected paths and intended repository scope. Python scripts MUST NOT implement a separate, inconsistent Git sync algorithm.
+Every managed executable entry point or automation runner MUST contain an explicit call, hook or finalisation step that invokes that controller:
 
-Repository selection MUST come from the approved mapping configuration. A script MUST NOT guess a repository from a partial folder name or silently create a new repository. Until a local path has an approved repository mapping, the controller MUST report BLOCKED for publication of that path while retaining the local work and its unsynchronised status.
+- PowerShell, Python, Bash/POSIX shell, Zsh, Fish, Windows batch/CMD and other interpreted or command-script runtimes MUST invoke the controller through their documented process/API interface and check its returned exit code/result.
+- Compiled applications MUST implement the controller call in their source-level top-level completion/shutdown path and rebuild the executable. If the compiled executable cannot be modified, it MUST only be run through a managed launcher that waits for it to finish, records its exit result and invokes the controller in its own finalisation path.
+- Build, package, installer, macro, scheduled-task, service and CI/CD orchestration definitions MUST include a finalisation step that invokes the controller after the managed work, including on handled failure. The finalisation must use the platform's reliable always/finally mechanism.
+- All runtimes MUST pass enough context to identify the originating executable, operation, affected paths and intended repository scope. No runtime may implement a separate, inconsistent Git sync algorithm.
+- Repository selection MUST come from the approved mapping configuration. An executable MUST NOT guess a repository from a partial folder name or silently create a new repository.
+- Until a local path has an approved repository mapping, the controller MUST report BLOCKED for publication of that path. It may still record the local operation and its unsynchronised status.
 
-The actual controller path and repository map are deployment configuration. They MUST be discovered or configured explicitly and verified before use.
+The actual controller path and repository map are deployment configuration. They MUST be discovered or configured explicitly and verified before use; no script may assume that an unverified path or repository is correct.
 
-A helper module that is only imported by another program is not a separate executable entry point. Every script that can be launched directly, or launched as its own process, is an executable entry point and MUST perform its own completion call. Repeated no-change calls are expected to be safe and idempotent.
+A helper module that is only imported by another program is not a separate executable entry point. Every file or configuration that can be launched directly, starts a process, installs/runs code, or orchestrates a managed execution is an executable entry point or automation runner and MUST perform its own completion call. A parent process may therefore cause more than one idempotent sync invocation when it launches child executables; the controller MUST make repeated no-change invocations safe.
 
 ### 15.3 Required control-flow pattern
 
@@ -6666,7 +6681,7 @@ finally:
         # Preserve any original operation exception; never report sync success.
 ~~~
 
-These are control-flow examples, not drop-in implementations of the controller. Actual scripts MUST use the verified controller interface and preserve the original process exit status while also making a sync failure visible. An implementation MUST NOT use a finally block that masks an earlier exception with an unrelated sync exception.
+These are control-flow examples, not drop-in implementations of the controller. Actual scripts MUST use the verified controller interface and preserve the original process exit status while also making a sync failure visible. In particular, an implementation MUST NOT use a bare finally block that can mask an earlier exception with an unrelated sync exception.
 
 ### 15.4 What the controller must do
 
@@ -6689,15 +6704,15 @@ The controller MUST be idempotent: running it repeatedly with no new changes MUS
 
 ### 15.5 Inclusion, exclusions and files Git cannot represent
 
-The goal is complete synchronisation of intended project content, recursively through all subfolders. Git tracks files, not empty directories. A meaningful empty directory MUST contain an explicit placeholder such as .gitkeep or a documented equivalent.
+The goal is complete synchronisation of intended project content, recursively through all subfolders. Git's normal behaviour and explicit repository policy still apply:
 
-Every .gitignore rule and other exclusion MUST be deliberate, reviewed and scoped. Do not use broad patterns that accidentally hide real source, specifications, evidence or project data.
-
-Python bytecode (*.pyc, __pycache__), package/download caches, temporary working files and volatile operating-system indexes (including Windows Search database and crawl-log files) SHOULD normally be excluded from source repositories. Excluded data MUST be identified in the repository's exclusion policy or inventory. Exclusion from Git is not proof that the data has been backed up; important excluded data requires a separately specified backup/archive path.
-
-Do not blanket-exclude all logs, archives, ZIP files, JSON files or files named temp. Some may be deliberate evidence, source inputs or release artefacts and must be assessed by purpose and location. Large or binary project artefacts MUST receive an explicit storage decision (ordinary Git, Git LFS, a separately verified archive or an approved external store). Do not silently omit them or commit volatile caches.
-
-The controller MUST report excluded or untracked items that may represent user work. It MUST NOT silently claim that the complete drive has been synchronised when exclusions or unmapped paths remain.
+- Git tracks files, not empty directories. A meaningful empty directory MUST contain an explicit placeholder such as .gitkeep or a documented equivalent.
+- Every .gitignore rule and other exclusion MUST be deliberate, reviewed and scoped. Do not use broad patterns that accidentally hide real source, specifications, evidence or project data.
+- Python bytecode (*.pyc, __pycache__), package/download caches, temporary working files and volatile operating-system indexes (including Windows Search database and crawl-log files) SHOULD normally be excluded from source repositories.
+- Excluded data MUST be identified in the repository's exclusion policy or inventory. Exclusion from Git is not proof that the data has been backed up; important excluded data requires a separately specified backup/archive path.
+- Do not blanket-exclude all logs, archives, ZIP files, JSON files or files named temp. Some may be deliberate evidence, source inputs or release artefacts and must be assessed by purpose and location.
+- Large or binary project artefacts MUST receive an explicit storage decision (ordinary Git, Git LFS, a separately verified archive or an approved external store). Do not silently omit them or commit volatile caches.
+- The controller MUST report excluded or untracked items that may represent user work. It MUST NOT silently claim that the complete drive has been synchronised when exclusions or unmapped paths remain.
 
 ### 15.6 Failures, interruptions and recovery
 
@@ -6711,9 +6726,15 @@ A failure to sync MUST NOT cause the script to delete, reset, discard or overwri
 
 ### 15.7 Generated scripts and quality gates
 
-Any tool that generates or templates .ps1 or .py executable files MUST include the explicit shared-controller invocation and the required failure/finalisation handling in every generated executable entry point.
+Any tool that generates, compiles, packages or templates an executable, launcher, installer, macro, workflow or automation definition MUST include the explicit shared-controller invocation and the required failure/finalisation handling in every generated executable entry point or orchestration runner.
 
-Before a generated executable is accepted as complete, its creator MUST inspect the generated source and confirm the sync call is present in the actual final file; verify that the controller path/interface and repository-map configuration are valid for the target machine; perform syntax/static validation appropriate to the language; run a controlled test proving that the controller is invoked on success and on a handled failure; and verify that the task's status and sync status are both reported accurately.
+Before a generated executable is accepted as complete, its creator MUST:
+
+- inspect the generated source and confirm the sync call is present in the actual final file;
+- verify that the controller path/interface and repository-map configuration are valid for the target machine;
+- perform syntax/static validation appropriate to the language;
+- run a controlled test proving that the controller is invoked on success and on a handled failure;
+- verify that the task's status and sync status are both reported accurately.
 
 A search showing that a call string exists is not, by itself, proof that the call executes on every relevant path. Runtime evidence is required for a PASS claim.
 
@@ -6728,6 +6749,99 @@ For an executable operation, report these as separate facts:
 - EXCLUSIONS: files or folders deliberately excluded and the policy reason.
 
 The operation is fully complete only when the task itself passes, all required affected repositories have been reconciled, the relevant remote state has been read back and verified, and no unresolved pending sync remains. Otherwise the overall result MUST be PARTIAL, BLOCKED, FAIL or CONFLICT, never PASS.
+
+
+
+## 16. Executable and automation artefact coverage
+
+The word "executable" in this procedure is functional, not extension-only. It includes any file, binary, package, project manifest or configuration that can directly start code, trigger an action, install or update software, schedule execution, or orchestrate a chain of other executable steps.
+
+The following classes are explicitly covered. The list is illustrative, not exhaustive:
+
+| Class | Examples | Required synchronisation integration |
+|---|---|---|
+| PowerShell | .ps1, executable PowerShell entry points | Explicit shared-controller call in finalisation |
+| Windows command scripts | .bat, .cmd | Explicit controller call after commands; preserve prior exit status |
+| Unix/Linux/macOS shells | .sh, .bash, .zsh, .ksh, .fish, .command, extensionless shebang scripts | Explicit controller call in trap/finalisation path |
+| Python and other interpreted languages | .py, .pyw, .pyz, Ruby, Perl, PHP CLI, Lua, R scripts, Node.js/Deno/Bun scripts | Explicit controller call in the top-level completion path |
+| Windows Script Host and automation | .vbs, .vbe, .js, .jse, .wsf, .wsh, HTA and similar runnable host files | Explicit finalisation call or managed wrapper |
+| Compiled/native applications | .exe, .com, native Linux/macOS binaries, Go/Rust/C/C++ applications | Controller call compiled into the application, or mandatory managed wrapper |
+| Managed runtimes and archives | Java .jar/main classes, .NET executable .dll/.exe, WebAssembly modules when run as programs | Top-level runtime finalisation hook or managed wrapper |
+| Installers and packages | .msi, .msix, setup/install/uninstall executables, self-extracting archives, application bundles | Installer/launcher completion action or managed wrapper; record install result |
+| Build and package machinery | Makefile, CMake scripts, Gradle/Maven files, package.json lifecycle scripts, pyproject.toml build/entry-point configuration, setup scripts, task-runner files | Final task after build/package/install, including failure paths |
+| Workflow and orchestration | GitHub Actions, GitLab CI, Azure Pipelines, Jenkinsfiles, other CI/CD workflow definitions | Final always-run step that invokes controller and records sync result |
+| Scheduled/background execution | cron entries, Windows Task Scheduler definitions, systemd/service definitions, daemon launchers and job files | Sync at each job completion and controlled service shutdown; startup recovery for interrupted runs |
+| Office and application macros | VBA projects, macro-enabled Office files, add-ins, application automation macros | Macro/job completion hook or managed host wrapper |
+| Database and infrastructure execution | SQL migration/procedure runners, deployment scripts, infrastructure-as-code provisioners and configuration-management playbooks | Runner/orchestrator performs final sync and records the execution result |
+
+### 16.1 Executable entry point versus passive dependency
+
+The sync call belongs at the boundary that owns the execution lifecycle.
+
+- A directly runnable script or executable MUST call the controller.
+- A parent script that launches child processes MUST wait for the managed child processes to finish, collect their exit results, and call the controller in its own finalisation path.
+- A child executable launched as its own process MUST also call the controller. Repeated no-change calls MUST be safe and idempotent.
+- A passive library/module that is only imported or linked and does not own a separate process lifecycle does not need to launch a second synchronisation operation for every function call. The actual top-level executable that hosts it MUST perform the completion call.
+- A module that runs actions during import/load, exposes a directly runnable CLI, or starts background work has executable behaviour and MUST be covered by the corresponding top-level lifecycle or a managed wrapper.
+- A workflow, manifest or project file that triggers execution is covered even if its syntax is declarative rather than a conventional programming language.
+
+### 16.2 Compiled executables and immutable third-party programs
+
+A compiled .exe cannot be made compliant by appending PowerShell, Python or shell text to the binary. The requirement MUST be implemented correctly:
+
+1. When source code is available, integrate the controller invocation into the program's normal top-level finalisation/shutdown path, rebuild the executable, and test success and failure paths.
+2. When source code is not available or the binary cannot safely be changed, create a managed launcher that invokes the binary, waits for process completion, records its exit code and diagnostics, then invokes the shared controller in its own finalisation path.
+3. The launcher MUST preserve the target program's exit status and separately report the sync status.
+4. A managed third-party executable MUST not be launched directly around the wrapper. If direct execution cannot be prevented or reliably observed, mark that execution path as NOT_INTEGRATED or BLOCKED until a compliant wrapper/host is in place.
+
+The same rule applies to installers, self-extracting archives and other opaque executable packages.
+
+### 16.3 Chain-reaction and nested process handling
+
+When one executable launches another, the following lifecycle applies:
+
+1. The parent performs a pre-execution sync/reconciliation check before it starts work, so it does not knowingly execute against stale or conflicted repository state.
+2. Each directly launched managed child performs its own final sync when its process ends.
+3. The parent waits for children it owns, records their exit statuses and output locations, and performs its own final sync after all child work and parent-generated reports are complete.
+4. The shared controller MUST be safe when called repeatedly and MUST avoid recursive self-invocation.
+5. If a child is detached, daemonised or scheduled for later execution, that child/job's own managed entry point is responsible for its later completion sync.
+
+The controller MUST not report full completion while any child process started by the operation is still running or while its outputs are still being written.
+
+### 16.4 Long-running services, scheduled jobs and macros
+
+For a scheduled job, synchronise after every completed run, including handled failure. For a long-running service or daemon, synchronise at the completion of each discrete managed job where practical and at controlled shutdown; do not launch a Git sync for every internal event or callback. On next startup, reconcile any pending-sync journal left by an unclean shutdown.
+
+Macros and automation embedded in documents or applications MUST invoke the controller after the macro/job finishes, or be run through a managed host wrapper that can reliably detect completion.
+
+### 16.5 Workflow and CI/CD finalisers
+
+CI/CD and deployment workflow definitions MUST include a final sync step using the platform's documented always-run/finalisation mechanism, so that a prior task failure does not silently skip reporting or synchronisation. The step MUST check out or otherwise identify the correct repository and branch, use authorised credentials without exposing secrets, and preserve the workflow's original success/failure result separately from the sync result.
+
+If the execution environment has no safe repository credentials, no network access, or no approved repository mapping, it MUST report BLOCKED/PENDING_SYNC rather than claim that the remote has been synchronised. A CI workflow MUST NOT use broad write permissions or force-push merely to make the final step succeed.
+
+### 16.6 Pre-execution and post-execution reconciliation
+
+A managed operation MUST perform a pre-execution reconciliation check before consequential work and a post-execution reconciliation after outputs and logs are complete.
+
+- Pre-execution: fetch remote changes, reconcile safe non-conflicting changes, verify repository identity and branch, and stop before running if an unresolved conflict or unsafe state exists.
+- Post-execution: reconcile local outputs and remote changes, publish authorised changes using normal Git operations, read back/verify the remote result, and record the final status.
+- If the pre-execution controller cannot establish a safe starting state, the executable MUST NOT proceed with a consequential mutation unless the owner has explicitly authorised a documented offline mode.
+- Offline mode MUST retain a pending-sync record and MUST NOT be reported as fully synchronised.
+
+### 16.7 Coverage and compliance gate
+
+Before an executable or automation artefact is accepted, classify it as one of:
+
+- MANAGED_ENTRY_POINT — directly runs and must contain the controller call;
+- MANAGED_ORCHESTRATOR — starts or coordinates other work and must contain a finaliser;
+- MANAGED_COMPILED_PROGRAM — embeds the sync hook in source and build output;
+- MANAGED_WRAPPER_REQUIRED — opaque/third-party executable controlled by a wrapper;
+- PASSIVE_LIBRARY — no independent process lifecycle; covered by its host entry point;
+- NOT_INTEGRATED — executable work exists without a verified sync call or wrapper;
+- BLOCKED — integration cannot proceed because required controller, mapping, permissions or credentials are unavailable.
+
+No owner-managed executable or automation artefact may be described as fully integrated merely because a sync-related string appears in its source or configuration. The actual finalisation path, return-code handling, conflict behaviour and runtime invocation MUST be inspected and tested. Until the shared controller has been implemented and tested in the target environment, this document defines the required design; it does not prove that existing programs already comply.
 
 
 ---
@@ -6762,7 +6876,7 @@ Managed tool files preserve the same relative paths and identical bytes on both 
 - Commit and push authorised tool changes directly to `main`, using a normal non-force push.
 - Never commit secrets or private keys.
 
-See [Laptop PowerShell Creation Rules](../execution-procedures/LAPTOP_PS1_CREATION_RULES.md) for the complete creation, execution, mirroring and Git publication procedure.
+See [File Git Execution Procedures](../file_git_execution_procedures/FILE_GIT_EXECUTION_PROCEDURES.md) for the complete creation, execution, mirroring and Git publication procedure.
 
 This folder README makes the directory version-controllable; it is not an executable tool.
 
