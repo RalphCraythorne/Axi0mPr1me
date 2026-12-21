@@ -1,4 +1,4 @@
-# 000_PROJECT_HISTORY_AND_DOCUMENT_RATIONALE__Y_FILE
+# 000_PROJECT_HISTORY
 
 **Item number:** 000  
 **Short reference:** `Y-FILE`  
@@ -40,7 +40,7 @@ This file is explanatory. It does not override or replace the operative authorit
 | Item 000 — Y-file | Historical explanation and append-only rationale record. It explains decisions; it does not make technical requirements. |
 | Item 001 — UNR | Sole authority for permanent item identities, numbering, naming and the current repository register. |
 | Item 005 — MSS_V2 | Owner-ratified operative Axi0mPr1me system specification. |
-| Item 009 — review work package/template | Review material only, to the extent stated in its current contents; it is not the master specification. |
+| Item 009 — master AI review work package | Review material only, to the extent stated in its current contents; it is not the master specification. |
 | Item 014 — OPS-GIT-EXEC | Mandatory operating authority for local execution, script lifecycle, file handling, generated artefacts, evidence, Git and synchronisation. |
 | Historical items | Retained as source/history/evidence; they do not silently regain current authority. |
 
@@ -114,7 +114,7 @@ The following entries describe the current known item sequence. They are deliber
 - **Status:** RETIRED — NUMBER MUST NOT BE REUSED.
 - **Related:** 001, 000.
 
-### Item 003 — MASTER SYSTEM SPECIFICATION VERSION 1.0.1 (HISTORICAL BUILD BASELINE)
+### Item 003 — MASTER SYSTEM SPECIFICATION V1 (HISTORICAL BASELINE)
 
 - **Purpose:** Preserve the Version 1 system specification as the predecessor build baseline.
 - **Known motivation:** It was the operative predecessor specification before the owner directed that Version 2 become the governing specification.
@@ -124,7 +124,7 @@ The following entries describe the current known item sequence. They are deliber
 - **Status:** HISTORICAL — NOT CURRENT AUTHORITY.
 - **Related:** 004, 005, 018, 019.
 
-### Item 004 — VERSION 1.0.1 FINDINGS PROMPTING VERSION 2 (FND-V1.0.1)
+### Item 004 — MSS_V1 FINDINGS PROMPTING MSS_V2
 
 - **Purpose:** Preserve findings that motivated or informed the move from the Version 1.0.1 baseline toward Version 2.
 - **Known motivation:** Record deficiencies, gaps or improvement requirements identified against the predecessor specification.
@@ -134,7 +134,7 @@ The following entries describe the current known item sequence. They are deliber
 - **Status:** HISTORICAL FINDINGS.
 - **Related:** 003, 005, 006, 007.
 
-### Item 005 — MASTER SYSTEM SPECIFICATION VERSION 2.0.0 (MSS_V2)
+### Item 005 — MASTER SYSTEM SPECIFICATION V2 (MSS_V2)
 
 - **Purpose:** Define the complete Axi0mPr1me system architecture, requirements, records, execution engines, domains, modes, gates, evidence, security, interfaces, testing, qualification, deployment and recovery.
 - **Known motivation:** Establish the successor architecture and consolidate engineering resolutions into the current system specification.
@@ -238,7 +238,7 @@ The following entries describe the current known item sequence. They are deliber
 - **Status:** ACTIVE — NON-NEGOTIABLE OPERATING AUTHORITY; controller implementation/qualification remains separate.
 - **Related:** 000, 001, 005, 009, 015, 016.
 
-### Item 015 — TOOLS DIRECTORY
+### Former folder identity 015 — TOOLS DIRECTORY
 
 - **Purpose:** Provide a repository location for managed tools.
 - **Known motivation:** Separate tool assets from the master specification and other documentation.
@@ -258,7 +258,7 @@ The following entries describe the current known item sequence. They are deliber
 - **Status:** OPERATING GUIDE.
 - **Related:** 014, 015.
 
-### Item 017 — HISTORICAL REFERENCE DIRECTORY
+### Former folder identity 017 — HISTORICAL REFERENCE DIRECTORY
 
 - **Purpose:** Group historical specifications, architecture drafts and review evidence away from current operative documents.
 - **Known motivation:** Preserve historical material while reducing the risk that old drafts are mistaken for current authority.
