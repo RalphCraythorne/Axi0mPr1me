@@ -287,7 +287,7 @@ For each scenario, state the expected safe result and the exact requirement that
 
 ## Mandatory reviewer submission format — Markdown report
 
-Each reviewer must observe the owner-declared authorship, ownership and limited-use notice at the beginning of this brief and in the embedded report-template package. Use the materials solely to conduct the requested review and prepare the report. Do not use them for model training, fine-tuning, unrelated datasets, scraping, crawling, indexing, harvesting, mining, redistribution or other unrelated purposes. Before processing, check and disclose the AI service's current no-training, retention and confidentiality terms/settings. If these cannot be verified, disclose that limitation and do not describe the service as providing a no-training guarantee.
+Each reviewer must observe the owner-declared authorship, ownership and limited-use notice at the beginning of this brief and in the Item 009 review work package. Use the materials solely to conduct the requested review and prepare the report. Do not use them for model training, fine-tuning, unrelated datasets, scraping, crawling, indexing, harvesting, mining, redistribution or other unrelated purposes. Before processing, check and disclose the AI service's current no-training, retention and confidentiality terms/settings. If these cannot be verified, disclose that limitation and do not describe the service as providing a no-training guarantee.
 
 Each reviewer MUST submit one complete, standalone UTF-8 Markdown file (`.md`) as the primary deliverable. A chat response alone is not an acceptable final submission. Other formats may be supplementary but do not replace the Markdown report.
 
@@ -296,7 +296,7 @@ Each reviewer MUST submit one complete, standalone UTF-8 Markdown file (`.md`) a
 - Reviewer B: `Axi0mPr1me_V2_DRAFT_INDEPENDENT_REVIEW_B.md`
 - Cross-review adjudication: `Axi0mPr1me_V2_DRAFT_CROSS_REVIEW_ADJUDICATION.md`
 
-**Required structure:** use every numbered section in [the mandatory report template](9_INDEPENDENT_REVIEW_REPORT_TEMPLATE__IR_TEMPLATE.md), in order. Preserve all 15 numbered sections and the appendices heading. Do not substitute any summary outline; the standalone template is the single source of truth for report structure. Retain a non-applicable section and explain why; do not delete it.
+**Required structure:** use the 15-section report outline in §7.2 of this brief, in order, followed by appendices. Retain a non-applicable section and explain why; do not delete it.
 
 **Freedom to investigate:** this is a common reporting contract, not a restriction on methods, depth, creativity, length or discovery. Add any extra sections, subsections, diagrams, formal models, test catalogues, threat models, taxonomies, code, comparisons and appendices needed. Do not omit mandatory sections or finding fields.
 
@@ -304,9 +304,29 @@ Each reviewer MUST submit one complete, standalone UTF-8 Markdown file (`.md`) a
 
 ## 7. Required report format
 
-The sole canonical report outline is the standalone [Mandatory Independent Review Report Template](9_INDEPENDENT_REVIEW_REPORT_TEMPLATE__IR_TEMPLATE.md). Reviewers MUST preserve its 15 numbered sections, their order, the appendices heading and the required finding fields. This avoids maintaining two subtly different outlines. Section 7.1 below adds the minimum finding-record schema; it does not create a competing report outline.
+The sole canonical report outline is §7.2 of this brief. Reviewers MUST preserve its 15 numbered sections, their order, the appendices heading and the required finding fields. Item 009 is the self-contained technical review assignment and source package; it is not a separate report-template authority.
 
-The template is a submission-format control, not a source of system requirements. If the template and this brief differ on report structure, the standalone template controls. If either differs from the master specification on system behaviour, the master specification is the review target and the reviewer must report the discrepancy rather than silently choosing one.
+The report outline is a submission-format control, not a source of system requirements. If report formatting and this brief differ, this brief controls the requested deliverable. If either differs from Item 005 on system behaviour, Item 005 is the review target and the reviewer must report the discrepancy rather than silently choosing one.
+
+### 7.2 Mandatory 15-section report outline
+
+1. Executive summary and overall disposition.
+2. Scope, reviewed artefacts, branch, commit and blob identities.
+3. Review methodology, tools, sources and evidence limitations.
+4. System purpose, architecture and canonical invariants.
+5. Normative language, document control and version lineage.
+6. Requirements quality, completeness and traceability.
+7. Ten-field record model, data semantics and serialization.
+8. Canonical engines, fixed firing order and ARC lifecycle.
+9. Domain catalogue, families, ontology and activation matrix.
+10. MODE 0/MODE 1, evidence, trust and promotion gates.
+11. Security, privacy, threat model and abuse resistance.
+12. Testing, benchmarks, determinism and qualification.
+13. Operations, implementation, migration and governance.
+14. Complete findings register with severity, evidence, impact and required action.
+15. Conclusions, prioritized recommendations and unresolved decisions.
+
+Appendices MUST contain supporting test vectors, traceability matrices, source lists, calculations and supplementary evidence. A finding must not be counted as resolved solely because a proposed text change exists; identify the exact evidence required for closure.
 
 ### 7.1 Finding record schema
 
