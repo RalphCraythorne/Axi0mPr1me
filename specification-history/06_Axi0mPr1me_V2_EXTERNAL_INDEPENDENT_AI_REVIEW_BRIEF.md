@@ -277,6 +277,21 @@ Do not limit the review to these scenarios. Add further cases based on the speci
 
 For each scenario, state the expected safe result and the exact requirement that enforces it. If the specification does not define the result, report a gap rather than inventing a behaviour.
 
+## Mandatory reviewer submission format — Markdown report
+
+Each reviewer MUST submit one complete, standalone UTF-8 Markdown file (`.md`) as the primary deliverable. A chat response alone is not an acceptable final submission. Other formats may be supplementary but do not replace the Markdown report.
+
+**Required filenames**
+- Reviewer A: `Axi0mPr1me_V2_DRAFT_INDEPENDENT_REVIEW_A.md`
+- Reviewer B: `Axi0mPr1me_V2_DRAFT_INDEPENDENT_REVIEW_B.md`
+- Cross-review adjudication: `Axi0mPr1me_V2_DRAFT_CROSS_REVIEW_ADJUDICATION.md`
+
+**Required structure:** use every numbered section in [the mandatory report template](../Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md), in order. Preserve all 15 numbered sections and the appendices heading. Retain a non-applicable section and explain why; do not delete it.
+
+**Freedom to investigate:** this is a common reporting contract, not a restriction on methods, depth, creativity, length or discovery. Add any extra sections, subsections, diagrams, formal models, test catalogues, threat models, taxonomies, code, comparisons and appendices needed. Do not omit mandatory sections or finding fields.
+
+**Evidence discipline:** identify the exact reviewed commit/blob SHA; cite exact specification locations and external sources; separate fact from inference; distinguish static analysis from executed tests; never invent a test result, citation or source. Preserve original reviewer reports unchanged. A proposed revised specification must be a separate, clearly labelled unapproved proposal.
+
 ## 7. Required report format
 
 Each reviewer must return a report with these sections:
@@ -453,6 +468,8 @@ For every test, state:
 
 **REQUIRED OUTPUT**
 
+Return one complete UTF-8 Markdown report named `Axi0mPr1me_V2_DRAFT_INDEPENDENT_REVIEW_A.md` (Reviewer A) or `Axi0mPr1me_V2_DRAFT_INDEPENDENT_REVIEW_B.md` (Reviewer B). Use every numbered section in the mandatory report template linked in §7. This common format does not limit investigative methods, creativity, scope or additional analysis. Add sections and appendices as needed, but do not omit required sections; mark non-applicable items with a reason. A chat-only response is not a complete submission.
+
 Return the report format in Document 6 §7. Provide a top 10 blocker list. For each finding include exact section, severity, status, evidence, reasoning, impact, correction, tests, citations and confidence. Provide a standards applicability matrix, domain-taxonomy crosswalk, threat/control/test matrix and requirement/test traceability matrix.
 
 Give a direct conclusion on:
@@ -505,6 +522,8 @@ Provide an explicit red-team test plan and a blue-team control/remediation plan.
 After both reports are received, keep them separate initially. Then provide both reports and the original source set to a third review pass (which may be performed by the owner or another reviewer) using this prompt:
 
 **CROSS-REVIEW AND ADJUDICATION**
+
+Submit the adjudication as `Axi0mPr1me_V2_DRAFT_CROSS_REVIEW_ADJUDICATION.md`, using the same mandatory template and retaining every required section. Add comparison-specific sections as needed.
 
 Compare Reviewer A and Reviewer B findings against the complete Version 2 master and primary sources. Do not decide by majority vote. For each finding:
 1. identify whether both reviewers found it;
@@ -579,6 +598,8 @@ The following official sources were verified as useful starting points during pr
 4. Document 4 — Version 2 domain/family findings.
 5. Document 5 — Comprehensive engineering, specification and assurance review findings.
 6. **Document 6 — this external independent AI review brief and prompts.**
+
+Supporting artefacts (not extra numbered technical documents): specification-history README; archive README records; package-control note; and the mandatory Markdown reviewer-report template. The template controls submission format only and does not amend the specification.
 
 **Review status:** PREPARED — NOT SENT — NOT COMPLETED.  
 **Version 2 status:** DRAFT — NOT RATIFIED — NOT IMPLEMENTATION-QUALIFIED.
