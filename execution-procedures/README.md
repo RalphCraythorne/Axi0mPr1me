@@ -1,9 +1,9 @@
 # Execution Procedures
 
-This folder holds repository operating procedures for creating and running local-machine scripts.
+This folder contains operating instructions for creating, saving, running and synchronising local-machine tools.
 
-## Primary procedure
+## Canonical procedure
 
-- [Local-Machine Execution Procedures](LOCAL_MACHINE_EXECUTION_PROCEDURES.md) — the standing delivery contract for PowerShell scripts, including copy/paste execution, automatic saving under `Z:\tools`, numbered menus, safety controls, Git reconciliation and truthful reporting.
+- [Laptop PowerShell Creation Rules](LAPTOP_PS1_CREATION_RULES.md) — standing instructions for copy/paste/run-ready laptop PowerShell scripts, automatic saving, menus, atomic naming, mirrored tool storage, two-way synchronisation and direct publication to repository `main`.
 
-**Scope:** workflow and tool-delivery conventions. These documents do not amend the normative Axi0mPr1me product specification.
+The procedure is an operational workflow instruction. It does not amend the normative Axi0mPr1me product specification.
