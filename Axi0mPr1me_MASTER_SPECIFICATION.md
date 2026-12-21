@@ -9,6 +9,7 @@
 
 ---
 
+**Document number:** 03 in the Version 2 document sequence  
 **Document ID:** AXI0MPR1ME-MASTER-SPECIFICATION-V2  
 **Proposed effective date:** NOT SET — pending owner ratification.  
 **Canonical repository file:** `Axi0mPr1me_MASTER_SPECIFICATION.md`
