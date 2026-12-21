@@ -27,9 +27,10 @@ For the complete, logically separated package, see [Axi0mPr1me_MASTER_DOCUMENT_V
 9. Archive README records: [archive index](archive/README.md), [superseded archive index](archive/superseded/README.md) and [source-evidence index](archive/source-evidence/README.md).
 10. Package control and status — recorded in Section 10 of the consolidated master document.
 11. [Mandatory reviewer report template](Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md) — required Markdown format for both independent reports and adjudication.
-12. [Execution Procedures](execution-procedures/README.md) — local-machine PowerShell delivery and execution conventions; see [Local-Machine Execution Procedures](execution-procedures/LOCAL_MACHINE_EXECUTION_PROCEDURES.md).
+12. [Execution Procedures](execution-procedures/README.md) — local-machine PowerShell delivery conventions; see [Laptop PowerShell Creation Rules](execution-procedures/LAPTOP_PS1_CREATION_RULES.md).
+13. [Repository Tools](tools/README.md) — managed PowerShell tools stored under `tools/\` and mirrored to local `Z:\tools\`.
 
-The consolidated master document reproduces Documents 1–6 in full and includes supporting package sections 8–12. Package numbering is distinct from technical Document numbering.
+The consolidated master document reproduces Documents 1–6 in full and includes supporting package sections 8–12, including the local laptop PowerShell creation rules. Package numbering is distinct from technical Document numbering.
 
 ## Required external-review deliverables
 
