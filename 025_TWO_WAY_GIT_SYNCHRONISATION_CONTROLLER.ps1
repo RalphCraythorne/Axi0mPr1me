@@ -40,6 +40,7 @@ param(
 Set-StrictMode -Version 2.0
 $ErrorActionPreference = 'Stop'
 $RunId = [Guid]::NewGuid().ToString('N')
+$script:LogPath = $null
 
 function Invoke-Git {
     param([string[]]$GitArguments,[switch]$AllowFailure)
