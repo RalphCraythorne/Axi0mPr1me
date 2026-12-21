@@ -1,4 +1,4 @@
-# Axi0mPr1me — Master Specification Findings Prompting Version 2
+# MASTER SPECIFICATION FINDINGS PROMPTING MSSV2
 
 **Repository item:** 004  
 **Short reference:** `MSSV1_FINDINGS_PROMPTING_MSSV2`  
