@@ -1,5 +1,49 @@
 # 025_TWO_WAY_GIT_SYNCHRONISATION_CONTROLLER.ps1
 <#
+.FILE_ID
+    025
+.CANONICAL_FILENAME
+    025_TWO_WAY_GIT_SYNCHRONISATION_CONTROLLER.ps1
+.TITLE
+    Axi0mPr1me Two-Way Git Synchronisation Controller
+.PURPOSE
+    Reconcile approved local and remote Git changes without force-push or silent overwrite.
+.FILE_VERSION
+    1.0.0
+.REVISION_DATE
+    2026-12-22 (header and authority reference update; source not runtime-tested)
+.PROJECT
+    Axi0mPr1me / PRIME
+.REPOSITORY
+    RalphCraythorne/Axi0mPr1me
+.GIT_PATH
+    025_TWO_WAY_GIT_SYNCHRONISATION_CONTROLLER.ps1
+.LOCAL_PATH
+    Runtime path is discovered from -RepositoryPath; canonical user machine path NOT_VERIFIED.
+.CREATED_BY
+    Historical creator NOT_VERIFIED; current revision maintained by repository owner workflow.
+.PARENT
+    NOT_APPLICABLE — shared controller.
+.INPUTS
+    RepositoryPath, RemoteName, ExpectedRemotePattern, ShouldProcess confirmation.
+.OUTPUTS
+    Git commits/pushes when permitted; run log under the local .git directory.
+.CHILD_FILES
+    No source or script children. A run log is created at runtime.
+.DEPENDENCIES
+    Windows PowerShell 5.1+, Git CLI, configured remote and credentials.
+.SIDE_EFFECTS
+    May stage/commit local files, fetch, merge, push and write a local run log.
+.SAFETY
+    No force-push, hard reset or clean. Source remains NOT_QUALIFIED until required fixes and tests pass.
+.AUTHORITIES
+    Items 000, 001 and 002. Item 005 is the PRIME system specification, not this controller's operating guide.
+.VALIDATION
+    Static source review only. Not executed. Not qualified.
+.REVISION_HISTORY
+    2026-12-22: header/authority metadata corrected; no runtime test claimed.
+#>
+<#
 .SYNOPSIS
     Shared two-way Git synchronisation controller for Axi0mPr1me.
 
@@ -27,7 +71,7 @@
 
 .NOTES
     Item 025 | Version 1.0.0 | Windows PowerShell 5.1+
-    Authorities: Items 000, 001 and 014.
+    Authorities: Items 000, 001 and 002.
     Side effects: stages/commits local changes, fetches, merges and pushes.
     Never force-pushes, resets hard, cleans or silently discards changes.
 #>

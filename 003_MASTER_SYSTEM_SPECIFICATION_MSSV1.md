@@ -1,3 +1,6 @@
+> **Current repository path:** `003_MASTER_SYSTEM_SPECIFICATION_MSSV1.md`  
+> **Status:** Historical V1.0.1 predecessor. Current system authority is Item 005. Project file and Git operations are governed separately by Item 002.
+
 # MASTER SYSTEM SPECIFICATION MSSV1 — HISTORICAL BASELINE
 
 **Specification version:** 1.0.1  
@@ -29,13 +32,13 @@
 | Production/release authority | Not granted by this ratification. Missing or unsigned production controlled artefacts, runtime qualification and independent release evidence remain blockers. |
 | Cryptographic approval receipt | NOT_AVAILABLE. This ratification records the owner's written approval; it does not claim a detached digital signature, trusted-key identity or cryptographically signed approval receipt. |
 
-This is the single normative Axi0mPr1me specification for the rebuild. Earlier working drafts and review reports are superseded. Their content may be consulted for historical provenance, but they do not override this document. The original source files are preserved under `archive/superseded/` in the repository and in the Library where available.
+This is the single normative Axi0mPr1me specification for the rebuild. Earlier working drafts and review reports are superseded. Their content may be consulted for historical provenance, but they do not override this document. The historical source files are preserved as numbered root-level files where available, including Item 019 for the V1.0.0 predecessor. Do not assume an `archive/superseded/` directory exists.
 
 ### Revision lineage
 
 | Version | Status and relationship |
 |---|---|
-| `1.0.0` | Initial owner-ratified build baseline, published on 2026-12-20. Its exact published bytes are preserved at `archive/superseded/Axi0mPr1me_MASTER_SPECIFICATION_v1_0_0.md`. |
+| `1.0.0` | Initial owner-ratified build baseline, published on 2026-12-20. Its exact published bytes are preserved at `019_MASTER_SYSTEM_SPECIFICATION_PREDECESSOR_MSSV1.md`. |
 | `1.0.1` | Current owner-ratified maintenance revision. It preserves the v1.0.0 architecture and adds the explicit validation, audit-namespace, aggregation, schema-freeze and build-runner requirements recorded in this revision. |
 
 The earlier Library source file named `AXI0MPR1ME_MASTER_SPECIFICATION_v1_0_1_CORRECTED.md` was an unratified technical draft used as source material. It is not the repository-published v1.0.1 document and has no separate normative authority.
