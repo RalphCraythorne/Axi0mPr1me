@@ -8,9 +8,9 @@
 **Document number:** 05  
 **Document type:** Internal comprehensive review findings  
 **Review subject:** Axi0mPr1me Master System Specification v2.0.0 DRAFT  
-**Specification reviewed:** `005_MASTER_SYSTEM_SPECIFICATION_V2_0_0__MSS_V2_0_0.md` on `main`  
+**Specification reviewed:** `005_MSS_V2.md` on `main`  
 **Specification blob at review start:** `b04a854fbc58d8fb5a659bdf5d49e8f238134ea0`  
-**Related documents:** Documents 1–4; especially Item 4 (FND-V1.0.1) (promotion findings) and Item 6 (FND-V2-DOMAIN) (domain/ontology findings)  
+**Related documents:** Documents 1–4; especially Item 004 (MSS_V1 findings) (promotion findings) and Item 6 (FND-V2-DOMAIN) (domain/ontology findings)  
 **Status:** NON-NORMATIVE REVIEW FINDINGS ON THE PRE-RATIFICATION VERSION 2.0.0 DRAFT; OPEN ITEMS REMAIN; NO IMPLEMENTATION QUALIFICATION  
 **Review date / evidence cut-off:** 2026-12-21
 
@@ -28,7 +28,7 @@ The earlier Item 4 (FND-V1.0.1) and Item 6 (FND-V2-DOMAIN) remain unchanged. Thi
 
 The review inspected the live `main` branch versions of:
 
-- `005_MASTER_SYSTEM_SPECIFICATION_V2_0_0__MSS_V2_0_0.md` (Version 2.0.0 DRAFT);
+- `005_MSS_V2.md` (Version 2.0.0 DRAFT);
 - `4_FINDINGS_ON_MASTER_SYSTEM_SPECIFICATION_V1_0_1__FND_V1_0_1.md`;
 - `6_V2_DOMAIN_FAMILY_AND_ACTIVATION_MATRIX_FINDINGS__FND_V2_DOMAIN.md`;
 - `3_OLD_MASTER_SYSTEM_SPECIFICATION_V1_0_1_LAST_APPROVED_BUILD_BASELINE__MSS_V1_0_1.md`;
@@ -637,7 +637,7 @@ This ledger supplements the historical findings above. It does not erase or rewr
 
 **Current disposition:** RESOLVED IN CURRENT DRAFT TEXT; NOT YET INDEPENDENTLY VALIDATED.
 
-The current `005_MASTER_SYSTEM_SPECIFICATION_V2_0_0__MSS_V2_0_0.md` adopts one five-keyword vocabulary throughout: MUST, MUST NOT, SHOULD, SHOULD NOT and MAY. Its V2.1 amendment explicitly rejects REQUIRED, SHALL and SHALL NOT as additional normative keywords and applies the same rule to inherited text and successor amendments. This is a textual correction only. A whole-document automated scan and independent reviewer confirmation remain required before the issue can be considered fully closed for ratification.
+The current `005_MSS_V2.md` adopts one five-keyword vocabulary throughout: MUST, MUST NOT, SHOULD, SHOULD NOT and MAY. Its V2.1 amendment explicitly rejects REQUIRED, SHALL and SHALL NOT as additional normative keywords and applies the same rule to inherited text and successor amendments. This is a textual correction only. A whole-document automated scan and independent reviewer confirmation remain required before the issue can be considered fully closed for ratification.
 
 ### 11.2 Findings that remain open
 
@@ -645,9 +645,9 @@ F05-02 through F05-26 remain findings for independent verification. No status is
 
 ## 10. Document sequence
 
-1. Item 3 (MSS-V1.0.1) — Version 1.0.1 predecessor specification (archived).
+1. Item 003 (MSS_V1) — Version 1.0.1 predecessor specification (archived).
 2. Item 4 (FND-V1.0.1) — Findings prompting Version 2.
-3. Item 5 (MSS-V2.0.0) — Version 2.0.0 DRAFT master specification (current draft).
+3. Item 005 (MSS_V2) — Version 2.0.0 DRAFT master specification (current draft).
 4. Item 6 (FND-V2-DOMAIN) — Version 2 domain/family findings.
 5. **Item 7 (REV-V2) — this comprehensive engineering, specification and assurance review.**
 6. Item 8 (EIR-V2) — external independent AI review brief and prompts.
