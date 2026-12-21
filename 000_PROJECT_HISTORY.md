@@ -415,3 +415,26 @@ The owner directed a coherent update of the numbered document set, a complete AI
 - **Related:** 000, 001, 009, 014.
 
 This entry records the creation decision and design. It does not claim that Item 025 has run on the owner's local computer. Record any later execution, failure, repair or adoption in a new dated entry with the exact command, local path, branch, commit and observed result.
+
+
+## 6. Naming and container-folder correction — 2026-12-21
+
+**Owner direction:** Canonical master-specification filenames must use short labels such as `MSS_V1` and `MSS_V2`, not patch-level filename strings such as `V1_0_1` or `V2_0_0`. Descriptive suffixes must be concise and must not repeat the same information in multiple forms.
+
+**Repository change:** The current branch filenames were simplified while preserving permanent document identities:
+
+- Item 003: `003_MSS_V1.md`.
+- Item 004: `004_MSS_V1_FINDINGS_PROMPTING_MSS_V2.md`.
+- Item 005: `005_MSS_V2.md`.
+- Items 006–010, 013–014 and 025 were renamed to concise purpose-based filenames recorded in Item 001.
+- Item 016 remains a numbered file inside the unnumbered `TOOLS/` container.
+- Items 018–024 remain numbered historical files inside the unnumbered `HISTORICAL_REFERENCE/` container.
+- Item 000 and Item 001 filenames were shortened to `000_PROJECT_HISTORY.md` and `001_NUMBERING_AND_NAMING_STANDARD.md`.
+
+**Numbering correction:** The former folders `015_TOOLS/` and `017_HISTORICAL_REFERENCE/` were containers, not substantive documents. Their numbers 015 and 017 are now retired/reserved. The folders are now `TOOLS/` and `HISTORICAL_REFERENCE/`. Their former numbers MUST NOT be reused. No numbered file shares an identity with another numbered file.
+
+**Register correction:** Item 001 now states that files receive permanent numbers and container folders do not. The branch tree contains 21 tracked files and two unnumbered container folders. Git tree inspection returned `truncated=false`.
+
+**Historical correction:** Earlier wording in this file that described Item 009 as an unresolved slim template was inaccurate for the current branch. Item 009 is the expanded master AI review work package; Items 005 and 014 remain canonical, and their copies embedded in Item 009 are review snapshots.
+
+**Evidence:** OWNER-DIRECTED for naming and container rules; REPOSITORY-OBSERVED for the renamed tree and current paths; current branch commit chain records the changes. Local Z-drive and other repositories have not been migrated by this GitHub change.
