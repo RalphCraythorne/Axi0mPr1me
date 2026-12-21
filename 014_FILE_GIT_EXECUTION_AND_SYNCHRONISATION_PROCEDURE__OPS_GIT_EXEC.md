@@ -6,16 +6,16 @@
 **Status:** OWNER-DIRECTED NON-NEGOTIABLE OPERATING PROCEDURE  
 **Effective owner direction:** 2026-12-21  
 **Repository:** `RalphCraythorne/Axi0mPr1me`  
-**Canonical repository path:** `14_FILE_GIT_EXECUTION_AND_SYNCHRONISATION_PROCEDURE__OPS_GIT_EXEC.md`  
+**Canonical repository path:** `0014_FILE_GIT_EXECUTION_AND_SYNCHRONISATION_PROCEDURE__OPS_GIT_EXEC.md`  
 **Scope:** All managed files, folders, scripts, executables, generated artefacts, migration operations and Git synchronisation workflows.
 
 ## 0. Authority and precedence — NON-NEGOTIABLE
 
-1. The owner has directed that Item 5, `MSS-V2.0.0-DRAFT`, is to be treated as the operative, ratified system authority for current Axi0mPr1me work. Its former draft label must not be used by an agent as a reason to fall back to Item 3.
+1. The owner has ratified Item 5, `MSS-V2.0.0`, as the operative system authority for current Axi0mPr1me work. Item 3 is historical only and MUST NOT govern new development.
 2. Item 3, Version 1.0.1, is retained for historical provenance only. It is not the governing architecture for new work under this owner direction.
 3. Item 5 governs system architecture and requirements. Item 1 governs numbering, naming and permanent file identity. This Item 14 governs execution, file handling, provenance, migration and Git operations. The execution manifest records what actually happened; it does not create competing rules.
 4. Where these documents conflict, stop and record the conflict. Apply this precedence: owner-approved direction for the specific issue; Item 5 for system requirements; Item 1 for numbering and naming; Item 14 for execution mechanics. Do not silently reconcile a material conflict by guessing.
-5. This owner direction changes the operative authority for current work. The repository metadata and Item 2 document map must be aligned in a subsequent coordinated documentation update. Until then, record the metadata mismatch as an acknowledged documentation discrepancy; do not misstate the visible file status.
+5. Item 2, the duplicate document map, is retired. Item 1 now contains the sole register, navigation index and status record. No separate document map or competing register may be recreated.
 6. All requirements labelled NON-NEGOTIABLE in this document are mandatory. No agent, script, operator or workflow may waive them without explicit owner authorisation recorded in the execution record.
 
 ## 1. One shared execution and synchronisation controller
@@ -151,10 +151,10 @@ Git does not preserve every Windows filesystem property or act as a disk image. 
 
 ## 7. Numbering and naming
 
-Item 1 is the sole authority for numbering and naming. Item 14 MUST NOT create an independent numbering scheme.
+Item 1 is the sole authority for numbering and naming. Every managed file and folder MUST use its registered permanent number padded to exactly three digits, followed by one underscore. This applies at the repository root and at every nested level. Unpadded names and mixed widths are NON-CONFORMING. The leading-zero format is mandatory because GitHub sorts names lexically.
 
-1. Do not renumber existing files or folders during an inventory or migration unless a separate, approved renumbering plan explicitly requires it.
-2. Preserve exact existing folder names during the current inventory/migration unless a specific rename is authorised.
+1. Permanent numeric identities MUST NOT change. Adding or changing zero-padding is a display-name change only and MUST preserve each item's identity.
+2. The owner has authorised the current repository structural rename. Apply the exact three-digit names registered in Item 1. After this migration, preserve names unless a separate approved rename plan exists.
 3. Allocate a new script's permanent sequence only after the other approved file operations and final inventory are complete, as required by the approved naming rule.
 4. If the script must save itself into its destination, use a temporary staging name, verify the staged bytes, complete other approved operations, then allocate and apply its final sequence as the last managed file operation.
 5. If the script cannot reliably identify its own source bytes or executing path, self-registration MUST be BLOCKED rather than guessed.
@@ -223,7 +223,7 @@ Before creating, changing, generating, building, packaging, installing, migratin
 
 1. Read the current Item 1, Item 5 and complete Item 14 from the target branch.
 2. Confirm repository, branch, exact file path and current commit before editing.
-3. Check the document map and relevant dependent documents for conflicts.
+3. Check the Item 1 register and relevant dependent documents for conflicts.
 4. Preserve the authority distinction and owner direction in §0.
 5. Make related documentation changes together where a change affects shared rules.
 6. Never claim a file was changed, tested, committed, pushed or verified unless that action actually occurred and evidence is available.
@@ -235,11 +235,11 @@ A chat summary, remembered filename or stale local copy is not a substitute for 
 
 Repository: `RalphCraythorne/Axi0mPr1me`  
 Repository URL: `https://github.com/RalphCraythorne/Axi0mPr1me`  
-Numbering rule/register: `1_UNIVERSAL_NUMBERING_AND_NAMING_RULE__UNR.md`  
+Numbering rule/register: `001_UNIVERSAL_NUMBERING_AND_NAMING_STANDARD__UNR.md`  
 Document map: `2_DOCUMENT_MAP_AND_VERSION_STATUS__MAP.md`  
-Operative master specification by owner direction: `5_DRAFT_MASTER_SYSTEM_SPECIFICATION_V2_0_0_PROPOSED_SUCCESSOR__MSS_V2_0_0_DRAFT.md`  
-Execution procedure: `14_FILE_GIT_EXECUTION_AND_SYNCHRONISATION_PROCEDURE__OPS_GIT_EXEC.md`
+Operative master specification by owner direction: `005_MASTER_SYSTEM_SPECIFICATION_V2_0_0__MSS_V2_0_0.md`  
+Execution procedure: `0014_FILE_GIT_EXECUTION_AND_SYNCHRONISATION_PROCEDURE__OPS_GIT_EXEC.md`
 
 ---
 
-**Non-negotiable summary:** identify every file; record exact local and Git locations separately; inventory before mutation; obtain approval; preserve conflicts; verify before deleting; keep a durable manifest; never claim an unverified operation or synchronisation passed.
+**Non-negotiable summary:** every managed file and folder uses the registered three-digit leading-zero name; Item 1 is the sole register; identify every file; record exact local and Git locations separately; inventory before mutation; obtain approval; preserve conflicts; verify before deleting; keep a durable manifest; never claim an unverified operation or synchronisation passed.
