@@ -143,7 +143,7 @@ The register below records the Axi0mPr1me repository structure. Item 12 is an ex
 
 ## 9. Migration status
 
-The three-digit, leading-zero naming rule is mandatory for the Axi0mPr1me Git repository. The current repository tree is being migrated to the registered `NNN_` format in one controlled change.
+The three-digit, leading-zero naming rule is mandatory for the Axi0mPr1me Git repository. The complete tracked Git tree on this branch has been renamed to the registered `NNN_` format and read back from GitHub. All 19 tracked files and both numbered folders use the three-digit format; the two retired document identities are absent from the current tree and remain reserved in this register.
 
 This repository migration does not prove that the owner's local Z-drive, other Git repositories, external Library files or other storage roots have been inventoried or renamed. Those locations remain pending until separately inventoried, reconciled and migrated under Item 14. Do not claim global migration completion from a Git-only change.
 
