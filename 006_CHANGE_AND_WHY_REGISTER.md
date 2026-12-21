@@ -25,6 +25,7 @@ Every material change to a specification, project instruction, numbered file, sc
 | CHG-009 | 2026-12-22 | 000–009 | Reallocate former Item 002 map identity and consolidate 006–009 roles | Restore intended core sequence | OWNER-DIRECTED; one-time reallocation |
 | CHG-010 | 2026-12-22 | 010, 013 | Correct stale authority and repository-path references | Remove obsolete claims | OWNER-DIRECTED |
 | CHG-011 | 2026-12-22 | 002 | Add complete run-manifest fields, paste-and-run authorisation and explicit two-way sync test matrix | Ensure generated files, local execution and Git publication are fully traceable | OWNER-DIRECTED |
+| CHG-012 | 2026-12-22 | 005 | Clarify that an unproven mandatory/triggered-conditional position fails a sealed run, while claim-scoped failure produces PARTIAL | Prevent a mandatory execution gap from being misclassified as merely partial | OWNER-DIRECTED TECHNICAL CORRECTION |
 
 ## 3. V2 engineering finding disposition
 

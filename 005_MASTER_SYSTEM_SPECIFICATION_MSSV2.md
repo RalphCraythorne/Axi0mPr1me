@@ -2131,12 +2131,12 @@ BLOCKED is a slot/claim state, not a final run status. Before ARC_OPEN it produc
 ## V2.1.0-03 — Deterministic aggregation
 
 Apply this precedence and stop at the first match:
-1. Missing, failed or unknown close persistence/read-back/integrity: UNSEALED.
-2. Failed mandatory or triggered conditional position, shared prerequisite, authentication or integrity control: SEALED_FAILED.
-3. Any held, unresolved, not-reached or unknown claim, or failed non-blocking/optional operation: SEALED_PARTIAL.
+1. Missing, failed or unknown close persistence, read-back or integrity verification: UNSEALED.
+2. A mandatory or triggered-conditional position has EXECUTED_FAIL, BLOCKED, NOT_REACHED or OUTCOME_UNKNOWN; or a shared prerequisite, authentication or integrity control failed: SEALED_FAILED.
+3. No condition above applies, but a claim is HELD, NOT_REACHED or UNKNOWN; a claim-scoped operation failed; or an optional/non-blocking operation failed or was blocked: SEALED_PARTIAL.
 4. Otherwise, if all required work passed and every skip is lawful: SEALED_SUCCESS.
 
-A run cannot be SEALED_SUCCESS if any claim or required position is FAIL, HELD, NOT_REACHED, UNKNOWN or BLOCKED. Retain the complete slot and claim vectors. Aggregation must be a pure function of pinned persisted inputs and have exhaustive test vectors and property tests.
+A run cannot be SEALED_SUCCESS if any claim or required position is FAIL, HELD, NOT_REACHED, UNKNOWN or BLOCKED. A mandatory/triggered-conditional position that is not proven complete is SEALED_FAILED when the close itself is verified. A claim-scoped hold or failure does not erase other claims; it makes the run PARTIAL unless a higher-precedence condition applies. Retain the complete slot and claim vectors. Aggregation must be a pure function of pinned persisted inputs and have exhaustive test vectors and property tests.
 
 ## V2.1.0-04 — Empty claim set
 

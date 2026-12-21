@@ -68,6 +68,10 @@ This is a one-time owner-directed reallocation. It is not standing permission to
 |---|---|---|---|
 | 2026-12-22 | Expand Item 002 with run-manifest fields, paste-and-run authorisation and two-way sync test matrix | Make generated files, local execution and Git publication traceable and testable | OWNER-DIRECTED |
 
+## 6.1. Additional V2.1.0 aggregation clarification
+
+On 2026-12-22 the run aggregation precedence was tightened: an unproven mandatory or triggered-conditional position yields SEALED_FAILED when close integrity passes; claim-scoped holds/failures yield SEALED_PARTIAL unless a higher-precedence condition applies. This prevents a mandatory execution gap from being reported as merely partial.
+
 ## 7. Evidence and limitations
 
 OWNER-DIRECTED means the owner explicitly instructed the change. REPOSITORY-OBSERVED means the exact file or Git state was inspected. TESTED means the exact test ran and its output is retained.
