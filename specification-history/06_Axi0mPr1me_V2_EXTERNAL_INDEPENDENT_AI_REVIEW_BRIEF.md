@@ -1,5 +1,7 @@
 # Axi0mPr1me — Version 2.0.0 DRAFT External Independent AI Review Brief and Prompts
 
+**Owner-declared authorship and permitted-use notice:** I, Ralph Craythorne, declare that I created and own the original Axi0mPr1me material authored by me, including the Version 2.0.0 DRAFT specification. Third-party materials remain subject to their respective rights and licences. The material is provided only for the requested independent technical review. No permission is granted for AI/ML training, pre-training, fine-tuning, model improvement, unrelated model-evaluation or benchmark datasets, scraping, crawling, indexing, harvesting, text-and-data mining, bulk extraction, dataset/corpus creation, republication, redistribution or unrelated commercial reuse. Check each AI service's current terms and settings before upload; this notice cannot technically control service-side retention or override provider terms or applicable law. Do not upload where prohibited training or reuse cannot be ruled out; declare any uncertainty in the review report.
+
 **Document number:** 06  
 **Document type:** External review protocol, evidence instructions and copy-ready prompts  
 **Review target:** Axi0mPr1me Master System Specification v2.0.0 DRAFT  
@@ -33,10 +35,10 @@ Provide each reviewer with the same source set:
 
 **Primary target:** Document 3.  
 **Context only:** Documents 1, 2, 4 and 5.  
-**Submission-format control:** `Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md` is mandatory for report structure but is not a specification requirement source and MUST NOT be treated as normative system content. Provide the same template to both reviewers.  
+**Submission-format and self-contained source package:** `Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md` is mandatory for report structure and contains the complete Version 2.0.0 DRAFT specification as Appendix Z, copied from `Axi0mPr1me_MASTER_SPECIFICATION.md`. Provide the same complete file to both reviewers. Appendix Z is supplied source material, not report content; do not reproduce it in the returned report. The embedded copy is identified by its source Git blob SHA. The canonical specification file remains authoritative if a discrepancy is found. The template is not itself a source of system requirements and MUST NOT be treated as normative system content.  
 **Rule:** Do not assume that an issue is real merely because Document 5 says so. Verify it in the master and sources. Do not assume that an issue is absent merely because Document 5 does not mention it.
 
-The canonical Version 2 file is the complete repository file, not an excerpt. Reviewers should inspect all sections, appendices, inherited text and the v2 successor amendments. If the AI platform cannot reliably process the entire file, the reviewer must say so, identify what was not read, and request or process the missing portions. It must not claim an exhaustive review of material it did not inspect.
+The complete Version 2 specification is also embedded in Appendix Z of the mandatory report-template file. Reviewers must inspect all sections, appendices, inherited text and v2 successor amendments in that complete source. The canonical repository file remains the source of truth; compare the embedded copy with its recorded source blob SHA. If the AI platform cannot reliably process the entire file, the reviewer must say so, identify what was not read, and request or process the missing portions. It must not claim an exhaustive review of material it did not inspect.
 
 ## 3. Independence rules
 
@@ -280,6 +282,8 @@ For each scenario, state the expected safe result and the exact requirement that
 
 ## Mandatory reviewer submission format — Markdown report
 
+Each reviewer must observe the owner-declared authorship, ownership and limited-use notice at the beginning of this brief and in the embedded report-template package. Use the materials solely to conduct the requested review and prepare the report. Do not use them for model training, fine-tuning, unrelated datasets, scraping, crawling, indexing, harvesting, mining, redistribution or other unrelated purposes. Before processing, check and disclose the AI service's current no-training, retention and confidentiality terms/settings. If these cannot be verified, disclose that limitation and do not describe the service as providing a no-training guarantee.
+
 Each reviewer MUST submit one complete, standalone UTF-8 Markdown file (`.md`) as the primary deliverable. A chat response alone is not an acceptable final submission. Other formats may be supplementary but do not replace the Markdown report.
 
 **Required filenames**
@@ -423,7 +427,8 @@ Document 5 contains earlier review findings. Treat it only as context. Do not si
 - Do not invent citations, standards clauses, quotes, dates, test results or repository facts.
 - Cite exact sections and authoritative sources for material findings.
 - Distinguish confirmed textual defects from gaps, risks, hypotheses and open decisions.
-- If you cannot inspect the entire specification, state exactly what you did not inspect and do not call the review exhaustive.
+- If you cannot inspect the entire specification, including the full copy in Appendix Z of the report-template package, state exactly what you did not inspect and do not call the review exhaustive.
+- Observe the owner's limited-use notice: no training, fine-tuning, unrelated AI evaluation datasets, scraping, crawling, harvesting, indexing, mining, corpus creation or unrelated reuse is authorised. Use the material only to conduct this review and prepare the report. Check and disclose the AI service's relevant terms and settings.
 - Do not rewrite the specification before completing the findings report.
 
 **RESEARCH**
@@ -544,9 +549,11 @@ A reviewer-produced document is an input to engineering review, not an authority
 
 ## 15. Submission and confidentiality
 
-The owner may download the files from the repository and submit them to the two selected AI services. Reviewers should receive only material the owner is comfortable disclosing to those services. Check each service's data-use, retention, privacy and confidentiality terms before uploading proprietary source material.
+The owner may submit the review materials to the selected AI services only after checking the service-specific data-use, model-training, retention, privacy and confidentiality terms. The owner's notice grants permission only for the requested review and report preparation. It does not grant permission for training, fine-tuning, unrelated evaluation or benchmark datasets, scraping, crawling, indexing, harvesting, mining, bulk extraction, dataset/corpus construction, republication, redistribution or unrelated commercial reuse.
 
-Do not send credentials, private keys, access tokens, personal information or unrelated repository secrets. The five review documents are specifications and findings; verify that the downloaded package contains no secrets before submission.
+Before processing, each reviewer must identify the AI service/provider and, where available, the product/model, account tier, no-training setting, retention setting and applicable contractual or published terms. State what was actually verified; use `UNKNOWN` or `NOT_VERIFIED` where appropriate. If prohibited use cannot be ruled out, do not claim that the provider's processing is compliant; report the limitation and do not submit further material to that service without the owner's express direction.
+
+Do not send credentials, private keys, access tokens, personal information or unrelated repository secrets. Do not republish or share the materials beyond the commissioned review. The five numbered technical documents and the embedded specification are proprietary review materials; verify that the package contains no secrets before submission.
 
 The assistant has prepared the prompts and the repository documents but has not sent them to external AI services.
 
@@ -586,7 +593,7 @@ The following official sources were verified as useful starting points during pr
 5. Document 5 — Comprehensive engineering, specification and assurance review findings.
 6. **Document 6 — this external independent AI review brief and prompts.**
 
-Supporting artefacts (not extra numbered technical documents): specification-history README; archive README records; package-control note; and the mandatory Markdown reviewer-report template. The template controls submission format only and does not amend the specification.
+Supporting artefacts (not extra numbered technical documents): specification-history README; archive README records; package-control note; and the mandatory Markdown reviewer-report template. The template controls report structure and embeds the full Version 2 draft as Appendix Z for reviewer convenience; it does not amend the specification or create system requirements.
 
 **Review status:** PREPARED — NOT SENT — NOT COMPLETED.  
 **Version 2 status:** DRAFT — NOT RATIFIED — NOT IMPLEMENTATION-QUALIFIED.
