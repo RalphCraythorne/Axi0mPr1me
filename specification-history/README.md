@@ -13,11 +13,11 @@ This directory contains supporting findings and the independent-review protocol 
 
 ## Supporting submission artefact
 
-- [Mandatory independent review report template](../Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md) — unified Markdown (`.md`) output structure for Reviewer A, Reviewer B and the later adjudication report. It standardises the deliverable without restricting investigative methods or additional analysis.
+- [Mandatory independent review report template and complete source package](../Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md) — unified Markdown (`.md`) report structure for Reviewer A, Reviewer B and the later adjudication report; it embeds the complete Version 2.0.0 DRAFT specification in Appendix Z, records the source Git blob SHA, and carries the owner's authorship/ownership and limited-use notice. Appendix Z is review input, not part of the returned report.
 
 The root [README](../README.md) and consolidated [master document](../Axi0mPr1me_MASTER_DOCUMENT_V2.0.0_DRAFT.md) index the complete package. Archive indexes are supporting navigation records, not additional numbered technical documents.
 
 
 ## Current document-control note — 2026-12-21
 
-The current Version 2.0.0 DRAFT master adopts one five-keyword normative vocabulary. The former conflict between the inherited five-keyword rule and the v2 amendment's eight-term list is recorded historically in Document 5 and marked as textually resolved in its disposition ledger, pending independent verification. The standalone Markdown report template is the sole canonical outline for external reviewer submissions; Document 6 points to it rather than defining a competing outline.
+The current Version 2.0.0 DRAFT master adopts one five-keyword normative vocabulary. The former conflict between the inherited five-keyword rule and the v2 amendment's eight-term list is recorded historically in Document 5 and marked as textually resolved in its disposition ledger, pending independent verification. The standalone Markdown report template is the sole canonical outline for external reviewer submissions and now embeds the complete Version 2.0.0 DRAFT specification in Appendix Z. Document 6 points to this self-contained review package rather than defining a competing outline.
