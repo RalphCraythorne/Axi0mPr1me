@@ -10,7 +10,7 @@ The last ratified build baseline is Version 1.0.1, preserved byte-for-byte at [a
 
 ## Consolidated master document
 
-For the complete, logically separated package, see [Axi0mPr1me_MASTER_DOCUMENT_V2.0.0_DRAFT.md](Axi0mPr1me_MASTER_DOCUMENT_V2.0.0_DRAFT.md). It reproduces Documents 1–6 in full, then provides the supporting indexes, package status and mandatory reviewer report template. Only the standalone Version 2 master specification is the proposed normative authority; Version 1.0.1 is included as the historical ratified predecessor.
+For the complete, logically separated package, see [Axi0mPr1me_MASTER_DOCUMENT_V2.0.0_DRAFT.md](Axi0mPr1me_MASTER_DOCUMENT_V2.0.0_DRAFT.md). It reproduces Documents 1–6 in full, then provides the supporting indexes, package status, mandatory reviewer report template and the local-machine execution procedure. The execution procedure is an operational workflow document, not part of the normative product specification. Only the standalone Version 2 master specification is the proposed normative authority; Version 1.0.1 is included as the historical ratified predecessor.
 
 ## Numbered technical document sequence
 
@@ -27,8 +27,9 @@ For the complete, logically separated package, see [Axi0mPr1me_MASTER_DOCUMENT_V
 9. Archive README records: [archive index](archive/README.md), [superseded archive index](archive/superseded/README.md) and [source-evidence index](archive/source-evidence/README.md).
 10. Package control and status — recorded in Section 10 of the consolidated master document.
 11. [Mandatory reviewer report template](Axi0mPr1me_V2_DRAFT_REVIEW_REPORT_TEMPLATE.md) — required Markdown format for both independent reports and adjudication.
+12. [Execution Procedures](execution-procedures/README.md) — local-machine PowerShell delivery and execution conventions; see [Local-Machine Execution Procedures](execution-procedures/LOCAL_MACHINE_EXECUTION_PROCEDURES.md).
 
-The consolidated master document reproduces Documents 1–6 in full and includes supporting package sections 8–11. Package numbering is distinct from technical Document numbering.
+The consolidated master document reproduces Documents 1–6 in full and includes supporting package sections 8–12. Package numbering is distinct from technical Document numbering.
 
 ## Required external-review deliverables
 
