@@ -8,22 +8,22 @@
 
 ## 1. Non-negotiable naming rule
 
-Every managed file and every managed folder MUST have one permanent whole-number identity from a single controlled sequence. The special front-matter identity `000` is reserved exclusively for the project history/rationale Y-file. The ordinary managed-item sequence begins at `001`.
+Every managed document/file MUST have one permanent whole-number identity from a single controlled sequence. Container folders are organisational paths only and MUST NOT receive item numbers. The special front-matter identity `000` is reserved exclusively for the project history/rationale Y-file. The ordinary managed-item sequence begins at `001`.
 
 Every managed name MUST begin with its identity, padded to exactly three decimal digits, followed by one underscore:
 
-- `000_PROJECT_HISTORY_AND_DOCUMENT_RATIONALE__Y_FILE.md` (reserved special front-matter item)
+- `000_PROJECT_HISTORY.md` (reserved special front-matter item)
 - `001_DESCRIPTION.ext`
 - `002_DESCRIPTION.ext`
-- `009_DESCRIPTION/`
+- `009_DESCRIPTION.ext`
 - `010_DESCRIPTION.ext`
 - `025_DESCRIPTION.ext`
 
-**Three-digit zero-padding is mandatory.** It is not optional styling. It MUST be used for every managed file and folder in this project, including files in nested folders. This makes ordinary alphabetical listings, including GitHub's file view, sort in numerical order.
+**Three-digit zero-padding is mandatory.** It is not optional styling. It MUST be used for every managed numbered file in this project, including files inside unnumbered container folders. This makes ordinary alphabetical listings, including GitHub's file view, sort in numerical order.
 
 Names such as `1_DESCRIPTION`, `9_DESCRIPTION`, `10_DESCRIPTION` or `16_DESCRIPTION` are non-conforming. Never mix padded and unpadded forms.
 
-The same sequence applies across the project, all folders, file types, repositories and approved storage locations. Never restart numbering inside a folder or repository. A child does not inherit its parent's number; every folder and every file receives its own number.
+The same sequence applies across the project, all file types, repositories and approved storage locations. Never restart numbering inside a folder or repository. A child does not inherit its parent's number; every folder and every file receives its own number.
 
 ## 2. Canonical format
 
@@ -47,7 +47,7 @@ If the managed collection approaches 999 identities, stop allocation and obtain 
 
 ## 3. What must be numbered
 
-Number every managed file and folder regardless of extension, age, size, origin or purpose, including source code, scripts, documents, images, evidence, data, archives, reports, logs, generated artefacts, tools and nested folders.
+Number every managed file regardless of extension, age, size, origin or purpose, including source code, scripts, documents, images, evidence, data, archives, reports, logs and generated artefacts. Container folders such as `TOOLS/` and `HISTORICAL_REFERENCE/` are not numbered and do not consume item identities.
 
 Git does not track empty directories. If a numbered empty directory must exist after checkout, place an approved explanatory placeholder file inside it and register that file separately.
 
@@ -116,37 +116,37 @@ The register below records the Axi0mPr1me repository structure. Item 000 is a sp
 
 | Number | Short reference | Item and purpose | Canonical path or known location | Status |
 |---:|---|---|---|---|
-| 0 | Y-FILE | Historical rationale for every document and material structural action; explanatory, append-only | `000_PROJECT_HISTORY_AND_DOCUMENT_RATIONALE__Y_FILE.md` | ACTIVE — HISTORICAL / EXPLANATORY |
-| 1 | UNR | Universal numbering and naming standard; sole register | `001_UNIVERSAL_NUMBERING_AND_NAMING_STANDARD__UNR.md` | ACTIVE — NON-NEGOTIABLE |
+| 0 | Y-FILE | Historical rationale for every document and material structural action; explanatory, append-only | `000_PROJECT_HISTORY.md` | ACTIVE — HISTORICAL / EXPLANATORY |
+| 1 | UNR | Universal numbering and naming standard; sole register | `001_NUMBERING_AND_NAMING_STANDARD.md` | ACTIVE — NON-NEGOTIABLE |
 | 2 | MAP | Former document map; retired because it duplicated this register | Not present in current tree | RETIRED — NUMBER RESERVED |
-| 3 | MSS-V1.0.1 | Master System Specification Version 1.0.1 — predecessor baseline | `003_MASTER_SYSTEM_SPECIFICATION_V1_0_1_HISTORICAL_BUILD_BASELINE__MSS_V1_0_1.md` | HISTORICAL — NOT CURRENT AUTHORITY |
-| 4 | FND-V1.0.1 | Findings that prompted the Version 2 successor | `004_VERSION_1_0_1_FINDINGS_PROMPTING_VERSION_2__FND_V1_0_1.md` | HISTORICAL FINDINGS |
-| 5 | MSS-V2.0.0 | Master System Specification Version 2.0.0 | `005_MASTER_SYSTEM_SPECIFICATION_V2_0_0__MSS_V2_0_0.md` | OWNER-RATIFIED — OPERATIVE AUTHORITY |
-| 6 | FND-V2-DOMAIN | Version 2 domain, family and activation-matrix findings | `006_VERSION_2_DOMAIN_FAMILY_AND_ACTIVATION_MATRIX_FINDINGS__FND_V2_DOMAIN.md` | OPEN FINDINGS |
-| 7 | REV-V2 | Version 2 specification, engineering and assurance review | `007_VERSION_2_SPECIFICATION_ENGINEERING_AND_ASSURANCE_REVIEW__REV_V2.md` | REVIEW FINDINGS — NON-NORMATIVE |
-| 8 | EIR-V2 | External independent review brief and prompts | `008_EXTERNAL_INDEPENDENT_REVIEW_BRIEF_AND_PROMPTS__EIR_V2.md` | PREPARED — NOT SENT; TARGET IS OWNER-RATIFIED VERSION 2.0.0 |
-| 9 | IR-TEMPLATE | Independent review report template; no embedded specification copy | `009_MASTER_AI_REVIEW_WORK_PACKAGE_AND_COMPLETE_SPECIFICATION__AI_REVIEW.md` | ACTIVE TEMPLATE |
-| 10 | PROJECT-REVIEW | Research review of other Git projects and their capabilities | `010_OTHER_GIT_PROJECTS_REVIEW_PURPOSE_AND_CAPABILITIES__PROJECT_REVIEW.md` | INFORMATIVE — NON-NORMATIVE |
+| 3 | MSS-V1.0.1 | Master System Specification Version 1.0.1 — predecessor baseline | `003_MSS_V1.md` | HISTORICAL — NOT CURRENT AUTHORITY |
+| 4 | FND-V1.0.1 | Findings that prompted the Version 2 successor | `004_MSS_V1_FINDINGS_PROMPTING_MSS_V2.md` | HISTORICAL FINDINGS |
+| 5 | MSS-V2.0.0 | Master System Specification Version 2.0.0 | `005_MSS_V2.md` | OWNER-RATIFIED — OPERATIVE AUTHORITY |
+| 6 | FND-V2-DOMAIN | Version 2 domain, family and activation-matrix findings | `006_MSS_V2_DOMAIN_FINDINGS.md` | OPEN FINDINGS |
+| 7 | REV-V2 | Version 2 specification, engineering and assurance review | `007_MSS_V2_ENGINEERING_ASSURANCE_REVIEW.md` | REVIEW FINDINGS — NON-NORMATIVE |
+| 8 | EIR-V2 | External independent review brief and prompts | `008_MSS_V2_EXTERNAL_REVIEW_BRIEF.md` | PREPARED — NOT SENT; TARGET IS OWNER-RATIFIED VERSION 2.0.0 |
+| 9 | IR-TEMPLATE | Independent review report template; no embedded specification copy | `009_AI_REVIEW_WORK_PACKAGE.md` | ACTIVE TEMPLATE |
+| 10 | PROJECT-REVIEW | Research review of other Git projects and their capabilities | `010_OTHER_PROJECTS_REVIEW.md` | INFORMATIVE — NON-NORMATIVE |
 | 11 | PROJECT-INTEGRATION | Former unapproved, duplicated integration package | Not present in current tree | RETIRED — NUMBER RESERVED |
 | 12 | E01 | Original field-to-engine matrix source image | ChatGPT Library: `/Axi0mPr1me/archive/source-evidence/field_engine_matrix.png` | EXTERNAL — NOT IN THIS GIT TREE |
-| 13 | E01-PROVENANCE | Source image provenance and availability record | `013_SOURCE_IMAGE_PROVENANCE_AND_AVAILABILITY_RECORD__E01_PROVENANCE.md` | PROVENANCE RECORD |
-| 14 | OPS-GIT-EXEC | File/Git execution, manifest, migration and synchronisation procedure | `014_FILE_GIT_EXECUTION_AND_SYNCHRONISATION_PROCEDURE__OPS_GIT_EXEC.md` | ACTIVE — NON-NEGOTIABLE |
-| 15 | TOOLS-DIR | Repository tools directory | `015_TOOLS/` | ACTIVE LOCATION |
-| 16 | TOOLS-INFO | Tools location and purpose | `015_TOOLS/016_TOOLS_LOCATION_AND_PURPOSE__TOOLS.md` | OPERATING GUIDE |
-| 17 | HISTORY-DIR | Historical source and review archive | `017_HISTORICAL_REFERENCE/` | REFERENCE ONLY |
-| 18 | MSS-V0.1.0 | Historical Master System Specification Version 0.1.0 | `017_HISTORICAL_REFERENCE/018_MASTER_SYSTEM_SPECIFICATION_V0_1_0_HISTORICAL__MSS_V0_1_0.md` | HISTORICAL |
-| 19 | MSS-V1.0.0 | Historical Master System Specification Version 1.0.0 | `017_HISTORICAL_REFERENCE/019_MASTER_SYSTEM_SPECIFICATION_V1_0_0_HISTORICAL_SUPERSEDED__MSS_V1_0_0.md` | HISTORICAL — SUPERSEDED |
-| 20 | ARCH-DRAFT-01 | Original Part 0–1 architecture draft | `017_HISTORICAL_REFERENCE/020_ORIGINAL_ARCHITECTURE_PART_0_TO_1_DRAFT_HISTORICAL__ARCH_DRAFT_01.md` | HISTORICAL |
-| 21 | ARCH-DRAFT-02 | Corrected Part 0–1 architecture draft | `017_HISTORICAL_REFERENCE/021_CORRECTED_ARCHITECTURE_PART_0_TO_1_DRAFT_HISTORICAL__ARCH_DRAFT_02.md` | HISTORICAL |
-| 22 | REVIEW-2026-12-20 | Git correction review report | `017_HISTORICAL_REFERENCE/022_GIT_CORRECTION_REVIEW_REPORT_2026_12_20__REVIEW.md` | HISTORICAL EVIDENCE |
-| 23 | REVIEW-S2 | Independent reviewer S2 Version 1.0.1 original draft | `017_HISTORICAL_REFERENCE/023_INDEPENDENT_REVIEWER_S2_V1_0_1_ORIGINAL_DRAFT_HISTORICAL__REVIEW_S2.md` | HISTORICAL SOURCE |
-| 24 | REVIEW-S4 | Independent reviewer S4 Version 1.0.1 revised draft | `017_HISTORICAL_REFERENCE/024_INDEPENDENT_REVIEWER_S4_V1_0_1_REVISED_DRAFT_HISTORICAL__REVIEW_S4.md` | HISTORICAL SOURCE |
+| 13 | E01-PROVENANCE | Source image provenance and availability record | `013_SOURCE_IMAGE_PROVENANCE.md` | PROVENANCE RECORD |
+| 14 | OPS-GIT-EXEC | File/Git execution, manifest, migration and synchronisation procedure | `014_EXECUTION_AND_GIT_PROCEDURE.md` | ACTIVE — NON-NEGOTIABLE |
+| 15 | TOOLS-DIR | Repository tools directory | `TOOLS/` | ACTIVE LOCATION |
+| 16 | TOOLS-INFO | Tools location and purpose | `TOOLS/016_TOOLS_GUIDE.md` | OPERATING GUIDE |
+| 17 | HISTORY-DIR | Historical source and review archive | `HISTORICAL_REFERENCE/` | REFERENCE ONLY |
+| 18 | MSS-V0.1.0 | Historical Master System Specification Version 0.1.0 | `HISTORICAL_REFERENCE/018_MSS_V0.md` | HISTORICAL |
+| 19 | MSS-V1.0.0 | Historical Master System Specification Version 1.0.0 | `HISTORICAL_REFERENCE/019_MSS_V1_PREDECESSOR.md` | HISTORICAL — SUPERSEDED |
+| 20 | ARCH-DRAFT-01 | Original Part 0–1 architecture draft | `HISTORICAL_REFERENCE/020_ARCHITECTURE_DRAFT_ORIGINAL.md` | HISTORICAL |
+| 21 | ARCH-DRAFT-02 | Corrected Part 0–1 architecture draft | `HISTORICAL_REFERENCE/021_ARCHITECTURE_DRAFT_CORRECTED.md` | HISTORICAL |
+| 22 | REVIEW-2026-12-20 | Git correction review report | `HISTORICAL_REFERENCE/022_GIT_CORRECTION_REVIEW_2026_12_20.md` | HISTORICAL EVIDENCE |
+| 23 | REVIEW-S2 | Independent reviewer S2 Version 1.0.1 original draft | `HISTORICAL_REFERENCE/023_INDEPENDENT_REVIEW_S2_V1.md` | HISTORICAL SOURCE |
+| 24 | REVIEW-S4 | Independent reviewer S4 Version 1.0.1 revised draft | `HISTORICAL_REFERENCE/024_INDEPENDENT_REVIEW_S4_V1.md` | HISTORICAL SOURCE |
 
 **Next available ordinary number in this repository register:** 025. Special identity `000` is reserved for the Y-file and is not part of the ordinary allocation sequence. The external Item 12 remains part of the permanent sequence. Retired numbers 002 and 011 are not available for reuse.
 
 ## 9. Migration status
 
-The three-digit, leading-zero naming rule is mandatory for the Axi0mPr1me Git repository. The complete tracked Git tree on this branch has been renamed to the registered `NNN_` format and read back from GitHub. All 19 tracked files and both numbered folders use the three-digit format; the two retired document identities are absent from the current tree and remain reserved in this register.
+The three-digit, leading-zero naming rule applies to numbered files. Container folders are unnumbered. The complete tracked Git tree on this branch has been renamed to the registered file format and read back from GitHub. The former container identities 015 and 017 are retired/reserved and are not reused.
 
 This repository migration does not prove that the owner's local Z-drive, other Git repositories, external Library files or other storage roots have been inventoried or renamed. Those locations remain pending until separately inventoried, reconciled and migrated under Item 14. Do not claim global migration completion from a Git-only change.
 
@@ -159,6 +159,6 @@ This repository migration does not prove that the owner's local Z-drive, other G
 
 | Number | Short reference | Item and purpose | Canonical path | Status |
 |---|---|---|---|---|
-| 025 | TWO-WAY-SYNC | Shared PowerShell 5.1-compatible controller for local/remote Git reconciliation, safe merge, push and remote read-back | 025_TWO_WAY_GIT_SYNCHRONISATION_CONTROLLER.ps1 | ACTIVE — controller source |
+| 025 | TWO-WAY-SYNC | Shared PowerShell 5.1-compatible controller for local/remote Git reconciliation, safe merge, push and remote read-back | 025_TWO_WAY_GIT_SYNC.ps1 | ACTIVE — controller source |
 
 Item 025 is permanently allocated. The next ordinary identity is 026, subject to checking this register before allocation. The controller is mandatory for managed scripts under Item 014.
