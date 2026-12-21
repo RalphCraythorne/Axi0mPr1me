@@ -16,7 +16,7 @@ This document records why the existing Axi0mPr1me Master Specification v1.0.1 re
 
 - requirements explicitly stated in v1.0.1;
 - gaps or ambiguities found during review;
-- engineering resolutions proposed for v2.0.0;
+- engineering resolutions proposed for v2.0.0 DRAFT;
 - items that remain unqualified and require implementation or independent testing.
 
 The source master is retained unchanged as Document 1. The successor master is Document 3 in the version sequence, and this findings document is placed between them to make the promotion rationale auditable.
@@ -130,7 +130,7 @@ Version 2 is to add or consolidate:
 
 ## 6. Promotion decision
 
-**Decision:** Prepare Master Specification Version 2.0.0 as a successor engineering baseline, preserving Version 1.0.1 as an immutable historical source.
+**Decision:** Prepare Master Specification Version 2.0.0 DRAFT as a successor engineering baseline, preserving Version 1.0.1 as an immutable historical source.
 
 **Version 2 status:** DRAFT — ENGINEERING RESOLUTIONS INCORPORATED; NOT RATIFIED; NOT IMPLEMENTATION-QUALIFIED.
 
@@ -139,8 +139,8 @@ The Version 2 master must explicitly identify which clauses are inherited unchan
 ## 7. Document sequence
 
 1. Document 1 — Axi0mPr1me Master Specification v1.0.1.
-2. Document 2 — Findings prompting promotion from v1.0.1 to v2.0.0.
-3. Document 3 — Axi0mPr1me Master Specification v2.0.0.
-4. Document 4 — Findings arising from the v2.0.0 domain/family completeness review.
+2. Document 2 — Findings prompting promotion from v1.0.1 to v2.0.0 DRAFT.
+3. Document 3 — Axi0mPr1me Master Specification v2.0.0 DRAFT.
+4. Document 4 — Findings arising from the v2.0.0 DRAFT domain/family completeness review.
 
 This file is Document 2 in that sequence.
