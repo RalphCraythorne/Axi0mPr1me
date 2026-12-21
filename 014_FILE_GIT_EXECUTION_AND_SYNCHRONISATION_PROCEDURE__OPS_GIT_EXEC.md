@@ -477,3 +477,95 @@ An implementation report MUST identify the exact source paths, versions, commits
 ---
 
 **Non-negotiable summary:** every managed file and folder uses the registered three-digit leading-zero name; Item 001 is the sole register; Item 000 explains history; every script has a documented identity, header, explanatory body, safe execution and finalisation footer; generated scripts propagate the current rules and controller integration transitively; local and remote Git states are reconciled in both directions without data loss; identify every file; record exact local and Git locations separately; inventory before mutation; obtain approval; preserve conflicts; verify before deleting; keep a durable manifest; never claim an unverified operation or synchronisation passed.
+
+
+---
+
+## 18. Complete script authoring and local execution standard — NON-NEGOTIABLE
+
+Item 014 is the single operational rulebook for all maintained scripts and script-producing tools. It applies to PowerShell, Python, Bash/POSIX shell, batch/CMD and other executable formats.
+
+### 18.1 Script identity and filename
+
+Every managed script receives a permanent number from Item 001. Use exactly three digits, one underscore, a meaningful action-oriented description and the correct runtime extension. Do not invent a number, reuse a retired number, overwrite a different file or create a second numbering sequence. A version suffix is used only when distinct versions must coexist. Update Items 000 and 001 in the same controlled change that creates a new numbered script.
+
+### 18.2 Mandatory header
+
+Every maintained script must begin with a language-appropriate structured header containing: canonical filename and item number; title and purpose; version; owner/project/repository; repository-relative path; supported runtime and minimum version; dependencies; invocation examples; parameters and defaults; source and destination scope; exclusions; read/write/delete/network/Git side effects; required privileges; credential handling; child scripts and generated outputs; Item 025 controller integration; log and manifest destinations; exit-code meanings; recovery method; related authorities; and creation/revision date with timezone. Never place secret values in source comments, headers, logs or manifests.
+
+### 18.3 Standard body order
+
+Unless genuinely inapplicable, use this sequence: header; runtime and dependency checks; parameter validation; repository/path identity checks; pre-run sync; preflight inventory and manifest; main work in named functions/stages; output validation; post-run sync; human and machine-readable summaries; error handling/recovery; footer and exit behaviour. Destructive actions must not precede scope validation, required approval and recovery preparation.
+
+### 18.4 Commentary, comments and explanations
+
+File-level documentation explains what the script does, why it exists, what it changes, what it never changes and how to run it. Section comments explain stage purpose, inputs, outputs and failure behaviour. Function comments explain parameters, return values, side effects, exceptions and invariants. Inline comments explain non-obvious algorithms, compatibility workarounds and safety controls. Console commentary explains the current stage, affected scope, intended change and any decision required. Logs record observable events. Comments must not merely narrate obvious syntax, substitute for tests, or claim that unimplemented behaviour works. Remove stale comments when behaviour changes.
+
+### 18.5 Functions, variables, paths and inputs
+
+Use descriptive names, cohesive functions, explicit inputs and outputs, validated external input, explicit normalised paths and safe argument binding. Avoid hidden global state and shell command construction from untrusted strings. Quote paths correctly. Validate repository identity and branch before Git side effects.
+
+### 18.6 Runtime compatibility
+
+PowerShell 5.1 is the default. A PowerShell 7+ requirement must be justified and checked before side effects. Python scripts declare their minimum version and use the standard library first unless a dependency is justified. Shell scripts declare interpreter and platform assumptions.
+
+### 18.7 Errors and exit codes
+
+Catch errors at meaningful boundaries, log context and propagate failures. Never swallow an exception and report success. Exit 0 means no detected process error, not proof of correctness. Document stable non-zero codes. Report partial completion separately from success. A failed post-run sync must not conceal the primary task result; report both.
+
+### 18.8 Footer
+
+Every maintained script ends with a language-appropriate footer identifying its canonical filename/item number, version and end-of-file marker, plus finalisation/exit handling where needed. The footer must not claim success without runtime evidence.
+
+### 18.9 Recursive generated-script inheritance
+
+A script that creates another script, executable, workflow or tool must allocate the child's number through Item 001; use the correct filename and extension; write the complete mandatory header and body structure; include comments, usage explanation, error handling, footer and controller integration; record parent-child relationship and generation execution ID; update Items 000 and 001; validate generated bytes and syntax using the target runtime where available; retain generation inputs and output hash; and ensure the child applies the same rules to its own descendants. A child may add stricter controls but may not weaken or omit inherited rules. Conflicts must be escalated.
+
+### 18.10 Generated reports and other outputs
+
+Every generated report, data file, manifest, log, backup, helper and other artefact must record its generating script identity/version, execution ID, timestamp/timezone, output path, source inputs, intended repository path, publication state and verification limits. Managed outputs use registered identities under Item 001. Run-specific logs may use unique execution IDs only beneath a documented registered output location.
+
+### 18.11 Local execution lifecycle
+
+Before execution, verify script path/hash, runtime, parameters, repository root, branch, remote, scope, exclusions, permissions, disk space where relevant and recovery route. Create a manifest and pre-run inventory before mutation. During execution, report stages, record material actions, validate intermediate outputs and stop when invariants fail. Afterwards, independently verify outputs, record differences/errors, run post-execution sync and state remaining work. Never infer correctness from an exit code alone.
+
+### 18.12 Mandatory automatic two-way Git synchronisation
+
+Every managed executable invokes Item 025 before and after managed work. Local approved changes are committed and pushed; remote commits are fetched and integrated locally; the resulting remote branch head is read back and compared. No force-push, destructive reset, clean, silent overwrite or automatic discard is permitted. The controller must verify repository identity, branch, remote URL, upstream, fetch, local commit, merge, push and remote read-back. If histories conflict, preserve both histories, preserve local commits on a separate conflict branch, leave the target remote branch unchanged and report the conflict. Do not manufacture a merged result. A push response without read-back is incomplete.
+
+### 18.13 Security
+
+Never log secrets. Keep credentials, private keys, tokens, credential stores, private exports and local runtime data outside the repository. Do not automatically stage known secret material. Broad staging requires displaying the exact staged-file list before commit. A denylist cannot prove that all secrets have been found; review repository contents and ignore rules.
+
+### 18.14 Required script tests
+
+Test normal operation, invalid parameters, missing dependencies/paths, permission failure, partial failure, interruption, rerun/idempotency, pre-existing destinations, collisions, offline remote, remote-ahead, local-ahead, diverged histories, merge conflict, failed push, failed read-back and recovery. Retain exact commands and outputs. Do not describe unexecuted tests as passing.
+
+## 19. AI review questionnaire for Item 014
+
+An AI reviewer must answer each question with exact section references, evidence and proposed replacement wording:
+
+1. Is Item 014 a complete and internally consistent authority for local execution and Git?
+2. Are the boundaries between Items 000, 001, 005, 009 and 014 unambiguous?
+3. Are script filename, identity and version rules complete?
+4. Are header fields sufficient for safe operation by a new developer?
+5. Is the body order complete, especially preflight and postflight?
+6. Are comments, console commentary, documentation and logs distinguished?
+7. Are function, variable, path, quoting and input-validation rules sufficient?
+8. Are PowerShell 5.1, Python and shell compatibility rules implementable?
+9. Are errors, partial completion, exit codes and recovery adequately defined?
+10. Is the footer requirement useful and safe?
+11. Is recursive child-script inheritance complete?
+12. Are generated outputs registered and traceable?
+13. Does the local execution lifecycle prevent unsafe mutation?
+14. Does two-way sync handle local-ahead, remote-ahead and diverged histories?
+15. Are conflicts preserved without force-push, reset or data loss?
+16. Are secrets and accidental staging adequately protected?
+17. Does the controller avoid committing unrelated or unsafe files?
+18. Are concurrency, interruption, retry, offline operation and idempotency covered?
+19. Are the required tests sufficient and objectively verifiable?
+20. What is ambiguous, contradictory, missing or impossible to implement?
+21. What must change before Item 025 can be treated as the standard controller?
+22. Is a single-document operational authority coherent and maintainable?
+
+The reviewer must distinguish specification defects from implementation defects and must not claim implementation merely because a requirement is written.
