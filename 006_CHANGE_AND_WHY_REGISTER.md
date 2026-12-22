@@ -26,6 +26,91 @@ Every material change to a specification, project instruction, numbered file, sc
 | CHG-010 | 2026-12-22 | 010, 013 | Correct stale authority and repository-path references | Remove obsolete claims | OWNER-DIRECTED |
 | CHG-011 | 2026-12-22 | 002 | Add complete run-manifest fields, paste-and-run authorisation and explicit two-way sync test matrix | Ensure generated files, local execution and Git publication are fully traceable | OWNER-DIRECTED |
 | CHG-012 | 2026-12-22 | 005 | Clarify that an unproven mandatory/triggered-conditional position fails a sealed run, while claim-scoped failure produces PARTIAL | Prevent a mandatory execution gap from being misclassified as merely partial | OWNER-DIRECTED TECHNICAL CORRECTION |
+| CHG-013 | 2026-12-22 | 026, 000, 001, 006 | Add SCE-001 supplemental component test evidence (assistant-environment run); owner acceptance pending | Retain component-level evidence without qualifying PRIME, MSSV2 or the repository | PROPOSED — PENDING PULL REQUEST REVIEW |
+| CHG-014 | 2026-12-22 | 027, 000, 001, 006 | Add SCE-002 supplemental component test evidence (Windows original and patched runs); owner-accepted as component-level evidence only | Preserve Run A failures, patched-test provenance, skipped tests and limitations separately | PROPOSED — PENDING PULL REQUEST REVIEW |
+| CHG-015 | 2026-12-22 | 026, 027, 000, 006 | Replace titles with filename-stem titles; add Item 002 section 5 headers; replace status wording that would become false after merge; record that the first publishing block was unnumbered, wrote no run ID or run manifest and did not use the section 13 end-report format (transcripts retained); the correction block adds a run ID and pre/post manifests but is also an unnumbered paste block | Comply with Items 001 and 002 as far as possible and disclose deviations instead of claiming compliance | PROPOSED — PENDING PULL REQUEST REVIEW; DEVIATIONS NOT WAIVED OR ACCEPTED BY OWNER |
+
+## 2.1 Detail records for CHG-013 to CHG-015
+
+Added by correction run RUN-20261222T225015 as an appended record. The table rows above are not rewritten. Fields follow section 1 of this item.
+
+### CHG-013 (Item 026, SCE-001)
+- Date: 2026-12-22, SAST. Exact time NOT_AVAILABLE.
+- Source / owner instruction: the owner approved running the first publishing block by typing PUSH-BRANCH-ONLY in the console. The owner's explicit evidence acceptance on 2026-12-22 covers SCE-002 only; SCE-001 owner acceptance is PENDING.
+- Items and sections: Item 026 (new); Items 000, 001, 006 (appended entries).
+- Before / after: Item 026 did not exist on main (ab25bc2f0edcd2a7f1a3901e03d046ecac25ba1c); it is added on the working branch with the register row and next available number 028.
+- Why: retain component-level assessment evidence with its limitations and without a qualification claim.
+- Authority: owner approval of the publishing run; not an independent review.
+- Tests and evidence: no software tests were run by the publishing block. It verified the SHA-256 of three source files, cross-checked totals against assessment_records.json, and read the pushed files back by Git blob ID. Transcript retained locally; its path is disclosed in the Item 026 header.
+- Commit: branch commit ef1eaeb84268609b19c90cd098d527aa43b4b8c7; later header correction in de4e0e26c0779f5070d13a241a5356a0f881335f.
+- Status: PROPOSED; owner acceptance of Item 026 PENDING; not merged at the time of this record.
+
+### CHG-014 (Item 027, SCE-002)
+- Date: 2026-12-22, SAST. Exact time NOT_AVAILABLE.
+- Source / owner instruction: owner acceptance of SCE-002 as component-level evidence only (2026-12-22); owner approval of the publishing run by typing PUSH-BRANCH-ONLY.
+- Items and sections: Item 027 (new); Items 000, 001, 006 (appended entries).
+- Before / after: Item 027 did not exist on main; it is added on the working branch with its register row.
+- Why: preserve the original Windows run, the patched-test run, skipped tests, limitations and hashes as separate records.
+- Authority: owner acceptance (component-level only) and owner approval of the publishing run. Item 009 section 7 is unchanged.
+- Tests and evidence: no software tests were run by the publishing block; the evidence files in Item 027 were hashed by the owner on the owner's machine and are not independently verified. Pushed files were read back by Git blob ID.
+- Commit: ef1eaeb84268609b19c90cd098d527aa43b4b8c7; later header correction in de4e0e26c0779f5070d13a241a5356a0f881335f.
+- Status: PROPOSED; evidence ACCEPTED as component-level only; not merged at the time of this record.
+
+### CHG-015 (Items 026, 027, 000, 006)
+- Date: 2026-12-22, SAST. Correction run RUN-20261222T225015 followed run RUN-20261222T224145.
+- Source / owner instruction: owner approval of the correction run by typing PUSH-CORRECTION-ONLY. The owner has not waived or accepted the deviations listed here.
+- Items and sections: Items 026 and 027 (titles, Item 002 section 5 headers, status wording); Items 000 and 006 (appended entries).
+- Before / after: Items 026 and 027 had descriptive titles, no Item 002 section 5 header and status lines that become false after merge. They now have filename-stem titles, the section 5 header and status lines that do not depend on merge state.
+- Why: Item 001 section 2 requires filename, title, header and register to agree; Item 002 section 5 requires a complete header.
+- Deviations disclosed: the publishing blocks were unsaved and unnumbered, so Item 002 section 3 was not followed. The first block wrote no run ID, run manifest or section 13 end report. The correction block wrote a run ID and pre- and post-run manifests, but they are PARTIAL: they lack file sizes and hashes for every old and new path, a pre-run inventory, tests with raw outputs, a script hash and recovery instructions. Full compliance with Item 002 section 12 is NOT_PROVED.
+- Authority: owner approval of the correction run; not an independent review.
+- Tests and evidence: no software tests were run. Files were read back from the remote by Git blob ID. The remote branch tip, ahead and behind counts and blobs were also checked by a separate party using GitHub.
+- Commit: de4e0e26c0779f5070d13a241a5356a0f881335f; the commit that adds this detail record is the head of PR 10 (a file cannot contain the hash of its own commit).
+- Status: PROPOSED; deviations NOT WAIVED; draft pull request not merged at the time of this record.
+
+## 2.2 Addendum to CHG-013 to CHG-015
+
+Appended by correction run RUN-20261222T225401. Earlier text is not rewritten; this addendum corrects and completes it.
+
+- Commit reference: commit 8b1eec57f2ccbb38472da0734db9bca5b6438140 added the section 2.1 detail records and corrected the CREATED BY line in Items 026 and 027. A file cannot contain the hash of the commit that adds it, so this addendum records the previous commit. The commit adding this addendum is the head of pull request 10.
+- CHG-015 before / after, creator line: before, Items 026 and 027 stated that a named assistant product drafted the text. After, they state "Drafted by an AI assistant (identity NOT_VERIFIED); published by RalphCraythorne using the publishing blocks". Reason: the named attribution is not supported by evidence retained in the repository or the transcripts.
+- Correction to the section 2.1 CHG-015 tests-and-evidence line: its statement that the branch tip, counts and blobs were checked by a separate party using GitHub is NOT_VERIFIED. No named evidence reference was retained. The verified evidence for this change set is the Git output in the retained run transcripts.
+- Run manifest deviation for run RUN-20261222T225015 (commit 8b1eec57f2ccbb38472da0734db9bca5b6438140): that run wrote a transcript but no pre-run or post-run manifest, so it did not meet Item 002 sections 8 and 12. The earlier run RUN-20261222T224145 wrote partial manifests only. The run that appends this addendum writes pre-run and post-run manifests with an inventory (sizes and SHA-256 values), planned actions, approval state, old and new paths, tests, recovery instructions and the commit, push and read-back state. It is still an unsaved, unnumbered paste block with no script ID or script hash, so full compliance with Item 002 section 12 remains NOT_PROVED.
+- Rollback: the checked-rollback code in the run that wrote section 2.1 was not exercised by that run. Its failure-recovery behaviour is NOT_TESTED.
+- Status: PROPOSED; deviations NOT WAIVED by the owner; owner acceptance of Item 026 PENDING; draft pull request not merged at the time of this record.
+
+## 2.3 Addendum: owner acceptance of SCE-001
+
+Appended by run RUN-20261222T235108. Earlier text is not rewritten.
+
+- Decision: the owner accepted SCE-001 as supplemental, component-level evidence only, by instruction in the working session on 2026-12-22 (SAST), followed by the typed approval token ACCEPT-SCE001.
+- Scope limit: this acceptance does not approve or incorporate P-08 or P-10, does not close P-07 or P-09 (both remain OPEN), does not change Item 009 section 7, and does not establish PRIME, MSSV2, repository or complete-reference-implementation qualification.
+- Evidence limit: SCE-001 was not independently verified by this run. SCE-002 remains supplemental component-level evidence only, not independently verified, source commit NOT_AVAILABLE.
+- Tests and evidence: no software tests. This run wrote a transcript only; no pre-run or post-run manifest was written, so it did not meet Item 002 sections 8 and 12. Compliance with section 12 remains NOT_PROVED.
+- Commit: the previous tip was 969001c2e5030a296ab3f61ee81543e8e79af3b0. The commit adding this note is the head of pull request 10.
+- Status: pull request 10 is a draft and not merged; no merge is authorised by this record.
+
+## 2.4 Addendum: stale SCE-001 acceptance status corrected
+
+Appended by run RUN-20261223T002130. Earlier text is not rewritten except the four status lines listed below.
+
+- Change: the status lines that still read PENDING after the owner acceptance recorded in section 2.3 were updated to ACCEPTED as component-level evidence only: Item 001 register row for Item 026, and Item 026 header STATUS line, "Owner acceptance" line and the "Owner acceptance of this record" bullet.
+- Not changed: Item 026 evidence content, the SCE-002 record, P-07 to P-10, Item 009 section 7. No qualification is established.
+- Evidence limit: SCE-001 and SCE-002 are not independently verified.
+- Manifests: this run wrote a transcript, a pre-run manifest and a post-run manifest. They record the tip, file hashes, approval and result but not every Item 002 section 12.1 field. Full section 12 compliance remains NOT_PROVED.
+- Commit: the previous tip was d565625ade7cb26ef0c9efd921187035260ae548. The commit adding this note is the head of pull request 10.
+- Status: pull request 10 is a draft and not merged; no merge is authorised by this record.
+
+## 2.5 Addendum: Item 026 document status line corrected
+
+Appended by run RUN-20261223T003124. Earlier text is not rewritten except the one status line listed below.
+
+- Change: the Item 026 "Document status" line read SUBMITTED FOR OWNER REVIEW after the owner acceptance recorded in section 2.3. The words SUBMITTED FOR OWNER REVIEW were replaced with OWNER ACCEPTED (2026-12-22) AS COMPONENT-LEVEL EVIDENCE ONLY. The rest of the line, including the merge-state note, is unchanged.
+- Not changed: Item 026 evidence content and acceptance record, the SCE-002 record, P-07 to P-10, Item 009 section 7. No qualification is established.
+- Evidence limit: SCE-001 and SCE-002 are not independently verified.
+- Manifests: this run wrote a transcript, a pre-run manifest and a post-run manifest. They record the tip, file hashes, approval and result but not every Item 002 section 12.1 field. Full section 12 compliance remains NOT_PROVED.
+- Commit: the previous tip was 7d2f8336f51f67590b7dcb7c86a1e44bab29d782. The commit adding this note is the head of pull request 10.
+- Status: pull request 10 is a draft and not merged; no merge is authorised by this record.
 
 ## 3. V2 engineering finding disposition
 
