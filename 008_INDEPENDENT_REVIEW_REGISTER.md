@@ -68,3 +68,21 @@ Allocate IDs such as REV-A-001-F001 when findings arrive. Preserve reviewer word
 | Final status | |
 
 **End of Item 008.**
+
+
+## 8. Open-ended review deliverables
+
+For each reviewer, the submission is not complete merely because a critique or findings table has been supplied. The reviewer must also supply, where applicable:
+
+- Complete replacement code for each recommended code correction, with exact repository destination paths and all required companion files.
+- Complete proposed successor specification documents where requirements or architecture should change.
+- A plain-language explanation of each fault, its evidence, consequences and why the proposed correction is better.
+- Reproducible tests, fixtures, expected outcomes, raw outputs and environment details; tests not executed must be marked NOT_TESTED.
+- A comparison of material alternatives, migration plan, compatibility effects and remaining risks.
+- A clear list of recommendations that should not be implemented, with reasons.
+
+Both reviewers may challenge any project design or requirement. Their specialist assignments do not limit their review scope. Neither reviewer may modify the repository or make owner decisions. All recommendations remain PENDING until the owner records a decision.
+
+Add report and code artifact paths, SHA-256 hashes, test evidence paths and proposed successor document paths to the blank entry template when submissions arrive. Preserve each original submission unchanged.
+
+**End of Section 8.**
