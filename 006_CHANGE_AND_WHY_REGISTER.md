@@ -90,6 +90,17 @@ Appended by run RUN-20261222T235108. Earlier text is not rewritten.
 - Commit: the previous tip was 969001c2e5030a296ab3f61ee81543e8e79af3b0. The commit adding this note is the head of pull request 10.
 - Status: pull request 10 is a draft and not merged; no merge is authorised by this record.
 
+## 2.4 Addendum: stale SCE-001 acceptance status corrected
+
+Appended by run RUN-20261223T002130. Earlier text is not rewritten except the four status lines listed below.
+
+- Change: the status lines that still read PENDING after the owner acceptance recorded in section 2.3 were updated to ACCEPTED as component-level evidence only: Item 001 register row for Item 026, and Item 026 header STATUS line, "Owner acceptance" line and the "Owner acceptance of this record" bullet.
+- Not changed: Item 026 evidence content, the SCE-002 record, P-07 to P-10, Item 009 section 7. No qualification is established.
+- Evidence limit: SCE-001 and SCE-002 are not independently verified.
+- Manifests: this run wrote a transcript, a pre-run manifest and a post-run manifest. They record the tip, file hashes, approval and result but not every Item 002 section 12.1 field. Full section 12 compliance remains NOT_PROVED.
+- Commit: the previous tip was d565625ade7cb26ef0c9efd921187035260ae548. The commit adding this note is the head of pull request 10.
+- Status: pull request 10 is a draft and not merged; no merge is authorised by this record.
+
 ## 3. V2 engineering finding disposition
 
 | Finding | Required correction | V2.1.0 treatment | Evidence still required |

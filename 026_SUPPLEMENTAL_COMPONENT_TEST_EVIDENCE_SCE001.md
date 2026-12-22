@@ -9,7 +9,7 @@ TITLE: 026_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE001
 PURPOSE: Record component-level test evidence SCE-001 (assistant-environment run of axiom_hardened); not a qualification claim
 FILE TYPE / FORMAT: Markdown
 VERSION: 0.2
-STATUS: OWNER ACCEPTANCE PENDING; component-level evidence only; merge state is recorded by Git and Item 006, not by this file
+STATUS: OWNER ACCEPTED (2026-12-22; see Owner acceptance record below); component-level evidence only; merge state is recorded by Git and Item 006, not by this file
 PROJECT: Axi0mPr1me
 OWNER: RalphCraythorne
 CREATED DATE: 2026-12-22
@@ -42,7 +42,7 @@ REVISION HISTORY: 0.1 - initial publication, commit ef1eaeb84268609b19c90cd098d5
 ~~~
 
 Document status: SUBMITTED FOR OWNER REVIEW — merge state is recorded by Git and Item 006, not by this file
-Owner acceptance: PENDING
+Owner acceptance: ACCEPTED as supplemental component-level evidence only (2026-12-22; see Owner acceptance record below)
 Proposed evidence classification: LEVEL 3 TESTED — COMPONENT SCOPE ONLY (assigned by the assessment runner; this is not an update to Item 009)
 Evidence status: FILE HASHES RECOMPUTED_ON_OWNER_MACHINE (OWNER-REPORTED)
 Test execution: IN THE ASSISTANT'S EXECUTION ENVIRONMENT — NOT RERUN BY THE OWNER
@@ -86,7 +86,7 @@ SQLite: 3.46.1
 The tests ran in the assistant's execution environment. The owner did not rerun them. Windows results for the same suite are recorded separately in Item 027.
 
 ## 5. Evidence limitations
-- Owner acceptance of this record is PENDING.
+- Owner acceptance of this record: ACCEPTED as component-level evidence only on 2026-12-22 (see Owner acceptance record below).
 - The source commit is NOT_AVAILABLE.
 - Assessment thresholds were declared after the tests were run (post hoc).
 - The evaluator was not independent: the same party built and ran the tests.
