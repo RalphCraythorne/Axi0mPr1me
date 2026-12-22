@@ -15,7 +15,7 @@ OWNER: RalphCraythorne
 CREATED DATE: 2026-12-22
 CREATED TIME: 22:21 (approximate; the first publishing transcript started 22:21:30; the exact creation time was not recorded)
 TIME ZONE: SAST (UTC+02:00)
-CREATED BY: AI assistant (Perplexity) drafted the text; RalphCraythorne ran the publishing block and committed
+CREATED BY: Drafted by an AI assistant (identity NOT_VERIFIED); published by RalphCraythorne using the publishing blocks
 GENERATOR / TOOL: Unnumbered paste-and-run PowerShell blocks (not saved; no script number, version or hash). Version 0.1: transcript Z:\__P_R_O_J_E_C_T_S__\_G_I_T_S_\_A_x_i_0_m__P_r_1_m_e__SCE_PUBLISH_20261222_LOG_20261222T222130.txt. Version 0.2: run RUN-20261222T224145, transcript Z:\__P_R_O_J_E_C_T_S__\_G_I_T_S_\_A_x_i_0_m__P_r_1_m_e__SCE_HEADER_FIX_20261222T224145_LOG.txt
 PARENT FILE ID AND VERSION: NOT_AVAILABLE (the generator was not a numbered file)
 SOURCE / ORIGIN: Figures read by the publishing block from assessment_records.json, produced by assess_axiom_hardened.py against axiom_hardened.py in the assistant execution environment; wording drafted by the AI assistant

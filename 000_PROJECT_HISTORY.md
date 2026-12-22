@@ -70,6 +70,7 @@ This is a one-time owner-directed reallocation. It is not standing permission to
 | 2026-12-22 | Expand Item 002 with run-manifest fields, paste-and-run authorisation and two-way sync test matrix | Make generated files, local execution and Git publication traceable and testable | OWNER-DIRECTED |
 | 2026-12-22 | Add supplemental component test evidence SCE-001 (Item 026) and SCE-002 (Item 027); update Items 001 and 006 | Record component-level test evidence and platform limitations without qualifying PRIME | PROPOSED — PENDING PULL REQUEST REVIEW |
 | 2026-12-22 | Correct titles, headers and status wording of Items 026 and 027; record publisher deviations from Item 002 | Meet Items 001 section 2 and 5 and Item 002 section 5 and 7; keep status text true after merge | PROPOSED — PENDING PULL REQUEST REVIEW |
+| 2026-12-22 | Append detail records for CHG-013 to CHG-015 to Item 006 and correct the creator line in Items 026 and 027 | Meet the Item 006 section 1 record fields; remove an unsupported creator attribution; state that run manifests were partial | PROPOSED — PENDING PULL REQUEST REVIEW |
 
 ## 6.1. Additional V2.1.0 aggregation clarification
 
