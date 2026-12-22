@@ -41,7 +41,7 @@ RELATED AUTHORITIES: Items 001, 002, 006, 009 (section 7 unchanged), 026, 027
 REVISION HISTORY: 0.1 - initial publication, commit ef1eaeb84268609b19c90cd098d527aa43b4b8c7, 2026-12-22, no Item 002 header; 0.2 - title, header and status wording corrected, run RUN-20261222T224145, 2026-12-22
 ~~~
 
-Document status: SUBMITTED FOR OWNER REVIEW — merge state is recorded by Git and Item 006, not by this file
+Document status: OWNER ACCEPTED (2026-12-22) AS COMPONENT-LEVEL EVIDENCE ONLY — merge state is recorded by Git and Item 006, not by this file
 Owner acceptance: ACCEPTED as supplemental component-level evidence only (2026-12-22; see Owner acceptance record below)
 Proposed evidence classification: LEVEL 3 TESTED — COMPONENT SCOPE ONLY (assigned by the assessment runner; this is not an update to Item 009)
 Evidence status: FILE HASHES RECOMPUTED_ON_OWNER_MACHINE (OWNER-REPORTED)

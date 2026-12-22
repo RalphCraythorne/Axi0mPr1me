@@ -101,6 +101,17 @@ Appended by run RUN-20261223T002130. Earlier text is not rewritten except the fo
 - Commit: the previous tip was d565625ade7cb26ef0c9efd921187035260ae548. The commit adding this note is the head of pull request 10.
 - Status: pull request 10 is a draft and not merged; no merge is authorised by this record.
 
+## 2.5 Addendum: Item 026 document status line corrected
+
+Appended by run RUN-20261223T003124. Earlier text is not rewritten except the one status line listed below.
+
+- Change: the Item 026 "Document status" line read SUBMITTED FOR OWNER REVIEW after the owner acceptance recorded in section 2.3. The words SUBMITTED FOR OWNER REVIEW were replaced with OWNER ACCEPTED (2026-12-22) AS COMPONENT-LEVEL EVIDENCE ONLY. The rest of the line, including the merge-state note, is unchanged.
+- Not changed: Item 026 evidence content and acceptance record, the SCE-002 record, P-07 to P-10, Item 009 section 7. No qualification is established.
+- Evidence limit: SCE-001 and SCE-002 are not independently verified.
+- Manifests: this run wrote a transcript, a pre-run manifest and a post-run manifest. They record the tip, file hashes, approval and result but not every Item 002 section 12.1 field. Full section 12 compliance remains NOT_PROVED.
+- Commit: the previous tip was 7d2f8336f51f67590b7dcb7c86a1e44bab29d782. The commit adding this note is the head of pull request 10.
+- Status: pull request 10 is a draft and not merged; no merge is authorised by this record.
+
 ## 3. V2 engineering finding disposition
 
 | Finding | Required correction | V2.1.0 treatment | Evidence still required |

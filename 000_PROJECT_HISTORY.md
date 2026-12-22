@@ -74,6 +74,7 @@ This is a one-time owner-directed reallocation. It is not standing permission to
 | 2026-12-22 | Append addendum to Item 006 correcting CHG-013 to CHG-015 records (commit reference, creator-line before/after, unverified reviewer statement, run manifest deviation) | Item 006 is append-only; complete the Item 006 section 1 fields and disclose that a later run wrote no manifest | PROPOSED — PENDING PULL REQUEST REVIEW |
 | 2026-12-22 | Record owner acceptance of SCE-001 as supplemental component-level evidence only (Item 006 section 2.3; Item 026 appended record) | Owner decision in working session; no qualification, no P-item change | PROPOSED — PENDING PULL REQUEST REVIEW |
 | 2026-12-22 | Correct four stale PENDING status lines for SCE-001 (Item 001 register; Item 026 header, owner acceptance line, bullet); append Item 006 section 2.4 | Stale labels contradicted the recorded acceptance | PROPOSED — PENDING PULL REQUEST REVIEW |
+| 2026-12-22 | Correct Item 026 Document status line (SUBMITTED FOR OWNER REVIEW to OWNER ACCEPTED as component-level evidence only); append Item 006 section 2.5 | Stale label contradicted the recorded acceptance | PROPOSED — PENDING PULL REQUEST REVIEW |
 
 ## 6.1. Additional V2.1.0 aggregation clarification
 
