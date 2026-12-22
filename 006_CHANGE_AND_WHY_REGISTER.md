@@ -191,3 +191,15 @@ No independent AI review is recorded as completed. No deterministic PRIME capabi
 - Tests and evidence: documentation-only update; no software tests are claimed or run by this record. GitHub read-back is the source for the merge commit, branch and retained commit sequence.
 - Authority: owner-directed documentation update, authorised by the owner's APPROVE-MERGE-RECORD instruction in conversation on 2026-12-23.
 - Status: appended on a new branch for normal pull-request review; this documentation pull request is not merged.
+
+
+## 2.7 Addendum: open-ended independent review deliverables
+
+- Change ID: CHG-017.
+- Date: 2026-12-23.
+- Source / owner instruction: owner instruction in conversation to update the review documents and push the update.
+- Files: Item 007 and Item 008 are expanded to require open-ended whole-system review, challenge of assumptions, complete replacement code where appropriate, full successor specifications where needed, reasons for improvements, reproducible tests, migration analysis and residual risks.
+- Purpose: reviewers must find faults and deliver practical corrections, not merely agree with the existing design or provide high-level comments.
+- Boundaries: reviewers may recommend changes to any design or requirement but may not modify the repository, execute destructive actions or make owner decisions. Existing ratified authority is preserved until the owner approves a versioned change.
+- Tests: documentation consistency and Git read-back checks only; no PRIME software tests are claimed.
+- Status: submitted for normal pull-request review; owner decision on any reviewer findings remains PENDING.
