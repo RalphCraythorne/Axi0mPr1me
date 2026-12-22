@@ -1,0 +1,17 @@
+{
+  "artifact": "CURN_UNIFIED_WORKBENCH_V1_3_RECONSTRUCTION",
+  "version": "1.3.0-reconstruction",
+  "origin": "new implementation from retained requirements",
+  "original_source_recovered": false,
+  "byte_identical_to_original": false,
+  "created_for": "reconstruction request",
+  "limitations": [
+    "Not the original V1.3 source archive",
+    "Feature completeness against unavailable original is UNKNOWN",
+    "No OS-level sandbox",
+    "No automatic network research",
+    "No Git checkpoint/commit/push implementation",
+    "No encrypted backup implementation",
+    "No self-healing implementation"
+  ]
+}

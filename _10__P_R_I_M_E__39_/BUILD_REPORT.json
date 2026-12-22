@@ -1,0 +1,11 @@
+{
+  "generated_by": "generate_manifest.py",
+  "timestamp": "2026-12-17T03:38:43Z",
+  "tests_executed": 188,
+  "passed": 187,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 1,
+  "placeholders": [],
+  "overall": "PARTIAL"
+}

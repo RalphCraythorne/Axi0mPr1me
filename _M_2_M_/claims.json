@@ -1,0 +1,320 @@
+[
+  {
+    "claim_id": "morph-tf-01",
+    "statement": "Morphology is the area of linguisitics focused on the formation and sound of a word",
+    "provenance": [
+      {
+        "source": "conversation_turns.txt",
+        "source_sha256": "140590179f8b4b8738e494dbbdb0aad9d00506d645055000b146e369920183bb",
+        "role": "user",
+        "locator": "turn 1, worksheet item 1"
+      },
+      {
+        "source": "conversation_turns.txt",
+        "source_sha256": "140590179f8b4b8738e494dbbdb0aad9d00506d645055000b146e369920183bb",
+        "role": "assistant",
+        "locator": "turn 1, worksheet item 1"
+      }
+    ],
+    "assertions": {
+      "user": {
+        "verdict": "false",
+        "correction": "formation and semantics"
+      },
+      "assistant": {
+        "verdict": "false",
+        "correction": "Morphology is the area of linguistics focused on the **formation and structure** of words (not sound; sound is phonology)."
+      }
+    },
+    "status": "unverified",
+    "flags": [],
+    "review_notes": []
+  },
+  {
+    "claim_id": "morph-tf-02",
+    "statement": "A word-form is a variant of a word that changes a major aspect",
+    "provenance": [
+      {
+        "source": "conversation_turns.txt",
+        "source_sha256": "140590179f8b4b8738e494dbbdb0aad9d00506d645055000b146e369920183bb",
+        "role": "user",
+        "locator": "turn 1, worksheet item 2"
+      },
+      {
+        "source": "conversation_turns.txt",
+        "source_sha256": "140590179f8b4b8738e494dbbdb0aad9d00506d645055000b146e369920183bb",
+        "role": "assistant",
+        "locator": "turn 1, worksheet item 2"
+      }
+    ],
+    "assertions": {
+      "user": {
+        "verdict": "false",
+        "correction": "minor aspect"
+      },
+      "assistant": {
+        "verdict": "false",
+        "correction": "A word-form is a variant of a word that changes a **minor/grammatical** aspect, such as tense, number, or case."
+      }
+    },
+    "status": "unverified",
+    "flags": [
+      "terminology_precision"
+    ],
+    "review_notes": [
+      "Extractor note: standard terminology uses 'grammatical' rather than 'minor' aspects (tense, number, case). Recorded for review."
+    ]
+  },
+  {
+    "claim_id": "morph-tf-03",
+    "statement": "Inflection is concerned with the relationship between word-forms and lexemes",
+    "provenance": [
+      {
+        "source": "conversation_turns.txt",
+        "source_sha256": "140590179f8b4b8738e494dbbdb0aad9d00506d645055000b146e369920183bb",
+        "role": "user",
+        "locator": "turn 1, worksheet item 3"
+      },
+      {
+        "source": "conversation_turns.txt",
+        "source_sha256": "140590179f8b4b8738e494dbbdb0aad9d00506d645055000b146e369920183bb",
+        "role": "assistant",
+        "locator": "turn 1, worksheet item 3"
+      }
+    ],
+    "assertions": {
+      "user": {
+        "verdict": "true",
+        "correction": ""
+      },
+      "assistant": {
+        "verdict": "true",
+        "correction": "Inflection concerns the relationship between word-forms and lexemes."
+      }
+    },
+    "status": "unverified",
+    "flags": [],
+    "review_notes": []
+  },
+  {
+    "claim_id": "morph-tf-04",
+    "statement": "The four properties of inflection are: configurational, agreement, inherent and transposition",
+    "provenance": [
+      {
+        "source": "conversation_turns.txt",
+        "source_sha256": "140590179f8b4b8738e494dbbdb0aad9d00506d645055000b146e369920183bb",
+        "role": "user",
+        "locator": "turn 1, worksheet item 4"
+      },
+      {
+        "source": "conversation_turns.txt",
+        "source_sha256": "140590179f8b4b8738e494dbbdb0aad9d00506d645055000b146e369920183bb",
+        "role": "assistant",
+        "locator": "turn 1, worksheet item 4"
+      }
+    ],
+    "assertions": {
+      "user": {
+        "verdict": "false",
+        "correction": "configuration, agreement, inherent and phrasal"
+      },
+      "assistant": {
+        "verdict": "false",
+        "correction": "The four properties are **configuration, agreement, inherent, and contextual inflection** (not \u201ctransposition\u201d or \u201cphrasal\u201d)."
+      }
+    },
+    "status": "unverified",
+    "flags": [],
+    "review_notes": []
+  },
+  {
+    "claim_id": "morph-tf-05",
+    "statement": "Productive derivation is thought to have both a full lexical entry (like irregular inflection) and an internal morphological structure similar to regular inflection",
+    "provenance": [
+      {
+        "source": "conversation_turns.txt",
+        "source_sha256": "140590179f8b4b8738e494dbbdb0aad9d00506d645055000b146e369920183bb",
+        "role": "user",
+        "locator": "turn 1, worksheet item 5"
+      },
+      {
+        "source": "conversation_turns.txt",
+        "source_sha256": "140590179f8b4b8738e494dbbdb0aad9d00506d645055000b146e369920183bb",
+        "role": "assistant",
+        "locator": "turn 1, worksheet item 5"
+      }
+    ],
+    "assertions": {
+      "user": {
+        "verdict": "true",
+        "correction": ""
+      },
+      "assistant": {
+        "verdict": "true",
+        "correction": "Productive derivation can have both a full lexical entry and internal morphological structure."
+      }
+    },
+    "status": "unverified",
+    "flags": [],
+    "review_notes": []
+  },
+  {
+    "claim_id": "morph-tf-06",
+    "statement": "Everyone is in agreement on how verbs are processed in the English language",
+    "provenance": [
+      {
+        "source": "conversation_turns.txt",
+        "source_sha256": "140590179f8b4b8738e494dbbdb0aad9d00506d645055000b146e369920183bb",
+        "role": "user",
+        "locator": "turn 1, worksheet item 6"
+      },
+      {
+        "source": "conversation_turns.txt",
+        "source_sha256": "140590179f8b4b8738e494dbbdb0aad9d00506d645055000b146e369920183bb",
+        "role": "assistant",
+        "locator": "turn 1, worksheet item 6"
+      }
+    ],
+    "assertions": {
+      "user": {
+        "verdict": "false",
+        "correction": "this is the issue termed the Past tense debate, with a dual mechanism model vs. connectionist model approach"
+      },
+      "assistant": {
+        "verdict": "false",
+        "correction": "There is no universal agreement; this is the **past-tense debate**, contrasting dual-mechanism and connectionist/single-mechanism accounts."
+      }
+    },
+    "status": "unverified",
+    "flags": [],
+    "review_notes": []
+  },
+  {
+    "claim_id": "morph-tf-07",
+    "statement": "The dual-mechanism model is a hybrid between the connectionist model approach of McClelland and the rule-based model of Chomsky",
+    "provenance": [
+      {
+        "source": "conversation_turns.txt",
+        "source_sha256": "140590179f8b4b8738e494dbbdb0aad9d00506d645055000b146e369920183bb",
+        "role": "user",
+        "locator": "turn 1, worksheet item 7"
+      },
+      {
+        "source": "conversation_turns.txt",
+        "source_sha256": "140590179f8b4b8738e494dbbdb0aad9d00506d645055000b146e369920183bb",
+        "role": "assistant",
+        "locator": "turn 1, worksheet item 7"
+      }
+    ],
+    "assertions": {
+      "user": {
+        "verdict": "true",
+        "correction": ""
+      },
+      "assistant": {
+        "verdict": "true",
+        "correction": "The dual-mechanism model combines rule-based processing for regular forms with stored/associative processing for irregular forms."
+      }
+    },
+    "status": "unverified",
+    "flags": [],
+    "review_notes": []
+  },
+  {
+    "claim_id": "morph-tf-08",
+    "statement": "There is some problems surfacing around the evidence initially used to support the dual-mechanism approach",
+    "provenance": [
+      {
+        "source": "conversation_turns.txt",
+        "source_sha256": "140590179f8b4b8738e494dbbdb0aad9d00506d645055000b146e369920183bb",
+        "role": "user",
+        "locator": "turn 1, worksheet item 8"
+      },
+      {
+        "source": "conversation_turns.txt",
+        "source_sha256": "140590179f8b4b8738e494dbbdb0aad9d00506d645055000b146e369920183bb",
+        "role": "assistant",
+        "locator": "turn 1, worksheet item 8"
+      }
+    ],
+    "assertions": {
+      "user": {
+        "verdict": "true",
+        "correction": ""
+      },
+      "assistant": {
+        "verdict": "true",
+        "correction": "Some evidence initially used to support the dual-mechanism approach has been questioned."
+      }
+    },
+    "status": "unverified",
+    "flags": [],
+    "review_notes": []
+  },
+  {
+    "claim_id": "morph-tf-09",
+    "statement": "Language Processing relies more heavily on morphological decomposition in second language learners",
+    "provenance": [
+      {
+        "source": "conversation_turns.txt",
+        "source_sha256": "140590179f8b4b8738e494dbbdb0aad9d00506d645055000b146e369920183bb",
+        "role": "user",
+        "locator": "turn 1, worksheet item 9"
+      },
+      {
+        "source": "conversation_turns.txt",
+        "source_sha256": "140590179f8b4b8738e494dbbdb0aad9d00506d645055000b146e369920183bb",
+        "role": "assistant",
+        "locator": "turn 1, worksheet item 9"
+      }
+    ],
+    "assertions": {
+      "user": {
+        "verdict": "false",
+        "correction": "L2 learners rely mainly on lexical storage"
+      },
+      "assistant": {
+        "verdict": "false",
+        "correction": "Second-language learners often rely **more heavily on morphological decomposition**, not mainly on lexical storage."
+      }
+    },
+    "status": "unverified",
+    "flags": [
+      "verdict_correction_tension"
+    ],
+    "review_notes": [
+      "Extractor note: the assistant verdict says False, but the correction text argues L2 learners DO rely more on morphological decomposition, which supports the original statement. Flagged for review; not corrected in place."
+    ]
+  },
+  {
+    "claim_id": "morph-tf-10",
+    "statement": "In native speakers non-productive derivational processing parallels that of irregular inflection",
+    "provenance": [
+      {
+        "source": "conversation_turns.txt",
+        "source_sha256": "140590179f8b4b8738e494dbbdb0aad9d00506d645055000b146e369920183bb",
+        "role": "user",
+        "locator": "turn 1, worksheet item 10"
+      },
+      {
+        "source": "conversation_turns.txt",
+        "source_sha256": "140590179f8b4b8738e494dbbdb0aad9d00506d645055000b146e369920183bb",
+        "role": "assistant",
+        "locator": "turn 1, worksheet item 10"
+      }
+    ],
+    "assertions": {
+      "user": {
+        "verdict": "true",
+        "correction": ""
+      },
+      "assistant": {
+        "verdict": "true",
+        "correction": "In native speakers, non-productive derivational processing can parallel irregular inflection because both are often lexically stored."
+      }
+    },
+    "status": "unverified",
+    "flags": [],
+    "review_notes": []
+  }
+]
