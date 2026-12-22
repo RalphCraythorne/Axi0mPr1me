@@ -26,6 +26,8 @@ Every material change to a specification, project instruction, numbered file, sc
 | CHG-010 | 2026-12-22 | 010, 013 | Correct stale authority and repository-path references | Remove obsolete claims | OWNER-DIRECTED |
 | CHG-011 | 2026-12-22 | 002 | Add complete run-manifest fields, paste-and-run authorisation and explicit two-way sync test matrix | Ensure generated files, local execution and Git publication are fully traceable | OWNER-DIRECTED |
 | CHG-012 | 2026-12-22 | 005 | Clarify that an unproven mandatory/triggered-conditional position fails a sealed run, while claim-scoped failure produces PARTIAL | Prevent a mandatory execution gap from being misclassified as merely partial | OWNER-DIRECTED TECHNICAL CORRECTION |
+| CHG-013 | 2026-12-22 | 026, 000, 001, 006 | Add SCE-001 supplemental component test evidence (assistant-environment run); owner acceptance pending | Retain component-level evidence without qualifying PRIME, MSSV2 or the repository | PROPOSED — PENDING PULL REQUEST REVIEW |
+| CHG-014 | 2026-12-22 | 027, 000, 001, 006 | Add SCE-002 supplemental component test evidence (Windows original and patched runs); owner-accepted as component-level evidence only | Preserve Run A failures, patched-test provenance, skipped tests and limitations separately | PROPOSED — PENDING PULL REQUEST REVIEW |
 
 ## 3. V2 engineering finding disposition
 

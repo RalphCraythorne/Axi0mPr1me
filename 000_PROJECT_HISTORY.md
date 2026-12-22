@@ -28,6 +28,7 @@ Axi0mPr1me is the system being specified and built. The master specification def
 | 013 | Source-image provenance |
 | 018–024 | Historical source documents and reviews |
 | 025 | Two-way Git controller source; not qualified |
+| 026–027 | Supplemental component test evidence SCE-001 and SCE-002; component-level only; not qualified |
 
 ## 3. Version history
 
@@ -67,6 +68,7 @@ This is a one-time owner-directed reallocation. It is not standing permission to
 | Date | Change | Reason | Status |
 |---|---|---|---|
 | 2026-12-22 | Expand Item 002 with run-manifest fields, paste-and-run authorisation and two-way sync test matrix | Make generated files, local execution and Git publication traceable and testable | OWNER-DIRECTED |
+| 2026-12-22 | Add supplemental component test evidence SCE-001 (Item 026) and SCE-002 (Item 027); update Items 001 and 006 | Record component-level test evidence and platform limitations without qualifying PRIME | PROPOSED — PENDING PULL REQUEST REVIEW |
 
 ## 6.1. Additional V2.1.0 aggregation clarification
 
