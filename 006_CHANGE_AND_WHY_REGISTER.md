@@ -68,6 +68,17 @@ Added by correction run RUN-20261222T225015 as an appended record. The table row
 - Commit: de4e0e26c0779f5070d13a241a5356a0f881335f; the commit that adds this detail record is the head of PR 10 (a file cannot contain the hash of its own commit).
 - Status: PROPOSED; deviations NOT WAIVED; draft pull request not merged at the time of this record.
 
+## 2.2 Addendum to CHG-013 to CHG-015
+
+Appended by correction run RUN-20261222T225401. Earlier text is not rewritten; this addendum corrects and completes it.
+
+- Commit reference: commit 8b1eec57f2ccbb38472da0734db9bca5b6438140 added the section 2.1 detail records and corrected the CREATED BY line in Items 026 and 027. A file cannot contain the hash of the commit that adds it, so this addendum records the previous commit. The commit adding this addendum is the head of pull request 10.
+- CHG-015 before / after, creator line: before, Items 026 and 027 stated that a named assistant product drafted the text. After, they state "Drafted by an AI assistant (identity NOT_VERIFIED); published by RalphCraythorne using the publishing blocks". Reason: the named attribution is not supported by evidence retained in the repository or the transcripts.
+- Correction to the section 2.1 CHG-015 tests-and-evidence line: its statement that the branch tip, counts and blobs were checked by a separate party using GitHub is NOT_VERIFIED. No named evidence reference was retained. The verified evidence for this change set is the Git output in the retained run transcripts.
+- Run manifest deviation for run RUN-20261222T225015 (commit 8b1eec57f2ccbb38472da0734db9bca5b6438140): that run wrote a transcript but no pre-run or post-run manifest, so it did not meet Item 002 sections 8 and 12. The earlier run RUN-20261222T224145 wrote partial manifests only. The run that appends this addendum writes pre-run and post-run manifests with an inventory (sizes and SHA-256 values), planned actions, approval state, old and new paths, tests, recovery instructions and the commit, push and read-back state. It is still an unsaved, unnumbered paste block with no script ID or script hash, so full compliance with Item 002 section 12 remains NOT_PROVED.
+- Rollback: the checked-rollback code in the run that wrote section 2.1 was not exercised by that run. Its failure-recovery behaviour is NOT_TESTED.
+- Status: PROPOSED; deviations NOT WAIVED by the owner; owner acceptance of Item 026 PENDING; draft pull request not merged at the time of this record.
+
 ## 3. V2 engineering finding disposition
 
 | Finding | Required correction | V2.1.0 treatment | Evidence still required |
