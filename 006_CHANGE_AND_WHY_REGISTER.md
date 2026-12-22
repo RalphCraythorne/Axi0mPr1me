@@ -175,3 +175,19 @@ No independent AI review is recorded as completed. No deterministic PRIME capabi
 | Status | PASS / FAIL / PARTIAL / BLOCKED / NOT_TESTED / NOT_PROVED |
 
 **End of Item 006.**
+
+
+## 2.6 Addendum: PR #10 merge recorded (documentation-only)
+
+- Change ID: CHG-016.
+- Date/time: 2026-12-23; merged at 2026-12-22 22:35:50 UTC (2026-12-23 00:35:50 SAST).
+- Owner instruction/source: owner approval was given by Ralph Craythorne in conversation on 2026-12-23. GitHub's timeline shows Ralph Craythorne marked PR #10 ready for review and performed the merge. GitHub records no separate review event; the submitted-review list contains zero reviews. This is not described as a GitHub approval.
+- Files and sections: append this record to Item 006 and one corresponding history line to Item 000 only. No other project file is changed by this documentation update.
+- Merge: PR #10 was merged using Create a merge commit. Merge commit: bf7ffbb53789d617764ccdef5af790547edd7e99. The main branch points to this merge commit.
+- Original commits retained, in order: ef1eaeb84268609b19c90cd098d527aa43b4b8c7; de4e0e26c0779f5070d13a241a5356a0f881335f; 8b1eec57f2ccbb38472da0734db9bca5b6438140; 969001c2e5030a296ab3f61ee81543e8e79af3b0; d565625ade7cb26ef0c9efd921187035260ae548; 7d2f8336f51f67590b7dcb7c86a1e44bab29d782; ca51e9fe322f1ae71c2512dd4b070ed24ac0b343.
+- Branch: docs/axiomprime-sce-evidence-items-026-027-20261222 remains present. It is not to be deleted and has not been deleted.
+- Historical accuracy: earlier statements that PR #10 was a draft or unmerged were true when written. They are retained unchanged as historical records; this addendum records the later merge and does not rewrite those statements.
+- Evidence status unchanged: SCE-001 and SCE-002 remain supplemental, component-level evidence only and are not independently verified. P-07 and P-09 remain OPEN; P-08 and P-10 remain not approved. Item 002 section 12 compliance remains NOT_PROVED. PRIME, MSSV2, the repository and any reference implementation remain NOT qualified. Item 009 section 7 is unchanged.
+- Tests and evidence: documentation-only update; no software tests are claimed or run by this record. GitHub read-back is the source for the merge commit, branch and retained commit sequence.
+- Authority: owner-directed documentation update, authorised by the owner's APPROVE-MERGE-RECORD instruction in conversation on 2026-12-23.
+- Status: appended on a new branch for normal pull-request review; this documentation pull request is not merged.
