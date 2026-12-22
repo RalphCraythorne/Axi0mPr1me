@@ -96,3 +96,7 @@ The tests ran in the assistant's execution environment. The owner did not rerun 
 - Soak and mutation-check results reported during the work were not retained and are excluded from this record.
 - The Level 3 classifications were assigned by the assessment runner. They do not update Item 009 and do not mean PRIME was assessed at Level 3.
 - This evidence is component-level and does not establish PRIME or MSSV2 qualification.
+
+## Owner acceptance record (appended 2026-12-22)
+
+The owner accepted SCE-001 as supplemental, component-level evidence only, by instruction in the working session followed by the typed token ACCEPT-SCE001. This record supersedes any earlier PENDING acceptance status in this file. It does not approve or incorporate P-08 or P-10, does not close P-07 or P-09, does not change Item 009 section 7, and does not establish PRIME, MSSV2, repository or complete-reference-implementation qualification. SCE-001 was not independently verified by this record. See Item 006 section 2.3.

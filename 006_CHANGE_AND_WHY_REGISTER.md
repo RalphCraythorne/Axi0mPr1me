@@ -79,6 +79,17 @@ Appended by correction run RUN-20261222T225401. Earlier text is not rewritten; t
 - Rollback: the checked-rollback code in the run that wrote section 2.1 was not exercised by that run. Its failure-recovery behaviour is NOT_TESTED.
 - Status: PROPOSED; deviations NOT WAIVED by the owner; owner acceptance of Item 026 PENDING; draft pull request not merged at the time of this record.
 
+## 2.3 Addendum: owner acceptance of SCE-001
+
+Appended by run RUN-20261222T235108. Earlier text is not rewritten.
+
+- Decision: the owner accepted SCE-001 as supplemental, component-level evidence only, by instruction in the working session on 2026-12-22 (SAST), followed by the typed approval token ACCEPT-SCE001.
+- Scope limit: this acceptance does not approve or incorporate P-08 or P-10, does not close P-07 or P-09 (both remain OPEN), does not change Item 009 section 7, and does not establish PRIME, MSSV2, repository or complete-reference-implementation qualification.
+- Evidence limit: SCE-001 was not independently verified by this run. SCE-002 remains supplemental component-level evidence only, not independently verified, source commit NOT_AVAILABLE.
+- Tests and evidence: no software tests. This run wrote a transcript only; no pre-run or post-run manifest was written, so it did not meet Item 002 sections 8 and 12. Compliance with section 12 remains NOT_PROVED.
+- Commit: the previous tip was 969001c2e5030a296ab3f61ee81543e8e79af3b0. The commit adding this note is the head of pull request 10.
+- Status: pull request 10 is a draft and not merged; no merge is authorised by this record.
+
 ## 3. V2 engineering finding disposition
 
 | Finding | Required correction | V2.1.0 treatment | Evidence still required |
