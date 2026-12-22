@@ -91,3 +91,6 @@ The local Windows working copy has not been inspected or changed in this reposit
 **End of Item 000.**
 
 - 2026-12-23 | Record PR #10's Create a merge commit at 2026-12-22 22:35:50 UTC (2026-12-23 00:35:50 SAST), merge commit `bf7ffbb53789d617764ccdef5af790547edd7e99`, and retained original commit chain; earlier draft/unmerged statements remain unchanged as historically true when written; evidence and qualification status remain unchanged (see Item 006 §2.6). | Preserve an accurate merge history without upgrading evidence or qualification | APPENDED FOR PULL REQUEST REVIEW
+
+
+- 2026-12-23 — CHG-017: Expanded Items 007 and 008 so independent reviewers can challenge the whole PRIME design, identify faults, supply complete improved code and successor documents where appropriate, explain why changes are better, and provide reproducible test evidence. Reviewers cannot change the repository or make owner decisions.
