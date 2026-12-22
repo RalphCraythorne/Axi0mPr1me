@@ -1,6 +1,47 @@
-# PROPOSED ITEM 026 — SCE-001 SUPPLEMENTAL COMPONENT TEST EVIDENCE (ASSISTANT-ENVIRONMENT RUN)
+# 026_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE001
 
-Document status: PROPOSED IN PULL REQUEST — NOT MERGED
+## File header (Item 002 section 5)
+
+~~~text
+FILE ID: 026
+CANONICAL FILENAME: 026_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE001.md
+TITLE: 026_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE001
+PURPOSE: Record component-level test evidence SCE-001 (assistant-environment run of axiom_hardened); not a qualification claim
+FILE TYPE / FORMAT: Markdown
+VERSION: 0.2
+STATUS: OWNER ACCEPTANCE PENDING; component-level evidence only; merge state is recorded by Git and Item 006, not by this file
+PROJECT: Axi0mPr1me
+OWNER: RalphCraythorne
+CREATED DATE: 2026-12-22
+CREATED TIME: 22:21 (approximate; the first publishing transcript started 22:21:30; the exact creation time was not recorded)
+TIME ZONE: SAST (UTC+02:00)
+CREATED BY: AI assistant (Perplexity) drafted the text; RalphCraythorne ran the publishing block and committed
+GENERATOR / TOOL: Unnumbered paste-and-run PowerShell blocks (not saved; no script number, version or hash). Version 0.1: transcript Z:\__P_R_O_J_E_C_T_S__\_G_I_T_S_\_A_x_i_0_m__P_r_1_m_e__SCE_PUBLISH_20261222_LOG_20261222T222130.txt. Version 0.2: run RUN-20261222T224145, transcript Z:\__P_R_O_J_E_C_T_S__\_G_I_T_S_\_A_x_i_0_m__P_r_1_m_e__SCE_HEADER_FIX_20261222T224145_LOG.txt
+PARENT FILE ID AND VERSION: NOT_AVAILABLE (the generator was not a numbered file)
+SOURCE / ORIGIN: Figures read by the publishing block from assessment_records.json, produced by assess_axiom_hardened.py against axiom_hardened.py in the assistant execution environment; wording drafted by the AI assistant
+INPUT FILES AND VERSIONS: assessment_records.json, assess_axiom_hardened.py, axiom_hardened.py and the original test_axiom_hardened.py; full SHA-256 values are in section 3 of the body
+LOCAL ABSOLUTE PATH: Z:\__P_R_O_J_E_C_T_S__\_G_I_T_S_\_A_x_i_0_m__P_r_1_m_e__SCE_PUBLISH_20261222\026_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE001.md (publishing workspace clone, not the original working folder)
+GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
+GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me.git
+GIT BRANCH: docs/axiomprime-sce-evidence-items-026-027-20261222
+GIT RELATIVE PATH: 026_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE001.md (intended path: repository root)
+GIT COMMIT: Version 0.1: ef1eaeb84268609b19c90cd098d527aa43b4b8c7. Version 0.2: NOT_VERIFIED_IN_FILE (a file cannot contain the hash of the commit that contains it); see the pull request and Item 006 CHG-015
+GIT PUBLICATION STATUS: Version 0.1: pushed and read back by Git blob ID. Version 0.2: see the pull request. This file does not record merge state.
+DEPENDENCIES: None at runtime (documentation record)
+WHAT THIS FILE DOES: Records the 330-execution, 25,770-assertion assessment results and their limitations; makes no qualification claim
+WHAT EACH PART DOES: Section 1 scope; section 2 results; section 3 evidence files and hashes; section 4 runner-recorded environment; section 5 limitations
+FILES CREATED OR MODIFIED: NOT_APPLICABLE (record, not a generator)
+FILES READ: NOT_APPLICABLE (record, not a generator); the publishing blocks read the input files listed above
+FILES NEVER TOUCHED: NOT_APPLICABLE (record, not a generator)
+SIDE EFFECTS: NONE (document)
+SECURITY / CREDENTIAL RULES: No credentials in this file; the remote URL is recorded without credentials
+VALIDATION / TESTS: Totals cross-checked by the publishing block against assessment_records.json before writing; version 0.1 read back from the remote by Git blob ID (81ee625203a240b0325242922f455a6b0c0ddf81); version 0.2 read-back is reported in the correction transcript; no independent review
+KNOWN LIMITATIONS: See the limitations section in the body. The publishing blocks were unnumbered paste-and-run blocks; the first wrote no run ID or run manifest and no Item 002 section 13 end report. See Item 006 CHG-015.
+RELATED AUTHORITIES: Items 001, 002, 006, 009 (section 7 unchanged), 026, 027
+REVISION HISTORY: 0.1 - initial publication, commit ef1eaeb84268609b19c90cd098d527aa43b4b8c7, 2026-12-22, no Item 002 header; 0.2 - title, header and status wording corrected, run RUN-20261222T224145, 2026-12-22
+~~~
+
+Document status: SUBMITTED FOR OWNER REVIEW — merge state is recorded by Git and Item 006, not by this file
 Owner acceptance: PENDING
 Proposed evidence classification: LEVEL 3 TESTED — COMPONENT SCOPE ONLY (assigned by the assessment runner; this is not an update to Item 009)
 Evidence status: FILE HASHES RECOMPUTED_ON_OWNER_MACHINE (OWNER-REPORTED)

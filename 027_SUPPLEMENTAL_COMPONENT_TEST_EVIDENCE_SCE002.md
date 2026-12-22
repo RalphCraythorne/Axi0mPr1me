@@ -1,8 +1,49 @@
-# PROPOSED ITEM 027 — SCE-002 SUPPLEMENTAL COMPONENT TEST EVIDENCE (WINDOWS)
+# 027_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE002
 
-Document status: PROPOSED IN PULL REQUEST — NOT MERGED
+## File header (Item 002 section 5)
+
+~~~text
+FILE ID: 027
+CANONICAL FILENAME: 027_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE002.md
+TITLE: 027_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE002
+PURPOSE: Record component-level Windows test evidence SCE-002 (original and patched test runs); not a qualification claim
+FILE TYPE / FORMAT: Markdown
+VERSION: 0.2
+STATUS: ACCEPTED AS COMPONENT-LEVEL EVIDENCE ONLY (owner confirmation 2026-12-22); merge state is recorded by Git and Item 006, not by this file
+PROJECT: Axi0mPr1me
+OWNER: RalphCraythorne
+CREATED DATE: 2026-12-22
+CREATED TIME: 22:21 (approximate; the first publishing transcript started 22:21:30; the exact creation time was not recorded)
+TIME ZONE: SAST (UTC+02:00)
+CREATED BY: AI assistant (Perplexity) drafted the text; RalphCraythorne ran the publishing block and committed
+GENERATOR / TOOL: Unnumbered paste-and-run PowerShell blocks (not saved; no script number, version or hash). Version 0.1: transcript Z:\__P_R_O_J_E_C_T_S__\_G_I_T_S_\_A_x_i_0_m__P_r_1_m_e__SCE_PUBLISH_20261222_LOG_20261222T222130.txt. Version 0.2: run RUN-20261222T224145, transcript Z:\__P_R_O_J_E_C_T_S__\_G_I_T_S_\_A_x_i_0_m__P_r_1_m_e__SCE_HEADER_FIX_20261222T224145_LOG.txt
+PARENT FILE ID AND VERSION: NOT_AVAILABLE (the generator was not a numbered file)
+SOURCE / ORIGIN: Owner-reported Windows runs and hash recomputations (build 10.0.22000, Python 3.11.9, SQLite 3.45.1); patched test reconstructed by the AI assistant; wording drafted by the AI assistant
+INPUT FILES AND VERSIONS: axiom_hardened.py, assess_axiom_hardened.py, the original and patched test_axiom_hardened.py and six Windows evidence files; full SHA-256 values are in sections 1, 4 and 5 of the body
+LOCAL ABSOLUTE PATH: Z:\__P_R_O_J_E_C_T_S__\_G_I_T_S_\_A_x_i_0_m__P_r_1_m_e__SCE_PUBLISH_20261222\027_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE002.md (publishing workspace clone, not the original working folder)
+GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
+GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me.git
+GIT BRANCH: docs/axiomprime-sce-evidence-items-026-027-20261222
+GIT RELATIVE PATH: 027_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE002.md (intended path: repository root)
+GIT COMMIT: Version 0.1: ef1eaeb84268609b19c90cd098d527aa43b4b8c7. Version 0.2: NOT_VERIFIED_IN_FILE (a file cannot contain the hash of the commit that contains it); see the pull request and Item 006 CHG-015
+GIT PUBLICATION STATUS: Version 0.1: pushed and read back by Git blob ID. Version 0.2: see the pull request. This file does not record merge state.
+DEPENDENCIES: None at runtime (documentation record)
+WHAT THIS FILE DOES: Records original (Run A) and patched (Run B) Windows results, skipped tests, limitations, hashes and the reconstruction diff; makes no qualification claim
+WHAT EACH PART DOES: Sections 1-2 scope and results; 3 skipped tests; 4 test-file preservation and diff; 5 evidence-file hashes; 6 limitations; 7 owner decisions and proposal status; 8 numbering and publication route; 9 final disposition
+FILES CREATED OR MODIFIED: NOT_APPLICABLE (record, not a generator)
+FILES READ: NOT_APPLICABLE (record, not a generator); the publishing blocks read the input files listed above
+FILES NEVER TOUCHED: NOT_APPLICABLE (record, not a generator)
+SIDE EFFECTS: NONE (document)
+SECURITY / CREDENTIAL RULES: No credentials in this file; the remote URL is recorded without credentials
+VALIDATION / TESTS: Owner-machine hash recomputation reported by the owner; patched-test reconstruction byte-identity check; version 0.1 read back from the remote by Git blob ID (b7eae5d03fdc141c81592b76a5f959727028c0cf); version 0.2 read-back is reported in the correction transcript; not independently verified
+KNOWN LIMITATIONS: See the limitations section in the body. The publishing blocks were unnumbered paste-and-run blocks; the first wrote no run ID or run manifest and no Item 002 section 13 end report. See Item 006 CHG-015.
+RELATED AUTHORITIES: Items 001, 002, 006, 009 (section 7 unchanged), 026, 027
+REVISION HISTORY: 0.1 - initial publication, commit ef1eaeb84268609b19c90cd098d527aa43b4b8c7, 2026-12-22, no Item 002 header; 0.2 - title, header and status wording corrected, run RUN-20261222T224145, 2026-12-22
+~~~
+
+Document status: SUBMITTED FOR OWNER REVIEW — merge state is recorded by Git and Item 006, not by this file
 Evidence acceptance: ACCEPTED — COMPONENT-LEVEL TEST EVIDENCE ONLY (owner confirmation, 22 December 2026)
-Publication status: WORKING BRANCH AND PULL REQUEST ONLY — NOT MERGED TO main
+Publication status: PULL REQUEST ROUTE ONLY — no direct push to main; merge requires owner approval; merge state is recorded by Git and Item 006
 Evidence status: RECOMPUTED_ON_OWNER_MACHINE — NOT_INDEPENDENTLY_VERIFIED
 Project qualification: UNCHANGED
 Item 009 §7: UNCHANGED
@@ -126,6 +167,6 @@ Publication route: working branch and pull request only. This record does not au
 | P-07, P-09 | OPEN |
 | P-08, P-10 | SCOPE_CONFIRMED; not approved; not incorporated |
 | PRIME, MSSV2, repository qualification | NOT_PROVED |
-| Publication | Pull-request branch only; NOT MERGED |
+| Publication | Pull-request route only; merge state is recorded by Git and Item 006 |
 
 Final owner disposition: SCE-002 is accepted as supplemental component-level test evidence only. Its original and patched Windows results, skipped tests, limitations, hashes and reconstruction diff must remain separately recorded. This acceptance does not alter Item 009 §7 and does not qualify PRIME, MSSV2, the repository, or the reference implementation as a complete system.
