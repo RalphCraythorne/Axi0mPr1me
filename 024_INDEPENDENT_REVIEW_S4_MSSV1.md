@@ -1,7 +1,10 @@
-# Axi0mPr1me — Master Specification
+> **Current repository path:** `024_INDEPENDENT_REVIEW_S4_MSSV1.md`  
+> **Historical content:** retained as source evidence; path references updated only.
 
-**Document type:** Normative system architecture and conformance specification  
-**Version:** 1.0.1  
+# INDEPENDENT REVIEW S4 — MSSV1 SOURCE
+
+**Document type:** Historical reviewer source — normative system architecture and conformance specification  
+**Version:** MSSV1 (specification text version 1.0.1)  
 **Revision baseline:** v1.0.0 (not approved; this revision corrects identified defects). A reviewer reports that the baseline is `10-PRIME-39_MASTER_SPECIFICATION.md` on `main` of `RalphCraythorne/10-PRIME-39` (Git blob `7329e993a70a1908f3bd1ead85110df785825c40335106cdb9c9c3568d46e957`). This revision has not independently verified that identity.  
 **Revision line:** this file is the single v1.0.1 revision. It supersedes the earlier text of v1.0.1 whose SHA-256 was `d65608955d641bb941c23382b912bd51bd017e037ec63b6bd21c2edfe03654db` (80,883 bytes).  
 **Status:** PROPOSED — awaiting approval. This document is NOT the final authority.  

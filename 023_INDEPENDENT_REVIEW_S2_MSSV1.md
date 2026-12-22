@@ -1,7 +1,10 @@
-# Axi0mPr1me — Master Specification
+> **Current repository path:** `023_INDEPENDENT_REVIEW_S2_MSSV1.md`  
+> **Historical content:** retained as source evidence; path references updated only.
 
-**Document type:** Normative system architecture and conformance specification  
-**Version:** 1.0.1  
+# INDEPENDENT REVIEW S2 — MSSV1 SOURCE
+
+**Document type:** Historical reviewer source — normative system architecture and conformance specification  
+**Version:** MSSV1 (specification text version 1.0.1)  
 **Revision baseline:** v1.0.0 (not approved; this revision corrects identified defects)  
 **Status:** PROPOSED — awaiting approval. This document is NOT the final authority.  
 **Implementation status:** NOT ASSESSED against v1.0.1. Findings about existing code are unverified and are not part of this specification.  

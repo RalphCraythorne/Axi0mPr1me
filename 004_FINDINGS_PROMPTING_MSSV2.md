@@ -1,34 +1,34 @@
-# Axi0mPr1me — Master Specification Findings Prompting Version 2
+# MASTER SPECIFICATION FINDINGS PROMPTING MSSV2
 
-**Repository item:** 4  
-**Short reference:** `FND-V1.0.1`  
+**Repository item:** 004  
+**Short reference:** `MSSV1_FINDINGS_PROMPTING_MSSV2`  
 **Status:** Historical findings; not a specification
 
 
 **Document number:** 02  
 **Document name:** Axi0mPr1me Master Specification — Findings Prompting Version 2  
-**Related master document:** 3_OLD_MASTER_SYSTEM_SPECIFICATION_V1_0_1_LAST_APPROVED_BUILD_BASELINE__MSS_V1_0_1.md  
-**Source version:** 1.0.1  
-**Target version:** 2.0.0  
-**Status:** ENGINEERING FINDINGS — VERSION 2 PROMOTION BASIS  
+**Related master document:** 003_MASTER_SYSTEM_SPECIFICATION_MSSV1.md  
+**Source specification:** MSSV1  
+**Target specification:** MSSV2  
+**Status:** HISTORICAL ENGINEERING FINDINGS — MSSV1 TO MSSV2 PROMOTION BASIS  
 **Evidence cut-off:** 2026-12-21
 
 ---
 
 ## 1. Purpose
 
-This document records why the existing Axi0mPr1me Master Specification v1.0.1 requires a successor version. It is a findings and change-rationale document, not a replacement specification. It preserves the distinction between:
+The filename is intentional: 004_FINDINGS_PROMPTING_MSSV2.md means “findings that prompted MSSV2”. MSSV2 identifies the successor these findings prompted; this file is not the V2 specification and is not a findings report produced after V2. This document records why the existing Axi0mPr1me Master Specification V1 requires a successor version. It is a findings and change-rationale document, not a replacement specification. It preserves the distinction between:
 
 - requirements explicitly stated in v1.0.1;
 - gaps or ambiguities found during review;
-- engineering resolutions proposed for v2.0.0 DRAFT;
+- engineering resolutions proposed for V2 DRAFT;
 - items that remain unqualified and require implementation or independent testing.
 
-The source master is retained unchanged as Item 3 (MSS-V1.0.1). The successor master is Item 5 (MSS-V2.0.0-DRAFT) in the version sequence, and this findings document is placed between them to make the promotion rationale auditable.
+The source master is retained unchanged as Item 003 (MSSV1). The successor master is Item 005 (MSSV2). This findings document sits between V1 and V2 so the promotion rationale is auditable. It is explanatory, not normative.
 
 ## 2. Principal finding
 
-Version 1.0.1 is a substantial build baseline, but it leaves several system behaviours dependent on interpretation or on controlled artefacts that are not yet populated and approved. A successor is needed to make the operational contract more deterministic and to prevent an implementation from silently filling gaps with assumptions.
+Version 1 is a substantial build baseline, but it leaves several system behaviours dependent on interpretation or on controlled artefacts that are not yet populated and approved. A successor is needed to make the operational contract more deterministic and to prevent an implementation from silently filling gaps with assumptions.
 
 The promotion is not evidence that the software is implemented, qualified, production-authorised, or generally intelligent.
 
@@ -135,17 +135,22 @@ Version 2 is to add or consolidate:
 
 ## 6. Promotion decision
 
-**Decision:** Prepare Master Specification Version 2.0.0 DRAFT as a successor engineering baseline, preserving Version 1.0.1 as an immutable historical source.
+**Decision:** Prepare Master Specification Version 2 DRAFT as a successor engineering baseline, preserving Version 1.0.1 as an immutable historical source.
 
-**Version 2 status:** DRAFT — ENGINEERING RESOLUTIONS INCORPORATED; NOT RATIFIED; NOT IMPLEMENTATION-QUALIFIED.
+**Historical status at the time this findings document was written:** MSSV2 was DRAFT — ENGINEERING RESOLUTIONS INCORPORATED; NOT RATIFIED; NOT IMPLEMENTATION-QUALIFIED. **Current status:** Item 005 (`MSSV2`) is owner-ratified and is the operative authority; implementation qualification remains separate.
 
 The Version 2 master must explicitly identify which clauses are inherited unchanged, which clauses are clarified, and which clauses are superseded. No silent change is permitted.
 
 ## 7. Document sequence
 
-1. Item 3 (MSS-V1.0.1) — Axi0mPr1me Master Specification v1.0.1.
-2. Item 4 (FND-V1.0.1) — Findings prompting promotion from v1.0.1 to v2.0.0 DRAFT.
-3. Item 5 (MSS-V2.0.0-DRAFT) — Axi0mPr1me Master Specification v2.0.0 DRAFT.
-4. Item 6 (FND-V2-DOMAIN) — Findings arising from the v2.0.0 DRAFT domain/family completeness review.
+1. Item 003 (`MSSV1`) — predecessor Master System Specification.
+2. Item 004 (`MSSV1_FINDINGS_PROMPTING_MSSV2`) — findings explaining why the successor was required.
+3. Item 005 (`MSSV2`) — successor Master System Specification and current operative authority.
+4. Item 006 — domain, family and activation-matrix findings arising from the MSSV2 review.
 
-This file is Item 4 (FND-V1.0.1) in that sequence.
+This file is Item 004 (`MSSV1_FINDINGS_PROMPTING_MSSV2`) in that sequence.
+
+
+## 8. Filename meaning — explicit clarification
+
+004_FINDINGS_PROMPTING_MSSV2.md is the permanent filename. “FINDINGS_PROMPTING_MSSV2” means findings that prompted the creation of MSSV2. The source is MSSV1; the intended successor is MSSV2. Do not rename this file to imply that it is the V2 specification or that its findings were produced after V2.

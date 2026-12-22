@@ -1,3 +1,6 @@
+> **Current repository path:** `022_GIT_CORRECTION_REVIEW_2026_12_20.md`  
+> **Historical content:** retained as source evidence; path references updated only.
+
 # Axi0mPr1me Git Correction Report — 2026-12-20
 
 ## 1. Review target

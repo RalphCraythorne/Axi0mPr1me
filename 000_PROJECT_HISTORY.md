@@ -1,0 +1,83 @@
+# 000_PROJECT_HISTORY
+
+**Item:** 000  
+**Purpose:** Explain why project documents and major decisions exist.  
+**Authority:** Historical explanation only. Item 001 controls numbering. Item 002 controls project operations. Item 005 controls PRIME architecture.  
+**Repository:** RalphCraythorne/Axi0mPr1me  
+**Date:** 2026-12-22
+
+## 1. Project intent
+
+Axi0mPr1me is the system being specified and built. The master specification defines the system. Separate project instructions define how project files, scripts, local execution and Git are handled. These are different subjects.
+
+## 2. Core document set
+
+| Item | Purpose |
+|---:|---|
+| 000 | Project history and reasons |
+| 001 | Permanent numbering, naming and complete file register |
+| 002 | File, script, local execution and Git instructions |
+| 003 | V1 master specification |
+| 004 | Findings that prompted V2 |
+| 005 | V2 master system specification |
+| 006 | Change and why register |
+| 007 | Independent AI review instructions |
+| 008 | Independent review register |
+| 009 | Deterministic completion and capability assessment |
+| 010 | Other-project research |
+| 013 | Source-image provenance |
+| 018–024 | Historical source documents and reviews |
+| 025 | Two-way Git controller source; not qualified |
+
+## 3. Version history
+
+- V1.0.0: original owner-ratified baseline, preserved as historical source.
+- V1.0.1: maintenance revision and predecessor for V2, preserved as Item 003.
+- Item 004: findings that prompted MSSV2. Its filename is intentional; it is not the V2 specification.
+- V2.0.0: owner-ratified on 2026-12-21; remains the last ratified V2 version.
+- V2.1.0: owner-directed correction candidate prepared on 2026-12-22; not yet ratified.
+
+## 4. Why the structure changed
+
+The previous structure mixed system architecture, daily file handling, Git operations, review prompts and status records. It also repeated source snapshots and retained stale references.
+
+The owner clarified the intended separation:
+1. Item 005 describes what PRIME is and how the system works.
+2. Item 002 describes how project files and scripts are created, named, run, recorded and pushed.
+3. Item 004 explains why V2 was needed.
+4. Item 006 records what changed and why.
+5. Item 007 tells independent reviewers what to inspect and how to report.
+6. Item 008 records reviews and owner decisions.
+7. Item 009 measures actual completion and capability.
+
+## 5. Owner-directed restructuring
+
+On 2026-12-22 the owner directed a compact core document set and authorised the specific reallocation recorded here:
+- former Item 002 map identity is retired; 002 is allocated to the project instructions file;
+- former domain and engineering findings are consolidated into the V2 candidate and Item 006;
+- former independent review brief and embedded work package are consolidated into Item 007;
+- Items 008 and 009 separate review tracking from deterministic assessment;
+- former Items 014 and 016 are retired as active authorities; their useful content is consolidated into Item 002;
+- historical numbered files 018–024 are retained as historical evidence.
+
+This is a one-time owner-directed reallocation. It is not standing permission to reuse retired numbers.
+
+## 6. Change log
+
+| Date | Change | Reason | Status |
+|---|---|---|---|
+| 2026-12-22 | Expand Item 002 with run-manifest fields, paste-and-run authorisation and two-way sync test matrix | Make generated files, local execution and Git publication traceable and testable | OWNER-DIRECTED |
+
+## 6.1. Additional V2.1.0 aggregation clarification
+
+On 2026-12-22 the run aggregation precedence was tightened: an unproven mandatory or triggered-conditional position yields SEALED_FAILED when close integrity passes; claim-scoped holds/failures yield SEALED_PARTIAL unless a higher-precedence condition applies. This prevents a mandatory execution gap from being reported as merely partial.
+
+## 7. Evidence and limitations
+
+OWNER-DIRECTED means the owner explicitly instructed the change. REPOSITORY-OBSERVED means the exact file or Git state was inspected. TESTED means the exact test ran and its output is retained.
+
+NOT_TESTED, NOT_PROVED, BLOCKED, UNKNOWN and NOT_AVAILABLE are never PASS. A commit proves that Git stored a change; it does not prove that software works.
+
+The local Windows working copy has not been inspected or changed in this repository operation. Item 025 has only had static review; its two-way synchronisation tests have not been executed. Do not claim that local automation or the controller is qualified.
+
+**End of Item 000.**

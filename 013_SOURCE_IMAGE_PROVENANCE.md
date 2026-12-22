@@ -1,8 +1,8 @@
-# 13_SOURCE_IMAGE_PROVENANCE_AND_AVAILABILITY_RECORD__E01_PROVENANCE
+# SOURCE IMAGE PROVENANCE AND AVAILABILITY RECORD
 
-**Item number:** 13  
+**Item number:** 013  
 **Short reference:** `E01-PROVENANCE`  
-**Related item:** 12 — `E01`, original field-to-engine matrix source image  
+**Related item:** 012 — `E01`, original field-to-engine matrix source image  
 **Status:** PROVENANCE RECORDED — IMAGE NOT PRESENT IN THIS GIT TREE
 
 ## Recorded source identity
@@ -31,3 +31,8 @@ If the original bytes are later made available for migration, verify the SHA-256
 ---
 
 **End of Item 13 — E01-PROVENANCE.**
+
+
+## Repository path clarification — 2026-12-22
+
+Numbered project files are kept at repository root. Item 012 remains an external Library source and is not claimed to be present in Git. The original image bytes and digest have not been reverified in this change. The historical path recorded above is provenance information, not proof of current availability.

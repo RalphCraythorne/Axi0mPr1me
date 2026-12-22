@@ -1,6 +1,6 @@
-# 10_OTHER_GIT_PROJECTS_REVIEW_PURPOSE_AND_CAPABILITIES__PROJECT_REVIEW
+# Axi0mPr1me — Other Git Projects: Purpose and Capabilities Review
 
-**Repository item:** 10  
+**Repository item:** 010  
 **Short reference:** `PROJECT-REVIEW`  
 **Status:** Informative research; not normative
 
@@ -98,7 +98,7 @@ The review covered the 25 repositories visible to the connected GitHub account: 
 - [PRIME 10-PRIME-39 overview](https://github.com/RalphCraythorne/_A_C_T_I_O_N_/blob/main/README.md)
 - [PRIME 39 engines](https://github.com/RalphCraythorne/_A_C_T_I_O_N_/blob/main/02_ENGINES.md)
 - [PRIME workstream index](https://github.com/RalphCraythorne/_A_C_T_I_O_N_/blob/main/00_MASTER_INDEX.md)
-- [Axi0mPr1me master specification](https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/5_DRAFT_MASTER_SYSTEM_SPECIFICATION_V2_0_0_PROPOSED_SUCCESSOR__MSS_V2_0_0_DRAFT.md)
+- [Axi0mPr1me master specification](https://github.com/RalphCraythorne/Axi0mPr1me/blob/work/axiomprime/structure-cleanup-zero-padding-20261221-r1/005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md)
 - [CURN architecture decision](https://github.com/RalphCraythorne/CURN/blob/main/CURN_ARCHITECTURE_DECISION_v1.md)
 - [CURN workbench manifest](https://github.com/RalphCraythorne/curn-workbench/blob/master/CURN_MANIFEST.json)
 - [tRaXiOm S0036 cognitive control plane](https://github.com/RalphCraythorne/tRaXiOm/blob/main/__P_R_O_J_E_C_T_S__/tRaXiOm/S0036_AB0UT_COGNITIVE_CONTROL_PLANE/README_FIRST.md)
@@ -112,11 +112,11 @@ The review covered the 25 repositories visible to the connected GitHub account: 
 
 ### 7.1 Exact comparison target
 
-The canonical comparison target is Item 5 — [MSS-V2.0.0-DRAFT](https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/5_DRAFT_MASTER_SYSTEM_SPECIFICATION_V2_0_0_PROPOSED_SUCCESSOR__MSS_V2_0_0_DRAFT.md). This standalone file is the proposed normative Version 2.0.0 master specification. Its status remains DRAFT, NOT RATIFIED and NOT IMPLEMENTATION-QUALIFIED. Item 3 — MSS-V1.0.1 remains the last approved build baseline. The former consolidated reading package used in the initial comparison has been removed from the current tree because it duplicated the source documents; its historical Git objects remain in repository history.
+The canonical comparison target is Item 005 — [MSSV2](https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md). This standalone file is the owner-ratified operative MSSV2 master specification. Implementation qualification remains separate. Item 003 — MSSV1 is the historical predecessor only. The former consolidated reading package used in the initial comparison has been removed from the current tree because it duplicated the source documents; its historical Git objects remain in repository history.
 
 The Version 2 baseline fixes the core at ten record fields, six SPINES, 29 SKILLS, four ORCS, 39 canonical engines, 39 execution positions, 128 domains, 15 families, two modes, seven promotion gates and one ARC ORC controller. Its 128 × 24 activation matrix and 39-position criticality table are separate controlled artefacts. Those invariants are retained.
 
-### 7.2 What the current v2 draft already covers
+### 7.2 What the current V2.0.0 was owner-ratified; V2.1.0 is a revision candidate already covers
 
 Version 2 already provides substantial coverage of the common architecture: the ten-field record and external metadata; the 39-engine registry and fixed-order dispatch; domain and family classification; evidence, provenance and promotion; deterministic event and run-state handling; the ARC lifecycle; implementation binding; security controls; acceptance and regression tests; migration classifications; release governance; deployment; backup and recovery.
 
@@ -169,7 +169,7 @@ Selected primary repository documents were read to validate the integration patt
 - [S0036 control-plane README](https://github.com/RalphCraythorne/tRaXiOm/blob/main/__P_R_O_J_E_C_T_S__/tRaXiOm/S0036_AB0UT_COGNITIVE_CONTROL_PLANE/README_FIRST.md): one entry point, one shared store, approvals, tasks, memory and optional research connectors.
 - [CURN Workbench manifest](https://github.com/RalphCraythorne/curn-workbench/blob/master/CURN_MANIFEST.json): candidate staging, blind testing, qualification, evidence verification and protected-baseline intent.
 - [PCO Execution Gate README](https://github.com/RalphCraythorne/PCO-integrity-suite/blob/main/README.md): AST checks, runtime restrictions and process supervision, together with explicit sandbox limitations.
-- [Axi0mPr1me v2.0.0 draft package](https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/5_DRAFT_MASTER_SYSTEM_SPECIFICATION_V2_0_0_PROPOSED_SUCCESSOR__MSS_V2_0_0_DRAFT.md): exact comparison baseline.
+- [Axi0mPr1me MSSV2 review package](https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md): exact comparison baseline.
 
 The current package also includes Section 12, a local-machine execution procedure. That section explicitly classifies itself as an operational workflow instruction, not part of the normative PRIME product specification. Its Git two-way synchronisation instructions are therefore kept separate from the product architecture in this integration review.
 
@@ -199,3 +199,8 @@ The existing repository-purpose review covers the connected account's 25 visible
 ## 10. Status and evidence boundary
 
 This review proposes an integration design. It does not ratify Version 2.0.0, prove implementation, certify the security of PCO, prove that S0036 or any other project is production-ready, or claim that code has been transferred. The v2 package and its existing master specification remain unchanged. The separate unified integration draft records the proposed amendments for review.
+
+
+## Repository status correction — 2026-12-22
+
+This review is informative research, not a competing architecture. V2.0.0 is owner-ratified. V2.1.0 is not ratified. Review the exact source commit rather than relying on old embedded status statements. Day-to-day project file and Git handling is governed only by Item 002; this research document does not set those rules.
