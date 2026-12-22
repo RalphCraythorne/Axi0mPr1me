@@ -1,0 +1,10 @@
+id,input_or_resource,status,phase_or_gate,detail
+M-01,Signed 128-domain ontology registry,NOT_AVAILABLE,3,"Registry envelope and ontology populations/definitions/classifier rules require approval and signature."
+M-02,Signed 128 x 24 activation matrix,NOT_AVAILABLE,3,"All 3,072 production FIRE/SKIP decisions and conditions are absent; no values are invented."
+M-03,Signed 39-position criticality artefact,NOT_AVAILABLE,2-3,"Schema frozen/tested in Phase 2; signed production population and binding pending."
+M-04,Production trusted public-key population and custody,NOT_AVAILABLE,3-6,"TEST_ONLY fixtures exist solely for negative-boundary tests; no production trust asserted."
+M-05,Independent external checkpoint anchor,NOT_AVAILABLE,3-5,"Interface may be built; service/retention authority and production configuration absent."
+M-06,Approved evidence/link-kind/method registries,NOT_AVAILABLE,3-6,"Initial examples do not authorise unregistered methods or link types."
+M-07,Supported OS and durability qualification profile,NOT_AVAILABLE,8,"Windows/POSIX locking, durability, backup and recovery guarantees require evidence."
+M-08,Migration roots and exclusions,NOT_AVAILABLE,8,"Exact local, repository and external roots, exclusions and disposition policy remain to be approved."
+M-09,Independent qualification package,NOT_AVAILABLE,9,"Requires exact release candidate, environment, hashes, raw acceptance evidence and independent sign-off."
