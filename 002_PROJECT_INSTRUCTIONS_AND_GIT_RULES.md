@@ -194,3 +194,57 @@ Every managed run reports:
 Never turn NOT_TESTED into PASS. Never say “synced” without both-direction reconciliation and remote read-back.
 
 **End of Item 002.**
+
+
+## 14. Mandatory execution controls for Phase 2 TEST_ONLY scripts A and B
+
+This section is mandatory for the Phase 2 TEST_ONLY bootstrap (Step A), isolated runner (Step B), every regenerated version of either script, and every person or AI agent preparing, authorising, running, reviewing or reporting those exercises.
+
+### 14.1 Current execution record and authority
+
+1. The owner stated on 2026-12-23 that neither Step A nor Step B has been run. This is the recorded starting declaration for this change. It is not a parser result, test result or independently observed machine state.
+2. Preparation, code review, generation of proposed instructions, or discussion of a command is not execution and must not be reported as execution.
+3. Step A and Step B are separate actions. Approval or execution of one does not authorise the other.
+4. Do not run either step merely because its script exists, has been drafted, parses, or contains an execution switch. Obtain explicit owner authorisation for the specific step and disclose its side effects before execution.
+5. Never infer approval from silence, a previous approval for another step, a reviewer recommendation, or an AI-generated statement.
+
+### 14.2 Step A — temporary bootstrap only
+
+1. Step A may create only the two declared PowerShell files under the current user's `%TEMP%` directory. It must not write, stage, commit, push, merge, delete, move or modify anything in the repository.
+2. Step A must make no Git or network calls and must not execute Step B.
+3. Step A must parse both generated PowerShell files using the PowerShell language parser. Report each file's parse result separately, including the exact parser errors when parsing fails.
+4. A parse PASS means syntax parsing only. It does not prove runtime behaviour, safety, correctness, test success or repository compliance.
+5. Do not overwrite existing temporary outputs without an explicit, disclosed collision policy. Preserve generated files and diagnostics on failure.
+
+### 14.3 Step B — isolated test execution
+
+1. Step B is a separate, explicitly authorised test action. It must stop before Git, network, download, installation, test, branch or repository-write operations unless the owner supplies the documented explicit confirmation switch `-ConfirmStepBEffects`. The switch is an execution gate, not a substitute for explaining the effects and obtaining owner authorisation.
+2. Before any side effect, re-read the current target branch, current commit, Items 001 and 002, the complete Git tree, all required source files and the exact owner-approved Item 028 document. Record the commit ID and source blob IDs. If any required item is absent, unreadable, inconsistent, unapproved or has an unexpected hash, stop without guessing or reconstructing it.
+3. Item 028 is the already-approved `028_SESSION_START_AND_STANDING_INSTRUCTIONS.md`. Do not recreate it from its title or a prior draft. Preserve its content; only the specifically authorised local-path token in the `LOCAL ABSOLUTE PATH` field may be substituted, and only after verifying that the token occurs exactly once in that field.
+4. Copy only the required tracked `phase2-testonly` files into a fresh, uniquely named temporary work area. Verify each source against its expected Git blob and verify the copied bytes against the source bytes. Do not use the repository's tracked test runner if it writes a virtual environment, cache, evidence or other output into the repository.
+5. Run Python, virtual-environment creation, pip, pytest, self-check and demo with the temporary copied `phase2-testonly` directory as the working directory. Keep the source copy, virtual environment, wheelhouse, requirements, pip cache and test artefacts under `%TEMP%`. Disable pip and pytest caches and Python bytecode writes. No Python command may write into the repository.
+6. Use only the explicitly pinned Python executable and approved package versions and hashes recorded by the runner. Reject a Python executable that is an alias or does not report the required version. Verify downloaded package hashes before installation. If a package, hash, licence/provenance field or dependency is missing or mismatched, do not silently substitute another version or package.
+7. Replace `PYTHONPATH` with only the temporary copied `src` directory for the test process; do not append the caller's existing value. Record the original value in the manifest and restore it after execution, including on failure.
+8. Run pytest, self-check and demo as separate checks. Capture each command, raw standard output and error output, exit code, working directory and status. A failure in one check must not suppress later independent checks that remain safe to run.
+9. If installation or another prerequisite fails, mark dependent checks NOT_TESTED or BLOCKED, not PASS. A skipped test is not a passed test. A successful process exit alone is not proof of correctness.
+10. Do not change Item 005, the tracked `phase2-testonly` source, or any unrelated file as part of the exercise. Test execution and documentation/publication are separate operations. Any later documentation change requires its own exact approved file list and normal change-control record.
+11. Do not commit, push, merge, reset, clean, force-push, delete or overwrite repository work from Step B. Preserve all temporary evidence and all pre-existing repository state.
+
+### 14.4 Evidence, manifests and reporting
+
+1. Create a unique run ID and pre-run manifest before the first side effect. Record the owner authorisation, step name, script identity/version/hash, host, PowerShell and Python versions, date/time/timezone, repository root, remote identity without credentials, branch, starting commit, source paths and blob IDs, original `PYTHONPATH`, temporary paths, planned operations and exclusions.
+2. Record every downloaded file's exact URL, package/version, filename, published digest, locally calculated digest and verification result. Record dependency metadata and licence/provenance availability without inventing missing values.
+3. Record source and copied-file paths, sizes and SHA-256 values; every command; raw output; exit code; duration where available; test count and outcomes where reported; errors; skipped or blocked checks; and the final temporary inventory.
+4. Preserve the complete manifest and raw outputs under the temporary run directory. Do not rely on console output alone.
+5. Report Step A parser results separately from Step B runtime/test results. Use only PASS, FAIL, PARTIAL, BLOCKED, NOT_TESTED, NOT_PROVED, UNKNOWN or NOT_AVAILABLE where applicable. Never convert NOT_TESTED, NOT_PROVED, UNKNOWN or NOT_AVAILABLE into PASS.
+6. State explicitly whether a step was not authorised, not started, started, completed or interrupted. If it was not run, say NOT_RUN; do not imply a test result.
+7. On any mismatch or failure, stop the affected operation, preserve diagnostics and state exactly what remains untouched. Do not attempt an unapproved cleanup or rollback.
+
+### 14.5 Publication boundary
+
+1. Step A and Step B are test-preparation/execution tools, not publication tools.
+2. Any later repository change must follow Sections 8 and 9: inventory, exact approved file list, complete staged diff, review, commit, push and remote read-back. Do not stage broad paths.
+3. Main-branch changes must follow the pull-request process. A request to prepare or test does not authorise a commit, push or merge.
+4. A Git commit or successful read-back proves stored repository content only. It does not prove that Step A or Step B ran, that tests passed, or that PRIME is qualified.
+
+**End of Item 014.**

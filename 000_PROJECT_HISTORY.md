@@ -100,3 +100,6 @@ The local Windows working copy has not been inspected or changed in this reposit
 
 
 - 2026-12-23 — CHG-019: Appended Item 008 §10 recording the owner's acceptance of Reviewer A findings F001–F025 as recommendations for the next specification revision and as build design constraints; included the owner's technical notes on F001 ACT authorisation and F002 SEQUENCE allocation; appended the corresponding Item 006 §2.9 record. V2.0.0, V2.1.0, evidence and qualification status are unchanged; the findings remain unverified by a second party. | Preserve the owner's disposition without amending or ratifying a specification or upgrading evidence | APPENDED FOR NORMAL PULL REQUEST REVIEW
+
+
+- 2026-12-23 — CHG-020: Added Item 002 §14 mandatory execution controls for Phase 2 TEST_ONLY Step A and Step B. Recorded the owner's statement that neither step has been run; separated authorisation and execution; required fail-closed source/Item 028 checks, temporary-only isolation, independent test results, retained manifests and raw outputs, and a separate publication boundary. This documentation change does not execute either step or qualify PRIME. | Prevent unapproved execution, repository contamination, guessed source state and unsupported PASS claims | OWNER-DIRECTED; DOCUMENTATION-ONLY; STEPS A/B NOT_RUN
