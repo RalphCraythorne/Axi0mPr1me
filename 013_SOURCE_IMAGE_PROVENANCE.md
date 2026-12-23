@@ -36,3 +36,8 @@ If the original bytes are later made available for migration, verify the SHA-256
 ## Repository path clarification — 2026-12-22
 
 Numbered project files are kept at repository root. Item 012 remains an external Library source and is not claimed to be present in Git. The original image bytes and digest have not been reverified in this change. The historical path recorded above is provenance information, not proof of current availability.
+
+
+## Amendment 2026-12-23 - image availability
+The image is now in Git at evidence/item_012/012_MATRIX_IMAGE.png (hash and size verified; see above). Earlier statements that the image is absent from Git are superseded by this amendment.
+Item 012 (field-to-engine matrix image) is now held in Git at evidence/item_012/ by OWNER OVERRIDE on 2026-12-23. Image 012_MATRIX_IMAGE.png, SHA-256 aa2f6646148f0dd46b36b3f4efa132a66d156485e104ad4f4d5ce5145c2a10f2, 191825 bytes, 2048x716, verified on the PC after copy from the owner's phone. Transcription SHA-256 318df05b0edd420b52c2f58976fe085f9cf144fab929b52a17378c53eebabf9e (derived, not authoritative). Script 029 (PROVISIONAL - OWNER AUTHORISED). Item 028 and PR #16 not touched.
