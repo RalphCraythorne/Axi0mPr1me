@@ -94,3 +94,9 @@ The local Windows working copy has not been inspected or changed in this reposit
 
 
 - 2026-12-23 — CHG-017: Expanded Items 007 and 008 so independent reviewers can challenge the whole PRIME design, identify faults, supply complete improved code and successor documents where appropriate, explain why changes are better, and provide reproducible test evidence. Reviewers cannot change the repository or make owner decisions.
+
+
+- 2026-12-23 — CHG-018: Amended Item 008's Reviewer A record under the owner's APPROVE-008-AMEND instruction. Clarified that MSSV3-A v3.0.0-A is NOT_ACCEPTED by the owner while Part 1 findings remain PENDING; recorded the Item 007 executive-result vocabulary, the unnamed assessment attachment, and the PR #11/#12 ancestry and contents of commit fd65ef5209f54de48f80afe6bf3b9e5f30d1625f. Appended the matching explanation to Item 006. | Maintain an accurate, attributable review register without settling unverified Part 1 findings or unnamed assessment ratings | APPENDED FOR PULL REQUEST REVIEW
+
+
+- 2026-12-23 — CHG-019: Appended Item 008 §10 recording the owner's acceptance of Reviewer A findings F001–F025 as recommendations for the next specification revision and as build design constraints; included the owner's technical notes on F001 ACT authorisation and F002 SEQUENCE allocation; appended the corresponding Item 006 §2.9 record. V2.0.0, V2.1.0, evidence and qualification status are unchanged; the findings remain unverified by a second party. | Preserve the owner's disposition without amending or ratifying a specification or upgrading evidence | APPENDED FOR NORMAL PULL REQUEST REVIEW
