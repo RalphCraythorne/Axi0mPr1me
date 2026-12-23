@@ -323,3 +323,47 @@ tegrations\vendor\ABOUT_ENGINE_V3_2_1.py`.
 ---
 
 **End of handover.**
+
+
+---
+
+# Owner addendum — 23 December 2026
+
+**This addendum is later than the original 20 December handover. It preserves the earlier text as historical context and supersedes only the specific Item 028 and local-drive status statements addressed below.**
+
+## A. Item 028 — owner correction
+
+The owner states that no approved Item 028 file exists anywhere and none was found on the owner's machine.
+
+- Item 028 is a reserved identifier only for \`028_SESSION_START_AND_STANDING_INSTRUCTIONS.md\`.
+- Do not search for, recover, recreate, reconstruct or substitute it.
+- The owner may author or approve it later. Until then, it remains reserved and no content is assumed.
+- The corresponding Item 001 register update records 028 as RESERVED — NOT CREATED; next available unreserved number is 029.
+- This correction supersedes earlier statements in prior handovers that an approved local Item 028 file exists.
+- The absence of Item 028 does not block the separate local backup or read-only recovery/inventory work. It does not waive other Step B controls; the specific Item 028-dependent Step B precondition requires a separate owner decision before Step B can be authorised.
+
+**Classification:** OWNER STATEMENT; not an independently verified filesystem search. No search for Item 028 was performed for this addendum.
+
+## B. Local-drive backup and preservation status — owner recheck
+
+The owner reports the following rechecked state on 23 December 2026:
+
+1. The earlier backup attempt to \`D:\BACKUP_GITS_20261223\` failed because drive D: does not exist. That failed attempt is superseded by the later copy below.
+2. A full copy of \`Z:\__P_R_O_J_E_C_T_S__\_G_I_T_S_\` to \`C:\BACKUPS\GITS_20261223\` completed successfully at 16:40, with 12,582 files, 4,391 folders and zero reported failures.
+3. This is a **single-disk copy**. It is not evidence of an independent second-medium backup.
+4. Two items remain local-only:
+   - \`_D_I_F_F_S_C_O_P_E_\` — no remote.
+   - \`work/axiomprime/local-evidence-import-…\` worktree — 3 modified files and 2 untracked files.
+5. The owner reports no cleanup, move, deletion or Git operation has been performed against these local items as part of the recheck.
+
+**Evidence boundary:** these counts, paths, statuses and outcomes are owner-reported after the owner's recheck. They were not independently inspected or reproduced by this handover update. Do not describe the backup as independently verified, byte-compared, or multi-disk.
+
+## C. Preservation instructions
+
+- Preserve the local-only repository and worktree exactly as they stand.
+- Do not clean, move, delete, reset, stage, commit, push, fetch or otherwise operate on those local items without separate explicit authorisation.
+- Keep the successful copy and its single-disk limitation visible in future handovers.
+- Treat the earlier failed D: backup attempt as superseded, not as the current backup status.
+- Do not search for or attempt to recreate Item 028.
+
+**End of owner addendum.**

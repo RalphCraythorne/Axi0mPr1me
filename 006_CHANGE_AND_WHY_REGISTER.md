@@ -263,3 +263,25 @@ No independent AI review is recorded as completed. No deterministic PRIME capabi
 - Authority: explicit owner instruction in conversation on 2026-12-23 to add these controls.
 - Commit: PENDING.
 - Status: DOCUMENTATION-ONLY; branch inventory/tree review PARTIAL at content level; software tests NOT_TESTED.
+
+
+
+## 2.12 Addendum: Item 028 reservation correction and local-drive preservation update
+
+- Change ID: CHG-022.
+- Date: 2026-12-23.
+- Source / owner instruction: owner statement in conversation on 2026-12-23 correcting the Item 028 status and updating the local-drive backup/preservation record.
+- Target repository / branch / starting commit: \`RalphCraythorne/Axi0mPr1me\`, \`main\`, \`be0ad1f60b5ee3de260d709540b82631a6538d41\`.
+- Files and sections: Item 001 §6 (record Item 028 as reserved and change next available unreserved number to 029); append Item 002 §16; append this Item 006 §2.12; append the matching Item 000 history entry; append an owner update to \`docs/forensic/handover/AXIOMPRIME_GIT_AND_PROJECT_HANDOVER_2026-12-20.md\`.
+- Item 028 owner statement: no approved Item 028 file exists anywhere and none was found on the owner's machine. Item 028 is a reserved identifier only for \`028_SESSION_START_AND_STANDING_INSTRUCTIONS.md\`, unless the owner authors or approves one later. Do not search for, recover, recreate, reconstruct or substitute it. This supersedes earlier handover statements that an approved local Item 028 file exists. No search for Item 028 was performed for this change.
+- Number register effect: Item 028 is recorded as RESERVED — NOT CREATED; no Item 028 document is created or approved. The next available unreserved number becomes 029. Item identity remains reserved unless the owner directs otherwise.
+- Local backup owner report: the earlier attempt to \`D:\BACKUP_GITS_20261223\` failed because D: does not exist. The owner reports it was superseded by a successful copy from \`Z:\__P_R_O_J_E_C_T_S__\_G_I_T_S_\` to \`C:\BACKUPS\GITS_20261223\` at 16:40, with 12,582 files, 4,391 folders and zero reported failures. The owner expressly describes this as a single-disk copy; independent second-medium backup is not established.
+- Local-only owner report: \`_D_I_F_F_S_C_O_P_E_\` has no remote; the \`work/axiomprime/local-evidence-import-…\` worktree has 3 modified and 2 untracked files. The owner reports no cleanup, move, deletion or Git operation has been performed against those local items as part of the recheck.
+- Evidence boundary: backup counts, destination, time, local-only status and local worktree status are recorded as OWNER-REPORTED / RECHECKED BY OWNER. They were not independently inspected by this repository-only operation. This record does not claim that the copy is a byte-verified backup or a second-disk backup.
+- Branch review: current remote branch inventory was read at the stated starting commit; 20 branches were returned and recursive trees were available without truncation. No Item 028 search was performed, in compliance with the owner instruction. Branch content review remains PARTIAL as recorded in earlier handovers.
+- Companion-record rationale: Item 000 records the event; Item 001 records the reserved identity; Item 002 records the current operating interpretation; Item 006 records why and the evidence boundary; the forensic handover preserves the local-drive update. Item 005, Items 007–009 and Phase 2 source/tests are not changed.
+- Why: correct an inaccurate prior claim that an approved Item 028 file exists, preserve the reserved identity without inventing content, prevent prohibited searching/reconstruction, and replace the superseded failed-backup status with the owner's newer backup report while retaining the single-disk limitation.
+- Tests and evidence: documentation-only. No PowerShell, Python, pytest, Step A, Step B, local filesystem inspection, backup, cleanup, move, deletion, or local Git operation was performed. No Item 028 search was performed. GitHub repository content was read from the exact starting commit.
+- Files never changed: Item 005, the Item 028 file (not created), Item 029, all Phase 2 source/test files, all local-only repositories/worktrees and the backup source/destination.
+- Commit: PENDING WHEN THIS TEXT WAS CREATED; the publication commit is reported separately.
+- Status: DOCUMENTATION-ONLY; OWNER-REPORTED LOCAL STATE; ITEM 028 RESERVED / NOT CREATED; local backup NOT_INDEPENDENTLY_VERIFIED; no software tests run.
