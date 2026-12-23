@@ -263,3 +263,10 @@ No independent AI review is recorded as completed. No deterministic PRIME capabi
 - Authority: explicit owner instruction in conversation on 2026-12-23 to add these controls.
 - Commit: PENDING.
 - Status: DOCUMENTATION-ONLY; branch inventory/tree review PARTIAL at content level; software tests NOT_TESTED.
+
+
+## Change record 2026-12-23 - Item 012 into Git
+Authority: owner override, 2026-12-23. Reason: the image exists, is verified, and belongs with the record.
+Evidence: evidence/item_012/.
+Item 012 (field-to-engine matrix image) is now held in Git at evidence/item_012/ by OWNER OVERRIDE on 2026-12-23. Image 012_MATRIX_IMAGE.png, SHA-256 aa2f6646148f0dd46b36b3f4efa132a66d156485e104ad4f4d5ce5145c2a10f2, 191825 bytes, 2048x716, verified on the PC after copy from the owner's phone. Transcription SHA-256 318df05b0edd420b52c2f58976fe085f9cf144fab929b52a17378c53eebabf9e (derived, not authoritative). Script 029 (PROVISIONAL - OWNER AUTHORISED). Item 028 and PR #16 not touched.
+Conflict closed: Item 001 previously marked Item 012 EXTERNAL — NOT IN GIT; changed by the owner.

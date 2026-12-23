@@ -106,3 +106,7 @@ The local Windows working copy has not been inspected or changed in this reposit
 
 
 - 2026-12-23 — CHG-021: Added repository-wide branch review and companion-record controls. Item 001 §8 now requires branch-aware allocation checks; Item 002 §15 requires remote branch inventory, recursive trees, relevant diffs/content, evidence-based branch disposition, a companion-record impact matrix, consistent logs/registers, full diff review and remote read-back; Items 007 and 008 make branch coverage part of independent-review completeness. The current change inspected all 18 non-main branch tips and untruncated recursive trees, but did not claim full content review of every divergent file. No branch content was merged or discarded; no numbered file was added. | Prevent branch-only work, collisions, missed dependencies and incomplete records; preserve evidence and make repository changes traceable | OWNER-DIRECTED; DOCUMENTATION-ONLY; BRANCH CONTENT REVIEW PARTIAL; SOFTWARE TESTS NOT_TESTED
+
+
+## Change history entry 2026-12-23
+Item 012 (field-to-engine matrix image) is now held in Git at evidence/item_012/ by OWNER OVERRIDE on 2026-12-23. Image 012_MATRIX_IMAGE.png, SHA-256 aa2f6646148f0dd46b36b3f4efa132a66d156485e104ad4f4d5ce5145c2a10f2, 191825 bytes, 2048x716, verified on the PC after copy from the owner's phone. Transcription SHA-256 318df05b0edd420b52c2f58976fe085f9cf144fab929b52a17378c53eebabf9e (derived, not authoritative). Script 029 (PROVISIONAL - OWNER AUTHORISED). Item 028 and PR #16 not touched.
