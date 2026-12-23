@@ -230,3 +230,19 @@ No independent AI review is recorded as completed. No deterministic PRIME capabi
 - Tests and evidence: documentation-only change. Item 005 source locations for the owner-directed F001/F002 notes were checked against the repository text. No PRIME software tests were run. Git diff, commit ancestry and post-push file/blob read-back are the publication evidence.
 - Commit: PENDING WHEN THIS TEXT WAS CREATED; the commit returned by Git for this change is reported in the publication record. A commit cannot contain its own final SHA inside its own tree.
 - Status: NOT_TESTED — documentation-only; submitted for normal pull-request review; not merged.
+
+
+## 2.10 Addendum: mandatory Phase 2 TEST_ONLY execution controls
+
+- Change ID: CHG-020.
+- Date: 2026-12-23.
+- Source / owner instruction: owner instruction in conversation on 2026-12-23 to add non-negotiable controls to the exercise instructions and publish the documentation update to main.
+- Files and sections: add Item 002 §14; append the matching CHG-020 history entry to Item 000. Item 001 was read and the complete Git tree checked; no numbered file is added, removed, renamed or reallocated, so Item 001 is unchanged.
+- Before / after: before, Item 002 contained general project execution and evidence rules but no dedicated Phase 2 TEST_ONLY A/B gate. After, Item 002 §14 explicitly separates Step A and Step B authorisation, defines temporary-only Step A behaviour, requires fail-closed source and owner-approved Item 028 checks for Step B, confines Python and test writes to a temporary copy, requires independent test outputs and complete manifests, and prohibits publication actions from the exercise scripts.
+- Execution declaration: the owner stated that neither Step A nor Step B has been run. This is recorded as the owner's declaration, not as independently observed execution telemetry. No script was run by this documentation change.
+- Why: prevent an unapproved or accidental run, prevent test artefacts from contaminating repository source, ensure source identity and Item 028 are verified rather than reconstructed, and prevent untested or skipped checks from being reported as PASS.
+- Authority: explicit owner instruction in conversation on 2026-12-23 to add the mandatory exercise controls and publish the update to main.
+- Tests and evidence: documentation-only. No PowerShell parser, Python, pytest, self-check or demo execution was performed. GitHub tree and source blob IDs were read before editing. Post-publication blob read-back is required before claiming the documentation update is synced.
+- Files never changed: Item 005, Item 028 content, Item 029, and all `phase2-testonly` source/test files.
+- Commit: PENDING.
+- Status: DOCUMENTATION-ONLY; Step A NOT_RUN; Step B NOT_RUN; software tests NOT_TESTED.
