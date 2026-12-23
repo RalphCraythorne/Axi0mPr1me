@@ -8,7 +8,7 @@
 
 This is a consolidated handover from the conversation context and retained project summaries available to the assistant. It is **not a verbatim export of every historical chat message**, and it does not include hidden internal reasoning. Where the raw earlier transcript or local files are not available, that limitation is stated rather than filled with guesses.
 
-The assistant has **not** accessed the user's `Z:` filesystem, run Git commands on the user's machine, fetched repositories, or changed any local or remote repository. All local Git evidence below was pasted by the user from PowerShell sessions.
+The assistant has **not** accessed the user's `Z:\` filesystem, run Git commands on the user's machine, fetched repositories, or changed any local or remote repository. All local Git evidence below was pasted by the user from PowerShell sessions.
 
 ## 2. Operator instructions and safety constraints
 
@@ -301,7 +301,7 @@ tegrations\vendor\ABOUT_ENGINE_V3_2_1.py`.
 
 ## 10. Recommended next forensic sequence — no repository repair
 
-1. Run the provided read-only audit script against `Z:\__P_R_O_J_E_C_T_S__\_G_I_T_S_` and write its output under `Z:\tools\logs`. The script is designed not to fetch or mutate repositories. It captures all objects from each local object database, all refs, full ref tree manifests, commits, reflogs, status and integrity diagnostics.
+1. Run the provided read-only audit script against `Z:\__P_R_O_J_E_C_T_S__\_G_I_T_S_` and write its output under `Z:\tools\logs\`. The script is designed not to fetch or mutate repositories. It captures all objects from each local object database, all refs, full ref tree manifests, commits, reflogs, status and integrity diagnostics.
 2. Review `repository_summary.csv` and `command_exit_codes.csv` first. Then inspect each repository's `repository_audit.txt`, `remotes_sanitized.txt`, `objects_all.tsv`, `reachable_objects_with_paths.txt`, per-ref tree manifests, and fsck output.
 3. For Axi0mPr1me, specifically preserve local `HEAD` `348e4c6` and the `.git_sha256_unpushed_20261220_075629/` directory. Determine its complete commit tree, all parent commits, and whether local branch contains only that one local-only commit before discussing reconciliation.
 4. Review the secure vault's pushed refs and commit contents for accidental secret exposure. The previous filename/size guard is not sufficient. Do not paste credentials or secret values into chat; report secret file paths and rotate only under a separately agreed incident procedure.
