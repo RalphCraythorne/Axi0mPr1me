@@ -166,3 +166,23 @@ These are reasons for not accepting the Part 2 successor proposal. They do not a
 6. The current NOT_ACCEPTED decision applies to MSSV3-A v3.0.0-A as submitted. It does not itself accept or reject individual Part 1 findings.
 
 **End of Section 9.**
+
+
+## 10. Owner disposition of Reviewer A Part 1 findings
+
+**Owner decision — ACCEPTED AS RECOMMENDATIONS AND BUILD DESIGN CONSTRAINTS (2026-12-23).**
+
+The owner accepts findings F001–F025 as recommendations for incorporation into the next specification revision and as design constraints for the build. This does not amend Item 005 V2.0.0, does not ratify V2.1.0, and does not change any evidence or qualification status. The findings remain unverified by a second party.
+
+This disposition accepts the findings as recommendations and design constraints; it does not make them independently verified facts, implement proposed corrections, or establish that any related tests have passed.
+
+The earlier PENDING owner-disposition wording in this register records the state before this decision. From this disposition onward, the owner disposition for F001–F025 is ACCEPTED AS RECOMMENDATIONS AND BUILD DESIGN CONSTRAINTS. Their source-verification and second-party-verification status remains unchanged.
+
+### Owner-directed technical notes for F001 and F002
+
+The following notes are recorded at the owner's direction and do not amend Item 005:
+
+- F001: ACT authorisation exists only at request and contract level (Item 005 sections 15.1, 16, 17); it is not tied to the verification results, and ACT precedes steps 30 to 34. The phrase 'explicitly authorised' has no ACT-specific definition.
+- F002: Item 005 does not define what a candidate's SEQUENCE holds between PACK and ORDER, or how the ARC_OPEN sequence reservation relates to ORDER's allocation.
+
+**Specification and qualification boundary:** V2.0.0 remains the last ratified specification. V2.1.0 remains an unratified candidate. No specification text, implementation, evidence record or qualification status is changed by this disposition.

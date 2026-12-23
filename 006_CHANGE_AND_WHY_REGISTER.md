@@ -216,3 +216,17 @@ No independent AI review is recorded as completed. No deterministic PRIME capabi
 - Tests and evidence: documentation-only change. No PRIME software tests were run or claimed. Item 007 §7 wording and the specified commit/PR ancestry were checked; the updated documents are read back after commit.
 - Authority: owner-directed amendment authorised by `APPROVE-008-AMEND`.
 - Status: appended on the existing review branch; not merged.
+
+
+## 2.9 Addendum: owner disposition of Reviewer A Part 1 findings
+
+- Change ID: CHG-019.
+- Date / time / timezone: 2026-12-23; exact time NOT_AVAILABLE; SAST.
+- Source / owner instruction: the owner's `APPROVE-DISPOSITION` instruction in conversation on 2026-12-23. The owner accepts F001–F025 as recommendations for incorporation into the next specification revision and as design constraints for the build. The instruction expressly preserves V2.0.0, leaves V2.1.0 unratified, and changes no evidence or qualification status; the findings remain unverified by a second party.
+- Files and sections: append Item 008 §10; append this CHG-019 detail record as Item 006 §2.9; append the matching CHG-019 history line to Item 000. Item 001 is read and checked but is not changed because no numbered file is added, removed, renamed or reallocated.
+- Before / after: before, F001–F025 were recorded as received findings with owner disposition PENDING. After, their owner disposition is ACCEPTED AS RECOMMENDATIONS AND BUILD DESIGN CONSTRAINTS. The findings remain unverified by a second party. No Item 005 text is changed.
+- Why: record the owner's disposition without converting review recommendations into independently verified facts, specification amendments, ratification or qualification evidence.
+- Authority: explicit owner approval token `APPROVE-DISPOSITION`, supplied on 2026-12-23.
+- Tests and evidence: documentation-only change. Item 005 source locations for the owner-directed F001/F002 notes were checked against the repository text. No PRIME software tests were run. Git diff, commit ancestry and post-push file/blob read-back are the publication evidence.
+- Commit: PENDING WHEN THIS TEXT WAS CREATED; the commit returned by Git for this change is reported in the publication record. A commit cannot contain its own final SHA inside its own tree.
+- Status: NOT_TESTED — documentation-only; submitted for normal pull-request review; not merged.
