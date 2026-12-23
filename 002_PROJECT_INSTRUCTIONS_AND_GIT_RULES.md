@@ -301,3 +301,20 @@ This list is a mandatory impact check, not an instruction to edit every listed f
 5. Report separately: branch review coverage; documentation consistency; tests actually run; publication/read-back; and software qualification. A successful documentation merge does not prove tests ran or software works.
 
 **End of Item 015.**
+
+
+
+## 16. Owner correction — Item 028 is reserved, not an existing approved file
+
+**Owner statement, 2026-12-23:** The owner states that no approved Item 028 file exists anywhere and none was found on the owner's machine. Item 028 is a reserved identifier only, reserved for `028_SESSION_START_AND_STANDING_INSTRUCTIONS.md` unless the owner authors or approves one later.
+
+1. Do not search for, recover, recreate, reconstruct, or substitute an Item 028 file. Do not claim that an approved local copy exists.
+2. Item 028 is recorded as RESERVED — NOT CREATED in Item 001. The next available unreserved number is 029. This register entry reserves an identity only; it does not create a file or approve content.
+3. This owner correction supersedes earlier wording in §14.3 that describes Item 028 as an already-approved existing file. The earlier wording is retained as historical text; this section records the current owner-stated position.
+4. The absence of Item 028 is not a blocker to the separate local backup, read-only inventory, or recovery work described by the owner. Do not search for or create Item 028 as part of those activities.
+5. This correction does not itself authorise Step B or silently waive its other execution controls. The Item 028-dependent Step B precondition in §14.3 must be resolved by a separate explicit owner direction before Step B is authorised. No operator may satisfy that precondition by searching for, recreating, or substituting the reserved document.
+6. Any later creation or approval of Item 028 requires an explicit owner decision, the normal Item 001 allocation/register process, and the required companion records. Until then, the identifier remains reserved and no Item 028 content is assumed.
+
+**Evidence classification:** OWNER STATEMENT; not an independently verified filesystem search. No search for Item 028 was performed for this correction.
+
+**End of Section 16.**
