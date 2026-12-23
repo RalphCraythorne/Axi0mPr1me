@@ -186,3 +186,22 @@ The following notes are recorded at the owner's direction and do not amend Item 
 - F002: Item 005 does not define what a candidate's SEQUENCE holds between PACK and ORDER, or how the ARC_OPEN sequence reservation relates to ORDER's allocation.
 
 **Specification and qualification boundary:** V2.0.0 remains the last ratified specification. V2.1.0 remains an unratified candidate. No specification text, implementation, evidence record or qualification status is changed by this disposition.
+
+
+## 9. Branch coverage and companion-record completeness
+
+A repository review is not COMPLETE unless its record includes:
+
+1. Target repository, branch and exact commit SHA.
+2. Complete remote branch inventory, each branch head SHA, and confirmation that branch pagination was exhausted.
+3. Recursive-tree inspection status for each branch, including truncation or retrieval failures.
+4. Relevant branch commit/diff review and exact files read; a tree listing alone is not full review evidence.
+5. Classification and evidence-based disposition for each relevant branch: merged, equivalent duplicate, superseded, historical/archive, active candidate, unrelated, conflicting or unresolved.
+6. Identified duplicate files, same-number/name collisions, branch-only work, dependencies and unresolved conflicts. No branch content is discarded or merged merely because it appears old or duplicated.
+7. A companion-record matrix showing whether Items 001, 000, 006, 007, 008, 009, 005/specification history, implementation/test records, source inventories, manifests and cross-references are affected, with reasons and exact paths.
+8. The final exact changed-file list, full diff review, validation evidence, commit ancestry and remote read-back.
+9. Every inaccessible branch, unreadable diff, incomplete tree or unreviewed relevant file, explicitly marked PARTIAL/BLOCKED. Do not mark COMPLETE while required branch coverage is missing.
+
+Add these fields to each new review entry. Preserve prior entries and decisions; do not retroactively upgrade earlier reviews that did not perform branch-wide inspection.
+
+**End of Item 008.**

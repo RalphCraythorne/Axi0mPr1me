@@ -24,7 +24,7 @@ Give each reviewer the same repository, branch and commit. Provide:
 7. Item 009 — completion and capability assessment rules.
 8. Relevant implementation/test sources when implementation claims are reviewed.
 
-Do not use copied snapshots embedded in another document. State the exact commit and SHA-256 of every reviewed source file.
+Do not use copied snapshots embedded in another document. State the exact commit and SHA-256 of every reviewed source file. Also enumerate all remote branches, record each head commit SHA, inspect recursive trees, and examine the full diffs and contents of all branches relevant to the review. Report branch classifications, duplicate or conflicting work, unresolved dependencies and any branch that could not be inspected. A review limited to main is PARTIAL, not COMPLETE.
 
 ## 3. Independence and research
 
