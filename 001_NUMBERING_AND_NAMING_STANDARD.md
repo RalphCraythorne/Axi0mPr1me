@@ -62,7 +62,7 @@ Every managed text/source file uses the header in Item 002. It must distinguish 
 | 009 | 009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md | Deterministic assessment | ACTIVE |
 | 010 | 010_OTHER_PROJECTS_REVIEW.md | Other-project research | INFORMATIVE |
 | 011 | Retired | Former integration package | RETIRED — RESERVED |
-| 012 | External source image | Field-to-engine matrix source | EXTERNAL — NOT IN GIT |
+| 012 | External source image | Field-to-engine matrix source | IN GIT — owner override 2026-12-23 (see evidence/item_012/) |
 | 013 | 013_SOURCE_IMAGE_PROVENANCE.md | Item 012 provenance | ACTIVE |
 | 014 | 014_EXECUTION_AND_GIT_PROCEDURE.md | Former operating procedure, merged into 002 | RETIRED |
 | 015 | Retired | Former tools container identity | RETIRED |
