@@ -203,3 +203,16 @@ No independent AI review is recorded as completed. No deterministic PRIME capabi
 - Boundaries: reviewers may recommend changes to any design or requirement but may not modify the repository, execute destructive actions or make owner decisions. Existing ratified authority is preserved until the owner approves a versioned change.
 - Tests: documentation consistency and Git read-back checks only; no PRIME software tests are claimed.
 - Status: submitted for normal pull-request review; owner decision on any reviewer findings remains PENDING.
+
+
+## 2.8 Addendum: Reviewer A submission record amended
+
+- Change ID: CHG-018.
+- Date: 2026-12-23.
+- Source / owner instruction: the owner's `APPROVE-008-AMEND` instruction in conversation on 2026-12-23. The owner expressly decides that MSSV3-A v3.0.0-A is NOT_ACCEPTED; the Part 1 findings F001–F025 remain PENDING.
+- Files: Item 008 amended in place to clarify the Part 2 defect heading, the owner's decision, Part 1 receipt timestamp, the Item 007 permitted executive-result vocabulary, the unnamed assessment attachment and the commit ancestry/content of `fd65ef5209f54de48f80afe6bf3b9e5f30d1625f`. This entry is appended to Item 006; the matching history line is appended to Item 000.
+- Review-record qualifications: Reviewer A's Part 1 source identity remains NOT_VERIFIED; F001–F025 remain received findings with owner decisions PENDING. The attachment `## 1. Overall verdict.txt` has unnamed authorship in its text; its ratings are not owner-confirmed and are not recorded as a settled disposition. Reviewer A's phrase "RETAIN WITH MAJOR CORRECTIONS" is preserved as reviewer wording but is not one of the executive results permitted by Item 007 §7 (PASS / PARTIAL / FAIL / BLOCKED).
+- Commit context: `fd65ef5209f54de48f80afe6bf3b9e5f30d1625f` is PR #12's merge commit and has PR #11's merge commit `125ac360cad1c7dad1ea561c892638b56aea4699` as its first parent. It includes both PR #11 and PR #12. PR #11 changed Items 000 and 006; PR #12 changed Items 000, 006, 007 and 008.
+- Tests and evidence: documentation-only change. No PRIME software tests were run or claimed. Item 007 §7 wording and the specified commit/PR ancestry were checked; the updated documents are read back after commit.
+- Authority: owner-directed amendment authorised by `APPROVE-008-AMEND`.
+- Status: appended on the existing review branch; not merged.

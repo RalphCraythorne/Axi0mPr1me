@@ -52,13 +52,13 @@ Reviewer A's two-part report was received in this conversation. It is not source
 | REV-A-001-F024 | REV-A-001 | LOW | Item 005 §4.2; 128 × 24 activation matrix | The 3,072-cell count does not distinguish fixed mandatory FIRE cells from remaining domain-specific decisions. | Reviewer A Part 1; source identity NOT_VERIFIED by reviewer | State 512 fixed FIRE cells and 2,560 domain-specific cells, retaining all 3,072. | PENDING | RECEIVED |
 | REV-A-001-F025 | REV-A-001 | INFORMATIONAL | Item 005 §2 | Consider whether SOURCE should be renamed SUBJECT in a future major version. | Reviewer A Part 1; source identity NOT_VERIFIED by reviewer | No immediate change; retain SOURCE unless a separately justified future revision is approved. | PENDING | RECEIVED |
 
-Reviewer A's Part 1 verdict was RETAIN WITH MAJOR CORRECTIONS. Its 25 findings are recorded as received recommendations, not accepted requirements or approved changes. Their individual owner dispositions remain PENDING.
+Reviewer A's Part 1 verdict was RETAIN WITH MAJOR CORRECTIONS. Item 007 §7 requires the executive result to be one of PASS, PARTIAL, FAIL or BLOCKED. “RETAIN WITH MAJOR CORRECTIONS” is not one of the conclusions permitted by the assignment; it is retained only as Reviewer A's wording and is not treated as an assignment-compliant executive result. Its 25 findings are recorded as received recommendations, not accepted requirements or approved changes. Their individual owner dispositions remain PENDING.
 
 ## 5. Decision register
 
 | Decision ID | Finding IDs | Decision | Reason | Specification change | Test required | Evidence | Date |
 |---|---|---|---|---|---|---|---|
-| DEC-REV-A-001-PROP | MSSV3-A proposal in REV-A-001 Part 2 | NOT_ACCEPTED | Owner instruction: the proposal contains unresolved internal contradictions, omissions and an unapproved absorption of V2.1.0. | NONE — do not apply; retain V2.0.0 as ratified authority and V2.1.0 as unratified candidate. | No proposal tests were executed. Any corrected proposal requires a new static review and appropriate tests. | Part 2 received in chat; exact report SHA-256 NOT_AVAILABLE. See §9. | 2026-12-23 |
+| DEC-REV-A-001-PROP | MSSV3-A proposal in REV-A-001 Part 2 | NOT_ACCEPTED | Owner decision (stated in conversation, 2026-12-23): MSSV3-A v3.0.0-A is NOT_ACCEPTED. Part 1 findings F001–F025 remain PENDING. | NONE — do not apply; retain V2.0.0 as ratified authority and V2.1.0 as unratified candidate. | No proposal tests were executed. Any corrected proposal requires a new static review and appropriate tests. | Part 2 received in chat; exact report SHA-256 NOT_AVAILABLE. See §9. | 2026-12-23 |
 
 ## 6. Rules
 
@@ -119,16 +119,19 @@ Add report and code artifact paths, SHA-256 hashes, test evidence paths and prop
 |---|---|
 | Review ID | REV-A-001 |
 | Reviewer identity / model | Independent AI Reviewer A; Claude, as declared in the submission |
-| Part 1 | Received 2026-12-23 at 02:06 SAST, as recorded by the owner; contains findings F001–F025, severity counts and the architecture verdict |
+| Part 1 | Received 2026-12-23 at 02:06 SAST, per conversation timestamp; contains findings F001–F025, severity counts and the architecture verdict |
 | Part 2 | Received 2026-12-23 after Part 1; contains MSSV3-A v3.0.0-A, clauses C.1–C.20, three proposed controlled artefacts, 48 test designs, migration notes and residual risks. Exact receipt time not separately recorded |
+| Assessment attachment | `## 1. Overall verdict.txt` was received; author unnamed in the text; ratings unconfirmed by the owner; its disposition table is not treated as settled. |
 | Submission completeness | Both parts received; the review record remains PARTIAL because source identity and required evidence are incomplete |
 | Reviewer source access | Reviewer A declared no browsing, hashing or execution; source identity NOT_VERIFIED |
 | Reviewer tests | 0 executed; all 48 Part 2 tests are TEST_DESIGNED |
 | Tests against Item 005 | 0 executed by Reviewer A |
 | Report storage | Content received in this conversation; full original report not stored as a separate repository file |
 | Report SHA-256 | NOT_AVAILABLE |
+| Repository commit context | Commit `fd65ef5209f54de48f80afe6bf3b9e5f30d1625f` is the merge commit for PR #12. Its first parent `125ac360cad1c7dad1ea561c892638b56aea4699` is the merge commit for PR #11, so `fd65ef…` includes both PR #11 and PR #12. PR #11 changed Items 000 and 006; PR #12 changed Items 000, 006, 007 and 008. The `fd65ef…` merge commit therefore contains the PR #11 and PR #12 history and the four-file PR #12 update. |
 | Reviewer independence | One reviewer instance declared; does not establish two-reviewer separation |
 | Reviewer B separation | Reviewer B has not been shown Part 1, Part 2 or this proposal; REV-B-001 remains PREPARED / NOT_SENT |
+| Assessment attachment | `## 1. Overall verdict.txt` was received; author unnamed in the text; ratings not confirmed by the owner; not treated as a settled disposition. |
 
 ### 9.2 Part 2 proposal disposition
 
@@ -136,7 +139,7 @@ Add report and code artifact paths, SHA-256 hashes, test evidence paths and prop
 
 The proposal is not an operative specification, does not supersede Item 005, and does not alter the status of V2.0.0 or V2.1.0. The proposal's statement that V2.1.0-01 through -26 are "fully in force" is not accepted. Ratification of a successor must not implicitly ratify the still-unratified V2.1.0 candidate.
 
-### 9.3 Owner-identified reasons for non-acceptance
+### 9.3 Defects identified in review of the Part 2 text (non-exhaustive)
 
 The following defects were identified in the received Part 2 proposal and are recorded separately from Reviewer A's 25 Part 1 findings:
 
