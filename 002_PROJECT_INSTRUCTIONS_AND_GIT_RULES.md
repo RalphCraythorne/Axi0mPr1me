@@ -306,7 +306,7 @@ This list is a mandatory impact check, not an instruction to edit every listed f
 
 ## 16. Owner correction — Item 028 is reserved, not an existing approved file
 
-**Owner statement, 2026-12-23:** The owner states that no approved Item 028 file exists anywhere and none was found on the owner's machine. Item 028 is a reserved identifier only, reserved for \`028_SESSION_START_AND_STANDING_INSTRUCTIONS.md\` unless the owner authors or approves one later.
+**Owner statement, 2026-12-23:** The owner states that no approved Item 028 file exists anywhere and none was found on the owner's machine. Item 028 is a reserved identifier only, reserved for `028_SESSION_START_AND_STANDING_INSTRUCTIONS.md` unless the owner authors or approves one later.
 
 1. Do not search for, recover, recreate, reconstruct, or substitute an Item 028 file. Do not claim that an approved local copy exists.
 2. Item 028 is recorded as RESERVED — NOT CREATED in Item 001. The next available unreserved number is 029. This register entry reserves an identity only; it does not create a file or approve content.
