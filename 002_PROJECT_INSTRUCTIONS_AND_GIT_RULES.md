@@ -248,3 +248,56 @@ This section is mandatory for the Phase 2 TEST_ONLY bootstrap (Step A), isolated
 4. A Git commit or successful read-back proves stored repository content only. It does not prove that Step A or Step B ran, that tests passed, or that PRIME is qualified.
 
 **End of Item 014.**
+
+
+## 15. Mandatory repository-wide branch review and companion-record control
+
+This section applies to every managed repository change, including documentation-only changes, script changes, test exercises, file additions, renames, removals, migrations, branch synchronisation and publication. It supplements Sections 2–14 and does not grant authority to change unrelated content.
+
+### 15.1 Inspect all branches before deciding what to change
+
+1. Read the target branch name and exact HEAD commit. Read Items 001 and 002 from that target branch and inspect the complete target-branch tree.
+2. Enumerate every remote branch/ref visible to the connected repository account. Record each branch name and exact head commit SHA. Do not assume a short or filtered branch list is complete; paginate until exhausted.
+3. Inspect the recursive tree at every branch tip. Record tree completeness/truncation, entry count and relevant path differences against the target branch. Do not compare branch names alone.
+4. For every branch containing relevant changed, added, deleted, renamed or conflicting files, inspect the actual commit history and complete contents of the relevant files. Inspect the relevant diffs and parent relationships. A tree listing alone is not a content review.
+5. Classify each relevant branch or change as one of: merged into target; equivalent duplicate; superseded; historical/archive; active candidate; unrelated; conflicting; or unresolved. Give the evidence and rationale. Branch age or name alone does not establish its disposition.
+6. Never automatically merge, cherry-pick, rebase, delete, overwrite or discard a branch because its name looks old, duplicated or complete. Preserve potentially valuable work. Check references, dependencies, evidence and registers before proposing any movement or retirement.
+7. If branch enumeration, a branch tip, required tree, relevant diff or relevant file cannot be read, mark the review BLOCKED or PARTIAL and stop the affected change. Do not claim that all branches were reviewed when only the target branch or a subset was inspected.
+8. Record the target commit, all branch names/head SHAs, inspection coverage, relevant differences, classifications, unresolved conflicts and any excluded branches in the change evidence. Never expose credentials or tokens in that record.
+
+### 15.2 Build a change-impact and companion-record matrix
+
+Before editing, list every affected requirement, numbered position, source file, implementation, test, register, history/log, evidence record and downstream reference. For each, state: affected/not affected; why; required action; exact path; authority; and verification method.
+
+Check the current Item 001 and Item 002 requirements, and determine whether each of these records must change:
+- Item 001: number, filename, path, identity and complete register, when allocation or identity changes.
+- Item 000: chronological project history and matching change summary.
+- Item 006: append-only change-and-why detail, before/after, authority, affected files, evidence, tests, commit and status.
+- Item 007: reviewer instructions, when review scope, inputs or reviewer obligations change.
+- Item 008: review submission, findings, decision and branch-coverage register, when review or owner disposition changes.
+- Item 009: completion/capability assessment, only when assessment criteria or evidenced status actually changes.
+- Item 005 and specification history: only through the separately authorised, versioned specification process; never silently alter ratified authority.
+- Source inventories, manifests, test registers, implementation maps, migration records, README/indexes and cross-reference tables, wherever the change affects them.
+- Any other numbered or controlled document explicitly required by the current governing positions.
+
+This list is a mandatory impact check, not an instruction to edit every listed file. Do not make irrelevant edits. State why each applicable record is updated and why each non-applicable record is unchanged.
+
+### 15.3 Numbering, logs and registers must remain consistent
+
+1. A numbered addition, removal, rename or reallocation must follow Item 001 and update all required companion records and references in the same controlled change.
+2. Every Item 001 register change must have a matching Item 000 history entry and Item 006 reason record in the same change.
+3. Every material change must have a traceable Item 006 record even when no new number is allocated. Item 000 receives the corresponding history entry.
+4. Review findings and owner decisions belong in Item 008; implementation/change rationale belongs in Item 006. Do not substitute one register for the other.
+5. Preserve append-only history. Correct errors with a dated, attributable addendum; do not silently rewrite historical facts or erase prior dispositions.
+6. Do not create a new numbered item merely to hold a process rule if the current governing documents require the rule to be incorporated into an existing authority. If a new item is genuinely required, recheck the full tree and every branch before allocation.
+7. No change is complete until all required companion records, references and cross-links have been checked against the final proposed file set.
+
+### 15.4 Review and publication evidence
+
+1. Before staging, produce the exact proposed file list and the change-impact matrix. Stage no broad directories or wildcard paths.
+2. Review the full diff for every changed file, including companion records. Check that the history, why record, numbering register, review register and source changes agree.
+3. Preserve the complete diff and validation output. Record old/new blob identities where applicable.
+4. After publication, read back the target branch commit and every changed file. Verify the expected parent/merge ancestry and exact blob identities.
+5. Report separately: branch review coverage; documentation consistency; tests actually run; publication/read-back; and software qualification. A successful documentation merge does not prove tests ran or software works.
+
+**End of Item 015.**

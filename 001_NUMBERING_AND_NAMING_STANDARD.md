@@ -89,4 +89,7 @@ Keep numbered files at repository root so the repository sorts in numerical orde
 
 Every register change must have a matching Item 000 history entry and Item 006 reason record in the same controlled change.
 
+Branch-aware register check: before every allocation or identity change, inspect the target branch and every remote branch tip and recursive tree. Check branch-specific additions, removals, renames, reserved numbers and same-purpose candidates. A number or filename collision on any live or unresolved branch must be investigated before allocation. Record the branch and commit evidence and the disposition of relevant conflicts in Item 006. Do not treat an old branch's lower next-number value as current authority; the target branch's register governs allocation after branch conflicts are resolved. Never silently merge, cherry-pick, delete or discard branch content.
+
+
 **End of Item 001.**

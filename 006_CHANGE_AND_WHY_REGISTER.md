@@ -246,3 +246,20 @@ No independent AI review is recorded as completed. No deterministic PRIME capabi
 - Files never changed: Item 005, Item 028 content, Item 029, and all `phase2-testonly` source/test files.
 - Commit: PENDING.
 - Status: DOCUMENTATION-ONLY; Step A NOT_RUN; Step B NOT_RUN; software tests NOT_TESTED.
+
+
+## 2.11 Addendum: repository-wide branch review and companion-record controls
+
+- Change ID: CHG-021.
+- Date: 2026-12-23.
+- Source / owner instruction: owner instruction in conversation on 2026-12-23 to include the additional repository insights and require review of all branches and all applicable positions, logs, registers and rationale records before changes.
+- Files and sections: amend Item 001 §8; add Item 002 §15; amend Item 007 §2 and add §12; add Item 008 §9; append the matching history entry to Item 000 and this change-and-why record to Item 006.
+- Before / after: before, the controls required reading the target branch and complete target tree but did not explicitly require a complete remote branch inventory, recursive-tree inspection and content/diff review of every relevant divergent branch, nor a formal companion-record impact matrix. After, Item 002 §15 requires branch-wide discovery and evidence-based classification, preservation of branch work, fail-closed handling of unreadable relevant state, a per-change companion-record matrix, consistent append-only logs/registers, full diff review and post-publication read-back. Items 007 and 008 now make branch coverage and companion-record completeness part of review completion.
+- Branch inspection performed for this change: GitHub returned 19 branches including main (18 non-main branches). The 18 non-main branch tips and recursive trees were retrieved; each returned tree reported truncated=false. Main was at 271ebfe8d6bc235538ab0b4862968abf146517d7 before this change. Several legacy/early branches contain materially different repository layouts; multiple documentation branches carry alternative or prior versions of the root control documents. The current main Item 001/002 and relevant current/branch document sections were read. This was a branch inventory and tree-level comparison with selected relevant document inspection, NOT a complete line-by-line content review of every divergent file on every branch. No branch content was merged, cherry-picked, deleted or discarded by this change. Earlier review records are not retroactively upgraded.
+- Numbering: no new numbered file is allocated. Item 001's next available number remains unchanged. Item 001 was amended only to make branch-aware collision checks explicit.
+- Companion-record rationale: Item 000 records the event; Item 006 records the change and why; Item 001 records register-maintenance rules; Item 002 is the governing operational rule; Item 007 applies the branch requirement to independent reviewers; Item 008 records review completeness. Item 005 and Item 009 are unchanged because no specification or capability assessment is being changed.
+- Why: prevent branch-only work, duplicates, reserved identities, dependencies or conflicts from being overlooked; prevent incomplete companion records; preserve valuable work; and ensure that a repository change is traceable from source and authority through rationale, review, publication and remote read-back.
+- Tests and evidence: documentation-only. No Step A, Step B, Python, pytest, self-check, demo or PRIME software test was run. Git branch inventory, recursive trees, current governing documents and selected relevant branch documents were inspected. Full content review of every divergent branch file remains NOT_DONE and is not claimed.
+- Authority: explicit owner instruction in conversation on 2026-12-23 to add these controls.
+- Commit: PENDING.
+- Status: DOCUMENTATION-ONLY; branch inventory/tree review PARTIAL at content level; software tests NOT_TESTED.
