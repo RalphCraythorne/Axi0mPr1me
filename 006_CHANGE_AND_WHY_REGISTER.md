@@ -610,3 +610,12 @@ The consolidated repository tree contains 82 Markdown documents. The current gov
 The source inventory reports 34 files imported from seven source projects; several source repositories contain thousands of tree entries and 25 additional repositories still require tree inspection. Full external source migration, duplicate resolution, file-type sorting and original Git-history preservation remain NOT_DONE. No external source repository was changed. The 10-PRIME 49-component lineage, 10-PRIME-39 39-identity/68-class lineage, ACTION workstream collection and Axi0mPr1me 39-engine architecture remain distinct. No incompatible engine model was merged.
 
 **Status:** REPOSITORY DOCUMENT TREE ENUMERATED; RELEVANT AUTHORITY/SOURCE DOCS REVIEWED; HISTORICAL DOCUMENTS PRESERVED; EXTERNAL REPOSITORY REVIEW AND MIGRATION PARTIAL.
+
+
+### 2.27.4 CHG-034 Phase 2 documentation reconciliation
+
+The Phase 2 r1 and r2 branches contained identical package source/test contents apart from publication-header differences, but their handover and implementation-plan documents were not identical. The r1 handover/plan correctly identified Item 005 MSSV2 V2.0.0 as current normative authority and V1.0.1 as historical lineage. The r2 handover/plan contained stale V1.0.1 top-level authority wording and a source-archive reconstruction command pointing to implementation/source/ chunks absent from the repository tree.
+
+The consolidated branch uses the corrected authority lineage and reconciles the useful r2 source-review detail. It updates docs/PHASE2_FOUNDATION_0_2_0_GIT_HANDOVER.md, docs/phase2/IMPLEMENTATION_PHASE_PLAN.md, docs/phase2/RECONCILIATION_AND_AMENDMENT_REGISTER.md and phase2-testonly/README.md. The handover now records 13 OPEN decisions and 9 NOT_AVAILABLE inputs from the authoritative CSV files, marks the historical 45-test result as limited to the old 0.2.0 ZIP, removes the unavailable archive reconstruction command, and states that the current v0.2.1 tests remain NOT_RUN. The Phase 2 README now points to the canonical consolidation branch and explicitly lists the Item 043 architecture requirements it does not implement.
+
+This is a documentation reconciliation only. No Phase 2 runtime test was run, no source archive was reconstructed, no hash framing was ratified and no production qualification was granted.
