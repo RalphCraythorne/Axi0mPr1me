@@ -21,7 +21,8 @@
 # GIT BRANCH: main
 # GIT RELATIVE PATH: 041_PRIME_V7_0_1_TEST_SUITE_README.md
 # GIT COMMIT: First published in ec174f48830825cfecef81e2bfe3c4441c7bf7e7; see Item 006 §2.22.
-# GIT PUBLICATION STATUS: MERGED TO MAIN via PR #21; merge commit 561ce415d91f062dfeb9498a6379b97a25e28d3b.
+# GIT MERGE COMMIT: 561ce415d91f062dfeb9498a6379b97a25e28d3b (PR #21).
+# GIT PUBLICATION STATUS: MERGED TO MAIN via PR #21; merge commit 561ce415d91f062dfeb9498a6379b97a25e28d3b; original source branch retained.
 # DEPENDENCIES: Python 3.10+; standard library only
 # WHAT THIS FILE DOES: Document installation, commands, output evidence, source provenance, Git workflow and non-claims.
 # WHAT EACH PART DOES: See module documentation and README 041.
