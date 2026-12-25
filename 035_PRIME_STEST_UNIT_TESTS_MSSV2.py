@@ -13,7 +13,7 @@
 # TIME ZONE: Africa/Johannesburg
 # CREATED BY: GPT-6 under explicit owner instruction
 # GENERATOR / TOOL: Standard-library Python source authored for this repository change
-# PARENT FILE ID AND VERSION: 031 v1.0.0 suite; 032 v1.0.0 catalogue; 033 v1.0.1 independent verifier
+# PARENT FILE ID AND VERSION: 031 v1.1.0 suite; 032 v1.0.0 catalogue; 033 v1.0.1 independent verifier
 # SOURCE / ORIGIN: Item 005 MSSV2 v2.0.0; Items 001, 002, 006, 007, 009; uploaded semantic test chat export.
 # INPUT FILES AND VERSIONS: 031_PRIME_STEST_SUITE_MSSV2.py; 032_PRIME_STEST_CATALOGUE_MSSV2.json; 033 verifier.
 # LOCAL ABSOLUTE PATH: NOT_AVAILABLE until checked out; resolved from this file's directory.
@@ -21,8 +21,8 @@
 # GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
 # GIT BRANCH: work/prime-stest-suite-v1-20261225
 # GIT RELATIVE PATH: 035_PRIME_STEST_UNIT_TESTS_MSSV2.py
-# GIT COMMIT: Base inspected commit ba9c222408260618e626bd505e717427e04a34d3; publication commit is recorded in Item 006.
-# GIT PUBLICATION STATUS: PENDING READ-BACK
+# GIT COMMIT: Interactive-launch test update commit fbdf43fda6df4e4556388699835e65f914167841; see Item 006 §2.22.
+# GIT PUBLICATION STATUS: REMOTE_READBACK_VERIFIED on PR #20 branch; NOT_MERGED_TO_MAIN.
 # DEPENDENCIES: Python 3.11+; standard library only.
 # WHAT THIS FILE DOES: Runs repeatable unit and contract tests against 031 and the independent receipt verifier.
 # WHAT EACH PART DOES: Tests source-derived catalogue invariants, canonical data, status gates, record/lifecycle rules, receipts and semantic scope.
