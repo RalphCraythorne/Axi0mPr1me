@@ -84,7 +84,19 @@
     "updated_pr_workflow": "PENDING",
     "item031_termux": "NOT_TESTED",
     "live_prime_adapter": "NOT_TESTED",
-    "production": "NOT_ESTABLISHED"
+    "production": "NOT_ESTABLISHED",
+    "updated_pr_head": "f4eacd20c4a60f92e0016c93e99c22bec7873dfc",
+    "repository_change_control_run": {
+      "id": 51777768632,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51777768632",
+      "conclusion": "SUCCESS"
+    },
+    "cross_platform_rerun": {
+      "id": 51777768630,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51777768630",
+      "conclusion": "SUCCESS"
+    },
+    "change_manifest_vs_pr_diff": "PASS: 21 declared paths; 21 actual paths; exact set equality."
   },
   "ci_artifacts": [
     {
