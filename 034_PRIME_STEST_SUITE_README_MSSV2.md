@@ -2,18 +2,18 @@
 
 **File ID:** 034
 **Canonical filename:** `034_PRIME_STEST_SUITE_README_MSSV2.md`  
-**Version:** 1.2.0  
+**Version:** 1.3.0  
 **Status:** TEST_ONLY — harness and source-derived test corpus; not a production qualification certificate  
 **Project:** Axi0mPr1me  
 **Repository:** `RalphCraythorne/Axi0mPr1me`  
-**Branch:** `work/prime-stest-suite-v1-20261225`  
+**Branch:** `work/axiomprime/project-consolidation-item-043-20261225`  
 **Base commit inspected:** `ba9c222408260618e626bd505e717427e04a34d3`  
 **Created:** 2026-12-25, Africa/Johannesburg; exact time NOT_RECORDED  
 **Created by:** GPT-6 under explicit owner instruction  
 **Parent / source:** Items 001, 002, 005 MSSV2 v2.0.0, 006, 007, 009; uploaded `SEMANTIC TEST CHAT EXPORT.txt`.  
 **Local absolute path:** NOT_AVAILABLE until the owner checks out the branch.  
 **Git relative path:** `034_PRIME_STEST_SUITE_README_MSSV2.md`  
-**Publication status:** REMOTE_READBACK_VERIFIED on open PR #20 branch; NOT_MERGED_TO_MAIN. See Item 006 §2.22.  
+**Publication status:** REMOTE_READBACK_VERIFIED on the canonical consolidation branch; consolidated PR and main merge PENDING. See Item 001 §14 and Item 006 §2.27.  
 **Dependencies:** Python 3.11+ and the Python standard library. Git is required for source-commit reporting and the optional Windows bootstrap. Windows PowerShell 5.1 is required only for Item 030.  
 **Related files:** 030–033 and 035–037 in this branch.
 
@@ -83,14 +83,14 @@ The repository is private. Sign in with your authorised GitHub account. Clone th
 
 **Windows PowerShell / Command Prompt**
 ```powershell
-git clone --single-branch --branch work/prime-stest-suite-v1-20261225 https://github.com/RalphCraythorne/Axi0mPr1me.git
+git clone --single-branch --branch work/axiomprime/project-consolidation-item-043-20261225 https://github.com/RalphCraythorne/Axi0mPr1me.git
 Set-Location .\Axi0mPr1me
 py -3.11 --version
 ```
 
 **macOS / Linux / Android Termux**
 ```bash
-git clone --single-branch --branch work/prime-stest-suite-v1-20261225 https://github.com/RalphCraythorne/Axi0mPr1me.git
+git clone --single-branch --branch work/axiomprime/project-consolidation-item-043-20261225 https://github.com/RalphCraythorne/Axi0mPr1me.git
 cd Axi0mPr1me
 python3 --version
 ```
@@ -305,7 +305,7 @@ PRIME-STEST is managed as one project package in Item 001. The separate v7.0.1 s
 Before changing this software, read:
 1. Item 001 — master index and permanent branch registry.
 2. Item 002 — mandatory code-production and change-control rules.
-3. `projects/PRIME-STEST/PROJECT_REGISTER.json` — project-local files, tracks, known findings, troubleshooting, enhancements, platform routes and evidence.
+3. Item 001 §§13–15 — the sole master register for projects, tracks, files, findings, troubleshooting, enhancements, platform routes, branches and evidence. No separate project-register file is maintained.
 4. Item 006 — detailed change history and rationale.
 5. The actual branch head, tree and current source files; do not rely on this README or an old chat snapshot alone.
 
