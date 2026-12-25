@@ -3,7 +3,8 @@
 # CANONICAL FILENAME: 031_PRIME_STEST_SUITE_MSSV2.py
 # TITLE: PRIME STEST Suite — MSSV2 Specification and Runtime Assurance Harness
 # PURPOSE: Validate the source-derived reasoning catalogue, check Axi0mPr1me MSSV2 structural contracts,
-#          execute bounded adapter tests, perform nine negative controls, collect reproducible evidence,
+#          execute bounded adapter tests, perform nine negative controls, collect reproducible evidence, and
+#          provide a cross-platform OS-aware first-launch menu.
 # FILE TYPE / FORMAT: Python 3 source
 # VERSION: 1.1.0
 # STATUS: TEST_ONLY / CROSS-PLATFORM INTERACTIVE AND CLI HARNESS; NOT A PRODUCTION QUALIFICATION AUTHORITY
