@@ -249,3 +249,14 @@ Item 001 is the single authoritative master register. The separate PRIME-STEST p
 - PRIME STEST cross-platform workflow: run 51832313250, IN_PROGRESS at this update.
 - PR #20 remains OPEN / DRAFT pending the consolidated PR's successful merge; it is not the canonical integration PR.
 - Main is unchanged. No merge, runtime test or production qualification is claimed.
+
+
+### 16.2 Successful validation on PR #21 head — 2026-12-25
+
+- Exact tested head: 0896f71a8647724282eb92bdb4e6d43909104100.
+- Repository change-control: run 51832513333 — SUCCESS.
+- PRIME STEST cross-platform checks: run 51832513323 — SUCCESS.
+- Both workflows tested the same exact PR head. The change-control check accepted the one active CHG-034 manifest and its exact 37-path declaration.
+- The two preceding change-control failures are recorded in Item 006 §2.27.1. They were corrected and the subsequent run passed.
+- Phase 2 v0.2.1 tests remain NOT_RUN; Step B remains BLOCKED; live PRIME adapter NOT_TESTED; production NOT_QUALIFIED.
+- A later documentation-only commit to record this result changes the branch head and therefore requires a fresh exact-head CI run before merge.
