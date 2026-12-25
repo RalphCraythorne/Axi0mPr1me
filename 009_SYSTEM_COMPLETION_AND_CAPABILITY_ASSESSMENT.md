@@ -129,7 +129,7 @@ This assessment does not change the baseline status of the 39-engine runtime, 12
 | Source commit / environment | `ec174f48830825cfecef81e2bfe3c4441c7bf7e7`; branch `work/prime-stest-suite-v1-20261225`; remote head matched; Android / Termux; Python 3.14.11; Git 2.98.0 |
 | Dataset / test version | Item 039 v1.0.0; catalogue SHA-256 `326ae3845fca77f39e4c0d059e99f9aa1626532112fd82753d3ab349846b8b9d`; 14 synthetic cases |
 | Applicable / executed | 14 / 14 synthetic cases; test listing also completed (exit 0) |
-| Passed / failed / skipped / blocked | 14 PASS / 0 FAIL / NOT_REPORTED skipped / 0 blocked within the reported 14-case results; do not infer a skip count beyond the results schema |
+| Passed / failed / skipped / blocked | 14 PASS / 0 FAIL / NOT_REPORTED skipped / NOT_REPORTED blocked; the supplied summary does not provide separate skip or blocked counters |
 | Coverage / pass rate | Synthetic case coverage 14/14 = 100%; synthetic case pass rate 14/14 = 100%. These figures apply only to the finite replacement catalogue and do not represent PRIME requirement, engine, domain or production coverage. |
 | Predeclared threshold | Per-case assertions declared by Item 039 and implemented by Item 038; no production acceptance threshold or live-SUT benchmark is established by this run |
 | Raw evidence path and digest | Owner-reported local path: `verification_out/PRIME_V7_0_1_20261225T013747Z_20189/suite_runs/20261225T013806-bd734a5a/`; files include manifest.json, results.json, receipts.jsonl, summary.json and verifier stdout/stderr. Evidence directory / raw receipt SHA-256 NOT_AVAILABLE to this repository session; detailed report transcribed in Item 042. |
