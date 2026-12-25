@@ -240,6 +240,36 @@ The former PRIME-STEST machine-readable project register used schema prime-proje
 
 **Owner authority:** the owner may approve or amend project scope and operating rules. Until then, preserve legacy file identities, do not bulk-renumber and do not claim runtime or production qualification from documentation, source presence or CI for synthetic controls.
 
+### 13.7 Imported source-project and migration register
+
+The following source lineages are part of the repository inventory. They are recorded here so that partial imports are not mistaken for completed consolidation. Their original repositories remain separate and unchanged. They are not automatically canonical PRIME engines, runtime modules or qualified components.
+
+| Source lineage | Observed source size | Imported into this repository | Migration status | Architecture / qualification boundary |
+|---|---:|---:|---|---|
+| 10-PRIME | 632 Git tree entries | 4 files under _10__P_R_I_M_E_/ | PARTIAL / NOT_DONE | Source architecture describes 10 primary + 39 subordinate = 49 coordinated components. This is a separate lineage, not the canonical Axi0mPr1me 39-engine model. |
+| 10-PRIME-39 | 259 Git tree entries | 4 files under _10__P_R_I_M_E__39_/ | PARTIAL / NOT_DONE | Defines 39 canonical firing identities and a 68-class implementation pool. Candidate source only; no automatic code or engine promotion. |
+| ACTION | 1,090 Git tree entries | 5 files under _A_C_T_I_O_N_/ | PARTIAL / NOT_DONE | Thirty-workstream source/input collection. Historical 10-parent/39-child governance proposal is not adopted as 49 Axi0mPr1me firing positions. |
+| M2M | 35 Git tree entries | 5 files under _M_2_M_/ | PARTIAL / NOT_DONE | Corpus-grounded truth/claim prototype. Asserted, unverified, unknown and disputed distinctions are design lineage; not a qualified Axi0mPr1me runtime. |
+| PCO Integrity Suite | 32 Git tree entries | 5 files under _P_C_O__I_N_T_E_G_R_I_T_Y__S_U_I_T_E_/ | PARTIAL / NOT_DONE | Experimental Python execution-restriction prototype; not proven as a secure sandbox and not approved for untrusted code. |
+| COG2 | Source located under tRaXiOm/__P_R_O_J_E_C_T_S__/COG_ITEMS/ | 4 files under _C_O_G_2_/ | PARTIAL / NOT_DONE | Additional source copies exist in PCO and CURN workbench repositories; duplicate resolution remains pending. |
+| DRME Workbench | Source located under tRaXiOm/__P_R_O_J_E_C_T_S__/PRECOG_DRME_V1.3/CURN_UNIFIED_WORKBENCH_V1_3_RECONSTRUCTION/ | 7 files under _D_R_M_E__W_O_R_K_B_E_N_C_H_/ | PARTIAL / NOT_DONE | Reconstruction source; full nested-folder migration and history preservation remain incomplete. |
+| tRaXiOm | 6,513 Git tree entries | Nested source locations and selected project material | PARTIAL / NOT_DONE | Contains nested ACTION, FILES, project knowledge, COG_ITEMS and PRECOG_DRME sources. Full tree migration is not complete. |
+| CURN Workbench | 24,455 Git tree entries | Not migrated | NOT_DONE | Large independent source repository; not an Axi0mPr1me runtime. |
+| curn-workbench | 6,044 Git tree entries | Not migrated | NOT_DONE | Additional CURN/workbench source. |
+| CURN | 2,137 Git tree entries | Not migrated | NOT_DONE | Separate source lineage. |
+| CURN Discovery Archive | 11,758 Git tree entries | Not migrated | NOT_DONE | Historical archive, not canonical runtime. |
+| _tRaXiOm | 60 Git tree entries | Not migrated | NOT_DONE | Additional source repository. |
+| 0about1 | 40 Git tree entries | Not migrated | NOT_DONE | Additional source repository. |
+| _AB0UT_ | 43 Git tree entries | Not migrated | NOT_DONE | Additional source repository. |
+| MISC / UNSORTED | 1 entry each | No substantive project tree identified | NOT_DONE / NOT_APPLICABLE | No substantive project tree established. |
+| Empty source repositories | Empty trees observed | None | NOT_FOUND_IN_THAT_REPOSITORY | An empty repository does not prove the project is absent from nested source locations. |
+
+The source inventory records 34 imported files from seven project sources and seven representative source/destination content-equality checks. Those seven checks do not prove complete migration. The inventory also records 25 additional repositories requiring tree inspection; their status must remain NOT_REVIEWED until inspected.
+
+**File-type consolidation:** the source tRaXiOm/_F_I_L_E_S_/ tree contains archive, checksum, JSONL and JSON collections. Full migration and duplicate resolution into the destination _F_I_L_E_S_/ buckets remain PARTIAL / NOT_DONE. JSONL belongs in the JSON file-type bucket. Do not claim all files or source histories have been migrated.
+
+**Source authority:** SOURCE_INVENTORY.md and CONSOLIDATION_STATUS.md are inventory/status evidence. Their prior working-branch label consolidation/github-project-collapse-20261221 is a historical document value, not proof that the branch currently exists. The live branch list is authoritative. No external source repository was changed by this Item 043 consolidation.
+
 ## 14. Permanent project and work-branch registry
 
 **Registry rule:** one canonical integration branch per managed project. A materially distinct task may use one working branch. Overlapping branches for the same scope must be reconciled into the canonical integration branch before further parallel work. Source branches are retained as read-only historical/audit references after integration; they are not competing active project authorities. Do not delete or force-push them without explicit owner authority.
