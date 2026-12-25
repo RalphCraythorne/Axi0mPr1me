@@ -637,3 +637,14 @@ This is a documentation reconciliation only. No Phase 2 runtime test was run, no
 ### 2.28.1 STEST provenance headers after mainline merge
 
 After PR #21 merged, the current-publication metadata in Items 030–042 was reconciled. Source-branch provenance and original source commit identities are retained; current branch/publication fields now identify main and merge commit 561ce415d91f062dfeb9498a6379b97a25e28d3b. Item 032 and Item 039 JSON metadata carry the same source/current-branch distinction. Item 041's clone/run instructions now use main. The Item 001 file register records the merged versions and TEST_ONLY boundaries. These are header and documentation updates; no STEST runtime logic was changed in this post-merge receipt.
+
+
+### 2.28.2 CHG-035 workflow failures and corrections
+
+**Repository change-control run 51834080997 — FAIL; head 44f8dfbd53ffad9cf15702c6e60f39debdf90769.** First errors: the declared path list did not match the PR diff, and the PR branch was not recorded in Item 001. The path mismatch occurred because the STEST provenance-header files were added after the original nine-path manifest. The manifest was expanded to the exact 21-path diff. The missing branch record was corrected by adding work/axiomprime/item-043-merge-record-20261225 to Item 001 §14.
+
+**Repository change-control run 51834121010 — FAIL; head 340a0c6f515ca44bb940a1131a3067a29bc6bacf.** First error: PR branch not recorded in Item 001. The branch row was still missing at that exact head; it was then added. The final branch record is now present in Item 001.
+
+**PRIME STEST cross-platform run 51834120997 — FAIL on all three OS jobs.** First error: SyntaxError at line 25 of Item 031, because the newly added GIT SOURCE BRANCH metadata line lacked a Python comment marker. The same header edit affected the Python source files. Correction: source-branch metadata lines are now comments in the affected Python files; the PowerShell line is also safely commented. No runtime logic was changed.
+
+The corrected branch and source headers are pushed. Current-head change-control and cross-platform reruns are required before PR #22 can merge. Do not claim PASS for the failed runs above.
