@@ -15,7 +15,7 @@
 # GENERATOR / TOOL: Standard-library Python source authored for this repository change
 # PARENT FILE ID AND VERSION: 031_PRIME_STEST_SUITE_MSSV2.py v1.0.0
 # SOURCE / ORIGIN: Item 002; Item 005 MSSV2 v2.0.0; PRIME STEST harness test requirements.
-# INPUT FILES AND VERSIONS: Called by 030 via module:function; synthetic text and metadata only.
+# INPUT FILES AND VERSIONS: Called by 031 via module:function; synthetic text and metadata only.
 # LOCAL ABSOLUTE PATH: NOT_AVAILABLE until checked out; resolved by Python import path.
 # GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
 # GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me

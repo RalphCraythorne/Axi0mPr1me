@@ -324,3 +324,16 @@ Conflict closed: Item 001 previously marked Item 012 EXTERNAL — NOT IN GIT; ch
 - Tests/evidence: exact build evidence and outputs are retained in the deliverable evidence archive supplied with this change. The PowerShell runner will create a new pre/post manifest, stdout/stderr logs and a ZIP in the user's `%TEMP%` when the owner executes it. A successful Git commit proves repository storage only and is not qualification evidence.
 - Commit: PENDING AT TREE CREATION; a commit cannot contain its own final SHA inside its own tree. The GitHub-returned package commit and read-back details are reported in the final publication record/response.
 - Status: PARTIAL — package implemented and bounded harness tests executed; user-side PowerShell execution and live SUT evidence remain NOT_TESTED; PRIME runtime not qualified.
+
+
+## 2.14 Addendum: Item 036 fixture parent-attribution correction
+
+- Change ID: CHG-024.
+- Date / timezone: 2026-12-25, Africa/Johannesburg; exact authoring time NOT_RECORDED.
+- Source / owner instruction: corrective maintenance during the owner-requested PRIME STEST branch publication.
+- Repository / branch / parent commit: `RalphCraythorne/Axi0mPr1me`; `work/prime-stest-suite-v1-20261225`; parent commit `c36f95e6d3a02d59e08b8aca961dd1c99a49cafb`.
+- File changed: `036_PRIME_STEST_FIXTURE_ADAPTERS_MSSV2.py`; its header now correctly states that it is invoked by Python harness 031, not PowerShell bootstrap 030. Its import/call structure and implementation logic are unchanged.
+- Why: correct parent/child traceability under Item 002 §7 and prevent the generated-file register from attributing the fixture to the wrong parent.
+- Tests: no new runtime test was required for a header-only correction. The prior 42-test unit run and two harness self-tests used the same fixture implementation; those test results are not presented as tests of the header correction itself.
+- Commit: the correcting publication commit is reported in the branch publication record; it cannot include its own final SHA in its tree.
+- Status: SOURCE HEADER CORRECTED; remote read-back pending at time of writing; no qualification change.
