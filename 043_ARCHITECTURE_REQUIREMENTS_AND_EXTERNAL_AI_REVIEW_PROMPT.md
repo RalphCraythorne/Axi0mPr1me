@@ -223,8 +223,25 @@ The controlling and supporting repository documents include:
 - _P_C_O__I_N_T_E_G_R_I_T_Y__S_U_I_T_E_ source and test documents.
 - _BRANCH_DUPLICATES source-integration review and workstream documents.
 - SOURCE_INVENTORY.md and CONSOLIDATION_STATUS.md, whose migration statuses must remain evidence-bounded.
+- _BRANCH_DUPLICATES/docs-axiompr1me-source-integration-20261220/docs/SOURCE_INTEGRATION_REVIEW.md.
+- _BRANCH_DUPLICATES/docs-axiompr1me-source-integration-20261220/docs/SEMANTIC_INTERPRETATION_AND_EVIDENCE_ADJUDICATION.md.
+- _BRANCH_DUPLICATES/docs-axiompr1me-source-integration-20261220/docs/WORKSTREAM_INTEGRATION_REGISTER.md.
+- _BRANCH_DUPLICATES/docs-axiompr1me-source-integration-20261220/Axi0mPr1me_MASTER_SPECIFICATION.md.
+- _A_C_T_I_O_N_/00_MASTER_INDEX.md and 01_FIELDS.md through 04_MAPPING.md.
+- _10__P_R_I_M_E_/README.md and migration/repair reports; _10__P_R_I_M_E__39_/CHANGELOG.md, STATUS.md and MIGRATION_STATUS.md.
+- _M_2_M_/README.md and MIGRATION_STATUS.md; PCO README and migration status; COG2 and DRME migration status files.
 
 The reviewer must distinguish canonical authority from historical source, duplicate source, test-only implementation, migration evidence and unverified material.
+
+## 8.1 Document authority and source-lineage boundaries
+
+The reviewer must not flatten every imported source into one architecture. Item 005 MSSV2 is the current normative Axi0mPr1me specification; V2.0.0 is ratified and V2.1.0 is a candidate. Item 001 is the single master register. Item 002 governs repository and change procedures. Items 000, 006 and 008 are specialised historical/change/review records. The source-integration review dated 2026-12-20 records the prior architecture decisions and conflicts.
+
+The historical source-integration review explicitly distinguishes the 10-PRIME 10+39=49 model, the 10-PRIME-39 39 firing identities with 68 implementation classes, the proposed ACTION 10-parent/39-child governance model, and the Axi0mPr1me 39 total firing identities. The canonical Axi0mPr1me model remains 39 total. Do not import ten parent authorities as ten additional firing engines. ARC ORC remains above the 39 engines.
+
+ACTION is a 30-workstream source collection, not an additional engine registry. M2M contributes conservative asserted-versus-verified semantics as a candidate pattern, not a qualified runtime. PCO remains experimental and is not a secure sandbox. COG2 and DRME are partial source imports with additional source copies elsewhere. 10-PRIME, 10-PRIME-39, tRaXiOm and CURN lineages remain separate unless a later owner-approved migration explicitly integrates a bounded component.
+
+SOURCE_INVENTORY.md reports 34 files imported from seven project sources, while several source repositories contain thousands of tree entries and 25 additional repositories still require inspection. The reviewer MUST mark uninspected source material NOT_REVIEWED and MUST NOT claim complete repository-wide migration or source review.
 
 ## 9. Generic Git execution procedure
 
