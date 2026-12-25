@@ -144,7 +144,7 @@
     "projects/PRIME-STEST/PROJECT_REGISTER.json (read before retirement)"
   ],
   "tests": {
-    "final_consolidation_head_CI": "IN_PROGRESS at PR creation; repository change-control run 51832313235; PRIME STEST cross-platform run 51832313250",
+    "final_consolidation_head_CI": "SUCCESS on exact PR head 0896f71a8647724282eb92bdb4e6d43909104100; repository change-control run 51832513333; PRIME STEST cross-platform run 51832513323. Later evidence-record commits require fresh exact-head checks.",
     "existing_STEST_CI": "SUCCESS on recorded prior commits only; see Item 006 and Item 009",
     "phase2_v0_2_1_regression": "NOT_RUN",
     "phase2_Step_B": "BLOCKED",
@@ -165,7 +165,7 @@
     "No production data, signing keys or production ledger accessed",
     "No runtime tests executed"
   ],
-  "status": "DOCUMENTATION_AND_BRANCH_CONSOLIDATION; PR_21_OPEN; CHANGE_CONTROL_FIX_IN_PROGRESS; PHASE2_TESTS_NOT_RUN; PRODUCTION_NOT_QUALIFIED",
+  "status": "DOCUMENTATION_AND_BRANCH_CONSOLIDATION; PR_21_OPEN; CI_SUCCESS_ON_0896; LATER_EVIDENCE_UPDATE_REQUIRES_RERUN; PHASE2_TESTS_NOT_RUN; PRODUCTION_NOT_QUALIFIED",
   "pull_request": {
     "number": 21,
     "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/21",
@@ -181,7 +181,32 @@
     "project_register_migration": "PASS; separate JSON file absent from consolidated tree; project details migrated to Item 001 §§13.1–13.6",
     "declared_path_set": "PASS; 37 declared paths exactly match main-to-branch comparison before the active-manifest schema correction; recheck exact final PR diff",
     "item043_readback": "PASS; remote file read-back verified",
-    "current_head_CI": "PENDING; repository change-control workflow rerun required after manifest schema correction"
+    "current_head_CI": "PENDING; repository change-control workflow rerun required after manifest schema correction",
+    "final_tested_head": "0896f71a8647724282eb92bdb4e6d43909104100",
+    "repository_change_control": {
+      "run_id": 51832513333,
+      "result": "SUCCESS",
+      "head": "0896f71a8647724282eb92bdb4e6d43909104100"
+    },
+    "prime_stest_cross_platform": {
+      "run_id": 51832513323,
+      "result": "SUCCESS",
+      "head": "0896f71a8647724282eb92bdb4e6d43909104100"
+    },
+    "change_control_failure_history": [
+      {
+        "run_id": 51832313235,
+        "result": "FAIL",
+        "head": "82e63260f70f9358d0eb96609c7090c8b0604877",
+        "cause": "Two manifests were marked pr_manifest=true; CHG-032 and CHG-034."
+      },
+      {
+        "run_id": 51832439212,
+        "result": "FAIL",
+        "head": "bcdd0046a2bdfa7815a99e021078a65c31e12037",
+        "cause": "CHG-034 was missing required validation and limitations fields."
+      }
+    ]
   },
   "limitations": [
     "PR #21 is open; main has not been updated.",
