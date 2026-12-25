@@ -1,0 +1,148 @@
+{
+  "schema": "prime-repository-change-manifest/1.0",
+  "change_id": "CHG-035",
+  "pr_manifest": true,
+  "project_id": "PRIME-ARCH-REQ",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "work/axiomprime/item-043-merge-record-20261225",
+  "base_commit": "561ce415d91f062dfeb9498a6379b97a25e28d3b",
+  "head_commit_at_creation": "ed5c40cee0bb2db6a591078c9c4edfcbaf4534d9",
+  "owner_authorisation": "Owner explicitly instructed consolidation and merge of all related branches and required one authoritative register. This change records the completed PR #20/#21 merges and read-back.",
+  "purpose": "Record the verified PR #21 mainline merge and PR #20 ancestor merge; set main as canonical branch; update the master register, change history, capability assessment, Item 043 header and active run instructions.",
+  "declared_changed_paths": [
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
+    "030_PRIME_STEST_SUITE_BOOTSTRAP.ps1",
+    "031_PRIME_STEST_SUITE_MSSV2.py",
+    "032_PRIME_STEST_CATALOGUE_MSSV2.json",
+    "033_PRIME_STEST_RECEIPT_VERIFIER_MSSV2.py",
+    "034_PRIME_STEST_SUITE_README_MSSV2.md",
+    "035_PRIME_STEST_UNIT_TESTS_MSSV2.py",
+    "036_PRIME_STEST_FIXTURE_ADAPTERS_MSSV2.py",
+    "037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py",
+    "038_PRIME_V7_0_1_TEST_SUITE.py",
+    "039_PRIME_V7_0_1_TEST_CATALOGUE.json",
+    "040_PRIME_V7_0_1_RECEIPT_VERIFIER.py",
+    "041_PRIME_V7_0_1_TEST_SUITE_README.md",
+    "042_PRIME_V7_0_1_TERMUX_RUN_EVIDENCE.md",
+    "043_ARCHITECTURE_REQUIREMENTS_AND_EXTERNAL_AI_REVIEW_PROMPT.md",
+    "evidence/change_control/CHG-034-architecture-requirements-consolidation.json",
+    "evidence/change_control/CHG-035-post-merge-register-update.json",
+    "phase2-testonly/README.md"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "UPDATED",
+      "reason": "Append PR #20/#21 merge history and main read-back."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Record merge hashes, set main as canonical branch, update project/branch/evidence register and add CHG-035."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "Existing owner-directed one-register and canonical-branch rules already govern."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "No MSSV2 specification change in this post-merge receipt."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Record merge commits and CHG-035 post-merge receipt."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No independent review report received; review remains NOT_SENT."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No reviewer report or owner decision to register."
+    },
+    "009": {
+      "status": "UPDATED",
+      "reason": "Record mainline merge and preserve runtime/production evidence boundaries."
+    },
+    "034": {
+      "status": "UPDATED",
+      "reason": "Set active STEST run instructions to main after merge."
+    },
+    "043": {
+      "status": "UPDATED",
+      "reason": "Update publication header with PR #21 merge commit."
+    },
+    "phase2-testonly/README.md": {
+      "status": "UPDATED",
+      "reason": "Set current branch and publication status to main."
+    },
+    "evidence/change_control/CHG-034-architecture-requirements-consolidation.json": {
+      "status": "UPDATED",
+      "reason": "Reclassify CHG-034 as historical merged PR #21 manifest; CHG-035 is the active manifest for this PR."
+    },
+    "030–042": {
+      "status": "UPDATED",
+      "reason": "Update current publication metadata to main/PR #21 merge while retaining original source-branch and source-commit provenance; Item 041 run instructions now target main."
+    }
+  },
+  "validation": {
+    "pr21_merge": "PASS; PR #21 merged using merge method; merge commit 561ce415d91f062dfeb9498a6379b97a25e28d3b",
+    "pr20_merge": "PASS; GitHub reports PR #20 merged as an ancestor; merge commit 125d2d223a6dde2856c13b9f8cadde4b24d5b043",
+    "main_readback": "PASS; 188 tree entries, truncated=false; Item 043 present; Phase 2 source present; separate project-register JSON absent",
+    "canonical_register": "PASS; Item 001 is the sole project/file/branch/evidence master register",
+    "branch_dispositions": "PASS; all seven pre-existing branch refs are recorded in Item 001; source branches retained",
+    "declared_path_set": "PASS; 21 declared paths exactly match the current GitHub main-to-branch comparison after STEST provenance-header reconciliation.",
+    "change_control_failure_history": [
+      {
+        "run_id": 51834080997,
+        "result": "FAIL",
+        "head": "44f8dfbd53ffad9cf15702c6e60f39debdf90769",
+        "cause": "Manifest path set stale after 12 STEST provenance-header files were added; PR branch missing from Item 001."
+      },
+      {
+        "run_id": 51834121010,
+        "result": "FAIL",
+        "head": "340a0c6f515ca44bb940a1131a3067a29bc6bacf",
+        "cause": "PR branch missing from Item 001."
+      }
+    ],
+    "cross_platform_failure": {
+      "run_id": 51834120997,
+      "result": "FAIL",
+      "cause": "SyntaxError: GIT SOURCE BRANCH metadata line was not commented in Python source header; corrected in subsequent commit."
+    },
+    "branch_registration": "Corrected; work/axiomprime/item-043-merge-record-20261225 is recorded in Item 001 §14.",
+    "source_header_parseability": "Corrected; Python metadata lines are comments; current-head cross-platform rerun pending."
+  },
+  "tests": {
+    "runtime_tests": "NOT_RUN; documentation/merge-receipt only",
+    "repository_change_control": "PENDING on final PR #22 head",
+    "prime_stest_cross_platform": "PENDING on final PR #22 head",
+    "phase2_v0_2_1_regression": "NOT_RUN",
+    "phase2_step_b": "BLOCKED",
+    "live_prime_adapter": "NOT_TESTED",
+    "external_ai_review": "NOT_SENT"
+  },
+  "side_effects": [
+    "Documentation and register updates only",
+    "No production data, signing keys or production ledger accessed",
+    "No runtime behaviour changed"
+  ],
+  "limitations": [
+    "PR #21 is merged; this PR only records that merge and updates current branch pointers.",
+    "Phase 2 tests remain NOT_RUN and Step B remains BLOCKED.",
+    "External AI review remains NOT_SENT.",
+    "25 external source repositories remain to be inspected; full external source migration remains NOT_DONE.",
+    "Production qualification remains NOT_QUALIFIED."
+  ],
+  "status": "POST_MERGE_REGISTER_RECEIPT; PR_22_FINAL_STATE_TRACKED_IN_GITHUB_METADATA; RUNTIME_AND_PRODUCTION_STATUS_UNCHANGED",
+  "pull_request": {
+    "number": 22,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/22",
+    "base": "main",
+    "head_branch": "work/axiomprime/item-043-merge-record-20261225",
+    "merge_state_and_hash": "Recorded in GitHub PR metadata after merge; this avoids a self-referential in-file merge hash."
+  }
+}

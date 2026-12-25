@@ -80,19 +80,19 @@ Every managed text/source file uses the header in Item 002. It must distinguish 
 | 027 | 027_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE002.md | Supplemental component test evidence SCE-002 | PRESENT — COMPONENT-LEVEL EVIDENCE ONLY; NOT QUALIFIED |
 | 028 | 028_SESSION_START_AND_STANDING_INSTRUCTIONS.md | Standing-instructions document | RESERVED — NOT CREATED; NO APPROVED FILE EXISTS (OWNER STATEMENT, 2026-12-23) |
 | 029 | Provisional owner-authorised Script 029 identity for Item 012 image work; canonical filename and exact purpose NOT_RECONCILED | RESERVED — PROVISIONAL; NOT CREATED; retain pending owner disposition |
-| 030 | 030_PRIME_STEST_SUITE_BOOTSTRAP.ps1 | PowerShell 5.1 preflight, self-test, target-run and evidence bootstrap | MAIN v1.0.0; PR #20 candidate v1.0.1; TEST_ONLY |
-| 031 | 031_PRIME_STEST_SUITE_MSSV2.py | Python STEST catalogue validator, architecture checks, adapter runner and bounded assurance tests | MAIN v1.0.0; PR #20 candidate v1.1.0; TEST_ONLY |
+| 030 | 030_PRIME_STEST_SUITE_BOOTSTRAP.ps1 | PowerShell 5.1 preflight, self-test, target-run and evidence bootstrap | MAIN v1.0.1; TEST_ONLY |
+| 031 | 031_PRIME_STEST_SUITE_MSSV2.py | Python STEST catalogue validator, architecture checks, adapter runner and bounded assurance tests | MAIN v1.1.0; TEST_ONLY |
 | 032 | 032_PRIME_STEST_CATALOGUE_MSSV2.json | Source-derived reasoning test catalogue | MAIN v1.0.0; unchanged on PR #20; TEST_ONLY |
 | 033 | 033_PRIME_STEST_RECEIPT_VERIFIER_MSSV2.py | Separately implemented receipt structure and hash verifier | MAIN v1.0.1; unchanged on PR #20; hash integrity only |
-| 034 | 034_PRIME_STEST_SUITE_README_MSSV2.md | Installation, execution, evidence and limitation documentation | MAIN v1.0.0; PR #20 candidate v1.2.0; TEST_ONLY |
-| 035 | 035_PRIME_STEST_UNIT_TESTS_MSSV2.py | Standard-library unit and contract tests | MAIN v1.0.0; PR #20 candidate v1.1.0; TEST_ONLY |
+| 034 | 034_PRIME_STEST_SUITE_README_MSSV2.md | Installation, execution, evidence and limitation documentation | MAIN v1.4.0; TEST_ONLY |
+| 035 | 035_PRIME_STEST_UNIT_TESTS_MSSV2.py | Standard-library unit and contract tests | MAIN v1.1.0; TEST_ONLY |
 | 036 | 036_PRIME_STEST_FIXTURE_ADAPTERS_MSSV2.py | Deliberately simple positive and negative TEST_ONLY adapters | MAIN v1.0.0; unchanged on PR #20; TEST_ONLY |
 | 037 | 037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py | Opt-in HTTP adapter template; no live endpoint assumed | MAIN v1.0.0; unchanged on PR #20; TEST_ONLY |
-| 038 | 038_PRIME_V7_0_1_TEST_SUITE.py | Self-contained source-authored v7.0.1 synthetic TEST_ONLY runner | PR #20 branch-only; TEST_ONLY; not merged to main |
-| 039 | 039_PRIME_V7_0_1_TEST_CATALOGUE.json | Fourteen finite synthetic replacement test cases | PR #20 branch-only; TEST_ONLY; not merged to main |
-| 040 | 040_PRIME_V7_0_1_RECEIPT_VERIFIER.py | Separate read-only JSONL receipt structure/digest verifier | PR #20 branch-only; TEST_ONLY; not merged to main |
-| 041 | 041_PRIME_V7_0_1_TEST_SUITE_README.md | Git instructions, run commands, provenance and non-claims | PR #20 branch-only; TEST_ONLY; not merged to main |
-| 042 | 042_PRIME_V7_0_1_TERMUX_RUN_EVIDENCE.md | Owner-supplied Android Termux run evidence for 14 synthetic PRIME v7.0.1 TEST_ONLY controls | TEST_ONLY run evidence; not production qualification |
+| 038 | 038_PRIME_V7_0_1_TEST_SUITE.py | Self-contained source-authored v7.0.1 synthetic TEST_ONLY runner | MAIN; MERGED via PR #21; TEST_ONLY; not production-qualified |
+| 039 | 039_PRIME_V7_0_1_TEST_CATALOGUE.json | Fourteen finite synthetic replacement test cases | MAIN; MERGED via PR #21; TEST_ONLY; not production-qualified |
+| 040 | 040_PRIME_V7_0_1_RECEIPT_VERIFIER.py | Separate read-only JSONL receipt structure/digest verifier | MAIN; MERGED via PR #21; TEST_ONLY; not production-qualified |
+| 041 | 041_PRIME_V7_0_1_TEST_SUITE_README.md | Git instructions, run commands, provenance and non-claims | MAIN; MERGED via PR #21; TEST_ONLY; not production-qualified |
+| 042 | 042_PRIME_V7_0_1_TERMUX_RUN_EVIDENCE.md | Owner-supplied Android Termux run evidence for 14 synthetic PRIME v7.0.1 TEST_ONLY controls | MAIN; owner-supplied TEST_ONLY run evidence; not production qualification |
 | 043 | 043_ARCHITECTURE_REQUIREMENTS_AND_EXTERNAL_AI_REVIEW_PROMPT.md | Nine owner-supplied architecture requirements, integration map and external AI review prompt | OWNER-DIRECTED REVIEW PACKAGE; V2.1.0 candidate only; external review NOT_SENT; implementation NOT_TESTED |
 
 **Next available number:** 044. Item 028 remains reserved and not created. Item 029 remains a separate provisional owner-authorised identity; it has not been reused or reconstructed. Recheck the register and complete Git tree before every allocation.
@@ -153,10 +153,10 @@ Item 001 is the only authoritative register for managed projects, components, tr
 
 | Project ID | Component | Files/path | Status | Canonical branch |
 |---|---|---|---|---|
-| PRIME-SPEC | PRIME normative system | Item 005; specification-history/ | V2.0.0 ratified; V2.1.0 candidate unratified | work/axiomprime/project-consolidation-item-043-20261225 |
-| PRIME-STEST | PRIME Semantic Test & Evidence System; one package with two separately scoped tracks | Items 030–042; details in §§13.1–13.5 | TEST_ONLY; hosted Windows/macOS/Linux CI PASS for recorded commits; Item 031 Termux NOT_TESTED; live PRIME adapter NOT_TESTED; production NOT_QUALIFIED | work/axiomprime/project-consolidation-item-043-20261225 |
-| PRIME-PHASE2-TESTONLY | Phase 2 isolated record/SQLite implementation candidate | phase2-testonly/; docs/phase2/; docs/PHASE2_FOUNDATION_0_2_0_GIT_HANDOVER.md | v0.2.1 static correction candidate; r1/r2 documentation reconciled to Item 005 V2.0.0; 13 open decisions / 9 unavailable inputs; source archive NOT_AVAILABLE; regression tests NOT_RUN; Step B BLOCKED; hash framing not ratified; production NOT_QUALIFIED | work/axiomprime/project-consolidation-item-043-20261225 |
-| PRIME-ARCH-REQ | Architecture requirements integration and independent review | Item 043; Item 005 V2.1.0 candidate amendments; Items 002, 007 and 009 | OWNER-DIRECTED; external review PREPARED / NOT_SENT; implementation NOT_TESTED; production status unchanged | work/axiomprime/project-consolidation-item-043-20261225 |
+| PRIME-SPEC | PRIME normative system | Item 005; specification-history/ | V2.0.0 ratified; V2.1.0 candidate unratified | main |
+| PRIME-STEST | PRIME Semantic Test & Evidence System; one package with two separately scoped tracks | Items 030–042; details in §§13.1–13.5 | TEST_ONLY; hosted Windows/macOS/Linux CI PASS for recorded commits; Item 031 Termux NOT_TESTED; live PRIME adapter NOT_TESTED; production NOT_QUALIFIED | main |
+| PRIME-PHASE2-TESTONLY | Phase 2 isolated record/SQLite implementation candidate | phase2-testonly/; docs/phase2/; docs/PHASE2_FOUNDATION_0_2_0_GIT_HANDOVER.md | v0.2.1 static correction candidate; r1/r2 documentation reconciled to Item 005 V2.0.0; 13 open decisions / 9 unavailable inputs; source archive NOT_AVAILABLE; regression tests NOT_RUN; Step B BLOCKED; hash framing not ratified; production NOT_QUALIFIED | main |
+| PRIME-ARCH-REQ | Architecture requirements integration and independent review | Item 043; Item 005 V2.1.0 candidate amendments; Items 002, 007 and 009 | OWNER-DIRECTED; external review PREPARED / NOT_SENT; implementation NOT_TESTED; production status unchanged | main |
 | GIT-SYNC-CONTROLLER | Two-way Git controller | Item 025 | PRESENT; NOT_QUALIFIED | main |
 
 ### 13.1 PRIME-STEST package and track register
@@ -205,8 +205,8 @@ Minimum runtime: Python 3.11+ for the STEST harness. Confirm the actual operatin
 
 | Platform | Clone and launch |
 |---|---|
-| Windows | git clone --single-branch --branch work/axiomprime/project-consolidation-item-043-20261225 https://github.com/RalphCraythorne/Axi0mPr1me.git; Set-Location .\Axi0mPr1me; py -3.11 .\031_PRIME_STEST_SUITE_MSSV2.py |
-| macOS / Linux | git clone --single-branch --branch work/axiomprime/project-consolidation-item-043-20261225 https://github.com/RalphCraythorne/Axi0mPr1me.git; cd Axi0mPr1me; python3 ./031_PRIME_STEST_SUITE_MSSV2.py |
+| Windows | git clone --single-branch --branch main https://github.com/RalphCraythorne/Axi0mPr1me.git; Set-Location .\Axi0mPr1me; py -3.11 .\031_PRIME_STEST_SUITE_MSSV2.py |
+| macOS / Linux | git clone --single-branch --branch main https://github.com/RalphCraythorne/Axi0mPr1me.git; cd Axi0mPr1me; python3 ./031_PRIME_STEST_SUITE_MSSV2.py |
 | Android / Termux | pkg update and install git/python only if absent; clone the same branch; cd Axi0mPr1me; python ./031_PRIME_STEST_SUITE_MSSV2.py |
 
 Ordered safe checks: confirm Python and actual OS; run preflight and unit/contract tests; run bounded harness self-test; verify receipts with the separate verifier; review report and manifest; invoke a real adapter only after explicit authorisation and service-risk review.
@@ -278,17 +278,19 @@ The current branch inventory is based on the GitHub branch refs and recursive tr
 
 | Branch | Purpose / disposition | Observed HEAD | Integration state | Retention |
 |---|---|---|---|---|
-| main | Default integration baseline; not modified by this consolidation | 5c80edbda3f2aba17c19a15b666d8fe54ceab33c | Base; 38 STEST commits and Phase 2 history not yet merged to main | Permanent |
-| work/prime-stest-suite-v1-20261225 | PRIME-STEST and Items 038–042 | fd714e00351197486b73926b6ef4952f20c0d4ad | Integrated as first parent of consolidation merge | Retain as historical source |
+| main | Default and canonical integration branch | 561ce415d91f062dfeb9498a6379b97a25e28d3b | PR #21 merged; contains the consolidated STEST and Phase 2 histories | Permanent |
+| work/prime-stest-suite-v1-20261225 | PRIME-STEST and Items 038–042 | fd714e00351197486b73926b6ef4952f20c0d4ad | PR #20 merged through consolidation ancestry; merge commit 125d2d223a6dde2856c13b9f8cadde4b24d5b043 | Retain as historical source |
 | work/axiomprime/nine-architecture-requirements-investigation-20261225 | Investigation branch created from the STEST head | fd714e00351197486b73926b6ef4952f20c0d4ad | Exact same head as STEST; equivalent duplicate, no unique tree content | Retain as audit reference |
 | work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2 | Current Phase 2 v0.2.1 static remediation candidate | 5267694c75195c4d0950580996af941c44b78ace | Integrated as a merge parent; Phase 2 paths carried into consolidation | Retain as historical source |
 | work/axiomprime/phase2-canonical-serialization-remediation-20261225 | Earlier Phase 2 source revision | 8b42b16fd8ea340c86367cf5df9d87e7017158c8 | Integrated as a merge parent; r2 contains the later source/header state; earlier branch retained for audit | Retain as superseded audit branch |
 | work/prime-stest-merge-record-20261225 | Historical merge-record branch | 5c80edbda3f2aba17c19a15b666d8fe54ceab33c | Identical to main; no unique tree content | Retain as historical reference |
-| work/axiomprime/project-consolidation-item-043-20261225 | Canonical consolidation and Item 043 work branch | Observed HEAD at the last completed validation snapshot 0896f71a8647724282eb92bdb4e6d43909104100; earlier Item 043 creation commit 047b20b02369bad53dddd387fc6e61e497763efb; later evidence-record commits follow | Contains STEST history, both Phase 2 branch histories and the Item 043 work | Canonical active integration branch |
+| work/axiomprime/project-consolidation-item-043-20261225 | Consolidation and Item 043 source branch | Final tested head 718c66481c4dc3f90fabc5ed890ebc7302ef5d63 | PR #21 merged to main by merge commit 561ce415d91f062dfeb9498a6379b97a25e28d3b | Retain as historical source |
 
-**Merge ancestry:** merge commit 125d2d223a6dde2856c13b9f8cadde4b24d5b043 has the STEST, Phase 2 r2 and earlier Phase 2 branch commits as parents. Corrective commit 35fb39517c76a21708fa73dd593d98c0d2d31c8d restored the newer STEST versions of shared files after the Phase 2 tree overlay. Item 043 was added by commit 047b20b02369bad53dddd387fc6e61e497763efb. The integration branch's later live HEAD is authoritative.
+| work/axiomprime/item-043-merge-record-20261225 | Post-merge register/handover receipt branch | Base main commit 561ce415d91f062dfeb9498a6379b97a25e28d3b; live ref authoritative | PR #22 post-merge receipt; final state and merge commit tracked in GitHub PR metadata; CHG-035 declares 21 paths | Retain as audit source |
 
-**Pull request state:** PR #20 remains OPEN / DRAFT and is superseded by consolidated PR #21; retain it until PR #21 is merged, then close PR #20 as superseded. PR #21 is OPEN against main with head branch work/axiomprime/project-consolidation-item-043-20261225; head at PR creation was 82e63260f70f9358d0eb96609c7090c8b0604877. CI runs 51832313250 (PRIME STEST cross-platform) and 51832313235 (repository change-control) were IN_PROGRESS at the time of this register update. Do not merge until both workflows complete successfully on the exact final head, the manifest remains an exact match and the final handover is complete.
+**Merge ancestry:** merge commit 125d2d223a6dde2856c13b9f8cadde4b24d5b043 has the STEST, Phase 2 r2 and earlier Phase 2 branch commits as parents. Corrective commit 35fb39517c76a21708fa73dd593d98c0d2d31c8d restored the newer STEST versions of shared files after the Phase 2 tree overlay. Item 043 was added by commit 047b20b02369bad53dddd387fc6e61e497763efb. The consolidation branch is retained as a source/audit reference after PR #21 merged. Main is now the canonical integration branch; its live ref is authoritative.
+
+**Pull request state:** PR #21 is MERGED into main with merge commit 561ce415d91f062dfeb9498a6379b97a25e28d3b. PR #20 is also MERGED as an ancestor of the consolidation merge, with merge commit 125d2d223a6dde2856c13b9f8cadde4b24d5b043. PR #21 final tested head was 718c66481c4dc3f90fabc5ed890ebc7302ef5d63; repository change-control run 51833297045 and PRIME STEST cross-platform run 51833297112 both SUCCESS on that exact head. The 37-path CHG-034 manifest matched the PR diff. Main now contains the consolidated tree. Branch-protection/ruleset enforcement remains NOT_VERIFIED.
 
 **Protection state:** GitHub branch API reported main protected=false. Classic protection/ruleset enforcement could not be verified through the connected API; required-check enforcement remains NOT_VERIFIED.
 
@@ -311,10 +313,11 @@ The current branch inventory is based on the GitHub branch refs and recursive tr
 | CHG-031 | Code-production governance | evidence/change_control/CHG-031-prime-stest-governance.json | PR #20; Item 006 | Historical manifest in Git |
 | CHG-032 | Project package model and future-learning lifecycle | evidence/change_control/CHG-032-project-package-and-forward-learning.json | PR #20; Item 006 §2.24 | Historical manifest in Git; project-register proposal superseded by single-register owner decision |
 | CHG-033 | Multi-manifest change-control workflow defect and correction | evidence/change_control/CHG-032-project-package-and-forward-learning.json; FND-001 in Item 001 §13.2 | PR #20; Item 006 §2.25 | Regression run 51779048537 SUCCESS |
-| ARCH-REQ-043 | Owner-supplied architecture requirements and external AI review package | Item 043 | This consolidation branch | Review package published; external review NOT_SENT |
-| CHG-034 | Consolidated branch/document/register change manifest | evidence/change_control/CHG-034-architecture-requirements-consolidation.json | PR #21 OPEN; Item 006 §2.27 | 37 declared paths exactly match PR #21 diff; runs 51832513333 and 51832513323 SUCCESS on head 0896f71a8647724282eb92bdb4e6d43909104100; later documentation-only evidence update requires fresh head validation |
+| ARCH-REQ-043 | Owner-supplied architecture requirements and external AI review package | Item 043 | main (PR #21 merged) | Review package published; external review NOT_SENT; implementation NOT_TESTED |
+| CHG-034 | Consolidated branch/document/register change manifest | evidence/change_control/CHG-034-architecture-requirements-consolidation.json | PR #21 MERGED; Item 006 §2.27 | 37 declared paths matched PR #21 diff; final-head CI SUCCESS on 718c66481c4dc3f90fabc5ed890ebc7302ef5d63 |
+| CHG-035 | Post-merge register and handover update | evidence/change_control/CHG-035-post-merge-register-update.json | PR #22 post-merge receipt; final state in GitHub PR metadata; Item 006 §2.28 | Records PR #20/#21 merge commits, canonical main branch and final source branch dispositions |
 | PHASE2-CHG028 | Phase 2 v0.2.1 static source correction and publication | docs/phase2/; phase2-testonly/; Item 006 Phase 2 addenda | Phase 2 r2 history | Source read-back recorded; tests NOT_RUN; Step B BLOCKED |
-| INTEGRATION-043 | Consolidation merge of STEST and Phase 2 branch histories | Git merge commit 125d2d223a6dde2856c13b9f8cadde4b24d5b043; correction 35fb39517c76a21708fa73dd593d98c0d2d31c8d | Canonical branch in §14 | Remote branch; main not yet updated |
+| INTEGRATION-043 | Consolidation merge of STEST and Phase 2 branch histories | Git merge commit 125d2d223a6dde2856c13b9f8cadde4b24d5b043; correction 35fb39517c76a21708fa73dd593d98c0d2d31c8d | PR #21 merge commit 561ce415d91f062dfeb9498a6379b97a25e28d3b | Merged to main; source branches retained |
 
 Evidence may be unnumbered under evidence/<project>/<run-id>/; identity is its evidence ID, path, run ID, source commit, byte count and digest in its manifest. Record whether evidence is committed or time-limited externally. Scan logs for credentials/private data. Preserve failed and superseded runs. Hashes identify bytes only.
 

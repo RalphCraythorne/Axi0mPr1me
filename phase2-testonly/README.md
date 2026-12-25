@@ -19,11 +19,11 @@ INPUT FILES AND VERSIONS: Items 001, 002, 005 V2.0.0; Phase 2 source v0.2.1
 LOCAL ABSOLUTE PATH: NOT_AVAILABLE — repository-only edit
 GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
 GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
-GIT BRANCH: work/axiomprime/project-consolidation-item-043-20261225
+GIT BRANCH: main
 GIT SOURCE BRANCH: work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2
 GIT RELATIVE PATH: phase2-testonly/README.md
 GIT COMMIT: Initial publication commit 2cf1bf8cdea6ab909a3a890862b8a567b7e902bc; header finalisation recorded in Item 006.
-GIT PUBLICATION STATUS: SOURCE FILE READ-BACK VERIFIED; CARRIED INTO CONSOLIDATION BRANCH; MAIN NOT MERGED
+GIT PUBLICATION STATUS: MERGED TO MAIN VIA PR #21; MERGE COMMIT 561ce415d91f062dfeb9498a6379b97a25e28d3b
 DEPENDENCIES: Python 3.11+; optional pytest development dependency is not pinned by hash
 WHAT THIS FILE DOES: Defines TEST_ONLY package purpose and safe execution boundary.
 WHAT EACH PART DOES: Scope, authority, profile boundary, source review status and outstanding blockers.

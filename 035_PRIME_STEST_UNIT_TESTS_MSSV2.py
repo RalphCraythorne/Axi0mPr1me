@@ -19,10 +19,12 @@
 # LOCAL ABSOLUTE PATH: NOT_AVAILABLE until checked out; resolved from this file's directory.
 # GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
 # GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
-# GIT BRANCH: work/prime-stest-suite-v1-20261225
+# GIT BRANCH: main
+# GIT SOURCE BRANCH: work/prime-stest-suite-v1-20261225
 # GIT RELATIVE PATH: 035_PRIME_STEST_UNIT_TESTS_MSSV2.py
 # GIT COMMIT: Interactive-launch test update commit fbdf43fda6df4e4556388699835e65f914167841; see Item 006 §2.22.
-# GIT PUBLICATION STATUS: REMOTE_READBACK_VERIFIED on PR #20 branch; NOT_MERGED_TO_MAIN.
+# GIT MERGE COMMIT: 561ce415d91f062dfeb9498a6379b97a25e28d3b (PR #21).
+# GIT PUBLICATION STATUS: MERGED TO MAIN via PR #21; merge commit 561ce415d91f062dfeb9498a6379b97a25e28d3b; original source branch retained.
 # DEPENDENCIES: Python 3.11+; standard library only.
 # WHAT THIS FILE DOES: Runs repeatable unit and contract tests against 031 and the independent receipt verifier.
 # WHAT EACH PART DOES: Tests source-derived catalogue invariants, canonical data, status gates, record/lifecycle rules, receipts and semantic scope.

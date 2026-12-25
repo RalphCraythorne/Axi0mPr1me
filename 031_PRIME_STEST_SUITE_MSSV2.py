@@ -21,10 +21,12 @@
 # LOCAL ABSOLUTE PATH: NOT_AVAILABLE until checked out on the owner's workstation; resolved from __file__ at runtime.
 # GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
 # GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
-# GIT BRANCH: work/prime-stest-suite-v1-20261225
+# GIT BRANCH: main
+# GIT SOURCE BRANCH: work/prime-stest-suite-v1-20261225
 # GIT RELATIVE PATH: 031_PRIME_STEST_SUITE_MSSV2.py
 # GIT COMMIT: Cross-platform v1.1.0 source update commit 114e9520c4478fb5329bdcef18ad04150a779e07; see Item 006 §2.22.
-# GIT PUBLICATION STATUS: REMOTE_READBACK_VERIFIED on PR #20 branch; NOT_MERGED_TO_MAIN.
+# GIT MERGE COMMIT: 561ce415d91f062dfeb9498a6379b97a25e28d3b (PR #21).
+# GIT PUBLICATION STATUS: MERGED TO MAIN via PR #21; merge commit 561ce415d91f062dfeb9498a6379b97a25e28d3b; original source branch retained.
 # DEPENDENCIES: Python 3.11+; standard library only. No third-party packages.
 # WHAT THIS FILE DOES: Provides OS-aware operator launch/menu; validates the catalogue and MSSV2 static contract;
 #                      runs bounded harness tests or an explicitly selected SUT adapter; collects evidence; never writes to the PRIME ledger.

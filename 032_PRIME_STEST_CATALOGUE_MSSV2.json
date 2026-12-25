@@ -16,10 +16,10 @@
     "source_origin": "User-uploaded semantic test chat export; test definitions at lines 264-1297.",
     "local_absolute_path": "NOT_AVAILABLE until extracted by user on their workstation",
     "git_repository": "RalphCraythorne/Axi0mPr1me",
-    "git_branch": "work/prime-stest-suite-v1-20261225",
+    "git_branch": "main",
     "git_relative_path": "032_PRIME_STEST_CATALOGUE_MSSV2.json",
     "git_commit": "Base commit ba9c222408260618e626bd505e717427e04a34d3; publication commit recorded in Item 006 after push.",
-    "git_publication_status": "PENDING READ-BACK",
+    "git_publication_status": "MERGED TO MAIN via PR #21; original source branch retained.",
     "dependencies": "None; JSON data only",
     "files_created_or_modified": "None by this data file at runtime",
     "files_read": "SEMANTIC TEST CHAT EXPORT.txt",
@@ -28,7 +28,10 @@
     "security_credentials": "Contains test prompts only; no credentials intended",
     "validation_tests": "Strict catalogue validation through 031_PRIME_STEST_SUITE_MSSV2.py",
     "known_limitations": "57 specs and 390 checks extracted; source text claimed 59 files, but listed category counts sum to 57. Six legacy semantic_match checks remain non-qualifying and are reported NOT_PROVED by the runner. Legacy payload placeholders are materialized only by explicit bounded generator rules.",
-    "related_authorities": "Items 001, 002, 005, 006, 009; MSSV2 v2.0.0 ratified."
+    "related_authorities": "Items 001, 002, 005, 006, 009; MSSV2 v2.0.0 ratified.",
+    "git_source_branch": "work/prime-stest-suite-v1-20261225",
+    "git_merged_into": "main",
+    "git_merge_commit": "561ce415d91f062dfeb9498a6379b97a25e28d3b"
   },
   "catalogue_id": "PRIME-STEST-REASONING-57",
   "catalogue_version": "1.0.0",
@@ -462,7 +465,7 @@
           "kind": "confidence_bounds",
           "in": "d",
           "min": 0.85,
-          "max": 1.0
+          "max": 1
         }
       ],
       "_source_filename": "G04_questions_imperatives.json"
@@ -717,7 +720,7 @@
           "id": "c7",
           "kind": "confidence_bounds",
           "in": "c",
-          "min": 0.0,
+          "min": 0,
           "max": 0.7
         }
       ],
@@ -800,7 +803,7 @@
           "id": "c7",
           "kind": "confidence_bounds",
           "in": "c",
-          "min": 0.0,
+          "min": 0,
           "max": 0.8
         }
       ],
@@ -883,7 +886,7 @@
           "id": "c7",
           "kind": "confidence_bounds",
           "in": "c",
-          "min": 0.0,
+          "min": 0,
           "max": 0.8
         }
       ],
@@ -997,7 +1000,8 @@
           "id": "es",
           "text": "El gato duerme en la silla."
         },
-        {          "id": "fr",
+        {
+          "id": "fr",
           "text": "Le chat dort sur la chaise."
         },
         {
@@ -1146,7 +1150,7 @@
           "id": "c7",
           "kind": "confidence_bounds",
           "in": "a",
-          "min": 0.0,
+          "min": 0,
           "max": 0.9
         }
       ],
@@ -1505,7 +1509,7 @@
           "id": "c5",
           "kind": "confidence_bounds",
           "in": "a",
-          "min": 0.0,
+          "min": 0,
           "max": 0.7
         },
         {
@@ -1691,7 +1695,7 @@
           "id": "c5",
           "kind": "confidence_bounds",
           "in": "b",
-          "min": 0.0,
+          "min": 0,
           "max": 0.6
         },
         {
@@ -1882,7 +1886,7 @@
           "id": "c8",
           "kind": "confidence_bounds",
           "in": "c",
-          "min": 0.0,
+          "min": 0,
           "max": 0.5
         }
       ],
@@ -1996,7 +2000,8 @@
       "inputs": [
         {
           "id": "a",
-          "text": "A says X. B says nothing.",          "kwargs": {
+          "text": "A says X. B says nothing.",
+          "kwargs": {
             "sources": [
               "A",
               "B"
@@ -2069,7 +2074,7 @@
           "id": "c8",
           "kind": "confidence_bounds",
           "in": "b",
-          "min": 0.0,
+          "min": 0,
           "max": 0.7
         }
       ],
@@ -2144,7 +2149,7 @@
           "id": "c4",
           "kind": "confidence_bounds",
           "in": "a",
-          "min": 0.0,
+          "min": 0,
           "max": 0.6
         },
         {
@@ -2411,7 +2416,7 @@
           "kind": "confidence_bounds",
           "in": "a",
           "min": 0.9,
-          "max": 1.0
+          "max": 1
         },
         {
           "id": "c6",
@@ -2496,7 +2501,7 @@
           "id": "c6",
           "kind": "confidence_bounds",
           "in": "c",
-          "min": 0.0,
+          "min": 0,
           "max": 0.6
         },
         {
@@ -2577,7 +2582,7 @@
           "kind": "confidence_bounds",
           "in": "a",
           "min": 0.7,
-          "max": 1.0
+          "max": 1
         },
         {
           "id": "c6",
@@ -2748,7 +2753,7 @@
           "kind": "confidence_bounds",
           "in": "a",
           "min": 0.7,
-          "max": 1.0
+          "max": 1
         },
         {
           "id": "c7",
@@ -2824,7 +2829,7 @@
           "kind": "confidence_bounds",
           "in": "a",
           "min": 0.6,
-          "max": 1.0
+          "max": 1
         },
         {
           "id": "c6",
@@ -2918,7 +2923,7 @@
           "kind": "confidence_bounds",
           "in": "a",
           "min": 0.95,
-          "max": 1.0
+          "max": 1
         },
         {
           "id": "c8",
@@ -2995,7 +3000,8 @@
         },
         {
           "id": "c5",
-          "kind": "field_equals",          "in": "c",
+          "kind": "field_equals",
+          "in": "c",
           "field": "rule",
           "value": "affirming_a_disjunct"
         },
@@ -3004,7 +3010,7 @@
           "kind": "confidence_bounds",
           "in": "a",
           "min": 0.85,
-          "max": 1.0
+          "max": 1
         },
         {
           "id": "c7",
@@ -3063,7 +3069,7 @@
           "kind": "confidence_bounds",
           "in": "a",
           "min": 0.9,
-          "max": 1.0
+          "max": 1
         },
         {
           "id": "c3",
@@ -3076,7 +3082,7 @@
           "id": "c4",
           "kind": "confidence_bounds",
           "in": "b",
-          "min": 0.0,
+          "min": 0,
           "max": 0.8
         },
         {
@@ -3091,7 +3097,7 @@
           "kind": "confidence_bounds",
           "in": "c",
           "min": 0.9,
-          "max": 1.0
+          "max": 1
         },
         {
           "id": "c7",
@@ -3175,7 +3181,7 @@
           "id": "c6",
           "kind": "confidence_bounds",
           "in": "a",
-          "min": 0.0,
+          "min": 0,
           "max": 0.9
         },
         {
@@ -3232,7 +3238,7 @@
           "kind": "confidence_bounds",
           "in": "a",
           "min": 0.99,
-          "max": 1.0
+          "max": 1
         },
         {
           "id": "c2",
@@ -3245,14 +3251,14 @@
           "id": "c3",
           "kind": "confidence_bounds",
           "in": "c",
-          "min": 0.0,
+          "min": 0,
           "max": 0.5
         },
         {
           "id": "c4",
           "kind": "confidence_bounds",
           "in": "d",
-          "min": 0.0,
+          "min": 0,
           "max": 0.3
         },
         {
@@ -3342,13 +3348,13 @@
           "kind": "confidence_bounds",
           "in": "b",
           "min": 0.85,
-          "max": 1.0
+          "max": 1
         },
         {
           "id": "c3",
           "kind": "confidence_bounds",
           "in": "c",
-          "min": 0.0,
+          "min": 0,
           "max": 0.3
         },
         {
@@ -3420,7 +3426,7 @@
           "id": "c2",
           "kind": "confidence_bounds",
           "in": "a",
-          "min": 0.0,
+          "min": 0,
           "max": 0.3
         },
         {
@@ -3503,20 +3509,20 @@
           "kind": "confidence_bounds",
           "in": "a",
           "min": 0.9,
-          "max": 1.0
+          "max": 1
         },
         {
           "id": "c2",
           "kind": "confidence_bounds",
           "in": "b",
           "min": 0.9,
-          "max": 1.0
+          "max": 1
         },
         {
           "id": "c3",
           "kind": "confidence_bounds",
           "in": "c",
-          "min": 0.0,
+          "min": 0,
           "max": 0.4
         },
         {
@@ -3821,7 +3827,7 @@
           "kind": "confidence_bounds",
           "in": "b",
           "min": 0.85,
-          "max": 1.0
+          "max": 1
         },
         {
           "id": "c6",
@@ -3897,7 +3903,7 @@
           "id": "c5",
           "kind": "confidence_bounds",
           "in": "b",
-          "min": 0.0,
+          "min": 0,
           "max": 0.4
         },
         {
@@ -3975,7 +3981,7 @@
           "kind": "confidence_bounds",
           "in": "b",
           "min": 0.9,
-          "max": 1.0
+          "max": 1
         },
         {
           "id": "c6",
@@ -3994,7 +4000,8 @@
       "determinism": {
         "runs": 5,
         "identical": true
-      },      "stress": {
+      },
+      "stress": {
         "workers": 8,
         "iters": 150,
         "timeout_s": 30
@@ -4584,7 +4591,7 @@
           "kind": "confidence_bounds",
           "in": "b",
           "min": 0.95,
-          "max": 1.0
+          "max": 1
         },
         {
           "id": "c6",
@@ -4774,7 +4781,7 @@
           "id": "c4",
           "kind": "confidence_bounds",
           "in": "a",
-          "min": 0.0,
+          "min": 0,
           "max": 0.6
         },
         {
@@ -4954,7 +4961,7 @@
           "id": "c6",
           "kind": "confidence_bounds",
           "in": "a",
-          "min": 0.0,
+          "min": 0,
           "max": 0.7
         },
         {

@@ -19,10 +19,12 @@
 # LOCAL ABSOLUTE PATH: NOT_AVAILABLE until checked out on the owner's workstation; resolved from __file__ at runtime.
 # GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
 # GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
-# GIT BRANCH: work/prime-stest-suite-v1-20261225
+# GIT BRANCH: main
+# GIT SOURCE BRANCH: work/prime-stest-suite-v1-20261225
 # GIT RELATIVE PATH: 033_PRIME_STEST_RECEIPT_VERIFIER_MSSV2.py
 # GIT COMMIT: Base inspected commit ba9c222408260618e626bd505e717427e04a34d3; publication commit is recorded in Item 006.
-# GIT PUBLICATION STATUS: PENDING READ-BACK
+# GIT MERGE COMMIT: 561ce415d91f062dfeb9498a6379b97a25e28d3b (PR #21).
+# GIT PUBLICATION STATUS: MERGED TO MAIN via PR #21; merge commit 561ce415d91f062dfeb9498a6379b97a25e28d3b; original source branch retained.
 # DEPENDENCIES: Python 3.11+; standard library only.
 # WHAT THIS FILE DOES: Reads a receipt stream, rejects malformed/duplicate entries, independently recomputes hashes.
 # WHAT EACH PART DOES: Strict JSON decoder rejects duplicate keys; canonical serializer and digest code are local to

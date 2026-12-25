@@ -579,7 +579,7 @@ The r2 branch recorded read-back of its 14 intended paths and append-only restor
 
 **Files and records:** Item 000, Item 001, Item 002, Item 005, Item 006, Item 007, Item 009, Item 034, Item 043, evidence/change_control/CHG-034-architecture-requirements-consolidation.json, Phase 2 documentation/source paths, STEST files/evidence, and retirement of the separate project-register JSON. The active CHG-034 manifest declares 37 exact paths including itself; the final PR diff must be compared against that set and the changed files read back.
 
-**Status:** BRANCH HISTORIES INTEGRATED ON WORKING BRANCH; SINGLE MASTER REGISTER UPDATED; ITEM 043 ALLOCATED; MSSV2 V2.1.0 CANDIDATE UPDATED; PR #21 OPEN; CI RUNS 51832313250 AND 51832313235 IN_PROGRESS AT THIS UPDATE; MAIN NOT MERGED; PHASE 2 TESTS NOT_RUN; PRODUCTION NOT_QUALIFIED.
+**Status:** PR #21 MERGED TO MAIN; PR #20 MERGED AS ANCESTOR; MAIN HEAD 561ce415d91f062dfeb9498a6379b97a25e28d3b; CI PASS ON FINAL PR HEAD 718c66481c4dc3f90fabc5ed890ebc7302ef5d63; PHASE 2 TESTS NOT_RUN; STEP B BLOCKED; PRODUCTION NOT_QUALIFIED.
 
 
 ### 2.27.1 CHG-034 repository change-control failures and corrections
@@ -619,3 +619,32 @@ The Phase 2 r1 and r2 branches contained identical package source/test contents 
 The consolidated branch uses the corrected authority lineage and reconciles the useful r2 source-review detail. It updates docs/PHASE2_FOUNDATION_0_2_0_GIT_HANDOVER.md, docs/phase2/IMPLEMENTATION_PHASE_PLAN.md, docs/phase2/RECONCILIATION_AND_AMENDMENT_REGISTER.md and phase2-testonly/README.md. The handover now records 13 OPEN decisions and 9 NOT_AVAILABLE inputs from the authoritative CSV files, marks the historical 45-test result as limited to the old 0.2.0 ZIP, removes the unavailable archive reconstruction command, and states that the current v0.2.1 tests remain NOT_RUN. The Phase 2 README now points to the canonical consolidation branch and explicitly lists the Item 043 architecture requirements it does not implement.
 
 This is a documentation reconciliation only. No Phase 2 runtime test was run, no source archive was reconstructed, no hash framing was ratified and no production qualification was granted.
+
+
+## 2.28 CHG-035 — post-merge register and handover receipt
+
+**PR #21:** MERGED into main using the merge method. Merge commit: 561ce415d91f062dfeb9498a6379b97a25e28d3b. Final tested PR head: 718c66481c4dc3f90fabc5ed890ebc7302ef5d63. Repository change-control run 51833297045 SUCCESS and PRIME STEST cross-platform run 51833297112 SUCCESS on that exact head.
+
+**PR #20:** GitHub reports MERGED as an ancestor of the consolidation history; merge commit 125d2d223a6dde2856c13b9f8cadde4b24d5b043. Its STEST content is included in PR #21's merge ancestry.
+
+**Main read-back:** main points to 561ce415d91f062dfeb9498a6379b97a25e28d3b. The recursive tree contains 188 entries, truncated=false; Item 043 is present; Phase 2 source is present; projects/PRIME-STEST/PROJECT_REGISTER.json is absent. Item 001 is the single master register. The four original work branches are retained as historical/audit references; main is now the canonical integration branch.
+
+**Remaining:** Phase 2 v0.2.1 regression tests NOT_RUN; Step B BLOCKED; Item 031 Termux NOT_TESTED; external AI review NOT_SENT; 25 external source repositories remain to be inspected; production NOT_QUALIFIED. These states are unchanged by the merge.
+
+**PR #22:** created as a documentation-only post-merge register/handover receipt from main. Its manifest is CHG-035. Its final merge state/hash are recorded in GitHub PR metadata, which is the external receipt for this self-referential merge event. No production code or runtime behaviour is changed by this follow-up.
+
+
+### 2.28.1 STEST provenance headers after mainline merge
+
+After PR #21 merged, the current-publication metadata in Items 030–042 was reconciled. Source-branch provenance and original source commit identities are retained; current branch/publication fields now identify main and merge commit 561ce415d91f062dfeb9498a6379b97a25e28d3b. Item 032 and Item 039 JSON metadata carry the same source/current-branch distinction. Item 041's clone/run instructions now use main. The Item 001 file register records the merged versions and TEST_ONLY boundaries. These are header and documentation updates; no STEST runtime logic was changed in this post-merge receipt.
+
+
+### 2.28.2 CHG-035 workflow failures and corrections
+
+**Repository change-control run 51834080997 — FAIL; head 44f8dfbd53ffad9cf15702c6e60f39debdf90769.** First errors: the declared path list did not match the PR diff, and the PR branch was not recorded in Item 001. The path mismatch occurred because the STEST provenance-header files were added after the original nine-path manifest. The manifest was expanded to the exact 21-path diff. The missing branch record was corrected by adding work/axiomprime/item-043-merge-record-20261225 to Item 001 §14.
+
+**Repository change-control run 51834121010 — FAIL; head 340a0c6f515ca44bb940a1131a3067a29bc6bacf.** First error: PR branch not recorded in Item 001. The branch row was still missing at that exact head; it was then added. The final branch record is now present in Item 001.
+
+**PRIME STEST cross-platform run 51834120997 — FAIL on all three OS jobs.** First error: SyntaxError at line 25 of Item 031, because the newly added GIT SOURCE BRANCH metadata line lacked a Python comment marker. The same header edit affected the Python source files. Correction: source-branch metadata lines are now comments in the affected Python files; the PowerShell line is also safely commented. No runtime logic was changed.
+
+The corrected branch and source headers are pushed. Current-head change-control and cross-platform reruns are required before PR #22 can merge. Do not claim PASS for the failed runs above.

@@ -18,10 +18,12 @@
 # LOCAL ABSOLUTE PATH: /storage/emulated/0/Download/_G_I_T_S_/_A_X_1_0_M__P_R_I_M_E_/PRIME_V7_0_1_TEST_PACKAGE/042_PRIME_V7_0_1_TERMUX_RUN_EVIDENCE.md (intended device path; not independently verified on device)
 # GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
 # GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
-# GIT BRANCH: work/prime-stest-suite-v1-20261225
+# GIT BRANCH: main
+GIT SOURCE BRANCH: work/prime-stest-suite-v1-20261225
 # GIT RELATIVE PATH: 042_PRIME_V7_0_1_TERMUX_RUN_EVIDENCE.md
 # GIT COMMIT: First published in 0f2d50ec10ea3679745f724c23c678abb33aae2a; correction cd6b493dc8ee11371a9829b6d3c2c86bb67faab0; see Item 006 §2.22.
-# GIT PUBLICATION STATUS: REMOTE_READBACK_VERIFIED on OPEN PR #20; NOT_MERGED_TO_MAIN.
+# GIT MERGE COMMIT: 561ce415d91f062dfeb9498a6379b97a25e28d3b (PR #21).
+# GIT PUBLICATION STATUS: MERGED TO MAIN via PR #21; merge commit 561ce415d91f062dfeb9498a6379b97a25e28d3b; original source branch retained.
 # DEPENDENCIES: None; Markdown only
 # WHAT THIS FILE DOES: Records the exact owner-supplied Termux run identity, environment, per-case results, subprocess probe, receipt verification, source hashes, local evidence path, recovery history and limitations.
 # WHAT EACH PART DOES: Sections 1–7 record run identity, launcher recovery, case outcomes, process probe, receipt verifier, source hashes and evidence boundaries.

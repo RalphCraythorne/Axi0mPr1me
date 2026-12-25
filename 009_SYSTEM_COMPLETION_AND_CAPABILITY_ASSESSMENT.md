@@ -274,3 +274,15 @@ The source-integration review preserves the distinction between the 10-PRIME 49-
 ### 16.4 Phase 2 document reconciliation — 2026-12-25
 
 The two Phase 2 source branches contained matching code/test file contents apart from publication headers, but their handover and implementation-plan documents contained materially different authority/status wording. The consolidated documents now identify Item 005 MSSV2 V2.0.0 as current authority, V1.0.1 as historical, 13 open decisions and 9 unavailable inputs, and the source archive reconstruction as NOT_AVAILABLE because the referenced chunks are absent from the repository tree. The Phase 2 v0.2.1 source remains TEST_ONLY and NOT_TESTED; Step B remains BLOCKED.
+
+
+## 17. Mainline merge and post-merge state — 2026-12-25
+
+- PR #21 merged to main: 561ce415d91f062dfeb9498a6379b97a25e28d3b.
+- PR #20 merged as an ancestor of the consolidation history: 125d2d223a6dde2856c13b9f8cadde4b24d5b043.
+- Final PR #21 CI head: 718c66481c4dc3f90fabc5ed890ebc7302ef5d63; repository change-control run 51833297045 SUCCESS; PRIME STEST cross-platform run 51833297112 SUCCESS.
+- Main tree read-back: 188 entries; truncated=false; Item 043 present; Phase 2 source present; separate PRIME-STEST project-register JSON absent.
+- Item 001 is the sole master register; main is the canonical integration branch; original work branches are retained as historical/audit sources.
+- Phase 2 regression tests NOT_RUN; Step B BLOCKED; Item 031 Termux NOT_TESTED; external AI review NOT_SENT; 25 external source repositories remain uninspected; production NOT_QUALIFIED.
+
+**Status:** DOCUMENTATION/BRANCH CONSOLIDATION MERGED; RUNTIME AND PRODUCTION QUALIFICATION UNCHANGED.
