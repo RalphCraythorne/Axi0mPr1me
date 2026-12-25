@@ -2,7 +2,7 @@
 
 **Item:** 002  
 **Status:** ACTIVE — NON-NEGOTIABLE PROJECT OPERATING AUTHORITY  
-**Version:** 1.1.1  
+**Version:** 1.2.0  
 **Last revised:** 2026-12-25  
 **Created:** 2026-12-22  
 **Project:** Axi0mPr1me / PRIME  
@@ -815,3 +815,44 @@ This rule applies to Python applications intended for Windows, macOS, Linux and 
 The PRIME STEST Python harness is Item 031. Its generic menu is part of that existing file; no separate numbered launcher is required. Item 030 remains the optional Windows PowerShell wrapper.
 
 **End of Section 17.**
+
+
+
+## 18. AI-assisted code production, review, automation and permanent project branches — mandatory
+
+Applies to the owner, every AI agent, code generator, reviewer and automation workflow contributing code or code-related documentation to this repository. It does not authorise production operations.
+
+### 18.1 Declare before coding
+The AI MUST identify project/outcome, target repository/branch/commit, authorities and source files read, exact intended file set, dependencies/platforms, side effects/risks, tests/evidence and owner authority. Identify material unknowns; ask only the most important clarification. Discussion is not authority to execute.
+
+### 18.2 Trace requirements
+Break the request into stable requirement IDs or observable acceptance criteria. Link each to authority, implementation, tests and evidence. Distinguish requirements, preferences, assumptions and unknowns. Never silently omit unsupported requirements or convert NOT_TESTED/NOT_PROVED into PASS. Implementation convenience never amends Item 005.
+
+### 18.3 Design before implementation
+Inspect current code, callers and branch differences. Prefer the smallest design that meets requirements; avoid duplicate implementations, unnecessary folders/frameworks/dependencies. Prefer standard library and platform-native tools. Define interfaces, schemas, failure states, resource limits and security boundaries before multi-file implementation. Validate external input; treat files, network responses, subprocess output and model output as untrusted. Use bounded timeouts/retries/resources, safe paths, atomic writes, idempotency where practical and explicit recovery. Keep secrets out of source/logs/manifests. Prefer one portable implementation with narrow OS wrappers.
+
+### 18.4 Implementation
+Follow §§5–7. Use purpose-first names, explicit interfaces, descriptive errors and controlled statuses. Fail closed on wrong source, authority, path, branch, schema, version or unexpected state. Never silently substitute interpreters, dependencies, endpoints, files or test data. Do not swallow exceptions, hide exit codes, treat missing output as success or delete failed evidence. Use subprocess argument arrays and shell-disabled execution unless justified. Separate read-only inspection, local writes, network calls, Git publication and production operations.
+
+### 18.5 Test in increasing-risk order
+Declare applicable checks: path/header/manifest; syntax/import; static/schema/dependency/licence; unit; positive/negative/boundary/regression; controlled integration; platform matrix; performance/stress/security under declared limits; authorised TEST_ONLY adapter; production only with separate explicit authority. Mark non-applicable checks with reasons. Report denominators and all pass/fail/skipped/blocked/not-tested outcomes. Parsing is not runtime proof; unit tests are not integration proof; synthetic fixtures are not live evidence; one OS does not prove another; hashes do not prove authenticity; producer self-tests are not independent review.
+
+### 18.6 Documentation and companion records
+Every code change updates Item 000 and Item 006. Update Item 001 for file identity, project, branch, manifest and evidence changes. Update Item 009 when capability/qualification claims change; otherwise record why unaffected. Update guides/interfaces/examples when behaviour changes. Update Items 007–008 only for review instructions/submissions/findings/decisions; never call the author's own review independent. Item 005 changes only with explicit owner authority. Reconcile versions, statuses, commands, references and branches in the same campaign.
+
+### 18.7 Machine-readable manifests
+Every PR/change campaign includes one JSON change manifest under `evidence/change_control/`. It declares project, change ID, branch, base commit, exact changed paths, requirements, files read, companion impact, tests/evidence, side effects, exclusions and limitations. Its path set MUST equal the PR diff, including the manifest itself. Every non-trivial execution creates a run manifest before the first side effect under §12 and links it to source commit/change ID. CI validates manifest structure, branch identity, exact write set and companion records. Commit raw logs/results when safe. For external artifacts, record ID, size, SHA-256, contents, URL and expiry. A manifest declares; raw outputs are evidence.
+
+### 18.8 Permanent branches
+Each independently maintained software component gets a permanent project branch before implementation. Each materially separate hardening/remediation/proof campaign gets a dated permanent work branch. Register project, purpose, base/head, affected items/files, manifest, target and PR in Item 001. Retain merged/superseded/blocked/identical branches; do not delete or force-push. Merge reviewed work by PR, retain source branch and record merge commit. Future campaigns use new work branches. One branch contains one coherent deliverable; do not create one branch per trivial edit. Draft PRs are not merge-ready.
+
+### 18.9 Automate repeatable checks, not authority
+Automate syntax/tests/schema/catalogue/header checks, manifest/path matching, branch/companion checks, evidence/hashes, platform CI, diff summaries and read-back where safe. Do not silently install software, run untrusted/live adapters, access production/credentials, delete/overwrite/reset/clean/force-push, merge/deploy, change owner decisions or promote evidence status. Owner approval remains necessary for consequential side effects. A workflow is not a mandatory merge gate unless GitHub branch protection/rulesets require it.
+
+### 18.10 AI and code-maker responsibilities
+The AI MUST inspect real branch/tree/diffs and authorities; distinguish repository facts, owner reports, local/CI execution and inference; provide complete runnable code and exact paths/commands; explain risks/recovery; keep code/tests/docs/manifests/registers consistent; run only authorised checks; preserve outputs; correct stale records. The AI should provide copy/paste commands for the owner's OS/shell (PowerShell 5.1 by default on Windows), explain side effects, automate safe checks and give a milestone summary after every milestone/document update. The owner/code-maker supplies missing decisions and authorises consequential operations; silence is not approval.
+
+### 18.11 Stop and closeout
+Stop if repository, branch, authority, source, path, number, dependency, data scope or owner decision is missing/conflicting. Close only when requirements map to code/tests/evidence; files and companion records agree; manifest matches Git diff; tests have actual results/logs; source/docs have remote read-back; PR/merge state is explicit; permanent branch is registered/retained; limitations and next actions are stated.
+
+**End of Section 18.**
