@@ -21,8 +21,8 @@ GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
 GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
 GIT BRANCH: work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2
 GIT RELATIVE PATH: phase2-testonly/README.md
-GIT COMMIT: PENDING — r2 publication commit will be recorded in Item 006.
-GIT PUBLICATION STATUS: WORKING BRANCH; READ-BACK PENDING
+GIT COMMIT: Initial publication commit 2cf1bf8cdea6ab909a3a890862b8a567b7e902bc; header finalisation recorded in Item 006.
+GIT PUBLICATION STATUS: PUBLISHED TO r2 WORKING BRANCH; FILE READ-BACK VERIFIED
 DEPENDENCIES: Python 3.11+; optional pytest development dependency is not pinned by hash
 WHAT THIS FILE DOES: Defines TEST_ONLY package purpose and safe execution boundary.
 WHAT EACH PART DOES: Scope, authority, profile boundary, source review status and outstanding blockers.
