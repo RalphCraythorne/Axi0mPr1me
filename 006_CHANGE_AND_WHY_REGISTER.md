@@ -547,3 +547,36 @@ Conflict closed: Item 001 previously marked Item 012 EXTERNAL — NOT IN GIT; ch
 - Cross-platform STEST run [51779048524](https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51779048524): SUCCESS — Ubuntu, Windows and macOS jobs all completed successfully.
 - FND-001 is marked RESOLVED with the failed-run evidence, cause, correction, regression result and remaining merge-gate limitation retained in the project register.
 - These are hosted CI results. Item 031 Termux remains NOT_TESTED; live PRIME adapter remains NOT_TESTED; production remains NOT_QUALIFIED.
+
+
+## 2.26 CHG-028 — Phase 2 v0.2.1 static remediation branch integrated
+
+- Source branches: work/axiomprime/phase2-canonical-serialization-remediation-20261225 and work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2.
+- Integrated source head: r2 commit 5267694c75195c4d0950580996af941c44b78ace; earlier audit head 8b42b16fd8ea340c86367cf5df9d87e7017158c8.
+- Source correction: deterministic mapping serialization, fixed record field order, NFC key-collision rejection, Decimal formatting without context rounding, explicit SQLite connection closure, corrected package entry point and regression test definitions. The runner fails closed and does not perform Step B.
+- The r1 and r2 source/test files are functionally identical apart from publication-header differences; r2 contains the later publication headers and later Phase 2 documentation addenda. Both histories are preserved as merge parents; r1 remains a superseded audit branch.
+- Phase 2 documents retained: docs/PHASE2_FOUNDATION_0_2_0_GIT_HANDOVER.md; docs/phase2/IMPLEMENTATION_PHASE_PLAN.md; docs/phase2/RECONCILIATION_AND_AMENDMENT_REGISTER.md; docs/phase2/RECORD_HASH_FRAMING_DECISION.md; phase2-testonly/README.md; phase2-testonly/pyproject.toml; phase2-testonly/scripts/RUN_PHASE2_TESTONLY.ps1; source modules and tests.
+- Hash framing remains TEST_ONLY and unratified; open decision O-11 remains OPEN. Historical archive equivalence remains NOT_PROVED.
+- Tests: regression tests NOT_RUN; PowerShell Step B NOT_RUN / BLOCKED; no production adapter, ledger, signing key, matrix or MODE 1 promotion was used. Phase 2 remains PARTIAL / TEST_ONLY; production remains NOT_QUALIFIED.
+
+### 2.26.1 Phase 2 publication and preservation evidence
+
+The r2 branch recorded read-back of its 14 intended paths and append-only restoration of four historical Phase 2 companion documents. The source correction is a static candidate, not a runtime result. The r2 branch also disclosed a prior process deviation involving an impermissible reserved-path predicate; that disclosure is retained in the source branch history and MUST NOT be represented as a clean procedural pass. No content was created or changed for the reserved identity. The source branches are retained for audit.
+
+## 2.27 CHG-034 — branch, document and register consolidation; Item 043
+
+**Owner authority:** explicit owner instruction on 2026-12-25 to consolidate all related branches and documents, use Item 043, and maintain one master register.
+
+**Base / working branch:** repository RalphCraythorne/Axi0mPr1me; canonical work branch work/axiomprime/project-consolidation-item-043-20261225; base STEST head fd714e00351197486b73926b6ef4952f20c0d4ad.
+
+**Branch integration:** merge commit 125d2d223a6dde2856c13b9f8cadde4b24d5b043 records the STEST, Phase 2 r2 and earlier Phase 2 branch histories as parents. Corrective commit 35fb39517c76a21708fa73dd593d98c0d2d31c8d restored the newer STEST versions of Item 002 and Items 030–042 after the Phase 2 tree overlay. Item 043 was created by commit 047b20b02369bad53dddd387fc6e61e497763efb. The integration branch is the canonical active branch; main has not been changed.
+
+**Register decision:** Item 001 is the sole project/file/branch/evidence master register. The contents of projects/PRIME-STEST/PROJECT_REGISTER.json are transferred into Item 001 §§13.1–13.5. The separate JSON file is retired after read-back; the previous dotted project-local numbering proposal is NOT_ADOPTED. Historical manifests and earlier log entries remain unchanged as historical records. Items 000, 006 and 008 remain specialised history/change/review records.
+
+**Architecture integration:** Item 043 records the nine owner requirements and external AI review prompt. Item 005 V2.1.0 candidate receives amendments for episode isolation, function-specific banks, append-only storage, registry addresses/provenance, per-bank record hash chains, immutable correction, candidate learning, reconstruction verification and shared concept references. Item 002 receives the one-register and canonical-branch operating rules. Item 007 receives the external-review scope. Item 009 records the evidence-bounded status.
+
+**Tests and evidence:** branch/tree/read-back evidence is recorded separately from test evidence. The Phase 2 regression tests remain NOT_RUN; Step B remains BLOCKED. The STEST hosted CI results apply only to their original exact commits and finite test scope. A fresh CI run on the final consolidated PR head is required. External AI review is NOT_SENT. No live PRIME adapter, production dispatch, signed production receipt or production qualification is claimed.
+
+**Files and records:** Item 000, Item 001, Item 002, Item 005, Item 006, Item 007, Item 009, Item 034, Item 043, the change manifest, and the retirement of the separate project-register JSON. Exact final paths and blob identities are to be recorded in the active CHG-034 manifest and final read-back.
+
+**Status:** BRANCH HISTORIES INTEGRATED ON WORKING BRANCH; SINGLE MASTER REGISTER UPDATED; ITEM 043 ALLOCATED; MSSV2 V2.1.0 CANDIDATE UPDATED; MAIN NOT MERGED; FINAL CI PENDING; PHASE 2 TESTS NOT_RUN; PRODUCTION NOT_QUALIFIED.
