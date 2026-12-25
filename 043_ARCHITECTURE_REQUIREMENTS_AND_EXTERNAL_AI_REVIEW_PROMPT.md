@@ -7,7 +7,8 @@
 **Status:** OWNER-DIRECTED REVIEW PACKAGE; specification amendments remain a V2.1.0 candidate until separately ratified.  
 **Project:** Axi0mPr1me / PRIME  
 **Repository:** RalphCraythorne/Axi0mPr1me  
-**Branch:** work/axiomprime/project-consolidation-item-043-20261225  
+**Branch:** main  
+**Source working branch:** work/axiomprime/project-consolidation-item-043-20261225  
 **Base commit:** fd714e00351197486b73926b6ef4952f20c0d4ad  
 **Created:** 2026-12-25; Africa/Johannesburg; exact authoring time NOT_RECORDED  
 **Created by:** GPT-6 under explicit owner direction  
