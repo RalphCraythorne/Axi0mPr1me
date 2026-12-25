@@ -157,3 +157,17 @@ connection closure; it corrects the console entry point, updates regression
 test definitions, and replaces the repository-mutating runner with a
 fail-closed guard. No tests or Step B execution were run. Item 028, Item 029
 and Item 005 were not changed. Phase 2 remains PARTIAL / NOT_QUALIFIED.
+
+
+## 8. CHG-028 publication/read-back follow-up — 2026-12-25
+
+The Phase 2 correction candidate was published on
+work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2.
+Its first commit 2cf1bf8cdea6ab909a3a890862b8a567b7e902bc is based directly on
+the preserved PR #20 head 91db5309f6734f75626788412ed98ba57a165f27. Sequential
+header/source commits brought the branch to
+774005465400e9ae4ed7eae3c79e36118897c673. All 14 intended paths were read
+back from the r2 branch. Commits are unsigned. The first main-based branch
+(r1) remains present as a superseded audit trail; PR #20 remains unchanged.
+No PR was opened, no merge was performed and main was not changed. Tests and
+Step B were not run.
