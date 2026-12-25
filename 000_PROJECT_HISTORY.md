@@ -131,3 +131,29 @@ Item 012 (field-to-engine matrix image) is now held in Git at evidence/item_012/
 
 
 - 2026-12-25 — CHG-027 publication follow-up: recorded the first evidence-document commit `0f2d50ec10ea3679745f724c23c678abb33aae2a`, the subsequent Item 009 clarification / PR description commit `cd6b493dc8ee11371a9829b6d3c2c86bb67faab0`, and GitHub read-back of Items 000, 001, 006, 009 and 042. PR #20 remains OPEN / DRAFT / NOT MERGED. This follow-up records repository publication only; the raw Termux evidence remains on the owner's device.
+
+
+## 7. Phase 2 TEST_ONLY source correction — 2026-12-25
+
+Static inspection of the checked-in Phase 2 TEST_ONLY source found a canonical
+dictionary serialization defect: the implementation passed key/value tuples
+to the string normaliser. Because draft validation canonicalises metadata,
+normal draft validation was expected to fail. SQLite connections were also
+not explicitly closed. The Phase 2 PowerShell runner wrote a virtual
+environment and evidence inside the repository and installed an unpinned
+dependency, contrary to Item 002 §14.
+
+A v0.2.1 TEST_ONLY correction candidate was prepared on
+work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2, based on the latest PR #20 working branch head
+91db5309f6734f75626788412ed98ba57a165f27. The first working branch
+work/axiomprime/phase2-canonical-serialization-remediation-20261225 was based on older main commit 5c80edbda3f2aba17c19a15b666d8fe54ceab33c
+and omitted the latest PR #20 history; it is retained, not deleted, as a
+superseded audit trail. The corrected branch carries the latest Item 000,
+006 and 009 records before appending this change.
+
+The correction addresses dictionary canonicalisation, deterministic metadata
+key ordering, NFC collision rejection, exact Decimal formatting and SQLite
+connection closure; it corrects the console entry point, updates regression
+test definitions, and replaces the repository-mutating runner with a
+fail-closed guard. No tests or Step B execution were run. Item 028, Item 029
+and Item 005 were not changed. Phase 2 remains PARTIAL / NOT_QUALIFIED.

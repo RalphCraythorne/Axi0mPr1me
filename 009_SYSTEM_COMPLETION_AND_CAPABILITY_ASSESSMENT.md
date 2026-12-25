@@ -138,3 +138,22 @@ This assessment does not change the baseline status of the 39-engine runtime, 12
 | Next action | Preserve the on-device raw evidence directory. If byte-level repository evidence is required, provide the raw results/manifest/receipts files for a controlled evidence import; separately arrange a real TEST_ONLY PRIME adapter run before making any live-SUT claim. |
 
 This assessment does not change the baseline status in §7. Production PRIME remains NOT_RELEASED; live runtime and adapter qualification remain NOT_PROVED / NOT_TESTED as applicable. No general capability level or production qualification is upgraded by this synthetic harness run.
+
+
+## 12. Phase 2 source review and static correction candidate — 2026-12-25
+
+| Field | Value |
+|---|---|
+| Assessment ID | ASSESS-PRIME-PHASE2-SOURCE-20261225-001 |
+| Date / timezone | 2026-12-25 / Africa/Johannesburg; exact authoring time NOT_RECORDED |
+| Requirement / capability ID | PHASE2-CANONICAL-SERIALIZATION; PHASE2-SQLITE-CONNECTION-LIFECYCLE; ITEM002-STEP-B-GUARD |
+| Definition and scope | Static review of the checked-in phase2-testonly package and its PowerShell runner; no runtime execution |
+| Source commit / environment | PR #20 head 91db5309f6734f75626788412ed98ba57a165f27; GitHub source read-back; no local runtime |
+| Findings | Canonical dictionary serialization iterated over key/value tuples as keys; Decimal.normalize() could round long values under the active context; SQLite connections were not explicitly closed; runner wrote .venv and evidence into the repository, installed an unpinned dependency, and used a missing console module path |
+| Correction candidate | v0.2.1 changes canonical mapping handling, preserves fixed record order, sorts metadata keys deterministically, rejects NFC key collisions, formats Decimal without context rounding, explicitly closes SQLite connections, corrects the console entry point, adds regression test definitions and disables unsafe Step B execution |
+| Tests / evidence | Static review only; tests NOT_RUN; Step B NOT_RUN / BLOCKED; no raw runtime evidence exists for this revision |
+| Hash framing | TEST_ONLY candidate only; open decision O-11 remains OPEN; production algorithm NOT_FROZEN |
+| Result / limits | STATIC_FINDING_RECORDED; CORRECTION_CANDIDATE_NOT_TESTED; Phase 2 remains PARTIAL / TEST_ONLY; production runtime remains NOT_QUALIFIED |
+| Next action | Resolve the Item 028 governance blocker through an explicit owner decision; separately approve a safe Step B execution profile and pinned dependency hashes; then run the updated regression suite and preserve raw evidence |
+
+This record does not supersede the historical 45/45 Phase 2 result. That result refers to the earlier reported extracted ZIP artifact and Linux/Python 3.13.5 environment. It is not evidence for the v0.2.1 source candidate. No test result or capability level is upgraded by this static review.

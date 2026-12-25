@@ -1,11 +1,12 @@
 # Axi0mPr1me Implementation Phase Plan
 
-**Governing specification:** Axi0mPr1me v1.0.1. Companion plan only.
+**Current governing specification:** Item 005, MSSV2 V2.0.0 (OWNER-RATIFIED).  
+**Historical lineage:** Phase 2 package 0.2.0 was originally delivered against V1.0.1; that predecessor remains historical and does not override V2.0.0.
 
 | Phase | Status | Boundary |
 |---:|---|---|
 | 1 — application skeleton | PASS in earlier scaffold environment | Prior report: 13 tests passed and wheel installation succeeded; Windows rerun required |
-| 2 — record/ledger | PARTIAL / TEST_ONLY | This delivery implements record drafts, canonical serialization, SQLite ledger, B-03/B-04 schema validators and tests |
+| 2 — record/ledger | PARTIAL / TEST_ONLY | Candidate source only; static remediation at v0.2.1 is NOT_TESTED |
 | 3 — Controlled Artefacts/integrity | NOT_STARTED | Candidate framing documented; no production key, checkpoint or signed matrix |
 | 4 — engine contracts/bindings | NOT_STARTED | No live 39-adapter runtime claim |
 | 5 — ARC ORC | NOT_STARTED | No 41-position runtime |
@@ -16,7 +17,7 @@
 
 ## Phase 2
 
-The TEST_ONLY slice demonstrates:
+The TEST_ONLY slice is intended to demonstrate:
 - staging draft without SEQUENCE;
 - strict ten-field committed records;
 - duplicate-key-safe decoding;
@@ -28,25 +29,28 @@ The TEST_ONLY slice demonstrates:
 - append-only update/delete triggers;
 - CAUSE reference checks;
 - read-back hash verification;
-- a test proving a changed measurement timestamp changes record identity;
 - TEST_ONLY keys rejected for PRODUCTION.
 
-## Run on PowerShell 7.x / Python 3.11+
+## Current static review addendum — 2026-12-25
 
-```powershell
-Set-ExecutionPolicy -Scope Process Bypass -Force
-.\scripts\RUN_PHASE2_TESTONLY.ps1
-```
+A source inspection of phase2-testonly/src/axiompr1me/core.py at main commit
+5c80edbda3f2aba17c19a15b666d8fe54ceab33c found that canonical dictionary
+serialization iterated over dict.items() pairs as if they were keys. Since
+draft validation canonicalises the external metadata dictionary, the checked-in
+source is expected to fail normal draft validation before a ledger commit.
+The same source used SQLite connection context managers without explicitly
+closing the connections.
 
-Manual:
+A v0.2.1 correction candidate addresses those source defects, adds deterministic
+metadata key ordering and NFC key-collision rejection, and updates regression
+test definitions. The tests were NOT_RUN. The Phase 2 package remains PARTIAL
+and TEST_ONLY; no qualification level is increased.
 
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -e ".[dev]"
-python -W error::ResourceWarning -m pytest
-python -m axiompr1me self-check
-python -m axiompr1me demo
-```
+The previous PowerShell runner wrote a virtual environment and evidence inside
+the repository and installed an unpinned development dependency. It has been
+replaced by a fail-closed guard. Step B remains BLOCKED because Item 002 §14.3
+requires the exact owner-approved Item 028, while Item 001 records Item 028 as
+RESERVED — NOT CREATED. No Item 028 search, recovery or recreation was done.
 
-The demo uses a temporary TEST_ONLY database and deletes it at exit. Windows-specific locking, crash/power-loss and durability qualification remain NOT_TESTED until the user runs the suite on Windows.
+The record-hash construction remains a TEST_ONLY candidate. Open decision O-11
+remains OPEN; no production algorithm is frozen by this addendum.
