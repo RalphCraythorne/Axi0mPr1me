@@ -601,3 +601,12 @@ After the two disclosed change-control failures and their corrections, the exact
 - PRIME STEST cross-platform checks: run 51832513323 — SUCCESS.
 
 The repository change-control run verified the single active CHG-034 manifest, exact 37-path PR diff, required companion records, Item 001 update and branch registration. The cross-platform run passed on the same exact head. These results apply to commit 0896f71a8647724282eb92bdb4e6d43909104100. Any subsequent branch commit requires fresh exact-head checks before merge. Phase 2 v0.2.1 regression tests remain NOT_RUN; Step B remains BLOCKED; production remains NOT_QUALIFIED.
+
+
+### 2.27.3 CHG-034 source-document and lineage inventory
+
+The consolidated repository tree contains 82 Markdown documents. The current governing documents, MSSV2 lineage, source-integration review, STEST package, Phase 2 documents, source inventory, migration status records, and key source-project architecture documents were inspected for this change. Item 043 now identifies the wider historical document set for independent review and requires authority/date classification.
+
+The source inventory reports 34 files imported from seven source projects; several source repositories contain thousands of tree entries and 25 additional repositories still require tree inspection. Full external source migration, duplicate resolution, file-type sorting and original Git-history preservation remain NOT_DONE. No external source repository was changed. The 10-PRIME 49-component lineage, 10-PRIME-39 39-identity/68-class lineage, ACTION workstream collection and Axi0mPr1me 39-engine architecture remain distinct. No incompatible engine model was merged.
+
+**Status:** REPOSITORY DOCUMENT TREE ENUMERATED; RELEVANT AUTHORITY/SOURCE DOCS REVIEWED; HISTORICAL DOCUMENTS PRESERVED; EXTERNAL REPOSITORY REVIEW AND MIGRATION PARTIAL.
