@@ -144,3 +144,6 @@ Item 012 (field-to-engine matrix image) is now held in Git at evidence/item_012/
 
 
 - 2026-12-25 — CHG-031: Added Item 001 master control index with software, permanent branch and evidence registers; mandatory AI/code-maker rules in Item 002 §18; repository PR change-control workflow; durable CI logs and change manifest; and STEST clone/launch instructions. Corrected Item 001's distinction between mainline STEST files and PR #20 candidates. No new numbered file; next remains 043; Items 028/029 untouched. Main unchanged; PR #20 remains open pending review. | Make code creation, evidence, records and branch ownership traceable | CHG-031 DOCUMENTATION UPDATE; TERMUX ITEM 031 NOT_TESTED; PRODUCTION NOT_QUALIFIED
+
+
+- 2026-12-25 — CHG-031 validation addendum: The updated PR head `f4eacd20c4a60f92e0016c93e99c22bec7873dfc` passed the new repository change-control workflow (run 51777768632) and the PRIME STEST cross-platform workflow (run 51777768630). The manifest path set exactly matched the 21-file PR diff. The cross-platform matrix passed again on the updated branch head. Item 031 Termux execution remains NOT_TESTED. | Verify the new repository-level change declaration and rerun STEST after governance/documentation changes | CHANGE_CONTROL PASS; STEST CI PASS; TERMUX NOT_TESTED
