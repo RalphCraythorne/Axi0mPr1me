@@ -355,3 +355,22 @@ Conflict closed: Item 001 previously marked Item 012 EXTERNAL — NOT IN GIT; ch
 - Tests and evidence: GitHub PR metadata, merge commit metadata/parents, main branch ref, feature branch ref and file/blob read-back. No additional Python, PowerShell or PRIME runtime tests were executed by this documentation-only addendum.
 - Evidence boundary: the merge proves the repository accepted and stored the reviewed branch changes. It does not increase software test scope, does not mean the PowerShell bootstrap or live SUT was run by the owner, and does not qualify PRIME production.
 - Status: REPOSITORY PUBLICATION PASS; software qualification remains PARTIAL; Windows PowerShell and live PRIME adapter validation remain NOT_TESTED.
+
+
+## 2.16 Addendum: PRIME v7.0.1 source-authored replacement suite
+
+- Change ID: CHG-026.
+- Date / timezone: 2026-12-25, Africa/Johannesburg; exact authoring time NOT_RECORDED.
+- Authority: explicit owner authorisation in conversation to author replacement modules and missing test specifications, clearly identifying them as newly authored.
+- Repository / branch / starting commit: `RalphCraythorne/Axi0mPr1me`; `work/prime-stest-suite-v1-20261225`; `5c80edbda3f2aba17c19a15b666d8fe54ceab33c`.
+- Branch review: remote branch inventory returned three branches (main, work/prime-stest-merge-record-20261225, work/prime-stest-suite-v1-20261225); each pointed to `5c80edbda3f2aba17c19a15b666d8fe54ceab33c`. Recursive tree for the target commit was complete (truncated=false). Existing 030–037 PRIME STEST package was preserved. No branch-only delta existed at the inspected tips. No main-branch ref was changed directly.
+- Number allocation: Item 001 identified 038 as next available. Item 028 remains reserved/not created and was not searched for, reconstructed, replaced or changed. Provisional Item 029 remains reserved and untouched. Four root-level numbered files allocated serially: 038 suite, 039 catalogue, 040 receipt verifier, 041 README.
+- Source provenance: 038–041 are newly authored replacements, not recovered copies of missing v6.1/v7 modules. The supplied user code excerpts informed the design; exact prior-response source and eight exact v7 JSON specs were unavailable. The 14 replacement case definitions are explicitly synthetic and are not claimed to be the original test data.
+- Files added: `038_PRIME_V7_0_1_TEST_SUITE.py`, `039_PRIME_V7_0_1_TEST_CATALOGUE.json`, `040_PRIME_V7_0_1_RECEIPT_VERIFIER.py`, `041_PRIME_V7_0_1_TEST_SUITE_README.md`.
+- Companion records: Items 000, 001 and 006 updated in this change. Items 002 and 005 retained unchanged; Item 005 is ratified authority and is not modified. Items 007–009 not changed because no independent review or capability assessment is being submitted. Item 028 not touched.
+- Design corrections: semantic comparison preserves CONFLICT, UNKNOWN, NOT_TESTED and NOT_PROVED rather than upgrading them to EQUIVALENT; process completion requires a reaped child and clean exit; streaming is bounded; receipt verifier rejects duplicate JSON keys and validates digest/required fields; outputs are run-scoped.
+- Validation/evidence boundary: Git tree/commit creation and file read-back are repository checks only. No Python runtime, py_compile, PowerShell, 64 MiB streaming run, or owner-side execution is claimed in this publication. Software test status is NOT_TESTED until the owner executes the documented commands. The script's own synthetic controls do not qualify a real PRIME runtime.
+- Files/state never touched: main branch ref, Item 005, Item 028, provisional Item 029, production ledgers, signing keys, local-only worktrees, unrelated repositories and existing 030–037 files.
+- Why: provide complete executable source in the repository while clearly separating authored replacements from missing originals and preserving the evidence boundary.
+- Commit: pending tree/commit creation; final SHA cannot be embedded in its own tree.
+- Status: SOURCE PACKAGE AUTHORED; PUBLISHING; RUNTIME NOT_TESTED; PRIME NOT QUALIFIED.

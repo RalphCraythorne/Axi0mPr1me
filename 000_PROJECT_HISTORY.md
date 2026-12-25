@@ -120,3 +120,6 @@ Item 012 (field-to-engine matrix image) is now held in Git at evidence/item_012/
 
 
 - 2026-12-25 — CHG-025: Recorded the subsequent merge of PRIME STEST v1.0.0 PR #18 into main. Merge commit: `95ce4e517d44154c7bf0fbaac0a9e5be67fd2e2a`; feature branch `work/prime-stest-suite-v1-20261225` remains present and was fast-forwarded to the merge commit. The earlier CHG-023 statements that main was unchanged and the PR was unmerged describe the state when CHG-023 was written; this addendum records the later event. The STEST package remains TEST_ONLY and does not qualify the PRIME production runtime.
+
+
+- 2026-12-25 — CHG-026: Added Item 038–041 as a separate PRIME v7.0.1 TEST_ONLY replacement suite on `work/prime-stest-suite-v1-20261225`. The owner authorised source-authored replacements where the supplied v7.0.1 package referred to prior chat responses or missing exact JSON source. The new suite is self-contained (038), declares 14 finite synthetic cases (039), independently checks receipt structure/digests (040), and documents Git instructions, run commands and non-claims (041). Existing PRIME STEST files 030–037 are preserved. This addition does not modify Item 005, implement production PRIME dispatch, or qualify a live runtime. Source execution by the owner remains NOT_TESTED.
