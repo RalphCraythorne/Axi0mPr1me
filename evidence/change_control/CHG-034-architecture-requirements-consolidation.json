@@ -1,0 +1,260 @@
+{
+  "schema": "prime-repository-change-manifest/1.0",
+  "change_id": "CHG-034",
+  "pr_manifest": true,
+  "project_id": "PRIME-ARCH-REQ",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "work/axiomprime/project-consolidation-item-043-20261225",
+  "base_commit": "5c80edbda3f2aba17c19a15b666d8fe54ceab33c",
+  "head_commit_at_creation": "cd727d8af7ad0ec48b0f037b88de5ee1c9f5f141",
+  "owner_authorisation": "Owner instruction on 2026-12-25: consolidate all related branches and documents, allocate Item 043, and maintain one authoritative register.",
+  "purpose": "Integrate STEST and Phase 2 branch histories, reconcile project documentation, establish Item 001 as the sole master register, and integrate nine architecture requirements into the MSSV2 V2.1.0 revision candidate.",
+  "requirements": [
+    "RQ-01 separate episode per question",
+    "RQ-02 dedicated bank per reasoning function",
+    "RQ-03 append-only banks",
+    "RQ-04 registry addresses and provenance",
+    "RQ-05 hash-chained records",
+    "RQ-06 no silent edits",
+    "RQ-07 candidate learning until separately verified",
+    "RQ-08 reconstruction checked against original",
+    "RQ-09 shared concepts referenced rather than copied",
+    "BR-01 one canonical integration branch",
+    "REG-01 one authoritative master register"
+  ],
+  "declared_changed_paths": [
+    ".github/workflows/prime-stest-cross-platform.yml",
+    ".github/workflows/repository-change-control.yml",
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+    "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "007_INDEPENDENT_AI_REVIEW_INSTRUCTIONS.md",
+    "009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
+    "030_PRIME_STEST_SUITE_BOOTSTRAP.ps1",
+    "031_PRIME_STEST_SUITE_MSSV2.py",
+    "034_PRIME_STEST_SUITE_README_MSSV2.md",
+    "035_PRIME_STEST_UNIT_TESTS_MSSV2.py",
+    "038_PRIME_V7_0_1_TEST_SUITE.py",
+    "039_PRIME_V7_0_1_TEST_CATALOGUE.json",
+    "040_PRIME_V7_0_1_RECEIPT_VERIFIER.py",
+    "041_PRIME_V7_0_1_TEST_SUITE_README.md",
+    "042_PRIME_V7_0_1_TERMUX_RUN_EVIDENCE.md",
+    "043_ARCHITECTURE_REQUIREMENTS_AND_EXTERNAL_AI_REVIEW_PROMPT.md",
+    "docs/PHASE2_FOUNDATION_0_2_0_GIT_HANDOVER.md",
+    "docs/phase2/IMPLEMENTATION_PHASE_PLAN.md",
+    "docs/phase2/RECONCILIATION_AND_AMENDMENT_REGISTER.md",
+    "docs/phase2/RECORD_HASH_FRAMING_DECISION.md",
+    "evidence/change_control/CHG-031-prime-stest-governance.json",
+    "evidence/change_control/CHG-032-project-package-and-forward-learning.json",
+    "evidence/prime_stest_ci/51736476632/linux.job.log",
+    "evidence/prime_stest_ci/51736476632/macos.job.log",
+    "evidence/prime_stest_ci/51736476632/manifest.json",
+    "evidence/prime_stest_ci/51736476632/windows.job.log",
+    "phase2-testonly/README.md",
+    "phase2-testonly/pyproject.toml",
+    "phase2-testonly/scripts/RUN_PHASE2_TESTONLY.ps1",
+    "phase2-testonly/src/axiompr1me/__init__.py",
+    "phase2-testonly/src/axiompr1me/__main__.py",
+    "phase2-testonly/src/axiompr1me/core.py",
+    "phase2-testonly/tests/test_phase2.py",
+    "evidence/change_control/CHG-034-architecture-requirements-consolidation.json"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "UPDATED",
+      "reason": "Append CHG-034 consolidation history."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Allocate Item 043; consolidate project, branch, finding, run-route and evidence details into one master register; record all branch dispositions."
+    },
+    "002": {
+      "status": "UPDATED",
+      "reason": "Make Item 001 the sole master register and establish one canonical integration branch."
+    },
+    "005": {
+      "status": "UPDATED",
+      "reason": "Add nine owner requirements as V2.1.0 candidate amendments without changing ratified V2.0.0."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Append CHG-028 Phase 2 integration and CHG-034 branch/document/register rationale."
+    },
+    "007": {
+      "status": "UPDATED",
+      "reason": "Add Item 043 independent-review obligations and output requirements."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No independent review report, finding submission or owner disposition has been received; external review remains NOT_SENT."
+    },
+    "009": {
+      "status": "UPDATED",
+      "reason": "Record architecture requirement and consolidation status without upgrading implementation or production qualification."
+    },
+    "034": {
+      "status": "UPDATED",
+      "reason": "Update active STEST clone/run instructions and point to the canonical branch and sole master register."
+    },
+    "043": {
+      "status": "ADDED",
+      "reason": "Preserve the nine owner requirements, integration map, review questions, full external AI prompt and two generic procedures."
+    },
+    "projects/PRIME-STEST/PROJECT_REGISTER.json": {
+      "status": "RETIRED_ON_WORKING_BRANCH",
+      "reason": "Contents migrated to Item 001 §§13.1–13.6; file deleted from consolidated branch to remove duplicate active register. It was not present on main, so it is not a net PR changed path."
+    }
+  },
+  "branch_reconciliation": {
+    "integrated_parents": [
+      "fd714e00351197486b73926b6ef4952f20c0d4ad",
+      "5267694c75195c4d0950580996af941c44b78ace",
+      "8b42b16fd8ea340c86367cf5df9d87e7017158c8"
+    ],
+    "merge_commit": "125d2d223a6dde2856c13b9f8cadde4b24d5b043",
+    "corrective_commit": "35fb39517c76a21708fa73dd593d98c0d2d31c8d",
+    "item043_creation_commit": "047b20b02369bad53dddd387fc6e61e497763efb",
+    "equivalent_duplicate_branch": "work/axiomprime/nine-architecture-requirements-investigation-20261225",
+    "identical_to_main_branch": "work/prime-stest-merge-record-20261225",
+    "source_branches_retained": true
+  },
+  "files_read": [
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+    "004_FINDINGS_PROMPTING_MSSV2.md",
+    "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "007_INDEPENDENT_AI_REVIEW_INSTRUCTIONS.md",
+    "008_INDEPENDENT_REVIEW_REGISTER.md",
+    "009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
+    "034_PRIME_STEST_SUITE_README_MSSV2.md",
+    "docs/PHASE2_FOUNDATION_0_2_0_GIT_HANDOVER.md",
+    "docs/phase2/IMPLEMENTATION_PHASE_PLAN.md",
+    "docs/phase2/RECONCILIATION_AND_AMENDMENT_REGISTER.md",
+    "docs/phase2/RECORD_HASH_FRAMING_DECISION.md",
+    "phase2-testonly/README.md",
+    "phase2-testonly/pyproject.toml",
+    "phase2-testonly/scripts/RUN_PHASE2_TESTONLY.ps1",
+    "phase2-testonly/src/axiompr1me/core.py",
+    "phase2-testonly/tests/test_phase2.py",
+    "projects/PRIME-STEST/PROJECT_REGISTER.json (read before retirement)",
+    "003_MASTER_SYSTEM_SPECIFICATION_MSSV1.md",
+    "010_OTHER_PROJECTS_REVIEW.md",
+    "013_SOURCE_IMAGE_PROVENANCE.md",
+    "014_EXECUTION_AND_GIT_PROCEDURE.md",
+    "016_TOOLS_LOCATION_AND_PURPOSE.md",
+    "018_MASTER_SYSTEM_SPECIFICATION_MSSV0.md",
+    "019_MASTER_SYSTEM_SPECIFICATION_PREDECESSOR_MSSV1.md",
+    "020_ARCHITECTURE_DRAFT_ORIGINAL.md",
+    "021_ARCHITECTURE_DRAFT_CORRECTED.md",
+    "022_GIT_CORRECTION_REVIEW_2026_12_20.md",
+    "023_INDEPENDENT_REVIEW_S2_MSSV1.md",
+    "024_INDEPENDENT_REVIEW_S4_MSSV1.md",
+    "026_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE001.md",
+    "027_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE002.md",
+    "specification-history/01_Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md",
+    "specification-history/02_Axi0mPr1me_MASTER_SPECIFICATION_FINDINGS_PROMOTING_TO_V2.md",
+    "specification-history/03_Axi0mPr1me_MASTER_SPECIFICATION_v2_0_0.md",
+    "specification-history/04_Axi0mPr1me_MASTER_SPECIFICATION_v2_FINDINGS.md",
+    "_BRANCH_DUPLICATES/docs-axiompr1me-source-integration-20261220/Axi0mPr1me_MASTER_SPECIFICATION.md",
+    "_BRANCH_DUPLICATES/docs-axiompr1me-source-integration-20261220/docs/SOURCE_INTEGRATION_REVIEW.md",
+    "_BRANCH_DUPLICATES/docs-axiompr1me-source-integration-20261220/docs/SEMANTIC_INTERPRETATION_AND_EVIDENCE_ADJUDICATION.md",
+    "_BRANCH_DUPLICATES/docs-axiompr1me-source-integration-20261220/docs/WORKSTREAM_INTEGRATION_REGISTER.md",
+    "SOURCE_INVENTORY.md",
+    "CONSOLIDATION_STATUS.md",
+    "_10__P_R_I_M_E_/README.md",
+    "_10__P_R_I_M_E_/MIGRATION_STATUS.md",
+    "_10__P_R_I_M_E_/REPAIR_REPORT.md",
+    "_10__P_R_I_M_E__39_/CHANGELOG.md",
+    "_10__P_R_I_M_E__39_/MIGRATION_STATUS.md",
+    "_10__P_R_I_M_E__39_/STATUS.md",
+    "_M_2_M_/README.md",
+    "_M_2_M_/MIGRATION_STATUS.md",
+    "_P_C_O__I_N_T_E_G_R_I_T_Y__S_U_I_T_E_/README.md",
+    "_P_C_O__I_N_T_E_G_R_I_T_Y__S_U_I_T_E_/MIGRATION_STATUS.md",
+    "_C_O_G_2_/MIGRATION_STATUS.md",
+    "_D_R_M_E__W_O_R_K_B_E_N_C_H_/MIGRATION_STATUS.md"
+  ],
+  "tests": {
+    "final_consolidation_head_CI": "SUCCESS on exact PR head 0896f71a8647724282eb92bdb4e6d43909104100; repository change-control run 51832513333; PRIME STEST cross-platform run 51832513323. Later evidence-record commits require fresh exact-head checks.",
+    "existing_STEST_CI": "SUCCESS on recorded prior commits only; see Item 006 and Item 009",
+    "phase2_v0_2_1_regression": "NOT_RUN",
+    "phase2_Step_B": "BLOCKED",
+    "Item031_Termux": "NOT_TESTED",
+    "live_PRIME_adapter": "NOT_TESTED",
+    "external_AI_review": "NOT_SENT"
+  },
+  "evidence_refs": [
+    "GitHub recursive trees read with truncated=false",
+    "GitHub compare main..consolidation branch",
+    "Merge commit 125d2d223a6dde2856c13b9f8cadde4b24d5b043",
+    "Corrective commit 35fb39517c76a21708fa73dd593d98c0d2d31c8d",
+    "Existing STEST CI runs 51736476632, 51779048524, 51779048537"
+  ],
+  "side_effects": [
+    "Git branch and documentation changes only",
+    "No main branch update",
+    "No production data, signing keys or production ledger accessed",
+    "No runtime tests executed"
+  ],
+  "status": "DOCUMENTATION_AND_BRANCH_CONSOLIDATION; PR_21_OPEN; CI_SUCCESS_ON_0896; LATER_EVIDENCE_UPDATE_REQUIRES_RERUN; PHASE2_TESTS_NOT_RUN; PRODUCTION_NOT_QUALIFIED",
+  "pull_request": {
+    "number": 21,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/21",
+    "state": "OPEN",
+    "base": "main",
+    "head_branch": "work/axiomprime/project-consolidation-item-043-20261225",
+    "head_commit_at_creation": "82e63260f70f9358d0eb96609c7090c8b0604877"
+  },
+  "validation": {
+    "recursive_tree": "PASS; complete and truncated=false at recorded read-back",
+    "branch_merge_ancestry": "PASS; STEST, Phase 2 r2 and earlier Phase 2 branch heads are parents of merge commit 125d2d223a6dde2856c13b9f8cadde4b24d5b043",
+    "shared_file_restoration": "PASS; corrective commit 35fb39517c76a21708fa73dd593d98c0d2d31c8d restored newer STEST versions",
+    "project_register_migration": "PASS; separate JSON file absent from consolidated tree; project details migrated to Item 001 §§13.1–13.6",
+    "declared_path_set": "PASS; 37 declared paths exactly match main-to-branch comparison before the active-manifest schema correction; recheck exact final PR diff",
+    "item043_readback": "PASS; remote file read-back verified",
+    "current_head_CI": "PENDING; repository change-control workflow rerun required after manifest schema correction",
+    "final_tested_head": "0896f71a8647724282eb92bdb4e6d43909104100",
+    "repository_change_control": {
+      "run_id": 51832513333,
+      "result": "SUCCESS",
+      "head": "0896f71a8647724282eb92bdb4e6d43909104100"
+    },
+    "prime_stest_cross_platform": {
+      "run_id": 51832513323,
+      "result": "SUCCESS",
+      "head": "0896f71a8647724282eb92bdb4e6d43909104100"
+    },
+    "change_control_failure_history": [
+      {
+        "run_id": 51832313235,
+        "result": "FAIL",
+        "head": "82e63260f70f9358d0eb96609c7090c8b0604877",
+        "cause": "Two manifests were marked pr_manifest=true; CHG-032 and CHG-034."
+      },
+      {
+        "run_id": 51832439212,
+        "result": "FAIL",
+        "head": "bcdd0046a2bdfa7815a99e021078a65c31e12037",
+        "cause": "CHG-034 was missing required validation and limitations fields."
+      }
+    ],
+    "document_inventory": "82 Markdown paths enumerated in the consolidated repository tree; canonical and relevant historical/source documents inspected; Item 043 records the full reviewer source list and authority boundaries.",
+    "phase2_document_reconciliation": "PASS as a documentation reconciliation: r1 current-authority wording retained, r2 static-source review details integrated, stale V1.0.1 authority wording corrected, absent source-archive reconstruction commands removed, 13/9 decision/input counts verified against CSV."
+  },
+  "limitations": [
+    "PR #21 is open; main has not been updated.",
+    "Current-head repository change-control workflow has failed twice: first because CHG-032 and CHG-034 were both marked active, then because CHG-034 lacked required validation and limitations fields. Both causes are being corrected and must be rechecked on the final head.",
+    "Phase 2 regression tests were not run; Phase 2 Step B remains BLOCKED.",
+    "Item 031 Termux execution remains NOT_TESTED.",
+    "Live PRIME adapter and production qualification remain NOT_TESTED / NOT_QUALIFIED.",
+    "External AI review has not been sent or received.",
+    "Hashes and CI results prove only the integrity and finite checks described; they do not prove truth, authorship or production capability.",
+    "The repository source inventory reports 25 external repositories still requiring tree inspection; complete external source review/migration is NOT_DONE.",
+    "Phase 2 r1/r2 handover and plan documents conflicted; the consolidated versions were reconciled. The historical source archive chunks are absent and archive equivalence remains NOT_PROVED."
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "schema": "prime-repository-change-manifest/1.0",
+  "change_id": "CHG-032",
+  "project_id": "PRIME-STEST",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "work/prime-stest-suite-v1-20261225",
+  "base_commit": "5c80edbda3f2aba17c19a15b666d8fe54ceab33c",
+  "owner_authorisation": "Owner requested durable future-facing findings/troubleshooting, automated project guidance, a concise main register and granular project register; explicitly requested review before finalising proposed numbering.",
+  "declared_changed_paths": [
+    ".github/workflows/prime-stest-cross-platform.yml",
+    ".github/workflows/repository-change-control.yml",
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
+    "030_PRIME_STEST_SUITE_BOOTSTRAP.ps1",
+    "031_PRIME_STEST_SUITE_MSSV2.py",
+    "034_PRIME_STEST_SUITE_README_MSSV2.md",
+    "035_PRIME_STEST_UNIT_TESTS_MSSV2.py",
+    "038_PRIME_V7_0_1_TEST_SUITE.py",
+    "039_PRIME_V7_0_1_TEST_CATALOGUE.json",
+    "040_PRIME_V7_0_1_RECEIPT_VERIFIER.py",
+    "041_PRIME_V7_0_1_TEST_SUITE_README.md",
+    "042_PRIME_V7_0_1_TERMUX_RUN_EVIDENCE.md",
+    "evidence/change_control/CHG-031-prime-stest-governance.json",
+    "evidence/change_control/CHG-032-project-package-and-forward-learning.json",
+    "evidence/prime_stest_ci/51736476632/linux.job.log",
+    "evidence/prime_stest_ci/51736476632/macos.job.log",
+    "evidence/prime_stest_ci/51736476632/manifest.json",
+    "evidence/prime_stest_ci/51736476632/windows.job.log",
+    "projects/PRIME-STEST/PROJECT_REGISTER.json"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "UPDATED",
+      "reason": "Append CHG-032 milestone."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Consolidate the main PRIME-STEST package entry and define proposed project-local register model and branch route."
+    },
+    "002": {
+      "status": "UPDATED",
+      "reason": "Add mandatory future-learning, troubleshooting, finding lifecycle and automated OS run-route requirements."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "No PRIME normative architecture or production acceptance rule changed."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Record CHG-032 rationale, exact scope, proposal status and future lifecycle."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "Independent reviewer remit unchanged."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No review submission or owner disposition changed; proposal is awaiting owner review."
+    },
+    "009": {
+      "status": "UPDATED",
+      "reason": "Record project-maintenance architecture without capability promotion."
+    }
+  },
+  "numbering": {
+    "status": "PROPOSED_OWNER_REVIEW_REQUIRED",
+    "legacy_items_unchanged": [
+      "030",
+      "031",
+      "032",
+      "033",
+      "034",
+      "035",
+      "036",
+      "037",
+      "038",
+      "039",
+      "040",
+      "041",
+      "042"
+    ],
+    "new_top_level_number_allocated": false
+  },
+  "validation": {
+    "documentation_edit": "AUTHORED; pending remote read-back and workflow",
+    "item031_termux": "NOT_TESTED",
+    "live_adapter": "NOT_TESTED",
+    "production": "NOT_QUALIFIED",
+    "manifest_scope": "Complete PR #20 diff from main, not only the latest CHG-032 commit.",
+    "owner_review": "PROPOSED MODEL; AWAITING OWNER REVIEW",
+    "change_control_failure": {
+      "run_id": 51778888866,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51778888866",
+      "result": "FAIL",
+      "cause": "Workflow required exactly one changed JSON manifest and rejected two historical change manifests.",
+      "disposition": "Fixed by selecting exactly one explicit pr_manifest=true record while retaining other historical manifests.",
+      "regression_test": "Pending latest PR run."
+    },
+    "change_control_regression": {
+      "run_id": 51779048537,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51779048537",
+      "result": "SUCCESS",
+      "details": "Exactly one pr_manifest=true record selected; historical CHG-031 manifest retained; complete 23-path PR diff matched."
+    },
+    "cross_platform_rerun": {
+      "run_id": 51779048524,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51779048524",
+      "result": "SUCCESS",
+      "jobs": {
+        "linux": "PASS",
+        "windows": "PASS",
+        "macos": "PASS"
+      }
+    },
+    "latest_commit_under_test": "50d2fbbec19780f274dbeb7214dae40678d39f49"
+  },
+  "side_effects": [
+    "Git branch only",
+    "No owner device accessed",
+    "No live adapter or production endpoint called",
+    "No existing numbered file renamed or renumbered"
+  ],
+  "limitations": [
+    "Proposed project-local dotted IDs require owner review.",
+    "Project findings are schema-ready but no defects are invented; findings array starts empty.",
+    "Some menu/automation items are explicitly backlog, not claimed implemented."
+  ],
+  "observed_change_commit": "80fbd1a393a62d267f7d2a139adb4958d97b00ac",
+  "pr_manifest": false,
+  "manifest_scope": "HISTORICAL_RECORD_FOR_PR_20; not the active manifest for the consolidated PR #21.",
+  "manifest_lifecycle": [
+    {
+      "state": "ACTIVE_FOR_PR_20",
+      "pr_manifest": true,
+      "recorded_commit": "113e97a494aa1eb3cd868185d5e678762364795f",
+      "note": "This manifest was the designated complete-PR manifest for the original STEST PR #20."
+    },
+    {
+      "state": "HISTORICAL_FOR_PR_21",
+      "pr_manifest": false,
+      "superseded_by": "CHG-034",
+      "recorded_on": "2026-12-25",
+      "note": "In the consolidated branch, CHG-032 is retained as a historical change manifest. CHG-034 is the sole active pr_manifest=true record for PR #21. The original CHG-032 blob remains in Git history."
+    }
+  ],
+  "superseded_by_current_pr": "CHG-034"
+}

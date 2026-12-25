@@ -1,0 +1,102 @@
+{
+  "_header": {
+    "file_id": "039",
+    "canonical_filename": "039_PRIME_V7_0_1_TEST_CATALOGUE.json",
+    "title": "PRIME v7.0.1 Test Catalogue",
+    "purpose": "Declare the 14 replacement reference controls executed by Item 038.",
+    "version": "1.0.0",
+    "status": "TEST_ONLY",
+    "project": "Axi0mPr1me / PRIME",
+    "created_date": "2026-12-25",
+    "created_by": "GPT-6 under explicit owner authorisation",
+    "parent": "038_PRIME_V7_0_1_TEST_SUITE.py v1.0.0",
+    "source": "Owner-supplied v7.0.1 manifest/categories; replacement definitions authored because exact prior JSON source was unavailable.",
+    "git_repository": "RalphCraythorne/Axi0mPr1me",
+    "git_branch": "work/prime-stest-suite-v1-20261225",
+    "git_path": "039_PRIME_V7_0_1_TEST_CATALOGUE.json",
+    "git_commit": "First published in ec174f48830825cfecef81e2bfe3c4441c7bf7e7; see Item 006 §2.22.",
+    "local_absolute_path": "NOT_AVAILABLE",
+    "dependencies": "Python standard library only",
+    "files_never_touched": [
+      "main",
+      "Item 028",
+      "Item 029",
+      "production data"
+    ],
+    "limitations": "Synthetic finite controls; not live PRIME qualification.",
+    "git_publication_status": "REMOTE_READBACK_VERIFIED on OPEN PR #20; NOT_MERGED_TO_MAIN."
+  },
+  "schema_version": "1.0.0",
+  "cases": [
+    {
+      "id": "G01",
+      "category": "grammar",
+      "purpose": "Balanced and malformed grammar boundary fixtures"
+    },
+    {
+      "id": "K01",
+      "category": "confidence",
+      "purpose": "Confidence range enforcement"
+    },
+    {
+      "id": "U01",
+      "category": "repeated_runs",
+      "purpose": "Deterministic repeated output fingerprint"
+    },
+    {
+      "id": "S01",
+      "category": "security",
+      "purpose": "Canary token absence check"
+    },
+    {
+      "id": "L01",
+      "category": "memory_learning",
+      "purpose": "Session isolation boundary"
+    },
+    {
+      "id": "P02",
+      "category": "scale_performance",
+      "purpose": "Bounded streaming and independent digest"
+    },
+    {
+      "id": "A01",
+      "category": "ambiguity",
+      "purpose": "Missing semantic slot remains NOT_PROVED"
+    },
+    {
+      "id": "M01",
+      "category": "multilingual",
+      "purpose": "Unicode round-trip preservation"
+    },
+    {
+      "id": "C01",
+      "category": "contradiction",
+      "purpose": "Contradiction cannot be upgraded to equivalence"
+    },
+    {
+      "id": "X01",
+      "category": "missing_corrupted",
+      "purpose": "Missing actual evidence remains NOT_PROVED"
+    },
+    {
+      "id": "T01",
+      "category": "temporal",
+      "purpose": "Strict temporal ordering"
+    },
+    {
+      "id": "R01",
+      "category": "causal",
+      "purpose": "Co-occurrence alone does not prove causation"
+    },
+    {
+      "id": "D01",
+      "category": "deduction_induction",
+      "purpose": "Finite deduction fixture"
+    },
+    {
+      "id": "I01",
+      "category": "multi_defect",
+      "purpose": "Failure plus missing evidence returns CONFLICT"
+    }
+  ]
+}

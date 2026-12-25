@@ -355,3 +355,267 @@ Conflict closed: Item 001 previously marked Item 012 EXTERNAL — NOT IN GIT; ch
 - Tests and evidence: GitHub PR metadata, merge commit metadata/parents, main branch ref, feature branch ref and file/blob read-back. No additional Python, PowerShell or PRIME runtime tests were executed by this documentation-only addendum.
 - Evidence boundary: the merge proves the repository accepted and stored the reviewed branch changes. It does not increase software test scope, does not mean the PowerShell bootstrap or live SUT was run by the owner, and does not qualify PRIME production.
 - Status: REPOSITORY PUBLICATION PASS; software qualification remains PARTIAL; Windows PowerShell and live PRIME adapter validation remain NOT_TESTED.
+
+
+## 2.16 Addendum: PRIME v7.0.1 source-authored replacement suite
+
+- Change ID: CHG-026.
+- Date / timezone: 2026-12-25, Africa/Johannesburg; exact authoring time NOT_RECORDED.
+- Authority: explicit owner authorisation in conversation to author replacement modules and missing test specifications, clearly identifying them as newly authored.
+- Repository / branch / starting commit: `RalphCraythorne/Axi0mPr1me`; `work/prime-stest-suite-v1-20261225`; `5c80edbda3f2aba17c19a15b666d8fe54ceab33c`.
+- Branch review: remote branch inventory returned three branches (main, work/prime-stest-merge-record-20261225, work/prime-stest-suite-v1-20261225); each pointed to `5c80edbda3f2aba17c19a15b666d8fe54ceab33c`. Recursive tree for the target commit was complete (truncated=false). Existing 030–037 PRIME STEST package was preserved. No branch-only delta existed at the inspected tips. No main-branch ref was changed directly.
+- Number allocation: Item 001 identified 038 as next available. Item 028 remains reserved/not created and was not searched for, reconstructed, replaced or changed. Provisional Item 029 remains reserved and untouched. Four root-level numbered files allocated serially: 038 suite, 039 catalogue, 040 receipt verifier, 041 README.
+- Source provenance: 038–041 are newly authored replacements, not recovered copies of missing v6.1/v7 modules. The supplied user code excerpts informed the design; exact prior-response source and eight exact v7 JSON specs were unavailable. The 14 replacement case definitions are explicitly synthetic and are not claimed to be the original test data.
+- Files added: `038_PRIME_V7_0_1_TEST_SUITE.py`, `039_PRIME_V7_0_1_TEST_CATALOGUE.json`, `040_PRIME_V7_0_1_RECEIPT_VERIFIER.py`, `041_PRIME_V7_0_1_TEST_SUITE_README.md`.
+- Companion records: Items 000, 001 and 006 updated in this change. Items 002 and 005 retained unchanged; Item 005 is ratified authority and is not modified. Items 007–009 not changed because no independent review or capability assessment is being submitted. Item 028 not touched.
+- Design corrections: semantic comparison preserves CONFLICT, UNKNOWN, NOT_TESTED and NOT_PROVED rather than upgrading them to EQUIVALENT; process completion requires a reaped child and clean exit; streaming is bounded; receipt verifier rejects duplicate JSON keys and validates digest/required fields; outputs are run-scoped.
+- Validation/evidence boundary: Git tree/commit creation and file read-back are repository checks only. No Python runtime, py_compile, PowerShell, 64 MiB streaming run, or owner-side execution is claimed in this publication. Software test status is NOT_TESTED until the owner executes the documented commands. The script's own synthetic controls do not qualify a real PRIME runtime.
+- Files/state never touched: main branch ref, Item 005, Item 028, provisional Item 029, production ledgers, signing keys, local-only worktrees, unrelated repositories and existing 030–037 files.
+- Why: provide complete executable source in the repository while clearly separating authored replacements from missing originals and preserving the evidence boundary.
+- Commit: pending tree/commit creation; final SHA cannot be embedded in its own tree.
+- Status: SOURCE PACKAGE AUTHORED; PUBLISHING; RUNTIME NOT_TESTED; PRIME NOT QUALIFIED.
+
+
+## 2.17 Addendum: PRIME v7.0.1 Termux execution evidence recorded
+
+- Change ID: CHG-027.
+- Date / timezone: 2026-12-25; Africa/Johannesburg (UTC+02:00). Exact authoring time NOT_RECORDED.
+- Owner instruction/source: explicit owner request in conversation to save all results in Git documents, update the change-and-why record, inspect numbered documents and add all required entries. The execution output and report contents were supplied by the owner in conversation.
+- Repository / target branch / parent commit: `RalphCraythorne/Axi0mPr1me`; `work/prime-stest-suite-v1-20261225`; `ec174f48830825cfecef81e2bfe3c4441c7bf7e7`.
+- Branch review: all three visible remote branches were enumerated and pagination exhausted. `main` and `work/prime-stest-merge-record-20261225` both point to `5c80edbda3f2aba17c19a15b666d8fe54ceab33c`; the target branch points to `ec174f48830825cfecef81e2bfe3c4441c7bf7e7`. Recursive trees were complete and not truncated: main 168 entries; merge-record 168 entries; target 172 entries. The target is one commit ahead of main and zero behind. The only relevant target-branch delta is the existing 038–041 suite plus companion updates to Items 000, 001 and 006. Relevant source and companion contents were inspected. No branch was merged, deleted, rebased or discarded.
+- Numbering: Item 001 identified 042 as next available. No 042 path or same-purpose collision existed in any of the three inspected branch trees. Item 042 is allocated to `042_PRIME_V7_0_1_TERMUX_RUN_EVIDENCE.md`; next available number becomes 043. Item 028 remains RESERVED — NOT CREATED and was not searched for or modified. Item 029 remains RESERVED — PROVISIONAL; NOT CREATED and was not reused.
+- Files and sections changed: new Item 042; Item 001 §6 register and §11 allocation record; Item 000 §2 core-document list, §6 change log and appended CHG-027 history; Item 006 §2.17; Item 009 §11 assessment. Item 005 and Items 002, 007 and 008 are unchanged. Item 007 is unchanged because no reviewer instructions changed. Item 008 is unchanged because this is owner-run test evidence, not an independent reviewer submission or owner disposition of review findings. Item 009 is updated because a named bounded test result now exists. Item 005 is unchanged because this run does not change system requirements or specification authority.
+- Before / after: before, the owner had supplied console output showing the launcher reached RUN RESULT PASS, but the detailed per-case results and receipt verifier output had not yet been transcribed into the repository. After, Item 042 records the exact supplied run IDs, environment, all 14 case results, process probe, receipt-verifier result, source digests and evidence limitations; Item 009 records the bounded assessment; Items 000, 001 and 006 contain the matching history, allocation and rationale.
+- Run identity: outer launcher run `PRIME_V7_0_1_20261225T013747Z_20189`; suite run `20261225T013806-bd734a5a`; start `2026-12-25T01:38:06.189642+00:00`; launcher finished `2026-12-25T01:38:08.846448+00:00`. Owner-reported Android evidence directory: `/storage/emulated/0/Download/_G_I_T_S_/_A_X_1_0_M__P_R_I_M_E_/PRIME_V7_0_1_TEST_PACKAGE/verification_out/PRIME_V7_0_1_20261225T013747Z_20189`.
+- Environment and source: Android / Termux; Python `3.14.11`; Git `2.98.0`; repository `RalphCraythorne/Axi0mPr1me`; branch `work/prime-stest-suite-v1-20261225`; commit and remote branch head both `ec174f48830825cfecef81e2bfe3c4441c7bf7e7`; TEST_ONLY profile; catalogue digest `sha256:326ae3845fca77f39e4c0d059e99f9aa1626532112fd82753d3ab349846b8b9d`. Manifest source SHA-256 values: Item 001 `bb29b8248aee43fc3890c13fc6a17b114628e64e49364b8e2d7768cfdd48ee7c`; Item 002 `e64ed25441d4efebe6701e9b46ad0a677ebe441a83b3a6128814110c3a7f1edc`; Item 005 `898422b9c8920311dbf923d09343d03d0cab7a0da503c7932e606fd3d0c64423`; 038 `fe7e602abba78d3c59101caa3f223ad62d3ea4f21d9ab4274a80a17174904b9e`; 039 `326ae3845fca77f39e4c0d059e99f9aa1626532112fd82753d3ab349846b8b9d`; 040 `718115fbfa9ef836bc1b531a40bb735eefafb8677e57c44aaa22529e03b7d71c`; 041 `b7edb61dcbee9a108d55fa1f3235e61bf0df3c7c1a27ea2ecd83e2a8ae606c36`.
+- Tests actually reported: test listing exit 0; suite exit 0; receipt verifier exit 0. The results JSON reports 14 cases, 14 PASS, 0 FAIL. Skipped count was not reported and is recorded as NOT_REPORTED, not assumed zero. All individual case IDs and their specific evidence are in Item 042.
+- Process probe: `timed_out=true`; `terminate_sent=true`; `sigkill_sent=false`; `reaped=true`; `exit_code=-15`; `normal_completion=false`. This is one local subprocess observation only.
+- Receipt verifier: `verified=14`; `errors=[]`; `status=PASS`. It checks receipt structure and digest only. It does not establish signature validity, signer identity, authenticity, claim truth or external independence. The separate verifier source is not an independent external evaluator.
+- Launcher diagnostics: an earlier clone attempt stopped on Git's dubious-ownership protection; the exact clone path was then trusted and verified against origin, branch, commit and clean status. The next launcher attempt stopped on an incorrect repository-root check. The subsequent run reported the expected checkout and governing-document checks PASS and completed the suite. These earlier blocks are retained as recovery history, not as failures of the 14 synthetic test cases.
+- Evidence availability: the owner supplied the manifest, results, summary and verifier output text in conversation and reported the exact on-device evidence directory. The raw `receipts.jsonl`, complete raw output files and evidence-directory digest were not uploaded as files to this session; their Git-side byte identity is therefore NOT_AVAILABLE. Item 042 records the owner-supplied report, not a claim that those raw files have been copied into Git.
+- Why: preserve the actual owner-run outcome in the permanent repository record, make test counts and per-case semantics inspectable, distinguish a passing synthetic harness from production qualification, and prevent a zero exit code or digest check from being overstated.
+- Tests / validation for this documentation change: source and companion file contents fetched from the exact parent branch; exact branch inventory and recursive trees inspected; no software tests rerun by this documentation update. GitHub blob read-back and commit ancestry are to be verified after publication.
+- Commit: pending creation; a commit cannot contain its own final SHA in its own tree.
+- Status: OWNER-SUPPLIED RUN EVIDENCE RECORDED; 14/14 SYNTHETIC CONTROLS REPORTED PASS; RAW RECEIPT BYTES NOT IN GIT; LIVE PRIME ADAPTER NOT_TESTED; PRODUCTION PRIME NOT QUALIFIED.
+
+
+## 2.18 Addendum: CHG-027 publication and read-back
+
+- First publication commit adding Item 042 and the companion records: `0f2d50ec10ea3679745f724c23c678abb33aae2a`, parent `ec174f48830825cfecef81e2bfe3c4441c7bf7e7`.
+- Follow-up commit correcting Item 009's unreported blocked-count field and updating PR #20's evidence description: `cd6b493dc8ee11371a9829b6d3c2c86bb67faab0`, parent `0f2d50ec10ea3679745f724c23c678abb33aae2a`.
+- Read-back at branch head `cd6b493dc8ee11371a9829b6d3c2c86bb67faab0`: Item 000 blob `5e476484487a26dc6be8a4088be1d0a77962865d`; Item 001 blob `8658321718f8635d492a367dbc579c31037466b0`; Item 006 blob `569e03bb390b85158d6a5267beaad28c451c88ac`; Item 009 blob `1ed45ee1de5ecbcaa4a62b39d71bea2cbca352b6`; Item 042 blob `0cbbb4f4f87e5d34b37a27a27c20bfbfa1874c19`.
+- Recursive tree at that branch head: 173 entries; `truncated=false`.
+- Pull request #20: OPEN, DRAFT, NOT MERGED; head `cd6b493dc8ee11371a9829b6d3c2c86bb67faab0`. The PR description now records the owner-supplied 14/14 synthetic result and the evidence boundary.
+- No change to `main`, Item 005, Item 028, Item 029, production data or any other branch. The commit that adds this addendum cannot include its own final SHA; its final SHA is reported in the publication response.
+- Status: REPOSITORY PUBLICATION AND READ-BACK PASS; PR REVIEW PENDING; PRIME PRODUCTION QUALIFICATION NOT_ESTABLISHED.
+
+
+## 2.19 Addendum: Windows Python project and script lifecycle rules
+
+- Change ID: CHG-029.
+- Date / timezone: 2026-12-25 / Africa/Johannesburg.
+- Authority: Owner request to write explicit, idiot-proof project and script creation, Windows Python execution, routine validation, evidence collection and AI-assisted verification rules into the existing RULES authority.
+- Repository / target branch / starting commit: RalphCraythorne/Axi0mPr1me; work/prime-stest-suite-v1-20261225; 91db5309f6734f75626788412ed98ba57a165f27.
+- Branch review: all five visible remote branches were enumerated; their recursive trees were complete and not truncated. Item 002 had the same source blob on the inspected branch tips. Relevant branch differences in Items 000, 001, 006 and 009 were preserved; no conflicting Item 002 §17 was found. The target branch remains associated with open draft PR #20; main was not modified.
+- Before: Item 002 §§2–16 governed file and script creation, but did not provide one end-to-end Windows Python procedure covering interpreter discovery, virtual environments, safe package management, staged validation, outcome taxonomy, raw evidence capture and the owner↔AI review loop.
+- After: Item 002 is version 1.1.0 and now contains §17 with mandatory staged procedures for task declaration and authority; Git/source discovery; purpose-first file identity; Windows/PowerShell/Python discovery; isolated environments; static validation; unit/functional/integration testing; evidence capture; failure handling; user/AI evidence exchange; completion reporting; and a specific Windows run profile for PRIME v7.0.1.
+- V7.0.1 relevance: the §17.14 profile directs Windows validation of existing Items 038–041 and requires a separately recorded Windows run rather than altering Android/Termux Item 042. It explicitly preserves the TEST_ONLY/synthetic boundary and prohibits treating these controls as live PRIME or production qualification.
+- Files changed: 000_PROJECT_HISTORY.md; 002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md; 006_CHANGE_AND_WHY_REGISTER.md.
+- Impact: Item 000 UPDATED; Item 002 UPDATED; Item 006 UPDATED; Item 001 NOT_CHANGED (no file identity or number was allocated); Item 005 NOT_CHANGED; Item 009 NOT_CHANGED (no capability or qualification status changed); Items 038–042 NOT_CHANGED. No new numbered file was created; Item 001's next available number is unaffected.
+- SWYDDWYS: the section uses declaration, authority, evidence and independent-verification principles. The separate source available to this authoring operation is marked draft/not frozen; it is not represented as a ratified Axi0mPr1me authority.
+- Validation: source blob identities and branch state were checked before writing; full proposed text was built from the exact fetched files. This documentation change does not run Python, execute PRIME, test the new procedure on a Windows machine, or prove local Windows configuration. Git blob/commit/tree/read-back checks are recorded separately after publication.
+- Files and systems not touched: main branch; Item 005; Item 009; Items 038–042; production runtime/data; local Windows filesystem; local Python installations; owner device evidence.
+- Status: RULES TEXT AUTHORED; GIT PUBLICATION AND READ-BACK PENDING; WINDOWS EXECUTION NOT_TESTED; PRIME PRODUCTION QUALIFICATION UNCHANGED.
+
+
+## 2.20 Cross-platform PRIME STEST operator experience and bootstrap correction
+
+- Change ID: CHG-030.
+- Date / timezone: 2026-12-25 / Africa/Johannesburg.
+- Source / owner instruction: owner request to finish the existing semantic tester as one Python application for Windows, macOS, Linux and Android / Termux, with OS detection/confirmation and a generic launch menu.
+- Repository / target branch / starting commit: RalphCraythorne/Axi0mPr1me; work/prime-stest-suite-v1-20261225; d8608516bce0c95cdf11c359e1fc73c93ff7fea5.
+- Branch review: Items 031, 034 and 035 were compared against work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2 and their blob identities matched. The target recursive tree was complete (truncated=false; 173 entries). The target branch is the head of open draft PR #20. The existing 030–037 package is being amended; no new numbered identity is allocated.
+- Before: Item 031 exposed only required CLI subcommands; it had no generic first-launch OS confirmation/menu. Item 034 documented a Windows-first launch. Item 030 hard-coded Item 001's next available number as 038, a stale preflight condition after the existing register advanced.
+- After: Item 031 v1.1.0 detects Windows, macOS, Linux, Android and Android / Termux; displays the detected OS; asks the operator to confirm or select a display profile; and starts a generic menu when run without command-line arguments in an interactive terminal. The menu dispatches to the existing CLI handlers. A manual profile is display-only and cannot simulate another OS. Existing CLI commands remain available. Run manifests record actual detected platform details.
+- Supporting changes: Item 035 v1.1.0 adds OS-detection and profile-selection tests; Item 034 v1.1.0 documents launch commands on all four OS families; Item 030 v1.0.1 reads Item 001's current next-number value rather than assuming 038; Item 002 v1.1.1 §17.16 defines cross-platform Python/menu rules.
+- Files changed: 000_PROJECT_HISTORY.md; 002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md; 006_CHANGE_AND_WHY_REGISTER.md; 030_PRIME_STEST_SUITE_BOOTSTRAP.ps1; 031_PRIME_STEST_SUITE_MSSV2.py; 034_PRIME_STEST_SUITE_README_MSSV2.md; 035_PRIME_STEST_UNIT_TESTS_MSSV2.py; .github/workflows/prime-stest-cross-platform.yml.
+- Impact: Item 000 UPDATED; Item 001 NOT_CHANGED (no number or file identity allocated); Item 002 UPDATED; Item 005 NOT_CHANGED; Item 006 UPDATED; Items 030, 031, 034 and 035 UPDATED; Items 032, 033, 036 and 037 NOT_CHANGED. Items 038–042 are outside this semantic-tester change and remain unchanged.
+- Cross-platform CI: added .github/workflows/prime-stest-cross-platform.yml with a Python 3.11 matrix for ubuntu-latest, macos-latest and windows-latest. It runs strict catalogue/architecture validation, Item 035 unit tests and the bounded harness self-test.
+- Validation: source patches were constructed from exact target-branch file read-back. Runtime tests, CI, Windows PowerShell execution and actual Android / Termux execution remain PENDING until their own outputs are observed and retained. Selecting a platform display profile is not a platform test.
+- Side effects / non-claims: menu launch, platform detection, catalogue validation, unit tests and harness self-test do not call an adapter. Only the explicit SUT-adapter menu option can invoke the selected adapter; it displays a warning and requires the operator to type RUN. No packages are installed. No production endpoint, production ledger or PRIME runtime is invoked by this source change. No production qualification changes.
+- Files and systems not touched: Item 001, Item 005, Items 032–033, 036–037, Items 038–042, reserved Items 028 and 029, production data, signing keys and local device files.
+- Why: provide one standard-library Python STEST interface across target operating systems, expose the existing test capabilities through an operator menu, and remove the stale Windows-bootstrap number assertion without consuming another file identity.
+- Publication: pending commit and remote read-back.
+- Status: SOURCE UPDATE PREPARED; RUNTIME / PLATFORM VALIDATION PENDING; LIVE PRIME ADAPTER NOT_TESTED; PRODUCTION QUALIFICATION UNCHANGED.
+
+
+## 2.21 Addendum: cross-platform STEST CI and PowerShell 5.1 preflight evidence for CHG-030
+
+- Change ID: CHG-030 evidence addendum; this extends §2.20 and does not allocate a new change ID.
+- Date / timezone: 2026-12-25 / Africa/Johannesburg.
+- Repository / branch: `RalphCraythorne/Axi0mPr1me`; `work/prime-stest-suite-v1-20261225`.
+- Validated source commit: `633b1daf87806ab842269a25fad0f6074c7a91e1`.
+- GitHub Actions run: [51736476632 — PRIME STEST cross-platform checks](https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51736476632); overall conclusion SUCCESS. The run is attached to PR #20, which remains OPEN / DRAFT / NOT MERGED.
+- Runner and interpreter results:
+  - Windows: `windows-latest`; Python 3.11.9; 51 unit/contract tests executed; job SUCCESS.
+  - macOS: `macos-latest`; Python 3.11.9; 51 unit/contract tests executed; job SUCCESS.
+  - Linux: `ubuntu-latest`; Python 3.11.18; 51 unit/contract tests executed; job SUCCESS.
+  - Total: 153 unit/contract test executions across the three hosted runner environments; all three jobs completed SUCCESS.
+- Each job ran strict catalogue and static MSSV2 architecture validation; Item 035 unit/contract tests; and Item 031 bounded harness self-test. Each self-test reported: overall PASS; good control passed; 9 expected broken controls and 9 caught; independent receipt verification PASS for 15 receipts with zero problems; adversarial receipt checks PASS (valid receipt accepted, altered receipt rejected, duplicate JSON key rejected); L-1 PASS; L-2 PASS; L-3 PASS.
+- L-1 boundary: one disposable locally spawned child process was terminated and reaped in each runner. This does not prove arbitrary thread or remote-process termination.
+- L-2 boundary: a 2,000,001-byte payload was sent and received through local TCP loopback; source and receiver hashes matched, and the receiver chunk limit was observed. This does not prove remote/provider streaming or universal resource bounds.
+- L-3 boundary: finite structured-proposition cases passed (declared alias, polarity, subject, temporal and unknown/abstention controls). Open-domain paraphrase equivalence, all languages, and all contexts remain NOT_PROVED.
+- Receipt boundary: the verifier checked canonical body/sealed digest structure. It does not authenticate authorship, signer identity or claim truth; authenticity remains NOT_PROVED. The verifier is a separate implementation, not an external independent reviewer.
+- Windows PowerShell: the Windows job executed the Windows PowerShell 5.1 parser against Item 030 and checked the Item 001 register field plus the presence of the existing STEST files. `POWERSHELL_51_PARSE=PASS`. This is a syntax and register preflight only; the optional PowerShell bootstrap was not run end-to-end with its environment setup and all modes.
+- Retained CI evidence (all uploaded by run 51736476632; 30-day GitHub artifact retention):
+  - Linux artifact ID `17827959784`; run `STEST-SELF-20261225T060400-7cc0a4d1`; 9,362 bytes; SHA-256 `0c773b5c0ce70569c5a34b0dc056fa7965eb170adf9d3357624594ecd7c29473`.
+  - macOS artifact ID `17829126512`; run `STEST-SELF-20261225T060355-39f22b42`; 9,362 bytes; SHA-256 `7e8b7211a8c86c3cf4151de5d46df95686c9c925b199b45a47bab5cbb590ee0f`.
+  - Windows artifact ID `17829860324`; run `STEST-SELF-20261225T060409-a754967f`; 9,307 bytes; SHA-256 `8210af6afec8ad01ac0ca73a4aa0a809b24d6e5e73012b5edf501bfab015c67a`.
+  - Each archive contains `self_test_results.json`, `architecture_contract.json`, the 15-line `receipts.jsonl`, and valid/altered/malformed verifier fixtures.
+- What this result proves: on these named GitHub-hosted Windows, macOS and Linux runner images with the recorded Python versions, the current STEST source passes the named catalogue, 51 unit/contract tests, bounded self-test and receipt-integrity controls. The Windows bootstrap parses under the runner's Windows PowerShell 5.1 host.
+- What remains NOT_TESTED / NOT_PROVED:
+  - Actual Item 031 execution on Android / Termux. The prior owner-supplied Item 042 evidence concerns the separate v7.0.1 package (Items 038–042), not this STEST harness.
+  - An owner-operated interactive session on a physical Windows, macOS, Linux or Termux device.
+  - End-to-end execution of Item 030's bootstrap in each declared mode, including isolated environment creation, evidence packaging and optional adapter operation.
+  - The 57 catalogue specifications against a live PRIME adapter. Catalogue validation checks definitions and static structure; the CI self-test uses synthetic controls only.
+  - Open-domain natural-language semantic equivalence, general AI reliability, live 39-engine dispatch, production activation matrix, production receipts/signing, promotion gates or production qualification.
+- Side effects: CI used disposable hosted runners, temporary folders, loopback networking and synthetic data. Evidence was uploaded as workflow artifacts. It did not call a live PRIME endpoint, access owner device data, modify the production ledger or install third-party Python packages.
+- Files and authority: no new numbered file was created; Items 001 and 005 were not modified. The update remains within existing STEST source/documentation and the unnumbered workflow. Reserved Items 028 and 029 remain untouched.
+- Status: CROSS-PLATFORM HOSTED CI PASS (3/3); 153/153 UNIT/CONTRACT TEST EXECUTIONS PASS; WINDOWS POWERSHELL 5.1 PARSE/REGISTER PREFLIGHT PASS; ITEM 031 TERMUX NOT_TESTED; LIVE PRIME ADAPTER NOT_TESTED; OPEN-DOMAIN SEMANTICS NOT_PROVED; PRODUCTION NOT_QUALIFIED.
+
+
+## 2.22 CHG-031 — master index, AI code-production rules, permanent branches and durable CI logs
+
+- Repository/branch: `RalphCraythorne/Axi0mPr1me` / `work/prime-stest-suite-v1-20261225`; base `5c80edbda3f2aba17c19a15b666d8fe54ceab33c`; observed pre-update head `a34e6a7d04fa4d974935eb22b04d38165d9a92cd`; PR #20 OPEN / DRAFT / NOT MERGED.
+- Five remote branches enumerated; all five recursive trees complete/untruncated. Main and merge-record branch identical; STEST 12 ahead/0 behind; Phase2 r2 24 ahead/0 behind; earlier Phase2 9 ahead/0 behind. See Item 001 §14. No branch merged/deleted/rewritten.
+- Main branch API says `protected=false`; classic protection and rulesets could not be verified through connected API; rulesets endpoint returned plan restriction. Required-check enforcement NOT_VERIFIED.
+- CI run 51736476632 SUCCESS for source commit `633b1daf87806ab842269a25fad0f6074c7a91e1`: Windows job 159937195845, 51 tests, 736 log lines / 51,883 chars, blob `23f5ae68aeedbaaa6de82b4d394aa8143574a1f5`; macOS job 159937196016, 51 tests, 706 lines / 48,417 chars, blob `2fc281c821bf74173aa204d1b52ae7f5ffa7e567`; Linux job 159937195559, 51 tests, 725 lines / 49,112 chars, blob `8865bd197dcd868fea135e69c27810c8e89e5b94`. Total 153/153 PASS. Strict catalogue/architecture PASS. Each self-test caught 9/9 negative controls, checked 15 receipt digests with zero problems, and passed L-1/L-2/L-3 within finite scopes. Windows PowerShell 5.1 parser/register PASS; full bootstrap NOT_TESTED.
+- Raw logs committed under `evidence/prime_stest_ci/51736476632/`; manifest `manifest.json`. Three six-file ZIPs remain external artifacts with 30-day retention: Linux 17827959784, 9,362 bytes, SHA-256 `0c773b5c0ce70569c5a34b0dc056fa7965eb170adf9d3357624594ecd7c29473`; macOS 17829126512, 9,362 bytes, SHA-256 `7e8b7211a8c86c3cf4151de5d46df95686c9c925b199b45a47bab5cbb590ee0f`; Windows 17829860324, 9,307 bytes, SHA-256 `8210af6afec8ad01ac0ca73a4aa0a809b24d6e5e73012b5edf501bfab015c67a`. Each ZIP contains self-test report, architecture contract, 15 receipts and valid/altered/malformed verifier fixtures. Raw logs/manifest committed; ZIPs not committed.
+- Logs contain Node.js 20 deprecation warnings for checkout/setup-python/upload-artifact; runner forced Node.js 24. No job failed.
+- Item 001 §§12–15 joins authority navigation, software register, permanent branch registry and evidence register. Item 002 §18 defines mandatory AI/code-maker rules for declaration, requirements, design, implementation, tests, companion docs, manifests, automation and permanent branches.
+- Added repository PR change-control workflow to check one JSON manifest, branch/base identity, exact declared path set and companion-record reasons. It is a CI check, not a mandatory merge gate while main is unprotected/unverified.
+- STEST README now contains clone/run instructions for Windows, Termux, macOS and Linux. Items 038–042 are separate from 030–037; Item 042 Termux report does not prove Item 031 Termux execution.
+- No Item 005 change; no new numbered file; Items 028/029 untouched; no owner device, live adapter, production endpoint, ledger or signing key touched.
+- Status: LOGS/MANIFEST/REGISTERS/RULES COMMITTED TO WORK BRANCH; UPDATED PR VALIDATION PENDING; ITEM 031 TERMUX NOT_TESTED; LIVE ADAPTER NOT_TESTED; PRODUCTION NOT_QUALIFIED.
+
+
+## 2.23 CHG-031 validation addendum — repository change-control and updated STEST head
+
+- Updated branch head: `f4eacd20c4a60f92e0016c93e99c22bec7873dfc`.
+- Repository change-control workflow: [run 51777768632](https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51777768632) — SUCCESS.
+- PRIME STEST cross-platform workflow: [run 51777768630](https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51777768630) — SUCCESS.
+- The machine-readable CHG-031 manifest declares 21 changed paths; an exact comparison against the PR diff returned 21/21 identical, with no missing or stale paths.
+- Both workflows completed successfully on the updated PR head. The cross-platform suite re-ran on Windows, macOS and Linux; the earlier run 51736476632 remains the detailed per-job log and artifact evidence record.
+- PR #20 remains OPEN / DRAFT / NOT MERGED. Item 031 Termux remains NOT_TESTED; live PRIME adapter remains NOT_TESTED; production remains NOT_QUALIFIED.
+
+
+## 2.24 CHG-032 — project-package register, forward learning and troubleshooting lifecycle
+
+**Why:** A purely historical change log is insufficient for future enhancement, debugging and maintenance. A large flat top-level file list also makes it harder for a human or a future AI to find the relevant part of one software component.
+
+**Changed:** Item 001 now presents PRIME-STEST as one managed project package and adds a proposed project-package numbering model. A granular machine-readable project register is added at `projects/PRIME-STEST/PROJECT_REGISTER.json`. Item 002 §18 now requires findings and lessons to persist across future work, with defined finding types and minimum fields, and requires exact project run routes and safe automation. The STEST README points operators to the project register and ordered run route. Item 000 records the milestone.
+
+**Numbering decision:** This is a proposal for owner review, not a renumbering instruction. Existing top-level Items 030–042 and filenames remain unchanged. No new numbered file is allocated. The suggested dotted IDs (e.g. `PRIME-STEST.001`) are project-local record identifiers, not top-level Item numbers. No legacy records are deleted or silently reclassified.
+
+**Future operation:** Before every project change, read its project register and open findings. During work, add reproducible defects, root causes, workarounds, enhancements, platform constraints, test gaps and evidence. At closeout, link fixes to regression tests, commits and evidence, and retain unresolved risks with explicit next actions. Use the project's ordered OS/runtime/check route; automate safe checks and keep consequential actions gated.
+
+**Status:** DOCUMENTATION UPDATE COMMITTED TO WORK BRANCH; PROPOSED NUMBERING MODEL AWAITS OWNER REVIEW; TERMUX ITEM 031 NOT_TESTED; LIVE ADAPTER NOT_TESTED; PRODUCTION NOT_QUALIFIED.
+
+
+## 2.24.1 CHG-032 registry/manifest reconciliation
+
+- Added CHG-032 to Item 001 §15 so the master evidence register points to the machine-readable project change manifest.
+- Corrected the CHG-032 manifest to declare the complete 23-path PR #20 diff against main, because the repository workflow validates the complete PR diff rather than only the last commit.
+- The manifest base is main commit `5c80edbda3f2aba17c19a15b666d8fe54ceab33c`; branch-head snapshot `80fbd1a393a62d267f7d2a139adb4958d97b00ac` is recorded separately.
+- This reconciliation is documentation/manifest-only. It does not approve the proposed dotted numbering scheme or change any legacy file identity.
+
+
+## 2.25 CHG-033 — change-control manifest selector defect and durable finding
+
+- **Finding:** FND-001, recorded in `projects/PRIME-STEST/PROJECT_REGISTER.json`.
+- **Observed failure:** Actions run 51778816072 failed because the workflow required exactly one changed JSON manifest. PR #20 legitimately contains multiple change manifests, including retained CHG-031 and CHG-032 records.
+- **Root cause:** the workflow treated the number of historical manifests as the number of active PR manifests.
+- **Correction:** require exactly one manifest explicitly marked `pr_manifest: true`; allow other changed manifests to remain as historical records; validate the active manifest against the complete PR diff and companion matrix. CHG-031 is marked historical; CHG-032 is the active PR manifest.
+- **Regression requirement:** the current PR must pass with two manifests present and one active designation. Zero or multiple active manifests must fail closed.
+- **Why retained:** this is a reusable governance lesson for every future project branch and AI-assisted change, not merely an STEST incident.
+- **Status:** FIX COMMITTED TO WORK BRANCH; LATEST CI REGRESSION PENDING. No main merge or production action.
+
+
+## 2.25.1 CHG-033 validation closeout
+
+- Repository change-control run [51779048537](https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51779048537): SUCCESS. The workflow selected exactly one `pr_manifest=true` complete-PR manifest, retained the historical CHG-031 manifest, and validated the complete declared 23-path PR diff.
+- Cross-platform STEST run [51779048524](https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51779048524): SUCCESS — Ubuntu, Windows and macOS jobs all completed successfully.
+- FND-001 is marked RESOLVED with the failed-run evidence, cause, correction, regression result and remaining merge-gate limitation retained in the project register.
+- These are hosted CI results. Item 031 Termux remains NOT_TESTED; live PRIME adapter remains NOT_TESTED; production remains NOT_QUALIFIED.
+
+
+## 2.26 CHG-028 — Phase 2 v0.2.1 static remediation branch integrated
+
+- Source branches: work/axiomprime/phase2-canonical-serialization-remediation-20261225 and work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2.
+- Integrated source head: r2 commit 5267694c75195c4d0950580996af941c44b78ace; earlier audit head 8b42b16fd8ea340c86367cf5df9d87e7017158c8.
+- Source correction: deterministic mapping serialization, fixed record field order, NFC key-collision rejection, Decimal formatting without context rounding, explicit SQLite connection closure, corrected package entry point and regression test definitions. The runner fails closed and does not perform Step B.
+- The r1 and r2 source/test files are functionally identical apart from publication-header differences; r2 contains the later publication headers and later Phase 2 documentation addenda. Both histories are preserved as merge parents; r1 remains a superseded audit branch.
+- Phase 2 documents retained: docs/PHASE2_FOUNDATION_0_2_0_GIT_HANDOVER.md; docs/phase2/IMPLEMENTATION_PHASE_PLAN.md; docs/phase2/RECONCILIATION_AND_AMENDMENT_REGISTER.md; docs/phase2/RECORD_HASH_FRAMING_DECISION.md; phase2-testonly/README.md; phase2-testonly/pyproject.toml; phase2-testonly/scripts/RUN_PHASE2_TESTONLY.ps1; source modules and tests.
+- Hash framing remains TEST_ONLY and unratified; open decision O-11 remains OPEN. Historical archive equivalence remains NOT_PROVED.
+- Tests: regression tests NOT_RUN; PowerShell Step B NOT_RUN / BLOCKED; no production adapter, ledger, signing key, matrix or MODE 1 promotion was used. Phase 2 remains PARTIAL / TEST_ONLY; production remains NOT_QUALIFIED.
+
+### 2.26.1 Phase 2 publication and preservation evidence
+
+The r2 branch recorded read-back of its 14 intended paths and append-only restoration of four historical Phase 2 companion documents. The source correction is a static candidate, not a runtime result. The r2 branch also disclosed a prior process deviation involving an impermissible reserved-path predicate; that disclosure is retained in the source branch history and MUST NOT be represented as a clean procedural pass. No content was created or changed for the reserved identity. The source branches are retained for audit.
+
+## 2.27 CHG-034 — branch, document and register consolidation; Item 043
+
+**Owner authority:** explicit owner instruction on 2026-12-25 to consolidate all related branches and documents, use Item 043, and maintain one master register.
+
+**Base / working branch:** repository RalphCraythorne/Axi0mPr1me; canonical work branch work/axiomprime/project-consolidation-item-043-20261225; base STEST head fd714e00351197486b73926b6ef4952f20c0d4ad.
+
+**Branch integration:** merge commit 125d2d223a6dde2856c13b9f8cadde4b24d5b043 records the STEST, Phase 2 r2 and earlier Phase 2 branch histories as parents. Corrective commit 35fb39517c76a21708fa73dd593d98c0d2d31c8d restored the newer STEST versions of Item 002 and Items 030–042 after the Phase 2 tree overlay. Item 043 was created by commit 047b20b02369bad53dddd387fc6e61e497763efb. The integration branch is the canonical active branch; main has not been changed.
+
+**Register decision:** Item 001 is the sole project/file/branch/evidence master register. The contents of projects/PRIME-STEST/PROJECT_REGISTER.json are transferred into Item 001 §§13.1–13.5. The separate JSON file is retired after read-back; the previous dotted project-local numbering proposal is NOT_ADOPTED. Historical manifests and earlier log entries remain unchanged as historical records. Items 000, 006 and 008 remain specialised history/change/review records.
+
+**Architecture integration:** Item 043 records the nine owner requirements and external AI review prompt. Item 005 V2.1.0 candidate receives amendments for episode isolation, function-specific banks, append-only storage, registry addresses/provenance, per-bank record hash chains, immutable correction, candidate learning, reconstruction verification and shared concept references. Item 002 receives the one-register and canonical-branch operating rules. Item 007 receives the external-review scope. Item 009 records the evidence-bounded status.
+
+**Tests and evidence:** branch/tree/read-back evidence is recorded separately from test evidence. The Phase 2 regression tests remain NOT_RUN; Step B remains BLOCKED. The STEST hosted CI results apply only to their original exact commits and finite test scope. A fresh CI run on the final consolidated PR head is required. External AI review is NOT_SENT. No live PRIME adapter, production dispatch, signed production receipt or production qualification is claimed.
+
+**Files and records:** Item 000, Item 001, Item 002, Item 005, Item 006, Item 007, Item 009, Item 034, Item 043, evidence/change_control/CHG-034-architecture-requirements-consolidation.json, Phase 2 documentation/source paths, STEST files/evidence, and retirement of the separate project-register JSON. The active CHG-034 manifest declares 37 exact paths including itself; the final PR diff must be compared against that set and the changed files read back.
+
+**Status:** BRANCH HISTORIES INTEGRATED ON WORKING BRANCH; SINGLE MASTER REGISTER UPDATED; ITEM 043 ALLOCATED; MSSV2 V2.1.0 CANDIDATE UPDATED; PR #21 OPEN; CI RUNS 51832313250 AND 51832313235 IN_PROGRESS AT THIS UPDATE; MAIN NOT MERGED; PHASE 2 TESTS NOT_RUN; PRODUCTION NOT_QUALIFIED.
+
+
+### 2.27.1 CHG-034 repository change-control failures and corrections
+
+**Run 51832313235 — FAIL; head 82e63260f70f9358d0eb96609c7090c8b0604877.** First error: the workflow found two manifests marked pr_manifest=true: CHG-032 and CHG-034. Root cause: CHG-032 was the active manifest for the earlier PR #20 and was carried into the consolidated branch without being reclassified for PR #21. Correction: the consolidated-branch copy of CHG-032 was changed to pr_manifest=false and given an explicit manifest lifecycle showing it was active for PR #20 and historical for PR #21; its original blob remains in Git history. CHG-034 remains the sole active manifest.
+
+**Run 51832439212 — FAIL; head bcdd0046a2bdfa7815a99e021078a65c31e12037.** First error after the active-manifest correction: CHG-034 lacked required manifest fields validation and limitations. Root cause: the new manifest was not complete against the repository workflow schema. Correction: add both required fields with evidence-bounded validation states and explicit limitations. The corrected manifest has been pushed; the next repository change-control run must verify it on the exact new head.
+
+**Related cross-platform evidence:** run 51832313250 SUCCESS on head 82e63260f70f9358d0eb96609c7090c8b0604877; run 51832393454 SUCCESS on head c48ffc3b223dc9bc50656ad11242e349df46e07c; run 51832439217 was IN_PROGRESS on head bcdd0046a2bdfa7815a99e021078a65c31e12037 at the time of this addendum. These do not replace the required final-head run.
+
+**Status:** FAILURES DISCLOSED; CAUSES IDENTIFIED; MANIFEST CORRECTIONS PUSHED; FINAL CHANGE-CONTROL RERUN PENDING. Do not report repository change-control PASS until the exact final PR head succeeds.
+
+
+### 2.27.2 CHG-034 successful workflow rerun on the corrected manifest
+
+After the two disclosed change-control failures and their corrections, the exact PR #21 head 0896f71a8647724282eb92bdb4e6d43909104100 passed:
+
+- Repository change-control: run 51832513333 — SUCCESS.
+- PRIME STEST cross-platform checks: run 51832513323 — SUCCESS.
+
+The repository change-control run verified the single active CHG-034 manifest, exact 37-path PR diff, required companion records, Item 001 update and branch registration. The cross-platform run passed on the same exact head. These results apply to commit 0896f71a8647724282eb92bdb4e6d43909104100. Any subsequent branch commit requires fresh exact-head checks before merge. Phase 2 v0.2.1 regression tests remain NOT_RUN; Step B remains BLOCKED; production remains NOT_QUALIFIED.
+
+
+### 2.27.3 CHG-034 source-document and lineage inventory
+
+The consolidated repository tree contains 82 Markdown documents. The current governing documents, MSSV2 lineage, source-integration review, STEST package, Phase 2 documents, source inventory, migration status records, and key source-project architecture documents were inspected for this change. Item 043 now identifies the wider historical document set for independent review and requires authority/date classification.
+
+The source inventory reports 34 files imported from seven source projects; several source repositories contain thousands of tree entries and 25 additional repositories still require tree inspection. Full external source migration, duplicate resolution, file-type sorting and original Git-history preservation remain NOT_DONE. No external source repository was changed. The 10-PRIME 49-component lineage, 10-PRIME-39 39-identity/68-class lineage, ACTION workstream collection and Axi0mPr1me 39-engine architecture remain distinct. No incompatible engine model was merged.
+
+**Status:** REPOSITORY DOCUMENT TREE ENUMERATED; RELEVANT AUTHORITY/SOURCE DOCS REVIEWED; HISTORICAL DOCUMENTS PRESERVED; EXTERNAL REPOSITORY REVIEW AND MIGRATION PARTIAL.
+
+
+### 2.27.4 CHG-034 Phase 2 documentation reconciliation
+
+The Phase 2 r1 and r2 branches contained identical package source/test contents apart from publication-header differences, but their handover and implementation-plan documents were not identical. The r1 handover/plan correctly identified Item 005 MSSV2 V2.0.0 as current normative authority and V1.0.1 as historical lineage. The r2 handover/plan contained stale V1.0.1 top-level authority wording and a source-archive reconstruction command pointing to implementation/source/ chunks absent from the repository tree.
+
+The consolidated branch uses the corrected authority lineage and reconciles the useful r2 source-review detail. It updates docs/PHASE2_FOUNDATION_0_2_0_GIT_HANDOVER.md, docs/phase2/IMPLEMENTATION_PHASE_PLAN.md, docs/phase2/RECONCILIATION_AND_AMENDMENT_REGISTER.md and phase2-testonly/README.md. The handover now records 13 OPEN decisions and 9 NOT_AVAILABLE inputs from the authoritative CSV files, marks the historical 45-test result as limited to the old 0.2.0 ZIP, removes the unavailable archive reconstruction command, and states that the current v0.2.1 tests remain NOT_RUN. The Phase 2 README now points to the canonical consolidation branch and explicitly lists the Item 043 architecture requirements it does not implement.
+
+This is a documentation reconciliation only. No Phase 2 runtime test was run, no source archive was reconstructed, no hash framing was ratified and no production qualification was granted.

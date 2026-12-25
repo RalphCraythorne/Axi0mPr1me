@@ -1,0 +1,735 @@
+﻿2026-12-25T06:03:55.3212930Z Current runner version: '2.338.2'
+2026-12-25T06:03:55.3251405Z ##[group]Runner Image Provisioner
+2026-12-25T06:03:55.3252530Z Hosted Compute Agent
+2026-12-25T06:03:55.3253199Z Version: 20261207.648
+2026-12-25T06:03:55.3254003Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-25T06:03:55.3254809Z Build Date: 2026-12-07T12:11:09Z
+2026-12-25T06:03:55.3255568Z Worker ID: {1dbb805b-8ccc-47fe-b51a-5d40fd6da548}
+2026-12-25T06:03:55.3256413Z Region: westus3
+2026-12-25T06:03:55.3256997Z Cloud: Azure
+2026-12-25T06:03:55.3257575Z ##[endgroup]
+2026-12-25T06:03:55.3258921Z ##[group]Operating System
+2026-12-25T06:03:55.3259441Z Microsoft Windows Server 2025
+2026-12-25T06:03:55.3259956Z 10.0.26100
+2026-12-25T06:03:55.3260519Z Datacenter
+2026-12-25T06:03:55.3261162Z ##[endgroup]
+2026-12-25T06:03:55.3261800Z ##[group]Runner Image
+2026-12-25T06:03:55.3262668Z Image: windows-2025-vs2026
+2026-12-25T06:03:55.3263244Z Version: 20261213.340.1
+2026-12-25T06:03:55.3266864Z Included Software: https://github.com/actions/runner-images/blob/win25-vs2026/20261213.340/images/windows/Windows2025-VS2026-Readme.md
+2026-12-25T06:03:55.3269132Z Image Release: https://github.com/actions/runner-images/releases/tag/win25-vs2026%2F20261213.340
+2026-12-25T06:03:55.3269930Z ##[endgroup]
+2026-12-25T06:03:55.3270873Z ##[group]GITHUB_TOKEN Permissions
+2026-12-25T06:03:55.3273186Z Contents: read
+2026-12-25T06:03:55.3273876Z Metadata: read
+2026-12-25T06:03:55.3274582Z ##[endgroup]
+2026-12-25T06:03:55.3276764Z Secret source: Actions
+2026-12-25T06:03:55.3277745Z Cache mode: write
+2026-12-25T06:03:55.3278542Z Prepare workflow directory
+2026-12-25T06:03:55.3945003Z Prepare all required actions
+2026-12-25T06:03:55.4074510Z Getting action download info
+2026-12-25T06:03:55.8585732Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-25T06:03:56.0232600Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-25T06:03:56.1494261Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-25T06:03:56.6730281Z Complete job name: PRIME STEST (windows-latest)
+2026-12-25T06:03:56.8292989Z ##[group]Run actions/checkout@v4
+2026-12-25T06:03:56.8294477Z with:
+2026-12-25T06:03:56.8295203Z   repository: RalphCraythorne/Axi0mPr1me
+2026-12-25T06:03:56.8300821Z   token: ***
+2026-12-25T06:03:56.8301472Z   ssh-strict: true
+2026-12-25T06:03:56.8302129Z   ssh-user: git
+2026-12-25T06:03:56.8302992Z   persist-credentials: true
+2026-12-25T06:03:56.8303732Z   clean: true
+2026-12-25T06:03:56.8304423Z   sparse-checkout-cone-mode: true
+2026-12-25T06:03:56.8305228Z   fetch-depth: 1
+2026-12-25T06:03:56.8305917Z   fetch-tags: false
+2026-12-25T06:03:56.8306621Z   show-progress: true
+2026-12-25T06:03:56.8307305Z   lfs: false
+2026-12-25T06:03:56.8308020Z   submodules: false
+2026-12-25T06:03:56.8308709Z   set-safe-directory: true
+2026-12-25T06:03:56.8309475Z   allow-unsafe-pr-checkout: false
+2026-12-25T06:03:56.8310768Z ##[endgroup]
+2026-12-25T06:03:58.8982587Z Syncing repository: RalphCraythorne/Axi0mPr1me
+2026-12-25T06:03:58.8983806Z ##[group]Getting Git version info
+2026-12-25T06:03:58.8984191Z Working directory is 'D:\a\Axi0mPr1me\Axi0mPr1me'
+2026-12-25T06:03:58.8984674Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-12-25T06:03:58.8984945Z git version 2.56.1.windows.2
+2026-12-25T06:03:58.8985685Z ##[endgroup]
+2026-12-25T06:03:58.8988647Z Temporarily overriding HOME='D:\a\_temp\e71af020-4019-437e-bf7a-e6e48766d403' before making global git config changes
+2026-12-25T06:03:58.8989228Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-25T06:03:58.8989775Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\Axi0mPr1me\Axi0mPr1me
+2026-12-25T06:03:58.8990583Z Deleting the contents of 'D:\a\Axi0mPr1me\Axi0mPr1me'
+2026-12-25T06:03:58.8991052Z ##[group]Initializing the repository
+2026-12-25T06:03:58.8993968Z [command]"C:\Program Files\Git\bin\git.exe" init D:\a\Axi0mPr1me\Axi0mPr1me
+2026-12-25T06:03:58.8994381Z Initialized empty Git repository in D:/a/Axi0mPr1me/Axi0mPr1me/.git/
+2026-12-25T06:03:58.8995216Z [command]"C:\Program Files\Git\bin\git.exe" remote add origin https://github.com/RalphCraythorne/Axi0mPr1me
+2026-12-25T06:03:58.8996123Z ##[endgroup]
+2026-12-25T06:03:58.8996526Z ##[group]Disabling automatic garbage collection
+2026-12-25T06:03:58.8996863Z [command]"C:\Program Files\Git\bin\git.exe" config --local gc.auto 0
+2026-12-25T06:03:58.8997499Z ##[endgroup]
+2026-12-25T06:03:58.8997796Z ##[group]Setting up auth
+2026-12-25T06:03:58.8998155Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-25T06:03:58.8999483Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-25T06:03:59.7284979Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-25T06:03:59.7631609Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-25T06:04:00.3449787Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-25T06:04:00.3777950Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-25T06:04:00.9492933Z [command]"C:\Program Files\Git\bin\git.exe" config --local http.https://github.com/.extraheader "AUTHORIZATION: basic ***"
+2026-12-25T06:04:00.9832112Z ##[endgroup]
+2026-12-25T06:04:00.9837305Z ##[group]Fetching the repository
+2026-12-25T06:04:00.9848301Z [command]"C:\Program Files\Git\bin\git.exe" -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +78789b6fe3c2b79bbcfd0bb4a045ca46a318ba20:refs/remotes/pull/20/merge
+2026-12-25T06:04:02.8881974Z From https://github.com/RalphCraythorne/Axi0mPr1me
+2026-12-25T06:04:02.8883489Z  * [new ref]         78789b6fe3c2b79bbcfd0bb4a045ca46a318ba20 -> pull/20/merge
+2026-12-25T06:04:02.8932287Z ##[endgroup]
+2026-12-25T06:04:02.8954695Z ##[group]Determining the checkout info
+2026-12-25T06:04:02.8961663Z ##[endgroup]
+2026-12-25T06:04:02.8968426Z [command]"C:\Program Files\Git\bin\git.exe" sparse-checkout disable
+2026-12-25T06:04:02.9400157Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all extensions.worktreeConfig
+2026-12-25T06:04:02.9720647Z ##[group]Checking out the ref
+2026-12-25T06:04:02.9728592Z [command]"C:\Program Files\Git\bin\git.exe" checkout --progress --force refs/remotes/pull/20/merge
+2026-12-25T06:04:03.0679508Z Note: switching to 'refs/remotes/pull/20/merge'.
+2026-12-25T06:04:03.0679806Z 
+2026-12-25T06:04:03.0679983Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-25T06:04:03.0680464Z changes and commit them, and you can discard any commits you make in this
+2026-12-25T06:04:03.0681129Z state without impacting any branches by switching back to a branch.
+2026-12-25T06:04:03.0682004Z 
+2026-12-25T06:04:03.0682255Z If you want to create a new branch to retain commits you create, you may
+2026-12-25T06:04:03.0682727Z do so (now or later) by using -c with the switch command. Example:
+2026-12-25T06:04:03.0683014Z 
+2026-12-25T06:04:03.0683156Z   git switch -c <new-branch-name>
+2026-12-25T06:04:03.0683358Z 
+2026-12-25T06:04:03.0683469Z Or undo this operation with:
+2026-12-25T06:04:03.0753509Z 
+2026-12-25T06:04:03.0753971Z   git switch -
+2026-12-25T06:04:03.0754173Z 
+2026-12-25T06:04:03.0754448Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-25T06:04:03.0754817Z 
+2026-12-25T06:04:03.0756721Z HEAD is now at 78789b6 Merge 633b1daf87806ab842269a25fad0f6074c7a91e1 into 5c80edbda3f2aba17c19a15b666d8fe54ceab33c
+2026-12-25T06:04:03.0794358Z ##[endgroup]
+2026-12-25T06:04:03.1692775Z [command]"C:\Program Files\Git\bin\git.exe" log -1 --format=%H
+2026-12-25T06:04:03.1693395Z 78789b6fe3c2b79bbcfd0bb4a045ca46a318ba20
+2026-12-25T06:04:03.1997013Z ##[group]Run actions/setup-python@v5
+2026-12-25T06:04:03.1997329Z with:
+2026-12-25T06:04:03.1997491Z   python-version: 3.11
+2026-12-25T06:04:03.1997695Z   check-latest: false
+2026-12-25T06:04:03.1999484Z   token: ***
+2026-12-25T06:04:03.1999652Z   update-environment: true
+2026-12-25T06:04:03.1999844Z   allow-prereleases: false
+2026-12-25T06:04:03.2000011Z   freethreaded: false
+2026-12-25T06:04:03.2000182Z ##[endgroup]
+2026-12-25T06:04:03.3536280Z (node:5140) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-25T06:04:03.3537130Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-25T06:04:03.3538233Z ##[group]Installed versions
+2026-12-25T06:04:03.3613531Z Successfully set up CPython (3.11.9)
+2026-12-25T06:04:03.3614331Z ##[endgroup]
+2026-12-25T06:04:03.3856679Z ##[group]Run python -B 031_PRIME_STEST_SUITE_MSSV2.py validate --strict
+2026-12-25T06:04:03.3857499Z [36;1mpython -B 031_PRIME_STEST_SUITE_MSSV2.py validate --strict[0m
+2026-12-25T06:04:03.4394401Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-25T06:04:03.4394734Z env:
+2026-12-25T06:04:03.4394971Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.11.9\x64
+2026-12-25T06:04:03.4395366Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.11.9\x64/lib/pkgconfig
+2026-12-25T06:04:03.4395708Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.11.9\x64
+2026-12-25T06:04:03.4396014Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.11.9\x64
+2026-12-25T06:04:03.4396316Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.11.9\x64
+2026-12-25T06:04:03.4396600Z ##[endgroup]
+2026-12-25T06:04:05.1226579Z {
+2026-12-25T06:04:05.1226892Z   "catalogue": {
+2026-12-25T06:04:05.1227281Z     "status": "PASS",
+2026-12-25T06:04:05.1227629Z     "strict": true,
+2026-12-25T06:04:05.1227893Z     "test_specs": 57,
+2026-12-25T06:04:05.1228141Z     "goal_dimensions": 14,
+2026-12-25T06:04:05.1228392Z     "goals_present": [
+2026-12-25T06:04:05.1228627Z       "causal",
+2026-12-25T06:04:05.1228854Z       "complex_ambiguous",
+2026-12-25T06:04:05.1229122Z       "confidence_calibration",
+2026-12-25T06:04:05.1229397Z       "contradiction",
+2026-12-25T06:04:05.1229652Z       "deduction_induction",
+2026-12-25T06:04:05.1229918Z       "grammatical_structures",
+2026-12-25T06:04:05.1230206Z       "large_scale_performance",
+2026-12-25T06:04:05.1230485Z       "memory_learning",
+2026-12-25T06:04:05.1230755Z       "missing_corrupted",
+2026-12-25T06:04:05.1231012Z       "multi_defect_interaction",
+2026-12-25T06:04:05.1231301Z       "multilingual",
+2026-12-25T06:04:05.1231831Z       "repeated_runs",
+2026-12-25T06:04:05.1232088Z       "security_malicious",
+2026-12-25T06:04:05.1232343Z       "temporal"
+2026-12-25T06:04:05.1232543Z     ],
+2026-12-25T06:04:05.1232748Z     "inputs": 163,
+2026-12-25T06:04:05.1232972Z     "checks": 390,
+2026-12-25T06:04:05.1233190Z     "errors": [],
+2026-12-25T06:04:05.1233408Z     "warnings": [
+2026-12-25T06:04:05.1233894Z       "M05.c7: legacy semantic_match is NOT_PROVED; not accepted as semantic equivalence",
+2026-12-25T06:04:05.1234615Z       "K04.c4: legacy semantic_match is NOT_PROVED; not accepted as semantic equivalence",
+2026-12-25T06:04:05.1235295Z       "K04.c5: legacy semantic_match is NOT_PROVED; not accepted as semantic equivalence",
+2026-12-25T06:04:05.1235956Z       "L02.c4: legacy semantic_match is NOT_PROVED; not accepted as semantic equivalence",
+2026-12-25T06:04:05.1236626Z       "L03.c3: legacy semantic_match is NOT_PROVED; not accepted as semantic equivalence",
+2026-12-25T06:04:05.1237228Z       "U02.c2: legacy semantic_match is NOT_PROVED; not accepted as semantic equivalence",
+2026-12-25T06:04:05.1238622Z       "source claims 59 test files, but 57 distinct JSON test specifications were actually recovered; discrepancy retained",
+2026-12-25T06:04:05.1240597Z       "controlled source adjustment: {\"field\": \"stress.iters\", \"reason\": \"The supplied source definition declared 50 iterations, while the source document non-negotiable requires at least 100 per test. The suite raises only this stress floor and records the original value; input text and reasoning checks are unchanged.\", \"source_value\": 50, \"suite_value\": 100, \"test_id\": \"S05\"}"
+2026-12-25T06:04:05.1242427Z     ],
+2026-12-25T06:04:05.1242666Z     "semantic_match_checks_not_proof": 6,
+2026-12-25T06:04:05.1242976Z     "source_claimed_test_files": 59
+2026-12-25T06:04:05.1243244Z   },
+2026-12-25T06:04:05.1243439Z   "architecture": {
+2026-12-25T06:04:05.1243659Z     "status": "PASS",
+2026-12-25T06:04:05.1243877Z     "record_fields": [
+2026-12-25T06:04:05.1244103Z       "SEQUENCE",
+2026-12-25T06:04:05.1244318Z       "LOCATION",
+2026-12-25T06:04:05.1244511Z       "MODE",
+2026-12-25T06:04:05.1244701Z       "SOURCE",
+2026-12-25T06:04:05.1247300Z       "RELATION",
+2026-12-25T06:04:05.1247600Z       "TARGET",
+2026-12-25T06:04:05.1247812Z       "QUANTITY",
+2026-12-25T06:04:05.1248038Z       "RESULT",
+2026-12-25T06:04:05.1248253Z       "OBSERVATION",
+2026-12-25T06:04:05.1248458Z       "CAUSE"
+2026-12-25T06:04:05.1248644Z     ],
+2026-12-25T06:04:05.1248825Z     "modes": {
+2026-12-25T06:04:05.1249021Z       "0": "Thought",
+2026-12-25T06:04:05.1255488Z       "1": "Reality"
+2026-12-25T06:04:05.1255727Z     },
+2026-12-25T06:04:05.1255925Z     "engines": [
+2026-12-25T06:04:05.1256144Z       {
+2026-12-25T06:04:05.1256356Z         "step": 1,
+2026-12-25T06:04:05.1256596Z         "canonical_engine_id": "001",
+2026-12-25T06:04:05.1256924Z         "engine": "RECEIVE",
+2026-12-25T06:04:05.1257186Z         "class": "SPINE",
+2026-12-25T06:04:05.1257461Z         "criticality": "MANDATORY"
+2026-12-25T06:04:05.1257738Z       },
+2026-12-25T06:04:05.1257928Z       {
+2026-12-25T06:04:05.1258120Z         "step": 2,
+2026-12-25T06:04:05.1258370Z         "canonical_engine_id": "002",
+2026-12-25T06:04:05.1258676Z         "engine": "REGISTER",
+2026-12-25T06:04:05.1258950Z         "class": "SPINE",
+2026-12-25T06:04:05.1259216Z         "criticality": "MANDATORY"
+2026-12-25T06:04:05.1259491Z       },
+2026-12-25T06:04:05.1259681Z       {
+2026-12-25T06:04:05.1259878Z         "step": 3,
+2026-12-25T06:04:05.1260118Z         "canonical_engine_id": "003",
+2026-12-25T06:04:05.1260427Z         "engine": "CONVERT",
+2026-12-25T06:04:05.1260704Z         "class": "SPINE",
+2026-12-25T06:04:05.1260966Z         "criticality": "MANDATORY"
+2026-12-25T06:04:05.1261246Z       },
+2026-12-25T06:04:05.1261433Z       {
+2026-12-25T06:04:05.1261621Z         "step": 4,
+2026-12-25T06:04:05.1261839Z         "canonical_engine_id": "004",
+2026-12-25T06:04:05.1262111Z         "engine": "SPLIT",
+2026-12-25T06:04:05.1262348Z         "class": "SPINE",
+2026-12-25T06:04:05.1262585Z         "criticality": "MANDATORY"
+2026-12-25T06:04:05.1262863Z       },
+2026-12-25T06:04:05.1263068Z       {
+2026-12-25T06:04:05.1263248Z         "step": 5,
+2026-12-25T06:04:05.1263469Z         "canonical_engine_id": "009",
+2026-12-25T06:04:05.1263759Z         "engine": "READ",
+2026-12-25T06:04:05.1264010Z         "class": "SKILL",
+2026-12-25T06:04:05.1264265Z         "criticality": "MANDATORY"
+2026-12-25T06:04:05.1264533Z       },
+2026-12-25T06:04:05.1264738Z       {
+2026-12-25T06:04:05.1264951Z         "step": 6,
+2026-12-25T06:04:05.1265204Z         "canonical_engine_id": "013",
+2026-12-25T06:04:05.1265507Z         "engine": "WORD",
+2026-12-25T06:04:05.1265764Z         "class": "SKILL",
+2026-12-25T06:04:05.1266058Z         "criticality": "MANDATORY"
+2026-12-25T06:04:05.1266347Z       },
+2026-12-25T06:04:05.1266540Z       {
+2026-12-25T06:04:05.1266751Z         "step": 7,
+2026-12-25T06:04:05.1267251Z         "canonical_engine_id": "011",
+2026-12-25T06:04:05.1267553Z         "engine": "DEFINE",
+2026-12-25T06:04:05.1267823Z         "class": "SKILL",
+2026-12-25T06:04:05.1268111Z         "criticality": "MANDATORY"
+2026-12-25T06:04:05.1268408Z       },
+2026-12-25T06:04:05.1268614Z       {
+2026-12-25T06:04:05.1268824Z         "step": 8,
+2026-12-25T06:04:05.1269089Z         "canonical_engine_id": "015",
+2026-12-25T06:04:05.1269415Z         "engine": "NAME",
+2026-12-25T06:04:05.1269683Z         "class": "SKILL",
+2026-12-25T06:04:05.1269967Z         "criticality": "MANDATORY"
+2026-12-25T06:04:05.1270260Z       },
+2026-12-25T06:04:05.1270467Z       {
+2026-12-25T06:04:05.1270675Z         "step": 9,
+2026-12-25T06:04:05.1270927Z         "canonical_engine_id": "010",
+2026-12-25T06:04:05.1271266Z         "engine": "PLACE",
+2026-12-25T06:04:05.1271544Z         "class": "SKILL",
+2026-12-25T06:04:05.1271832Z         "criticality": "MANDATORY"
+2026-12-25T06:04:05.1272107Z       },
+2026-12-25T06:04:05.1272305Z       {
+2026-12-25T06:04:05.1272501Z         "step": 10,
+2026-12-25T06:04:05.1272757Z         "canonical_engine_id": "014",
+2026-12-25T06:04:05.1273733Z         "engine": "PACK",
+2026-12-25T06:04:05.1273998Z         "class": "SPINE",
+2026-12-25T06:04:05.1274285Z         "criticality": "MANDATORY"
+2026-12-25T06:04:05.1274816Z       },
+2026-12-25T06:04:05.1275043Z       {
+2026-12-25T06:04:05.1275232Z         "step": 11,
+2026-12-25T06:04:05.1275479Z         "canonical_engine_id": "020",
+2026-12-25T06:04:05.1275800Z         "engine": "ORDER",
+2026-12-25T06:04:05.1276076Z         "class": "SKILL",
+2026-12-25T06:04:05.1276356Z         "criticality": "MANDATORY"
+2026-12-25T06:04:05.1276654Z       },
+2026-12-25T06:04:05.1276875Z       {
+2026-12-25T06:04:05.1277093Z         "step": 12,
+2026-12-25T06:04:05.1277356Z         "canonical_engine_id": "022",
+2026-12-25T06:04:05.1277661Z         "engine": "MAP",
+2026-12-25T06:04:05.1326653Z         "class": "SKILL",
+2026-12-25T06:04:05.1327433Z         "criticality": "OPTIONAL"
+2026-12-25T06:04:05.1336970Z       },
+2026-12-25T06:04:05.1338554Z       {
+2026-12-25T06:04:05.1339029Z         "step": 13,
+2026-12-25T06:04:05.1379563Z         "canonical_engine_id": "021",
+2026-12-25T06:04:05.1380465Z         "engine": "GRID",
+2026-12-25T06:04:05.1381097Z         "class": "SKILL",
+2026-12-25T06:04:05.1381682Z         "criticality": "OPTIONAL"
+2026-12-25T06:04:05.1488312Z       },
+2026-12-25T06:04:05.1489215Z       {
+2026-12-25T06:04:05.1489604Z         "step": 14,
+2026-12-25T06:04:05.1490072Z         "canonical_engine_id": "035",
+2026-12-25T06:04:05.1490554Z         "engine": "SEE",
+2026-12-25T06:04:05.1490953Z         "class": "SKILL",
+2026-12-25T06:04:05.1491365Z         "criticality": "CONDITIONAL"
+2026-12-25T06:04:05.1491799Z       },
+2026-12-25T06:04:05.1492136Z       {
+2026-12-25T06:04:05.1492477Z         "step": 15,
+2026-12-25T06:04:05.1492863Z         "canonical_engine_id": "036",
+2026-12-25T06:04:05.1493342Z         "engine": "STATE",
+2026-12-25T06:04:05.1493791Z         "class": "SKILL",
+2026-12-25T06:04:05.1494198Z         "criticality": "MANDATORY"
+2026-12-25T06:04:05.1494622Z       },
+2026-12-25T06:04:05.1494972Z       {
+2026-12-25T06:04:05.1495304Z         "step": 16,
+2026-12-25T06:04:05.1495811Z         "canonical_engine_id": "037",
+2026-12-25T06:04:05.1496264Z         "engine": "ACT",
+2026-12-25T06:04:05.1496647Z         "class": "SKILL",
+2026-12-25T06:04:05.1497355Z         "criticality": "OPTIONAL"
+2026-12-25T06:04:05.1497778Z       },
+2026-12-25T06:04:05.1498092Z       {
+2026-12-25T06:04:05.1498471Z         "step": 17,
+2026-12-25T06:04:05.1498831Z         "canonical_engine_id": "006",
+2026-12-25T06:04:05.1499237Z         "engine": "TRACE",
+2026-12-25T06:04:05.1499611Z         "class": "SKILL",
+2026-12-25T06:04:05.1500019Z         "criticality": "CONDITIONAL"
+2026-12-25T06:04:05.1500432Z       },
+2026-12-25T06:04:05.1500746Z       {
+2026-12-25T06:04:05.1501069Z         "step": 18,
+2026-12-25T06:04:05.1502938Z         "canonical_engine_id": "007",
+2026-12-25T06:04:05.1503387Z         "engine": "LINK",
+2026-12-25T06:04:05.1503775Z         "class": "SKILL",
+2026-12-25T06:04:05.1504186Z         "criticality": "CONDITIONAL"
+2026-12-25T06:04:05.1504608Z       },
+2026-12-25T06:04:05.1504938Z       {
+2026-12-25T06:04:05.1505293Z         "step": 19,
+2026-12-25T06:04:05.1505667Z         "canonical_engine_id": "005",
+2026-12-25T06:04:05.1506112Z         "engine": "CHANGE",
+2026-12-25T06:04:05.1506514Z         "class": "SKILL",
+2026-12-25T06:04:05.1506908Z         "criticality": "OPTIONAL"
+2026-12-25T06:04:05.1507307Z       },
+2026-12-25T06:04:05.1507640Z       {
+2026-12-25T06:04:05.1507975Z         "step": 20,
+2026-12-25T06:04:05.1508358Z         "canonical_engine_id": "016",
+2026-12-25T06:04:05.1508798Z         "engine": "SORT",
+2026-12-25T06:04:05.1509193Z         "class": "SKILL",
+2026-12-25T06:04:05.1509629Z         "criticality": "CONDITIONAL"
+2026-12-25T06:04:05.1510055Z       },
+2026-12-25T06:04:05.1510390Z       {
+2026-12-25T06:04:05.1510722Z         "step": 21,
+2026-12-25T06:04:05.1511094Z         "canonical_engine_id": "023",
+2026-12-25T06:04:05.1511777Z         "engine": "COMPARE",
+2026-12-25T06:04:05.1512189Z         "class": "SKILL",
+2026-12-25T06:04:05.1512583Z         "criticality": "CONDITIONAL"
+2026-12-25T06:04:05.1513004Z       },
+2026-12-25T06:04:05.1513327Z       {
+2026-12-25T06:04:05.1513649Z         "step": 22,
+2026-12-25T06:04:05.1514017Z         "canonical_engine_id": "024",
+2026-12-25T06:04:05.1514447Z         "engine": "DIFFER",
+2026-12-25T06:04:05.1514838Z         "class": "SKILL",
+2026-12-25T06:04:05.1515231Z         "criticality": "CONDITIONAL"
+2026-12-25T06:04:05.1515640Z       },
+2026-12-25T06:04:05.1515959Z       {
+2026-12-25T06:04:05.1516276Z         "step": 23,
+2026-12-25T06:04:05.1516633Z         "canonical_engine_id": "012",
+2026-12-25T06:04:05.1517067Z         "engine": "OPERATE",
+2026-12-25T06:04:05.1517840Z         "class": "SKILL",
+2026-12-25T06:04:05.1518266Z         "criticality": "CONDITIONAL"
+2026-12-25T06:04:05.1518687Z       },
+2026-12-25T06:04:05.1519007Z       {
+2026-12-25T06:04:05.1519340Z         "step": 24,
+2026-12-25T06:04:05.1519722Z         "canonical_engine_id": "027",
+2026-12-25T06:04:05.1520155Z         "engine": "CALCULATE",
+2026-12-25T06:04:05.1520576Z         "class": "SKILL",
+2026-12-25T06:04:05.1520956Z         "criticality": "CONDITIONAL"
+2026-12-25T06:04:05.1521352Z       },
+2026-12-25T06:04:05.1521895Z       {
+2026-12-25T06:04:05.1522329Z         "step": 25,
+2026-12-25T06:04:05.1522696Z         "canonical_engine_id": "025",
+2026-12-25T06:04:05.1523141Z         "engine": "DEDUCE",
+2026-12-25T06:04:05.1523530Z         "class": "SKILL",
+2026-12-25T06:04:05.1523919Z         "criticality": "CONDITIONAL"
+2026-12-25T06:04:05.1524284Z       },
+2026-12-25T06:04:05.1524609Z       {
+2026-12-25T06:04:05.1524935Z         "step": 26,
+2026-12-25T06:04:05.1525318Z         "canonical_engine_id": "026",
+2026-12-25T06:04:05.1525748Z         "engine": "INFER",
+2026-12-25T06:04:05.1526133Z         "class": "SKILL",
+2026-12-25T06:04:05.1526528Z         "criticality": "OPTIONAL"
+2026-12-25T06:04:05.1526937Z       },
+2026-12-25T06:04:05.1527257Z       {
+2026-12-25T06:04:05.1527582Z         "step": 27,
+2026-12-25T06:04:05.1527972Z         "canonical_engine_id": "028",
+2026-12-25T06:04:05.1528415Z         "engine": "PREDICT",
+2026-12-25T06:04:05.1528814Z         "class": "SKILL",
+2026-12-25T06:04:05.1529206Z         "criticality": "OPTIONAL"
+2026-12-25T06:04:05.1529607Z       },
+2026-12-25T06:04:05.1529938Z       {
+2026-12-25T06:04:05.1530267Z         "step": 28,
+2026-12-25T06:04:05.1530638Z         "canonical_engine_id": "029",
+2026-12-25T06:04:05.1531060Z         "engine": "WHY",
+2026-12-25T06:04:05.1531444Z         "class": "SKILL",
+2026-12-25T06:04:05.1531842Z         "criticality": "OPTIONAL"
+2026-12-25T06:04:05.1532238Z       },
+2026-12-25T06:04:05.1532554Z       {
+2026-12-25T06:04:05.1532873Z         "step": 29,
+2026-12-25T06:04:05.1533527Z         "canonical_engine_id": "030",
+2026-12-25T06:04:05.1534037Z         "engine": "CONCLUDE",
+2026-12-25T06:04:05.1534487Z         "class": "SKILL",
+2026-12-25T06:04:05.1534907Z         "criticality": "CONDITIONAL"
+2026-12-25T06:04:05.1535320Z       },
+2026-12-25T06:04:05.1535639Z       {
+2026-12-25T06:04:05.1535964Z         "step": 30,
+2026-12-25T06:04:05.1536337Z         "canonical_engine_id": "008",
+2026-12-25T06:04:05.1536771Z         "engine": "PROVE",
+2026-12-25T06:04:05.1537152Z         "class": "SKILL",
+2026-12-25T06:04:05.1537871Z         "criticality": "CONDITIONAL"
+2026-12-25T06:04:05.1538304Z       },
+2026-12-25T06:04:05.1538624Z       {
+2026-12-25T06:04:05.1538962Z         "step": 31,
+2026-12-25T06:04:05.1539335Z         "canonical_engine_id": "031",
+2026-12-25T06:04:05.1539764Z         "engine": "RULE",
+2026-12-25T06:04:05.1540143Z         "class": "SKILL",
+2026-12-25T06:04:05.1540543Z         "criticality": "MANDATORY"
+2026-12-25T06:04:05.1540976Z       },
+2026-12-25T06:04:05.1541296Z       {
+2026-12-25T06:04:05.1541619Z         "step": 32,
+2026-12-25T06:04:05.1541996Z         "canonical_engine_id": "032",
+2026-12-25T06:04:05.1542620Z         "engine": "CHECK",
+2026-12-25T06:04:05.1543020Z         "class": "SKILL",
+2026-12-25T06:04:05.1543411Z         "criticality": "MANDATORY"
+2026-12-25T06:04:05.1543817Z       },
+2026-12-25T06:04:05.1544151Z       {
+2026-12-25T06:04:05.1544477Z         "step": 33,
+2026-12-25T06:04:05.1544848Z         "canonical_engine_id": "033",
+2026-12-25T06:04:05.1545268Z         "engine": "AGREE",
+2026-12-25T06:04:05.1545659Z         "class": "SKILL",
+2026-12-25T06:04:05.1546050Z         "criticality": "CONDITIONAL"
+2026-12-25T06:04:05.1546463Z       },
+2026-12-25T06:04:05.1546829Z       {
+2026-12-25T06:04:05.1547152Z         "step": 34,
+2026-12-25T06:04:05.1547529Z         "canonical_engine_id": "034",
+2026-12-25T06:04:05.1547955Z         "engine": "CLASH",
+2026-12-25T06:04:05.1548336Z         "class": "SKILL",
+2026-12-25T06:04:05.1548744Z         "criticality": "CONDITIONAL"
+2026-12-25T06:04:05.1549168Z       },
+2026-12-25T06:04:05.1549500Z       {
+2026-12-25T06:04:05.1549838Z         "step": 35,
+2026-12-25T06:04:05.1550214Z         "canonical_engine_id": "038",
+2026-12-25T06:04:05.1550640Z         "engine": "LOG",
+2026-12-25T06:04:05.1551044Z         "class": "SPINE",
+2026-12-25T06:04:05.1551433Z         "criticality": "MANDATORY"
+2026-12-25T06:04:05.1551835Z       },
+2026-12-25T06:04:05.1552165Z       {
+2026-12-25T06:04:05.1552491Z         "step": 36,
+2026-12-25T06:04:05.1552871Z         "canonical_engine_id": "017",
+2026-12-25T06:04:05.1553305Z         "engine": "GROUP",
+2026-12-25T06:04:05.1553843Z         "class": "ORC",
+2026-12-25T06:04:05.1554237Z         "criticality": "OPTIONAL"
+2026-12-25T06:04:05.1554636Z       },
+2026-12-25T06:04:05.1554959Z       {
+2026-12-25T06:04:05.1555284Z         "step": 37,
+2026-12-25T06:04:05.1555668Z         "canonical_engine_id": "018",
+2026-12-25T06:04:05.1556110Z         "engine": "INDEX",
+2026-12-25T06:04:05.1556498Z         "class": "ORC",
+2026-12-25T06:04:05.1556873Z         "criticality": "OPTIONAL"
+2026-12-25T06:04:05.1557277Z       },
+2026-12-25T06:04:05.1557806Z       {
+2026-12-25T06:04:05.1558143Z         "step": 38,
+2026-12-25T06:04:05.1558508Z         "canonical_engine_id": "019",
+2026-12-25T06:04:05.1558967Z         "engine": "ARRANGE",
+2026-12-25T06:04:05.1559357Z         "class": "ORC",
+2026-12-25T06:04:05.1559764Z         "criticality": "OPTIONAL"
+2026-12-25T06:04:05.1560164Z       },
+2026-12-25T06:04:05.1560486Z       {
+2026-12-25T06:04:05.1560820Z         "step": 39,
+2026-12-25T06:04:05.1561190Z         "canonical_engine_id": "039",
+2026-12-25T06:04:05.1561624Z         "engine": "KNOW",
+2026-12-25T06:04:05.1562007Z         "class": "ORC",
+2026-12-25T06:04:05.1562394Z         "criticality": "CONDITIONAL"
+2026-12-25T06:04:05.1563004Z       }
+2026-12-25T06:04:05.1563338Z     ],
+2026-12-25T06:04:05.1563687Z     "engine_class_counts": {
+2026-12-25T06:04:05.1564264Z       "SPINE": 6,
+2026-12-25T06:04:05.1564616Z       "SKILL": 29,
+2026-12-25T06:04:05.1564972Z       "ORC": 4
+2026-12-25T06:04:05.1565315Z     },
+2026-12-25T06:04:05.1565631Z     "domain_count": 128,
+2026-12-25T06:04:05.1567078Z     "family_count": 15,
+2026-12-25T06:04:05.1567483Z     "promotion_gates": [
+2026-12-25T06:04:05.1568067Z       {
+2026-12-25T06:04:05.1568418Z         "gate": 1,
+2026-12-25T06:04:05.1568777Z         "name": "EVIDENCE",
+2026-12-25T06:04:05.1569167Z         "engine_id": "008",
+2026-12-25T06:04:05.1569565Z         "engine": "PROVE"
+2026-12-25T06:04:05.1569942Z       },
+2026-12-25T06:04:05.1570275Z       {
+2026-12-25T06:04:05.1570594Z         "gate": 2,
+2026-12-25T06:04:05.1591935Z         "name": "MATCH",
+2026-12-25T06:04:05.1596232Z         "engine_id": "032",
+2026-12-25T06:04:05.1596675Z         "engine": "CHECK"
+2026-12-25T06:04:05.1597093Z       },
+2026-12-25T06:04:05.1597436Z       {
+2026-12-25T06:04:05.1597792Z         "gate": 3,
+2026-12-25T06:04:05.1598179Z         "name": "INDEPENDENCE",
+2026-12-25T06:04:05.1598603Z         "engine_id": "032",
+2026-12-25T06:04:05.1600080Z         "engine": "CHECK"
+2026-12-25T06:04:05.1600520Z       },
+2026-12-25T06:04:05.1600849Z       {
+2026-12-25T06:04:05.1601192Z         "gate": 4,
+2026-12-25T06:04:05.1601571Z         "name": "AMOUNT",
+2026-12-25T06:04:05.1601960Z         "engine_id": "032",
+2026-12-25T06:04:05.1602361Z         "engine": "CHECK"
+2026-12-25T06:04:05.1602739Z       },
+2026-12-25T06:04:05.1603064Z       {
+2026-12-25T06:04:05.1603389Z         "gate": 5,
+2026-12-25T06:04:05.1603762Z         "name": "CAUSE",
+2026-12-25T06:04:05.1604149Z         "engine_id": "007",
+2026-12-25T06:04:05.1604563Z         "engine": "LINK"
+2026-12-25T06:04:05.1604933Z       },
+2026-12-25T06:04:05.1605270Z       {
+2026-12-25T06:04:05.1605607Z         "gate": 6,
+2026-12-25T06:04:05.1605989Z         "name": "NEW_RECORD",
+2026-12-25T06:04:05.1606386Z         "engine_id": "014",
+2026-12-25T06:04:05.1606788Z         "engine": "PACK"
+2026-12-25T06:04:05.1607179Z       },
+2026-12-25T06:04:05.1607503Z       {
+2026-12-25T06:04:05.1607830Z         "gate": 7,
+2026-12-25T06:04:05.1608410Z         "name": "LOGGED",
+2026-12-25T06:04:05.1608803Z         "engine_id": "038",
+2026-12-25T06:04:05.1609194Z         "engine": "LOG"
+2026-12-25T06:04:05.1609560Z       }
+2026-12-25T06:04:05.1609931Z     ],
+2026-12-25T06:04:05.1610278Z     "arc_lifecycle_expected": [
+2026-12-25T06:04:05.1610689Z       "ARC_OPEN",
+2026-12-25T06:04:05.1611053Z       "STEP_01",
+2026-12-25T06:04:05.1611403Z       "STEP_02",
+2026-12-25T06:04:05.1611757Z       "STEP_03",
+2026-12-25T06:04:05.1612105Z       "STEP_04",
+2026-12-25T06:04:05.1612442Z       "STEP_05",
+2026-12-25T06:04:05.1612790Z       "STEP_06",
+2026-12-25T06:04:05.1613137Z       "STEP_07",
+2026-12-25T06:04:05.1613483Z       "STEP_08",
+2026-12-25T06:04:05.1613830Z       "STEP_09",
+2026-12-25T06:04:05.1614181Z       "STEP_10",
+2026-12-25T06:04:05.1614556Z       "STEP_11",
+2026-12-25T06:04:05.1614902Z       "STEP_12",
+2026-12-25T06:04:05.1615251Z       "STEP_13",
+2026-12-25T06:04:05.1615600Z       "STEP_14",
+2026-12-25T06:04:05.1615962Z       "STEP_15",
+2026-12-25T06:04:05.1616315Z       "STEP_16",
+2026-12-25T06:04:05.1616661Z       "STEP_17",
+2026-12-25T06:04:05.1617017Z       "STEP_18",
+2026-12-25T06:04:05.1617353Z       "STEP_19",
+2026-12-25T06:04:05.1617711Z       "STEP_20",
+2026-12-25T06:04:05.1618048Z       "STEP_21",
+2026-12-25T06:04:05.1618400Z       "STEP_22",
+2026-12-25T06:04:05.1618742Z       "STEP_23",
+2026-12-25T06:04:05.1619091Z       "STEP_24",
+2026-12-25T06:04:05.1619441Z       "STEP_25",
+2026-12-25T06:04:05.1619788Z       "STEP_26",
+2026-12-25T06:04:05.1620149Z       "STEP_27",
+2026-12-25T06:04:05.1620503Z       "STEP_28",
+2026-12-25T06:04:05.1620872Z       "STEP_29",
+2026-12-25T06:04:05.1621200Z       "STEP_30",
+2026-12-25T06:04:05.1621542Z       "STEP_31",
+2026-12-25T06:04:05.1621894Z       "STEP_32",
+2026-12-25T06:04:05.1622427Z       "STEP_33",
+2026-12-25T06:04:05.1622770Z       "STEP_34",
+2026-12-25T06:04:05.1623115Z       "STEP_35",
+2026-12-25T06:04:05.1623457Z       "STEP_36",
+2026-12-25T06:04:05.1623810Z       "STEP_37",
+2026-12-25T06:04:05.1624147Z       "STEP_38",
+2026-12-25T06:04:05.1624497Z       "STEP_39",
+2026-12-25T06:04:05.1624858Z       "ARC_CLOSE_AND_VERIFY"
+2026-12-25T06:04:05.1625247Z     ],
+2026-12-25T06:04:05.1625603Z     "activation_matrix": {
+2026-12-25T06:04:05.1626007Z       "expected_rows": 128,
+2026-12-25T06:04:05.1626426Z       "positions_per_row": 24,
+2026-12-25T06:04:05.1626836Z       "expected_cells": 3072,
+2026-12-25T06:04:05.1627288Z       "production_decisions": "NOT_AVAILABLE",
+2026-12-25T06:04:05.1627781Z       "production_dispatch": "BLOCKED"
+2026-12-25T06:04:05.1628382Z     },
+2026-12-25T06:04:05.1628727Z     "errors": [],
+2026-12-25T06:04:05.1629462Z     "evidence_scope": "STATIC_SPECIFICATION_CONTRACT_ONLY; DOES NOT PROVE LIVE DISPATCH OR PRODUCTION CONTROLLED ARTEFACTS"
+2026-12-25T06:04:05.1630271Z   },
+2026-12-25T06:04:05.1630603Z   "status": "PASS",
+2026-12-25T06:04:05.1631322Z   "warning": "static specification/corpus validation only; no SUT was executed"
+2026-12-25T06:04:05.1631933Z }
+2026-12-25T06:04:05.2724970Z ##[group]Run python -B 035_PRIME_STEST_UNIT_TESTS_MSSV2.py
+2026-12-25T06:04:05.2725377Z [36;1mpython -B 035_PRIME_STEST_UNIT_TESTS_MSSV2.py[0m
+2026-12-25T06:04:05.2783921Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-25T06:04:05.2784206Z env:
+2026-12-25T06:04:05.2784445Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.11.9\x64
+2026-12-25T06:04:05.2784807Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.11.9\x64/lib/pkgconfig
+2026-12-25T06:04:05.2785141Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.11.9\x64
+2026-12-25T06:04:05.2785448Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.11.9\x64
+2026-12-25T06:04:05.2785759Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.11.9\x64
+2026-12-25T06:04:05.2786021Z ##[endgroup]
+2026-12-25T06:04:06.4513830Z test_bad_payload_hash_rejected (__main__.AdapterAndSemanticTests.test_bad_payload_hash_rejected) ... ok
+2026-12-25T06:04:06.4515431Z test_declared_structured_alias_equivalence (__main__.AdapterAndSemanticTests.test_declared_structured_alias_equivalence) ... ok
+2026-12-25T06:04:06.4519376Z test_legacy_semantic_match_never_passes (__main__.AdapterAndSemanticTests.test_legacy_semantic_match_never_passes) ... ok
+2026-12-25T06:04:06.4520459Z test_missing_trace_rejected (__main__.AdapterAndSemanticTests.test_missing_trace_rejected) ... ok
+2026-12-25T06:04:06.4521513Z test_non_dict_adapter_response_rejected (__main__.AdapterAndSemanticTests.test_non_dict_adapter_response_rejected) ... ok
+2026-12-25T06:04:06.4522687Z test_out_of_range_confidence_rejected (__main__.AdapterAndSemanticTests.test_out_of_range_confidence_rejected) ... ok
+2026-12-25T06:04:06.4524172Z test_repeated_payload_placeholder_materialized_and_hashed_by_bytes (__main__.AdapterAndSemanticTests.test_repeated_payload_placeholder_materialized_and_hashed_by_bytes) ... ok
+2026-12-25T06:04:06.4525652Z test_semantic_polarity_difference (__main__.AdapterAndSemanticTests.test_semantic_polarity_difference) ... ok
+2026-12-25T06:04:06.4526724Z test_unknown_alias_returns_not_proved (__main__.AdapterAndSemanticTests.test_unknown_alias_returns_not_proved) ... ok
+2026-12-25T06:04:06.4528069Z test_unknown_payload_placeholder_is_not_silently_materialized (__main__.AdapterAndSemanticTests.test_unknown_payload_placeholder_is_not_silently_materialized) ... ok
+2026-12-25T06:04:06.4529248Z test_valid_adapter_shape (__main__.AdapterAndSemanticTests.test_valid_adapter_shape) ... ok
+2026-12-25T06:04:06.4530000Z test_architecture_counts (__main__.ArchitectureAndRecordTests.test_architecture_counts) ... ok
+2026-12-25T06:04:06.4530925Z test_binary_float_quantity_rejected (__main__.ArchitectureAndRecordTests.test_binary_float_quantity_rejected) ... ok
+2026-12-25T06:04:06.4533030Z test_cause_none_allowed (__main__.ArchitectureAndRecordTests.test_cause_none_allowed) ... ok
+2026-12-25T06:04:06.4533871Z test_future_cause_rejected (__main__.ArchitectureAndRecordTests.test_future_cause_rejected) ... ok
+2026-12-25T06:04:06.4534700Z test_mode_boolean_rejected (__main__.ArchitectureAndRecordTests.test_mode_boolean_rejected) ... ok
+2026-12-25T06:04:06.4535604Z test_mode_string_rejected (__main__.ArchitectureAndRecordTests.test_mode_string_rejected) ... ok
+2026-12-25T06:04:06.4536471Z test_ten_field_record_valid (__main__.ArchitectureAndRecordTests.test_ten_field_record_valid) ... ok
+2026-12-25T06:04:06.4537356Z test_unobserved_is_not_null (__main__.ArchitectureAndRecordTests.test_unobserved_is_not_null) ... ok
+2026-12-25T06:04:06.4538463Z test_boolean_is_not_integer_equivalent_in_json (__main__.CanonicalSerializationTests.test_boolean_is_not_integer_equivalent_in_json) ... ok
+2026-12-25T06:04:06.4539598Z test_non_finite_float_rejected (__main__.CanonicalSerializationTests.test_non_finite_float_rejected) ... ok
+2026-12-25T06:04:06.4540580Z test_non_string_mapping_key_rejected (__main__.CanonicalSerializationTests.test_non_string_mapping_key_rejected) ... ok
+2026-12-25T06:04:06.4571090Z test_object_key_order_does_not_change_hash (__main__.CanonicalSerializationTests.test_object_key_order_does_not_change_hash) ... ok
+2026-12-25T06:04:06.4572420Z test_unsupported_object_rejected (__main__.CanonicalSerializationTests.test_unsupported_object_rejected) ... ok
+2026-12-25T06:04:06.4615042Z test_at_least_four_checks_required (__main__.CatalogueTests.test_at_least_four_checks_required) ... ok
+2026-12-25T06:04:06.4639948Z test_at_least_two_inputs_required (__main__.CatalogueTests.test_at_least_two_inputs_required) ... ok
+2026-12-25T06:04:06.4644676Z test_catalogue_exact_counts_and_14_goals (__main__.CatalogueTests.test_catalogue_exact_counts_and_14_goals) ... ok
+2026-12-25T06:04:06.4673422Z test_determinism_minimum_three_required (__main__.CatalogueTests.test_determinism_minimum_three_required) ... ok
+2026-12-25T06:04:06.4678514Z test_six_legacy_semantic_substring_checks_not_proof (__main__.CatalogueTests.test_six_legacy_semantic_substring_checks_not_proof) ... ok
+2026-12-25T06:04:06.4683502Z test_source_claimed_59_vs_57_retained_as_warning (__main__.CatalogueTests.test_source_claimed_59_vs_57_retained_as_warning) ... ok
+2026-12-25T06:04:06.4708339Z test_stress_minimum_100_required (__main__.CatalogueTests.test_stress_minimum_100_required) ... ok
+2026-12-25T06:04:06.4733012Z test_strict_rejects_unknown_test_field (__main__.CatalogueTests.test_strict_rejects_unknown_test_field) ... ok
+2026-12-25T06:04:06.4820829Z test_detects_android (__main__.CrossPlatformMenuTests.test_detects_android) ... ok
+2026-12-25T06:04:06.4841313Z test_detects_android_termux (__main__.CrossPlatformMenuTests.test_detects_android_termux) ... ok
+2026-12-25T06:04:06.4861376Z test_detects_linux (__main__.CrossPlatformMenuTests.test_detects_linux) ... ok
+2026-12-25T06:04:06.4880554Z test_detects_macos (__main__.CrossPlatformMenuTests.test_detects_macos) ... ok
+2026-12-25T06:04:06.4899674Z test_detects_windows (__main__.CrossPlatformMenuTests.test_detects_windows) ... ok
+2026-12-25T06:04:06.4918755Z test_interactive_menu_can_exit (__main__.CrossPlatformMenuTests.test_interactive_menu_can_exit) ... ok
+2026-12-25T06:04:06.4938148Z test_manual_profile_is_display_only (__main__.CrossPlatformMenuTests.test_manual_profile_is_display_only) ... ok
+2026-12-25T06:04:06.4958008Z test_menu_subcommand_is_registered (__main__.CrossPlatformMenuTests.test_menu_subcommand_is_registered) ... ok
+2026-12-25T06:04:06.4966702Z test_no_argument_main_enters_menu_from_tty (__main__.CrossPlatformMenuTests.test_no_argument_main_enters_menu_from_tty) ... ok
+2026-12-25T06:04:06.4968595Z test_exact_41_lifecycle_positions (__main__.LifecycleAndPromotionTests.test_exact_41_lifecycle_positions) ... ok
+2026-12-25T06:04:06.4970042Z test_missing_lifecycle_position_rejected (__main__.LifecycleAndPromotionTests.test_missing_lifecycle_position_rejected) ... ok
+2026-12-25T06:04:06.4971689Z test_seven_gates_require_order_and_evidence_refs (__main__.LifecycleAndPromotionTests.test_seven_gates_require_order_and_evidence_refs) ... ok
+2026-12-25T06:04:06.4972896Z test_wrong_engine_identity_rejected (__main__.LifecycleAndPromotionTests.test_wrong_engine_identity_rejected) ... ok
+2026-12-25T06:04:06.4973971Z test_wrong_gate_order_rejected (__main__.LifecycleAndPromotionTests.test_wrong_gate_order_rejected) ... ok
+2026-12-25T06:04:06.5564825Z test_duplicate_json_key_rejected (__main__.ReceiptAndReconciliationTests.test_duplicate_json_key_rejected) ... ok
+2026-12-25T06:04:06.5566119Z test_report_receipt_conflict_detected (__main__.ReceiptAndReconciliationTests.test_report_receipt_conflict_detected) ... ok
+2026-12-25T06:04:06.5567392Z test_report_receipts_reconcile_when_equal (__main__.ReceiptAndReconciliationTests.test_report_receipts_reconcile_when_equal) ... ok
+2026-12-25T06:04:06.6086674Z test_tampered_receipt_rejected (__main__.ReceiptAndReconciliationTests.test_tampered_receipt_rejected) ... ok
+2026-12-25T06:04:06.6803855Z test_valid_receipt_independently_verifies (__main__.ReceiptAndReconciliationTests.test_valid_receipt_independently_verifies) ... ok
+2026-12-25T06:04:06.6805733Z 
+2026-12-25T06:04:06.6818572Z ----------------------------------------------------------------------
+2026-12-25T06:04:06.6825822Z Ran 51 tests in 0.212s
+2026-12-25T06:04:06.6828264Z 
+2026-12-25T06:04:06.6860809Z OK
+2026-12-25T06:04:06.7886135Z ##[group]Run $ErrorActionPreference = 'Stop'
+2026-12-25T06:04:06.7886498Z [36;1m$ErrorActionPreference = 'Stop'[0m
+2026-12-25T06:04:06.7886873Z [36;1m$scriptPath = Join-Path $env:GITHUB_WORKSPACE '030_PRIME_STEST_SUITE_BOOTSTRAP.ps1'[0m
+2026-12-25T06:04:06.7887214Z [36;1m$tokens = $null[0m
+2026-12-25T06:04:06.7887390Z [36;1m$parseErrors = $null[0m
+2026-12-25T06:04:06.7887804Z [36;1m[System.Management.Automation.Language.Parser]::ParseFile($scriptPath, [ref]$tokens, [ref]$parseErrors) | Out-Null[0m
+2026-12-25T06:04:06.7888250Z [36;1mif ($parseErrors.Count -gt 0) {[0m
+2026-12-25T06:04:06.7888543Z [36;1m  $parseErrors | ForEach-Object { Write-Error $_.Message }[0m
+2026-12-25T06:04:06.7888881Z [36;1m  throw 'PowerShell 5.1 parser rejected the bootstrap script.'[0m
+2026-12-25T06:04:06.7889153Z [36;1m}[0m
+2026-12-25T06:04:06.7889503Z [36;1m$item001 = Get-Content -LiteralPath (Join-Path $env:GITHUB_WORKSPACE '001_NUMBERING_AND_NAMING_STANDARD.md') -Raw[0m
+2026-12-25T06:04:06.7890035Z [36;1m$match = [regex]::Match($item001, '(?im)^\*\*Next available number:\*\*\s*(\d{3})')[0m
+2026-12-25T06:04:06.7890461Z [36;1mif (-not $match.Success) { throw 'Dynamic next-number field was not found in Item 001.' }[0m
+2026-12-25T06:04:06.7891058Z [36;1mforeach ($required in @('030_PRIME_STEST_SUITE_BOOTSTRAP.ps1', '031_PRIME_STEST_SUITE_MSSV2.py', '037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py')) {[0m
+2026-12-25T06:04:06.7891735Z [36;1m  if ($item001 -notmatch [regex]::Escape($required)) { throw "Item 001 does not register required STEST file: $required" }[0m
+2026-12-25T06:04:06.7892130Z [36;1m}[0m
+2026-12-25T06:04:06.7892320Z [36;1mWrite-Output ('POWERSHELL_51_PARSE=PASS')[0m
+2026-12-25T06:04:06.7892647Z [36;1mWrite-Output ('DYNAMIC_ITEM001_NEXT_NUMBER=' + $match.Groups[1].Value)[0m
+2026-12-25T06:04:06.7951656Z shell: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.EXE -command ". '{0}'"
+2026-12-25T06:04:06.7951997Z env:
+2026-12-25T06:04:06.7952237Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.11.9\x64
+2026-12-25T06:04:06.7952602Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.11.9\x64/lib/pkgconfig
+2026-12-25T06:04:06.7952948Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.11.9\x64
+2026-12-25T06:04:06.7953256Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.11.9\x64
+2026-12-25T06:04:06.7953552Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.11.9\x64
+2026-12-25T06:04:06.7953800Z ##[endgroup]
+2026-12-25T06:04:09.1736090Z POWERSHELL_51_PARSE=PASS
+2026-12-25T06:04:09.1800888Z DYNAMIC_ITEM001_NEXT_NUMBER=043
+2026-12-25T06:04:09.2453286Z ##[group]Run python -B 031_PRIME_STEST_SUITE_MSSV2.py self-test --out-root "D:\a\_temp/prime-stest-self-test"
+2026-12-25T06:04:09.2453998Z [36;1mpython -B 031_PRIME_STEST_SUITE_MSSV2.py self-test --out-root "D:\a\_temp/prime-stest-self-test"[0m
+2026-12-25T06:04:09.2519548Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+2026-12-25T06:04:09.2519933Z env:
+2026-12-25T06:04:09.2520223Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.11.9\x64
+2026-12-25T06:04:09.2520713Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.11.9\x64/lib/pkgconfig
+2026-12-25T06:04:09.2521275Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.11.9\x64
+2026-12-25T06:04:09.2521756Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.11.9\x64
+2026-12-25T06:04:09.2522338Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.11.9\x64
+2026-12-25T06:04:09.2522762Z ##[endgroup]
+2026-12-25T06:04:10.4017744Z {
+2026-12-25T06:04:10.4018325Z   "status": "PASS",
+2026-12-25T06:04:10.4019084Z   "run_dir": "D:\\a\\_temp\\prime-stest-self-test\\STEST-SELF-20261225T060409-a754967f",
+2026-12-25T06:04:10.4019703Z   "good_control_passed": true,
+2026-12-25T06:04:10.4020081Z   "broken_controls_caught": 9,
+2026-12-25T06:04:10.4020502Z   "independent_receipts": "PASS",
+2026-12-25T06:04:10.4020886Z   "L1": "PASS",
+2026-12-25T06:04:10.4021187Z   "L2": "PASS",
+2026-12-25T06:04:10.4021487Z   "L3": "PASS"
+2026-12-25T06:04:10.4021779Z }
+2026-12-25T06:04:10.5320521Z ##[group]Run actions/upload-artifact@v4
+2026-12-25T06:04:10.5320810Z with:
+2026-12-25T06:04:10.5321007Z   name: prime-stest-self-test-windows-latest
+2026-12-25T06:04:10.5321284Z   path: D:\a\_temp/prime-stest-self-test
+2026-12-25T06:04:10.5321631Z   if-no-files-found: warn
+2026-12-25T06:04:10.5321892Z   retention-days: 30
+2026-12-25T06:04:10.5322175Z   compression-level: 6
+2026-12-25T06:04:10.5322453Z   overwrite: false
+2026-12-25T06:04:10.5322692Z   include-hidden-files: false
+2026-12-25T06:04:10.5322985Z env:
+2026-12-25T06:04:10.5323271Z   pythonLocation: C:\hostedtoolcache\windows\Python\3.11.9\x64
+2026-12-25T06:04:10.5323714Z   PKG_CONFIG_PATH: C:\hostedtoolcache\windows\Python\3.11.9\x64/lib/pkgconfig
+2026-12-25T06:04:10.5324143Z   Python_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.11.9\x64
+2026-12-25T06:04:10.5324518Z   Python2_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.11.9\x64
+2026-12-25T06:04:10.5379002Z   Python3_ROOT_DIR: C:\hostedtoolcache\windows\Python\3.11.9\x64
+2026-12-25T06:04:10.5379494Z ##[endgroup]
+2026-12-25T06:04:10.7365066Z (node:3916) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-25T06:04:10.7366189Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-25T06:04:10.7782101Z With the provided path, there will be 6 files uploaded
+2026-12-25T06:04:10.7783085Z Artifact name is valid!
+2026-12-25T06:04:10.7783510Z Root directory input is valid!
+2026-12-25T06:04:11.1006808Z Beginning upload of artifact content to blob storage
+2026-12-25T06:04:11.1310670Z (node:3916) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-25T06:04:11.3543739Z Uploaded bytes 9307
+2026-12-25T06:04:11.4160970Z Finished uploading artifact content to blob storage!
+2026-12-25T06:04:11.4162319Z SHA256 digest of uploaded artifact zip is 8210af6afec8ad01ac0ca73a4aa0a809b24d6e5e73012b5edf501bfab015c67a
+2026-12-25T06:04:11.4163245Z Finalizing artifact upload
+2026-12-25T06:04:11.7792215Z Artifact prime-stest-self-test-windows-latest.zip successfully finalized. Artifact ID 17829860324
+2026-12-25T06:04:11.7793396Z Artifact prime-stest-self-test-windows-latest has been successfully uploaded! Final size is 9307 bytes. Artifact ID is 17829860324
+2026-12-25T06:04:11.7803307Z Artifact download URL: https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51736476632/artifacts/17829860324
+2026-12-25T06:04:11.8129081Z Post job cleanup.
+2026-12-25T06:04:11.9476274Z (node:5248) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-25T06:04:11.9477833Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-25T06:04:11.9754529Z Post job cleanup.
+2026-12-25T06:04:12.1539376Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-12-25T06:04:12.1954742Z git version 2.56.1.windows.2
+2026-12-25T06:04:12.2024350Z Temporarily overriding HOME='D:\a\_temp\fb83f842-6ad0-4349-beda-0f839c29bfe8' before making global git config changes
+2026-12-25T06:04:12.2025374Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-25T06:04:12.2033412Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\Axi0mPr1me\Axi0mPr1me
+2026-12-25T06:04:12.2546201Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-25T06:04:12.3042391Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-25T06:04:12.8788613Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-25T06:04:12.9080347Z http.https://github.com/.extraheader
+2026-12-25T06:04:12.9132692Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all http.https://github.com/.extraheader
+2026-12-25T06:04:12.9475629Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-25T06:04:13.5394576Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-25T06:04:13.5729233Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-25T06:04:14.1419659Z Cleaning up orphan processes
+2026-12-25T06:04:14.1534146Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

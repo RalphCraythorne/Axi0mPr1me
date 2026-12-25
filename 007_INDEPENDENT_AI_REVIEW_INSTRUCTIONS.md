@@ -108,3 +108,14 @@ The review is deliberately open-ended. The reviewer is not being asked to confir
 These requirements supplement sections 1–10. If there is a conflict, preserve the source and report the conflict rather than silently rewriting authority.
 
 **End of Section 11.**
+
+
+## 12. Item 043 — nine architecture requirements review assignment
+
+The reviewer must review Item 043 and the exact MSSV2 source commit supplied in the assignment. The nine owner requirements concern: separate episodes per question; a dedicated bank for each reasoning function; append-only banks; registry-held addresses and provenance; hash-chained records; immutable existing records; candidate learning pending separate verification; reconstruction checked against original source; and shared concepts referenced rather than copied.
+
+Review each requirement against the complete MSSV2 architecture and the governing project documents. Identify existing coverage, partial coverage, omissions and contradictions. Integrate recommendations into the correct existing specification responsibilities; do not create a disconnected duplicate list. Preserve the ten-field record, 39 engines, 39 positions, 41-position ARC lifecycle, 128 domains, 15 families and MODE 0 / MODE 1 contract. Candidate learning must remain unverified in both modes until the separate verification protocol passes.
+
+The required output includes exact source identity and hashes; source coverage; findings with evidence and acceptance tests; episode/bank/registry/provenance/hash-chain data model; mapping to canonical engines; proposed MSSV2 text; requirement-to-design-to-code-to-test-to-evidence traceability; complete positive/negative/boundary/adversarial/concurrency/recovery/replay tests; Phase 2 TEST_ONLY limitations; alternatives; unresolved owner decisions; and an executive result of PASS, PARTIAL, FAIL or BLOCKED.
+
+Item 043 supplies the complete external AI prompt and the two generic Git/project procedures. Reviewers are read-only: no repository writes, branch changes, pull requests, merges, production operations or owner decisions. A prompt being prepared or sent is not a completed review. Item 008 records submissions and owner decisions when actual reports are received.

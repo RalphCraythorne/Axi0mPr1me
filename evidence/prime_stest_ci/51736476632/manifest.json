@@ -1,0 +1,145 @@
+{
+  "schema": "prime-stest-ci-evidence-manifest/1.0",
+  "evidence_id": "PRIME-STEST-CI-51736476632",
+  "recorded_at": "2026-12-25",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "source_commit": "633b1daf87806ab842269a25fad0f6074c7a91e1",
+  "current_pr_head_at_record": "ea450f969ce65a3057dd8a85715e44d224dbe7e1",
+  "pull_request": {
+    "number": 20,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/20",
+    "state": "OPEN",
+    "draft": true,
+    "merged": false,
+    "base": "main"
+  },
+  "workflow": {
+    "run_id": 51736476632,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51736476632",
+    "event": "pull_request",
+    "conclusion": "SUCCESS"
+  },
+  "result": {
+    "os_jobs": "3/3 SUCCESS",
+    "unit_contract_tests_per_os": 51,
+    "total_unit_contract_test_executions": 153,
+    "strict_catalogue_validation": "PASS",
+    "static_mssv2_architecture_contract": "PASS",
+    "self_test": "PASS",
+    "good_control": "PASS",
+    "negative_controls_expected": 9,
+    "negative_controls_caught": 9,
+    "receipt_verifier": {
+      "status": "PASS",
+      "receipts_per_os": 15,
+      "problems_per_os": 0,
+      "scope": "canonical body/sealed digest and structure only",
+      "authenticity": "NOT_PROVED"
+    },
+    "adversarial_receipt_controls": {
+      "valid_accepted": true,
+      "tampered_rejected": true,
+      "duplicate_json_key_rejected": true
+    },
+    "L1": {
+      "status": "PASS",
+      "scope": "one local Python child process per runner; not arbitrary thread or remote process termination"
+    },
+    "L2": {
+      "status": "PASS",
+      "payload_bytes": 2000001,
+      "transport": "TCP loopback",
+      "chunk_limit_bytes": 65536,
+      "scope": "local loopback only"
+    },
+    "L3": {
+      "status": "PASS",
+      "scope": "finite structured propositions and explicit aliases only; open-domain semantic equivalence NOT_PROVED"
+    },
+    "windows_powershell_51_parser_and_register_preflight": "PASS",
+    "full_powershell_bootstrap_execution": "NOT_TESTED",
+    "android_termux_item031": "NOT_TESTED",
+    "live_prime_adapter": "NOT_TESTED",
+    "production_qualification": "NOT_ESTABLISHED"
+  },
+  "jobs": [
+    {
+      "os": "linux",
+      "job_id": 159937195559,
+      "runner": "ubuntu-latest",
+      "python_version": "3.11.18",
+      "job_status": "SUCCESS",
+      "unit_contract_tests": 51,
+      "self_test_run_id": "STEST-SELF-20261225T060400-7cc0a4d1",
+      "raw_log_path": "evidence/prime_stest_ci/51736476632/linux.job.log",
+      "raw_log_chars": 49112,
+      "raw_log_lines": 725,
+      "raw_log_git_blob_sha": "8865bd197dcd868fea135e69c27810c8e89e5b94",
+      "artifact_id": 17827959784,
+      "artifact_archive_bytes": 9362,
+      "artifact_archive_sha256": "0c773b5c0ce70569c5a34b0dc056fa7965eb170adf9d3357624594ecd7c29473",
+      "artifact_contents": [
+        "self_test_results.json",
+        "architecture_contract.json",
+        "receipts.jsonl",
+        "verifier-valid.jsonl",
+        "verifier-altered.jsonl",
+        "verifier-malformed.jsonl"
+      ],
+      "receipt_count": 15
+    },
+    {
+      "os": "windows",
+      "job_id": 159937195845,
+      "runner": "windows-latest",
+      "python_version": "3.11.9",
+      "job_status": "SUCCESS",
+      "unit_contract_tests": 51,
+      "self_test_run_id": "STEST-SELF-20261225T060409-a754967f",
+      "raw_log_path": "evidence/prime_stest_ci/51736476632/windows.job.log",
+      "raw_log_chars": 51883,
+      "raw_log_lines": 736,
+      "raw_log_git_blob_sha": "23f5ae68aeedbaaa6de82b4d394aa8143574a1f5",
+      "artifact_id": 17829860324,
+      "artifact_archive_bytes": 9307,
+      "artifact_archive_sha256": "8210af6afec8ad01ac0ca73a4aa0a809b24d6e5e73012b5edf501bfab015c67a",
+      "artifact_contents": [
+        "self_test_results.json",
+        "architecture_contract.json",
+        "receipts.jsonl",
+        "verifier-valid.jsonl",
+        "verifier-altered.jsonl",
+        "verifier-malformed.jsonl"
+      ],
+      "receipt_count": 15
+    },
+    {
+      "os": "macos",
+      "job_id": 159937196016,
+      "runner": "macos-latest",
+      "python_version": "3.11.9",
+      "job_status": "SUCCESS",
+      "unit_contract_tests": 51,
+      "self_test_run_id": "STEST-SELF-20261225T060355-39f22b42",
+      "raw_log_path": "evidence/prime_stest_ci/51736476632/macos.job.log",
+      "raw_log_chars": 48417,
+      "raw_log_lines": 706,
+      "raw_log_git_blob_sha": "2fc281c821bf74173aa204d1b52ae7f5ffa7e567",
+      "artifact_id": 17829126512,
+      "artifact_archive_bytes": 9362,
+      "artifact_archive_sha256": "7e8b7211a8c86c3cf4151de5d46df95686c9c925b199b45a47bab5cbb590ee0f",
+      "artifact_contents": [
+        "self_test_results.json",
+        "architecture_contract.json",
+        "receipts.jsonl",
+        "verifier-valid.jsonl",
+        "verifier-altered.jsonl",
+        "verifier-malformed.jsonl"
+      ],
+      "receipt_count": 15
+    }
+  ],
+  "warnings": [
+    "GitHub runner logs report Node.js 20 deprecation warnings for actions/checkout@v4, actions/setup-python@v5 and actions/upload-artifact@v4; the actions were forced to Node.js 24 on the runner. This did not fail the run."
+  ]
+}
