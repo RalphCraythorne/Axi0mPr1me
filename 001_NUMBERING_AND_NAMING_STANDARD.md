@@ -158,17 +158,17 @@ Item 001 is the master navigation and identity register; detailed authorities re
 
 ## 14. Permanent project and work-branch registry
 
-Snapshot 2026-12-25. Five remote branches enumerated; five recursive trees complete and untruncated. STEST branch was at `a34e6a7d04fa4d974935eb22b04d38165d9a92cd` before this registry update; final commit is recorded in Item 006.
+Snapshot 2026-12-25. Five remote branches enumerated; five recursive trees complete and untruncated. STEST branch was rechecked at `4d0afe25ff8767fa67166135a06cfe931a2d8374` after the CHG-031 register/manifest updates; the next registry revision is tracked by its own Git commit.
 
 | Branch | Purpose | Observed HEAD | Relation to main | PR/disposition | Retention |
 |---|---|---|---|---|---|
 | `main` | Default integration | `5c80edbda3f2aba17c19a15b666d8fe54ceab33c` | Baseline | API lists `protected=false` | Permanent |
-| `work/prime-stest-suite-v1-20261225` | STEST 030–037 and v7.0.1 Items 038–042 | `a34e6a7d04fa4d974935eb22b04d38165d9a92cd` | 12 ahead / 0 behind at snapshot | PR #20 OPEN / DRAFT / NOT MERGED | Permanent project branch |
+| `work/prime-stest-suite-v1-20261225` | STEST 030–037 and v7.0.1 Items 038–042 | `4d0afe25ff8767fa67166135a06cfe931a2d8374` | 24 ahead / 0 behind at snapshot | PR #20 OPEN / DRAFT / NOT MERGED | Permanent project branch |
 | `work/prime-stest-merge-record-20261225` | Historical merge record | `5c80edbda3f2aba17c19a15b666d8fe54ceab33c` | Identical to main | No unique tree content | Permanent historical reference |
 | `work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2` | Phase 2 current remediation | `5267694c75195c4d0950580996af941c44b78ace` | 24 ahead / 0 behind | No PR found; active candidate | Permanent |
 | `work/axiomprime/phase2-canonical-serialization-remediation-20261225` | Earlier Phase 2 revision | `8b42b16fd8ea340c86367cf5df9d87e7017158c8` | 9 ahead / 0 behind | Superseded by r2 | Permanent audit branch |
 
-Tree entries: main 168; STEST 182; Phase 2 r2 173; Phase 2 earlier 168; merge-record 168; all `truncated=false`. No branch was merged, deleted or rewritten. Detailed classic protection and rulesets were not verifiable through the connected API; rulesets returned a GitHub plan restriction. Effective required-check enforcement is NOT_VERIFIED.
+Tree entries at the latest snapshot: main 168; STEST 185; Phase 2 r2 173; Phase 2 earlier 168; merge-record 168; all `truncated=false`. No branch was merged, deleted or rewritten. Detailed classic protection and rulesets were not verifiable through the connected API; rulesets returned a GitHub plan restriction. Effective required-check enforcement is NOT_VERIFIED.
 
 ### 14.1 Permanent branch lifecycle
 
