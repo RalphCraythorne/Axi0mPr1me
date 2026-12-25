@@ -19,9 +19,9 @@
 # GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
 # GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
 # GIT BRANCH: work/axiomprime/phase2-canonical-serialization-remediation-20261225
-# GIT RELATIVE PATH: core.py
-# GIT COMMIT: PENDING — first publication commit will be recorded in the follow-up header commit
-# GIT PUBLICATION STATUS: WORKING BRANCH; READ-BACK PENDING
+# GIT RELATIVE PATH: phase2-testonly/src/axiompr1me/core.py
+# GIT COMMIT: Initial publication commit 22789d783263c5e50adea10351b3bcfcf4737602; final source read-back is recorded in Item 006.
+# GIT PUBLICATION STATUS: PUBLISHED TO WORKING BRANCH; FILE READ-BACK VERIFIED
 # DEPENDENCIES: Python 3.11+; Python standard library only
 # WHAT THIS FILE DOES: Validate nine-field drafts, serialize canonical records/metadata, calculate TEST_ONLY hashes and persist/read records in SQLite.
 # WHAT EACH PART DOES: Canonical type handling; duplicate-aware decoding; Draft validation; domain-separated hash framing; connection lifecycle; atomic append/read-back.
@@ -120,8 +120,10 @@ def canonical(value: Any, *, field_order: tuple[str, ...] | None = None) -> str:
             raise ValidationError("Non-finite Decimal")
         if value.is_zero():
             return "0"
-        token = format(value.normalize(), "f")
-        return token.rstrip("0").rstrip(".") if "." in token else token
+        token = format(value, "f")
+        if "." in token:
+            token = token.rstrip("0").rstrip(".")
+        return token
     if isinstance(value, float):
         raise ValidationError("Binary floating-point values are not canonical quantities")
     if isinstance(value, (list, tuple)):
