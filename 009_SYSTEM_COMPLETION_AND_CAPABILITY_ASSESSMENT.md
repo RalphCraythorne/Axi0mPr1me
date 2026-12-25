@@ -166,3 +166,21 @@ This assessment does not change the baseline status in §7. Production PRIME rem
 | Next action | Execute Item 031 on an actual Android / Termux device; run Item 030 end-to-end on an owner Windows machine; then connect an explicitly authorised TEST_ONLY PRIME adapter and run the 57-case catalogue before claiming live-SUT results. |
 
 This assessment qualifies only the named STEST harness controls in the named hosted environments. The synthetic test suite and static catalogue are not evidence that the live PRIME runtime passes its 57 cases. Receipt hash integrity is not receipt authenticity. No overall PRIME capability level is upgraded; the 39-engine runtime, production activation matrix, ARC persistence/recovery, signed promotion and production release remain NOT_PROVED / NOT_AVAILABLE / NOT_RELEASED as previously recorded.
+
+
+## 13. PRIME STEST governance and evidence-retention assessment — 2026-12-25
+
+| Field | Result |
+|---|---|
+| Assessment ID | ASSESS-PRIME-STEST-GOVERNANCE-20261225-001 |
+| Change | CHG-031 |
+| Branch | work/prime-stest-suite-v1-20261225 |
+| Master control index | Item 001 §§12–15 |
+| AI/code-maker rules | Item 002 §18 |
+| Durable CI logs | Three raw job logs committed under evidence/prime_stest_ci/51736476632/ |
+| Prior CI | Run 51736476632 SUCCESS; 153/153 tests across Windows/macOS/Linux |
+| Item 031 Termux | NOT_TESTED |
+| Live PRIME adapter | NOT_TESTED |
+| Production qualification | NOT_ESTABLISHED; unchanged |
+
+This improves governance, evidence retention and reproducibility. It does not upgrade PRIME capability, test the live runtime, authenticate receipt authorship, prove open-domain semantic equivalence or qualify production. Item 042 is a separate v7.0.1 Termux report, not an Item 031 run. ZIP artifacts expire after 30 days; raw logs and manifest are committed. The change-control workflow is not a mandatory merge barrier until GitHub branch protection/rulesets require it.
