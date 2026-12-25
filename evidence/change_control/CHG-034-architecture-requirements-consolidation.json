@@ -1,7 +1,7 @@
 {
   "schema": "prime-repository-change-manifest/1.0",
   "change_id": "CHG-034",
-  "pr_manifest": true,
+  "pr_manifest": false,
   "project_id": "PRIME-ARCH-REQ",
   "repository": "RalphCraythorne/Axi0mPr1me",
   "target_branch": "main",
@@ -201,14 +201,15 @@
     "No production data, signing keys or production ledger accessed",
     "No runtime tests executed"
   ],
-  "status": "DOCUMENTATION_AND_BRANCH_CONSOLIDATION; PR_21_OPEN; CI_SUCCESS_ON_0896; LATER_EVIDENCE_UPDATE_REQUIRES_RERUN; PHASE2_TESTS_NOT_RUN; PRODUCTION_NOT_QUALIFIED",
+  "status": "MERGED_TO_MAIN; HISTORICAL_PR21_MANIFEST; PHASE2_TESTS_NOT_RUN; PRODUCTION_NOT_QUALIFIED",
   "pull_request": {
     "number": 21,
     "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/21",
-    "state": "OPEN",
+    "state": "MERGED",
     "base": "main",
     "head_branch": "work/axiomprime/project-consolidation-item-043-20261225",
-    "head_commit_at_creation": "82e63260f70f9358d0eb96609c7090c8b0604877"
+    "head_commit_at_creation": "82e63260f70f9358d0eb96609c7090c8b0604877",
+    "merge_commit_sha": "561ce415d91f062dfeb9498a6379b97a25e28d3b"
   },
   "validation": {
     "recursive_tree": "PASS; complete and truncated=false at recorded read-back",
@@ -244,7 +245,15 @@
       }
     ],
     "document_inventory": "82 Markdown paths enumerated in the consolidated repository tree; canonical and relevant historical/source documents inspected; Item 043 records the full reviewer source list and authority boundaries.",
-    "phase2_document_reconciliation": "PASS as a documentation reconciliation: r1 current-authority wording retained, r2 static-source review details integrated, stale V1.0.1 authority wording corrected, absent source-archive reconstruction commands removed, 13/9 decision/input counts verified against CSV."
+    "phase2_document_reconciliation": "PASS as a documentation reconciliation: r1 current-authority wording retained, r2 static-source review details integrated, stale V1.0.1 authority wording corrected, absent source-archive reconstruction commands removed, 13/9 decision/input counts verified against CSV.",
+    "main_readback": {
+      "head": "561ce415d91f062dfeb9498a6379b97a25e28d3b",
+      "tree_entries": 188,
+      "truncated": false,
+      "item043_present": true,
+      "phase2_source_present": true,
+      "duplicate_project_register_absent": true
+    }
   },
   "limitations": [
     "PR #21 is open; main has not been updated.",
@@ -256,5 +265,22 @@
     "Hashes and CI results prove only the integrity and finite checks described; they do not prove truth, authorship or production capability.",
     "The repository source inventory reports 25 external repositories still requiring tree inspection; complete external source review/migration is NOT_DONE.",
     "Phase 2 r1/r2 handover and plan documents conflicted; the consolidated versions were reconciled. The historical source archive chunks are absent and archive equivalence remains NOT_PROVED."
+  ],
+  "manifest_scope": "HISTORICAL_MERGED_PR_21; this is not the active manifest for the post-merge receipt PR.",
+  "manifest_lifecycle": [
+    {
+      "state": "ACTIVE_FOR_PR_21",
+      "pr_manifest": true,
+      "recorded_head": "718c66481c4dc3f90fabc5ed890ebc7302ef5d63",
+      "note": "CHG-034 was the sole active complete-PR manifest for PR #21."
+    },
+    {
+      "state": "MERGED_HISTORICAL",
+      "pr_manifest": false,
+      "recorded_on": "2026-12-25",
+      "pull_request": 21,
+      "merge_commit_sha": "561ce415d91f062dfeb9498a6379b97a25e28d3b",
+      "note": "PR #21 merged to main. The original active-manifest blob remains in Git history; CHG-035 is the active manifest for the post-merge register receipt PR."
+    }
   ]
 }
