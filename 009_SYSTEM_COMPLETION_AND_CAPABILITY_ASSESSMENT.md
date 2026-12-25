@@ -260,3 +260,12 @@ Item 001 is the single authoritative master register. The separate PRIME-STEST p
 - The two preceding change-control failures are recorded in Item 006 §2.27.1. They were corrected and the subsequent run passed.
 - Phase 2 v0.2.1 tests remain NOT_RUN; Step B remains BLOCKED; live PRIME adapter NOT_TESTED; production NOT_QUALIFIED.
 - A later documentation-only commit to record this result changes the branch head and therefore requires a fresh exact-head CI run before merge.
+
+
+### 16.3 Imported source-project migration boundary — 2026-12-25
+
+The repository contains 34 imported files from seven source projects, based on the current SOURCE_INVENTORY.md and CONSOLIDATION_STATUS.md records. The source inventory reports additional repositories with thousands of tree entries, and 25 repositories still require tree inspection. Full source migration, duplicate resolution, file-type sorting and original Git-history preservation remain PARTIAL / NOT_DONE. The current Item 043 branch consolidation integrates branches within Axi0mPr1me; it does not claim to merge all external source repositories.
+
+The source-integration review preserves the distinction between the 10-PRIME 49-component lineage, the 10-PRIME-39 39-engine/68-class lineage, the ACTION workstream collection and the Axi0mPr1me 39-engine architecture. M2M, PCO, COG2, DRME, tRaXiOm and CURN sources remain separate or partially migrated. No source code is promoted to canonical Axi0mPr1me runtime by this review package.
+
+**Status:** SOURCE INVENTORY READ; MIGRATION PARTIAL; EXTERNAL SOURCE REPOSITORIES NOT FULLY REVIEWED; NO EXTERNAL REPOSITORY MODIFIED.
