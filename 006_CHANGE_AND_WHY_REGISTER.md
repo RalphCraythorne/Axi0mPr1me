@@ -632,3 +632,8 @@ This is a documentation reconciliation only. No Phase 2 runtime test was run, no
 **Remaining:** Phase 2 v0.2.1 regression tests NOT_RUN; Step B BLOCKED; Item 031 Termux NOT_TESTED; external AI review NOT_SENT; 25 external source repositories remain to be inspected; production NOT_QUALIFIED. These states are unchanged by the merge.
 
 **PR #22:** opened as a documentation-only post-merge register/handover receipt from main. Its manifest is CHG-035. No production code or runtime behaviour is changed by this follow-up.
+
+
+### 2.28.1 STEST provenance headers after mainline merge
+
+After PR #21 merged, the current-publication metadata in Items 030–042 was reconciled. Source-branch provenance and original source commit identities are retained; current branch/publication fields now identify main and merge commit 561ce415d91f062dfeb9498a6379b97a25e28d3b. Item 032 and Item 039 JSON metadata carry the same source/current-branch distinction. Item 041's clone/run instructions now use main. The Item 001 file register records the merged versions and TEST_ONLY boundaries. These are header and documentation updates; no STEST runtime logic was changed in this post-merge receipt.
