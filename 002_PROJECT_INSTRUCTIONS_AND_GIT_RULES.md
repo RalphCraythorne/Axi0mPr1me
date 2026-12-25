@@ -34,8 +34,6 @@ This file controls how project files are named, created, saved, run, tracked and
 14. Never report an action complete without evidence.
 15. Item 001 is the single authoritative master register for managed files, projects, branches, findings, run routes and evidence. Do not create a separate project-register file or project-local dotted item-number sequence unless the owner explicitly authorises a later exception.
 16. Item 000, Item 006 and Item 008 remain specialised append-only history, change and independent-review records. They record different event types and do not create competing project inventories.
-15. Item 001 is the single authoritative master register for managed files, projects, branches, findings, run routes and evidence. Do not create a separate project-register file or project-local dotted item-number sequence unless the owner explicitly authorises a later exception.
-16. Item 000, Item 006 and Item 008 remain specialised append-only history, change and independent-review records. They record different event types and do not create competing project inventories.
 
 ## 3. Create a script by pasting into PowerShell
 
