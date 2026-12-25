@@ -116,3 +116,25 @@ A system is complete only when every applicable requirement passes its acceptanc
 | Next action | Owner checks out branch, runs the PowerShell bootstrap on Windows PowerShell 5.1 with Python 3.11+, supplies a real TEST_ONLY PRIME adapter, executes the bounded/full catalogue and permitted stress profile, then returns the original evidence ZIP/manifest/reports/receipts for review. |
 
 This assessment does not change the baseline status of the 39-engine runtime, 128-domain production matrix, ARC persistence/recovery, seven-gate promotion or production release. Those remain NOT_PROVED / NOT_AVAILABLE / BLOCKED as recorded in §7. No PRIME capability level is upgraded by a harness-only test.
+
+
+## 11. PRIME v7.0.1 Termux run assessment — 2026-12-25
+
+| Field | Value |
+|---|---|
+| Assessment ID | ASSESS-PRIME-V7-0-1-TERMUX-20261225-001 |
+| Date / timezone | 2026-12-25 / Africa/Johannesburg (UTC+02:00); exact authoring time NOT_RECORDED |
+| Requirement / capability ID | TEST-HARNESS-V7-0-1-SYNTHETIC; bounded cases G01, K01, U01, S01, L01, P02, A01, M01, C01, X01, T01, R01, D01, I01 |
+| Definition and scope | Owner-run Android Termux execution of Item 038 v1.0.0 against Item 039 v1.0.0, with Item 040 v1.0.0 receipt verifier; TEST_ONLY synthetic harness controls; not a live PRIME runtime or adapter |
+| Source commit / environment | `ec174f48830825cfecef81e2bfe3c4441c7bf7e7`; branch `work/prime-stest-suite-v1-20261225`; remote head matched; Android / Termux; Python 3.14.11; Git 2.98.0 |
+| Dataset / test version | Item 039 v1.0.0; catalogue SHA-256 `326ae3845fca77f39e4c0d059e99f9aa1626532112fd82753d3ab349846b8b9d`; 14 synthetic cases |
+| Applicable / executed | 14 / 14 synthetic cases; test listing also completed (exit 0) |
+| Passed / failed / skipped / blocked | 14 PASS / 0 FAIL / NOT_REPORTED skipped / 0 blocked within the reported 14-case results; do not infer a skip count beyond the results schema |
+| Coverage / pass rate | Synthetic case coverage 14/14 = 100%; synthetic case pass rate 14/14 = 100%. These figures apply only to the finite replacement catalogue and do not represent PRIME requirement, engine, domain or production coverage. |
+| Predeclared threshold | Per-case assertions declared by Item 039 and implemented by Item 038; no production acceptance threshold or live-SUT benchmark is established by this run |
+| Raw evidence path and digest | Owner-reported local path: `verification_out/PRIME_V7_0_1_20261225T013747Z_20189/suite_runs/20261225T013806-bd734a5a/`; files include manifest.json, results.json, receipts.jsonl, summary.json and verifier stdout/stderr. Evidence directory / raw receipt SHA-256 NOT_AVAILABLE to this repository session; detailed report transcribed in Item 042. |
+| Independent evaluator | NOT_AVAILABLE. Item 040 is a separate receipt structure/digest verifier; it is not an external independent evaluator and does not authenticate the receipt author. |
+| Result / limits | Level 3 TESTED applies only to the 14 finite synthetic harness controls as reported by the owner. All 14 case assertions PASS; the per-case verdict fields deliberately include EQUIVALENT, CONFLICT and NOT_PROVED where appropriate. The local subprocess timeout probe timed out, sent SIGTERM, was reaped, did not require SIGKILL and returned -15. Receipt verifier reported 14 verified, zero errors. No live PRIME adapter, production dispatch, 39-engine runtime, signed receipt/authenticity, production matrix, seven-gate promotion or release was tested or qualified. |
+| Next action | Preserve the on-device raw evidence directory. If byte-level repository evidence is required, provide the raw results/manifest/receipts files for a controlled evidence import; separately arrange a real TEST_ONLY PRIME adapter run before making any live-SUT claim. |
+
+This assessment does not change the baseline status in §7. Production PRIME remains NOT_RELEASED; live runtime and adapter qualification remain NOT_PROVED / NOT_TESTED as applicable. No general capability level or production qualification is upgraded by this synthetic harness run.

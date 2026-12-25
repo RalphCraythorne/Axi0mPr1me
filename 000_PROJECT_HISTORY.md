@@ -29,6 +29,7 @@ Axi0mPr1me is the system being specified and built. The master specification def
 | 018–024 | Historical source documents and reviews |
 | 025 | Two-way Git controller source; not qualified |
 | 026–027 | Supplemental component test evidence SCE-001 and SCE-002; component-level only; not qualified |
+| 042 | PRIME v7.0.1 Termux run evidence; 14 synthetic TEST_ONLY controls; not production qualification |
 
 ## 3. Version history
 
@@ -75,6 +76,7 @@ This is a one-time owner-directed reallocation. It is not standing permission to
 | 2026-12-22 | Record owner acceptance of SCE-001 as supplemental component-level evidence only (Item 006 section 2.3; Item 026 appended record) | Owner decision in working session; no qualification, no P-item change | PROPOSED — PENDING PULL REQUEST REVIEW |
 | 2026-12-22 | Correct four stale PENDING status lines for SCE-001 (Item 001 register; Item 026 header, owner acceptance line, bullet); append Item 006 section 2.4 | Stale labels contradicted the recorded acceptance | PROPOSED — PENDING PULL REQUEST REVIEW |
 | 2026-12-22 | Correct Item 026 Document status line (SUBMITTED FOR OWNER REVIEW to OWNER ACCEPTED as component-level evidence only); append Item 006 section 2.5 | Stale label contradicted the recorded acceptance | PROPOSED — PENDING PULL REQUEST REVIEW |
+| 2026-12-25 | Add Item 042 Termux run evidence; update Items 000, 001, 006 and 009 | Preserve the owner's 14/14 synthetic TEST_ONLY run and its exact limitations without claiming PRIME qualification | APPENDED FOR PULL REQUEST REVIEW |
 
 ## 6.1. Additional V2.1.0 aggregation clarification
 
@@ -123,3 +125,6 @@ Item 012 (field-to-engine matrix image) is now held in Git at evidence/item_012/
 
 
 - 2026-12-25 — CHG-026: Added Item 038–041 as a separate PRIME v7.0.1 TEST_ONLY replacement suite on `work/prime-stest-suite-v1-20261225`. The owner authorised source-authored replacements where the supplied v7.0.1 package referred to prior chat responses or missing exact JSON source. The new suite is self-contained (038), declares 14 finite synthetic cases (039), independently checks receipt structure/digests (040), and documents Git instructions, run commands and non-claims (041). Existing PRIME STEST files 030–037 are preserved. This addition does not modify Item 005, implement production PRIME dispatch, or qualify a live runtime. Source execution by the owner remains NOT_TESTED.
+
+
+- 2026-12-25 — CHG-027: Recorded the owner-supplied Android Termux execution of the PRIME v7.0.1 TEST_ONLY replacement suite. The retained local run summary reports 14/14 synthetic cases PASS, 0 failed, a separate receipt verifier reporting 14 verified and zero errors, and a bounded process-timeout probe that sent SIGTERM and reaped the child without SIGKILL. Added Item 042 and updated Items 001, 006 and 009. The raw run directory remains on the owner's Android device; Item 042 transcribes the supplied results and identifies the local evidence path. The run does not execute a live PRIME adapter, recover the original 14 JSON specifications, authenticate receipts, or qualify production PRIME. Item 005, Item 028, provisional Item 029 and main were not changed.
