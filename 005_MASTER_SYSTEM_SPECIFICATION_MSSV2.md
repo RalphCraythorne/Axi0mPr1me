@@ -1457,6 +1457,16 @@ Acceptance tests MUST run against the real registered implementations, dispatche
 18. The Merkle odd-node/tree-shape rule is tested with even and odd leaf counts.
 19. Algorithm-version changes preserve old proof material and create new signed checkpoints.
 20. Secret material is absent from records, logs, repository-tracked configuration and exported evidence.
+21. Every question creates a unique episode identity. A follow-up question creates a new episode linked to the earlier episode; it does not reuse or mutate the earlier episode.
+22. An episode is distinct from an ARC run, claim, record, session and conversation. A single episode may contain multiple claims, ARC runs and retries, all explicitly linked.
+23. Every canonical reasoning engine/function writes only to its bound bank. A cross-bank read uses an authorised immutable reference. Support components do not become additional canonical engines or firing positions.
+24. Bank update and delete attempts are rejected. A correction, withdrawal, revocation or supersession is appended as a new linked record/event.
+25. The registry resolves a bank/record address to the exact authoritative record and its provenance, version and current head. Registry records do not duplicate bank payloads.
+26. A bank record with an incorrect previous-record hash, wrong bank identity, duplicate bank sequence, reordered entry or invalid genesis link fails verification.
+27. An existing record cannot be silently edited. The original bytes and identity remain verifiable after a correction or supersession.
+28. Candidate learning in MODE 0 and MODE 1 cannot be consumed or reported as verified knowledge until the separately authorised verification protocol passes. Promotion creates a new record.
+29. Reconstruction of an original artifact from bank records, spans or fragments is checked against the preserved original bytes and hash. A mismatch fails exact reconstruction; semantic equivalence must be separately declared and tested.
+30. Two episodes or banks referencing the same shared concept resolve to one canonical concept ID and exact version. Duplicate concept payloads, dangling references and stale versions are detected.
 
 ### 18.6 Per-claim and outcome tests
 
@@ -2239,5 +2249,41 @@ If ratified, V2.1.0-02/-03 supersede incomplete enum/aggregation wording in §§
 This revision does not manufacture missing artefacts or test results. The following remain NOT_PROVED until supplied and independently checked: all 128 domain definitions and boundary tests; all 3,072 signed production matrix decisions; signed 39-position criticality table; complete engine bindings and live dispatcher proof; final schemas and exhaustive aggregation vectors; evidence/key trust registries; backend durability and recovery; threat/control/test results; complete traceability; jurisdiction/platform profiles; full migration inventory; runtime implementation and independent capability results.
 
 The production system remains NOT QUALIFIED and NOT RELEASED until applicable gates pass. Architecture counts, source files, scores, parser results, self-tests and commits do not change that status.
+
+## V2.1.0-27 — Episode identity and question isolation
+
+Amends §§8.6, 15.1–15.2 and 18. Every distinct question creates a unique episode ID before claim processing. An episode is the isolation boundary for question-specific inputs, claims, reasoning outputs, memory references, evidence and execution history. A follow-up question creates a new episode linked to the prior episode by a typed immutable relationship. It MUST NOT reuse or mutate the earlier episode. One episode may contain multiple claims, ARC runs, retries and replays; those identities remain distinct. Episode IDs and relationships are external metadata/controller state and MUST NOT add a canonical record field or ARC firing position.
+
+### V2.1.0-28 — Function-specific banks and ownership
+
+Amends §§1.2, 15.1 and 17. Every canonical reasoning engine/function has one stable, versioned output bank bound by the engine registry and implementation-binding manifest. A function writes its outputs only to its own bank. Cross-bank reads require explicit authorisation and immutable references. Supporting components may have separately identified support stores but MUST NOT become additional canonical engines or positions. ARC binds the episode ID, engine/function ID, bank ID, bank version and access-policy version for every write.
+
+### V2.1.0-29 — Append-only bank storage
+
+Amends §§2.5, 11.2, 12.6 and 18.5. Bank entries are append-only. Update/delete operations against committed entries MUST fail. Corrections, supersession, withdrawal, revocation, expiry and access restrictions are represented by new linked records/events. Append operations, bank sequence allocation, record-chain update and registry-head update are transactionally coordinated. Recovery MUST distinguish incomplete writes from committed entries and MUST NOT produce phantom success. Any legally required retention exception is a separately approved, auditable process.
+
+### V2.1.0-30 — Registry addresses and provenance
+
+Amends §§1.2, 2.6, 13 and Appendix B. The registry is the authoritative address/provenance index for banks, records and shared concepts. It stores stable identifiers, canonical storage address/locator, owner/function, schema and version, provenance source and derivation, current head reference/hash, access policy, verification state and revocation/supersession status. It resolves addresses to the exact authoritative object and verifies both ends of every reference. It MUST NOT copy bank payloads or treat a valid identifier/digest as proof of truth or authority. Registry revisions are versioned and append-audited.
+
+### V2.1.0-31 — Per-bank record hash chains
+
+Amends §§2.5, 12.3–12.4 and 18.5. Every bank maintains a versioned record hash chain. Each record-chain entry binds bank ID, bank-local sequence, canonical record identity/hash, relevant external metadata digest, previous record hash and algorithm/version under domain separation. The genesis value and canonical preimage are explicit. A bank chain is distinct from the ARC event chain, character chain and Merkle tree; each has a separately defined purpose and verification rule. Missing, reordered, duplicated, substituted or altered entries fail verification. A hash proves integrity of specified bytes/order only.
+
+### V2.1.0-32 — Immutable correction and supersession
+
+Amends §§2.5, 8.6, 11.2 and 20.1. No existing record, event, episode or bank entry may be silently edited or overwritten. A correction creates a new immutable record/event with a typed link to the prior object, reason, actor/authority, timestamp, policy/version and supporting evidence. The original remains retrievable and verifiable. Supersession does not erase history and does not by itself establish that the earlier claim was false.
+
+### V2.1.0-33 — Candidate learning and separate verification
+
+Amends §§8–9, 11.2, 13 and 18. Candidate learning is explicitly represented as candidate state in both MODE 0 and MODE 1. MODE 0 may generate candidate hypotheses, interpretations, deductions, inductions, abductions, analogies or predictions. MODE 1 may evaluate a claim against evidence. The reasoning operation is not permanently exclusive to one mode. Candidate knowledge MUST NOT be treated as verified fact, inserted into verified knowledge or used to satisfy an evidence gate until a separate authorised verification process passes. Verification creates a new immutable verified record linked to the candidate; it never relabels or edits the candidate in place.
+
+### V2.1.0-34 — Reconstruction verification against original source
+
+Amends §§12.1–12.2, 18.5 and 19. Any reconstruction from episodes, banks, spans, fragments, logs or derived representations MUST be checked against the preserved original source. An exact reconstruction requires byte-for-byte equality, matching length, order, encoding and original content hash; text additionally checks character sequence and line endings. If a transformation is intentionally lossy, the original remains preserved and the system declares the transformation and applies a separate, versioned equivalence test. Semantic equivalence MUST NOT be reported as byte identity. Missing, reordered, substituted or unexplained content fails reconstruction verification.
+
+### V2.1.0-35 — Shared concept references
+
+Amends §§1.2, 2.6, 6, 11.2 and Appendix B. A shared concept has one canonical concept ID and immutable version. Episodes and banks reference that ID/version instead of copying the concept definition into each record. Context-specific claims, interpretations, evidence and relationships remain separate records. A changed concept definition creates a new version and a supersession relationship; it does not overwrite the old concept. Dangling, duplicated, ambiguous or stale concept references fail validation.
 
 **End of Version 2.1.0 revision candidate.**
