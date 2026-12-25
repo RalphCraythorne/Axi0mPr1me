@@ -1,0 +1,104 @@
+{
+  "schema": "prime-repository-change-manifest/1.0",
+  "change_id": "CHG-035",
+  "pr_manifest": true,
+  "project_id": "PRIME-ARCH-REQ",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "work/axiomprime/item-043-merge-record-20261225",
+  "base_commit": "561ce415d91f062dfeb9498a6379b97a25e28d3b",
+  "head_commit_at_creation": "ed5c40cee0bb2db6a591078c9c4edfcbaf4534d9",
+  "owner_authorisation": "Owner explicitly instructed consolidation and merge of all related branches and required one authoritative register. This change records the completed PR #20/#21 merges and read-back.",
+  "purpose": "Record the verified PR #21 mainline merge and PR #20 ancestor merge; set main as canonical branch; update the master register, change history, capability assessment, Item 043 header and active run instructions.",
+  "declared_changed_paths": [
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
+    "034_PRIME_STEST_SUITE_README_MSSV2.md",
+    "043_ARCHITECTURE_REQUIREMENTS_AND_EXTERNAL_AI_REVIEW_PROMPT.md",
+    "evidence/change_control/CHG-034-architecture-requirements-consolidation.json",
+    "phase2-testonly/README.md",
+    "evidence/change_control/CHG-035-post-merge-register-update.json"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "UPDATED",
+      "reason": "Append PR #20/#21 merge history and main read-back."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Record merge hashes, set main as canonical branch, update project/branch/evidence register and add CHG-035."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "Existing owner-directed one-register and canonical-branch rules already govern."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "No MSSV2 specification change in this post-merge receipt."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Record merge commits and CHG-035 post-merge receipt."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No independent review report received; review remains NOT_SENT."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No reviewer report or owner decision to register."
+    },
+    "009": {
+      "status": "UPDATED",
+      "reason": "Record mainline merge and preserve runtime/production evidence boundaries."
+    },
+    "034": {
+      "status": "UPDATED",
+      "reason": "Set active STEST run instructions to main after merge."
+    },
+    "043": {
+      "status": "UPDATED",
+      "reason": "Update publication header with PR #21 merge commit."
+    },
+    "phase2-testonly/README.md": {
+      "status": "UPDATED",
+      "reason": "Set current branch and publication status to main."
+    },
+    "evidence/change_control/CHG-034-architecture-requirements-consolidation.json": {
+      "status": "UPDATED",
+      "reason": "Reclassify CHG-034 as historical merged PR #21 manifest; CHG-035 is the active manifest for this PR."
+    }
+  },
+  "validation": {
+    "pr21_merge": "PASS; PR #21 merged using merge method; merge commit 561ce415d91f062dfeb9498a6379b97a25e28d3b",
+    "pr20_merge": "PASS; GitHub reports PR #20 merged as an ancestor; merge commit 125d2d223a6dde2856c13b9f8cadde4b24d5b043",
+    "main_readback": "PASS; 188 tree entries, truncated=false; Item 043 present; Phase 2 source present; separate project-register JSON absent",
+    "canonical_register": "PASS; Item 001 is the sole project/file/branch/evidence master register",
+    "branch_dispositions": "PASS; all seven pre-existing branch refs are recorded in Item 001; source branches retained",
+    "declared_path_set": "PENDING; compare PR #22 exact diff with this 9-path declaration before merge"
+  },
+  "tests": {
+    "runtime_tests": "NOT_RUN; documentation/merge-receipt only",
+    "repository_change_control": "PENDING on final PR #22 head",
+    "prime_stest_cross_platform": "PENDING on final PR #22 head",
+    "phase2_v0_2_1_regression": "NOT_RUN",
+    "phase2_step_b": "BLOCKED",
+    "live_prime_adapter": "NOT_TESTED",
+    "external_ai_review": "NOT_SENT"
+  },
+  "side_effects": [
+    "Documentation and register updates only",
+    "No production data, signing keys or production ledger accessed",
+    "No runtime behaviour changed"
+  ],
+  "limitations": [
+    "PR #21 is merged; this PR only records that merge and updates current branch pointers.",
+    "Phase 2 tests remain NOT_RUN and Step B remains BLOCKED.",
+    "External AI review remains NOT_SENT.",
+    "25 external source repositories remain to be inspected; full external source migration remains NOT_DONE.",
+    "Production qualification remains NOT_QUALIFIED."
+  ],
+  "status": "POST_MERGE_REGISTER_RECEIPT; PR_22_PENDING; RUNTIME_AND_PRODUCTION_STATUS_UNCHANGED"
+}
