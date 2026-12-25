@@ -337,3 +337,21 @@ Conflict closed: Item 001 previously marked Item 012 EXTERNAL — NOT IN GIT; ch
 - Tests: no new runtime test was required for a header-only correction. The prior 42-test unit run and two harness self-tests used the same fixture implementation; those test results are not presented as tests of the header correction itself.
 - Commit: the correcting publication commit is reported in the branch publication record; it cannot include its own final SHA in its tree.
 - Status: SOURCE HEADER CORRECTED; remote read-back pending at time of writing; no qualification change.
+
+
+## 2.15 Addendum: PRIME STEST v1.0.0 PR #18 merge recorded
+
+- Change ID: CHG-025.
+- Date / time / timezone: 2026-12-25 00:09:53 UTC / 2026-12-25 02:09:53 Africa/Johannesburg; taken from the GitHub merge commit metadata.
+- Source / owner instruction: owner's request to create the PRIME STEST working branch and update the required companion documents on main. Main inclusion was completed through the Item 002 pull-request route, not by direct push.
+- Repository: `RalphCraythorne/Axi0mPr1me`.
+- Pull request: #18, `https://github.com/RalphCraythorne/Axi0mPr1me/pull/18`; state CLOSED / MERGED.
+- Feature branch: `work/prime-stest-suite-v1-20261225`; final branch head `95ce4e517d44154c7bf0fbaac0a9e5be67fd2e2a`.
+- Merge commit on main: `95ce4e517d44154c7bf0fbaac0a9e5be67fd2e2a`; first parent is pre-change main `ba9c222408260618e626bd505e717427e04a34d3`; second parent is feature commit `147d11f7795cbcbd8a869d8b2e780b3564137f48`.
+- Files and sections: append this record to Item 006 and append the corresponding CHG-025 history line to Item 000. Item 001, Item 009 and the eight STEST artefacts are unchanged by this record-only follow-up.
+- Before / after: before, PR #18 was open and the main branch did not yet contain STEST; after, PR #18 is merged and main contains the 8 STEST artefacts plus Items 000, 001, 006 and 009 updates. The original feature branch remains in Git and was fast-forwarded to the merge commit; it has not been deleted.
+- Historical clarification: CHG-023's “main unchanged / PR not merged” statement was accurate when written. This addendum records the later merge; no earlier record is rewritten.
+- Why: keep the append-only history and change register accurate after the controlled PR merge and make main-branch publication traceable.
+- Tests and evidence: GitHub PR metadata, merge commit metadata/parents, main branch ref, feature branch ref and file/blob read-back. No additional Python, PowerShell or PRIME runtime tests were executed by this documentation-only addendum.
+- Evidence boundary: the merge proves the repository accepted and stored the reviewed branch changes. It does not increase software test scope, does not mean the PowerShell bootstrap or live SUT was run by the owner, and does not qualify PRIME production.
+- Status: REPOSITORY PUBLICATION PASS; software qualification remains PARTIAL; Windows PowerShell and live PRIME adapter validation remain NOT_TESTED.
