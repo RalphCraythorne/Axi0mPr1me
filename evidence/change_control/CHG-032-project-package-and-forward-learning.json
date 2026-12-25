@@ -130,6 +130,22 @@
     "Some menu/automation items are explicitly backlog, not claimed implemented."
   ],
   "observed_change_commit": "80fbd1a393a62d267f7d2a139adb4958d97b00ac",
-  "pr_manifest": true,
-  "manifest_scope": "authoritative complete PR #20 manifest; exact path set validated by repository workflow."
+  "pr_manifest": false,
+  "manifest_scope": "HISTORICAL_RECORD_FOR_PR_20; not the active manifest for the consolidated PR #21.",
+  "manifest_lifecycle": [
+    {
+      "state": "ACTIVE_FOR_PR_20",
+      "pr_manifest": true,
+      "recorded_commit": "113e97a494aa1eb3cd868185d5e678762364795f",
+      "note": "This manifest was the designated complete-PR manifest for the original STEST PR #20."
+    },
+    {
+      "state": "HISTORICAL_FOR_PR_21",
+      "pr_manifest": false,
+      "superseded_by": "CHG-034",
+      "recorded_on": "2026-12-25",
+      "note": "In the consolidated branch, CHG-032 is retained as a historical change manifest. CHG-034 is the sole active pr_manifest=true record for PR #21. The original CHG-032 blob remains in Git history."
+    }
+  ],
+  "superseded_by_current_pr": "CHG-034"
 }
