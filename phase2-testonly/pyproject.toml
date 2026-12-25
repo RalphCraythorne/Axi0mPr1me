@@ -1,10 +1,47 @@
+# FILE ID: NOT_NUMBERED — package build configuration
+# CANONICAL FILENAME: pyproject.toml
+# TITLE: Axi0mPr1me Phase 2 TEST_ONLY package configuration
+# PURPOSE: Declare package metadata, Python minimum and optional development dependency.
+# FILE TYPE / FORMAT: TOML
+# VERSION: 0.2.1
+# STATUS: TEST_ONLY — STATIC REMEDIATION CANDIDATE; NOT_TESTED
+# PROJECT: Axi0mPr1me / PRIME
+# OWNER: Repository owner
+# CREATED DATE: 2026-12-25
+# CREATED TIME: NOT_RECORDED
+# TIME ZONE: Africa/Johannesburg
+# CREATED BY: GPT-6 under the owner's repository-change instruction
+# GENERATOR / TOOL: ChatGPT; GitHub Git Data API
+# PARENT FILE ID AND VERSION: NOT_APPLICABLE — package configuration
+# SOURCE / ORIGIN: Existing phase2-testonly/pyproject.toml at main commit 5c80edbda3f2aba17c19a15b666d8fe54ceab33c
+# INPUT FILES AND VERSIONS: Item 002; Item 005 V2.0.0; package source v0.2.1
+# LOCAL ABSOLUTE PATH: NOT_AVAILABLE — repository-only edit
+# GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
+# GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
+# GIT BRANCH: work/axiomprime/phase2-canonical-serialization-remediation-20261225
+# GIT RELATIVE PATH: phase2-testonly/pyproject.toml
+# GIT COMMIT: PENDING — first publication commit will be recorded in the follow-up header commit
+# GIT PUBLICATION STATUS: WORKING BRANCH; READ-BACK PENDING
+# DEPENDENCIES: Python 3.11+; pytest is optional and remains unpinned
+# WHAT THIS FILE DOES: Defines package packaging and CLI entry point.
+# WHAT EACH PART DOES: Build backend, project metadata, optional dev dependency, package discovery and pytest defaults.
+# FILES CREATED OR MODIFIED: phase2-testonly/pyproject.toml
+# FILES READ: Existing pyproject.toml; Item 002 §14
+# FILES NEVER TOUCHED: Item 005, Item 028, Item 029, main, production data
+# SIDE EFFECTS: Packaging metadata only; no install or test operation.
+# SECURITY / CREDENTIAL RULES: No credentials or production dependencies.
+# VALIDATION / TESTS: Static review only; NOT_RUN.
+# KNOWN LIMITATIONS: Optional pytest dependency is not pinned by version/hash; Step B remains blocked.
+# RELATED AUTHORITIES: Items 001, 002, 005, 006, 009.
+# REVISION HISTORY: 0.2.1 — package patch version aligned with source correction.
+# -----------------------------------------------------------------------------
 [build-system]
 requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "axiompr1me"
-version = "0.2.0"
+version = "0.2.1"
 description = "Axi0mPr1me Phase 2 TEST_ONLY record and SQLite ledger"
 readme = "README.md"
 requires-python = ">=3.11"

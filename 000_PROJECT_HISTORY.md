@@ -120,3 +120,29 @@ Item 012 (field-to-engine matrix image) is now held in Git at evidence/item_012/
 
 
 - 2026-12-25 — CHG-025: Recorded the subsequent merge of PRIME STEST v1.0.0 PR #18 into main. Merge commit: `95ce4e517d44154c7bf0fbaac0a9e5be67fd2e2a`; feature branch `work/prime-stest-suite-v1-20261225` remains present and was fast-forwarded to the merge commit. The earlier CHG-023 statements that main was unchanged and the PR was unmerged describe the state when CHG-023 was written; this addendum records the later event. The STEST package remains TEST_ONLY and does not qualify the PRIME production runtime.
+
+
+## 7. Phase 2 TEST_ONLY source correction — 2026-12-25
+
+A repository-wide remote-branch preflight was completed for the visible
+Axi0mPr1me branches. The target was main at
+5c80edbda3f2aba17c19a15b666d8fe54ceab33c. The merge-record branch was
+identical to main. The separate PRIME v7.0.1 branch remained an active draft
+PR #20 and was preserved.
+
+Static inspection of the checked-in Phase 2 TEST_ONLY source found a canonical
+dictionary serialization defect: the implementation passed key/value tuples
+to the string normaliser. Because draft validation canonicalises metadata,
+normal draft validation was expected to fail. SQLite connections were also
+not explicitly closed. The Phase 2 PowerShell runner wrote a virtual
+environment and evidence inside the repository and installed an unpinned
+dependency, contrary to Item 002 §14.
+
+A v0.2.1 TEST_ONLY correction candidate was prepared on
+work/axiomprime/phase2-canonical-serialization-remediation-20261225.
+It corrects dictionary canonicalisation, adds deterministic metadata key
+ordering and NFC collision rejection, closes SQLite connections, updates
+regression test definitions, and replaces the repository-mutating runner
+with a fail-closed guard. No tests or Step B execution were run. Item 028,
+Item 029, Item 005 and main were not changed. Phase 2 remains PARTIAL /
+NOT_QUALIFIED pending owner-authorised execution and further schema work.

@@ -116,3 +116,22 @@ A system is complete only when every applicable requirement passes its acceptanc
 | Next action | Owner checks out branch, runs the PowerShell bootstrap on Windows PowerShell 5.1 with Python 3.11+, supplies a real TEST_ONLY PRIME adapter, executes the bounded/full catalogue and permitted stress profile, then returns the original evidence ZIP/manifest/reports/receipts for review. |
 
 This assessment does not change the baseline status of the 39-engine runtime, 128-domain production matrix, ARC persistence/recovery, seven-gate promotion or production release. Those remain NOT_PROVED / NOT_AVAILABLE / BLOCKED as recorded in §7. No PRIME capability level is upgraded by a harness-only test.
+
+
+## 12. Phase 2 source review and static correction candidate — 2026-12-25
+
+| Field | Value |
+|---|---|
+| Assessment ID | ASSESS-PRIME-PHASE2-SOURCE-20261225-001 |
+| Date / timezone | 2026-12-25 / Africa/Johannesburg; exact authoring time NOT_RECORDED |
+| Requirement / capability ID | PHASE2-CANONICAL-SERIALIZATION; PHASE2-SQLITE-CONNECTION-LIFECYCLE; ITEM002-STEP-B-GUARD |
+| Definition and scope | Static review of the checked-in phase2-testonly package and its PowerShell runner; no runtime execution |
+| Source commit / environment | Main 5c80edbda3f2aba17c19a15b666d8fe54ceab33c; GitHub source read-back; no local runtime |
+| Findings | Canonical dictionary serialization iterated over key/value tuples as keys; SQLite connections were not explicitly closed; runner wrote .venv and evidence into the repository and installed an unpinned dependency |
+| Correction candidate | v0.2.1 changes canonical mapping handling, preserves the committed record's fixed field order, sorts metadata keys deterministically, rejects NFC key collisions, explicitly closes SQLite connections, adds regression test definitions and disables unsafe Step B execution |
+| Tests / evidence | Static review only; tests NOT_RUN; Step B NOT_RUN / BLOCKED; no raw runtime evidence exists for this revision |
+| Hash framing | TEST_ONLY candidate only; open decision O-11 remains OPEN; production algorithm NOT_FROZEN |
+| Result / limits | STATIC_FINDING_RECORDED; CORRECTION_CANDIDATE_NOT_TESTED; Phase 2 remains PARTIAL / TEST_ONLY; production runtime remains NOT_QUALIFIED |
+| Next action | Resolve the Item 028 governance blocker through an explicit owner decision; separately approve a safe Step B execution profile and pinned dependency hashes; then run the updated regression suite and preserve raw evidence |
+
+This record does not supersede the historical 45/45 Phase 2 result. That result refers to the earlier reported extracted ZIP artifact and Linux/Python 3.13.5 environment. It is not evidence for the v0.2.1 source candidate. No test result or capability level is upgraded by this static review.
