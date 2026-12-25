@@ -426,3 +426,14 @@ Conflict closed: Item 001 previously marked Item 012 EXTERNAL — NOT IN GIT; ch
 - Validation: static source inspection only. Regression tests NOT_RUN. PowerShell Step B NOT_RUN / BLOCKED. No local Windows execution. No production adapter, production ledger, signing key, matrix, ARC, or MODE 1 promotion used.
 - Publication: new r2 working branch based on PR #20 head; no PR created; no merge, direct main change or push to main. Exact commit/blob read-back is recorded after publication.
 - Status: STATIC_REVIEW_FINDING_RECORDED; CODE_CANDIDATE_NOT_TESTED; PHASE2_PARTIAL; PRODUCTION_NOT_QUALIFIED.
+
+
+## 2.20 Addendum: CHG-028 publication and read-back
+
+- First remediation commit: 2cf1bf8cdea6ab909a3a890862b8a567b7e902bc, parent 91db5309f6734f75626788412ed98ba57a165f27.
+- Header/source follow-up commits were published sequentially: fb0e418055ea715f6240594c9a094620b2a0f485; a1b7157ffdcf5c4c82528c219833c78d7afd5028; 2681405de293d9e756a8fc4247fa7feb24a11864; a09fc567d753ad989740254d0c27cc66c8207e8b; 0e4e01c9b53bfd6ca2e2d2ff9aaa54aec38a16fd; 8d2cc3b37a9316b0f9deab9e8f68e9e9c237ee32; 774005465400e9ae4ed7eae3c79e36118897c673.
+- The final source/header read-back was performed on branch work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2. Current head at this follow-up: 774005465400e9ae4ed7eae3c79e36118897c673.
+- GitHub file read-back confirmed all 14 intended paths exist on the r2 branch. The seven package files no longer contain PENDING publication fields. Blob identities are retained in the Git tree/history.
+- The commits are unsigned; GitHub commit verification reports unsigned. No cryptographic author identity or signed approval is claimed.
+- The initial r1 branch remains present as a superseded audit trail and was not deleted. The open draft PR #20 branch was not modified. No PR was opened for r2, and no merge or main-branch update occurred.
+- Tests remain NOT_RUN; Step B remains BLOCKED; Phase 2 remains PARTIAL / TEST_ONLY; production remains NOT_QUALIFIED.
