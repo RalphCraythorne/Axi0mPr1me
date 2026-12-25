@@ -4,7 +4,7 @@
 # TITLE: PRIME STEST Unit and Contract Tests
 # PURPOSE: Independently exercise the suite's schemas, record rules, architecture contract, lifecycle, receipts and semantic comparator.
 # FILE TYPE / FORMAT: Python 3 unittest source
-# VERSION: 1.0.0
+# VERSION: 1.1.0
 # STATUS: TEST_ONLY / UNIT TESTS; DOES NOT QUALIFY A LIVE PRIME RUNTIME
 # PROJECT: Axi0mPr1me
 # OWNER: Ralph Craythorne
@@ -13,7 +13,7 @@
 # TIME ZONE: Africa/Johannesburg
 # CREATED BY: GPT-6 under explicit owner instruction
 # GENERATOR / TOOL: Standard-library Python source authored for this repository change
-# PARENT FILE ID AND VERSION: 031 v1.0.0 suite; 032 v1.0.0 catalogue; 033 v1.0.1 independent verifier
+# PARENT FILE ID AND VERSION: 031 v1.1.0 suite; 032 v1.0.0 catalogue; 033 v1.0.1 independent verifier
 # SOURCE / ORIGIN: Item 005 MSSV2 v2.0.0; Items 001, 002, 006, 007, 009; uploaded semantic test chat export.
 # INPUT FILES AND VERSIONS: 031_PRIME_STEST_SUITE_MSSV2.py; 032_PRIME_STEST_CATALOGUE_MSSV2.json; 033 verifier.
 # LOCAL ABSOLUTE PATH: NOT_AVAILABLE until checked out; resolved from this file's directory.
@@ -21,8 +21,8 @@
 # GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
 # GIT BRANCH: work/prime-stest-suite-v1-20261225
 # GIT RELATIVE PATH: 035_PRIME_STEST_UNIT_TESTS_MSSV2.py
-# GIT COMMIT: Base inspected commit ba9c222408260618e626bd505e717427e04a34d3; publication commit is recorded in Item 006.
-# GIT PUBLICATION STATUS: PENDING READ-BACK
+# GIT COMMIT: Interactive-launch test update commit fbdf43fda6df4e4556388699835e65f914167841; see Item 006 §2.22.
+# GIT PUBLICATION STATUS: REMOTE_READBACK_VERIFIED on PR #20 branch; NOT_MERGED_TO_MAIN.
 # DEPENDENCIES: Python 3.11+; standard library only.
 # WHAT THIS FILE DOES: Runs repeatable unit and contract tests against 031 and the independent receipt verifier.
 # WHAT EACH PART DOES: Tests source-derived catalogue invariants, canonical data, status gates, record/lifecycle rules, receipts and semantic scope.
@@ -34,7 +34,7 @@
 # VALIDATION / TESTS: `python -B 035_PRIME_STEST_UNIT_TESTS_MSSV2.py`; unittest exit 0 only when all tests pass.
 # KNOWN LIMITATIONS: Unit tests validate this harness's bounded code contracts only; no external AI or live PRIME runtime qualification.
 # RELATED AUTHORITIES: Items 001, 002 (§3, §6), 005 MSSV2 v2.0.0, 006, 007, 009.
-# REVISION HISTORY: 1.0.0 — initial owner-requested unit/contract test module.
+# REVISION HISTORY: 1.1.0 — add cross-platform OS detection and operator-profile selection tests.
 # -----------------------------------------------------------------------------
 """Standard-library unit tests for PRIME STEST. Run from the repository root."""
 from __future__ import annotations
@@ -48,6 +48,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parent
 CORE_PATH = ROOT / "031_PRIME_STEST_SUITE_MSSV2.py"
@@ -60,6 +61,81 @@ if _spec is None or _spec.loader is None:
 core = importlib.util.module_from_spec(_spec)
 sys.modules[_spec.name] = core
 _spec.loader.exec_module(core)
+
+
+class CrossPlatformMenuTests(unittest.TestCase):
+    def _detect(self, system_name, sys_platform, environment):
+        with patch.object(core.platform, 'system', return_value=system_name):
+            with patch.object(core.sys, 'platform', sys_platform):
+                with patch.dict(core.os.environ, environment, clear=True):
+                    return core.detect_platform()
+
+    def test_detects_windows(self):
+        result = self._detect('Windows', 'win32', {})
+        self.assertEqual(result['id'], 'windows')
+        self.assertEqual(result['label'], 'Windows')
+
+    def test_detects_macos(self):
+        result = self._detect('Darwin', 'darwin', {})
+        self.assertEqual(result['id'], 'macos')
+        self.assertEqual(result['label'], 'macOS')
+
+    def test_detects_linux(self):
+        result = self._detect('Linux', 'linux', {})
+        self.assertEqual(result['id'], 'linux')
+        self.assertEqual(result['label'], 'Linux')
+
+    def test_detects_android(self):
+        result = self._detect('Linux', 'linux', {'ANDROID_ROOT': '/system', 'ANDROID_DATA': '/data'})
+        self.assertEqual(result['id'], 'android')
+        self.assertTrue(result['android_detected'])
+        self.assertFalse(result['termux_detected'])
+
+    def test_detects_android_termux(self):
+        env = {'TERMUX_VERSION': '0.118.0', 'PREFIX': '/data/data/com.termux/files/usr'}
+        result = self._detect('Linux', 'linux', env)
+        self.assertEqual(result['id'], 'termux')
+        self.assertEqual(result['label'], 'Android / Termux')
+        self.assertTrue(result['android_detected'])
+        self.assertTrue(result['termux_detected'])
+
+    def test_manual_profile_is_display_only(self):
+        answers = iter(['n', '5'])
+        messages = []
+        with patch.object(core.platform, 'system', return_value='Linux'):
+            with patch.object(core.sys, 'platform', 'linux'):
+                with patch.dict(core.os.environ, {}, clear=True):
+                    result = core.confirm_platform_profile(
+                        input_fn=lambda prompt: next(answers), output_fn=messages.append
+                    )
+        self.assertEqual(result['detected']['id'], 'linux')
+        self.assertEqual(result['selected_id'], 'termux')
+        self.assertEqual(result['selection_source'], 'OPERATOR_SELECTED_DISPLAY_PROFILE')
+        self.assertTrue(any('does not emulate' in item for item in messages))
+
+    def test_menu_subcommand_is_registered(self):
+        self.assertEqual(core._parse_args(['menu']).command, 'menu')
+
+    def test_no_argument_main_enters_menu_from_tty(self):
+        class FakeTTY:
+            def isatty(self):
+                return True
+        with patch.object(core.sys, 'stdin', FakeTTY()):
+            with patch('builtins.input', side_effect=['y', '0']):
+                with patch('builtins.print'):
+                    result = core.main([])
+        self.assertEqual(result, 0)
+    def test_interactive_menu_can_exit(self):
+        answers = iter(['y', '0'])
+        messages = []
+        with patch.object(core.platform, 'system', return_value='Linux'):
+            with patch.object(core.sys, 'platform', 'linux'):
+                with patch.dict(core.os.environ, {}, clear=True):
+                    result = core.interactive_menu(
+                        input_fn=lambda prompt: next(answers), output_fn=messages.append
+                    )
+        self.assertEqual(result, 0)
+        self.assertTrue(any('GENERIC OPERATOR MENU' in item for item in messages))
 
 
 class CanonicalSerializationTests(unittest.TestCase):

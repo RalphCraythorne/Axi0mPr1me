@@ -5,7 +5,7 @@ CANONICAL FILENAME: 030_PRIME_STEST_SUITE_BOOTSTRAP.ps1
 TITLE: PRIME STEST Suite — PowerShell Bootstrap and Evidence Runner
 PURPOSE: Preflight the exact Axi0mPr1me working branch, create an isolated Python environment, run suite validation/unit/self-tests and optionally run an explicitly selected SUT adapter.
 FILE TYPE / FORMAT: Windows PowerShell 5.1 script
-VERSION: 1.0.0
+VERSION: 1.0.1
 STATUS: TEST_ONLY / READY-TO-RUN EVIDENCE HARNESS; NOT A PRIME PRODUCTION RELEASE SCRIPT
 PROJECT: Axi0mPr1me
 OWNER: Ralph Craythorne
@@ -14,7 +14,7 @@ CREATED TIME: NOT_RECORDED
 TIME ZONE: Africa/Johannesburg
 CREATED BY: GPT-6 under explicit owner instruction
 GENERATOR / TOOL: Standard-library PowerShell 5.1 and Python 3.11+; authored for this repository change
-PARENT FILE ID AND VERSION: Items 001, 002, 005, 007, 008, 009; 031 Python harness v1.0.0; 032 catalogue v1.0.0; 033 verifier v1.0.1; 035 unit tests v1.0.0.
+PARENT FILE ID AND VERSION: Items 001, 002, 005, 007, 008, 009; 031 Python harness v1.1.0; 032 catalogue v1.0.0; 033 verifier v1.0.1; 035 unit tests v1.0.0.
 SOURCE / ORIGIN: Item 005 MSSV2 v2.0.0; Item 002 §§3, 5–9; user-provided STEST suite chat export.
 INPUT FILES AND VERSIONS: 001_NUMBERING_AND_NAMING_STANDARD.md; 002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md; 005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md (v2.0.0 ratified); 007_INDEPENDENT_AI_REVIEW_INSTRUCTIONS.md; 008_INDEPENDENT_REVIEW_REGISTER.md; 031–037 PRIME STEST files on this branch.
 LOCAL ABSOLUTE PATH: Resolved from the checked-out Git repository at runtime; no absolute workstation path is assumed.
@@ -23,7 +23,7 @@ GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
 GIT BRANCH: work/prime-stest-suite-v1-20261225
 GIT RELATIVE PATH: 030_PRIME_STEST_SUITE_BOOTSTRAP.ps1
 GIT BASE COMMIT INSPECTED: ba9c222408260618e626bd505e717427e04a34d3
-GIT PUBLICATION STATUS: PENDING REMOTE READ-BACK AT SCRIPT CREATION
+GIT PUBLICATION STATUS: REMOTE_READBACK_VERIFIED on PR #20 branch; NOT_MERGED_TO_MAIN; see Item 006 §2.22.
 DEPENDENCIES: Git; Windows PowerShell 5.1; Python 3.11+; no Python third-party packages.
 WHAT THIS FILE DOES: Verifies repo/branch/Item 001/Item 002/tree state, writes pre/post manifests outside the repository, runs the harness tests, optionally runs an adapter, and packages evidence.
 WHAT EACH PART DOES: Preflight verifies identity and clean state; setup creates a temporary venv; stages capture command output/exit codes; postflight checks repository cleanliness; evidence manifest records hashes and locations.
@@ -35,7 +35,7 @@ SECURITY / CREDENTIAL RULES: Does not print secrets. Target endpoint/token confi
 VALIDATION / TESTS: SelfTest: validate, unittest, two isolated self-tests, reproducibility comparison and independent receipt verification. Target/All: same harness qualification plus explicitly configured SUT adapter execution.
 KNOWN LIMITATIONS: A clean harness self-test does not qualify the live 39-engine runtime, production matrix, signed promotion gates, arbitrary external AI providers, universal thread termination, remote streaming or universal semantic equivalence.
 RELATED AUTHORITIES: Items 001, 002 (§3, §5–9), 005 MSSV2 v2.0.0, 006, 007, 009.
-REVISION HISTORY: 1.0.0 — initial owner-directed bootstrap and TEST_ONLY evidence runner.
+REVISION HISTORY: 1.0.1 — read Item 001's next-number value dynamically; remove stale 038 expectation.
 # -----------------------------------------------------------------------------
 
 # .DESCRIPTION
@@ -185,6 +185,9 @@ try {
     if ($item002 -notmatch '(?im)^#{1,4}\s*3\b') { throw 'Could not locate Item 002 section 3.' }
     if ($item002 -notmatch '(?i)paste-and-run|paste.{0,30}PowerShell|ready-to-run') { throw 'Item 002 paste-and-run instruction marker not found.' }
     if ($item005 -notmatch '(?i)Specification version.*2\.0\.0|V2\.0\.0') { throw 'Item 005 ratified MSSV2 version marker not found.' }
+    $nextNumberMatch = [regex]::Match($item001, '(?im)^\*\*Next available number:\*\*\s*(\d{3})')
+    if (-not $nextNumberMatch.Success) { throw 'Could not read the current next available number from Item 001.' }
+    $item001NextNumber = $nextNumberMatch.Groups[1].Value
     if ($item005 -notmatch '(?i)128 domains|128-domain') { throw 'Item 005 domain architecture marker not found.' }
     $tree = Invoke-GitText -GitArgs @('ls-tree', '-r', '--name-only', 'HEAD')
     $treePaths = @($tree -split "`n" | Where-Object { $_ })
@@ -192,9 +195,9 @@ try {
         if ($treePaths -notcontains $path) { throw "Required branch file absent from Git tree: $path" }
     }
     if ($item001 -notmatch '030_PRIME_STEST_SUITE_BOOTSTRAP\.ps1' -or
-        $item001 -notmatch '037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2\.py' -or
-        $item001 -notmatch '(?i)Next available number.*038') {
-        throw 'Item 001 file register/next-number check failed.'
+        $item001 -notmatch '031_PRIME_STEST_SUITE_MSSV2\.py' -or
+        $item001 -notmatch '037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2\.py') {
+        throw 'Item 001 STEST file-register check failed.'
     }
     $sourceHashes = Get-TrackedFileHashMap -Root $RepoRoot -Paths $RequiredFiles
     $pythonInfo = & $PythonCommand --version 2>&1
@@ -229,7 +232,7 @@ try {
         commit = $head
         remote_branch_commit = $remoteHead
         tree_entry_count = $treePaths.Count
-        item001_next_number = '038'
+        item001_next_number = $item001NextNumber
         item002_section_3_checked = $true
         item005_ratified_v2_0_0_checked = $true
         item007_and_item008_read = $true
