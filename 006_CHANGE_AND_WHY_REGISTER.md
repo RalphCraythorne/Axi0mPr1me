@@ -497,3 +497,13 @@ Conflict closed: Item 001 previously marked Item 012 EXTERNAL — NOT IN GIT; ch
 - STEST README now contains clone/run instructions for Windows, Termux, macOS and Linux. Items 038–042 are separate from 030–037; Item 042 Termux report does not prove Item 031 Termux execution.
 - No Item 005 change; no new numbered file; Items 028/029 untouched; no owner device, live adapter, production endpoint, ledger or signing key touched.
 - Status: LOGS/MANIFEST/REGISTERS/RULES COMMITTED TO WORK BRANCH; UPDATED PR VALIDATION PENDING; ITEM 031 TERMUX NOT_TESTED; LIVE ADAPTER NOT_TESTED; PRODUCTION NOT_QUALIFIED.
+
+
+## 2.23 CHG-031 validation addendum — repository change-control and updated STEST head
+
+- Updated branch head: `f4eacd20c4a60f92e0016c93e99c22bec7873dfc`.
+- Repository change-control workflow: [run 51777768632](https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51777768632) — SUCCESS.
+- PRIME STEST cross-platform workflow: [run 51777768630](https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51777768630) — SUCCESS.
+- The machine-readable CHG-031 manifest declares 21 changed paths; an exact comparison against the PR diff returned 21/21 identical, with no missing or stale paths.
+- Both workflows completed successfully on the updated PR head. The cross-platform suite re-ran on Windows, macOS and Linux; the earlier run 51736476632 remains the detailed per-job log and artifact evidence record.
+- PR #20 remains OPEN / DRAFT / NOT MERGED. Item 031 Termux remains NOT_TESTED; live PRIME adapter remains NOT_TESTED; production remains NOT_QUALIFIED.
