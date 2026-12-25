@@ -258,7 +258,7 @@ The current branch inventory is based on the GitHub branch refs and recursive tr
 
 **Merge ancestry:** merge commit 125d2d223a6dde2856c13b9f8cadde4b24d5b043 has the STEST, Phase 2 r2 and earlier Phase 2 branch commits as parents. Corrective commit 35fb39517c76a21708fa73dd593d98c0d2d31c8d restored the newer STEST versions of shared files after the Phase 2 tree overlay. Item 043 was added by commit 047b20b02369bad53dddd387fc6e61e497763efb. The integration branch's later live HEAD is authoritative.
 
-**Pull request state:** PR #20 remains OPEN / DRAFT / NOT MERGED at the time of this register snapshot. It is included in the integration branch ancestry. A single consolidated pull request is required for the integrated change set. Do not merge a draft PR or claim main is updated until the exact final PR head passes required checks and the merge commit is read back.
+**Pull request state:** PR #20 remains OPEN / DRAFT and is superseded by consolidated PR #21; retain it until PR #21 is merged, then close PR #20 as superseded. PR #21 is OPEN against main with head branch work/axiomprime/project-consolidation-item-043-20261225; head at PR creation was 82e63260f70f9358d0eb96609c7090c8b0604877. CI runs 51832313250 (PRIME STEST cross-platform) and 51832313235 (repository change-control) were IN_PROGRESS at the time of this register update. Do not merge until both workflows complete successfully on the exact final head, the manifest remains an exact match and the final handover is complete.
 
 **Protection state:** GitHub branch API reported main protected=false. Classic protection/ruleset enforcement could not be verified through the connected API; required-check enforcement remains NOT_VERIFIED.
 
@@ -282,7 +282,7 @@ The current branch inventory is based on the GitHub branch refs and recursive tr
 | CHG-032 | Project package model and future-learning lifecycle | evidence/change_control/CHG-032-project-package-and-forward-learning.json | PR #20; Item 006 §2.24 | Historical manifest in Git; project-register proposal superseded by single-register owner decision |
 | CHG-033 | Multi-manifest change-control workflow defect and correction | evidence/change_control/CHG-032-project-package-and-forward-learning.json; FND-001 in Item 001 §13.2 | PR #20; Item 006 §2.25 | Regression run 51779048537 SUCCESS |
 | ARCH-REQ-043 | Owner-supplied architecture requirements and external AI review package | Item 043 | This consolidation branch | Review package published; external review NOT_SENT |
-| CHG-034 | Consolidated branch/document/register change manifest | evidence/change_control/CHG-034-architecture-requirements-consolidation.json | Consolidated PR pending; Item 006 §2.27 | Manifest declares 37 paths including itself; final PR diff check pending |
+| CHG-034 | Consolidated branch/document/register change manifest | evidence/change_control/CHG-034-architecture-requirements-consolidation.json | PR #21 OPEN; Item 006 §2.27 | 37 declared paths exactly match PR #21 diff; CI pending |
 | PHASE2-CHG028 | Phase 2 v0.2.1 static source correction and publication | docs/phase2/; phase2-testonly/; Item 006 Phase 2 addenda | Phase 2 r2 history | Source read-back recorded; tests NOT_RUN; Step B BLOCKED |
 | INTEGRATION-043 | Consolidation merge of STEST and Phase 2 branch histories | Git merge commit 125d2d223a6dde2856c13b9f8cadde4b24d5b043; correction 35fb39517c76a21708fa73dd593d98c0d2d31c8d | Canonical branch in §14 | Remote branch; main not yet updated |
 
