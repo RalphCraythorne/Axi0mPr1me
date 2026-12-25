@@ -15,9 +15,9 @@
 
 ## TEST_ONLY candidate construction
 
-1. record_content_hash = SHA256("AXI0MPR1ME-RECORD-CONTENT-v1\\0" || U64BE(record_byte_length) || canonical_record_bytes)
-2. metadata_hash = SHA256("AXI0MPR1ME-RECORD-METADATA-v1\\0" || U64BE(metadata_byte_length) || canonical_metadata_bytes)
-3. record_identity_hash = SHA256("AXI0MPR1ME-RECORD-IDENTITY-v1\\0" || U32BE(ledger_id_byte_length) || ledger_id_UTF8 || U64BE(sequence) || content_hash_raw_32_bytes || metadata_hash_raw_32_bytes)
+1. `record_content_hash = SHA256("AXI0MPR1ME-RECORD-CONTENT-v1\\0" || U64BE(record_byte_length) || canonical_record_bytes)`
+2. `metadata_hash = SHA256("AXI0MPR1ME-RECORD-METADATA-v1\\0" || U64BE(metadata_byte_length) || canonical_metadata_bytes)`
+3. `record_identity_hash = SHA256("AXI0MPR1ME-RECORD-IDENTITY-v1\\0" || U32BE(ledger_id_byte_length) || ledger_id_UTF8 || U64BE(sequence) || content_hash_raw_32_bytes || metadata_hash_raw_32_bytes)`
 
 U32BE/U64BE are unsigned big-endian integers. The identity preimage consists of a tag, length-framed ledger ID, fixed-width sequence and two fixed-size digests. The metadata digest binds measurement time and other claim-defining metadata while keeping it outside the ten-field record.
 
@@ -40,6 +40,7 @@ No P39-to-AXI0MPR1ME migration is performed here. Inspect exact current code bef
 9. Inspect existing implementation for P39 or other tags.
 
 Until approved, hashes are TEST_ONLY fixture hashes, not production identifiers or cross-version proof material.
+
 
 ## Repository source review addendum — 2026-12-25
 
