@@ -20,10 +20,11 @@ INPUT FILES AND VERSIONS: 001_NUMBERING_AND_NAMING_STANDARD.md; 002_PROJECT_INST
 LOCAL ABSOLUTE PATH: Resolved from the checked-out Git repository at runtime; no absolute workstation path is assumed.
 GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
 GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
-GIT BRANCH: work/prime-stest-suite-v1-20261225
+GIT BRANCH: main
+GIT SOURCE BRANCH: work/prime-stest-suite-v1-20261225
 GIT RELATIVE PATH: 030_PRIME_STEST_SUITE_BOOTSTRAP.ps1
 GIT BASE COMMIT INSPECTED: ba9c222408260618e626bd505e717427e04a34d3
-GIT PUBLICATION STATUS: REMOTE_READBACK_VERIFIED on PR #20 branch; NOT_MERGED_TO_MAIN; see Item 006 §2.22.
+GIT PUBLICATION STATUS: MERGED TO MAIN via PR #21; merge commit 561ce415d91f062dfeb9498a6379b97a25e28d3b; original source branch retained.
 DEPENDENCIES: Git; Windows PowerShell 5.1; Python 3.11+; no Python third-party packages.
 WHAT THIS FILE DOES: Verifies repo/branch/Item 001/Item 002/tree state, writes pre/post manifests outside the repository, runs the harness tests, optionally runs an adapter, and packages evidence.
 WHAT EACH PART DOES: Preflight verifies identity and clean state; setup creates a temporary venv; stages capture command output/exit codes; postflight checks repository cleanliness; evidence manifest records hashes and locations.
