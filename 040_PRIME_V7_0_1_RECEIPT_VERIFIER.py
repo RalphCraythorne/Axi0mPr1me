@@ -18,10 +18,12 @@
 # LOCAL ABSOLUTE PATH: NOT_AVAILABLE; repository-only authoring
 # GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
 # GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
-# GIT BRANCH: work/prime-stest-suite-v1-20261225
+# GIT BRANCH: main
+GIT SOURCE BRANCH: work/prime-stest-suite-v1-20261225
 # GIT RELATIVE PATH: 040_PRIME_V7_0_1_RECEIPT_VERIFIER.py
 # GIT COMMIT: First published in ec174f48830825cfecef81e2bfe3c4441c7bf7e7; see Item 006 §2.22.
-# GIT PUBLICATION STATUS: REMOTE_READBACK_VERIFIED on OPEN PR #20; NOT_MERGED_TO_MAIN.
+# GIT MERGE COMMIT: 561ce415d91f062dfeb9498a6379b97a25e28d3b (PR #21).
+# GIT PUBLICATION STATUS: MERGED TO MAIN via PR #21; merge commit 561ce415d91f062dfeb9498a6379b97a25e28d3b; original source branch retained.
 # DEPENDENCIES: Python 3.10+; standard library only
 # WHAT THIS FILE DOES: Independently validate receipt JSONL structure and canonical SHA-256 digests without importing the producer suite.
 # WHAT EACH PART DOES: See module documentation and README 041.
