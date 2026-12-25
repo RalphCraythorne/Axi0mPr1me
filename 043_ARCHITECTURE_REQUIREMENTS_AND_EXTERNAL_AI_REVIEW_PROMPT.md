@@ -233,6 +233,27 @@ The controlling and supporting repository documents include:
 
 The reviewer must distinguish canonical authority from historical source, duplicate source, test-only implementation, migration evidence and unverified material.
 
+## 8.2 Historical specifications, reviews and evidence records
+
+The current repository tree contains 82 Markdown documents, including canonical governing documents, current project instructions, historical specification generations, independent reviews, supplemental evidence, source-project READMEs and migration records. The reviewer must classify the relevant documents by authority and date rather than treat every copy as equally normative.
+
+Historical and supporting documents to inspect include:
+
+- Item 003 MSSV1; Item 018 MSSV0; Item 019 predecessor MSSV1; Items 020–021 original and corrected architecture drafts.
+- Item 010 other-projects review; Item 013 source-image provenance; Item 014 legacy execution/Git procedure; Item 016 legacy tools/location record.
+- Items 022–024 Git correction and independent review reports; Items 026–027 supplemental component test evidence.
+- specification-history/01_Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md.
+- specification-history/02_Axi0mPr1me_MASTER_SPECIFICATION_FINDINGS_PROMOTING_TO_V2.md.
+- specification-history/03_Axi0mPr1me_MASTER_SPECIFICATION_v2_0_0.md.
+- specification-history/04_Axi0mPr1me_MASTER_SPECIFICATION_v2_FINDINGS.md.
+- _BRANCH_DUPLICATES/docs-axiompr1me-source-integration-20261220/archive/superseded/ and the supporting source-integration README files.
+- The imported source project READMEs, CHANGELOGs, STATUS files, REPAIR_REPORTs and MIGRATION_STATUS.md files under _10__P_R_I_M_E_/, _10__P_R_I_M_E__39_/, _A_C_T_I_O_N_/, _M_2_M_/, _P_C_O__I_N_T_E_G_R_I_T_Y__S_U_I_T_E_/, _C_O_G_2_/ and _D_R_M_E__W_O_R_K_B_E_N_C_H_/.
+- The _F_I_L_E_S_/ category README files and the source inventory / consolidation status documents.
+
+Item 005 is the current normative specification. Historical specifications and independent reviews provide lineage, evidence and findings; they do not silently override Item 005. Item 002 is the current governing Git/code-production procedure; legacy Item 014 and Item 016 do not override it. Supplemental test evidence applies only to its stated source, environment, commit and test scope.
+
+The external source inventory is not complete: 25 repositories still require tree inspection and the source consolidation record states that full migration, duplicate resolution, file-type sorting and original Git-history preservation are NOT_DONE. The reviewer must not claim all external source documents have been reviewed or migrated unless those repositories are actually inspected.
+
 ## 8.1 Document authority and source-lineage boundaries
 
 The reviewer must not flatten every imported source into one architecture. Item 005 MSSV2 is the current normative Axi0mPr1me specification; V2.0.0 is ratified and V2.1.0 is a candidate. Item 001 is the single master register. Item 002 governs repository and change procedures. Items 000, 006 and 008 are specialised historical/change/review records. The source-integration review dated 2026-12-20 records the prior architecture decisions and conflicts.
