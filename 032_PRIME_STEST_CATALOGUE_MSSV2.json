@@ -16,10 +16,10 @@
     "source_origin": "User-uploaded semantic test chat export; test definitions at lines 264-1297.",
     "local_absolute_path": "NOT_AVAILABLE until extracted by user on their workstation",
     "git_repository": "RalphCraythorne/Axi0mPr1me",
-    "git_branch": "work/prime-stest-suite-v1-20261225",
+    "git_branch": "main",
     "git_relative_path": "032_PRIME_STEST_CATALOGUE_MSSV2.json",
     "git_commit": "Base commit ba9c222408260618e626bd505e717427e04a34d3; publication commit recorded in Item 006 after push.",
-    "git_publication_status": "PENDING READ-BACK",
+    "git_publication_status": "MERGED TO MAIN via PR #21; original source branch retained.",
     "dependencies": "None; JSON data only",
     "files_created_or_modified": "None by this data file at runtime",
     "files_read": "SEMANTIC TEST CHAT EXPORT.txt",
@@ -28,7 +28,10 @@
     "security_credentials": "Contains test prompts only; no credentials intended",
     "validation_tests": "Strict catalogue validation through 031_PRIME_STEST_SUITE_MSSV2.py",
     "known_limitations": "57 specs and 390 checks extracted; source text claimed 59 files, but listed category counts sum to 57. Six legacy semantic_match checks remain non-qualifying and are reported NOT_PROVED by the runner. Legacy payload placeholders are materialized only by explicit bounded generator rules.",
-    "related_authorities": "Items 001, 002, 005, 006, 009; MSSV2 v2.0.0 ratified."
+    "related_authorities": "Items 001, 002, 005, 006, 009; MSSV2 v2.0.0 ratified.",
+    "git_source_branch": "work/prime-stest-suite-v1-20261225",
+    "git_merged_into": "main",
+    "git_merge_commit": "561ce415d91f062dfeb9498a6379b97a25e28d3b"
   },
   "catalogue_id": "PRIME-STEST-REASONING-57",
   "catalogue_version": "1.0.0",
@@ -4969,9 +4972,5 @@
       ],
       "_source_filename": "I03_temporal_causal_contradiction.json"
     }
-  ],
-  "git_branch": "main",
-  "git_merged_into": "main",
-  "git_merge_commit": "561ce415d91f062dfeb9498a6379b97a25e28d3b",
-  "git_publication_status": "MERGED TO MAIN via PR #21; original source branch retained."
+  ]
 }
