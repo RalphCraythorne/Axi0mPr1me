@@ -174,6 +174,11 @@ def test_canonical_mapping_order_is_deterministic():
     assert canonical(first) == canonical(second)
 
 
+def test_canonical_decimal_does_not_round_to_context_precision():
+    value = Decimal("123456789012345678901234567890.123456789012345678901234567890")
+    assert canonical(value) == "123456789012345678901234567890.12345678901234567890123456789"
+
+
 def test_canonical_rejects_keys_colliding_after_nfc():
     value = {"é": 1, "e\u0301": 2}
     with pytest.raises(ValidationError):
