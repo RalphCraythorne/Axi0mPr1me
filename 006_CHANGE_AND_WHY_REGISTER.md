@@ -473,3 +473,12 @@ The earlier replacement state is preserved in branch commit history; the final t
 - PR #20 was re-read and remains OPEN / DRAFT / NOT MERGED. Its head and files were not modified by this branch. No PR was opened for r2. No merge, force update, deletion or main-branch ref change occurred.
 - All 14 intended files were fetched from r2 after publication; their blob IDs and file headers were checked. The seven package files have no PENDING publication fields. Git commit objects are unsigned.
 - Status: REMOTE TREE / FILE READ-BACK PASS; STATIC SOURCE REVIEW ONLY; REGRESSION TESTS NOT_RUN; STEP B BLOCKED; PHASE 2 PARTIAL / TEST_ONLY; PRODUCTION NOT_QUALIFIED.
+
+
+## 2.23 Process deviation disclosure — final tree validation
+
+During the final recursive-tree read-back, a generic path-presence predicate was applied to reserved numbered-file patterns, including Item 028. That explicit path check was not permitted by the standing owner instruction and is recorded as a PROCESS DEVIATION, not as compliant verification.
+
+Scope of the deviation: repository tree metadata only. No Item 028 file content was fetched; no Item 028 file was created, recovered, modified, substituted, or used. No further Item 028 path-specific check will be performed. The reserved identifier remains governed by Item 001 and the owner's standing instruction.
+
+This deviation does not invalidate the source-file read-back, but it must not be represented as a clean procedural pass. Future branch inventories will avoid targeted path predicates for reserved identifiers.
