@@ -12,7 +12,7 @@
     "parent": "038_PRIME_V7_0_1_TEST_SUITE.py v1.0.0",
     "source": "Owner-supplied v7.0.1 manifest/categories; replacement definitions authored because exact prior JSON source was unavailable.",
     "git_repository": "RalphCraythorne/Axi0mPr1me",
-    "git_branch": "work/prime-stest-suite-v1-20261225",
+    "git_branch": "main",
     "git_path": "039_PRIME_V7_0_1_TEST_CATALOGUE.json",
     "git_commit": "First published in ec174f48830825cfecef81e2bfe3c4441c7bf7e7; see Item 006 §2.22.",
     "local_absolute_path": "NOT_AVAILABLE",
@@ -24,7 +24,10 @@
       "production data"
     ],
     "limitations": "Synthetic finite controls; not live PRIME qualification.",
-    "git_publication_status": "REMOTE_READBACK_VERIFIED on OPEN PR #20; NOT_MERGED_TO_MAIN."
+    "git_publication_status": "MERGED TO MAIN via PR #21; original source branch retained.",
+    "git_source_branch": "work/prime-stest-suite-v1-20261225",
+    "git_merged_into": "main",
+    "git_merge_commit": "561ce415d91f062dfeb9498a6379b97a25e28d3b"
   },
   "schema_version": "1.0.0",
   "cases": [
@@ -98,9 +101,5 @@
       "category": "multi_defect",
       "purpose": "Failure plus missing evidence returns CONFLICT"
     }
-  ],
-  "git_branch": "main",
-  "git_merged_into": "main",
-  "git_merge_commit": "561ce415d91f062dfeb9498a6379b97a25e28d3b",
-  "git_publication_status": "MERGED TO MAIN via PR #21; original source branch retained."
+  ]
 }
