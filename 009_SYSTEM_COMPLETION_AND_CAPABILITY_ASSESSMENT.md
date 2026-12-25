@@ -138,3 +138,31 @@ This assessment does not change the baseline status of the 39-engine runtime, 12
 | Next action | Preserve the on-device raw evidence directory. If byte-level repository evidence is required, provide the raw results/manifest/receipts files for a controlled evidence import; separately arrange a real TEST_ONLY PRIME adapter run before making any live-SUT claim. |
 
 This assessment does not change the baseline status in §7. Production PRIME remains NOT_RELEASED; live runtime and adapter qualification remain NOT_PROVED / NOT_TESTED as applicable. No general capability level or production qualification is upgraded by this synthetic harness run.
+
+
+## 12. PRIME STEST cross-platform implementation assessment — 2026-12-25
+
+| Field | Value |
+|---|---|
+| Assessment ID | ASSESS-PRIME-STEST-CROSS-PLATFORM-20261225-001 |
+| Date / timezone | 2026-12-25 / Africa/Johannesburg |
+| Requirement / capability | TEST-HARNESS-CROSS-PLATFORM; existing Items 030–037 |
+| Source commit | `633b1daf87806ab842269a25fad0f6074c7a91e1`; branch `work/prime-stest-suite-v1-20261225` |
+| CI evidence | GitHub Actions run [51736476632](https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51736476632); SUCCESS |
+| Environments | Windows / Python 3.11.9; macOS / Python 3.11.9; Ubuntu Linux / Python 3.11.18 |
+| Executed / passed | 51 unit/contract tests per OS; 153 executions total; all 3 OS jobs SUCCESS |
+| Catalogue / architecture | Strict 57-definition catalogue validation PASS; static MSSV2 architecture contract PASS on all three runners |
+| Harness self-test | PASS on all three runners; one good control passed; 9/9 expected broken controls caught |
+| Receipts | 15 receipts per runner; separate hash/structure verifier PASS with zero problems; valid receipt accepted, tampered receipt rejected and duplicate JSON key rejected |
+| L-1 | PASS for one locally spawned child process terminated and reaped on each runner; arbitrary thread/remote process termination NOT_PROVED |
+| L-2 | PASS for 2,000,001-byte TCP loopback transfer on each runner, matching sender/receiver hashes and bounded receiver chunks; remote/provider streaming NOT_PROVED |
+| L-3 | PASS for finite structured-proposition contract cases; open-domain natural-language semantic equivalence NOT_PROVED |
+| Windows PowerShell | Windows PowerShell 5.1 parser and Item 001 register/file-presence preflight PASS; full Item 030 bootstrap execution NOT_TESTED |
+| Evidence archives | Three per-platform GitHub artifacts retained under run 51736476632; hashes and artifact IDs are in Item 006 §2.21 |
+| Independent evaluator | NOT_AVAILABLE as an external independent reviewer. Separate receipt verifier is implementation-separated but does not authenticate authorship or truth. |
+| Live PRIME adapter | NOT_TESTED; no production or live SUT adapter was invoked |
+| Android / Termux Item 031 | NOT_TESTED; earlier Item 042 evidence is for the separate v7.0.1 synthetic package, not this STEST harness |
+| Result / limits | Cross-platform hosted CI PASS for the stated source commit, OS runner images, Python versions and finite controls only. No general language understanding, arbitrary AI reliability, 39-engine dispatch, production matrix, signed claim receipts, promotion gate or release is qualified. |
+| Next action | Execute Item 031 on an actual Android / Termux device; run Item 030 end-to-end on an owner Windows machine; then connect an explicitly authorised TEST_ONLY PRIME adapter and run the 57-case catalogue before claiming live-SUT results. |
+
+This assessment qualifies only the named STEST harness controls in the named hosted environments. The synthetic test suite and static catalogue are not evidence that the live PRIME runtime passes its 57 cases. Receipt hash integrity is not receipt authenticity. No overall PRIME capability level is upgraded; the 39-engine runtime, production activation matrix, ARC persistence/recovery, signed promotion and production release remain NOT_PROVED / NOT_AVAILABLE / NOT_RELEASED as previously recorded.

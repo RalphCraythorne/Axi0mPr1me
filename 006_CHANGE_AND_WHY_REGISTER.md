@@ -447,3 +447,38 @@ Conflict closed: Item 001 previously marked Item 012 EXTERNAL — NOT IN GIT; ch
 - Why: provide one standard-library Python STEST interface across target operating systems, expose the existing test capabilities through an operator menu, and remove the stale Windows-bootstrap number assertion without consuming another file identity.
 - Publication: pending commit and remote read-back.
 - Status: SOURCE UPDATE PREPARED; RUNTIME / PLATFORM VALIDATION PENDING; LIVE PRIME ADAPTER NOT_TESTED; PRODUCTION QUALIFICATION UNCHANGED.
+
+
+## 2.21 Addendum: cross-platform STEST CI and PowerShell 5.1 preflight evidence for CHG-030
+
+- Change ID: CHG-030 evidence addendum; this extends §2.20 and does not allocate a new change ID.
+- Date / timezone: 2026-12-25 / Africa/Johannesburg.
+- Repository / branch: `RalphCraythorne/Axi0mPr1me`; `work/prime-stest-suite-v1-20261225`.
+- Validated source commit: `633b1daf87806ab842269a25fad0f6074c7a91e1`.
+- GitHub Actions run: [51736476632 — PRIME STEST cross-platform checks](https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51736476632); overall conclusion SUCCESS. The run is attached to PR #20, which remains OPEN / DRAFT / NOT MERGED.
+- Runner and interpreter results:
+  - Windows: `windows-latest`; Python 3.11.9; 51 unit/contract tests executed; job SUCCESS.
+  - macOS: `macos-latest`; Python 3.11.9; 51 unit/contract tests executed; job SUCCESS.
+  - Linux: `ubuntu-latest`; Python 3.11.18; 51 unit/contract tests executed; job SUCCESS.
+  - Total: 153 unit/contract test executions across the three hosted runner environments; all three jobs completed SUCCESS.
+- Each job ran strict catalogue and static MSSV2 architecture validation; Item 035 unit/contract tests; and Item 031 bounded harness self-test. Each self-test reported: overall PASS; good control passed; 9 expected broken controls and 9 caught; independent receipt verification PASS for 15 receipts with zero problems; adversarial receipt checks PASS (valid receipt accepted, altered receipt rejected, duplicate JSON key rejected); L-1 PASS; L-2 PASS; L-3 PASS.
+- L-1 boundary: one disposable locally spawned child process was terminated and reaped in each runner. This does not prove arbitrary thread or remote-process termination.
+- L-2 boundary: a 2,000,001-byte payload was sent and received through local TCP loopback; source and receiver hashes matched, and the receiver chunk limit was observed. This does not prove remote/provider streaming or universal resource bounds.
+- L-3 boundary: finite structured-proposition cases passed (declared alias, polarity, subject, temporal and unknown/abstention controls). Open-domain paraphrase equivalence, all languages, and all contexts remain NOT_PROVED.
+- Receipt boundary: the verifier checked canonical body/sealed digest structure. It does not authenticate authorship, signer identity or claim truth; authenticity remains NOT_PROVED. The verifier is a separate implementation, not an external independent reviewer.
+- Windows PowerShell: the Windows job executed the Windows PowerShell 5.1 parser against Item 030 and checked the Item 001 register field plus the presence of the existing STEST files. `POWERSHELL_51_PARSE=PASS`. This is a syntax and register preflight only; the optional PowerShell bootstrap was not run end-to-end with its environment setup and all modes.
+- Retained CI evidence (all uploaded by run 51736476632; 30-day GitHub artifact retention):
+  - Linux artifact ID `17827959784`; run `STEST-SELF-20261225T060400-7cc0a4d1`; 9,362 bytes; SHA-256 `0c773b5c0ce70569c5a34b0dc056fa7965eb170adf9d3357624594ecd7c29473`.
+  - macOS artifact ID `17829126512`; run `STEST-SELF-20261225T060355-39f22b42`; 9,362 bytes; SHA-256 `7e8b7211a8c86c3cf4151de5d46df95686c9c925b199b45a47bab5cbb590ee0f`.
+  - Windows artifact ID `17829860324`; run `STEST-SELF-20261225T060409-a754967f`; 9,307 bytes; SHA-256 `8210af6afec8ad01ac0ca73a4aa0a809b24d6e5e73012b5edf501bfab015c67a`.
+  - Each archive contains `self_test_results.json`, `architecture_contract.json`, the 15-line `receipts.jsonl`, and valid/altered/malformed verifier fixtures.
+- What this result proves: on these named GitHub-hosted Windows, macOS and Linux runner images with the recorded Python versions, the current STEST source passes the named catalogue, 51 unit/contract tests, bounded self-test and receipt-integrity controls. The Windows bootstrap parses under the runner's Windows PowerShell 5.1 host.
+- What remains NOT_TESTED / NOT_PROVED:
+  - Actual Item 031 execution on Android / Termux. The prior owner-supplied Item 042 evidence concerns the separate v7.0.1 package (Items 038–042), not this STEST harness.
+  - An owner-operated interactive session on a physical Windows, macOS, Linux or Termux device.
+  - End-to-end execution of Item 030's bootstrap in each declared mode, including isolated environment creation, evidence packaging and optional adapter operation.
+  - The 57 catalogue specifications against a live PRIME adapter. Catalogue validation checks definitions and static structure; the CI self-test uses synthetic controls only.
+  - Open-domain natural-language semantic equivalence, general AI reliability, live 39-engine dispatch, production activation matrix, production receipts/signing, promotion gates or production qualification.
+- Side effects: CI used disposable hosted runners, temporary folders, loopback networking and synthetic data. Evidence was uploaded as workflow artifacts. It did not call a live PRIME endpoint, access owner device data, modify the production ledger or install third-party Python packages.
+- Files and authority: no new numbered file was created; Items 001 and 005 were not modified. The update remains within existing STEST source/documentation and the unnumbered workflow. Reserved Items 028 and 029 remain untouched.
+- Status: CROSS-PLATFORM HOSTED CI PASS (3/3); 153/153 UNIT/CONTRACT TEST EXECUTIONS PASS; WINDOWS POWERSHELL 5.1 PARSE/REGISTER PREFLIGHT PASS; ITEM 031 TERMUX NOT_TESTED; LIVE PRIME ADAPTER NOT_TESTED; OPEN-DOMAIN SEMANTICS NOT_PROVED; PRODUCTION NOT_QUALIFIED.
