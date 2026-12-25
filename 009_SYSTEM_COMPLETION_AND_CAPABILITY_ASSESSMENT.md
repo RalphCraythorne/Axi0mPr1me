@@ -203,3 +203,8 @@ This is a governance/navigation improvement, not a change to STEST semantic cove
 ### 14.1 Change-control automation regression finding
 
 The repository workflow initially failed when two valid historical change manifests were present in one PR. FND-001 records the reproduction, root cause and correction in the PRIME-STEST project register. The workflow now distinguishes historical manifests from one explicitly designated complete-PR manifest. The corrected run is pending; until it passes, this automation correction is IMPLEMENTED_CANDIDATE, not verified. This governance defect does not affect STEST semantic test results or PRIME production status.
+
+
+### 14.2 CHG-033 verification result
+
+FND-001's multi-manifest workflow correction passed the repository change-control regression (run 51779048537). The STEST cross-platform matrix also passed on Ubuntu, Windows and macOS (run 51779048524). The finding is resolved as an automation defect and retained as a reusable lesson. This does not establish that the change-control workflow is a mandatory GitHub merge gate; required protection remains unverified. Item 031 Termux and live adapter remain NOT_TESTED.

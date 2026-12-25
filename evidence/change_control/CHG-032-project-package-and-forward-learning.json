@@ -99,7 +99,24 @@
       "cause": "Workflow required exactly one changed JSON manifest and rejected two historical change manifests.",
       "disposition": "Fixed by selecting exactly one explicit pr_manifest=true record while retaining other historical manifests.",
       "regression_test": "Pending latest PR run."
-    }
+    },
+    "change_control_regression": {
+      "run_id": 51779048537,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51779048537",
+      "result": "SUCCESS",
+      "details": "Exactly one pr_manifest=true record selected; historical CHG-031 manifest retained; complete 23-path PR diff matched."
+    },
+    "cross_platform_rerun": {
+      "run_id": 51779048524,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51779048524",
+      "result": "SUCCESS",
+      "jobs": {
+        "linux": "PASS",
+        "windows": "PASS",
+        "macos": "PASS"
+      }
+    },
+    "latest_commit_under_test": "50d2fbbec19780f274dbeb7214dae40678d39f49"
   },
   "side_effects": [
     "Git branch only",

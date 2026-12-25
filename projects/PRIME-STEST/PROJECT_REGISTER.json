@@ -89,14 +89,15 @@
         "CHG-032 PR validation"
       ],
       "impact_severity": "MEDIUM — false rejection of a valid multi-change PR; no code or production impact.",
-      "confidence_status": "CONFIRMED_BY_FAILED_CI_LOG",
+      "confidence_status": "CONFIRMED; FIX AND REGRESSION VERIFIED",
       "root_cause_or_UNKNOWN": "Hard-coded len(manifests) == 1 assumption.",
       "workaround_mitigation": "Temporarily avoid multiple manifests in one PR; replaced by explicit pr_manifest=true selection.",
-      "permanent_fix_commit": "Pending commit and rerun.",
-      "regression_test": "PR change-control workflow with two historical manifests and exactly one active PR manifest.",
-      "remaining_risk": "Workflow must fail closed if zero or multiple active manifests exist.",
-      "next_action": "Confirm latest repository change-control workflow passes with two manifests; retain this finding and link fix commit.",
-      "owner": "Repository maintainer"
+      "permanent_fix_commit": "50d2fbbec19780f274dbeb7214dae40678d39f49",
+      "regression_test": "PASS — repository change-control run 51779048537; multi-manifest PR with one explicit active manifest and retained historical manifest.",
+      "remaining_risk": "Workflow remains non-mandatory as a merge barrier until applicable GitHub branch protection/rulesets require it.",
+      "next_action": "Reuse this explicit active-manifest convention in future project PRs; monitor if additional manifest classes are introduced.",
+      "owner": "Repository maintainer",
+      "status": "RESOLVED; retain as permanent engineering lesson."
     }
   ],
   "branch_work_policy": {

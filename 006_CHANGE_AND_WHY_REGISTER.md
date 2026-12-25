@@ -539,3 +539,11 @@ Conflict closed: Item 001 previously marked Item 012 EXTERNAL — NOT IN GIT; ch
 - **Regression requirement:** the current PR must pass with two manifests present and one active designation. Zero or multiple active manifests must fail closed.
 - **Why retained:** this is a reusable governance lesson for every future project branch and AI-assisted change, not merely an STEST incident.
 - **Status:** FIX COMMITTED TO WORK BRANCH; LATEST CI REGRESSION PENDING. No main merge or production action.
+
+
+## 2.25.1 CHG-033 validation closeout
+
+- Repository change-control run [51779048537](https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51779048537): SUCCESS. The workflow selected exactly one `pr_manifest=true` complete-PR manifest, retained the historical CHG-031 manifest, and validated the complete declared 23-path PR diff.
+- Cross-platform STEST run [51779048524](https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51779048524): SUCCESS — Ubuntu, Windows and macOS jobs all completed successfully.
+- FND-001 is marked RESOLVED with the failed-run evidence, cause, correction, regression result and remaining merge-gate limitation retained in the project register.
+- These are hosted CI results. Item 031 Termux remains NOT_TESTED; live PRIME adapter remains NOT_TESTED; production remains NOT_QUALIFIED.

@@ -153,3 +153,6 @@ Item 012 (field-to-engine matrix image) is now held in Git at evidence/item_012/
 
 
 - 2026-12-25 — CHG-033: Corrected repository change-control manifest selection after CI exposed a false assumption that each PR contains exactly one change manifest. Added FND-001 to the PRIME-STEST project register with reproduction, cause, evidence, mitigation and regression requirement. The workflow now requires exactly one explicit `pr_manifest=true` record and permits other retained historical manifests. | Make repository governance automation support multi-change project history without discarding records | FIX IMPLEMENTED; REGRESSION CI PENDING
+
+
+- 2026-12-25 — CHG-033 validation: the corrected manifest-selection workflow passed run 51779048537; the updated STEST matrix passed on Ubuntu, Windows and macOS in run 51779048524. FND-001 is resolved with regression evidence and remains retained as a reusable engineering lesson. | Verify the multi-manifest correction and rerun project checks | CHANGE_CONTROL PASS; CROSS_PLATFORM 3/3 PASS
