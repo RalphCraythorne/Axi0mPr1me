@@ -117,3 +117,6 @@ Item 012 (field-to-engine matrix image) is now held in Git at evidence/item_012/
 
  
 - 2026-12-25 — CHG-024: Corrected the 036 fixture adapter's parent-call attribution from bootstrap 030 to Python harness 031, matching the actual invocation/import contract. Updated the registered 036 source blob and preserved the prior commit in branch history. This is a documentation/header and source-synchronisation correction; the fixture remains TEST_ONLY. No change to Item 005, production data, Item 028, or main. Existing local unit and self-test results cover the same fixture implementation; the header-only correction was not separately runtime-tested. Remote read-back is required before this entry is considered synced.
+
+
+- 2026-12-25 — CHG-025: Recorded the subsequent merge of PRIME STEST v1.0.0 PR #18 into main. Merge commit: `95ce4e517d44154c7bf0fbaac0a9e5be67fd2e2a`; feature branch `work/prime-stest-suite-v1-20261225` remains present and was fast-forwarded to the merge commit. The earlier CHG-023 statements that main was unchanged and the PR was unmerged describe the state when CHG-023 was written; this addendum records the later event. The STEST package remains TEST_ONLY and does not qualify the PRIME production runtime.
