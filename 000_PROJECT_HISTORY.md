@@ -171,3 +171,12 @@ back from the r2 branch. Commits are unsigned. The first main-based branch
 (r1) remains present as a superseded audit trail; PR #20 remains unchanged.
 No PR was opened, no merge was performed and main was not changed. Tests and
 Step B were not run.
+
+
+## 9. Historical documentation preservation follow-up — 2026-12-25
+
+A final review found that the first r2 publication had shortened four historical
+Phase 2 companion documents. Their complete original contents were restored
+from the PR #20 base branch and the current source-review addenda were appended.
+No historical text is now intentionally removed from those four documents.
+The restoration commits and paths are recorded in Item 006 CHG-028 §2.21.
