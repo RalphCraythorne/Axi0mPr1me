@@ -116,6 +116,15 @@ class CrossPlatformMenuTests(unittest.TestCase):
     def test_menu_subcommand_is_registered(self):
         self.assertEqual(core._parse_args(['menu']).command, 'menu')
 
+    def test_no_argument_main_enters_menu_from_tty(self):
+        class FakeTTY:
+            def isatty(self):
+                return True
+        with patch.object(core.sys, 'stdin', FakeTTY()):
+            with patch('builtins.input', side_effect=['y', '0']):
+                with patch('builtins.print'):
+                    result = core.main([])
+        self.assertEqual(result, 0)
     def test_interactive_menu_can_exit(self):
         answers = iter(['y', '0'])
         messages = []
