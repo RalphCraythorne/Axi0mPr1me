@@ -157,3 +157,19 @@ This assessment does not change the baseline status in §7. Production PRIME rem
 | Next action | Resolve the Item 028 governance blocker through an explicit owner decision; separately approve a safe Step B execution profile and pinned dependency hashes; then run the updated regression suite and preserve raw evidence |
 
 This record does not supersede the historical 45/45 Phase 2 result. That result refers to the earlier reported extracted ZIP artifact and Linux/Python 3.13.5 environment. It is not evidence for the v0.2.1 source candidate. No test result or capability level is upgraded by this static review.
+
+
+## 13. Phase 2 correction candidate publication record — 2026-12-25
+
+| Field | Value |
+|---|---|
+| Assessment ID | ASSESS-PRIME-PHASE2-SOURCE-20261225-001-PUB |
+| Branch | work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2 |
+| Parent / first commit | 91db5309f6734f75626788412ed98ba57a165f27 / 2cf1bf8cdea6ab909a3a890862b8a567b7e902bc |
+| Final read-back head | 774005465400e9ae4ed7eae3c79e36118897c673 |
+| Files | 14 intended paths read back; see Item 006 CHG-028 publication follow-up |
+| Commit authenticity | Unsigned Git commits; author/committer metadata is not a cryptographic signature |
+| Tests / execution | NOT_RUN; Step B BLOCKED |
+| Result | PUBLISHED_TO_WORKING_BRANCH; SOURCE_READ_BACK_PASS; CODE_RUNTIME_NOT_TESTED; PRODUCTION_NOT_QUALIFIED |
+
+This publication record proves the named Git objects and file contents were retrievable from the working branch. It does not prove code execution, test success, commit signer identity, or production correctness.
