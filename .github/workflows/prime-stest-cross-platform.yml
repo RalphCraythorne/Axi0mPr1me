@@ -40,3 +40,11 @@ jobs:
         run: python -B 035_PRIME_STEST_UNIT_TESTS_MSSV2.py
       - name: Run bounded harness self-test
         run: python -B 031_PRIME_STEST_SUITE_MSSV2.py self-test --out-root "${{ runner.temp }}/prime-stest-self-test"
+      - name: Preserve bounded self-test evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: prime-stest-self-test-${{ matrix.os }}
+          path: ${{ runner.temp }}/prime-stest-self-test
+          if-no-files-found: warn
+          retention-days: 30
