@@ -202,6 +202,7 @@ This model is **PROPOSED / NOT YET OWNER-RATIFIED**. Review and override authori
 |---|---|---|---|---|
 | CI-STEST-51736476632 | Cross-platform STEST CI | `evidence/prime_stest_ci/51736476632/manifest.json` and three OS job logs | [Actions run 51736476632](https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51736476632) | Logs/manifest in Git; ZIP artifacts 30 days |
 | CHG-031 | Code-production governance | `evidence/change_control/CHG-031-prime-stest-governance.json` | PR #20; Item 006 | Manifest in Git |
+| CHG-032 | Project package model and future-learning lifecycle | `evidence/change_control/CHG-032-project-package-and-forward-learning.json` | PR #20; Item 006 §2.24 | Manifest in Git; owner review required |
 
 Evidence may be unnumbered under `evidence/<project>/<run-id>/`; identity is its evidence ID, path, run ID, source commit, byte count and digest in its manifest. Record whether evidence is committed or time-limited externally. Scan logs for credentials/private data. Preserve failed and superseded runs. Hashes identify bytes only.
 

@@ -5,17 +5,32 @@
   "repository": "RalphCraythorne/Axi0mPr1me",
   "target_branch": "main",
   "working_branch": "work/prime-stest-suite-v1-20261225",
-  "base_commit": "9986aa8fa8ea71f7a80867730be4b9371a85e890",
+  "base_commit": "5c80edbda3f2aba17c19a15b666d8fe54ceab33c",
   "owner_authorisation": "Owner requested durable future-facing findings/troubleshooting, automated project guidance, a concise main register and granular project register; explicitly requested review before finalising proposed numbering.",
   "declared_changed_paths": [
+    ".github/workflows/prime-stest-cross-platform.yml",
+    ".github/workflows/repository-change-control.yml",
+    "000_PROJECT_HISTORY.md",
     "001_NUMBERING_AND_NAMING_STANDARD.md",
     "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
-    "000_PROJECT_HISTORY.md",
     "006_CHANGE_AND_WHY_REGISTER.md",
     "009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
+    "030_PRIME_STEST_SUITE_BOOTSTRAP.ps1",
+    "031_PRIME_STEST_SUITE_MSSV2.py",
     "034_PRIME_STEST_SUITE_README_MSSV2.md",
-    "projects/PRIME-STEST/PROJECT_REGISTER.json",
-    "evidence/change_control/CHG-032-project-package-and-forward-learning.json"
+    "035_PRIME_STEST_UNIT_TESTS_MSSV2.py",
+    "038_PRIME_V7_0_1_TEST_SUITE.py",
+    "039_PRIME_V7_0_1_TEST_CATALOGUE.json",
+    "040_PRIME_V7_0_1_RECEIPT_VERIFIER.py",
+    "041_PRIME_V7_0_1_TEST_SUITE_README.md",
+    "042_PRIME_V7_0_1_TERMUX_RUN_EVIDENCE.md",
+    "evidence/change_control/CHG-031-prime-stest-governance.json",
+    "evidence/change_control/CHG-032-project-package-and-forward-learning.json",
+    "evidence/prime_stest_ci/51736476632/linux.job.log",
+    "evidence/prime_stest_ci/51736476632/macos.job.log",
+    "evidence/prime_stest_ci/51736476632/manifest.json",
+    "evidence/prime_stest_ci/51736476632/windows.job.log",
+    "projects/PRIME-STEST/PROJECT_REGISTER.json"
   ],
   "companion_record_matrix": {
     "000": {
@@ -74,7 +89,9 @@
     "documentation_edit": "AUTHORED; pending remote read-back and workflow",
     "item031_termux": "NOT_TESTED",
     "live_adapter": "NOT_TESTED",
-    "production": "NOT_QUALIFIED"
+    "production": "NOT_QUALIFIED",
+    "manifest_scope": "Complete PR #20 diff from main, not only the latest CHG-032 commit.",
+    "owner_review": "PROPOSED MODEL; AWAITING OWNER REVIEW"
   },
   "side_effects": [
     "Git branch only",
@@ -86,5 +103,6 @@
     "Proposed project-local dotted IDs require owner review.",
     "Project findings are schema-ready but no defects are invented; findings array starts empty.",
     "Some menu/automation items are explicitly backlog, not claimed implemented."
-  ]
+  ],
+  "observed_change_commit": "80fbd1a393a62d267f7d2a139adb4958d97b00ac"
 }

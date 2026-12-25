@@ -520,3 +520,11 @@ Conflict closed: Item 001 previously marked Item 012 EXTERNAL — NOT IN GIT; ch
 **Future operation:** Before every project change, read its project register and open findings. During work, add reproducible defects, root causes, workarounds, enhancements, platform constraints, test gaps and evidence. At closeout, link fixes to regression tests, commits and evidence, and retain unresolved risks with explicit next actions. Use the project's ordered OS/runtime/check route; automate safe checks and keep consequential actions gated.
 
 **Status:** DOCUMENTATION UPDATE COMMITTED TO WORK BRANCH; PROPOSED NUMBERING MODEL AWAITS OWNER REVIEW; TERMUX ITEM 031 NOT_TESTED; LIVE ADAPTER NOT_TESTED; PRODUCTION NOT_QUALIFIED.
+
+
+## 2.24.1 CHG-032 registry/manifest reconciliation
+
+- Added CHG-032 to Item 001 §15 so the master evidence register points to the machine-readable project change manifest.
+- Corrected the CHG-032 manifest to declare the complete 23-path PR #20 diff against main, because the repository workflow validates the complete PR diff rather than only the last commit.
+- The manifest base is main commit `5c80edbda3f2aba17c19a15b666d8fe54ceab33c`; branch-head snapshot `80fbd1a393a62d267f7d2a139adb4958d97b00ac` is recorded separately.
+- This reconciliation is documentation/manifest-only. It does not approve the proposed dotted numbering scheme or change any legacy file identity.
