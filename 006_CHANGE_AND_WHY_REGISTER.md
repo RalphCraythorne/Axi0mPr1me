@@ -580,3 +580,14 @@ The r2 branch recorded read-back of its 14 intended paths and append-only restor
 **Files and records:** Item 000, Item 001, Item 002, Item 005, Item 006, Item 007, Item 009, Item 034, Item 043, evidence/change_control/CHG-034-architecture-requirements-consolidation.json, Phase 2 documentation/source paths, STEST files/evidence, and retirement of the separate project-register JSON. The active CHG-034 manifest declares 37 exact paths including itself; the final PR diff must be compared against that set and the changed files read back.
 
 **Status:** BRANCH HISTORIES INTEGRATED ON WORKING BRANCH; SINGLE MASTER REGISTER UPDATED; ITEM 043 ALLOCATED; MSSV2 V2.1.0 CANDIDATE UPDATED; PR #21 OPEN; CI RUNS 51832313250 AND 51832313235 IN_PROGRESS AT THIS UPDATE; MAIN NOT MERGED; PHASE 2 TESTS NOT_RUN; PRODUCTION NOT_QUALIFIED.
+
+
+### 2.27.1 CHG-034 repository change-control failures and corrections
+
+**Run 51832313235 — FAIL; head 82e63260f70f9358d0eb96609c7090c8b0604877.** First error: the workflow found two manifests marked pr_manifest=true: CHG-032 and CHG-034. Root cause: CHG-032 was the active manifest for the earlier PR #20 and was carried into the consolidated branch without being reclassified for PR #21. Correction: the consolidated-branch copy of CHG-032 was changed to pr_manifest=false and given an explicit manifest lifecycle showing it was active for PR #20 and historical for PR #21; its original blob remains in Git history. CHG-034 remains the sole active manifest.
+
+**Run 51832439212 — FAIL; head bcdd0046a2bdfa7815a99e021078a65c31e12037.** First error after the active-manifest correction: CHG-034 lacked required manifest fields validation and limitations. Root cause: the new manifest was not complete against the repository workflow schema. Correction: add both required fields with evidence-bounded validation states and explicit limitations. The corrected manifest has been pushed; the next repository change-control run must verify it on the exact new head.
+
+**Related cross-platform evidence:** run 51832313250 SUCCESS on head 82e63260f70f9358d0eb96609c7090c8b0604877; run 51832393454 SUCCESS on head c48ffc3b223dc9bc50656ad11242e349df46e07c; run 51832439217 was IN_PROGRESS on head bcdd0046a2bdfa7815a99e021078a65c31e12037 at the time of this addendum. These do not replace the required final-head run.
+
+**Status:** FAILURES DISCLOSED; CAUSES IDENTIFIED; MANIFEST CORRECTIONS PUSHED; FINAL CHANGE-CONTROL RERUN PENDING. Do not report repository change-control PASS until the exact final PR head succeeds.
