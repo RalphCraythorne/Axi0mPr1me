@@ -1,0 +1,123 @@
+{
+  "schema": "prime-repository-change-manifest/1.0",
+  "change_id": "CHG-031",
+  "project_id": "PRIME-STEST",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "work/prime-stest-suite-v1-20261225",
+  "base_commit": "5c80edbda3f2aba17c19a15b666d8fe54ceab33c",
+  "observed_start_commit": "a34e6a7d04fa4d974935eb22b04d38165d9a92cd",
+  "owner_authorisation": "Owner requested documentation/register/manifest reconciliation, mandatory AI/code-maker rules, permanent branch registration and Termux/Windows instructions.",
+  "numbered_files_allocated": [],
+  "reserved_items_untouched": [
+    "028",
+    "029"
+  ],
+  "declared_changed_paths": [
+    ".github/workflows/prime-stest-cross-platform.yml",
+    ".github/workflows/repository-change-control.yml",
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
+    "030_PRIME_STEST_SUITE_BOOTSTRAP.ps1",
+    "031_PRIME_STEST_SUITE_MSSV2.py",
+    "034_PRIME_STEST_SUITE_README_MSSV2.md",
+    "035_PRIME_STEST_UNIT_TESTS_MSSV2.py",
+    "038_PRIME_V7_0_1_TEST_SUITE.py",
+    "039_PRIME_V7_0_1_TEST_CATALOGUE.json",
+    "040_PRIME_V7_0_1_RECEIPT_VERIFIER.py",
+    "041_PRIME_V7_0_1_TEST_SUITE_README.md",
+    "042_PRIME_V7_0_1_TERMUX_RUN_EVIDENCE.md",
+    "evidence/prime_stest_ci/51736476632/linux.job.log",
+    "evidence/prime_stest_ci/51736476632/macos.job.log",
+    "evidence/prime_stest_ci/51736476632/manifest.json",
+    "evidence/prime_stest_ci/51736476632/windows.job.log",
+    "evidence/change_control/CHG-031-prime-stest-governance.json"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "UPDATED",
+      "reason": "Append CHG-031 project history."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Add master control index, software, branch and evidence registers."
+    },
+    "002": {
+      "status": "UPDATED",
+      "reason": "Add mandatory AI/code-maker rules."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "No normative PRIME architecture changed."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Append CHG-031 rationale, branch inventory and evidence."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "Independent reviewer remit unchanged."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No reviewer submission or owner disposition changed; this is not independent review."
+    },
+    "009": {
+      "status": "UPDATED",
+      "reason": "Record governance/evidence status without capability promotion."
+    }
+  },
+  "validation": {
+    "previous_run": 51736476632,
+    "result": "SUCCESS",
+    "source_commit": "633b1daf87806ab842269a25fad0f6074c7a91e1",
+    "tests": {
+      "windows": "51/51 PASS",
+      "macos": "51/51 PASS",
+      "linux": "51/51 PASS",
+      "total": "153/153 PASS"
+    },
+    "windows_powershell_51_parser": "PASS",
+    "updated_pr_workflow": "PENDING",
+    "item031_termux": "NOT_TESTED",
+    "live_prime_adapter": "NOT_TESTED",
+    "production": "NOT_ESTABLISHED"
+  },
+  "ci_artifacts": [
+    {
+      "os": "linux",
+      "id": 17827959784,
+      "bytes": 9362,
+      "sha256": "0c773b5c0ce70569c5a34b0dc056fa7965eb170adf9d3357624594ecd7c29473"
+    },
+    {
+      "os": "macos",
+      "id": 17829126512,
+      "bytes": 9362,
+      "sha256": "7e8b7211a8c86c3cf4151de5d46df95686c9c925b199b45a47bab5cbb590ee0f"
+    },
+    {
+      "os": "windows",
+      "id": 17829860324,
+      "bytes": 9307,
+      "sha256": "8210af6afec8ad01ac0ca73a4aa0a809b24d6e5e73012b5edf501bfab015c67a"
+    }
+  ],
+  "side_effects": [
+    "Git branch changes only",
+    "No owner device accessed",
+    "No live adapter or production endpoint called",
+    "No packages installed on owner devices",
+    "Raw logs scanned for common credential patterns; none detected"
+  ],
+  "limitations": [
+    "ZIP artifacts expire after 30 days; raw logs and manifest are committed, ZIPs are not.",
+    "main listed protected=false; effective rulesets not verified; CI not proven mandatory.",
+    "Termux Item031 and live adapter NOT_TESTED.",
+    "Open-domain semantics and receipt authenticity NOT_PROVED.",
+    "PR #20 remains open/draft."
+  ]
+}
