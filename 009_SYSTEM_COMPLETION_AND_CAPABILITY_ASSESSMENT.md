@@ -237,3 +237,15 @@ The STEST branch and both Phase 2 branch histories have been integrated into the
 Item 001 is the single authoritative master register. The separate PRIME-STEST project-register file is retired after its contents are transferred into Item 001. The prior dotted project-local numbering proposal is not adopted. Item 000, Item 006 and Item 008 remain specialised history, change and independent-review records.
 
 **Status:** BRANCH HISTORY INTEGRATED ON WORKING BRANCH; REGISTER CONSOLIDATION RECORDED; MAIN NOT MERGED; FINAL PR/CI PENDING; EXTERNAL REVIEW NOT_SENT; PHASE 2 TESTS NOT_RUN; PRODUCTION NOT_QUALIFIED.
+
+
+### 16.1 Consolidated PR and current-head CI — 2026-12-25
+
+- PR: #21, OPEN, targeting main.
+- Head branch: work/axiomprime/project-consolidation-item-043-20261225.
+- Head at PR creation: 82e63260f70f9358d0eb96609c7090c8b0604877.
+- Change manifest: evidence/change_control/CHG-034-architecture-requirements-consolidation.json; 37 declared paths matched the GitHub main-to-head comparison exactly.
+- Repository change-control workflow: run 51832313235, IN_PROGRESS at this update.
+- PRIME STEST cross-platform workflow: run 51832313250, IN_PROGRESS at this update.
+- PR #20 remains OPEN / DRAFT pending the consolidated PR's successful merge; it is not the canonical integration PR.
+- Main is unchanged. No merge, runtime test or production qualification is claimed.
