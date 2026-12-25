@@ -173,3 +173,13 @@ This record does not supersede the historical 45/45 Phase 2 result. That result 
 | Result | PUBLISHED_TO_WORKING_BRANCH; SOURCE_READ_BACK_PASS; CODE_RUNTIME_NOT_TESTED; PRODUCTION_NOT_QUALIFIED |
 
 This publication record proves the named Git objects and file contents were retrievable from the working branch. It does not prove code execution, test success, commit signer identity, or production correctness.
+
+
+## 14. Historical documentation preservation check — 2026-12-25
+
+The first r2 tree had replaced four Phase 2 companion documents with shortened
+versions. Before finalisation, their complete original contents were restored
+from the PR #20 base branch and the current addenda appended. This was a
+documentation correction only. No tests were run and no capability status was
+upgraded. The restoration commit sequence is recorded in Item 006 CHG-028
+§2.21.
