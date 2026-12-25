@@ -19,10 +19,11 @@ INPUT FILES AND VERSIONS: Items 001, 002, 005 V2.0.0; Phase 2 source v0.2.1
 LOCAL ABSOLUTE PATH: NOT_AVAILABLE — repository-only edit
 GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
 GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
-GIT BRANCH: work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2
+GIT BRANCH: work/axiomprime/project-consolidation-item-043-20261225
+GIT SOURCE BRANCH: work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2
 GIT RELATIVE PATH: phase2-testonly/README.md
 GIT COMMIT: Initial publication commit 2cf1bf8cdea6ab909a3a890862b8a567b7e902bc; header finalisation recorded in Item 006.
-GIT PUBLICATION STATUS: PUBLISHED TO r2 WORKING BRANCH; FILE READ-BACK VERIFIED
+GIT PUBLICATION STATUS: SOURCE FILE READ-BACK VERIFIED; CARRIED INTO CONSOLIDATION BRANCH; MAIN NOT MERGED
 DEPENDENCIES: Python 3.11+; optional pytest development dependency is not pinned by hash
 WHAT THIS FILE DOES: Defines TEST_ONLY package purpose and safe execution boundary.
 WHAT EACH PART DOES: Scope, authority, profile boundary, source review status and outstanding blockers.
@@ -80,3 +81,8 @@ The code uses the candidate construction in docs/phase2/RECORD_HASH_FRAMING_DECI
 - Windows qualification: NOT_TESTED.
 - Production dispatch and MODE 1 promotion: BLOCKED / NOT_IMPLEMENTED.
 - Production PRIME qualification: NOT_QUALIFIED.
+
+
+## Architecture requirements not implemented
+
+This Phase 2 TEST_ONLY package does not implement the nine Item 043 architecture requirements. In particular, it does not provide one isolated episode per question, one bank per canonical reasoning function, a universal registry of bank/record addresses and provenance, a per-bank hash chain, separate verified-learning storage, reconstruction-to-original verification or a canonical shared-concept reference store. Its local SQLite append-only controls and record identity digest are limited to this prototype and do not prove those broader requirements.
