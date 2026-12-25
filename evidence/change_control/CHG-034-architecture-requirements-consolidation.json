@@ -141,7 +141,43 @@
     "phase2-testonly/scripts/RUN_PHASE2_TESTONLY.ps1",
     "phase2-testonly/src/axiompr1me/core.py",
     "phase2-testonly/tests/test_phase2.py",
-    "projects/PRIME-STEST/PROJECT_REGISTER.json (read before retirement)"
+    "projects/PRIME-STEST/PROJECT_REGISTER.json (read before retirement)",
+    "003_MASTER_SYSTEM_SPECIFICATION_MSSV1.md",
+    "010_OTHER_PROJECTS_REVIEW.md",
+    "013_SOURCE_IMAGE_PROVENANCE.md",
+    "014_EXECUTION_AND_GIT_PROCEDURE.md",
+    "016_TOOLS_LOCATION_AND_PURPOSE.md",
+    "018_MASTER_SYSTEM_SPECIFICATION_MSSV0.md",
+    "019_MASTER_SYSTEM_SPECIFICATION_PREDECESSOR_MSSV1.md",
+    "020_ARCHITECTURE_DRAFT_ORIGINAL.md",
+    "021_ARCHITECTURE_DRAFT_CORRECTED.md",
+    "022_GIT_CORRECTION_REVIEW_2026_12_20.md",
+    "023_INDEPENDENT_REVIEW_S2_MSSV1.md",
+    "024_INDEPENDENT_REVIEW_S4_MSSV1.md",
+    "026_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE001.md",
+    "027_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE002.md",
+    "specification-history/01_Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md",
+    "specification-history/02_Axi0mPr1me_MASTER_SPECIFICATION_FINDINGS_PROMOTING_TO_V2.md",
+    "specification-history/03_Axi0mPr1me_MASTER_SPECIFICATION_v2_0_0.md",
+    "specification-history/04_Axi0mPr1me_MASTER_SPECIFICATION_v2_FINDINGS.md",
+    "_BRANCH_DUPLICATES/docs-axiompr1me-source-integration-20261220/Axi0mPr1me_MASTER_SPECIFICATION.md",
+    "_BRANCH_DUPLICATES/docs-axiompr1me-source-integration-20261220/docs/SOURCE_INTEGRATION_REVIEW.md",
+    "_BRANCH_DUPLICATES/docs-axiompr1me-source-integration-20261220/docs/SEMANTIC_INTERPRETATION_AND_EVIDENCE_ADJUDICATION.md",
+    "_BRANCH_DUPLICATES/docs-axiompr1me-source-integration-20261220/docs/WORKSTREAM_INTEGRATION_REGISTER.md",
+    "SOURCE_INVENTORY.md",
+    "CONSOLIDATION_STATUS.md",
+    "_10__P_R_I_M_E_/README.md",
+    "_10__P_R_I_M_E_/MIGRATION_STATUS.md",
+    "_10__P_R_I_M_E_/REPAIR_REPORT.md",
+    "_10__P_R_I_M_E__39_/CHANGELOG.md",
+    "_10__P_R_I_M_E__39_/MIGRATION_STATUS.md",
+    "_10__P_R_I_M_E__39_/STATUS.md",
+    "_M_2_M_/README.md",
+    "_M_2_M_/MIGRATION_STATUS.md",
+    "_P_C_O__I_N_T_E_G_R_I_T_Y__S_U_I_T_E_/README.md",
+    "_P_C_O__I_N_T_E_G_R_I_T_Y__S_U_I_T_E_/MIGRATION_STATUS.md",
+    "_C_O_G_2_/MIGRATION_STATUS.md",
+    "_D_R_M_E__W_O_R_K_B_E_N_C_H_/MIGRATION_STATUS.md"
   ],
   "tests": {
     "final_consolidation_head_CI": "SUCCESS on exact PR head 0896f71a8647724282eb92bdb4e6d43909104100; repository change-control run 51832513333; PRIME STEST cross-platform run 51832513323. Later evidence-record commits require fresh exact-head checks.",
@@ -206,7 +242,8 @@
         "head": "bcdd0046a2bdfa7815a99e021078a65c31e12037",
         "cause": "CHG-034 was missing required validation and limitations fields."
       }
-    ]
+    ],
+    "document_inventory": "82 Markdown paths enumerated in the consolidated repository tree; canonical and relevant historical/source documents inspected; Item 043 records the full reviewer source list and authority boundaries."
   },
   "limitations": [
     "PR #21 is open; main has not been updated.",
@@ -215,6 +252,7 @@
     "Item 031 Termux execution remains NOT_TESTED.",
     "Live PRIME adapter and production qualification remain NOT_TESTED / NOT_QUALIFIED.",
     "External AI review has not been sent or received.",
-    "Hashes and CI results prove only the integrity and finite checks described; they do not prove truth, authorship or production capability."
+    "Hashes and CI results prove only the integrity and finite checks described; they do not prove truth, authorship or production capability.",
+    "The repository source inventory reports 25 external repositories still requiring tree inspection; complete external source review/migration is NOT_DONE."
   ]
 }
