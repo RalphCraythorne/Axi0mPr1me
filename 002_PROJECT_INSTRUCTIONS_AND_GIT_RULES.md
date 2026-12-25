@@ -32,6 +32,8 @@ This file controls how project files are named, created, saved, run, tracked and
 12. Never overwrite, delete, reset, clean or force-push over user work.
 13. If a required source, path, number, authority, test or remote state is unavailable, stop.
 14. Never report an action complete without evidence.
+15. Item 001 is the single authoritative master register for managed files, projects, branches, findings, run routes and evidence. Do not create a separate project-register file or project-local dotted item-number sequence unless the owner explicitly authorises a later exception.
+16. Item 000, Item 006 and Item 008 remain specialised append-only history, change and independent-review records. They record different event types and do not create competing project inventories.
 
 ## 3. Create a script by pasting into PowerShell
 
@@ -252,7 +254,7 @@ This section is mandatory for the Phase 2 TEST_ONLY bootstrap (Step A), isolated
 
 ## 15. Mandatory repository-wide branch review and companion-record control
 
-This section applies to every managed repository change, including documentation-only changes, script changes, test exercises, file additions, renames, removals, migrations, branch synchronisation and publication. It supplements Sections 2–14 and does not grant authority to change unrelated content.
+This section applies to every managed repository change, including documentation-only changes, script changes, test exercises, file additions, renames, removals, migrations, branch synchronisation and publication. It supplements Sections 2–14 and does not grant authority to change unrelated content. Item 001 is the only master register for project/file/branch/evidence inventory.
 
 ### 15.1 Inspect all branches before deciding what to change
 
@@ -850,20 +852,20 @@ Each independently maintained software component gets a permanent project branch
 Automate syntax/tests/schema/catalogue/header checks, manifest/path matching, branch/companion checks, evidence/hashes, platform CI, diff summaries and read-back where safe. Do not silently install software, run untrusted/live adapters, access production/credentials, delete/overwrite/reset/clean/force-push, merge/deploy, change owner decisions or promote evidence status. Owner approval remains necessary for consequential side effects. A workflow is not a mandatory merge gate unless GitHub branch protection/rulesets require it.
 
 ### 18.10 AI and code-maker responsibilities
-The AI MUST inspect real branch/tree/diffs and authorities; distinguish repository facts, owner reports, local/CI execution and inference; provide complete runnable code and exact paths/commands; explain risks/recovery; keep code/tests/docs/manifests/registers consistent; run only authorised checks; preserve outputs; correct stale records. The AI should provide copy/paste commands for the owner's OS/shell (PowerShell 5.1 by default on Windows), explain side effects, automate safe checks and give a milestone summary after every milestone/document update. The owner/code-maker supplies missing decisions and authorises consequential operations; silence is not approval. The AI MUST also preserve reusable future findings, defects, root causes, workarounds, enhancements and troubleshooting knowledge in the project register under §18.12; a one-off change log entry is not a substitute.
+The AI MUST inspect real branch/tree/diffs and authorities; distinguish repository facts, owner reports, local/CI execution and inference; provide complete runnable code and exact paths/commands; explain risks/recovery; keep code/tests/docs/manifests/registers consistent; run only authorised checks; preserve outputs; correct stale records. The AI should provide copy/paste commands for the owner's OS/shell (PowerShell 5.1 by default on Windows), explain side effects, automate safe checks and give a milestone summary after every milestone/document update. The owner/code-maker supplies missing decisions and authorises consequential operations; silence is not approval. The AI MUST also preserve reusable future findings, defects, root causes, workarounds, enhancements and troubleshooting knowledge in the Item 001 master register under §18.12; a one-off change log entry is not a substitute.
 
 ### 18.11 Stop and closeout
 Stop if repository, branch, authority, source, path, number, dependency, data scope or owner decision is missing/conflicting. Close only when requirements map to code/tests/evidence; files and companion records agree; manifest matches Git diff; tests have actual results/logs; source/docs have remote read-back; PR/merge state is explicit; permanent branch is registered/retained; limitations and next actions are stated.
 
 ### 18.12 Continuous project learning and future maintenance
 
-Every code-producing or code-maintenance task MUST record more than the immediate implementation result. The responsible AI/code-maker MUST inspect and update the relevant project register with any newly discovered defect, root cause, failed approach, workaround, risk, dependency, platform limitation, enhancement opportunity, regression, test gap, troubleshooting procedure or future verification requirement. Findings are durable project knowledge, not disposable chat notes.
+Every code-producing or code-maintenance task MUST record more than the immediate implementation result. The responsible AI/code-maker MUST inspect and update the Item 001 master register with any newly discovered defect, root cause, failed approach, workaround, risk, dependency, platform limitation, enhancement opportunity, regression, test gap, troubleshooting procedure or future verification requirement. Findings are durable project knowledge, not disposable chat notes.
 
 Each finding MUST include: stable finding ID; date; affected project/component and version/commit; environment/platform; trigger or reproduction steps; expected and actual behaviour; evidence/log reference; impact/severity; confidence/status; root cause (or explicitly UNKNOWN); workaround/mitigation; permanent fix and linked change/commit when available; regression test; remaining risk; and next action/owner. Do not invent a root cause or mark a workaround as a fix.
 
 The project register MUST distinguish at least: DEFECT, ROOT_CAUSE, TROUBLESHOOTING, ENHANCEMENT, COMPATIBILITY, SECURITY, DEPENDENCY, TEST_GAP, DECISION, LESSON and FUTURE_WORK. Keep the main register concise; put detailed findings in the relevant project's register. Link the finding to source files, tests, branches, PRs and evidence. Preserve failed and superseded findings as history; update their status rather than erase them.
 
-At each milestone, the AI MUST retrieve relevant open findings and unresolved risks before coding; check whether the current change reproduces or resolves any; add new findings discovered; and update regression coverage. On a future return to a project, the project register is the first project-specific handover after Item 001/002 and the actual branch/tree are checked.
+At each milestone, the AI MUST retrieve relevant open findings and unresolved risks before coding; check whether the current change reproduces or resolves any; add new findings discovered; and update regression coverage. On a future return to a project, Item 001 master register is the first project-specific handover after Item 001/002 and the actual branch/tree are checked.
 
 ### 18.13 Project-run instructions and automated routing
 
