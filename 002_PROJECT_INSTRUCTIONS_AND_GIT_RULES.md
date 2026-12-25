@@ -2,7 +2,7 @@
 
 **Item:** 002  
 **Status:** ACTIVE — NON-NEGOTIABLE PROJECT OPERATING AUTHORITY  
-**Version:** 1.1.0  
+**Version:** 1.1.1  
 **Last revised:** 2026-12-25  
 **Created:** 2026-12-22  
 **Project:** Axi0mPr1me / PRIME  
@@ -794,5 +794,24 @@ Every AI response that creates, changes, runs or reviews a project/script MUST s
 The AI MUST distinguish repository-observed facts, locally executed facts, owner-reported facts, model inference and unverified assumptions. It MUST NOT state that a file was created, a test was run, a process completed, a branch was pushed or a result was verified without the evidence required for that exact claim.
 
 **SWYDDWYS alignment:** This procedure applies declaration, prior authority, evidence and independent-verification controls to file creation and Python execution. The available SWYDDWYS source supplied for this procedure is marked draft/not frozen; this section does not falsely claim that the separate draft has been ratified as an Axi0mPr1me authority.
+
+
+
+### 17.16 Cross-platform Python applications and operator menus
+
+This rule applies to Python applications intended for Windows, macOS, Linux and Android / Termux.
+
+1. Use one Python implementation where the Python standard library can perform the work. Do not create separate OS-specific copies merely to provide different launch instructions.
+2. State the minimum supported Python version and identify each OS-specific wrapper separately. A PowerShell bootstrap is Windows-specific; it does not make the Python application Windows-only.
+3. A generic first-launch interface MUST detect the actual host OS, display the detected OS in plain language, ask the operator to confirm it, and offer explicit alternatives when detection is incorrect.
+4. A manually selected OS profile is a display/operator selection only. It MUST NOT pretend to emulate another OS or be recorded as proof that the selected OS was executed.
+5. Capture the actual runtime platform and Python version in the run manifest. Keep actual detection separate from any manually selected display profile.
+6. Preserve direct command-line operation for automation. A menu MUST dispatch to the same validated command handlers; it MUST NOT implement weaker duplicate paths.
+7. Do not install packages automatically. Use the declared interpreter and standard library unless a separately authorised dependency is required.
+8. Test each OS on which compatibility is claimed. A successful Linux run does not prove Windows, macOS or Android / Termux compatibility. Android / Termux requires an actual Termux execution.
+9. Use argument arrays and subprocess with shell disabled where child processes are required. Avoid assumptions about drive letters, path separators, executable names, shells or temporary-directory locations.
+10. Record an OS-specific failure as an evidence result; do not silently fall back to another interpreter or platform.
+
+The PRIME STEST Python harness is Item 031. Its generic menu is part of that existing file; no separate numbered launcher is required. Item 030 remains the optional Windows PowerShell wrapper.
 
 **End of Section 17.**

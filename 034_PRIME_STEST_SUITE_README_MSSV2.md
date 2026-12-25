@@ -2,7 +2,7 @@
 
 **File ID:** 034
 **Canonical filename:** `034_PRIME_STEST_SUITE_README_MSSV2.md`  
-**Version:** 1.0.0  
+**Version:** 1.1.0  
 **Status:** TEST_ONLY — harness and source-derived test corpus; not a production qualification certificate  
 **Project:** Axi0mPr1me  
 **Repository:** `RalphCraythorne/Axi0mPr1me`  
@@ -14,7 +14,7 @@
 **Local absolute path:** NOT_AVAILABLE until the owner checks out the branch.  
 **Git relative path:** `034_PRIME_STEST_SUITE_README_MSSV2.md`  
 **Publication status:** Pending final remote read-back at creation.  
-**Dependencies:** Python 3.11+, Git, Windows PowerShell 5.1 for the bootstrap; Python standard library only.  
+**Dependencies:** Python 3.11+ and the Python standard library. Git is required for source-commit reporting and the optional Windows bootstrap. Windows PowerShell 5.1 is required only for Item 030.  
 **Related files:** 030–033 and 035–037 in this branch.
 
 ## 1. Purpose and scope
@@ -73,94 +73,135 @@ The harness statically encodes the following Item 005 v2.0.0 contracts:
 
 The checks in 031 prove static agreement with these encoded specification values. They do not prove live dispatch, event persistence, a signed artefact registry or a qualified production system.
 
-## 5. Installation and first execution (Windows)
+## 5. Cross-platform installation and first launch
 
-1. Clone or fetch `RalphCraythorne/Axi0mPr1me`.
-2. Check out `work/prime-stest-suite-v1-20261225`.
-3. Ensure the working tree is clean and the local branch head equals the remote branch head.
-4. Open Windows PowerShell 5.1 in the repository root.
-5. Run:
+The Python harness in Item 031 is the primary entry point. It uses the Python standard library and is intended to run on Windows, macOS, Linux and Android / Termux. No PowerShell installation is required to run Item 031. Item 030 is an optional Windows PowerShell 5.1 bootstrap and evidence wrapper; it is not the cross-platform program.
 
-```powershell
+### 5.1 Get the repository source
+
+Check out the authorised Axi0mPr1me branch containing Items 030–037. Keep the files together in the repository root because Item 031 locates the catalogue, receipt verifier and unit tests relative to its own file. Do not rename or move numbered files. Do not run from a partial source copy missing required package files.
+
+### 5.2 Start the generic menu
+
+From the repository root, use the command appropriate to the installed Python launcher.
+
+**Windows PowerShell / Command Prompt**
+
+~~~powershell
+py -3.11 .\031_PRIME_STEST_SUITE_MSSV2.py
+~~~
+
+or:
+
+~~~powershell
+python .\031_PRIME_STEST_SUITE_MSSV2.py
+~~~
+
+**macOS**
+
+~~~bash
+python3 ./031_PRIME_STEST_SUITE_MSSV2.py
+~~~
+
+**Linux**
+
+~~~bash
+python3 ./031_PRIME_STEST_SUITE_MSSV2.py
+~~~
+
+**Android / Termux**
+
+~~~bash
+python ./031_PRIME_STEST_SUITE_MSSV2.py
+~~~
+
+At launch, the program prints the detected operating system and asks whether it is correct. Answer Y to confirm. Answer N to choose a display profile from Windows, macOS, Linux, Android, Android / Termux, or Other / unknown.
+
+A manually selected profile changes only the menu's display label. It does not emulate another operating system, alter Python behaviour or count as a compatibility test. The run manifest records the actual detected platform and Python version separately.
+
+The menu can also be opened explicitly:
+
+~~~bash
+python 031_PRIME_STEST_SUITE_MSSV2.py menu
+~~~
+
+The generic menu exposes the existing tester functions:
+
+| Menu option | What it does | Expected side effects |
+|---|---|---|
+| 1 | Validate all 57 catalogue definitions and the static MSSV2 architecture contract | Read-only; prints validation report |
+| 2 | Run the standard-library unit and contract test file | Creates temporary test files only |
+| 3 | Run the bounded harness self-test and create run evidence | Creates a unique output directory under the OS temporary directory |
+| 4 | Run the 57-case catalogue against a selected SUT adapter | Calls the selected adapter; may use a network/service; requires the operator to type RUN after the warning |
+| 5 | Verify an existing receipts.jsonl file with the separate verifier | Reads the chosen receipt file; prints verification result |
+| 6 | Compare two prior harness self-test runs | Reads both run directories; prints comparison |
+| 7 | Package an evidence directory into a ZIP | Creates the chosen ZIP path; refuses to overwrite an existing file |
+| 8 | Run the bounded L-1 local child-process termination check | Starts and terminates a disposable child process |
+| 9 | Run the bounded L-2 local TCP streaming check | Opens a loopback TCP socket and transfers a synthetic payload |
+| 10 | Run the bounded L-3 structured semantic contract check | Runs finite synthetic proposition cases only |
+| 0 | Exit | No further operation |
+
+The menu does not automatically install dependencies, contact a PRIME endpoint, run a live adapter or write to the production ledger. Adapter execution is a separate, explicitly authorised operation.
+
+### 5.3 Direct command-line operation
+
+The menu is optional. The existing command line remains available for automation and scripted runs.
+
+~~~bash
+python -B 031_PRIME_STEST_SUITE_MSSV2.py validate --strict
+python -B 035_PRIME_STEST_UNIT_TESTS_MSSV2.py
+python -B 031_PRIME_STEST_SUITE_MSSV2.py self-test --out-root /path/to/new/self-test-output
+~~~
+
+On Windows, use py -3.11 or the verified python.exe path instead of python. On macOS and Linux, use the verified python3 executable. On Termux, use the verified python executable. Choose output directories that do not already exist; the harness refuses to overwrite prior run evidence.
+
+For the optional Windows preflight, isolated virtual environment and ZIP evidence wrapper only:
+
+~~~powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\030_PRIME_STEST_SUITE_BOOTSTRAP.ps1
-```
-
-Default mode is `SelfTest`. The script checks the repository identity, branch, Items 001 and 002, required tree entries, Python version and source hashes before it creates an isolated venv. It does not install third-party packages.
-
-It then:
-
-1. Compiles every supplied Python source using Python's `compile()` without writing `.pyc` files into the checkout.
-2. Runs strict catalogue and static architecture validation.
-3. Runs the unit/contract tests.
-4. Executes the harness self-test twice in separate clean output directories.
-5. Compares stable verdict projections.
-6. independently verifies both receipt files with 033.
-7. Verifies that the Git HEAD, source hashes and clean worktree are unchanged.
-8. Writes a JSON manifest and a ZIP evidence package under `%TEMP%`.
-
-Expected output includes an evidence directory and a sibling `.zip` archive. Preserve both. The script exit code describes whether the harness execution completed. See the manifest for every command and exit code.
+~~~
 
 ## 6. Run the suite against a real PRIME adapter
 
 The actual runtime/adapter must be available and explicitly wired by the owner. This repository snapshot does not contain a proven live 39-engine adapter. Do not use fixture adapters as production results.
 
-Create or identify an importable adapter exposing a callable with this interface:
+Create or identify an importable adapter exposing this interface:
 
-```python
+~~~python
 run(text: str, *, session_id: str, turn_seq: int, reset_scope: bool, **kwargs) -> dict
-```
+~~~
 
-The adapter must return a JSON-serialisable dictionary. For the current adapter contract, it must supply non-empty trace and engine version values. It must report processed payload hash/byte count only when the runtime can substantiate those values; do not manufacture metadata.
+The adapter must return a JSON-serialisable dictionary and provide non-empty trace and engine-version values where the runtime can substantiate them. It must report processed-payload hashes and byte counts only when the runtime can substantiate those values. Do not manufacture metadata.
 
-Run from the repository root:
+Direct CLI example after the owner selects and authorises a TEST_ONLY adapter:
 
-```powershell
-.\030_PRIME_STEST_SUITE_BOOTSTRAP.ps1 `
-  -Mode Target `
-  -Adapter "my_prime_adapter:run" `
-  -AdapterPath "C:\Path\To\Your\PrimeAdapter" `
-  -RunStress `
-  -MaxStressIterations 100 `
-  -CallTimeoutSeconds 30
-```
-
-`MaxStressIterations` caps the declared stress count per test. If the cap is below a test's requested iterations, the stress result is explicitly PARTIAL. Increase it only when the target can safely tolerate the load.
-
-Alternatively, configure the supplied HTTP template using environment variables and select it explicitly:
-
-```powershell
-$env:PRIME_STEST_ENDPOINT = 'https://your-approved-prime-test-endpoint/analyze'
-$env:PRIME_STEST_HTTP_TIMEOUT_S = '20'
-# Optional; never put the token in source code or a command history:
-$env:PRIME_STEST_TOKEN = '<set through your approved secret handling>'
-
-.\030_PRIME_STEST_SUITE_BOOTSTRAP.ps1 `
-  -Mode Target `
-  -Adapter "037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2:run" `
-  -AdapterPath (Get-Location).Path
-```
-
-The endpoint path, authentication and response shape must be adapted to the actual runtime contract. No endpoint is assumed. Use TEST_ONLY credentials/data and an isolated test environment.
-
-### Direct Python commands
-
-```powershell
-python -B .\031_PRIME_STEST_SUITE_MSSV2.py validate --strict
-python -B .\035_PRIME_STEST_UNIT_TESTS_MSSV2.py
-python -B .\031_PRIME_STEST_SUITE_MSSV2.py self-test --out-root .\TEMP_SELF_TEST_1
-python -B .\031_PRIME_STEST_SUITE_MSSV2.py self-test --out-root .\TEMP_SELF_TEST_2
-python -B .\031_PRIME_STEST_SUITE_MSSV2.py compare --run1 .\TEMP_SELF_TEST_1 --run2 .\TEMP_SELF_TEST_2
-
-# Only after wiring a real TEST_ONLY adapter:
-python -B .\031_PRIME_STEST_SUITE_MSSV2.py run `
-  --adapter my_prime_adapter:run `
-  --out-root .\TEMP_SUT_RUN `
-  --stress `
-  --max-stress-iters 100 `
+~~~bash
+python -B 031_PRIME_STEST_SUITE_MSSV2.py run \
+  --adapter my_prime_adapter:run \
+  --out-root /path/to/new/sut-evidence \
   --call-timeout-s 30
-```
+~~~
 
-Choose output directories that do not already exist. The harness refuses to overwrite existing evidence directories/files.
+For a module outside the repository, add its containing directory to PYTHONPATH before launching Python, or use the generic menu's optional adapter-directory prompt. Use only TEST_ONLY endpoints, credentials and data. Do not point the harness at production without explicit owner authority.
+
+The HTTP template is opt-in. Configure it only after verifying the intended test endpoint, authentication and response contract:
+
+~~~bash
+export PRIME_STEST_ENDPOINT="https://your-approved-test-endpoint/analyze"
+export PRIME_STEST_HTTP_TIMEOUT_S="20"
+# Set PRIME_STEST_TOKEN through an approved secret manager or environment mechanism.
+python -B 031_PRIME_STEST_SUITE_MSSV2.py run \
+  --adapter 037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2:run \
+  --out-root /path/to/new/http-test-evidence
+~~~
+
+On Windows, set the same environment variables using the approved Windows secret-handling method. No endpoint is assumed or contacted by menu launch, platform detection, validation, unit tests or harness self-test.
+
+### 6.1 Stress and raw-output controls
+
+Stress execution is opt-in. Add --stress only after the target owner authorises the expected load. Use --max-stress-iters to bound the run; a lower cap than the source request is reported as PARTIAL. The harness caps worker processes at 16.
+
+Raw inputs and outputs are not saved unless --include-raw is supplied. They may contain private or sensitive data. Review the output handling and storage location before enabling this option.
 
 ## 7. Evidence artifacts to return
 

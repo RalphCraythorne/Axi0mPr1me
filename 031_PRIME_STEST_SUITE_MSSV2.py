@@ -3,10 +3,10 @@
 # CANONICAL FILENAME: 031_PRIME_STEST_SUITE_MSSV2.py
 # TITLE: PRIME STEST Suite — MSSV2 Specification and Runtime Assurance Harness
 # PURPOSE: Validate the source-derived reasoning catalogue, check Axi0mPr1me MSSV2 structural contracts,
-#          execute bounded adapter tests, perform nine negative controls, and collect reproducible evidence.
+#          execute bounded adapter tests, perform nine negative controls, collect reproducible evidence,
 # FILE TYPE / FORMAT: Python 3 source
-# VERSION: 1.0.0
-# STATUS: TEST_ONLY / IMPLEMENTED CANDIDATE; NOT A PRODUCTION QUALIFICATION AUTHORITY
+# VERSION: 1.1.0
+# STATUS: TEST_ONLY / CROSS-PLATFORM INTERACTIVE AND CLI HARNESS; NOT A PRODUCTION QUALIFICATION AUTHORITY
 # PROJECT: Axi0mPr1me
 # OWNER: Ralph Craythorne
 # CREATED DATE: 2026-12-25
@@ -25,11 +25,11 @@
 # GIT COMMIT: Base inspected commit ba9c222408260618e626bd505e717427e04a34d3; publication commit is recorded in Item 006.
 # GIT PUBLICATION STATUS: PENDING READ-BACK
 # DEPENDENCIES: Python 3.11+; standard library only. No third-party packages.
-# WHAT THIS FILE DOES: Validates the catalogue and MSSV2 static contract; runs SUT adapter tests; performs bounded
-#                      self-tests for the harness; collects append-only run evidence; never writes to the PRIME ledger.
+# WHAT THIS FILE DOES: Provides OS-aware operator launch/menu; validates the catalogue and MSSV2 static contract;
+#                      runs bounded harness tests or an explicitly selected SUT adapter; collects evidence; never writes to the PRIME ledger.
 # WHAT EACH PART DOES: Constants encode ratified structural contracts; validation checks schema/catalogue; adapter
 #                      functions call the explicitly selected target; assurance tests cover L-1/L-2/L-3 within scope;
-#                      receipt functions create hash-sealed test records; CLI controls bounded execution.
+#                      receipt functions create hash-sealed test records; menu and CLI control bounded execution.
 # FILES CREATED OR MODIFIED: Runtime evidence only under the explicitly supplied output directory; never modifies source.
 # FILES READ: This file, 032 catalogue, 033 independent receipt verifier, optional adapter source.
 # FILES NEVER TOUCHED: Item 028; main branch; production ledger; signing keys; local-only worktrees; unrelated repositories.
@@ -37,16 +37,18 @@
 #               local loopback TCP and temporary evidence. No external endpoint is contacted by default.
 # SECURITY / CREDENTIAL RULES: No credentials are embedded or logged. Do not use a production adapter without
 #                              authorization. Evidence may contain adapter outputs; protect the output directory.
-# VALIDATION / TESTS: `validate`, `self-test`, `run`, `verify`, `compare`, `l1-test`, `l2-test`, `l3-test`.
+# VALIDATION / TESTS: OS detection/menu confirmation; `validate`, `self-test`, `run`, `verify`, `compare`, `l1-test`, `l2-test`, `l3-test`.
 # KNOWN LIMITATIONS: Does not prove arbitrary external AI reliability, defect taxonomy exhaustiveness, arbitrary
 #                    thread termination, remote-network streaming, universal semantic equivalence, live 39-engine
 #                    dispatch, signed production matrix, seven-gate production promotion, or VERIFIED1 qualification.
 # RELATED AUTHORITIES: Items 001, 002 (especially §3 and §6), 005 MSSV2 v2.0.0, 006, 007, 009.
-# REVISION HISTORY: 1.0.0 — initial owner-requested PRIME STEST implementation candidate.
+# REVISION HISTORY: 1.1.0 — add cross-platform OS detection/confirmation and generic interactive menu; preserve CLI.
 # -----------------------------------------------------------------------------
-"""PRIME STEST Suite v1.0.0 — MSSV2-aligned, standard-library-first assurance harness.
+"""PRIME STEST Suite v1.1.0 — MSSV2-aligned, standard-library-first cross-platform assurance harness.
 
 All SUT-facing execution is opt-in through `run --adapter module:function`.
+With no arguments, an interactive menu detects the operating system, asks the operator to confirm or select a display profile, and exposes the existing test commands.
+A manually selected profile is display-only; it does not emulate an operating system. Run evidence records the actual detected platform.
 `self-test` proves only bounded harness behaviours and its own enumerated controls.
 """
 from __future__ import annotations
@@ -74,7 +76,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Callable
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 SUITE_ID = "PRIME-STEST-MSSV2"
 STATUSES = {
     "PASS", "FAIL", "NOT_TESTED", "UNKNOWN", "NOT_PROVED", "BLOCKED",
@@ -1205,7 +1207,7 @@ def run_suite(catalogue_path: Path, adapter_spec: str, out_root: Path, run_stres
         "started_utc": started, "finished_utc": utc_now(), "status": overall,
         "execution_profile": "TEST_ONLY", "adapter": adapter_spec,
         "source_commit": _git_commit(Path(__file__).resolve().parent),
-        "python": sys.version, "platform": platform.platform(), "host": platform.node(),
+        "python": sys.version, "platform": platform.platform(), "platform_detection": detect_platform(), "host": platform.node(),
         "catalogue_path": str(catalogue_path), "catalogue_hash": sha256_bytes(catalogue_path.read_bytes()),
         "catalogue_test_specs": len(catalogue["tests"]), "test_specs": len(all_reports),
         "selection": only_test_id or "ALL", "calls": total_calls,
@@ -1664,13 +1666,237 @@ def package_evidence(run_dir: Path, zip_path: Path) -> Path:
     return zip_path
 
 
+
+# ---------------------- Cross-platform operator menu -----------------------
+PLATFORM_PROFILE_CHOICES = (
+    ("windows", "Windows"),
+    ("macos", "macOS"),
+    ("linux", "Linux"),
+    ("android", "Android"),
+    ("termux", "Android / Termux"),
+    ("other", "Other / unknown"),
+)
+
+
+def detect_platform() -> dict[str, Any]:
+    """Return observable host details; distinguish Termux from generic Linux."""
+    system_name = platform.system() or "Unknown"
+    prefix = os.environ.get("PREFIX", "").lower()
+    termux_detected = bool(
+        os.environ.get("TERMUX_VERSION")
+        or os.environ.get("TERMUX_APK_RELEASE")
+        or "com.termux" in prefix
+        or "/data/data/com.termux/" in prefix
+    )
+    android_detected = bool(
+        termux_detected
+        or sys.platform == "android"
+        or hasattr(sys, "getandroidapilevel")
+        or os.environ.get("ANDROID_ROOT")
+        or os.environ.get("ANDROID_DATA")
+    )
+    if termux_detected:
+        platform_id, label = "termux", "Android / Termux"
+    elif android_detected:
+        platform_id, label = "android", "Android"
+    elif system_name.lower() == "windows":
+        platform_id, label = "windows", "Windows"
+    elif system_name.lower() == "darwin":
+        platform_id, label = "macos", "macOS"
+    elif system_name.lower() == "linux":
+        platform_id, label = "linux", "Linux"
+    else:
+        platform_id, label = "other", "Other / unknown"
+    return {
+        "id": platform_id,
+        "label": label,
+        "system": system_name,
+        "release": platform.release(),
+        "machine": platform.machine(),
+        "python_version": sys.version.split()[0],
+        "android_detected": bool(android_detected),
+        "termux_detected": bool(termux_detected),
+    }
+
+
+def confirm_platform_profile(input_fn=None, output_fn=None) -> dict[str, Any]:
+    """Confirm detection or select a display profile without emulating another OS."""
+    read_input = input if input_fn is None else input_fn
+    write_output = print if output_fn is None else output_fn
+    detected = detect_platform()
+    write_output("Operating system detected: " + detected["label"])
+    write_output("System: " + detected["system"] + " " + detected["release"])
+    answer = read_input("Is this correct? [Y/n]: ").strip().lower()
+    selected_id = detected["id"]
+    selected_label = detected["label"]
+    selection_source = "DETECTED_CONFIRMED"
+    if answer in {"n", "no"}:
+        write_output("Select the correct display profile:")
+        for index, (_, label) in enumerate(PLATFORM_PROFILE_CHOICES, start=1):
+            write_output(f"  {index}. {label}")
+        while True:
+            choice = read_input("Choose 1-6, or Q to keep detection: ").strip().lower()
+            if choice in {"q", "quit", "cancel"}:
+                selection_source = "DETECTED_RETAINED"
+                break
+            if choice.isdigit() and 1 <= int(choice) <= len(PLATFORM_PROFILE_CHOICES):
+                selected_id, selected_label = PLATFORM_PROFILE_CHOICES[int(choice) - 1]
+                selection_source = "OPERATOR_SELECTED_DISPLAY_PROFILE"
+                break
+            write_output("Invalid selection. Enter a number from 1 to 6, or Q.")
+    elif answer not in {"", "y", "yes"}:
+        write_output("Unrecognised answer; keeping the detected platform.")
+        selection_source = "DETECTED_RETAINED"
+    if selection_source == "OPERATOR_SELECTED_DISPLAY_PROFILE":
+        write_output("Selected display profile: " + selected_label)
+        write_output("This selection does not emulate or change the operating system.")
+    else:
+        write_output("Confirmed display profile: " + selected_label)
+    return {
+        "detected": detected,
+        "selected_id": selected_id,
+        "selected_label": selected_label,
+        "selection_source": selection_source,
+    }
+
+
+def _menu_default_output_root(label: str) -> Path:
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    return Path(tempfile.gettempdir()) / (
+        "PRIME_STEST_" + label + "_" + stamp + "_" + uuid.uuid4().hex[:8]
+    )
+
+
+def _menu_path_prompt(prompt: str, default: Path, input_fn) -> Path:
+    entered = input_fn(f"{prompt} [{default}]: ").strip()
+    return Path(entered).expanduser() if entered else default
+
+
+def _menu_run_command(command_args: list[str], output_fn) -> int:
+    output_fn("COMMAND: " + " ".join(command_args))
+    result = main(command_args)
+    output_fn("COMMAND_EXIT_CODE=" + str(result))
+    return result
+
+
+def interactive_menu(input_fn=None, output_fn=None) -> int:
+    """Expose existing CLI operations through one OS-neutral interactive menu."""
+    read_input = input if input_fn is None else input_fn
+    write_output = print if output_fn is None else output_fn
+    try:
+        profile = confirm_platform_profile(read_input, write_output)
+        write_output("")
+        write_output("PRIME STEST — GENERIC OPERATOR MENU")
+        write_output("Display profile: " + profile["selected_label"])
+        write_output("The menu is shared by Windows, macOS, Linux and Android / Termux.")
+        write_output("")
+        while True:
+            write_output(" 1. Validate the 57-case catalogue and MSSV2 architecture")
+            write_output(" 2. Run the standard-library unit and contract tests")
+            write_output(" 3. Run the bounded harness self-test and create evidence")
+            write_output(" 4. Run the catalogue against an explicitly selected SUT adapter")
+            write_output(" 5. Verify an existing JSONL receipt file")
+            write_output(" 6. Compare two harness self-test runs")
+            write_output(" 7. Package an evidence directory into a ZIP")
+            write_output(" 8. Run the bounded L-1 child-process termination test")
+            write_output(" 9. Run the bounded L-2 local TCP streaming test")
+            write_output("10. Run the bounded L-3 structured semantic contract test")
+            write_output(" 0. Exit")
+            choice = read_input("Select an option: ").strip().lower()
+            if choice in {"0", "q", "quit", "exit"}:
+                write_output("PRIME STEST menu closed.")
+                return 0
+            if choice == "1":
+                _menu_run_command(["validate", "--strict"], write_output)
+            elif choice == "2":
+                test_file = Path(__file__).resolve().with_name("035_PRIME_STEST_UNIT_TESTS_MSSV2.py")
+                command = [sys.executable, "-B", str(test_file)]
+                write_output("COMMAND: " + " ".join(command))
+                completed = subprocess.run(command, cwd=str(test_file.parent), check=False)
+                write_output("UNIT_TEST_EXIT_CODE=" + str(completed.returncode))
+            elif choice == "3":
+                out_root = _menu_path_prompt(
+                    "Evidence output root", _menu_default_output_root("SELFTEST"), read_input
+                )
+                _menu_run_command(["self-test", "--out-root", str(out_root)], write_output)
+            elif choice == "4":
+                adapter = read_input("Adapter callable (module:function): ").strip()
+                if not adapter or ":" not in adapter:
+                    write_output("BLOCKED: enter an importable module:function adapter.")
+                    continue
+                adapter_path = read_input(
+                    "Optional directory containing the adapter module [blank for current Python path]: "
+                ).strip()
+                out_root = _menu_path_prompt(
+                    "Evidence output root", _menu_default_output_root("SUT"), read_input
+                )
+                stress_answer = read_input("Run the declared bounded stress phase? [y/N]: ").strip().lower()
+                write_output("WARNING: this calls the selected adapter and may contact an external service.")
+                write_output("Use only an explicitly authorised TEST_ONLY endpoint and data.")
+                confirmation = read_input("Type RUN to authorise this adapter execution: ").strip()
+                if confirmation != "RUN":
+                    write_output("BLOCKED: adapter execution was not authorised.")
+                    continue
+                args = ["run", "--adapter", adapter, "--out-root", str(out_root),
+                        "--call-timeout-s", "30"]
+                if stress_answer in {"y", "yes"}:
+                    args.extend(["--stress", "--max-stress-iters", "1000"])
+                original_path = list(sys.path)
+                try:
+                    if adapter_path:
+                        adapter_dir = str(Path(adapter_path).expanduser().resolve())
+                        if not Path(adapter_dir).is_dir():
+                            write_output("BLOCKED: adapter directory does not exist.")
+                            continue
+                        sys.path.insert(0, adapter_dir)
+                    _menu_run_command(args, write_output)
+                finally:
+                    sys.path[:] = original_path
+            elif choice == "5":
+                receipts = read_input("Path to receipts.jsonl: ").strip()
+                if not receipts:
+                    write_output("BLOCKED: receipt path was not supplied.")
+                    continue
+                _menu_run_command(["verify", "--receipts", receipts], write_output)
+            elif choice == "6":
+                run1 = read_input("Path to first self-test run directory: ").strip()
+                run2 = read_input("Path to second self-test run directory: ").strip()
+                if not run1 or not run2:
+                    write_output("BLOCKED: both run directories are required.")
+                    continue
+                _menu_run_command(["compare", "--run1", run1, "--run2", run2], write_output)
+            elif choice == "7":
+                run_dir = read_input("Evidence run directory to package: ").strip()
+                if not run_dir:
+                    write_output("BLOCKED: evidence directory was not supplied.")
+                    continue
+                source_path = Path(run_dir).expanduser()
+                default_zip = source_path.with_name(source_path.name + ".zip")
+                zip_path = _menu_path_prompt("ZIP output path", default_zip, read_input)
+                _menu_run_command(["package-evidence", "--run-dir", run_dir, "--zip", str(zip_path)], write_output)
+            elif choice == "8":
+                _menu_run_command(["l1-test"], write_output)
+            elif choice == "9":
+                size_text = read_input("Payload bytes [2000001]: ").strip() or "2000001"
+                _menu_run_command(["l2-test", "--bytes", size_text], write_output)
+            elif choice == "10":
+                _menu_run_command(["l3-test"], write_output)
+            else:
+                write_output("Invalid option. Choose a number from 0 to 10.")
+    except (EOFError, KeyboardInterrupt):
+        write_output("\nBLOCKED: operator ended the interactive session.")
+        return 130
+
+
+
 def _default_catalogue() -> Path:
     return Path(__file__).resolve().with_name("032_PRIME_STEST_CATALOGUE_MSSV2.json")
 
 
 def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="PRIME STEST Suite v1.0.0")
+    parser = argparse.ArgumentParser(description="PRIME STEST Suite v1.1.0")
     sub = parser.add_subparsers(dest="command", required=True)
+    sub.add_parser("menu", help="launch the cross-platform OS-aware interactive menu")
     p = sub.add_parser("validate", help="validate the 57-test source catalogue and MSSV2 static contract")
     p.add_argument("--catalogue", type=Path, default=_default_catalogue())
     p.add_argument("--strict", action="store_true", default=True)
@@ -1706,8 +1932,16 @@ def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 
 
 def main(argv: list[str] | None = None) -> int:
-    args = _parse_args(argv)
+    command_args = list(sys.argv[1:] if argv is None else argv)
+    if not command_args:
+        if sys.stdin.isatty():
+            return interactive_menu()
+        print("No command supplied and stdin is not interactive. Run menu or --help for CLI usage.", file=sys.stderr)
+        return 2
+    args = _parse_args(command_args)
     try:
+        if args.command == "menu":
+            return interactive_menu()
         if args.command == "validate":
             catalogue = load_catalogue(args.catalogue)
             cat_result = validate_catalogue(catalogue, strict=args.strict)

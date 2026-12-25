@@ -426,3 +426,23 @@ Conflict closed: Item 001 previously marked Item 012 EXTERNAL — NOT IN GIT; ch
 - Validation: source blob identities and branch state were checked before writing; full proposed text was built from the exact fetched files. This documentation change does not run Python, execute PRIME, test the new procedure on a Windows machine, or prove local Windows configuration. Git blob/commit/tree/read-back checks are recorded separately after publication.
 - Files and systems not touched: main branch; Item 005; Item 009; Items 038–042; production runtime/data; local Windows filesystem; local Python installations; owner device evidence.
 - Status: RULES TEXT AUTHORED; GIT PUBLICATION AND READ-BACK PENDING; WINDOWS EXECUTION NOT_TESTED; PRIME PRODUCTION QUALIFICATION UNCHANGED.
+
+
+## 2.20 Cross-platform PRIME STEST operator experience and bootstrap correction
+
+- Change ID: CHG-030.
+- Date / timezone: 2026-12-25 / Africa/Johannesburg.
+- Source / owner instruction: owner request to finish the existing semantic tester as one Python application for Windows, macOS, Linux and Android / Termux, with OS detection/confirmation and a generic launch menu.
+- Repository / target branch / starting commit: RalphCraythorne/Axi0mPr1me; work/prime-stest-suite-v1-20261225; d8608516bce0c95cdf11c359e1fc73c93ff7fea5.
+- Branch review: Items 031, 034 and 035 were compared against work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2 and their blob identities matched. The target recursive tree was complete (truncated=false; 173 entries). The target branch is the head of open draft PR #20. The existing 030–037 package is being amended; no new numbered identity is allocated.
+- Before: Item 031 exposed only required CLI subcommands; it had no generic first-launch OS confirmation/menu. Item 034 documented a Windows-first launch. Item 030 hard-coded Item 001's next available number as 038, a stale preflight condition after the existing register advanced.
+- After: Item 031 v1.1.0 detects Windows, macOS, Linux, Android and Android / Termux; displays the detected OS; asks the operator to confirm or select a display profile; and starts a generic menu when run without command-line arguments in an interactive terminal. The menu dispatches to the existing CLI handlers. A manual profile is display-only and cannot simulate another OS. Existing CLI commands remain available. Run manifests record actual detected platform details.
+- Supporting changes: Item 035 v1.1.0 adds OS-detection and profile-selection tests; Item 034 v1.1.0 documents launch commands on all four OS families; Item 030 v1.0.1 reads Item 001's current next-number value rather than assuming 038; Item 002 v1.1.1 §17.16 defines cross-platform Python/menu rules.
+- Files changed: 000_PROJECT_HISTORY.md; 002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md; 006_CHANGE_AND_WHY_REGISTER.md; 030_PRIME_STEST_SUITE_BOOTSTRAP.ps1; 031_PRIME_STEST_SUITE_MSSV2.py; 034_PRIME_STEST_SUITE_README_MSSV2.md; 035_PRIME_STEST_UNIT_TESTS_MSSV2.py.
+- Impact: Item 000 UPDATED; Item 001 NOT_CHANGED (no number or file identity allocated); Item 002 UPDATED; Item 005 NOT_CHANGED; Item 006 UPDATED; Items 030, 031, 034 and 035 UPDATED; Items 032, 033, 036 and 037 NOT_CHANGED. Items 038–042 are outside this semantic-tester change and remain unchanged.
+- Validation: source patches were constructed from exact target-branch file read-back. Runtime tests, CI, Windows PowerShell execution and actual Android / Termux execution remain PENDING until their own outputs are observed and retained. Selecting a platform display profile is not a platform test.
+- Side effects / non-claims: menu launch, platform detection, catalogue validation, unit tests and harness self-test do not call an adapter. Only the explicit SUT-adapter menu option can invoke the selected adapter; it displays a warning and requires the operator to type RUN. No packages are installed. No production endpoint, production ledger or PRIME runtime is invoked by this source change. No production qualification changes.
+- Files and systems not touched: Item 001, Item 005, Items 032–033, 036–037, Items 038–042, reserved Items 028 and 029, production data, signing keys and local device files.
+- Why: provide one standard-library Python STEST interface across target operating systems, expose the existing test capabilities through an operator menu, and remove the stale Windows-bootstrap number assertion without consuming another file identity.
+- Publication: pending commit and remote read-back.
+- Status: SOURCE UPDATE PREPARED; RUNTIME / PLATFORM VALIDATION PENDING; LIVE PRIME ADAPTER NOT_TESTED; PRODUCTION QUALIFICATION UNCHANGED.
