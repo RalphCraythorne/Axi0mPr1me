@@ -144,7 +144,7 @@
     "projects/PRIME-STEST/PROJECT_REGISTER.json (read before retirement)"
   ],
   "tests": {
-    "final_consolidation_head_CI": "NOT_RUN; PR not yet opened",
+    "final_consolidation_head_CI": "IN_PROGRESS at PR creation; repository change-control run 51832313235; PRIME STEST cross-platform run 51832313250",
     "existing_STEST_CI": "SUCCESS on recorded prior commits only; see Item 006 and Item 009",
     "phase2_v0_2_1_regression": "NOT_RUN",
     "phase2_Step_B": "BLOCKED",
@@ -165,5 +165,13 @@
     "No production data, signing keys or production ledger accessed",
     "No runtime tests executed"
   ],
-  "status": "DOCUMENTATION_AND_BRANCH_CONSOLIDATION; FINAL_CI_PENDING; PHASE2_TESTS_NOT_RUN; PRODUCTION_NOT_QUALIFIED"
+  "status": "DOCUMENTATION_AND_BRANCH_CONSOLIDATION; PR_21_OPEN; CURRENT_HEAD_CI_IN_PROGRESS; PHASE2_TESTS_NOT_RUN; PRODUCTION_NOT_QUALIFIED",
+  "pull_request": {
+    "number": 21,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/21",
+    "state": "OPEN",
+    "base": "main",
+    "head_branch": "work/axiomprime/project-consolidation-item-043-20261225",
+    "head_commit_at_creation": "82e63260f70f9358d0eb96609c7090c8b0604877"
+  }
 }
