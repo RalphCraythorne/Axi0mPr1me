@@ -437,3 +437,22 @@ Conflict closed: Item 001 previously marked Item 012 EXTERNAL — NOT IN GIT; ch
 - The commits are unsigned; GitHub commit verification reports unsigned. No cryptographic author identity or signed approval is claimed.
 - The initial r1 branch remains present as a superseded audit trail and was not deleted. The open draft PR #20 branch was not modified. No PR was opened for r2, and no merge or main-branch update occurred.
 - Tests remain NOT_RUN; Step B remains BLOCKED; Phase 2 remains PARTIAL / TEST_ONLY; production remains NOT_QUALIFIED.
+
+
+## 2.21 Addendum: historical Phase 2 documentation preservation correction
+
+A read-back comparison identified that the first r2 publication had replaced rather than appended to four existing Phase 2 companion documents. This was corrected before treating the branch as final. The original contents were restored from the PR #20 base branch and the current review material was appended without deleting the historical text.
+
+Restored-and-appended files:
+- docs/phase2/IMPLEMENTATION_PHASE_PLAN.md — original 53-line plan retained, current authority and static review appended.
+- docs/phase2/RECORD_HASH_FRAMING_DECISION.md — original 43-line candidate decision retained, source reconciliation appended.
+- docs/phase2/RECONCILIATION_AND_AMENDMENT_REGISTER.md — original 67-line register retained, current authority addendum appended.
+- docs/PHASE2_FOUNDATION_0_2_0_GIT_HANDOVER.md — original 103-line handover retained, current source review appended.
+
+Restoration commits, in order:
+- cd6c4c10aaecf43768bd5bef494b7da63a90833d
+- 84be1aa3eba6e0681799f1a473d32b0914892d18
+- d42d94e634f3f86e5cdda05390fee5b2d19b2317
+- c49aae6976919ef6b3e34f412a03a93d0e4d4ac5
+
+The earlier replacement state is preserved in branch commit history; the final tree contains the complete original text plus append-only addenda. No test or Step B execution was run. Current branch head after restoration: c49aae6976919ef6b3e34f412a03a93d0e4d4ac5.
