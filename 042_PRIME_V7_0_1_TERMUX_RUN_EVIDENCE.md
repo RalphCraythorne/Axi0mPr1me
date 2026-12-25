@@ -20,8 +20,8 @@
 # GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
 # GIT BRANCH: work/prime-stest-suite-v1-20261225
 # GIT RELATIVE PATH: 042_PRIME_V7_0_1_TERMUX_RUN_EVIDENCE.md
-# GIT COMMIT: Pending publication; parent ec174f48830825cfecef81e2bfe3c4441c7bf7e7
-# GIT PUBLICATION STATUS: PENDING
+# GIT COMMIT: First published in 0f2d50ec10ea3679745f724c23c678abb33aae2a; correction cd6b493dc8ee11371a9829b6d3c2c86bb67faab0; see Item 006 §2.22.
+# GIT PUBLICATION STATUS: REMOTE_READBACK_VERIFIED on OPEN PR #20; NOT_MERGED_TO_MAIN.
 # DEPENDENCIES: None; Markdown only
 # WHAT THIS FILE DOES: Records the exact owner-supplied Termux run identity, environment, per-case results, subprocess probe, receipt verification, source hashes, local evidence path, recovery history and limitations.
 # WHAT EACH PART DOES: Sections 1–7 record run identity, launcher recovery, case outcomes, process probe, receipt verifier, source hashes and evidence boundaries.
