@@ -208,3 +208,32 @@ The repository workflow initially failed when two valid historical change manife
 ### 14.2 CHG-033 verification result
 
 FND-001's multi-manifest workflow correction passed the repository change-control regression (run 51779048537). The STEST cross-platform matrix also passed on Ubuntu, Windows and macOS (run 51779048524). The finding is resolved as an automation defect and retained as a reusable lesson. This does not establish that the change-control workflow is a mandatory GitHub merge gate; required protection remains unverified. Item 031 Termux and live adapter remain NOT_TESTED.
+
+
+## 15. Nine architecture requirements integration assessment — 2026-12-25
+
+| Requirement | Specification state | Implementation state | Test/evidence state |
+|---|---|---|---|
+| Separate episode per question | V2.1.0 candidate amendment | NOT_ASSESSED | NOT_TESTED |
+| Dedicated bank per reasoning function | V2.1.0 candidate amendment | NOT_ASSESSED | NOT_TESTED |
+| Append-only banks | Existing record immutability plus V2.1.0 candidate bank amendment | Phase 2 SQLite append-only candidate is limited to its TEST_ONLY ledger; universal per-function banks NOT_IMPLEMENTED/NOT_PROVED | Phase 2 regression tests NOT_RUN |
+| Registry addresses and provenance | Existing controlled-registry/evidence-link provisions plus V2.1.0 candidate amendment | NOT_ASSESSED | NOT_TESTED |
+| Hash-chained records | Existing ARC event chain; V2.1.0 candidate adds a separate per-bank record chain | Phase 2 v0.2.1 computes candidate record identity digests but does not prove the complete required bank chain | NOT_TESTED; hash framing remains unratified |
+| No silent edits | Existing MSSV2 immutability rule | Phase 2 TEST_ONLY SQLite triggers reject record update/delete in the authored source; runtime tests NOT_RUN | NOT_TESTED for v0.2.1 candidate |
+| Candidate learning pending verification | Existing MODE 0/1 and seven-gate promotion provisions plus V2.1.0 candidate clarification | NOT_ASSESSED | NOT_TESTED |
+| Reconstruction checked against original | Existing raw-input preservation/round-trip provisions plus V2.1.0 candidate clarification | NOT_ASSESSED | NOT_TESTED |
+| Shared concepts referenced | Existing registry/link architecture plus V2.1.0 candidate clarification | NOT_ASSESSED | NOT_TESTED |
+
+**Specification state:** the detailed amendments are in the unratified V2.1.0 candidate. V2.0.0 remains the last owner-ratified specification. Item 043 is the owner-directed review package; external AI review is PREPARED / NOT_SENT.
+
+**Implementation state:** no universal episode/bank/registry/concept-reference implementation has been demonstrated. The Phase 2 v0.2.1 source is a static TEST_ONLY candidate. Its tests have not been run, Step B remains BLOCKED, and the candidate hash framing is not ratified.
+
+**Evidence boundary:** branch integration and document read-back do not prove runtime behaviour. No capability level, live PRIME qualification, production dispatch or production release is upgraded by this documentation and branch-consolidation work.
+
+## 16. Repository consolidation and master-register assessment — 2026-12-25
+
+The STEST branch and both Phase 2 branch histories have been integrated into the canonical working branch work/axiomprime/project-consolidation-item-043-20261225. The investigation branch is an exact-head duplicate of the STEST branch; the merge-record branch is identical to main; the earlier Phase 2 branch remains a superseded audit source. All source branches are retained. The merge is not yet in main.
+
+Item 001 is the single authoritative master register. The separate PRIME-STEST project-register file is retired after its contents are transferred into Item 001. The prior dotted project-local numbering proposal is not adopted. Item 000, Item 006 and Item 008 remain specialised history, change and independent-review records.
+
+**Status:** BRANCH HISTORY INTEGRATED ON WORKING BRANCH; REGISTER CONSOLIDATION RECORDED; MAIN NOT MERGED; FINAL PR/CI PENDING; EXTERNAL REVIEW NOT_SENT; PHASE 2 TESTS NOT_RUN; PRODUCTION NOT_QUALIFIED.
