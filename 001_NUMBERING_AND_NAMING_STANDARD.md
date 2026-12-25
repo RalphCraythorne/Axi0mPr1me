@@ -80,19 +80,19 @@ Every managed text/source file uses the header in Item 002. It must distinguish 
 | 027 | 027_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE002.md | Supplemental component test evidence SCE-002 | PRESENT — COMPONENT-LEVEL EVIDENCE ONLY; NOT QUALIFIED |
 | 028 | 028_SESSION_START_AND_STANDING_INSTRUCTIONS.md | Standing-instructions document | RESERVED — NOT CREATED; NO APPROVED FILE EXISTS (OWNER STATEMENT, 2026-12-23) |
 | 029 | Provisional owner-authorised Script 029 identity for Item 012 image work; canonical filename and exact purpose NOT_RECONCILED | RESERVED — PROVISIONAL; NOT CREATED; retain pending owner disposition |
-| 030 | 030_PRIME_STEST_SUITE_BOOTSTRAP.ps1 | PowerShell 5.1 preflight, self-test, target-run and evidence bootstrap | ADDED ON work/prime-stest-suite-v1-20261225; TEST_ONLY |
-| 031 | 031_PRIME_STEST_SUITE_MSSV2.py | Python STEST catalogue validator, architecture checks, adapter runner and bounded assurance tests | ADDED ON work/prime-stest-suite-v1-20261225; TEST_ONLY |
-| 032 | 032_PRIME_STEST_CATALOGUE_MSSV2.json | Source-derived reasoning test catalogue | ADDED ON work/prime-stest-suite-v1-20261225; TEST_ONLY |
-| 033 | 033_PRIME_STEST_RECEIPT_VERIFIER_MSSV2.py | Separately implemented receipt structure and hash verifier | ADDED ON work/prime-stest-suite-v1-20261225; TEST_ONLY |
-| 034 | 034_PRIME_STEST_SUITE_README_MSSV2.md | Installation, execution, evidence and limitation documentation | ADDED ON work/prime-stest-suite-v1-20261225; TEST_ONLY |
-| 035 | 035_PRIME_STEST_UNIT_TESTS_MSSV2.py | Standard-library unit and contract tests | ADDED ON work/prime-stest-suite-v1-20261225; TEST_ONLY |
-| 036 | 036_PRIME_STEST_FIXTURE_ADAPTERS_MSSV2.py | Deliberately simple positive and negative TEST_ONLY adapters | ADDED ON work/prime-stest-suite-v1-20261225; TEST_ONLY |
-| 037 | 037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py | Opt-in HTTP adapter template; no live endpoint assumed | ADDED ON work/prime-stest-suite-v1-20261225; TEST_ONLY |
-| 038 | 038_PRIME_V7_0_1_TEST_SUITE.py | Self-contained source-authored v7.0.1 synthetic TEST_ONLY runner | ADDED ON work/prime-stest-suite-v1-20261225; TEST_ONLY |
-| 039 | 039_PRIME_V7_0_1_TEST_CATALOGUE.json | Fourteen finite synthetic replacement test cases | ADDED ON work/prime-stest-suite-v1-20261225; TEST_ONLY |
-| 040 | 040_PRIME_V7_0_1_RECEIPT_VERIFIER.py | Separate read-only JSONL receipt structure/digest verifier | ADDED ON work/prime-stest-suite-v1-20261225; TEST_ONLY |
-| 041 | 041_PRIME_V7_0_1_TEST_SUITE_README.md | Git instructions, run commands, provenance and non-claims | ADDED ON work/prime-stest-suite-v1-20261225; TEST_ONLY |
-| 042 | 042_PRIME_V7_0_1_TERMUX_RUN_EVIDENCE.md | Owner-supplied Android Termux run evidence for 14 synthetic PRIME v7.0.1 TEST_ONLY controls | ADDED ON work/prime-stest-suite-v1-20261225; TEST_ONLY; run evidence; not production qualification |
+| 030 | 030_PRIME_STEST_SUITE_BOOTSTRAP.ps1 | PowerShell 5.1 preflight, self-test, target-run and evidence bootstrap | MAIN v1.0.0; PR #20 candidate v1.0.1; TEST_ONLY |
+| 031 | 031_PRIME_STEST_SUITE_MSSV2.py | Python STEST catalogue validator, architecture checks, adapter runner and bounded assurance tests | MAIN v1.0.0; PR #20 candidate v1.1.0; TEST_ONLY |
+| 032 | 032_PRIME_STEST_CATALOGUE_MSSV2.json | Source-derived reasoning test catalogue | MAIN v1.0.0; unchanged on PR #20; TEST_ONLY |
+| 033 | 033_PRIME_STEST_RECEIPT_VERIFIER_MSSV2.py | Separately implemented receipt structure and hash verifier | MAIN v1.0.1; unchanged on PR #20; hash integrity only |
+| 034 | 034_PRIME_STEST_SUITE_README_MSSV2.md | Installation, execution, evidence and limitation documentation | MAIN v1.0.0; PR #20 candidate v1.2.0; TEST_ONLY |
+| 035 | 035_PRIME_STEST_UNIT_TESTS_MSSV2.py | Standard-library unit and contract tests | MAIN v1.0.0; PR #20 candidate v1.1.0; TEST_ONLY |
+| 036 | 036_PRIME_STEST_FIXTURE_ADAPTERS_MSSV2.py | Deliberately simple positive and negative TEST_ONLY adapters | MAIN v1.0.0; unchanged on PR #20; TEST_ONLY |
+| 037 | 037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py | Opt-in HTTP adapter template; no live endpoint assumed | MAIN v1.0.0; unchanged on PR #20; TEST_ONLY |
+| 038 | 038_PRIME_V7_0_1_TEST_SUITE.py | Self-contained source-authored v7.0.1 synthetic TEST_ONLY runner | PR #20 branch-only; TEST_ONLY; not merged to main |
+| 039 | 039_PRIME_V7_0_1_TEST_CATALOGUE.json | Fourteen finite synthetic replacement test cases | PR #20 branch-only; TEST_ONLY; not merged to main |
+| 040 | 040_PRIME_V7_0_1_RECEIPT_VERIFIER.py | Separate read-only JSONL receipt structure/digest verifier | PR #20 branch-only; TEST_ONLY; not merged to main |
+| 041 | 041_PRIME_V7_0_1_TEST_SUITE_README.md | Git instructions, run commands, provenance and non-claims | PR #20 branch-only; TEST_ONLY; not merged to main |
+| 042 | 042_PRIME_V7_0_1_TERMUX_RUN_EVIDENCE.md | Owner-supplied Android Termux run evidence for 14 synthetic PRIME v7.0.1 TEST_ONLY controls | PR #20 branch-only; owner-supplied evidence; not production qualification |
 
 **Next available number:** 043. Item 028 remains reserved and not created. Item 029 remains a separate provisional owner-authorised identity; it has not been reused or reconstructed. Recheck the register and complete Git tree before every allocation.
 
@@ -127,3 +127,66 @@ Numbers 038–041 were allocated serially on the target branch after rechecking 
 Item 042 is allocated to `042_PRIME_V7_0_1_TERMUX_RUN_EVIDENCE.md`. Before allocation, the complete target-branch tree at `ec174f48830825cfecef81e2bfe3c4441c7bf7e7` was inspected (172 entries; recursive tree not truncated), and all visible remote branches were enumerated with pagination exhausted: `main` at `5c80edbda3f2aba17c19a15b666d8fe54ceab33c`; `work/prime-stest-merge-record-20261225` at the same commit; and `work/prime-stest-suite-v1-20261225` at `ec174f48830825cfecef81e2bfe3c4441c7bf7e7`. All three recursive trees were complete. The merge-record branch is identical to main; the target branch is one commit ahead of main and has no commits behind it. No Item 042 path or same-purpose numbered collision was present in any inspected tree.
 
 Item 042 records the owner-supplied Termux execution report for the 038–041 TEST_ONLY suite. It is an evidence record, not a new test engine or production artefact. The exact raw files remain in the owner's Android package evidence directory; only the result details supplied in conversation are transcribed into Git. Item 028 remains RESERVED — NOT CREATED. Item 029 remains RESERVED — PROVISIONAL; NOT CREATED. Next available number: 043.
+
+
+## 12. Master control index and register ownership
+
+Item 001 is the master navigation and identity register; detailed authorities remain separate.
+
+| Register | Authority | Responsibility |
+|---|---|---|
+| File manifest | Item 001 §§6–11 | File identities and statuses |
+| Software/project register | Item 001 §13 | Components, files and canonical branches |
+| Permanent branch registry | Item 001 §14 | Branch purpose, base/head, PR, merge state and retention |
+| Evidence/manifest registry | Item 001 §15 | Run/change manifests, raw logs and evidence |
+| Code-production authority | Item 002 | Mandatory human/AI code workflow |
+| History | Item 000 | Append-only milestones |
+| Change register | Item 006 | Change IDs, rationale, files, tests and read-back |
+| Independent reviews | Items 007–008 | Reviewer remit, submissions and decisions |
+| Completion assessment | Item 009 | Evidence-bounded status |
+| PRIME specification | Item 005 | Normative architecture and acceptance requirements |
+
+## 13. Managed software and project register
+
+| Project ID | Component | Files/path | Status | Canonical branch |
+|---|---|---|---|---|
+| PRIME-SPEC | PRIME normative system | Item 005; specification-history/ | V2.0.0 ratified; V2.1.0 candidate unratified | main |
+| PRIME-STEST | Semantic test harness | Items 030–037 | v1.1.0 candidate; TEST_ONLY; live adapter NOT_TESTED | work/prime-stest-suite-v1-20261225 |
+| PRIME-V701-TEST | v7.0.1 synthetic replacement suite | Items 038–042 | TEST_ONLY; separate owner Termux evidence | work/prime-stest-suite-v1-20261225 |
+| PRIME-PHASE2-TESTONLY | Phase 2 isolated implementation | phase2-testonly/ | Active r2 candidate; no PR found | work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2 |
+| GIT-SYNC-CONTROLLER | Two-way Git controller | Item 025 | PRESENT; NOT_QUALIFIED | main |
+
+## 14. Permanent project and work-branch registry
+
+Snapshot 2026-12-25. Five remote branches enumerated; five recursive trees complete and untruncated. STEST branch was at `a34e6a7d04fa4d974935eb22b04d38165d9a92cd` before this registry update; final commit is recorded in Item 006.
+
+| Branch | Purpose | Observed HEAD | Relation to main | PR/disposition | Retention |
+|---|---|---|---|---|---|
+| `main` | Default integration | `5c80edbda3f2aba17c19a15b666d8fe54ceab33c` | Baseline | API lists `protected=false` | Permanent |
+| `work/prime-stest-suite-v1-20261225` | STEST 030–037 and v7.0.1 Items 038–042 | `a34e6a7d04fa4d974935eb22b04d38165d9a92cd` | 12 ahead / 0 behind at snapshot | PR #20 OPEN / DRAFT / NOT MERGED | Permanent project branch |
+| `work/prime-stest-merge-record-20261225` | Historical merge record | `5c80edbda3f2aba17c19a15b666d8fe54ceab33c` | Identical to main | No unique tree content | Permanent historical reference |
+| `work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2` | Phase 2 current remediation | `5267694c75195c4d0950580996af941c44b78ace` | 24 ahead / 0 behind | No PR found; active candidate | Permanent |
+| `work/axiomprime/phase2-canonical-serialization-remediation-20261225` | Earlier Phase 2 revision | `8b42b16fd8ea340c86367cf5df9d87e7017158c8` | 9 ahead / 0 behind | Superseded by r2 | Permanent audit branch |
+
+Tree entries: main 168; STEST 182; Phase 2 r2 173; Phase 2 earlier 168; merge-record 168; all `truncated=false`. No branch was merged, deleted or rewritten. Detailed classic protection and rulesets were not verifiable through the connected API; rulesets returned a GitHub plan restriction. Effective required-check enforcement is NOT_VERIFIED.
+
+### 14.1 Permanent branch lifecycle
+
+1. Each independently maintained software component gets a permanent project branch before implementation.
+2. Each materially distinct hardening/remediation/proof campaign gets its own dated permanent work branch.
+3. Register purpose, base/head, affected items/files, manifest, target and PR here before work is treated as started.
+4. Keep merged, superseded, blocked and identical-to-main branches. Do not delete or force-push without explicit owner authority.
+5. Merge reviewed work to main by PR; retain the source branch and record the merge commit.
+6. Future changes use a new work branch from the canonical project branch or main as appropriate.
+7. One branch contains one coherent deliverable, not unrelated projects or one branch per trivial edit.
+
+## 15. Durable evidence and manifest registry
+
+| Evidence ID | Run/change | Repository path | External reference | Retention |
+|---|---|---|---|---|
+| CI-STEST-51736476632 | Cross-platform STEST CI | `evidence/prime_stest_ci/51736476632/manifest.json` and three OS job logs | [Actions run 51736476632](https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51736476632) | Logs/manifest in Git; ZIP artifacts 30 days |
+| CHG-031 | Code-production governance | `evidence/change_control/CHG-031-prime-stest-governance.json` | PR #20; Item 006 | Manifest in Git |
+
+Evidence may be unnumbered under `evidence/<project>/<run-id>/`; identity is its evidence ID, path, run ID, source commit, byte count and digest in its manifest. Record whether evidence is committed or time-limited externally. Scan logs for credentials/private data. Preserve failed and superseded runs. Hashes identify bytes only.
+
+**Next available number remains 043.** No numbered file allocated. Items 028 and 029 untouched.
