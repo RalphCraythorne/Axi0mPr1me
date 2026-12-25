@@ -14,8 +14,9 @@
 **Source / origin:** Nine architecture requirements supplied by the owner in conversation; current repository specifications and governing documents listed below.  
 **Local absolute path:** NOT_AVAILABLE — repository-only publication.  
 **Git relative path:** 043_ARCHITECTURE_REQUIREMENTS_AND_EXTERNAL_AI_REVIEW_PROMPT.md  
-**Git commit:** NOT_AVAILABLE until publication read-back.  
-**Publication status:** WORKING BRANCH; READ-BACK PENDING.  
+**Git commit (creation):** 047b20b02369bad53dddd387fc6e61e497763efb.
+**Remote read-back:** blob identity fetched from the canonical consolidation branch at HEAD cdb354d3b61cb86f9294f48143b317c4ec50f07d.  
+**Publication status:** REMOTE_READBACK_VERIFIED on the canonical consolidation branch; external review NOT_SENT; consolidated PR pending.  
 **Dependencies:** Item 001, Item 002, Item 005, Items 000, 004, 006, 007, 008 and 009; Phase 2 TEST_ONLY materials; PRIME STEST materials.  
 **Files read:** Current repository tree and relevant branch histories; exact source files are listed in the integration and review sections below.  
 **Files not changed by this document:** Production data, signing keys, production ledgers, Item 028, Item 029 and local device files.  
