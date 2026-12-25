@@ -96,7 +96,44 @@
       "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51777768630",
       "conclusion": "SUCCESS"
     },
-    "change_manifest_vs_pr_diff": "PASS: 21 declared paths; 21 actual paths; exact set equality."
+    "change_manifest_vs_pr_diff": "PASS: 21 declared paths; 21 actual paths; exact set equality.",
+    "final_verified_head": "36776da4384444307411dce410257186dfd8a430",
+    "final_repository_change_control_run": {
+      "id": 51778170751,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51778170751",
+      "conclusion": "SUCCESS"
+    },
+    "final_cross_platform_run": {
+      "id": 51778170773,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51778170773",
+      "conclusion": "SUCCESS",
+      "tests_per_os": 51,
+      "total_tests": 153,
+      "powershell_51_preflight": "PASS"
+    },
+    "final_artifacts": [
+      {
+        "os": "macos",
+        "id": 17844799191,
+        "name": "prime-stest-self-test-macos-latest",
+        "bytes": 9366,
+        "retention_days": 30
+      },
+      {
+        "os": "linux",
+        "id": 17845797490,
+        "name": "prime-stest-self-test-ubuntu-latest",
+        "bytes": 9368,
+        "retention_days": 30
+      },
+      {
+        "os": "windows",
+        "id": 17845832281,
+        "name": "prime-stest-self-test-windows-latest",
+        "bytes": 9310,
+        "retention_days": 30
+      }
+    ]
   },
   "ci_artifacts": [
     {
