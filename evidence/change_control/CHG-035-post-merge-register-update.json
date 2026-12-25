@@ -137,5 +137,12 @@
     "25 external source repositories remain to be inspected; full external source migration remains NOT_DONE.",
     "Production qualification remains NOT_QUALIFIED."
   ],
-  "status": "POST_MERGE_REGISTER_RECEIPT; PR_22_OPEN; WORKFLOW_FIXES_PUSHED; CURRENT_HEAD_CI_PENDING; RUNTIME_AND_PRODUCTION_STATUS_UNCHANGED"
+  "status": "POST_MERGE_REGISTER_RECEIPT; PR_22_FINAL_STATE_TRACKED_IN_GITHUB_METADATA; RUNTIME_AND_PRODUCTION_STATUS_UNCHANGED",
+  "pull_request": {
+    "number": 22,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/22",
+    "base": "main",
+    "head_branch": "work/axiomprime/item-043-merge-record-20261225",
+    "merge_state_and_hash": "Recorded in GitHub PR metadata after merge; this avoids a self-referential in-file merge hash."
+  }
 }
