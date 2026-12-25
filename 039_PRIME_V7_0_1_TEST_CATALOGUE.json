@@ -98,5 +98,9 @@
       "category": "multi_defect",
       "purpose": "Failure plus missing evidence returns CONFLICT"
     }
-  ]
+  ],
+  "git_branch": "main",
+  "git_merged_into": "main",
+  "git_merge_commit": "561ce415d91f062dfeb9498a6379b97a25e28d3b",
+  "git_publication_status": "MERGED TO MAIN via PR #21; original source branch retained."
 }
