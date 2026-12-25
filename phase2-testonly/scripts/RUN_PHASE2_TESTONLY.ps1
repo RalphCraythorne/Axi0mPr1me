@@ -20,8 +20,8 @@
 # GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
 # GIT BRANCH: work/axiomprime/phase2-canonical-serialization-remediation-20261225
 # GIT RELATIVE PATH: phase2-testonly/scripts/RUN_PHASE2_TESTONLY.ps1
-# GIT COMMIT: PENDING — first publication commit will be recorded in the follow-up header commit
-# GIT PUBLICATION STATUS: WORKING BRANCH; READ-BACK PENDING
+# GIT COMMIT: Initial publication commit 22789d783263c5e50adea10351b3bcfcf4737602; final source read-back is recorded in Item 006.
+# GIT PUBLICATION STATUS: PUBLISHED TO WORKING BRANCH; FILE READ-BACK VERIFIED
 # DEPENDENCIES: Windows PowerShell 5.1; no external modules
 # WHAT THIS FILE DOES: Emits a BLOCKED report and exits before Git, network, download, installation, test, branch or repository-write operations.
 # WHAT EACH PART DOES: Header records authority; parameter gate requires the explicit Step B switch; final guard explains the missing Item 028 authority.
