@@ -128,3 +128,6 @@ Item 012 (field-to-engine matrix image) is now held in Git at evidence/item_012/
 
 
 - 2026-12-25 — CHG-027: Recorded the owner-supplied Android Termux execution of the PRIME v7.0.1 TEST_ONLY replacement suite. The retained local run summary reports 14/14 synthetic cases PASS, 0 failed, a separate receipt verifier reporting 14 verified and zero errors, and a bounded process-timeout probe that sent SIGTERM and reaped the child without SIGKILL. Added Item 042 and updated Items 001, 006 and 009. The raw run directory remains on the owner's Android device; Item 042 transcribes the supplied results and identifies the local evidence path. The run does not execute a live PRIME adapter, recover the original 14 JSON specifications, authenticate receipts, or qualify production PRIME. Item 005, Item 028, provisional Item 029 and main were not changed.
+
+
+- 2026-12-25 — CHG-027 publication follow-up: recorded the first evidence-document commit `0f2d50ec10ea3679745f724c23c678abb33aae2a`, the subsequent Item 009 clarification / PR description commit `cd6b493dc8ee11371a9829b6d3c2c86bb67faab0`, and GitHub read-back of Items 000, 001, 006, 009 and 042. PR #20 remains OPEN / DRAFT / NOT MERGED. This follow-up records repository publication only; the raw Termux evidence remains on the owner's device.

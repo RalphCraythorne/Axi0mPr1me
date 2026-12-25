@@ -397,3 +397,14 @@ Conflict closed: Item 001 previously marked Item 012 EXTERNAL — NOT IN GIT; ch
 - Tests / validation for this documentation change: source and companion file contents fetched from the exact parent branch; exact branch inventory and recursive trees inspected; no software tests rerun by this documentation update. GitHub blob read-back and commit ancestry are to be verified after publication.
 - Commit: pending creation; a commit cannot contain its own final SHA in its own tree.
 - Status: OWNER-SUPPLIED RUN EVIDENCE RECORDED; 14/14 SYNTHETIC CONTROLS REPORTED PASS; RAW RECEIPT BYTES NOT IN GIT; LIVE PRIME ADAPTER NOT_TESTED; PRODUCTION PRIME NOT QUALIFIED.
+
+
+## 2.18 Addendum: CHG-027 publication and read-back
+
+- First publication commit adding Item 042 and the companion records: `0f2d50ec10ea3679745f724c23c678abb33aae2a`, parent `ec174f48830825cfecef81e2bfe3c4441c7bf7e7`.
+- Follow-up commit correcting Item 009's unreported blocked-count field and updating PR #20's evidence description: `cd6b493dc8ee11371a9829b6d3c2c86bb67faab0`, parent `0f2d50ec10ea3679745f724c23c678abb33aae2a`.
+- Read-back at branch head `cd6b493dc8ee11371a9829b6d3c2c86bb67faab0`: Item 000 blob `5e476484487a26dc6be8a4088be1d0a77962865d`; Item 001 blob `8658321718f8635d492a367dbc579c31037466b0`; Item 006 blob `569e03bb390b85158d6a5267beaad28c451c88ac`; Item 009 blob `1ed45ee1de5ecbcaa4a62b39d71bea2cbca352b6`; Item 042 blob `0cbbb4f4f87e5d34b37a27a27c20bfbfa1874c19`.
+- Recursive tree at that branch head: 173 entries; `truncated=false`.
+- Pull request #20: OPEN, DRAFT, NOT MERGED; head `cd6b493dc8ee11371a9829b6d3c2c86bb67faab0`. The PR description now records the owner-supplied 14/14 synthetic result and the evidence boundary.
+- No change to `main`, Item 005, Item 028, Item 029, production data or any other branch. The commit that adds this addendum cannot include its own final SHA; its final SHA is reported in the publication response.
+- Status: REPOSITORY PUBLICATION AND READ-BACK PASS; PR REVIEW PENDING; PRIME PRODUCTION QUALIFICATION NOT_ESTABLISHED.
