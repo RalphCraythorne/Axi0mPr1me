@@ -100,3 +100,25 @@ tar -xzf ".\Axi0mPr1me_PHASE2_SOURCE_0_2_0.tar.gz"
 ```
 
 This branch is a Phase 2 build candidate, not an approved production release.
+
+
+## Source review addendum — 2026-12-25
+
+The checked-in phase2-testonly/src/axiompr1me/core.py is a source package
+review target distinct from the historical source tarball named above. Its
+current candidate framing uses RECORD-CONTENT-v1, RECORD-METADATA-v1 and
+RECORD-IDENTITY-v1. The historical source archive has not been reconstructed
+and compared in this review; equivalence is NOT_PROVED. Open decision O-11
+remains OPEN. No production hash algorithm is selected or frozen here.
+
+A static defect was found in the checked-in source's dictionary canonicaliser,
+and SQLite connection closure was not explicit. The console entry point also
+referenced a missing module, and Decimal.normalize() could round long values
+under the active context. A v0.2.1 correction candidate was prepared on a
+separate working branch. Tests were NOT_RUN. The 45/45 historical result above
+remains a record of its original reported artifact and environment; it is not
+evidence for the v0.2.1 source revision.
+
+Step B remains BLOCKED because Item 002 §14.3 requires the exact owner-approved
+Item 028, while Item 001 records Item 028 as RESERVED — NOT CREATED. No Item
+028 search, recovery or recreation was performed.

@@ -64,3 +64,11 @@ These are three different counts and must not be conflated.
 Do not guess: the §16.1 error-code-to-claim/slot/run mapping; INSUFFICIENT to HELD versus terminal UNRESOLVED; REJECTED1 record creation; Gate 4 for non-numeric quantity; expired-receipt workflow; §4.2/§6.4 criticality precedence; DRY_RUN ORDER/LOG semantics; post-commit revocation; comparison-method enum names; key-registry field schema; hash framing/prefix freeze; §18 duplicate test numbering.
 
 No production dispatch or MODE 1 VERIFIED1 promotion is enabled by the Phase 2 package. The detached cryptographic approval receipt remains NOT_AVAILABLE.
+
+
+## Current authority and source-review addendum — 2026-12-25
+
+The original V1.0.1 authority wording above is retained as historical lineage.
+Item 005 V2.0.0 is the operative ratified specification. The v0.2.1 source
+correction is a TEST_ONLY remediation candidate only; it does not change Item
+005, close O-11, freeze a production hash algorithm, or qualify Phase 2.

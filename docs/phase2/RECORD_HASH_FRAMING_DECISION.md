@@ -40,3 +40,18 @@ No P39-to-AXI0MPR1ME migration is performed here. Inspect exact current code bef
 9. Inspect existing implementation for P39 or other tags.
 
 Until approved, hashes are TEST_ONLY fixture hashes, not production identifiers or cross-version proof material.
+
+
+## Repository source review addendum — 2026-12-25
+
+The v0.2.1 Phase 2 source correction retains this document's TEST_ONLY candidate
+tags and framing. It does not ratify or freeze them. The open decision O-11 in
+docs/phase2/OPEN_DECISION_REGISTER.csv remains OPEN.
+
+The repository's 0.2.0 handover and manifest describe an earlier hash-framing
+construction using RECORD-V1, METADATA-V1 and RECORD-BINDING-V1 domains. The
+current checked-in phase2-testonly/src/axiompr1me/core.py uses the candidate
+RECORD-CONTENT-v1, RECORD-METADATA-v1 and RECORD-IDENTITY-v1 domains. The
+source archive named by the 0.2.0 manifest has not been reconstructed and
+compared in this review; equivalence between that archive and the checked-in
+package is therefore NOT_PROVED. No migration or algorithm selection is made.
