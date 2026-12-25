@@ -2,18 +2,18 @@
 
 **File ID:** 034
 **Canonical filename:** `034_PRIME_STEST_SUITE_README_MSSV2.md`  
-**Version:** 1.3.0  
+**Version:** 1.4.0  
 **Status:** TEST_ONLY — harness and source-derived test corpus; not a production qualification certificate  
 **Project:** Axi0mPr1me  
 **Repository:** `RalphCraythorne/Axi0mPr1me`  
-**Branch:** `work/axiomprime/project-consolidation-item-043-20261225`  
+**Branch:** `main`  
 **Base commit inspected:** `ba9c222408260618e626bd505e717427e04a34d3`  
 **Created:** 2026-12-25, Africa/Johannesburg; exact time NOT_RECORDED  
 **Created by:** GPT-6 under explicit owner instruction  
 **Parent / source:** Items 001, 002, 005 MSSV2 v2.0.0, 006, 007, 009; uploaded `SEMANTIC TEST CHAT EXPORT.txt`.  
 **Local absolute path:** NOT_AVAILABLE until the owner checks out the branch.  
 **Git relative path:** `034_PRIME_STEST_SUITE_README_MSSV2.md`  
-**Publication status:** REMOTE_READBACK_VERIFIED on the canonical consolidation branch; consolidated PR and main merge PENDING. See Item 001 §14 and Item 006 §2.27.  
+**Publication status:** MERGED TO MAIN via PR #21; merge commit 561ce415d91f062dfeb9498a6379b97a25e28d3b. See Item 001 §14 and Item 006 §§2.27–2.28.  
 **Dependencies:** Python 3.11+ and the Python standard library. Git is required for source-commit reporting and the optional Windows bootstrap. Windows PowerShell 5.1 is required only for Item 030.  
 **Related files:** 030–033 and 035–037 in this branch.
 
@@ -83,14 +83,14 @@ The repository is private. Sign in with your authorised GitHub account. Clone th
 
 **Windows PowerShell / Command Prompt**
 ```powershell
-git clone --single-branch --branch work/axiomprime/project-consolidation-item-043-20261225 https://github.com/RalphCraythorne/Axi0mPr1me.git
+git clone --single-branch --branch main https://github.com/RalphCraythorne/Axi0mPr1me.git
 Set-Location .\Axi0mPr1me
 py -3.11 --version
 ```
 
 **macOS / Linux / Android Termux**
 ```bash
-git clone --single-branch --branch work/axiomprime/project-consolidation-item-043-20261225 https://github.com/RalphCraythorne/Axi0mPr1me.git
+git clone --single-branch --branch main https://github.com/RalphCraythorne/Axi0mPr1me.git
 cd Axi0mPr1me
 python3 --version
 ```
