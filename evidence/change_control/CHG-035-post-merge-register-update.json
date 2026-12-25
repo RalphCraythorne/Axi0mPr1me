@@ -77,7 +77,7 @@
     "main_readback": "PASS; 188 tree entries, truncated=false; Item 043 present; Phase 2 source present; separate project-register JSON absent",
     "canonical_register": "PASS; Item 001 is the sole project/file/branch/evidence master register",
     "branch_dispositions": "PASS; all seven pre-existing branch refs are recorded in Item 001; source branches retained",
-    "declared_path_set": "PENDING; compare PR #22 exact diff with this 9-path declaration before merge"
+    "declared_path_set": "PASS; 9 declared paths exactly match the GitHub main-to-branch comparison at the pre-PR22 head. Recheck after adding PR metadata."
   },
   "tests": {
     "runtime_tests": "NOT_RUN; documentation/merge-receipt only",
