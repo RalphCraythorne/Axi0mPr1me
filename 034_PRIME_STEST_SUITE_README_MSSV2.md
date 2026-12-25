@@ -2,7 +2,7 @@
 
 **File ID:** 034
 **Canonical filename:** `034_PRIME_STEST_SUITE_README_MSSV2.md`  
-**Version:** 1.1.0  
+**Version:** 1.2.0  
 **Status:** TEST_ONLY — harness and source-derived test corpus; not a production qualification certificate  
 **Project:** Axi0mPr1me  
 **Repository:** `RalphCraythorne/Axi0mPr1me`  
@@ -13,7 +13,7 @@
 **Parent / source:** Items 001, 002, 005 MSSV2 v2.0.0, 006, 007, 009; uploaded `SEMANTIC TEST CHAT EXPORT.txt`.  
 **Local absolute path:** NOT_AVAILABLE until the owner checks out the branch.  
 **Git relative path:** `034_PRIME_STEST_SUITE_README_MSSV2.md`  
-**Publication status:** Pending final remote read-back at creation.  
+**Publication status:** REMOTE_READBACK_VERIFIED on open PR #20 branch; NOT_MERGED_TO_MAIN. See Item 006 §2.22.  
 **Dependencies:** Python 3.11+ and the Python standard library. Git is required for source-commit reporting and the optional Windows bootstrap. Windows PowerShell 5.1 is required only for Item 030.  
 **Related files:** 030–033 and 035–037 in this branch.
 
@@ -79,7 +79,23 @@ The Python harness in Item 031 is the primary entry point. It uses the Python st
 
 ### 5.1 Get the repository source
 
-Check out the authorised Axi0mPr1me branch containing Items 030–037. Keep the files together in the repository root because Item 031 locates the catalogue, receipt verifier and unit tests relative to its own file. Do not rename or move numbered files. Do not run from a partial source copy missing required package files.
+The repository is private. Sign in with your authorised GitHub account. Clone the exact STEST branch; do not download individual files because Item 031 expects its catalogue, verifier and tests beside it.
+
+**Windows PowerShell / Command Prompt**
+```powershell
+git clone --single-branch --branch work/prime-stest-suite-v1-20261225 https://github.com/RalphCraythorne/Axi0mPr1me.git
+Set-Location .\Axi0mPr1me
+py -3.11 --version
+```
+
+**macOS / Linux / Android Termux**
+```bash
+git clone --single-branch --branch work/prime-stest-suite-v1-20261225 https://github.com/RalphCraythorne/Axi0mPr1me.git
+cd Axi0mPr1me
+python3 --version
+```
+
+On Termux, install Git/Python only if absent: `pkg update && pkg install git python -y`. Python 3.11+ is required; Termux normally launches it with `python`. Do not rename/move numbered files or use a partial source copy.
 
 ### 5.2 Start the generic menu
 
@@ -272,3 +288,11 @@ This package is a test harness and evidence collector. It does not revise Item 0
 A successful Git commit proves only that the repository stores the package. A successful syntax check proves only source parse/compile. A passing harness self-test proves only the bounded controls actually exercised. The owner must run the suite against the intended SUT adapter and provide the resulting unmodified evidence for review.
 
 **End of Item 034.**
+
+## 9. Durable CI evidence and separate v7.0.1 package
+
+The hosted validation for source commit `633b1daf87806ab842269a25fad0f6074c7a91e1` is recorded in `evidence/prime_stest_ci/51736476632/manifest.json` and the three committed OS job logs. Item 006 §2.22 and Item 009 §13 summarise it.
+
+The six-file ZIP archives are GitHub Actions artifacts with 30-day retention. Their IDs, sizes and SHA-256 values are in the manifest. The raw job logs and manifest are committed in Git; the ZIPs themselves are not.
+
+Items 038–042 are a separate v7.0.1 replacement suite. The earlier Item 042 Termux report does not prove Item 031 has run on Termux. Item 031 Termux execution remains NOT_TESTED.
