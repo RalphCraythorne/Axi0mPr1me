@@ -243,7 +243,8 @@
         "cause": "CHG-034 was missing required validation and limitations fields."
       }
     ],
-    "document_inventory": "82 Markdown paths enumerated in the consolidated repository tree; canonical and relevant historical/source documents inspected; Item 043 records the full reviewer source list and authority boundaries."
+    "document_inventory": "82 Markdown paths enumerated in the consolidated repository tree; canonical and relevant historical/source documents inspected; Item 043 records the full reviewer source list and authority boundaries.",
+    "phase2_document_reconciliation": "PASS as a documentation reconciliation: r1 current-authority wording retained, r2 static-source review details integrated, stale V1.0.1 authority wording corrected, absent source-archive reconstruction commands removed, 13/9 decision/input counts verified against CSV."
   },
   "limitations": [
     "PR #21 is open; main has not been updated.",
@@ -253,6 +254,7 @@
     "Live PRIME adapter and production qualification remain NOT_TESTED / NOT_QUALIFIED.",
     "External AI review has not been sent or received.",
     "Hashes and CI results prove only the integrity and finite checks described; they do not prove truth, authorship or production capability.",
-    "The repository source inventory reports 25 external repositories still requiring tree inspection; complete external source review/migration is NOT_DONE."
+    "The repository source inventory reports 25 external repositories still requiring tree inspection; complete external source review/migration is NOT_DONE.",
+    "Phase 2 r1/r2 handover and plan documents conflicted; the consolidated versions were reconciled. The historical source archive chunks are absent and archive equivalence remains NOT_PROVED."
   ]
 }
