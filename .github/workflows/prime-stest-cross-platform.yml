@@ -38,6 +38,27 @@ jobs:
         run: python -B 031_PRIME_STEST_SUITE_MSSV2.py validate --strict
       - name: Run unit and platform-menu tests
         run: python -B 035_PRIME_STEST_UNIT_TESTS_MSSV2.py
+      - name: Parse PowerShell 5.1 bootstrap and inspect current register
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $scriptPath = Join-Path $env:GITHUB_WORKSPACE '030_PRIME_STEST_SUITE_BOOTSTRAP.ps1'
+          $tokens = $null
+          $parseErrors = $null
+          [System.Management.Automation.Language.Parser]::ParseFile($scriptPath, [ref]$tokens, [ref]$parseErrors) | Out-Null
+          if ($parseErrors.Count -gt 0) {
+            $parseErrors | ForEach-Object { Write-Error $_.Message }
+            throw 'PowerShell 5.1 parser rejected the bootstrap script.'
+          }
+          $item001 = Get-Content -LiteralPath (Join-Path $env:GITHUB_WORKSPACE '001_NUMBERING_AND_NAMING_STANDARD.md') -Raw
+          $match = [regex]::Match($item001, '(?im)^\*\*Next available number:\*\*\s*(\d{3})')
+          if (-not $match.Success) { throw 'Dynamic next-number field was not found in Item 001.' }
+          foreach ($required in @('030_PRIME_STEST_SUITE_BOOTSTRAP.ps1', '031_PRIME_STEST_SUITE_MSSV2.py', '037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py')) {
+            if ($item001 -notmatch [regex]::Escape($required)) { throw "Item 001 does not register required STEST file: $required" }
+          }
+          Write-Output ('POWERSHELL_51_PARSE=PASS')
+          Write-Output ('DYNAMIC_ITEM001_NEXT_NUMBER=' + $match.Groups[1].Value)
       - name: Run bounded harness self-test
         run: python -B 031_PRIME_STEST_SUITE_MSSV2.py self-test --out-root "${{ runner.temp }}/prime-stest-self-test"
       - name: Preserve bounded self-test evidence
