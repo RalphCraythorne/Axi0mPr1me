@@ -591,3 +591,13 @@ The r2 branch recorded read-back of its 14 intended paths and append-only restor
 **Related cross-platform evidence:** run 51832313250 SUCCESS on head 82e63260f70f9358d0eb96609c7090c8b0604877; run 51832393454 SUCCESS on head c48ffc3b223dc9bc50656ad11242e349df46e07c; run 51832439217 was IN_PROGRESS on head bcdd0046a2bdfa7815a99e021078a65c31e12037 at the time of this addendum. These do not replace the required final-head run.
 
 **Status:** FAILURES DISCLOSED; CAUSES IDENTIFIED; MANIFEST CORRECTIONS PUSHED; FINAL CHANGE-CONTROL RERUN PENDING. Do not report repository change-control PASS until the exact final PR head succeeds.
+
+
+### 2.27.2 CHG-034 successful workflow rerun on the corrected manifest
+
+After the two disclosed change-control failures and their corrections, the exact PR #21 head 0896f71a8647724282eb92bdb4e6d43909104100 passed:
+
+- Repository change-control: run 51832513333 — SUCCESS.
+- PRIME STEST cross-platform checks: run 51832513323 — SUCCESS.
+
+The repository change-control run verified the single active CHG-034 manifest, exact 37-path PR diff, required companion records, Item 001 update and branch registration. The cross-platform run passed on the same exact head. These results apply to commit 0896f71a8647724282eb92bdb4e6d43909104100. Any subsequent branch commit requires fresh exact-head checks before merge. Phase 2 v0.2.1 regression tests remain NOT_RUN; Step B remains BLOCKED; production remains NOT_QUALIFIED.
