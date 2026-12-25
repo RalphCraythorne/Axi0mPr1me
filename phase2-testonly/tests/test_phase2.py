@@ -19,9 +19,9 @@
 # GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
 # GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
 # GIT BRANCH: work/axiomprime/phase2-canonical-serialization-remediation-20261225
-# GIT RELATIVE PATH: test_phase2.py
-# GIT COMMIT: PENDING — first publication commit will be recorded in the follow-up header commit
-# GIT PUBLICATION STATUS: WORKING BRANCH; READ-BACK PENDING
+# GIT RELATIVE PATH: phase2-testonly/tests/test_phase2.py
+# GIT COMMIT: Initial publication commit 22789d783263c5e50adea10351b3bcfcf4737602; final source read-back is recorded in Item 006.
+# GIT PUBLICATION STATUS: PUBLISHED TO WORKING BRANCH; FILE READ-BACK VERIFIED
 # DEPENDENCIES: Python 3.11+; pytest optional development dependency; standard library fixtures
 # WHAT THIS FILE DOES: Specify regression checks for deterministic object serialization and the Phase 2 ledger contracts.
 # WHAT EACH PART DOES: Existing draft/ledger tests; new mapping-order and NFC-key-collision regression tests.
