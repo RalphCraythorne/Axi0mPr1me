@@ -21,7 +21,7 @@ LOCAL ABSOLUTE PATH: Resolved from the checked-out Git repository at runtime; no
 GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
 GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
 GIT BRANCH: main
-GIT SOURCE BRANCH: work/prime-stest-suite-v1-20261225
+# GIT SOURCE BRANCH: work/prime-stest-suite-v1-20261225
 GIT RELATIVE PATH: 030_PRIME_STEST_SUITE_BOOTSTRAP.ps1
 GIT BASE COMMIT INSPECTED: ba9c222408260618e626bd505e717427e04a34d3
 GIT PUBLICATION STATUS: MERGED TO MAIN via PR #21; merge commit 561ce415d91f062dfeb9498a6379b97a25e28d3b; original source branch retained.
