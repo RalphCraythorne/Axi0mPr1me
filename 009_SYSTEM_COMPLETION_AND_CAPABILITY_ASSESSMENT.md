@@ -94,3 +94,25 @@ A name in a document is SPECIFIED, not IMPLEMENTED. A source class is IMPLEMENTE
 A system is complete only when every applicable requirement passes its acceptance test, every required artefact is valid, every critical dependency is qualified and the independent release gate passes. A percentage does not override a failed critical gate.
 
 **End of Item 009.**
+
+
+## 10. PRIME STEST harness assessment — 2026-12-25
+
+| Field | Value |
+|---|---|
+| Assessment ID | ASSESS-PRIME-STEST-20261225-001 |
+| Date / timezone | 2026-12-25 / Africa/Johannesburg; exact authoring time NOT_RECORDED |
+| Requirement / capability ID | TEST-HARNESS-BOUNDED; L-1, L-2, L-3 bounded demonstrations |
+| Definition and scope | PRIME STEST v1.0.0 harness and its own enumerated controls; TEST_ONLY; not the live Axi0mPr1me runtime |
+| Source commit / environment | Source base `ba9c222408260618e626bd505e717427e04a34d3`; working branch `work/prime-stest-suite-v1-20261225`; Python 3.13.5; Linux x86_64; Git 2.47.3 |
+| Dataset / test version | 032 catalogue v1.0.0; 57 recovered specifications, 14 goals, 163 inputs and 390 checks; 035 unit tests v1.0.0; 031 harness v1.0.0 |
+| Applicable / executed | Catalogue validation: 57 specification definitions checked structurally; 42 unit tests executed; two 15-control self-test runs; 15 receipts independently checked per run. The 57 SUT specifications were NOT run against a live PRIME adapter. |
+| Passed / failed / skipped / blocked | Strict catalogue validation PASS; static architecture contract PASS; 42/42 unit tests PASS; two self-test runs PASS with 9/9 broken controls caught each; two reproducibility projections PASS (15/15 equal); two independent receipt checks PASS (15 receipts each, zero problems). Live SUT tests NOT_TESTED. |
+| Coverage / pass rate | Definition coverage: 14/14 goal dimensions represented; 57 test specs / 163 inputs / 390 checks catalogued. This is not executed SUT coverage; no live-SUT denominator is available, so live-SUT coverage and pass rate are NOT_ENOUGH. |
+| Predeclared threshold | Strict schema requires >=4 checks/test, >=2 inputs/test, >=3 determinism runs, >=100 stress iterations, bounded workers/timeouts, performance metadata and explicit regression declaration. S05 source value 50 was raised to 100 with an explicit catalogue adjustment. P03 worker request 32 is capped to 16 and reported PARTIAL. |
+| Raw evidence path / digest | Build validation, stdout/stderr, self-test reports, receipts, comparison and verifier outputs are included in the separately delivered PRIME STEST build-evidence ZIP; archive SHA-256 is reported with the artifact link. User-generated runtime evidence is created under `%TEMP%` by 030. |
+| Independent evaluator | NOT_AVAILABLE — harness was authored and executed in the same assistant work session; the separate 033 receipt verifier is a distinct implementation, not an external independent reviewer. |
+| Result / limits | Level 3 (TESTED) applies to this bounded harness code and the named controls in the stated environment only. It does not qualify a live adapter or the PRIME runtime. L-1 PASS for one local child-process termination; arbitrary thread termination NOT_PROVED. L-2 PASS for 2,000,001-byte TCP loopback; remote/provider streaming NOT_PROVED. L-3 PASS for finite structured-proposition cases; natural-language semantic equivalence NOT_PROVED. Receipt digest/structure integrity PASS; authorship/authenticity NOT_PROVED. Windows PowerShell bootstrap NOT_TESTED. External AI reliability and defect taxonomy exhaustiveness NOT_PROVED. Regression baseline NOT_PROVED. |
+| Next action | Owner checks out branch, runs the PowerShell bootstrap on Windows PowerShell 5.1 with Python 3.11+, supplies a real TEST_ONLY PRIME adapter, executes the bounded/full catalogue and permitted stress profile, then returns the original evidence ZIP/manifest/reports/receipts for review. |
+
+This assessment does not change the baseline status of the 39-engine runtime, 128-domain production matrix, ARC persistence/recovery, seven-gate promotion or production release. Those remain NOT_PROVED / NOT_AVAILABLE / BLOCKED as recorded in §7. No PRIME capability level is upgraded by a harness-only test.
