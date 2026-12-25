@@ -20,8 +20,8 @@
 # GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
 # GIT BRANCH: work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2
 # GIT RELATIVE PATH: phase2-testonly/src/axiompr1me/__main__.py
-# GIT COMMIT: PENDING — r2 publication commit will be recorded in Item 006.
-# GIT PUBLICATION STATUS: WORKING BRANCH; READ-BACK PENDING
+# GIT COMMIT: Initial publication commit 2cf1bf8cdea6ab909a3a890862b8a567b7e902bc; header finalisation recorded in Item 006.
+# GIT PUBLICATION STATUS: PUBLISHED TO r2 WORKING BRANCH; FILE READ-BACK VERIFIED
 # DEPENDENCIES: Python 3.11+; standard library only
 # WHAT THIS FILE DOES: Provides python -m axiompr1me entry.
 # WHAT EACH PART DOES: Imports core.main and propagates its exit code.
