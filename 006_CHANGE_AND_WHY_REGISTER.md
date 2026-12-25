@@ -408,3 +408,21 @@ Conflict closed: Item 001 previously marked Item 012 EXTERNAL — NOT IN GIT; ch
 - Pull request #20: OPEN, DRAFT, NOT MERGED; head `cd6b493dc8ee11371a9829b6d3c2c86bb67faab0`. The PR description now records the owner-supplied 14/14 synthetic result and the evidence boundary.
 - No change to `main`, Item 005, Item 028, Item 029, production data or any other branch. The commit that adds this addendum cannot include its own final SHA; its final SHA is reported in the publication response.
 - Status: REPOSITORY PUBLICATION AND READ-BACK PASS; PR REVIEW PENDING; PRIME PRODUCTION QUALIFICATION NOT_ESTABLISHED.
+
+
+## 2.19 Addendum: Windows Python project and script lifecycle rules
+
+- Change ID: CHG-029.
+- Date / timezone: 2026-12-25 / Africa/Johannesburg.
+- Authority: Owner request to write explicit, idiot-proof project and script creation, Windows Python execution, routine validation, evidence collection and AI-assisted verification rules into the existing RULES authority.
+- Repository / target branch / starting commit: RalphCraythorne/Axi0mPr1me; work/prime-stest-suite-v1-20261225; 91db5309f6734f75626788412ed98ba57a165f27.
+- Branch review: all five visible remote branches were enumerated; their recursive trees were complete and not truncated. Item 002 had the same source blob on the inspected branch tips. Relevant branch differences in Items 000, 001, 006 and 009 were preserved; no conflicting Item 002 §17 was found. The target branch remains associated with open draft PR #20; main was not modified.
+- Before: Item 002 §§2–16 governed file and script creation, but did not provide one end-to-end Windows Python procedure covering interpreter discovery, virtual environments, safe package management, staged validation, outcome taxonomy, raw evidence capture and the owner↔AI review loop.
+- After: Item 002 is version 1.1.0 and now contains §17 with mandatory staged procedures for task declaration and authority; Git/source discovery; purpose-first file identity; Windows/PowerShell/Python discovery; isolated environments; static validation; unit/functional/integration testing; evidence capture; failure handling; user/AI evidence exchange; completion reporting; and a specific Windows run profile for PRIME v7.0.1.
+- V7.0.1 relevance: the §17.14 profile directs Windows validation of existing Items 038–041 and requires a separately recorded Windows run rather than altering Android/Termux Item 042. It explicitly preserves the TEST_ONLY/synthetic boundary and prohibits treating these controls as live PRIME or production qualification.
+- Files changed: 000_PROJECT_HISTORY.md; 002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md; 006_CHANGE_AND_WHY_REGISTER.md.
+- Impact: Item 000 UPDATED; Item 002 UPDATED; Item 006 UPDATED; Item 001 NOT_CHANGED (no file identity or number was allocated); Item 005 NOT_CHANGED; Item 009 NOT_CHANGED (no capability or qualification status changed); Items 038–042 NOT_CHANGED. No new numbered file was created; Item 001's next available number is unaffected.
+- SWYDDWYS: the section uses declaration, authority, evidence and independent-verification principles. The separate source available to this authoring operation is marked draft/not frozen; it is not represented as a ratified Axi0mPr1me authority.
+- Validation: source blob identities and branch state were checked before writing; full proposed text was built from the exact fetched files. This documentation change does not run Python, execute PRIME, test the new procedure on a Windows machine, or prove local Windows configuration. Git blob/commit/tree/read-back checks are recorded separately after publication.
+- Files and systems not touched: main branch; Item 005; Item 009; Items 038–042; production runtime/data; local Windows filesystem; local Python installations; owner device evidence.
+- Status: RULES TEXT AUTHORED; GIT PUBLICATION AND READ-BACK PENDING; WINDOWS EXECUTION NOT_TESTED; PRIME PRODUCTION QUALIFICATION UNCHANGED.
