@@ -14,7 +14,7 @@ CREATED TIME: NOT_RECORDED
 TIME ZONE: Africa/Johannesburg
 CREATED BY: GPT-6 under explicit owner instruction
 GENERATOR / TOOL: Standard-library PowerShell 5.1 and Python 3.11+; authored for this repository change
-PARENT FILE ID AND VERSION: Items 001, 002, 005, 007, 008, 009; 031 Python harness v1.0.0; 032 catalogue v1.0.0; 033 verifier v1.0.1; 035 unit tests v1.0.0.
+PARENT FILE ID AND VERSION: Items 001, 002, 005, 007, 008, 009; 031 Python harness v1.1.0; 032 catalogue v1.0.0; 033 verifier v1.0.1; 035 unit tests v1.0.0.
 SOURCE / ORIGIN: Item 005 MSSV2 v2.0.0; Item 002 §§3, 5–9; user-provided STEST suite chat export.
 INPUT FILES AND VERSIONS: 001_NUMBERING_AND_NAMING_STANDARD.md; 002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md; 005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md (v2.0.0 ratified); 007_INDEPENDENT_AI_REVIEW_INSTRUCTIONS.md; 008_INDEPENDENT_REVIEW_REGISTER.md; 031–037 PRIME STEST files on this branch.
 LOCAL ABSOLUTE PATH: Resolved from the checked-out Git repository at runtime; no absolute workstation path is assumed.
@@ -23,7 +23,7 @@ GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
 GIT BRANCH: work/prime-stest-suite-v1-20261225
 GIT RELATIVE PATH: 030_PRIME_STEST_SUITE_BOOTSTRAP.ps1
 GIT BASE COMMIT INSPECTED: ba9c222408260618e626bd505e717427e04a34d3
-GIT PUBLICATION STATUS: PENDING REMOTE READ-BACK AT SCRIPT CREATION
+GIT PUBLICATION STATUS: REMOTE_READBACK_VERIFIED on PR #20 branch; NOT_MERGED_TO_MAIN; see Item 006 §2.22.
 DEPENDENCIES: Git; Windows PowerShell 5.1; Python 3.11+; no Python third-party packages.
 WHAT THIS FILE DOES: Verifies repo/branch/Item 001/Item 002/tree state, writes pre/post manifests outside the repository, runs the harness tests, optionally runs an adapter, and packages evidence.
 WHAT EACH PART DOES: Preflight verifies identity and clean state; setup creates a temporary venv; stages capture command output/exit codes; postflight checks repository cleanliness; evidence manifest records hashes and locations.
