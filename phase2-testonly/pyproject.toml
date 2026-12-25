@@ -20,8 +20,8 @@
 # GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
 # GIT BRANCH: work/axiomprime/phase2-canonical-serialization-remediation-20261225
 # GIT RELATIVE PATH: phase2-testonly/pyproject.toml
-# GIT COMMIT: PENDING — first publication commit will be recorded in the follow-up header commit
-# GIT PUBLICATION STATUS: WORKING BRANCH; READ-BACK PENDING
+# GIT COMMIT: Initial publication commit 22789d783263c5e50adea10351b3bcfcf4737602; final source read-back is recorded in Item 006.
+# GIT PUBLICATION STATUS: PUBLISHED TO WORKING BRANCH; FILE READ-BACK VERIFIED
 # DEPENDENCIES: Python 3.11+; pytest is optional and remains unpinned
 # WHAT THIS FILE DOES: Defines package packaging and CLI entry point.
 # WHAT EACH PART DOES: Build backend, project metadata, optional dev dependency, package discovery and pytest defaults.
@@ -51,7 +51,7 @@ dependencies = []
 dev = ["pytest>=8.0"]
 
 [project.scripts]
-axiompr1me = "axiompr1me.cli:main"
+axiompr1me = "axiompr1me.core:main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
