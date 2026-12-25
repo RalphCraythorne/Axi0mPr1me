@@ -296,3 +296,19 @@ The hosted validation for source commit `633b1daf87806ab842269a25fad0f6074c7a91e
 The six-file ZIP archives are GitHub Actions artifacts with 30-day retention. Their IDs, sizes and SHA-256 values are in the manifest. The raw job logs and manifest are committed in Git; the ZIPs themselves are not.
 
 Items 038–042 are a separate v7.0.1 replacement suite. The earlier Item 042 Termux report does not prove Item 031 has run on Termux. Item 031 Termux execution remains NOT_TESTED.
+
+
+## 12. Project register, future findings and maintenance
+
+PRIME-STEST is managed as one project package in Item 001. The separate v7.0.1 synthetic-control track (Items 038–042) remains separately identified inside the same project package; it is not evidence that the MSSV2 harness (Item 031) has run on Termux.
+
+Before changing this software, read:
+1. Item 001 — master index and permanent branch registry.
+2. Item 002 — mandatory code-production and change-control rules.
+3. `projects/PRIME-STEST/PROJECT_REGISTER.json` — project-local files, tracks, known findings, troubleshooting, enhancements, platform routes and evidence.
+4. Item 006 — detailed change history and rationale.
+5. The actual branch head, tree and current source files; do not rely on this README or an old chat snapshot alone.
+
+Record every reproducible defect, root cause, workaround, enhancement, compatibility issue, dependency risk, test gap and troubleshooting discovery in the project register. Link it to the affected file/version, reproduction steps, evidence, severity, status, fix commit and regression test. Preserve unresolved and superseded findings; do not silently delete them. At the start of future work, review open findings; at closeout, update them and state remaining risks.
+
+**Ordered operator route:** clone the registered project branch; confirm Python 3.11+; run the generic menu with the OS-specific command in §5.2; run the menu's safe preflight and unit tests first; run the bounded harness self-test next; verify the resulting receipts independently; only then consider an adapter run. Adapter execution can contact a service and requires explicit operator authorisation. Do not treat the v7.0.1 Termux report as a Termux result for Item 031.

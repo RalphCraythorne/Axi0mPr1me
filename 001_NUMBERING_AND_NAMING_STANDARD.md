@@ -151,19 +151,18 @@ Item 001 is the master navigation and identity register; detailed authorities re
 | Project ID | Component | Files/path | Status | Canonical branch |
 |---|---|---|---|---|
 | PRIME-SPEC | PRIME normative system | Item 005; specification-history/ | V2.0.0 ratified; V2.1.0 candidate unratified | main |
-| PRIME-STEST | Semantic test harness | Items 030–037 | v1.1.0 candidate; TEST_ONLY; live adapter NOT_TESTED | work/prime-stest-suite-v1-20261225 |
-| PRIME-V701-TEST | v7.0.1 synthetic replacement suite | Items 038–042 | TEST_ONLY; separate owner Termux evidence | work/prime-stest-suite-v1-20261225 |
+| PRIME-STEST | PRIME Semantic Test & Evidence System (one managed project package; includes the MSSV2 harness and the separate v7.0.1 synthetic-control track) | Items 030–042; detailed register: `projects/PRIME-STEST/PROJECT_REGISTER.json` | TEST_ONLY; hosted Windows/macOS/Linux CI PASS; Item 031 Termux NOT_TESTED; live PRIME adapter NOT_TESTED; production NOT_QUALIFIED | `work/prime-stest-suite-v1-20261225` |
 | PRIME-PHASE2-TESTONLY | Phase 2 isolated implementation | phase2-testonly/ | Active r2 candidate; no PR found | work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2 |
 | GIT-SYNC-CONTROLLER | Two-way Git controller | Item 025 | PRESENT; NOT_QUALIFIED | main |
 
 ## 14. Permanent project and work-branch registry
 
-Snapshot 2026-12-25. Five remote branches enumerated; five recursive trees complete and untruncated. STEST branch was rechecked at `4d0afe25ff8767fa67166135a06cfe931a2d8374` after the CHG-031 register/manifest updates; the next registry revision is tracked by its own Git commit.
+Snapshot 2026-12-25. Five remote branches enumerated; five recursive trees complete and untruncated. STEST branch head at the start of CHG-032 was `9986aa8fa8ea71f7a80867730be4b9371a85e890`; this is a historical snapshot, not a live ref. The GitHub branch ref is authoritative for the current head.
 
 | Branch | Purpose | Observed HEAD | Relation to main | PR/disposition | Retention |
 |---|---|---|---|---|---|
 | `main` | Default integration | `5c80edbda3f2aba17c19a15b666d8fe54ceab33c` | Baseline | API lists `protected=false` | Permanent |
-| `work/prime-stest-suite-v1-20261225` | STEST 030–037 and v7.0.1 Items 038–042 | `4d0afe25ff8767fa67166135a06cfe931a2d8374` | 24 ahead / 0 behind at snapshot | PR #20 OPEN / DRAFT / NOT MERGED | Permanent project branch |
+| `work/prime-stest-suite-v1-20261225` | PRIME-STEST project package; STEST 030–037 and synthetic-control track 038–042 | `9986aa8fa8ea71f7a80867730be4b9371a85e890` (CHG-032 base snapshot) | 24 ahead / 0 behind at prior snapshot | PR #20 OPEN / DRAFT / NOT MERGED | Permanent project branch |
 | `work/prime-stest-merge-record-20261225` | Historical merge record | `5c80edbda3f2aba17c19a15b666d8fe54ceab33c` | Identical to main | No unique tree content | Permanent historical reference |
 | `work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2` | Phase 2 current remediation | `5267694c75195c4d0950580996af941c44b78ace` | 24 ahead / 0 behind | No PR found; active candidate | Permanent |
 | `work/axiomprime/phase2-canonical-serialization-remediation-20261225` | Earlier Phase 2 revision | `8b42b16fd8ea340c86367cf5df9d87e7017158c8` | 9 ahead / 0 behind | Superseded by r2 | Permanent audit branch |
@@ -179,6 +178,23 @@ Tree entries at the latest snapshot: main 168; STEST 185; Phase 2 r2 173; Phase 
 5. Merge reviewed work to main by PR; retain the source branch and record the merge commit.
 6. Future changes use a new work branch from the canonical project branch or main as appropriate.
 7. One branch contains one coherent deliverable, not unrelated projects or one branch per trivial edit.
+
+### 13.1 Proposed project-package numbering model — OWNER REVIEW REQUIRED
+
+**Purpose:** keep the main register short while retaining granular traceability for maintainers, code-makers and future AI agents.
+
+1. The main register contains one entry per independently maintained software project/component, with its fully qualified project name, purpose, status, canonical branch and link to its project register.
+2. The project register holds granular records for source files, modules, tests, adapters, defects, root causes, mitigations, enhancements, compatibility, troubleshooting, decisions, evidence and future work.
+3. Proposed internal IDs use a stable project prefix and dotted sequence, for example `PRIME-STEST.001`, `.002`, `.003`. A record ID is not automatically a filename or a new top-level Item number.
+4. A project package can contain several tracks or executable entry points. Related tracks remain one main-register project where they share a lifecycle, governance and release boundary; their track identity remains explicit inside the project register.
+5. The current STEST files 030–037 and v7.0.1 files 038–042 are legacy top-level file identities. They are not renumbered by this proposal. The proposed internal IDs may cross-reference them without changing filenames or history.
+6. No existing Item number, filename, register identity or branch is renumbered, merged, deleted or reclassified until the owner reviews and expressly approves a migration plan.
+7. The detailed project register is `projects/PRIME-STEST/PROJECT_REGISTER.json`. Item 001 remains the human-readable master index; Item 002 defines the mandatory workflow; the JSON register is the machine-readable project-level source for current work, findings and routes.
+8. New software projects receive a permanent branch and project register before implementation. Distinct enhancement, hardening, proof or troubleshooting campaigns receive their own permanent dated work branch when they are materially separate; minor follow-up work remains on the project's active branch.
+9. Each branch must declare its parent project, objective, base commit, expected deliverables, test plan, exact changed paths, companion records, evidence location and disposition. Merged branches remain as permanent history and are listed as merged, not deleted.
+10. Mainline integration occurs by reviewed PR. A permanent project branch is retained after merge so future maintainers can find the project and its full lineage.
+
+This model is **PROPOSED / NOT YET OWNER-RATIFIED**. Review and override authority remains with the owner. Do not apply bulk renumbering or create a new top-level numbered item on the strength of this proposal.
 
 ## 15. Durable evidence and manifest registry
 

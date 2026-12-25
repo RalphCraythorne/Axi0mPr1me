@@ -507,3 +507,16 @@ Conflict closed: Item 001 previously marked Item 012 EXTERNAL — NOT IN GIT; ch
 - The machine-readable CHG-031 manifest declares 21 changed paths; an exact comparison against the PR diff returned 21/21 identical, with no missing or stale paths.
 - Both workflows completed successfully on the updated PR head. The cross-platform suite re-ran on Windows, macOS and Linux; the earlier run 51736476632 remains the detailed per-job log and artifact evidence record.
 - PR #20 remains OPEN / DRAFT / NOT MERGED. Item 031 Termux remains NOT_TESTED; live PRIME adapter remains NOT_TESTED; production remains NOT_QUALIFIED.
+
+
+## 2.24 CHG-032 — project-package register, forward learning and troubleshooting lifecycle
+
+**Why:** A purely historical change log is insufficient for future enhancement, debugging and maintenance. A large flat top-level file list also makes it harder for a human or a future AI to find the relevant part of one software component.
+
+**Changed:** Item 001 now presents PRIME-STEST as one managed project package and adds a proposed project-package numbering model. A granular machine-readable project register is added at `projects/PRIME-STEST/PROJECT_REGISTER.json`. Item 002 §18 now requires findings and lessons to persist across future work, with defined finding types and minimum fields, and requires exact project run routes and safe automation. The STEST README points operators to the project register and ordered run route. Item 000 records the milestone.
+
+**Numbering decision:** This is a proposal for owner review, not a renumbering instruction. Existing top-level Items 030–042 and filenames remain unchanged. No new numbered file is allocated. The suggested dotted IDs (e.g. `PRIME-STEST.001`) are project-local record identifiers, not top-level Item numbers. No legacy records are deleted or silently reclassified.
+
+**Future operation:** Before every project change, read its project register and open findings. During work, add reproducible defects, root causes, workarounds, enhancements, platform constraints, test gaps and evidence. At closeout, link fixes to regression tests, commits and evidence, and retain unresolved risks with explicit next actions. Use the project's ordered OS/runtime/check route; automate safe checks and keep consequential actions gated.
+
+**Status:** DOCUMENTATION UPDATE COMMITTED TO WORK BRANCH; PROPOSED NUMBERING MODEL AWAITS OWNER REVIEW; TERMUX ITEM 031 NOT_TESTED; LIVE ADAPTER NOT_TESTED; PRODUCTION NOT_QUALIFIED.

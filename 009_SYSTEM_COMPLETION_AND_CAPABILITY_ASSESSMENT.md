@@ -189,3 +189,12 @@ This improves governance, evidence retention and reproducibility. It does not up
 ### 13.1 Updated-PR validation result
 
 The latest governance branch head `f4eacd20c4a60f92e0016c93e99c22bec7873dfc` passed repository change-control run [51777768632](https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51777768632) and the cross-platform STEST workflow [51777768630](https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51777768630). The declared change manifest matched the 21-file PR diff exactly. These results validate the recorded repository change declaration and rerun the STEST checks on that branch head. They do not establish Item 031 Termux execution, live PRIME adapter correctness, open-domain semantic equivalence or production qualification.
+
+
+## 14. Project knowledge and maintenance architecture — proposed
+
+The repository now proposes one concise main-register entry per managed project and one granular project-level register for its files, tracks, findings, enhancements, defects, troubleshooting, compatibility, evidence and future work. PRIME-STEST and its separate v7.0.1 synthetic-control track are grouped under one main project entry while their separate test scopes remain explicit. Existing Items 030–042 are retained unchanged. Dotted project-local identifiers are a proposal only; no renumbering is approved or performed.
+
+Item 002 §18.12–18.13 requires future code work to carry findings forward, link defects to reproduction/evidence/fixes/regression tests, retrieve open findings before future work, and provide exact ordered run instructions per supported OS. The project register is intended to be the focused handover point; Item 001 remains the human-readable master index and Item 002 the operating authority.
+
+This is a governance/navigation improvement, not a change to STEST semantic coverage or PRIME production capability. The new model is PROPOSED pending owner review. Item 031 Termux, live adapter execution and production qualification remain NOT_TESTED / NOT_ESTABLISHED.
