@@ -168,5 +168,7 @@
     "Termux Item031 and live adapter NOT_TESTED.",
     "Open-domain semantics and receipt authenticity NOT_PROVED.",
     "PR #20 remains open/draft."
-  ]
+  ],
+  "pr_manifest": false,
+  "manifest_scope": "historical change-level record; not the authoritative complete-PR manifest."
 }

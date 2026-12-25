@@ -40,14 +40,20 @@ jobs:
               if p.startswith("evidence/change_control/") and p.endswith(".json")
           )
           errors = []
-          data = {}
-          if len(manifests) != 1:
-              errors.append(f"Expected exactly one changed JSON manifest; found {manifests}")
-          else:
+          parsed = []
+          for path in manifests:
               try:
-                  data = json.loads(Path(manifests[0]).read_text(encoding="utf-8"))
+                  parsed.append((path, json.loads(Path(path).read_text(encoding="utf-8"))))
               except Exception as exc:
-                  errors.append(f"Manifest parse error: {type(exc).__name__}: {exc}")
+                  errors.append(f"Manifest parse error in {path}: {type(exc).__name__}: {exc}")
+          # A PR may contain several historical change manifests. Exactly one must
+          # explicitly declare itself as the authoritative complete-PR manifest.
+          active = [(path, data) for path, data in parsed if data.get("pr_manifest") is True]
+          if len(active) != 1:
+              errors.append(f"Expected exactly one pr_manifest=true record; found {[p for p, _ in active]}")
+              data = {}
+          else:
+              active_path, data = active[0]
               for key in (
                   "change_id", "project_id", "working_branch", "base_commit",
                   "declared_changed_paths", "companion_record_matrix",
@@ -94,5 +100,7 @@ jobs:
               sys.exit(1)
           print("CHANGE_CONTROL=PASS")
           print("CHANGE_ID=" + data["change_id"])
+          print("ACTIVE_MANIFESTS=1")
+          print("HISTORICAL_MANIFESTS=" + str(len(manifests) - 1))
           print("DECLARED_PATHS=" + str(len(changed)))
           PY

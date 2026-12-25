@@ -72,7 +72,33 @@
     "next_action",
     "owner"
   ],
-  "findings": [],
+  "findings": [
+    {
+      "finding_id": "FND-001",
+      "type": "DEFECT",
+      "date_opened": "2026-12-25",
+      "last_updated": "2026-12-25",
+      "affected_track": "Repository change-control automation",
+      "affected_file_version_commit": ".github/workflows/repository-change-control.yml at 80fbd1a393a62d267f7d2a139adb4958d97b00ac",
+      "environment_platform": "GitHub Actions; Ubuntu hosted runner; Python 3.11",
+      "reproduction_steps": "Open a PR whose diff includes two or more JSON change manifests under evidence/change_control/.",
+      "expected": "Workflow selects one explicitly designated complete-PR manifest and retains other manifests as historical records.",
+      "actual": "Workflow failed because it required exactly one changed JSON manifest.",
+      "evidence_refs": [
+        "Actions run 51778816072",
+        "CHG-032 PR validation"
+      ],
+      "impact_severity": "MEDIUM — false rejection of a valid multi-change PR; no code or production impact.",
+      "confidence_status": "CONFIRMED_BY_FAILED_CI_LOG",
+      "root_cause_or_UNKNOWN": "Hard-coded len(manifests) == 1 assumption.",
+      "workaround_mitigation": "Temporarily avoid multiple manifests in one PR; replaced by explicit pr_manifest=true selection.",
+      "permanent_fix_commit": "Pending commit and rerun.",
+      "regression_test": "PR change-control workflow with two historical manifests and exactly one active PR manifest.",
+      "remaining_risk": "Workflow must fail closed if zero or multiple active manifests exist.",
+      "next_action": "Confirm latest repository change-control workflow passes with two manifests; retain this finding and link fix commit.",
+      "owner": "Repository maintainer"
+    }
+  ],
   "branch_work_policy": {
     "project_branch": "permanent",
     "campaign_branch": "create for materially distinct proof/hardening/remediation/enhancement campaigns",
@@ -137,6 +163,11 @@
       "id": "AUTO-005",
       "task": "Project menu routes to project-specific menu; no giant flat command list",
       "status": "PROPOSED"
+    },
+    {
+      "id": "AUTO-006",
+      "task": "Validate multiple historical change manifests while requiring exactly one explicit complete-PR manifest; include regression fixture",
+      "status": "IMPLEMENTED_CANDIDATE; CI VALIDATION PENDING"
     }
   ],
   "evidence_refs": [

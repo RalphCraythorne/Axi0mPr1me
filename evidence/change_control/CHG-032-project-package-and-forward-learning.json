@@ -91,7 +91,15 @@
     "live_adapter": "NOT_TESTED",
     "production": "NOT_QUALIFIED",
     "manifest_scope": "Complete PR #20 diff from main, not only the latest CHG-032 commit.",
-    "owner_review": "PROPOSED MODEL; AWAITING OWNER REVIEW"
+    "owner_review": "PROPOSED MODEL; AWAITING OWNER REVIEW",
+    "change_control_failure": {
+      "run_id": 51778888866,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51778888866",
+      "result": "FAIL",
+      "cause": "Workflow required exactly one changed JSON manifest and rejected two historical change manifests.",
+      "disposition": "Fixed by selecting exactly one explicit pr_manifest=true record while retaining other historical manifests.",
+      "regression_test": "Pending latest PR run."
+    }
   },
   "side_effects": [
     "Git branch only",
@@ -104,5 +112,7 @@
     "Project findings are schema-ready but no defects are invented; findings array starts empty.",
     "Some menu/automation items are explicitly backlog, not claimed implemented."
   ],
-  "observed_change_commit": "80fbd1a393a62d267f7d2a139adb4958d97b00ac"
+  "observed_change_commit": "80fbd1a393a62d267f7d2a139adb4958d97b00ac",
+  "pr_manifest": true,
+  "manifest_scope": "authoritative complete PR #20 manifest; exact path set validated by repository workflow."
 }

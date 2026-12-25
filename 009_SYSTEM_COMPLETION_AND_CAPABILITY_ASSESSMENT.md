@@ -198,3 +198,8 @@ The repository now proposes one concise main-register entry per managed project 
 Item 002 §18.12–18.13 requires future code work to carry findings forward, link defects to reproduction/evidence/fixes/regression tests, retrieve open findings before future work, and provide exact ordered run instructions per supported OS. The project register is intended to be the focused handover point; Item 001 remains the human-readable master index and Item 002 the operating authority.
 
 This is a governance/navigation improvement, not a change to STEST semantic coverage or PRIME production capability. The new model is PROPOSED pending owner review. Item 031 Termux, live adapter execution and production qualification remain NOT_TESTED / NOT_ESTABLISHED.
+
+
+### 14.1 Change-control automation regression finding
+
+The repository workflow initially failed when two valid historical change manifests were present in one PR. FND-001 records the reproduction, root cause and correction in the PRIME-STEST project register. The workflow now distinguishes historical manifests from one explicitly designated complete-PR manifest. The corrected run is pending; until it passes, this automation correction is IMPLEMENTED_CANDIDATE, not verified. This governance defect does not affect STEST semantic test results or PRIME production status.

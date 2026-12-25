@@ -528,3 +528,14 @@ Conflict closed: Item 001 previously marked Item 012 EXTERNAL — NOT IN GIT; ch
 - Corrected the CHG-032 manifest to declare the complete 23-path PR #20 diff against main, because the repository workflow validates the complete PR diff rather than only the last commit.
 - The manifest base is main commit `5c80edbda3f2aba17c19a15b666d8fe54ceab33c`; branch-head snapshot `80fbd1a393a62d267f7d2a139adb4958d97b00ac` is recorded separately.
 - This reconciliation is documentation/manifest-only. It does not approve the proposed dotted numbering scheme or change any legacy file identity.
+
+
+## 2.25 CHG-033 — change-control manifest selector defect and durable finding
+
+- **Finding:** FND-001, recorded in `projects/PRIME-STEST/PROJECT_REGISTER.json`.
+- **Observed failure:** Actions run 51778816072 failed because the workflow required exactly one changed JSON manifest. PR #20 legitimately contains multiple change manifests, including retained CHG-031 and CHG-032 records.
+- **Root cause:** the workflow treated the number of historical manifests as the number of active PR manifests.
+- **Correction:** require exactly one manifest explicitly marked `pr_manifest: true`; allow other changed manifests to remain as historical records; validate the active manifest against the complete PR diff and companion matrix. CHG-031 is marked historical; CHG-032 is the active PR manifest.
+- **Regression requirement:** the current PR must pass with two manifests present and one active designation. Zero or multiple active manifests must fail closed.
+- **Why retained:** this is a reusable governance lesson for every future project branch and AI-assisted change, not merely an STEST incident.
+- **Status:** FIX COMMITTED TO WORK BRANCH; LATEST CI REGRESSION PENDING. No main merge or production action.
