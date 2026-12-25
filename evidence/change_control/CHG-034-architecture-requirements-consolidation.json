@@ -165,7 +165,7 @@
     "No production data, signing keys or production ledger accessed",
     "No runtime tests executed"
   ],
-  "status": "DOCUMENTATION_AND_BRANCH_CONSOLIDATION; PR_21_OPEN; CURRENT_HEAD_CI_IN_PROGRESS; PHASE2_TESTS_NOT_RUN; PRODUCTION_NOT_QUALIFIED",
+  "status": "DOCUMENTATION_AND_BRANCH_CONSOLIDATION; PR_21_OPEN; CHANGE_CONTROL_FIX_IN_PROGRESS; PHASE2_TESTS_NOT_RUN; PRODUCTION_NOT_QUALIFIED",
   "pull_request": {
     "number": 21,
     "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/21",
@@ -173,5 +173,23 @@
     "base": "main",
     "head_branch": "work/axiomprime/project-consolidation-item-043-20261225",
     "head_commit_at_creation": "82e63260f70f9358d0eb96609c7090c8b0604877"
-  }
+  },
+  "validation": {
+    "recursive_tree": "PASS; complete and truncated=false at recorded read-back",
+    "branch_merge_ancestry": "PASS; STEST, Phase 2 r2 and earlier Phase 2 branch heads are parents of merge commit 125d2d223a6dde2856c13b9f8cadde4b24d5b043",
+    "shared_file_restoration": "PASS; corrective commit 35fb39517c76a21708fa73dd593d98c0d2d31c8d restored newer STEST versions",
+    "project_register_migration": "PASS; separate JSON file absent from consolidated tree; project details migrated to Item 001 §§13.1–13.6",
+    "declared_path_set": "PASS; 37 declared paths exactly match main-to-branch comparison before the active-manifest schema correction; recheck exact final PR diff",
+    "item043_readback": "PASS; remote file read-back verified",
+    "current_head_CI": "PENDING; repository change-control workflow rerun required after manifest schema correction"
+  },
+  "limitations": [
+    "PR #21 is open; main has not been updated.",
+    "Current-head repository change-control workflow has failed twice: first because CHG-032 and CHG-034 were both marked active, then because CHG-034 lacked required validation and limitations fields. Both causes are being corrected and must be rechecked on the final head.",
+    "Phase 2 regression tests were not run; Phase 2 Step B remains BLOCKED.",
+    "Item 031 Termux execution remains NOT_TESTED.",
+    "Live PRIME adapter and production qualification remain NOT_TESTED / NOT_QUALIFIED.",
+    "External AI review has not been sent or received.",
+    "Hashes and CI results prove only the integrity and finite checks described; they do not prove truth, authorship or production capability."
+  ]
 }
