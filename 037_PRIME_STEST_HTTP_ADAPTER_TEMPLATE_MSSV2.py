@@ -20,7 +20,7 @@
 # GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
 # GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
 # GIT BRANCH: main
-GIT SOURCE BRANCH: work/prime-stest-suite-v1-20261225
+# GIT SOURCE BRANCH: work/prime-stest-suite-v1-20261225
 # GIT RELATIVE PATH: 037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py
 # GIT COMMIT: Base inspected commit ba9c222408260618e626bd505e717427e04a34d3; publication commit is recorded in Item 006.
 # GIT MERGE COMMIT: 561ce415d91f062dfeb9498a6379b97a25e28d3b (PR #21).
