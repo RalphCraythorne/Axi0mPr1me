@@ -226,6 +226,20 @@ Limitations: Item 031 on Android/Termux NOT_TESTED; live PRIME adapter NOT_TESTE
 
 Future work: run Item 031 on Android/Termux and retain the raw report; execute Item 030 end-to-end on an owner Windows machine; provide an authorised TEST_ONLY PRIME adapter; implement finding/reference validation only after review; preserve the distinction between harness evidence and live-system qualification.
 
+### 13.6 Migrated project-register policy, backlog and provenance
+
+The former PRIME-STEST machine-readable project register used schema prime-project-register/1.0. Its complete useful content is represented in this master register: project identity/status in §13; tracks and legacy file map in §13.1; finding types/schema and FND-001 in §§13.2–13.3; platform routes in §13.4; automation backlog and future work in §13.5; branch policy in §14; and evidence references in §15. The old file is retired after these sections are read back.
+
+**Numbering-model disposition:** the former proposed project-local format PRIME-STEST.NNN was NOT_ADOPTED. The owner has directed one global three-digit file sequence and one master register. Finding IDs and evidence/change IDs remain typed identifiers; they do not create a second file-number sequence.
+
+**Branch-work policy:** one canonical integration branch per managed project; a temporary working branch only for a materially distinct task; reviewed PR integration; source branches retained as read-only audit references; no force-push or deletion without owner authority; every branch disposition recorded in §14.
+
+**Evidence references:** CI-STEST-51736476632; CHG-031; CHG-032; CHG-033; FND-001; Phase 2 CHG-028; ARCH-REQ-043; INTEGRATION-043. Their exact source paths and retention states are in §15 and Item 006.
+
+**Future work carried forward:** run Item 031 on Android/Termux and retain the actual raw report; complete the Windows PowerShell bootstrap execution under its explicit controls; obtain an authorised TEST_ONLY PRIME adapter before live-SUT claims; implement automated finding/reference validation only after review; improve consolidated menu/report routing only after owner review. The former proposal to create dotted project-local IDs or a second detailed project register is closed as NOT_ADOPTED.
+
+**Owner authority:** the owner may approve or amend project scope and operating rules. Until then, preserve legacy file identities, do not bulk-renumber and do not claim runtime or production qualification from documentation, source presence or CI for synthetic controls.
+
 ## 14. Permanent project and work-branch registry
 
 **Registry rule:** one canonical integration branch per managed project. A materially distinct task may use one working branch. Overlapping branches for the same scope must be reconciled into the canonical integration branch before further parallel work. Source branches are retained as read-only historical/audit references after integration; they are not competing active project authorities. Do not delete or force-push them without explicit owner authority.
@@ -240,7 +254,7 @@ The current branch inventory is based on the GitHub branch refs and recursive tr
 | work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2 | Current Phase 2 v0.2.1 static remediation candidate | 5267694c75195c4d0950580996af941c44b78ace | Integrated as a merge parent; Phase 2 paths carried into consolidation | Retain as historical source |
 | work/axiomprime/phase2-canonical-serialization-remediation-20261225 | Earlier Phase 2 source revision | 8b42b16fd8ea340c86367cf5df9d87e7017158c8 | Integrated as a merge parent; r2 contains the later source/header state; earlier branch retained for audit | Retain as superseded audit branch |
 | work/prime-stest-merge-record-20261225 | Historical merge-record branch | 5c80edbda3f2aba17c19a15b666d8fe54ceab33c | Identical to main; no unique tree content | Retain as historical reference |
-| work/axiomprime/project-consolidation-item-043-20261225 | Canonical consolidation and Item 043 work branch | Initial Item 043 commit 047b20b02369bad53dddd387fc6e61e497763efb; subsequent register commit follows | Contains STEST history, both Phase 2 branch histories and the Item 043 work | Canonical active integration branch |
+| work/axiomprime/project-consolidation-item-043-20261225 | Canonical consolidation and Item 043 work branch | Observed HEAD at this register snapshot c9ee433d71175097d6fcb0e9869678ff0dc971d5; earlier Item 043 commit 047b20b02369bad53dddd387fc6e61e497763efb | Contains STEST history, both Phase 2 branch histories and the Item 043 work | Canonical active integration branch |
 
 **Merge ancestry:** merge commit 125d2d223a6dde2856c13b9f8cadde4b24d5b043 has the STEST, Phase 2 r2 and earlier Phase 2 branch commits as parents. Corrective commit 35fb39517c76a21708fa73dd593d98c0d2d31c8d restored the newer STEST versions of shared files after the Phase 2 tree overlay. Item 043 was added by commit 047b20b02369bad53dddd387fc6e61e497763efb. The integration branch's later live HEAD is authoritative.
 
