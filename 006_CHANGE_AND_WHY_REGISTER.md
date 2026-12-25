@@ -577,6 +577,6 @@ The r2 branch recorded read-back of its 14 intended paths and append-only restor
 
 **Tests and evidence:** branch/tree/read-back evidence is recorded separately from test evidence. The Phase 2 regression tests remain NOT_RUN; Step B remains BLOCKED. The STEST hosted CI results apply only to their original exact commits and finite test scope. A fresh CI run on the final consolidated PR head is required. External AI review is NOT_SENT. No live PRIME adapter, production dispatch, signed production receipt or production qualification is claimed.
 
-**Files and records:** Item 000, Item 001, Item 002, Item 005, Item 006, Item 007, Item 009, Item 034, Item 043, the change manifest, and the retirement of the separate project-register JSON. Exact final paths and blob identities are to be recorded in the active CHG-034 manifest and final read-back.
+**Files and records:** Item 000, Item 001, Item 002, Item 005, Item 006, Item 007, Item 009, Item 034, Item 043, evidence/change_control/CHG-034-architecture-requirements-consolidation.json, Phase 2 documentation/source paths, STEST files/evidence, and retirement of the separate project-register JSON. The active CHG-034 manifest declares 37 exact paths including itself; the final PR diff must be compared against that set and the changed files read back.
 
 **Status:** BRANCH HISTORIES INTEGRATED ON WORKING BRANCH; SINGLE MASTER REGISTER UPDATED; ITEM 043 ALLOCATED; MSSV2 V2.1.0 CANDIDATE UPDATED; MAIN NOT MERGED; FINAL CI PENDING; PHASE 2 TESTS NOT_RUN; PRODUCTION NOT_QUALIFIED.
