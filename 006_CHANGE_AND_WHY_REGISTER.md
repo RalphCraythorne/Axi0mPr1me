@@ -456,3 +456,20 @@ Restoration commits, in order:
 - c49aae6976919ef6b3e34f412a03a93d0e4d4ac5
 
 The earlier replacement state is preserved in branch commit history; the final tree contains the complete original text plus append-only addenda. No test or Step B execution was run. Current branch head after restoration: c49aae6976919ef6b3e34f412a03a93d0e4d4ac5.
+
+
+## 2.22 Addendum: final branch-wide tree and change-set read-back
+
+- Final pre-log-update r2 head: b86eebf2d021471f273587846f29dca74c9a16cb.
+- Five current remote branches were enumerated; recursive trees were fetched at every tip and all returned truncated=false:
+  - main — 5c80edbda3f2aba17c19a15b666d8fe54ceab33c; 168 entries.
+  - work/prime-stest-merge-record-20261225 — same commit/tree as main; 168 entries.
+  - work/prime-stest-suite-v1-20261225 — 91db5309f6734f75626788412ed98ba57a165f27; 173 entries.
+  - work/axiomprime/phase2-canonical-serialization-remediation-20261225 — 8b42b16fd8ea340c86367cf5df9d87e7017158c8; 168 entries; superseded audit branch.
+  - work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2 — b86eebf2d021471f273587846f29dca74c9a16cb; 173 entries.
+- Compare r2 against its direct base PR #20 head: ahead 18 commits, behind 0; 14 changed paths. The four historical Phase 2 companion documents and the three governing logs show additions only; their original contents are preserved. Package source, test definitions, README, configuration and execution guard contain the intended v0.2.1 changes.
+- Item 001 read-back confirms next available number remains 043; Item 028 remains RESERVED — NOT CREATED; Item 029 remains RESERVED — PROVISIONAL; no new numbered file was allocated.
+- Item 002, Item 005, Items 007–008 are unchanged from the PR #20 base. Item 005 remains V2.0.0 OWNER-RATIFIED; V2.1.0 remains an unratified candidate.
+- PR #20 was re-read and remains OPEN / DRAFT / NOT MERGED. Its head and files were not modified by this branch. No PR was opened for r2. No merge, force update, deletion or main-branch ref change occurred.
+- All 14 intended files were fetched from r2 after publication; their blob IDs and file headers were checked. The seven package files have no PENDING publication fields. Git commit objects are unsigned.
+- Status: REMOTE TREE / FILE READ-BACK PASS; STATIC SOURCE REVIEW ONLY; REGRESSION TESTS NOT_RUN; STEP B BLOCKED; PHASE 2 PARTIAL / TEST_ONLY; PRODUCTION NOT_QUALIFIED.
