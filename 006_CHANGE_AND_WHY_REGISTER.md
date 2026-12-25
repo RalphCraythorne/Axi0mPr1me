@@ -631,7 +631,7 @@ This is a documentation reconciliation only. No Phase 2 runtime test was run, no
 
 **Remaining:** Phase 2 v0.2.1 regression tests NOT_RUN; Step B BLOCKED; Item 031 Termux NOT_TESTED; external AI review NOT_SENT; 25 external source repositories remain to be inspected; production NOT_QUALIFIED. These states are unchanged by the merge.
 
-**PR #22:** opened as a documentation-only post-merge register/handover receipt from main. Its manifest is CHG-035. No production code or runtime behaviour is changed by this follow-up.
+**PR #22:** created as a documentation-only post-merge register/handover receipt from main. Its manifest is CHG-035. Its final merge state/hash are recorded in GitHub PR metadata, which is the external receipt for this self-referential merge event. No production code or runtime behaviour is changed by this follow-up.
 
 
 ### 2.28.1 STEST provenance headers after mainline merge
