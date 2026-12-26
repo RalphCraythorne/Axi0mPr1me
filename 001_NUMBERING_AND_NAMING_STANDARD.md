@@ -286,7 +286,7 @@ The following source lineages are part of the repository inventory. They are rec
 | tRaXiOm | 6,513 Git tree entries | Nested source locations and selected project material | PARTIAL / NOT_DONE | Contains nested ACTION, FILES, project knowledge, COG_ITEMS and PRECOG_DRME sources. Full tree migration is not complete. |
 | CURN Workbench | 24,455 Git tree entries | Not migrated | NOT_DONE | Large independent source repository; not an Axi0mPr1me runtime. |
 | curn-workbench | 6,044 Git tree entries | Not migrated | NOT_DONE | Additional CURN/workbench source. |
-| CURN | 2,137 Git tree entries | Not migrated | NOT_DONE | Separate source lineage. |
+| CURN | 2,137 Git tree entries (historical inventory snapshot) | 79 Theory CSV rows indexed in Item 044; source code/data not migrated | PARTIAL / SECURITY_REVIEW_BLOCKED | CURN remains a source lineage; 289 Gitleaks findings remain untriaged. |
 | CURN Discovery Archive | 11,758 Git tree entries | Not migrated | NOT_DONE | Historical archive, not canonical runtime. |
 | _tRaXiOm | 60 Git tree entries | Not migrated | NOT_DONE | Additional source repository. |
 | 0about1 | 40 Git tree entries | Not migrated | NOT_DONE | Additional source repository. |
@@ -299,6 +299,8 @@ The source inventory records 34 imported files from seven project sources and se
 **File-type consolidation:** the source tRaXiOm/_F_I_L_E_S_/ tree contains archive, checksum, JSONL and JSON collections. Full migration and duplicate resolution into the destination _F_I_L_E_S_/ buckets remain PARTIAL / NOT_DONE. JSONL belongs in the JSON file-type bucket. Do not claim all files or source histories have been migrated.
 
 **Source authority:** SOURCE_INVENTORY.md and CONSOLIDATION_STATUS.md are inventory/status evidence. Their prior working-branch label consolidation/github-project-collapse-20261221 is a historical document value, not proof that the branch currently exists. The live branch list is authoritative. No external source repository was changed by this Item 043 consolidation.
+
+**Theory source lineage added 2026-12-26:** CURN main commit `00230b807aa5a0120fa5c522d75b031f7db8ecba` contains five pinned Theory CSVs indexed as Item 044: 79 raw data rows / 78 distinct names before reviewed deduplication. No source rows are imported or scientifically validated. The Gitleaks 289-finding security gate remains blocking.
 
 ### 13.8 One integrated PRIME application, internal module map and MSSV coverage
 
@@ -384,62 +386,49 @@ Owner-supplied Phase 2 evidence paths under `Z:\__P_R_O_J_E_C_T_S__\_G_I_T_S_\_A
 
 The owner reports Gitleaks 8.30.1 scanned approximately 1.15 GB from `Z:\_UNIFIED_OUT\UNIFIED_20261226_140423`, returned 289 findings and exit code 1. The report contents have not been inspected in this review. Treat all related source payloads as SECURITY_REVIEW_BLOCKED until each finding is classified, active credentials are rotated/revoked where needed, and the full pushed Git history is scanned.
 
-## 14. Permanent project and work-branch registry
+## 14. Phase-only branch registry and Git state
 
-Main is the canonical Axi0mPr1me integration branch. Component branches 044–049 are the permanent functional workstreams of the Axi0mPr1me system. Specification, phase-delivery and archive branches have distinct purposes and are not interchangeable. Do not create empty branches: a branch must have a scoped, non-empty deliverable and its own README/local index where applicable.
+`main` is the sole canonical integration branch and the sole home for permanent numbered documents. There are no permanent component/project branches. Functional capabilities are internal packages/modules in the one PRIME application. Only the currently active phase receives a development branch.
 
-Main HEAD read on 2026-12-26: 2642eb61b8599bfcfff69d2db7953f4c8bb52301. Live remote refs determine current branch heads. NOT_CREATED entries are planned destinations, not existing refs.
+**Verified main head at change preparation:** `dcff4cea284f018d1bb856d5b3dffdcb5e14b845`. All branches read in the current audit were unprotected. GitHub branch protection/rulesets are not providing a merge barrier.
 
-| Main ID | Branch | Purpose | Observed HEAD / base | State |
-|---:|---|---|---|---|
-| — | main | Canonical integration; retains ratified Item 005 V2.0.0 | 2642eb61b8599bfcfff69d2db7953f4c8bb52301 | CURRENT; PR #22 merged; live head read-back verified 2026-12-26 |
-| — | spec/mssv-next | Sole MSSV successor-authoring branch; amend Item 005 only, not a duplicate document | 508d371c808d37c90f77245de287e1f0b7c8fa3d | CREATED from ratified main baseline; no successor edit committed yet |
-| 044 | project/prime-runtime-core | Record contract, 39 canonical identities/positions, bindings, fields/domains and artefact interfaces | Create when first scoped deliverable is ready | ALLOCATED; NOT_CREATED |
-| 045 | project/arc-orchestrator | ARC ORC dispatch, 41-event lifecycle, aggregation, state/error, close/seal/recovery | Create when first scoped deliverable is ready | ALLOCATED; NOT_CREATED |
-| 046 | project/semantic-tester | STEST, conformance, test oracles, regression, benchmark and qualification | Create when first scoped deliverable is ready | ALLOCATED; NOT_CREATED |
-| 047 | project/evidence-trust-security | MODE, seven gates, receipts, cryptographic trust, reviewer independence, security/PCO | Create when first scoped deliverable is ready | ALLOCATED; NOT_CREATED |
-| 048 | project/data-memory-provenance | Ledger, memory/knowledge, provenance, lossless conversion, events/Merkle, checkpoints, replay/recovery | Create when first scoped deliverable is ready | ALLOCATED; NOT_CREATED |
-| 049 | project/input-reasoning-workbench | Input/perception, reasoning, calibration, planning/action, candidate workbench, CLI/UI/API | Create when first scoped deliverable is ready | ALLOCATED; NOT_CREATED |
-| — | phase/01-application-skeleton through phase/09-independent-qualification | Short-lived sequential phase-delivery branches following Item 005 §23; create only when active and non-empty | From current approved integration point | DESIGNATED; NOT_CREATED |
-| — | phase/02-record-ledger | Active sequential Phase 2 delivery: record/ledger code, schema, tests and owner-supplied ledger evidence | afebfb27fe6141ac3e648b19956e7d66c46c2f95 | ACTIVE; hardened workflow run 51999390697 PASS: 17/17 on Windows and Ubuntu; immutable Actions pins; checkout credentials disabled; event-chain work and local evidence remain outstanding |
-| — | archive/source-corpus | Preservation baseline for source corpus, manifests, provenance, superseded specs and imported evidence | 508d371c808d37c90f77245de287e1f0b7c8fa3d | CREATED as baseline snapshot; archive inventory still INCOMPLETE |
-| — | project/10-prime | Preserved separate 10-PRIME source snapshot; no AXIOM main identity | b03ec609b4404d3931b407d9e85b11be454460ab | 4/4 source blobs read back; original source folder still on main |
-| — | project/10-prime-39 | Preserved 10-PRIME-39 snapshot; 39 identities/68 classes remain distinct | 801cba44c894e6916b4eec664423b4adbbf1903f | 4/4 source blobs read back; original source folder still on main |
-| — | project/action | Preserved ACTION 30-workstream collection snapshot | f2f29e8d7a481af2563e4ff540d4be98c99eaf96 | 5/5 source blobs read back; source folder still on main |
-| — | project/m2m | Preserved M2M source snapshot | aba53e7b1caef79bdd80df6c0c15ececdca266a5 | 5/5 source blobs read back |
-| — | project/pco-integrity-suite | Preserved PCO source snapshot | c1d70ad9951d08af9d2152ef5f40b4b4d4bba400 | 5/5 source blobs read back |
-| — | project/cog2 | Preserved COG2 source snapshot | 1d8abb1b4763f655643b89e9bcf761e99410904c | 4/4 source blobs read back |
-| — | project/drme-workbench | Preserved DRME Workbench source snapshot | ee1280117fe3a9bc1acb88324f34694dc4fa753e | 7/7 source blobs read back |
-| — | work/axiomprime/nine-architecture-requirements-investigation-20261225 | Historical architecture investigation; same head as STEST source branch | fd714e00351197486b73926b6ef4952f20c0d4ad | Duplicate head; retained for audit |
-| — | work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2 | Phase 2 v0.2.1 static remediation candidate | 5267694c75195c4d0950580996af941c44b78ace | Source preserved; tests NOT_RUN; Step B BLOCKED |
-| — | work/axiomprime/phase2-canonical-serialization-remediation-20261225 | Earlier Phase 2 candidate | 8b42b16fd8ea340c86367cf5df9d87e7017158c8 | Superseded by r2; preserved |
-| — | work/prime-stest-merge-record-20261225 | Historical STEST merge-record branch | 5c80edbda3f2aba17c19a15b666d8fe54ceab33c | Retained for audit |
-| — | work/prime-stest-suite-v1-20261225 | PRIME-STEST source branch | fd714e00351197486b73926b6ef4952f20c0d4ad | PR #20 merged as ancestor of PR #21 |
-| — | work/axiomprime/project-consolidation-item-043-20261225 | Consolidation and Item 043 source branch | 718c66481c4dc3f90fabc5ed890ebc7302ef5d63 | PR #21 merged via 561ce415d91f062dfeb9498a6379b97a25e28d3 |
-| — | work/axiomprime/item-043-merge-record-20261225 | Post-merge register/handover branch | 333cbe449b409265392859ba4a6a6180c63fdfae | PR #22 merged via 508d371c808d37c90f77245de287e1f0b7c8fa3d |
-| — | work/axiomprime/001-register-reorg-20261226 | Superseded incorrect assistant draft assigning 050–056 to unrelated source lineages | 61df77b3cedc8047d70ff8c0d995021e1cd3426f | Do not merge; retain as audit |
-| — | work/axiomprime/044-project-creation-standard-20261226 | Superseded standalone Item 044 interpretation | e9ff03ed1c501252e13073f2e164ace70dd0bd70 | No PR; do not merge; retain as audit |
-| — | work/axiomprime/architecture-restructure-20261226 | Corrected AXIOM architecture/register restructure branch | Base 508d371c808d37c90f77245de287e1f0b7c8fa3d | Current governance review branch |
+| Branch/ref | Purpose | Observed head | Current disposition |
+|---|---|---|---|
+| `main` | Sole canonical integration and numbered document register | `dcff4cea284f018d1bb856d5b3dffdcb5e14b845` | ACTIVE |
+| `phase/01-application-skeleton` | Phase 1 deliverables only | Same as main | EMPTY PLACEHOLDER; NOT_QUALIFIED; no phase-local deliverables |
+| `phase/02-record-ledger` | Phase 2 record/ledger deliverables only | Same as main after PR #28 merge | ACTIVE PHASE TARGET; PARTIAL / TEST_ONLY; ARC event-chain gap remains |
+| `phase/03-controlled-artefacts-integrity` through `phase/09-independent-qualification` | Future phase deliverables | NOT_CREATED | Create only when active and non-empty; do not pre-create |
+| `spec/mssv-next` | Successor Item 005 authoring only | `e8d162b2b29a004c86616d4176e54c9268a7d933` | PARKED; cannot override ratified main specification |
+| `archive/source-corpus` | Source-preservation baseline | `e8d162b2b29a004c86616d4176e54c9268a7d933` | READ-ONLY REFERENCE |
+| `work/axiomprime/044-theory-one-register-phase-only-20261226` | This governance change | Base `dcff4cea284f018d1bb856d5b3dffdcb5e14b845` | SHORT-LIVED REVIEW BRANCH |
+| Former `project/*` component branches | Proposed components 044–049 | Existing Git refs preserved | SUPERSEDED SCAFFOLDS; no implementation; no further development |
+| Former `project/10-prime`, `project/10-prime-39`, `project/action`, `project/m2m`, `project/pco-integrity-suite`, `project/cog2`, `project/drme-workbench` | Source-lineage snapshots | Existing Git refs preserved | SOURCE/AUDIT REFERENCES; not active PRIME runtimes |
+| `integration-20261226` and prior `work/*` refs | Earlier draft restructuring/migration | Existing Git refs preserved | HISTORICAL; associated superseded PRs to be closed after this change is accepted |
 
-No reserved 050–056 project range is created. The earlier seven project/* source snapshots remain separate and unchanged; their earlier labels do not become Axi0mPr1me main-level project identities. The next identity after 049 is 050 only by normal sequence.
+The local `Z:\_GITHUB_BRANCHES\` directories are local branch/materialisation folders, not document numbers or independent project roots. Names ending `.INCOMPLETE` or containing run suffixes are incomplete/failed local materialisations unless Git proves otherwise; they are not extra remote branches. Do not delete them as part of this Git change.
 
-Only Item 005 is changed on spec/mssv-next. V2.0.0 remains operative on main until a successor is owner-ratified and merged. V2.1.0 cannot qualify implementation while unratified.
+**Branch rules**
 
-Phase names and order follow Item 005 §23. Create only the currently active phase branch when it has a non-empty deliverable. Phase 2's owner-supplied local evidence remains NOT_IMPORTED/NOT_HASHED pending access.
+1. `main` is the only canonical integration branch.
+2. Create only the currently active `phase/PP-purpose` branch for an actual phase deliverable.
+3. Phase deliverables use local IDs `PP.1`, `PP.2`, etc.; no permanent `NNN.00` project register.
+4. Merge a completed phase's reviewed deliverables into main before moving to the next phase.
+5. Use `spec/mssv-next` only for successor Item 005 authoring and `archive/source-corpus` only for read-only preservation.
+6. Use short-lived `work/*` branches only for material, reviewable changes.
+7. Preserve old `project/*` and historical `work/*` refs as audit/source references until a separate owner-approved retention review. Do not keep developing on them.
+8. Do not delete source repositories, source branches, local folders or source files under this change. Do not force-push or rewrite history.
+9. Every branch transition requires a manifest, exact base/head SHAs, diff inspection, PR and remote read-back. Record every disposition here and in Item 006.
 
-Do not clean up source folders, delete branches, force-push or rewrite history without explicit owner authority.
+### 14.1 Phase branch lifecycle
 
-### 14.1 Permanent branch lifecycle
-
-1. Keep main as canonical integration and one permanent component branch for each registered identity 044–049.
-2. Each component branch uses its NNN main identity, NNN.NN local files and one subordinate NNN.00_PROJECT_REGISTER.json.
-3. Use spec/mssv-next for Item 005 successor work only; never let a candidate override the ratified main baseline.
-4. Use sequential, short-lived phase/* delivery branches only when active and non-empty.
-5. Maintain archive/source-corpus as read-only source preservation.
-6. Inspect refs, trees, commits, pull requests and overlapping work before creating any branch.
-7. Register branch purpose, base/head, files, manifest, PR and disposition here.
-8. Merge only through reviewed PR after exact-head checks and required owner approval.
-9. Do not delete source folders/branches or rewrite history without explicit owner authority.
+1. Keep `main` as the sole canonical integration branch.
+2. Start only the next applicable MSSV phase after its prerequisite exit evidence is available.
+3. Create a short-lived `phase/PP-purpose` branch from the current approved main head when a non-empty deliverable is ready.
+4. Allocate phase-local file identities `PP.1`, `PP.2`, `PP.3` serially within that phase branch; stable governance documents remain globally numbered on main.
+5. Each phase deliverable maps Item 005 requirements to an internal PRIME package, implementation file, test ID, actual evidence and owner decision.
+6. Merge through a reviewed PR after code, docs, manifests and evidence pass required gates.
+7. Record phase exit result in Item 001, Item 006 and Item 009. A phase branch is not evidence of phase completion.
+8. Advance to the next phase only after the previous phase's exit criteria are met. Do not create empty future phase branches.
 
 ## 15. Durable evidence and manifest registry
 
@@ -457,23 +446,24 @@ Do not clean up source folders, delete branches, force-push or rewrite history w
 
 Evidence may be unnumbered under evidence/<project>/<run-id>/; identity is its evidence ID, path, run ID, source commit, byte count and digest in its manifest. Record whether evidence is committed or time-limited externally. Scan logs for credentials/private data. Preserve failed and superseded runs. Hashes identify bytes only.
 
-## 16. Owner decision — one master register, AXIOM component branches and MSSV authority
+## 16. Owner decision — one PRIME system, one document register and phase-only development
 
-On 2026-12-26 the owner directed a coherent Axi0mPr1me component and phase architecture based on the complete applicable MSSV.
+On 2026-12-26 the owner directed the following structure, superseding the earlier permanent component-branch model:
 
-1. Existing main-level identities 000–043 remain unchanged. Item 028 is RESERVED — NOT CREATED. Item 029 is RESERVED — PROVISIONAL; NOT CREATED.
-2. The main-level sequence is one global ascending three-digit sequence. Identities 044–049 are allocated in order to the six Axi0mPr1me component branches registered in §§6, 13.8 and 14. There is no category-specific block.
-3. Branch-local NNN.NN item identities and one NNN.00_PROJECT_REGISTER.json local index apply only inside those permanent component branches. The local index is subordinate to Item 001.
-4. Item 002 remains the single general operating/instruction authority. Item 005 remains the normative architecture. Do not create another general instruction manual or duplicate MSSV.
-5. MSSV successor work is designated for spec/mssv-next. Item 005 V2.0.0 remains the operative owner-ratified baseline on main; V2.1.0 remains unratified.
-6. Build in Item 005 §23 Phases 1–9. Phase branches are short-lived and sequential; create each only when prerequisites are ready and there is a scoped, non-empty deliverable.
-7. archive/source-corpus is designated as a read-only preservation branch when a verified archive package is ready.
-8. Preserve the seven earlier project/* source snapshot branches for 10-PRIME, 10-PRIME-39, ACTION, M2M, PCO, COG2 and DRME. Their prior 050–056 labels were an incorrect assistant allocation and are not Axi0mPr1me main-level identities. Do not delete, merge or clean up those branches or source folders in this change.
-9. The owner-supplied axiom_evidence collection is classified as Phase 2 record/ledger evidence, not generic evidence. Its bytes remain NOT_IMPORTED/NOT_HASHED until accessible for inspection.
-10. No source runtime code, Item 005 architecture content, local Z: files, external repositories or production environment is modified by this governance restructure.
+1. One PRIME application and one canonical Git integration branch: `main`.
+2. One global sequential main-level document register. All stable project documents, Theory, source inventories, architecture, design, migration plans, findings, standards and evidence indexes receive the next three-digit number.
+3. Functional areas are internal PRIME modules/packages. They are not permanent project identities, separate active Git branches or parallel runtimes.
+4. Development uses only the currently active phase branch, following Item 005 §23. Each phase branch uses local dotted identities `PP.1`, `PP.2`, etc. On phase completion, reviewed work is merged into main.
+5. Reallocate former proposed permanent component identities 044–049: 044 = Theory register; 045 = source integration/phase delivery plan; 046 = next available main-level document number. No special component range is reserved.
+6. Move the three root-level 047 component scaffold files to `archive/superseded-component-branch-scaffolds/`. Preserve their contents and original branch refs. They are scaffold-only and explicitly report source reconciliation not done, implementation not started and tests not run.
+7. Preserve former component branches and source-lineage snapshot branches as historical/source references. Do not develop new systems on them and do not delete them under this change.
+8. Theory source material is indexed from `RalphCraythorne/CURN` in Item 044 with exact source commit/blob hashes and row counts. Do not copy the CSV contents into Axi0mPr1me until Gitleaks findings, source provenance and licences have been reviewed.
+9. The owner-reported Gitleaks run found 289 findings in the 2026-12-26 unified source bundle. Until each finding is classified and active credentials are rotated/revoked where necessary, related source payloads are SECURITY_REVIEW_BLOCKED. A full Git-history scan remains required.
+10. Item 005 V2.0.0 remains the operative owner-ratified specification. `spec/mssv-next` is isolated for successor authoring only. Item 028 remains RESERVED — NOT CREATED; Item 029 remains RESERVED — PROVISIONAL; NOT CREATED.
+11. Phase 1 is NOT_QUALIFIED in current Git: `phase/01-application-skeleton` is an empty placeholder at main head. A prior report of 13 tests/wheel installation lacks the required current Windows rerun.
+12. Phase 2 is PARTIAL / TEST_ONLY: the current package passed 17/17 hosted tests on Windows and Ubuntu, but lacks the durable ARC event/hash chain and remaining Item 005 §23.1 acceptance. Local owner evidence remains NOT_IMPORTED / NOT_HASHED / NOT_REVIEWED.
+13. No runtime source, production data, local Z: file, credential, key or external repository is modified by this governance restructure.
 
-This supersedes only the conflicting 2026-12-26 assistant draft allocation of 050–056 and its proposed special ranges. It does not delete the branches or change their contents. The wrong working branch and wrong standalone Item 044 draft remain retained as audit evidence and are not approved for merge.
-
-The next main-level identity after 049 is 050 by ordinary sequence only; no special project range is reserved.
+The next main-level identity after 045 is 046 by ordinary sequence only. No permanent component/project branch identity remains allocated.
 
 **End of Item 001.**
