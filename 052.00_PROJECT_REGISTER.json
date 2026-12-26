@@ -1,0 +1,82 @@
+{
+  "schema": "prime-branch-project-register/1.0",
+  "project_number": "052",
+  "project_name": "ACTION",
+  "purpose": "ACTION is a 30-workstream source/input collection. Its historical 10-parent/39-child proposal is not the Axi0mPr1me 39-engine architecture.",
+  "canonical_branch": "project/action",
+  "source_repository": "RalphCraythorne/Axi0mPr1me",
+  "source_main_commit": "508d371c808d37c90f77245de287e1f0b7c8fa3d",
+  "source_root": "_A_C_T_I_O_N_",
+  "migration_status_source": {
+    "path": "_A_C_T_I_O_N_/MIGRATION_STATUS.md",
+    "git_blob_sha": "438c807e1330e8ae0fb8ddeea510aedf99079c62",
+    "size_bytes": 264,
+    "disposition": "REPOSITORY MIGRATION METADATA; its current meaning is carried in this branch register. Original bytes remain in main history until the separate source-folder cleanup PR."
+  },
+  "status": "BRANCH_SNAPSHOT_CREATED; MAIN_SOURCE_FOLDER_REMAINS_UNTIL_SEPARATE_CLEANUP_PR",
+  "governance_sources": {
+    "register": "https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/001_NUMBERING_AND_NAMING_STANDARD.md",
+    "operating_authority": "https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+    "prime_specification": "https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "source_main_commit": "508d371c808d37c90f77245de287e1f0b7c8fa3d",
+    "rule": "Read the current main version of Items 001, 002 and applicable MSSV before work; URLs are discovery pointers. Pin the exact fetched commit/blob in each change manifest."
+  },
+  "local_numbering": {
+    "text_reference": "52.1, 52.2, ...",
+    "filename_format": "052.01_PURPOSE.EXT",
+    "register_file": "052.00_PROJECT_REGISTER.json",
+    "main_number_consumption": "NONE — branch-local numbers do not consume additional main-level identities"
+  },
+  "items": [
+    {
+      "item_id": "52.1",
+      "filename": "052.01_MASTER_INDEX.md",
+      "source_path": "_A_C_T_I_O_N_/00_MASTER_INDEX.md",
+      "source_git_blob_sha": "f3b67718308d809135f870d9a912ea033535a256",
+      "size_bytes": 5061,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "52.2",
+      "filename": "052.02_FIELDS.md",
+      "source_path": "_A_C_T_I_O_N_/01_FIELDS.md",
+      "source_git_blob_sha": "9051a9deca22fdc84fc6b6eb6a956fd2a235a4e9",
+      "size_bytes": 1070,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "52.3",
+      "filename": "052.03_ENGINES.md",
+      "source_path": "_A_C_T_I_O_N_/02_ENGINES.md",
+      "source_git_blob_sha": "7c3548adcad920f5104799f7536ef5ba57424d21",
+      "size_bytes": 2204,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "52.4",
+      "filename": "052.04_FIRING_ORDER.md",
+      "source_path": "_A_C_T_I_O_N_/03_FIRING_ORDER.md",
+      "source_git_blob_sha": "abafed51d7d8189f90c81549a1dec3b83ed43323",
+      "size_bytes": 2468,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "52.5",
+      "filename": "052.05_MAPPING.md",
+      "source_path": "_A_C_T_I_O_N_/04_MAPPING.md",
+      "source_git_blob_sha": "506bcd2fa436b05234042ed33a09a7788e5bd3c1",
+      "size_bytes": 1116,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    }
+  ],
+  "new_control_files": [
+    "README.md",
+    "AGENTS.md"
+  ],
+  "branch_only_scope": true,
+  "limitations": [
+    "This is a source-lineage branch, not proof of PRIME runtime integration or qualification.",
+    "Source-folder removal from main is pending a separate owner-reviewed commit and pull request after branch read-back verification.",
+    "No runtime tests were run as part of this source relocation."
+  ]
+}
