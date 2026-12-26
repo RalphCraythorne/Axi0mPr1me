@@ -676,3 +676,28 @@ The corrected branch and source headers are pushed. Current-head change-control 
 **Status:** DOCUMENTATION/REGISTER PROPOSAL FOR OWNER REVIEW; MSSV COVERAGE MAP ADDED; COMPONENT BRANCHES 044–049 ALLOCATED BUT NOT CREATED; PHASE 2 LOCAL EVIDENCE NOT_IMPORTED; NO MAIN MERGE; RUNTIME/PRODUCTION STATUS UNCHANGED.
 
 **Branch creation follow-up:** created spec/mssv-next, phase/02-record-ledger and archive/source-corpus from main commit 508d371c808d37c90f77245de287e1f0b7c8fa3d. The three refs initially point to the same verified baseline. spec/mssv-next is reserved for successor-authoring and contains no new MSSV candidate commit. phase/02-record-ledger starts from the existing Phase 2 code/documentation baseline; local axiom_evidence bytes remain NOT_IMPORTED/NOT_HASHED/NOT_REVIEWED. archive/source-corpus is a preservation starting point only; source inventory and archive completeness remain NOT_PROVED. No component branches 044–049 have yet been created.
+
+
+## 2.30 CHG-037 — Item 050 cross-repository source integration and migration register
+
+**Owner authority:** On 2026-12-26 the owner directed integration of the supplied generic reasoner with the semantic tester, ACTION, PRIME/PRIME39, tRaXiOm, CURN, DRME/Precog, GPRE, COG2, M2M, PCO and menus, and explicitly instructed: “use050”. This authorises one normal sequential main-level document and a governance/source-integration plan. It does not authorise a mass merge, destructive source cleanup, running installers, changing Item005 or production promotion.
+
+**Base:** `RalphCraythorne/Axi0mPr1me`, main `2642eb61b8599bfcfff69d2db7953f4c8bb52301`; Item005 V2.0.0 blob `8a8092832c03beede824cbdabad4cafe354cb560`; working branch `work/axiomprime/050-source-integration-20261226`.
+
+**Changed scope:** Item 050 source integration/migration plan; Item001 allocation, source/branch census note and branch register; Item000 history; Item006 change record; CHG-037 manifest. Implementation scope GOVERNANCE_ONLY. No source runtime file changed.
+
+**Inventory result:** 13 primary source repositories, 100 visible branch refs, 13 selected default/main trees read to completion (`truncated=false`). The census includes branch names and exact ref heads in Item050 Appendix A. Selected high-value branch-specific trees and source files were reviewed. Branch-specific review of all 100 heads is NOT_DONE. One `_tRaXiOm/work/10prime39/07-security-and-secret-rotation-20261218` tree fetch returned 404 and remains NOT_AVAILABLE pending retry.
+
+**Source facts recorded:** the separate ACTION repository main tree has 1,090 entries/855 files; tRaXiOm's embedded ACTION collection has 343 blobs and is a distinct inventory. The tRaXiOm DRME V1.3 reconstruction has 26 blobs; AxiomPrime's DRME subfolder has 8 blobs and is partial. tRaXiOm COG_ITEMS has 19 blobs; AxiomPrime's COG2 subtree has four Python source files plus migration status. The standalone M2M, PCO, PRIME10 and PRIME39 repositories remain separate source lineages. The AxiomPrime folders for these sources are partial source records, not complete imports.
+
+**Source selection:** Item050 records the original PRIME opinion/reflection workflow as the strongest inspected end-to-end opinion workflow reference; ACTION02 Ed25519 receipts as a cryptographic receipt candidate; Items031–037 as the existing STEST baseline; ACTION Folder13 r4 as a bounded reasoning candidate; PRIME39's 68 classes as a mapping pool; M2M truth/lifecycle/coherence; DRME/Precog workbench reconstruction; GPRE discovery tooling; COG2 variants as MODE0-only hypotheses; PCO as an experimental execution-restriction prototype; the semantic reasoner as a limited parser/rule candidate; and S0039 as an operator-menu candidate. Exact sources, blob anchors and defects are in Item050.
+
+**Architecture protection:** all source candidates route to existing components 044–049. No 40th canonical engine, extra ARC position, additional record field, new mode, domain or family is created. Item005 V2.0.0 remains operative; V2.1.0 remains unratified. The 68 implementation classes are not 68 canonical engines.
+
+**Tests and validation:** GitHub repository/tree/ref inventory and selected source-file read-back only. No source code was executed. No runtime, semantic, crypto, security, benchmark, platform or integration tests were run. No package was installed. Repository-change-control and STEST CI are to run on the exact PR head; results are pending until returned.
+
+**Side effects:** created the short-lived working branch `work/axiomprime/050-source-integration-20261226` from main `2642eb61b8599bfcfff69d2db7953f4c8bb52301`; documentation/register changes only; no source repositories or branches modified; no local drive or production environment accessed; no secrets or vault plaintext read.
+
+**Limitations:** the 100-ref census is not a full audit of all branch trees or commit histories. Selected source review is not function-level approval of every file. Tree counts include tests, logs, backups, archives and caches. A file hash proves byte identity only. DRME V1.3 is a reconstruction; COG2 A/B canonical selection is unresolved; COG2 is not AGI evidence; PCO is not established as a secure sandbox; semantic reasoner grammar and tests require repair; cryptographic dependency/key management, dataset/model licence and ownership checks remain open.
+
+**Status:** ITEM 050 CREATED ON WORKING BRANCH; GOVERNANCE_ONLY; SOURCE INVENTORY PARTIAL; SOURCE IMPORT NOT_STARTED; RUNTIME TESTS NOT_RUN; INDEPENDENT REVIEW NOT_SENT; PRODUCTION NOT_QUALIFIED; MAIN UNCHANGED.
