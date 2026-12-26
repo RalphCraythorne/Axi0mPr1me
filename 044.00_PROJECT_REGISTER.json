@@ -1,0 +1,112 @@
+{
+  "_file_header": {
+    "file_id": "044.00",
+    "canonical_filename": "044.00_PROJECT_REGISTER.json",
+    "project": "Axi0mPr1me / AXIOM",
+    "component_id": "044",
+    "component_key": "PRIME-RUNTIME-CORE",
+    "branch": "project/prime-runtime-core",
+    "version": "1.0.0",
+    "status": "INITIAL COMPONENT WORKSPACE; OWNER REVIEW REQUIRED",
+    "generated_by": "OpenAI ChatGPT GPT-6",
+    "created_date": "2026-12-26",
+    "specification": {
+      "path": "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+      "version": "2.0.0",
+      "status": "OWNER-RATIFIED",
+      "ref": "main",
+      "commit": "508d371c808d37c90f77245de287e1f0b7c8fa3d",
+      "blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560"
+    },
+    "authority": {
+      "item001": "PR #23 draft at e8d162b2b29a004c86616d4176e54c9268a7d933",
+      "item002": "PR #23 draft at e8d162b2b29a004c86616d4176e54c9268a7d933"
+    }
+  },
+  "schema": "axiom-component-branch-register/1.0",
+  "main_level_identity": "044",
+  "component_id": "PRIME-RUNTIME-CORE",
+  "component_name": "PRIME runtime core",
+  "branch": "project/prime-runtime-core",
+  "branch_base_commit": "e8d162b2b29a004c86616d4176e54c9268a7d933",
+  "governance_dependency": "Draft governance PR #23; component identity is proposed and should not be integrated into main before its governing register change is approved.",
+  "status": "SCAFFOLD_CREATED; SOURCE_RECONCILIATION_NOT_DONE; IMPLEMENTATION_NOT_STARTED; TESTS_NOT_RUN",
+  "purpose": "Canonical PRIME record, engine registry, firing order and architecture contracts",
+  "mssv_coverage": {
+    "version": "2.0.0",
+    "status": "OWNER-RATIFIED",
+    "sections": "§§0–7, 10–11, 17",
+    "requirement_scope": "Item 005 §§0–7, 10–11, 17; Appendices A–B; applicable V2.1.0 candidate deltas"
+  },
+  "boundaries": [
+    "Keep the ten-field record schema and immutable identity rules traceable to Item 005 §2.",
+    "Map exactly 39 canonical firing identities and positions from Item 005 §§3–4.",
+    "Reconcile the 128-domain / 15-family catalogue and 128×24 activation matrix requirements from §6.",
+    "Map every field to engine activation under §5 and every canonical engine to implementation classes under §17.",
+    "Classify each additional class as adapter, support, extension, retired, duplicate or unresolved; never promote it to a new engine by implementation accident."
+  ],
+  "source_candidates": [
+    {
+      "repo": "RalphCraythorne/_1_0__P_R_I_M_E__3_9_",
+      "branch": "main",
+      "commit": "8b194457e9c9490051bfd49d0d757320cb4fafb17c4865d039c5b3825e2076e9",
+      "paths": [
+        "prime39/core.py",
+        "prime39/registry.py",
+        "prime39/engines/*/engine.py"
+      ],
+      "status": "SOURCE_CANDIDATE_NOT_IMPORTED"
+    },
+    {
+      "repo": "RalphCraythorne/_1_0__P_R_I_M_E_",
+      "branch": "main",
+      "commit": "b846ec88cf2723a29f0d2675ec7a65a466131c7d7e3046c993a65ef3acd3fd93",
+      "paths": [
+        "ab0ut/core/prime.py",
+        "ab0ut/engines/*"
+      ],
+      "status": "SOURCE_CANDIDATE_NOT_IMPORTED"
+    },
+    {
+      "repo": "RalphCraythorne/_A_C_T_I_O_N_",
+      "branch": "main",
+      "commit": "1488595a38ccb6b1c5930276d8ad9f111a3a7ce6",
+      "paths": [
+        "04_ENGINE_REGISTRY_AND_PRIME10/",
+        "04_ENGINE_REGISTRY_AND_PRIME10-NEWv1/"
+      ],
+      "status": "COLLECTION_SOURCE_NOT_IMPORTED"
+    }
+  ],
+  "local_items": [
+    {
+      "id": "044.01",
+      "path": "044.01_README.md",
+      "purpose": "Component charter, responsibilities, MSSV coverage and source-candidate inventory",
+      "status": "PRESENT"
+    },
+    {
+      "id": "044.02",
+      "path": "044.02_STATUS_AND_NEXT_ACTION.md",
+      "purpose": "Current state, risks and ordered next actions",
+      "status": "PRESENT"
+    }
+  ],
+  "dependencies": [
+    "Item 001 master register",
+    "Item 002 unified operating authority",
+    "Item 005 MSSV V2.0.0",
+    "PR #23 governance review"
+  ],
+  "qualification": {
+    "implementation": "NOT_STARTED",
+    "runtime_tests": "NOT_RUN",
+    "independent_review": "NOT_SENT",
+    "production": "NOT_QUALIFIED"
+  },
+  "non_claims": [
+    "No source code has been integrated by this scaffold.",
+    "No source candidate is deemed canonical or compatible merely because it is listed.",
+    "No MSSV requirement is treated as implemented without code, test and evidence traceability."
+  ]
+}
