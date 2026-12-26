@@ -870,3 +870,9 @@ PR run `52000117869` failed at the MSSV source-ref lookup because the workflow c
 - **Branch disposition:** All 32 remote branch refs were enumerated. Their 28 unique tip commits had complete, non-truncated recursive trees. Relevant divergent history/register branches were compared and inspected for duplicate CHG-020-A/CHG-021-A entries. Older branch versions remain unmerged and preserved; no branch was deleted, rewritten, cherry-picked or merged by CHG-039.
 - **Publication status at this record's creation:** Pending review and merge of the CHG-039 pull request. Its final publication identity must be recorded by a later append-only reconciliation if required.
 
+### 2.31.1 CHG-039 repository change-control result
+
+The initial PR run `52007273377` failed because repository change-control requires Item 001 whenever an existing numbered root document (including Item 000 or Item 006) is changed. After adding an Item 001 §8 maintenance note confirming no number/path allocation changed, run `52007498774` failed because the validator also requires Item 001 to contain the exact PR branch name. Item 001 now records the working branch `work/axiomprime/020-021-publication-reconciliation-20261226` and base commit `dcff4cea284f018d1bb856d5b3dffdcb5e14b845`.
+
+**Final validation:** repository change-control run `52007547936`, commit `3ebb1e5585c58496a39128589460471a610bdb8e`, completed SUCCESS. The manifest's four paths exactly match the PR diff and all required companion-record entries passed. The workflow is documentation/change-control validation only; no Step A/B or software tests ran. PR #30 remains OPEN / NOT MERGED pending owner review.
+

@@ -101,18 +101,30 @@
       "relevant_divergent_history_branches_preserved": true
     },
     "software_tests": "NOT_RUN — documentation-only publication reconciliation; no Step A/B or PRIME tests run.",
-    "merge_status": "PENDING",
+    "merge_status": "OPEN — REVIEWED BY AUTOMATED CHANGE CONTROL; NOT MERGED",
     "change_control_initial_run": {
       "run_id": 52007273377,
       "result": "FAIL",
-      "reason": "The repository validator treats existing numbered root documents 000 and 006 as numbered-file changes and requires Item 001 in the PR diff.",
-      "corrective_action": "Item 001 §8 now records the no-allocation register-maintenance note. The complete register and next available number remain unchanged.",
-      "rerun": "PENDING"
+      "reason": "Repository validator requires Item 001 in any PR diff containing changed three-digit-prefixed root documents, including 000 and 006."
     },
     "no_identity_change": true,
     "main_register_section6_changed": false,
     "next_available_main_number": 50,
-    "item001_branch_record": "PASS — Item 001 §8 maintenance note records this exact working branch and base commit, as required by repository change-control."
+    "item001_branch_record": "PASS — Item 001 §8 maintenance note records this exact working branch and base commit, as required by repository change-control.",
+    "change_control_followup_run": {
+      "run_id": 52007498774,
+      "result": "FAIL",
+      "reason": "Repository validator requires the exact PR branch name in Item 001 when Item 001 is changed."
+    },
+    "change_control_final_run": {
+      "run_id": 52007547936,
+      "commit": "3ebb1e5585c58496a39128589460471a610bdb8e",
+      "result": "PASS",
+      "exact_manifest_path_match": true,
+      "companion_record_matrix": "PASS",
+      "owner_merge_approval": "PENDING"
+    },
+    "latest_branch_head": "3ebb1e5585c58496a39128589460471a610bdb8e"
   },
   "side_effects": [
     "Appends two publication reconciliation addenda to Item 006.",
