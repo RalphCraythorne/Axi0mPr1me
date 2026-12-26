@@ -1,7 +1,7 @@
 {
   "schema": "prime-repository-change-manifest/1.0",
   "change_id": "CHG-036",
-  "pr_manifest": true,
+  "pr_manifest": false,
   "project_id": "AXIOM-GOVERNANCE",
   "repository": "RalphCraythorne/Axi0mPr1me",
   "target_branch": "main",
