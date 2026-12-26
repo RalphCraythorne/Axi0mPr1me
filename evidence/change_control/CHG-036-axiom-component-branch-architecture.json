@@ -189,26 +189,29 @@
     "item_002": "Prepared on governance branch; Section 19 and Section 18 consistency read-back pending.",
     "mssv_coverage": "Structural map drafted across §§0–23, Appendices A–F, and V2.1.0 candidate deltas -01 through -35.",
     "component_branches": "Six identities 044–049 allocated; refs NOT_CREATED pending branch-specific deliverables.",
-    "spec_branch": "spec/mssv-next designated; NOT_CREATED because no specific successor change has yet been authorised.",
-    "phase_branches": "MSSV Phases 1–9 mapped; no empty phase branches created. Phase 2 remains PARTIAL/TEST_ONLY.",
+    "spec_branch": "CREATED from main baseline 508d371c808d37c90f77245de287e1f0b7c8fa3d; no successor candidate commit yet.",
+    "phase_branches": "phase/02-record-ledger CREATED from main baseline; Phases 1 and 3–9 remain planned short-lived branches; Phase 2 remains PARTIAL/TEST_ONLY.",
     "phase_2_local_evidence": "Owner-supplied local paths classified; bytes NOT_ACCESSED, NOT_IMPORTED, NOT_HASHED, NOT_REVIEWED and NOT_RUN.",
     "source_snapshots": "Seven earlier project/* snapshot branches preserved; no files, branches or source folders deleted or merged.",
     "runtime_tests": "NOT_RUN — documentation/governance only.",
     "independent_review": "NOT_SENT.",
     "production_qualification": "NOT_PROVED / NOT_QUALIFIED.",
-    "repository_change_control": "PENDING exact PR head."
+    "repository_change_control": "PENDING exact PR head.",
+    "archive_branch": "archive/source-corpus CREATED from main as a preservation baseline; source archive inventory remains INCOMPLETE / NOT_PROVED."
   },
   "side_effects": [
     "Prepared documentation/register changes and a change-control workflow update on a governance working branch based on main.",
     "No component branch, MSSV successor branch, phase branch or archive branch was created.",
-    "No existing project snapshot branch, source folder, external repository, local Z: file or production environment was modified."
+    "No existing project snapshot branch, source folder, external repository, local Z: file or production environment was modified.",
+    "Created spec/mssv-next, phase/02-record-ledger and archive/source-corpus refs from main baseline 508d371c808d37c90f77245de287e1f0b7c8fa3d; no file changes were made by branch creation."
   ],
   "limitations": [
     "The six component branches are allocated and mapped but have not yet been created; creation is deferred until each has a non-empty deliverable and source manifest.",
     "The owner-supplied axiom_evidence paths could not be opened from this connected GitHub repository review; contents, size, hashes and source relationships are not verified.",
     "ACTION source tree and selected folder contents were inspected, but the entire 1,090-entry collection and all 68 implementation classes were not semantically audited.",
     "The exact identity of any repository referred to as Awesome Pi was not resolved in the connected owner repository inventory.",
-    "No runtime tests, Phase 2 tests, independent qualification or production tests were run."
+    "No runtime tests, Phase 2 tests, independent qualification or production tests were run.",
+    "archive/source-corpus currently points at the main baseline; it is not yet a curated or complete archive."
   ],
-  "status": "PROPOSED_FOR_OWNER_REVIEW; MAIN_UNCHANGED; MSSV_V2.0.0_REMAINS_OPERATIVE; V2.1.0_UNRATIFIED; SOURCE_SNAPSHOT_BRANCHES_PRESERVED"
+  "status": "PROPOSED_FOR_OWNER_REVIEW; MAIN_UNCHANGED; MSSV_V2.0.0_REMAINS_OPERATIVE; V2.1.0_UNRATIFIED; COMPONENT_BRANCHES_044_049_ALLOCATED_NOT_CREATED; SPEC_PHASE2_ARCHIVE_BRANCHES_CREATED"
 }
