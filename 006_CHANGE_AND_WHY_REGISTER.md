@@ -812,3 +812,47 @@ The Phase 2 test module's header now carries both the descriptive Item 002 field
 
 PR run `52000117869` failed at the MSSV source-ref lookup because the workflow checks out remote refs into `origin/*` and does not create a local `main` ref. The declared Item 005 blob SHA was correct, but the branch name was not resolvable in that CI checkout. CHG-037 now uses `origin/main` for `mssv_traceability.specification_ref` and in the source's exact `MSSV_SOURCE_REF` header marker. The base commit remains `2642eb61b8599bfcfff69d2db7953f4c8bb52301`; the Item 005 blob remains unchanged. This change is reference metadata only. New change-control and Phase 2 PR checks are required.
 
+## 2.31 CHG-038 — One PRIME application, one global document register and phase-only development
+
+**Date:** 2026-12-26  
+**Repository:** RalphCraythorne/Axi0mPr1me  
+**Base:** `main` at `dcff4cea284f018d1bb856d5b3dffdcb5e14b845`  
+**Working branch:** `work/axiomprime/044-theory-one-register-phase-only-20261226`
+
+### Owner direction
+
+The owner explicitly directed that the system must be one integrated PRIME application, with one global sequential main-level document register and phase-only implementation branches. All other stable documents belong on main. Functional capabilities must be internal modules/packages, not six permanent component branches or multiple competing systems. Phase branch files use local `PP.n` identities (e.g. `02.1`, `02.2`) and are merged into main when the phase is reviewed and complete.
+
+### Reallocation
+
+- 044 → `044_THEORY_AND_FORMAL_FOUNDATIONS_REGISTER.md`
+- 045 → `045_SOURCE_INTEGRATION_AND_PHASE_DELIVERY_PLAN.md`
+- 046 → next available main-level document number.
+- Former proposed 044–049 permanent component identities are withdrawn.
+- The root 047.00/047.01/047.02 scaffolds are moved to `archive/superseded-component-branch-scaffolds/`. Their contents are preserved. The six component branch refs and seven source snapshot branch refs remain available as historical source/audit references; no branch is deleted or rewritten.
+- No `NNN.00_PROJECT_REGISTER.json` permanent component-branch model remains.
+
+### Source security
+
+The owner-supplied local Gitleaks 8.30.1 scan of `Z:\_UNIFIED_OUT\UNIFIED_20261226_140423` scanned approximately 1.15 GB and reported 289 findings (exit code 1). The redacted report was stored locally at `Z:\_AUDIT_OUT\gitleaks_full.json`; it was not available to this Git review. These findings are UNTRIAGED. A complete scan of pushed Git history is also still required. No source-code, data, configuration, CSV or binary payload from the affected source corpus was imported in CHG-038. Rotate/revoke confirmed active credentials before repository cleanup.
+
+### Theory inventory
+
+Item 044 records five CURN Theory CSV files at source commit `00230b807aa5a0120fa5c522d75b031f7db8ecba`: 79 raw rows / 78 distinct names before deduplication; one duplicate Bayes' Theorem entry. The legacy physical-laws CSV has two overlapping rows. One importer references a missing `05_materials_and_fatigue.csv` and unsuffixed filenames not matching the current CURN tree. The catalogue remains INVENTORIED / NOT SCIENTIFICALLY VALIDATED / NOT_IMPORTED; source CSVs were not copied.
+
+### Phase status and non-claims
+
+- Phase 1: NOT_QUALIFIED; phase/01 branch is an empty placeholder at the current main head. The historical 13-test/wheel-install report requires a current Windows rerun.
+- Phase 2: PARTIAL / TEST_ONLY. Run 51999390697 passed 17/17 tests on Windows Server 2022 and Ubuntu 24.04. Durable ARC event/hash-chain implementation and full Item 005 §23.1 acceptance remain missing; hash framing remains unratified.
+- Phases 3–9: NOT_STARTED.
+- Item 028 remains RESERVED — NOT CREATED; local Step B remains BLOCKED.
+- Owner-supplied local `axiom_evidence` bytes remain NOT_IMPORTED / NOT_HASHED / NOT_REVIEWED.
+- This governance change does not change Item 005 or production runtime code. Production remains NOT_QUALIFIED.
+
+### Companion records
+
+Items 000, 001, 002, 006 and 009 are updated. Item 005 is unchanged. Items 007–008 are unchanged because no independent review instructions, submissions or owner review decisions changed. Item 010 remains informative research and supports the one-core/domain-package/application/infrastructure arrangement.
+
+### Validation
+
+Remote base ref, source files and branch refs were read. The manifest path set must match the exact PR diff. Repository change-control and all applicable PR checks are required before merge. No code tests were run because this is a documentation/governance change.
