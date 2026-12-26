@@ -59,7 +59,7 @@
     "implementation_scope": "GOVERNANCE_ONLY",
     "requirement_map": [
       {
-        "requirement_id": "MSSV-RECORD-ENGINE-DOMAINS",
+        "requirement_id": "Item005 §§0–7 and §17",
         "section": "Item005 §§0–7,17",
         "component": "044 PRIME runtime core",
         "files": [
@@ -74,7 +74,7 @@
         ]
       },
       {
-        "requirement_id": "MSSV-ARC-LIFECYCLE",
+        "requirement_id": "Item005 §§15–16",
         "section": "Item005 §§15–16",
         "component": "045 ARC ORC orchestrator",
         "files": [
@@ -88,7 +88,7 @@
         ]
       },
       {
-        "requirement_id": "MSSV-ACCEPTANCE-CHANGE",
+        "requirement_id": "Item005 §§18–20",
         "section": "Item005 §§18–20",
         "component": "046 semantic tester and qualification",
         "files": [
@@ -102,7 +102,7 @@
         ]
       },
       {
-        "requirement_id": "MSSV-MODE-PROMOTION-SECURITY",
+        "requirement_id": "Item005 §§8–9, 13–14 and 21",
         "section": "Item005 §§8–9,13–14,21",
         "component": "047 evidence, trust and security",
         "files": [
@@ -116,7 +116,7 @@
         ]
       },
       {
-        "requirement_id": "MSSV-MEMORY-PROVENANCE-REPLAY",
+        "requirement_id": "Item005 §§2, 11–13 and 19",
         "section": "Item005 §§2,11–13,19",
         "component": "048 data, memory and provenance",
         "files": [
@@ -130,7 +130,7 @@
         ]
       },
       {
-        "requirement_id": "MSSV-INPUT-REASONING-WORKBENCH",
+        "requirement_id": "Item005 §§1, 5–7, 10 and 17",
         "section": "Item005 §§1,5–7,10,17",
         "component": "049 input, reasoning and workbench",
         "files": [
@@ -144,7 +144,7 @@
         ]
       },
       {
-        "requirement_id": "MSSV-PHASE-1-9",
+        "requirement_id": "Item005 §23",
         "section": "Item005 §23",
         "component": "Sequential phase delivery",
         "files": [
