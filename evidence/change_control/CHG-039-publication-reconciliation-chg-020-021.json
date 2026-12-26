@@ -111,7 +111,8 @@
     },
     "no_identity_change": true,
     "main_register_section6_changed": false,
-    "next_available_main_number": 50
+    "next_available_main_number": 50,
+    "item001_branch_record": "PASS — Item 001 §8 maintenance note records this exact working branch and base commit, as required by repository change-control."
   },
   "side_effects": [
     "Appends two publication reconciliation addenda to Item 006.",
