@@ -1,0 +1,178 @@
+# FILE ID: NOT_NUMBERED — TEST_ONLY automation
+# CANONICAL FILENAME: phase2-testonly.yml
+# TITLE: Phase 2 isolated Windows/Linux test workflow
+# PURPOSE: Execute the existing Phase 2 TEST_ONLY package on clean hosted runners.
+# FILE TYPE / FORMAT: GitHub Actions YAML
+# VERSION: 1.1.0
+# STATUS: ACTIVE — TEST_ONLY CI
+# PROJECT: Axi0mPr1me / PRIME / Phase 2
+# OWNER: Repository owner
+# CREATED DATE: 2026-12-26
+# CREATED TIME: NOT_RECORDED
+# TIME ZONE: Africa/Johannesburg
+# CREATED BY: GPT-6 under owner-directed Phase 2 build instruction
+# GENERATOR / TOOL: ChatGPT; GitHub Git Data API
+# PARENT FILE ID AND VERSION: NOT_APPLICABLE — workflow
+# SOURCE / ORIGIN: Axi0mPr1me Phase 2 test package
+# INPUT FILES AND VERSIONS: phase2-testonly v0.2.1; requirements-test.txt v1.0.0; Item 005 V2.0.0
+# LOCAL ABSOLUTE PATH: NOT_AVAILABLE — repository file
+# GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
+# GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
+# GIT BRANCH: phase/02-record-ledger
+# GIT RELATIVE PATH: .github/workflows/phase2-testonly.yml
+# GIT COMMIT: Publication SHA recorded in Item 006 §2.30.
+# GIT PUBLICATION STATUS: Published and read-back verified on phase/02-record-ledger; commit history recorded in Item 006 §2.30.
+# DEPENDENCIES: GitHub-hosted Windows Server 2022 and Ubuntu 24.04; Python 3.11.9
+# WHAT THIS FILE DOES: Runs hash-locked pytest, TEST_ONLY self-check and temporary SQLite demo.
+# WHAT EACH PART DOES: Uses immutable action commit pins; disables checkout token persistence; copies source to runner temp, builds venv, installs hash-locked wheels, runs separate checks and uploads reports.
+# FILES CREATED OR MODIFIED: .github/workflows/phase2-testonly.yml; phase2-testonly/requirements-test.txt; phase2-testonly/pyproject.toml
+# FILES READ: Items 001, 002, 005, 006; Phase 2 package source and tests
+# FILES NEVER TOUCHED: main; Item 005; Item 028; local Z: files; production data; signing keys
+# SIDE EFFECTS: Downloads pinned public wheels; creates files only under ephemeral RUNNER_TEMP; uploads CI reports.
+# SECURITY / CREDENTIAL RULES: contents:read only; checkout persist-credentials=false; immutable action commit pins; no repository secrets; pip --require-hashes; only wheels; no production access.
+# VALIDATION / TESTS: Run 51998575248 PASS — 17/17 pytest tests on Windows Server 2022 and Ubuntu 24.04; self-check and temporary SQLite demo PASS on both. Immutable action pins are pending first run.
+# KNOWN LIMITATIONS: Hosted Windows is not the owner's local Windows machine; TEST_ONLY run does not qualify production.
+# RELATED AUTHORITIES: Items 001, 002, 005, 006, 009.
+# SPECIFICATION AUTHORITY: Item 005 V2.0.0 owner-ratified; workflow is TEST_ONLY tooling.
+# MSSV DOCUMENT / PATH: 005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md
+# MSSV VERSION / STATUS: V2.0.0 / OWNER-RATIFIED
+# MSSV SOURCE REF / COMMIT: main / 2642eb61b8599bfcfff69d2db7953f4c8bb52301
+# MSSV SOURCE BLOB: 8a8092832c03beede824cbdabad4cafe354cb560
+# MSSV REQUIREMENT REFERENCES: §23 Phase 2; §23.1 acceptance and evidence; §18 test/qualification controls
+# COMPONENT ID / RESPONSIBILITY: PRIME-PHASE2-TESTONLY — repeatable execution and evidence capture
+# IMPLEMENTATION SCOPE: TEST_ONLY
+# REVISION HISTORY: 1.1.0 — immutable action commit pins and checkout credential persistence disabled.
+#
+name: Phase 2 TEST_ONLY validation
+
+on:
+  push:
+    branches:
+      - phase/02-record-ledger
+    paths:
+      - "phase2-testonly/**"
+      - ".github/workflows/phase2-testonly.yml"
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "phase2-testonly/**"
+      - ".github/workflows/phase2-testonly.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  phase2-testonly:
+    name: Phase 2 TEST_ONLY (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        os:
+          - windows-2022
+          - ubuntu-24.04
+
+    defaults:
+      run:
+        shell: pwsh
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python 3.11.9
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.11.9"
+
+      - name: Copy source and create temporary virtual environment
+        id: prepare
+        run: |
+          $ErrorActionPreference = "Stop"
+          $source = Join-Path $env:GITHUB_WORKSPACE "phase2-testonly"
+          $copy = Join-Path $env:RUNNER_TEMP "phase2-testonly"
+          $venv = Join-Path $env:RUNNER_TEMP "phase2-venv"
+          if (Test-Path -LiteralPath $copy) { throw "Temporary package copy already exists: $copy" }
+          Copy-Item -LiteralPath $source -Destination $copy -Recurse
+          python -m venv $venv
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          if ($IsWindows) { $venvPython = Join-Path $venv "Scripts/python.exe" } else { $venvPython = Join-Path $venv "bin/python" }
+          if (-not (Test-Path -LiteralPath $venvPython)) { throw "Temporary virtual-environment Python was not created." }
+          $envLines = @(
+              "PHASE2_COPY=$copy"
+              "PHASE2_PYTHON=$venvPython"
+              "PYTHONPATH=$(Join-Path $copy 'src')"
+              "PYTHONDONTWRITEBYTECODE=1"
+              "PYTHONPYCACHEPREFIX=$(Join-Path $env:RUNNER_TEMP 'pycache')"
+              "PYTHONNOUSERSITE=1"
+              "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1"
+          )
+          $envLines | Add-Content -Path $env:GITHUB_ENV -Encoding utf8
+          $metadata = [ordered]@{
+              source_commit = $env:GITHUB_SHA
+              ref = $env:GITHUB_REF
+              runner_os = $env:RUNNER_OS
+              python = (& $venvPython --version 2>&1 | Out-String).Trim()
+              package_copy = $copy
+              test_profile = "TEST_ONLY"
+          }
+          $metadata | ConvertTo-Json -Depth 5 | Set-Content -Path (Join-Path $env:RUNNER_TEMP "phase2-environment.json") -Encoding utf8
+
+      - name: Install hash-locked test dependencies
+        id: install
+        run: |
+          $ErrorActionPreference = "Stop"
+          & $env:PHASE2_PYTHON -m pip install --disable-pip-version-check --no-cache-dir --only-binary=:all: --require-hashes --no-deps -r (Join-Path $env:PHASE2_COPY "requirements-test.txt")
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          & $env:PHASE2_PYTHON -m pip check
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          & $env:PHASE2_PYTHON -m pip freeze | Set-Content -Path (Join-Path $env:RUNNER_TEMP "phase2-dependencies.txt") -Encoding utf8
+
+      - name: Run Phase 2 pytest suite
+        if: ${{ always() && steps.install.outcome == 'success' }}
+        run: |
+          $ErrorActionPreference = "Stop"
+          Push-Location $env:PHASE2_COPY
+          try {
+              & $env:PHASE2_PYTHON -W "error::ResourceWarning" -m pytest -q -p no:cacheprovider --junitxml (Join-Path $env:RUNNER_TEMP "phase2-junit.xml")
+              if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          } finally { Pop-Location }
+
+      - name: Run TEST_ONLY self-check
+        if: ${{ always() && steps.install.outcome == 'success' }}
+        run: |
+          $ErrorActionPreference = "Stop"
+          Push-Location $env:PHASE2_COPY
+          try {
+              & $env:PHASE2_PYTHON -m axiompr1me self-check 2>&1 | Tee-Object -FilePath (Join-Path $env:RUNNER_TEMP "phase2-self-check.txt")
+              if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          } finally { Pop-Location }
+
+      - name: Run temporary SQLite demo
+        if: ${{ always() && steps.install.outcome == 'success' }}
+        run: |
+          $ErrorActionPreference = "Stop"
+          Push-Location $env:PHASE2_COPY
+          try {
+              & $env:PHASE2_PYTHON -m axiompr1me demo 2>&1 | Tee-Object -FilePath (Join-Path $env:RUNNER_TEMP "phase2-demo.txt")
+              if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          } finally { Pop-Location }
+
+      - name: Upload test and run evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: phase2-testonly-${{ matrix.os }}
+          path: |
+            ${{ runner.temp }}/phase2-environment.json
+            ${{ runner.temp }}/phase2-dependencies.txt
+            ${{ runner.temp }}/phase2-junit.xml
+            ${{ runner.temp }}/phase2-self-check.txt
+            ${{ runner.temp }}/phase2-demo.txt
+          if-no-files-found: warn
+          retention-days: 30

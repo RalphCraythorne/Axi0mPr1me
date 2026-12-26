@@ -1,0 +1,159 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-037",
+  "project_id": "PRIME-PHASE2-TESTONLY",
+  "working_branch": "phase/02-record-ledger",
+  "base_commit": "2642eb61b8599bfcfff69d2db7953f4c8bb52301",
+  "declared_changed_paths": [
+    ".github/workflows/phase2-testonly.yml",
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
+    "evidence/change_control/CHG-037-phase2-testonly-ci.json",
+    "phase2-testonly/pyproject.toml",
+    "phase2-testonly/requirements-test.txt",
+    "phase2-testonly/tests/test_phase2.py"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "UPDATED",
+      "reason": "Append-only history records Phase 2 branch activation and CI addition."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Corrects live main head and records the active Phase 2 branch state."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "General operating rules are unchanged; local Step B remains blocked by its existing Item 028-dependent control."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "Ratified MSSV V2.0.0 is unchanged; workflow only tests the existing TEST_ONLY candidate."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Appends CHG-037 rationale, scope, validation and non-claims."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No reviewer instructions or review assignment changes."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No independent review submission or owner review decision is created by CI."
+    },
+    "009": {
+      "status": "UPDATED",
+      "reason": "Adds §18 with first failed test run, corrected oracle, successful 17/17 Windows and Ubuntu run, exact artifacts and remaining qualification limitations."
+    }
+  },
+  "mssv_traceability": {
+    "specification_path": "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "specification_ref": "origin/main",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "specification_version": "2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "implementation_scope": "TEST_ONLY",
+    "requirement_map": [
+      {
+        "requirement_id": "MSSV-V2.0-23-PHASE2-TEST",
+        "section": "§23 Phase 2; §23.1 acceptance/evidence",
+        "component": "PRIME-PHASE2-TESTONLY — isolated test environment",
+        "files": [
+          ".github/workflows/phase2-testonly.yml",
+          "phase2-testonly/pyproject.toml",
+          "phase2-testonly/requirements-test.txt",
+          "phase2-testonly/tests/test_phase2.py"
+        ],
+        "tests": [
+          "pytest suite",
+          "TEST_ONLY self-check",
+          "temporary SQLite demo",
+          "test_metadata_time_bound_into_identity — same record, metadata-only difference"
+        ],
+        "evidence": [
+          "GitHub Actions logs",
+          "JUnit report",
+          "environment and dependency artifacts"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "branch_fast_forward": "PASS — fast-forwarded from e8d162b2b29a004c86616d4176e54c9268a7d933 to 2642eb61b8599bfcfff69d2db7953f4c8bb52301 with force=false.",
+    "workflow_source": "Static review complete; first push-triggered Actions run pending.",
+    "dependency_lock": "Versions and wheel SHA-256 values checked against PyPI release metadata; installation pending.",
+    "test_result": "PASS — corrected run 51998575248; Windows Server 2022 and Ubuntu 24.04 each passed 17/17 pytest tests, self-check, temporary SQLite demo/read-back, dependency install and pip check.",
+    "local_step_b": "BLOCKED / NOT_RUN; Item 028 remains reserved.",
+    "production": "NOT_QUALIFIED.",
+    "test_correction": "The test compares digest triplets for the same committed ten-field record while varying only external metadata; no production ledger/hash algorithm changed.",
+    "workflow_security": "PASS — workflow uses immutable action commit SHAs and checkout persist-credentials=false; confirmed from run 51999390697 logs.",
+    "evidence_artifacts": {
+      "windows": {
+        "artifact_id": 17931389253,
+        "sha256": "e046bfe260cf04aa5453567fdc67c6864211a42c8db82a162a6ad39132616c88"
+      },
+      "ubuntu": {
+        "artifact_id": 17931089330,
+        "sha256": "b9d3802a2b0ccb4c840119e9d2815e42d0f9d972ffb17bd4bcb5f837d515a209"
+      }
+    },
+    "hardened_workflow_rerun": {
+      "run_id": 51999390697,
+      "commit": "afebfb27fe6141ac3e648b19956e7d66c46c2f95",
+      "platforms": {
+        "windows": {
+          "runner": "windows-2022",
+          "pytest": "17/17 PASS",
+          "self_check": "PASS",
+          "sqlite_demo": "PASS",
+          "artifact_id": 17931933187,
+          "artifact_sha256": "70a295c74339a66310acc26d00575a6f61cbd3c0dda60e2171769567bc7cfa46"
+        },
+        "ubuntu": {
+          "runner": "ubuntu-24.04",
+          "pytest": "17/17 PASS",
+          "self_check": "PASS",
+          "sqlite_demo": "PASS",
+          "artifact_id": 17932446200,
+          "artifact_sha256": "69900199bfb20472c915c8d35f9bc353ec4e5729f3bd45bb6acb4ca5b8ce262f"
+        }
+      },
+      "action_commit_pins": {
+        "checkout": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+        "setup_python": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+        "upload_artifact": "cf430e030ddbb5b0abf93d22962f4752f3646cd9"
+      },
+      "checkout_persist_credentials": false,
+      "node20_deprecation_warning": false,
+      "result": "PASS"
+    },
+    "latest_commit": "afebfb27fe6141ac3e648b19956e7d66c46c2f95",
+    "source_header_preflight": "PASS — Phase 2 test source carries all exact machine-readable MSSV traceability header markers required by repository-change-control.yml.",
+    "change_control_pr_run_52000117869": "FAIL — runner checked out remote branch refs as origin/main, so local ref 'main' was unavailable to git rev-parse. Corrective change: use origin/main as the MSSV specification ref; blob SHA remains the same and base commit remains main HEAD 2642eb61b8599bfcfff69d2db7953f4c8bb52301.",
+    "change_control_ref_correction": "The workflow fetches refs/heads/* into refs/remotes/origin/*. The manifest and changed source header now cite origin/main explicitly."
+  },
+  "side_effects": [
+    "Creates/updates only the seven declared Git paths on phase/02-record-ledger.",
+    "GitHub Actions installs public hash-verified wheels into an ephemeral runner virtual environment.",
+    "Phase 2 source is copied to RUNNER_TEMP; tests and demo run outside the repository checkout.",
+    "No local Z: paths, production data, signing key, Item 028 content, main ref or repository secrets are accessed.",
+    "Corrects the test oracle only; no Phase 2 production/source implementation algorithm is changed.",
+    "Workflow updated to pin Actions by immutable commit SHA and disable checkout credential persistence."
+  ],
+  "limitations": [
+    "Hosted Windows Server 2022 is not the owner's local Windows machine.",
+    "The current package remains TEST_ONLY; CI does not qualify production storage, dispatch, ARC event chains or MODE 1 promotion.",
+    "Current source checks record/metadata/identity hashes on read-back but does not implement the durable ARC event/hash chain required by Item 005 §23.1.",
+    "The local Step B script remains blocked under Item 002 §14.3.",
+    "Owner-supplied local axiom_evidence bytes remain NOT_IMPORTED / NOT_HASHED / NOT_REVIEWED.",
+    "First CI attempt failed 16/17 tests on both platforms; correction is not considered fixed until the next complete run passes.",
+    "Successful source/test validation is run 51998575248 on commit 49ac22...; revised immutable action pins require a separate rerun.",
+    "The bounded Phase 2 TEST_ONLY suite has passed; production Phase 2 acceptance still awaits durable ARC event/hash-chain implementation, ratified hash framing and full §23.1 evidence.",
+    "Final PR-head change-control and Phase 2 CI must still execute on the complete declared diff.",
+    "PR change-control run 52000117869 failed because the runner resolves origin/main rather than main; this is corrected in the latest manifest and test-source header and requires a new PR run."
+  ]
+}

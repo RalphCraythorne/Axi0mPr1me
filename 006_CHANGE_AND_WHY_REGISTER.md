@@ -676,3 +676,139 @@ The corrected branch and source headers are pushed. Current-head change-control 
 **Status:** DOCUMENTATION/REGISTER PROPOSAL FOR OWNER REVIEW; MSSV COVERAGE MAP ADDED; COMPONENT BRANCHES 044–049 ALLOCATED BUT NOT CREATED; PHASE 2 LOCAL EVIDENCE NOT_IMPORTED; NO MAIN MERGE; RUNTIME/PRODUCTION STATUS UNCHANGED.
 
 **Branch creation follow-up:** created spec/mssv-next, phase/02-record-ledger and archive/source-corpus from main commit 508d371c808d37c90f77245de287e1f0b7c8fa3d. The three refs initially point to the same verified baseline. spec/mssv-next is reserved for successor-authoring and contains no new MSSV candidate commit. phase/02-record-ledger starts from the existing Phase 2 code/documentation baseline; local axiom_evidence bytes remain NOT_IMPORTED/NOT_HASHED/NOT_REVIEWED. archive/source-corpus is a preservation starting point only; source inventory and archive completeness remain NOT_PROVED. No component branches 044–049 have yet been created.
+
+## 2.30 CHG-037 — Activate Phase 2 delivery and add isolated cross-platform tests
+
+**Date:** 2026-12-26  
+**Repository:** RalphCraythorne/Axi0mPr1me  
+**Base:** `main` / `phase/02-record-ledger` at `2642eb61b8599bfcfff69d2db7953f4c8bb52301`.  
+**Working branch:** `phase/02-record-ledger`.
+
+### Reason
+
+The Phase 2 source and tests were present in the canonical tree, but the delivery branch was two commits behind `main` and had no unique commits. The existing Windows local Step B runner remains intentionally fail-closed because Item 028 is RESERVED — NOT CREATED. A separate CI route is required to produce an actual execution result without searching for, recreating or substituting Item 028.
+
+### Change
+
+1. Fast-forwarded `phase/02-record-ledger` from `e8d162b2b29a004c86616d4176e54c9268a7d933` to `2642eb61b8599bfcfff69d2db7953f4c8bb52301` with `force=false`. No branch-unique commit was discarded.
+2. Added `.github/workflows/phase2-testonly.yml` to run the package tests on Windows Server 2022 and Ubuntu 24.04 using Python 3.11.9.
+3. Added `phase2-testonly/requirements-test.txt` with exact versions and SHA-256 wheel hashes for pytest and its transitive runtime dependencies. Installation uses `--require-hashes`, `--only-binary=:all:` and `--no-deps`.
+4. Changed the optional development requirement in `phase2-testonly/pyproject.toml` from an open-ended pytest range to `pytest==8.4.2`.
+5. The workflow copies the tracked package into `RUNNER_TEMP`, creates a virtual environment there, and runs the tests, self-check and demo against that isolated copy. JUnit and environment metadata are uploaded as run evidence. It has read-only repository permissions and no repository credentials or production secrets.
+
+### Exact source scope
+
+No PRIME runtime `.py` source, Item 005 specification, production data, signing key, Item 028, main branch or local Z: file is changed. The test package remains TEST_ONLY. This workflow tests the current Phase 2 candidate; it does not claim a production ledger, durable ARC event, event hash chain, ratified hash framing or full §23.1 acceptance.
+
+### Companion-record disposition
+
+- Item 000: updated with the corresponding chronological event.
+- Item 001: updated live main head and Phase 2 branch state.
+- Item 002: unchanged; its local Step B and Item 028 rules remain in force.
+- Item 005: unchanged; V2.0.0 remains operative.
+- Item 006: this change record.
+- Items 007 and 008: unchanged; no independent review or owner review decision is created by CI.
+- Item 009: initial execution assessment is pending actual Actions output; it must be updated only from retained run evidence.
+
+### Validation and limitations
+
+- Git branch fast-forward/read-back: PASS.
+- Workflow source and dependency-lock static review: completed before publication.
+- GitHub Actions tests: PENDING at initial publication; no test result is claimed here.
+- Local Windows Step B: BLOCKED / NOT_RUN.
+- Local Phase 2 evidence: NOT_IMPORTED / NOT_HASHED / NOT_REVIEWED.
+- Production qualification: NOT_QUALIFIED.
+- Remaining technical gap: Phase 2 currently writes a ten-field record to SQLite and verifies row-level content/metadata/identity hashes on read-back. It does not yet append and verify the durable ARC event/hash chain required by Item 005 §23.1.
+
+**Status:** IMPLEMENTATION-TEST AUTOMATION PUBLISHED TO PHASE 2 BRANCH; CI PENDING; TEST_ONLY; MAIN UNCHANGED.
+
+### 2.30.1 First hosted Phase 2 TEST_ONLY run — 51998201370
+
+**Commit tested:** `f893d513aa1aa1c26dd376afe682b8de2b3b5877`  
+**Runners:** Windows Server 2022 and Ubuntu 24.04; Python 3.11.9 on both.
+
+| Check | Windows | Ubuntu |
+|---|---|---|
+| Temporary source copy and venv | PASS | PASS |
+| Hash-locked dependency install | PASS | PASS |
+| `pip check` | PASS | PASS |
+| pytest | FAIL — 16 PASS / 1 FAIL | FAIL — 16 PASS / 1 FAIL |
+| TEST_ONLY self-check | PASS | PASS |
+| Temporary SQLite demo/read-back | PASS | PASS |
+| Evidence artifact upload | PASS | PASS |
+
+**Failure diagnosis:** Both runners failed `test_metadata_time_bound_into_identity` at the same assertion. The test committed two separate records and compared their content hashes while the automatically allocated `SEQUENCE` changed from 1 to 2. Since SEQUENCE is part of the canonical ten-field record, the different content hashes are expected. The test's intended assertion is that changing only external metadata, while holding the exact record (including sequence) constant, leaves the content hash unchanged but changes the metadata hash and identity hash.
+
+**Correction:** The test now uses the exact record returned by one commit for both digest calculations and varies only the metadata object. No production source algorithm is changed by this correction. Rerun is pending.
+
+**Artifacts:** Windows artifact `17931626043`, SHA-256 `5abea99482590e67cb99492b4af12e1aab414db3b9c61d00b55e5b841be74c97`; Ubuntu artifact `17930798157`, SHA-256 `f66083489839a9a826a90012e24f65d146e956f8b016463edc9a52b6da0f9775`. Both are retained by GitHub Actions for 30 days.
+
+**Disposition:** The initial test suite is FAIL (16/17) on both OSes. The self-check/demo passes do not override the test failure. The corrected test requires a new run before PASS can be reported. Production remains NOT_QUALIFIED.
+
+### 2.30.2 Corrected hosted Phase 2 TEST_ONLY rerun — PASS
+
+**Validated commit:** `49ac22af0ade6baa85909bc4cb1a762f8687f3d8`  
+**GitHub Actions run:** `51998575248`  
+**Platforms:** Windows Server 2022 and Ubuntu 24.04  
+**Python:** 3.11.9 on both platforms.
+
+| Check | Windows | Ubuntu |
+|---|---|---|
+| Temporary source copy and isolated virtual environment | PASS | PASS |
+| Hash-locked dependency install | PASS | PASS |
+| `pip check` | PASS | PASS |
+| pytest | PASS — 17/17 | PASS — 17/17 |
+| TEST_ONLY self-check | PASS | PASS |
+| Temporary SQLite demo and read-back verification | PASS | PASS |
+| Evidence artifact upload | PASS | PASS |
+
+**Correction under test:** the first attempt (run `51998201370`) failed 1 of 17 tests on both platforms because the test compared the content hashes of two distinct records with different SEQUENCE values. Since SEQUENCE is one of the ten canonical fields, that equality assertion was invalid. The corrected test computes both digest triplets over the exact same committed record and varies only external metadata. The record content hash remains equal; metadata and identity hashes differ. No production digest/ledger algorithm was changed.
+
+**Evidence artifacts:**
+
+| Platform | Artifact ID | SHA-256 |
+|---|---:|---|
+| Windows Server 2022 | `17931389253` | `e046bfe260cf04aa5453567fdc67c6864211a42c8db82a162a6ad39132616c88` |
+| Ubuntu 24.04 | `17931089330` | `b9d3802a2b0ccb4c840119e9d2815e42d0f9d972ffb17bd4bcb5f837d515a209` |
+
+Artifacts are retained by GitHub Actions for 30 days from upload. The run passes only the bounded Phase 2 TEST_ONLY suite in the stated hosted environments.
+
+**Limitations unchanged:** no owner-local Windows Step B execution; Item 028 remains RESERVED — NOT CREATED; owner-supplied local `axiom_evidence` bytes remain NOT_IMPORTED / NOT_HASHED / NOT_REVIEWED; hash framing remains unratified; the source does not yet append and verify the durable ARC event/hash chain required by Item 005 §23.1; production remains NOT_QUALIFIED.
+
+### 2.30.3 Hardened workflow rerun — PASS
+
+**Commit:** `afebfb27fe6141ac3e648b19956e7d66c46c2f95`  
+**GitHub Actions run:** `51999390697`  
+**Platforms:** Windows Server 2022 and Ubuntu 24.04.
+
+The workflow now pins the exact action commits:
+- `actions/checkout`: `3d3c42e5aac5ba805825da76410c181273ba90b1` (v7.0.1)
+- `actions/setup-python`: `6d4fd22b20465ccc0f7354476588e8df7c9ca0e0` (v7.1.0)
+- `actions/upload-artifact`: `cf430e030ddbb5b0abf93d22962f4752f3646cd9` (v7.0.2)
+
+Checkout explicitly sets `persist-credentials: false`. The run logs confirm the actions executed at the expected SHAs. There is no Node 20 deprecation warning in either job log.
+
+| Check | Windows | Ubuntu |
+|---|---|---|
+| Immutable action pins / checkout credential persistence disabled | PASS | PASS |
+| Hash-locked dependency installation and `pip check` | PASS | PASS |
+| pytest | PASS — 17/17 | PASS — 17/17 |
+| TEST_ONLY self-check | PASS | PASS |
+| Temporary SQLite demo/read-back | PASS | PASS |
+| Evidence upload | PASS | PASS |
+
+| Platform | Artifact ID | SHA-256 |
+|---|---:|---|
+| Windows Server 2022 | `17931933187` | `70a295c74339a66310acc26d00575a6f61cbd3c0dda60e2171769567bc7cfa46` |
+| Ubuntu 24.04 | `17932446200` | `69900199bfb20472c915c8d35f9bc353ec4e5729f3bd45bb6acb4ca5b8ce262f` |
+
+This rerun validates the hardened workflow on the same Phase 2 TEST_ONLY package. It does not expand the source's implementation scope or production qualification.
+
+### 2.30.4 Source-header traceability preflight
+
+The Phase 2 test module's header now carries both the descriptive Item 002 field labels and the exact machine-readable marker names required by `.github/workflows/repository-change-control.yml`: `MSSV_DOCUMENT`, `MSSV_VERSION`, `MSSV_STATUS`, `MSSV_SOURCE_REF`, `MSSV_SOURCE_BLOB`, `MSSV_REQUIREMENTS`, `COMPONENT_ID_AND_RESPONSIBILITY` and `IMPLEMENTATION_SCOPE`. This is metadata-only; no test logic or ledger implementation changed. The next PR-head change-control and Phase 2 CI runs will verify the complete branch diff.
+
+### 2.30.5 PR change-control ref correction
+
+PR run `52000117869` failed at the MSSV source-ref lookup because the workflow checks out remote refs into `origin/*` and does not create a local `main` ref. The declared Item 005 blob SHA was correct, but the branch name was not resolvable in that CI checkout. CHG-037 now uses `origin/main` for `mssv_traceability.specification_ref` and in the source's exact `MSSV_SOURCE_REF` header marker. The base commit remains `2642eb61b8599bfcfff69d2db7953f4c8bb52301`; the Item 005 blob remains unchanged. This change is reference metadata only. New change-control and Phase 2 PR checks are required.
+
