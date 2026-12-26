@@ -19,13 +19,23 @@
     "operating_authority": "https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
     "prime_specification": "https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
     "source_main_commit": "508d371c808d37c90f77245de287e1f0b7c8fa3d",
-    "rule": "Read the current main version of Items 001, 002 and applicable MSSV before work; URLs are discovery pointers. Pin the exact fetched commit/blob in each change manifest."
+    "rule": "Read the current main version of Items 001, 002 and applicable MSSV before work; URLs are discovery pointers. Pin the exact fetched commit/blob in each change manifest.",
+    "current_authority_read_receipt": {
+      "repository": "RalphCraythorne/Axi0mPr1me",
+      "ref": "main",
+      "commit": "2642eb61b8599bfcfff69d2db7953f4c8bb52301",
+      "item_001_blob": "1e8aecaff32e25aa843832b4e0a57fee9d05ff12",
+      "item_002_blob": "6ecb8e120bf1b50ff708fbe304c07cf60638a809",
+      "item_005_blob": "8a8092832c03beede824cbdabad4cafe354cb560",
+      "note": "Exact current main files read for this task. source_main_commit above remains the historical source-publication base."
+    }
   },
   "local_numbering": {
     "text_reference": "50.1, 50.2, ...",
     "filename_format": "050.01_PURPOSE.EXT",
     "register_file": "050.00_PROJECT_REGISTER.json",
-    "main_number_consumption": "NONE — branch-local numbers do not consume additional main-level identities"
+    "main_number_consumption": "NONE — branch-local numbers do not consume additional main-level identities",
+    "identity_scope": "BRANCH_LOCAL_SOURCE_LINEAGE_ONLY; DOES_NOT_ALLOCATE_OR_CONSUME_AN_AXIOM_MAIN_LEVEL_IDENTITY"
   },
   "items": [
     {
@@ -59,6 +69,14 @@
       "source_git_blob_sha": "ac9c394d8d08e4b189ea34cf63a4f31cd345fdee",
       "size_bytes": 3306,
       "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "50.5",
+      "filename": "050.05_BRANCH_IDENTITY_AND_AUTHORITY_ALIGNMENT.md",
+      "source_path": "050.05_BRANCH_IDENTITY_AND_AUTHORITY_ALIGNMENT.md",
+      "source_git_blob_sha": "76a66bb502dd4b6da65675101119ccc38c1bbf32",
+      "size_bytes": 10117,
+      "content_identity": "NEW BRANCH-LOCAL GOVERNANCE RECORD; PENDING REVIEW"
     }
   ],
   "new_control_files": [
@@ -70,5 +88,15 @@
     "This is a source-lineage branch, not proof of PRIME runtime integration or qualification.",
     "Source-folder removal from main is pending a separate owner-reviewed commit and pull request after branch read-back verification.",
     "No runtime tests were run as part of this source relocation."
-  ]
+  ],
+  "project_number_scope": "BRANCH_LOCAL_SOURCE_LINEAGE_ONLY; NOT_AN_AXIOM_MAIN_LEVEL_IDENTITY",
+  "scope_clarification": {
+    "status": "PROPOSED_FOR_REVIEW",
+    "statement": "The identifier 050 identifies this 10-PRIME source lineage within this branch only. Current main Item 001 §14 registers project/10-prime as a preserved source snapshot with no AXIOM main-level identity. Branch-local items use 50.1, 50.2, etc. and filenames 050.01_PURPOSE.EXT. These local identifiers consume no main-level numbers.",
+    "governing_main_commit": "2642eb61b8599bfcfff69d2db7953f4c8bb52301",
+    "item_001_blob": "1e8aecaff32e25aa843832b4e0a57fee9d05ff12",
+    "clarification_record": "050.05_BRANCH_IDENTITY_AND_AUTHORITY_ALIGNMENT.md",
+    "review_branch": "work/axiomprime/050-lineage-scope-clarification-20261226",
+    "source_branch_head": "b03ec609b4404d3931b407d9e85b11be454460ab"
+  }
 }
