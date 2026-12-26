@@ -1,0 +1,98 @@
+{
+  "schema": "prime-branch-project-register/1.0",
+  "project_number": "056",
+  "project_name": "DRME Workbench",
+  "purpose": "DRME Workbench reconstruction source. Provenance marks it as a new reconstruction, not recovered original source and not byte-identical to the unavailable original.",
+  "canonical_branch": "project/drme-workbench",
+  "source_repository": "RalphCraythorne/Axi0mPr1me",
+  "source_main_commit": "508d371c808d37c90f77245de287e1f0b7c8fa3d",
+  "source_root": "_D_R_M_E__W_O_R_K_B_E_N_C_H_",
+  "migration_status_source": {
+    "path": "_D_R_M_E__W_O_R_K_B_E_N_C_H_/MIGRATION_STATUS.md",
+    "git_blob_sha": "c70887a7ce0c3995638154ef36598f6a71ed1c03",
+    "size_bytes": 276,
+    "disposition": "REPOSITORY MIGRATION METADATA; its current meaning is carried in this branch register. Original bytes remain in main history until the separate source-folder cleanup PR."
+  },
+  "status": "BRANCH_SNAPSHOT_CREATED; MAIN_SOURCE_FOLDER_REMAINS_UNTIL_SEPARATE_CLEANUP_PR",
+  "governance_sources": {
+    "register": "https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/001_NUMBERING_AND_NAMING_STANDARD.md",
+    "operating_authority": "https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+    "prime_specification": "https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "source_main_commit": "508d371c808d37c90f77245de287e1f0b7c8fa3d",
+    "rule": "Read the current main version of Items 001, 002 and applicable MSSV before work; URLs are discovery pointers. Pin the exact fetched commit/blob in each change manifest."
+  },
+  "local_numbering": {
+    "text_reference": "56.1, 56.2, ...",
+    "filename_format": "056.01_PURPOSE.EXT",
+    "register_file": "056.00_PROJECT_REGISTER.json",
+    "main_number_consumption": "NONE — branch-local numbers do not consume additional main-level identities"
+  },
+  "items": [
+    {
+      "item_id": "56.1",
+      "filename": "056.01_PROVENANCE.json",
+      "source_path": "_D_R_M_E__W_O_R_K_B_E_N_C_H_/CURN_UNIFIED_WORKBENCH_V1_3_RECONSTRUCTION/PROVENANCE.json",
+      "source_git_blob_sha": "12036d633c785e27f14844ec14304313a4946871",
+      "size_bytes": 612,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "56.2",
+      "filename": "056.02_SOURCE_README.md",
+      "source_path": "_D_R_M_E__W_O_R_K_B_E_N_C_H_/CURN_UNIFIED_WORKBENCH_V1_3_RECONSTRUCTION/README.md",
+      "source_git_blob_sha": "b457eebca33b098db26db6dd1d2b37aee6ab0f31",
+      "size_bytes": 2436,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "56.3",
+      "filename": "056.03_TEST_RESULTS.txt",
+      "source_path": "_D_R_M_E__W_O_R_K_B_E_N_C_H_/CURN_UNIFIED_WORKBENCH_V1_3_RECONSTRUCTION/TEST_RESULTS.txt",
+      "source_git_blob_sha": "84d73b967475bb12a7fa735f876d7f793fbfe486",
+      "size_bytes": 2004,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "56.4",
+      "filename": "056.04_PYPROJECT.toml",
+      "source_path": "_D_R_M_E__W_O_R_K_B_E_N_C_H_/CURN_UNIFIED_WORKBENCH_V1_3_RECONSTRUCTION/pyproject.toml",
+      "source_git_blob_sha": "825855cf431defede5850f480ea1c47e49277be5",
+      "size_bytes": 386,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "56.5",
+      "filename": "056.05_TEST_WORKBENCH.py",
+      "source_path": "_D_R_M_E__W_O_R_K_B_E_N_C_H_/CURN_UNIFIED_WORKBENCH_V1_3_RECONSTRUCTION/tests/test_workbench.py",
+      "source_git_blob_sha": "cfb616f5ddacb966046e3985e71847d9374ea85d",
+      "size_bytes": 2982,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "56.6",
+      "filename": "056.06_WORKBENCH_CLI.py",
+      "source_path": "_D_R_M_E__W_O_R_K_B_E_N_C_H_/CURN_UNIFIED_WORKBENCH_V1_3_RECONSTRUCTION/workbench/cli.py",
+      "source_git_blob_sha": "cf7864bc2153d0ca39715d2691967910182bbf8c",
+      "size_bytes": 7634,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "56.7",
+      "filename": "056.07_WORKBENCH_CORE.py",
+      "source_path": "_D_R_M_E__W_O_R_K_B_E_N_C_H_/CURN_UNIFIED_WORKBENCH_V1_3_RECONSTRUCTION/workbench/core.py",
+      "source_git_blob_sha": "60cb28649fb4661d2cc563a8cf5fccd43570ded1",
+      "size_bytes": 1922,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    }
+  ],
+  "new_control_files": [
+    "README.md",
+    "AGENTS.md"
+  ],
+  "branch_only_scope": true,
+  "limitations": [
+    "This is a source-lineage branch, not proof of PRIME runtime integration or qualification.",
+    "Source-folder removal from main is pending a separate owner-reviewed commit and pull request after branch read-back verification.",
+    "No runtime tests were run as part of this source relocation."
+  ]
+}
