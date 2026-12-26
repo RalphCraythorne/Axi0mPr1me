@@ -648,3 +648,31 @@ After PR #21 merged, the current-publication metadata in Items 030–042 was rec
 **PRIME STEST cross-platform run 51834120997 — FAIL on all three OS jobs.** First error: SyntaxError at line 25 of Item 031, because the newly added GIT SOURCE BRANCH metadata line lacked a Python comment marker. The same header edit affected the Python source files. Correction: source-branch metadata lines are now comments in the affected Python files; the PowerShell line is also safely commented. No runtime logic was changed.
 
 The corrected branch and source headers are pushed. Current-head change-control and cross-platform reruns are required before PR #22 can merge. Do not claim PASS for the failed runs above.
+
+
+## 2.29 CHG-036 — AXIOM MSSV coverage and component-branch architecture
+
+**Date / owner direction:** 2026-12-26. The owner directed a coherent Axi0mPr1me architecture/project structure based on the complete applicable MSSV, its engines, fields, domains, modes, ARC ORC lifecycle, capabilities, phases and source lineages. The owner specifically rejected the earlier assistant allocation of 050–056 to unrelated side-project source snapshots.
+
+**Base:** RalphCraythorne/Axi0mPr1me, main 508d371c808d37c90f77245de287e1f0b7c8fa3d; governance working branch work/axiomprime/architecture-restructure-20261226.
+
+**Changed governance design:**
+- Keep Item 001 as the sole main-level master register, Item 002 as the single general operating/code/Git instruction authority, and Item 005 as the normative architecture authority.
+- Preserve the operative Item 005 V2.0.0 ratified baseline on main. Designate spec/mssv-next for future MSSV successor development; V2.1.0 remains unratified.
+- Allocate six sequential main-level component identities 044–049 to PRIME runtime core, ARC ORC, semantic tester/qualification, evidence/trust/security, data/memory/provenance, and input/reasoning/workbench.
+- Permit NNN.NN branch-local items and an NNN.00 local index only within those permanent component branches; local indexes remain subordinate to Item 001.
+- Map every Item 005 area from §§0–23 and Appendices A–F, together with V2.1.0 candidate amendments -01 through -35, to component responsibilities, tests and evidence in Item 001 §13.8.
+- Use MSSV Phases 1–9 in Item 005 §23 as the sequential build programme. Phase branches are temporary and created only when active; Phase 2 record/ledger evidence receives a dedicated Phase 2 destination.
+- Designate archive/source-corpus as a read-only source-preservation branch, created only when a verified archive package is ready.
+
+**Source-lineage treatment:** the seven existing project/* snapshot branches for 10-PRIME, 10-PRIME-39, ACTION, M2M, PCO, COG2 and DRME are preserved unchanged. The previous labels 050–056 are not allocated Axi0mPr1me main-level project identities. Their source folders remain in main. No cleanup or merge is authorised by CHG-036.
+
+**Phase 2 local evidence:** the owner supplied paths under the local axiom_evidence folder, including cross-process initialisation result JSON, stress scripts, process-round logs, baseline/concurrent-writer logs, pytest/logger diagnostics, patches, diffs and source snapshots. They are classified in Item 001 §13.8 as Phase 2 record/ledger evidence. Exact file bytes were not accessed, imported, hashed or re-executed in this change. They remain NOT_IMPORTED / NOT_HASHED / NOT_REVIEWED. The current Phase 2 v0.2.1 candidate remains TEST_ONLY/PARTIAL; its regression tests remain NOT_RUN and Step B remains BLOCKED.
+
+**Source review findings used for the map:** the ACTION repository main tree was read with 1,090 entries and truncated=false; its Folder 22 contains 0reconstruct1.py, 0selfheal1.py, curn_universal_importer.py and its status record; Folder 01 contains authority/mode source candidates; Folder 04 contains the 68-class collection and AB0UT registry candidates; Folder 13 contains the reasoning candidate and its recorded 39-test suite; and EXPERIMENT/ contains the PRIME global branch-reading guide and TPR-001 research documents. The 10-PRIME, 10-PRIME-39, CURN, M2M, COG2, DRME and PCO repositories remain separate source lineages. This inventory does not imply full semantic source review or runtime integration.
+
+**Tests and limitations:** governance/documentation and register changes only. No runtime tests, source-code tests, Phase 2 tests, independent review or production qualification were run. The local Z: evidence collection was not accessed. CI is pending exact PR head. Main is not changed. The seven source-snapshot branches remain intact. The earlier incorrect working branches are retained as audit records and are not approved for merge.
+
+**Status:** DOCUMENTATION/REGISTER PROPOSAL FOR OWNER REVIEW; MSSV COVERAGE MAP ADDED; COMPONENT BRANCHES 044–049 ALLOCATED BUT NOT CREATED; PHASE 2 LOCAL EVIDENCE NOT_IMPORTED; NO MAIN MERGE; RUNTIME/PRODUCTION STATUS UNCHANGED.
+
+**Branch creation follow-up:** created spec/mssv-next, phase/02-record-ledger and archive/source-corpus from main commit 508d371c808d37c90f77245de287e1f0b7c8fa3d. The three refs initially point to the same verified baseline. spec/mssv-next is reserved for successor-authoring and contains no new MSSV candidate commit. phase/02-record-ledger starts from the existing Phase 2 code/documentation baseline; local axiom_evidence bytes remain NOT_IMPORTED/NOT_HASHED/NOT_REVIEWED. archive/source-corpus is a preservation starting point only; source inventory and archive completeness remain NOT_PROVED. No component branches 044–049 have yet been created.

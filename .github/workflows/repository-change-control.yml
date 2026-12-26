@@ -83,14 +83,63 @@ jobs:
               )
               if numbered and "001_NUMBERING_AND_NAMING_STANDARD.md" not in changed:
                   errors.append("Numbered file change requires Item 001 update")
-              code_changed = any(
-                  Path(p).suffix.lower() in (".py", ".ps1", ".sh", ".js", ".ts", ".go", ".rs")
-                  for p in changed
-              )
+              source_suffixes = {
+                  ".py", ".ps1", ".sh", ".js", ".jsx", ".ts", ".tsx", ".mjs",
+                  ".go", ".rs", ".java", ".cs", ".c", ".h", ".cc", ".cpp",
+                  ".hpp", ".rb", ".php", ".swift", ".kt", ".kts", ".sql"
+              }
+              source_paths = sorted(p for p in changed if Path(p).suffix.lower() in source_suffixes)
+              code_changed = bool(source_paths)
               if code_changed:
                   for required in ("000_PROJECT_HISTORY.md", "006_CHANGE_AND_WHY_REGISTER.md"):
                       if required not in changed:
                           errors.append("Code change requires " + required)
+                  trace = data.get("mssv_traceability")
+                  if not isinstance(trace, dict):
+                      errors.append("Code change requires mssv_traceability object")
+                      trace = {}
+                  for key in ("specification_path", "specification_ref", "specification_blob_sha", "specification_version", "specification_status", "implementation_scope", "requirement_map"):
+                      if key not in trace:
+                          errors.append("MSSV traceability missing field: " + key)
+                  scope = trace.get("implementation_scope")
+                  allowed_scopes = ("IMPLEMENTATION", "TEST_ONLY", "GOVERNANCE_ONLY", "SUPPORT_ONLY")
+                  if scope not in allowed_scopes:
+                      errors.append("MSSV traceability has invalid implementation_scope")
+                  approved_statuses = ("OWNER-RATIFIED", "RATIFIED", "OWNER-APPROVED", "APPROVED")
+                  if scope == "IMPLEMENTATION" and trace.get("specification_status") not in approved_statuses:
+                      errors.append("Implementation code must cite an owner-approved/ratified MSSV")
+                  spec_path = trace.get("specification_path")
+                  spec_ref = trace.get("specification_ref")
+                  spec_blob = trace.get("specification_blob_sha")
+                  if not all(isinstance(x, str) and x for x in (spec_path, spec_ref, spec_blob)):
+                      errors.append("MSSV traceability source path/ref/blob must be non-empty")
+                  else:
+                      try:
+                          actual_spec_blob = subprocess.check_output(["git", "rev-parse", f"{spec_ref}:{spec_path}"], text=True, stderr=subprocess.STDOUT).strip()
+                          if actual_spec_blob != spec_blob:
+                              errors.append("MSSV source blob SHA does not match the declared ref")
+                      except Exception as exc:
+                          errors.append("MSSV source/ref cannot be resolved: " + str(exc))
+                  requirement_map = trace.get("requirement_map", [])
+                  if not isinstance(requirement_map, list) or not requirement_map:
+                      errors.append("MSSV traceability requirement_map must be a non-empty list")
+                      requirement_map = []
+                  for source_path in source_paths:
+                      mappings = [entry for entry in requirement_map if isinstance(entry, dict) and source_path in entry.get("files", [])]
+                      if not mappings:
+                          errors.append("Changed code file has no MSSV requirement mapping: " + source_path)
+                          continue
+                      for entry in mappings:
+                          for key in ("requirement_id", "section", "component", "tests"):
+                              if not entry.get(key):
+                                  errors.append("MSSV mapping for " + source_path + " missing " + key)
+                      try:
+                          source_text = Path(source_path).read_text(encoding="utf-8")
+                          for marker in ("SPECIFICATION AUTHORITY:", "MSSV_DOCUMENT:", "MSSV_VERSION:", "MSSV_STATUS:", "MSSV_SOURCE_REF:", "MSSV_SOURCE_BLOB:", "MSSV_REQUIREMENTS:", "COMPONENT_ID_AND_RESPONSIBILITY:", "IMPLEMENTATION_SCOPE:"):
+                              if marker not in source_text:
+                                  errors.append("Code header missing " + marker + " in " + source_path)
+                      except Exception as exc:
+                          errors.append("Cannot read changed source file " + source_path + ": " + str(exc))
               if "001_NUMBERING_AND_NAMING_STANDARD.md" in changed:
                   if branch not in Path("001_NUMBERING_AND_NAMING_STANDARD.md").read_text(encoding="utf-8"):
                       errors.append("PR branch is not recorded in Item 001")
@@ -103,4 +152,6 @@ jobs:
           print("ACTIVE_MANIFESTS=1")
           print("HISTORICAL_MANIFESTS=" + str(len(manifests) - 1))
           print("DECLARED_PATHS=" + str(len(changed)))
+          if code_changed:
+              print("MSSV_TRACEABILITY=STRUCTURE_PASS")
           PY
