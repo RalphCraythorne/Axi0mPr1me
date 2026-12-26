@@ -2,8 +2,8 @@
 
 **Item:** 002  
 **Status:** ACTIVE — NON-NEGOTIABLE PROJECT OPERATING AUTHORITY  
-**Version:** 1.2.0  
-**Last revised:** 2026-12-25  
+**Version:** 1.3.0  
+**Last revised:** 2026-12-26  
 **Created:** 2026-12-22  
 **Project:** Axi0mPr1me / PRIME  
 **Repository:** `RalphCraythorne/Axi0mPr1me`  
@@ -14,13 +14,13 @@
 
 ## 1. Purpose and boundary
 
-This file controls how project files are named, created, saved, run, tracked and pushed. It does NOT define PRIME's architecture. Item 005 defines PRIME. Item 001 controls permanent file numbers. Item 000 records history. Item 006 records changes and reasons.
+This file is the generic project-creation, file/script, local-execution, Git, testing, evidence and publication operating authority. It does NOT define PRIME's technical architecture. Item 005 is the normative PRIME architecture authority. Item 001 controls permanent main-level identities, permanent project branches and branch-local numbering. Item 000 records history. Item 006 records changes and reasons. Section 19 makes use of the applicable owner-ratified MSSV mandatory for all code work.
 
 ## 2. Non-negotiable rules
 
 1. Read the current Git branch, Item 001 and this file before creating or changing a managed file.
 2. Read the actual repository tree. Never guess the next number.
-3. Use one three-digit sequence across the project.
+3. Use one global three-digit sequence for main-level entries. A permanent project branch retains its main-level number; items inside that branch use its local NNN.NN sequence under Item 001. Dotted branch-local numbers never consume main-level numbers.
 4. Use the exact Item 001 filename format.
 5. Every file has a complete, truthful header.
 6. Every script explains its purpose, stages, inputs, outputs, side effects and failure behaviour in comments.
@@ -32,7 +32,7 @@ This file controls how project files are named, created, saved, run, tracked and
 12. Never overwrite, delete, reset, clean or force-push over user work.
 13. If a required source, path, number, authority, test or remote state is unavailable, stop.
 14. Never report an action complete without evidence.
-15. Item 001 is the single authoritative master register for managed files, projects, branches, findings, run routes and evidence. Do not create a separate project-register file or project-local dotted item-number sequence unless the owner explicitly authorises a later exception.
+15. Item 001 is the single authoritative main register for managed files, main-level projects, permanent project branches, findings, run routes and evidence. Each permanent project branch may have one NNN.00_PROJECT_REGISTER.json local index for only that branch's NNN.NN items. The local index is subordinate to Item 001 and is not a second main project register.
 16. Item 000, Item 006 and Item 008 remain specialised append-only history, change and independent-review records. They record different event types and do not create competing project inventories.
 
 ## 3. Create a script by pasting into PowerShell
@@ -42,7 +42,7 @@ The owner must be able to create a script by copying a ready-to-run PowerShell b
 A compliant paste-and-run generator MUST:
 1. Confirm the current directory is inside the intended repository.
 2. Read the current branch and remote state.
-3. Read Item 001 from the target branch and identify the next available number.
+3. Read Item 001 from the target branch. For a main-level entry, identify the next available main-level number. For an item within a permanent project branch, read its NNN.00 register and identify the next local dotted number.
 4. Check the full Git tree for collisions and reserved identities.
 5. Build the filename from that number and a clear purpose.
 6. Write the generated script to its final local path.
@@ -61,10 +61,12 @@ If the register, remote or branch cannot be read, stop before allocating a numbe
 ## 4. Number and filename rules
 
 Use Item 001:
-- `NNN_PURPOSE_ACRONYM.EXT`
-- `NNN_PURPOSE_MSSVn.EXT` for files tied to a master-specification version.
+- Main-level file: `NNN_PURPOSE_ACRONYM.EXT`
+- Main-level file tied to a specification: `NNN_PURPOSE_MSSVn.EXT`
+- Project-branch item: `NNN.NN_PURPOSE_ACRONYM.EXT`
+- Branch-local register: `NNN.00_PROJECT_REGISTER.json`
 
-Use three digits, one underscore, clear purpose immediately after the number, uppercase words separated by underscores, then the acronym/version. A generated group reserves all required numbers serially before writing. No two distinct files share a number.
+Main-level identities use three digits. A permanent project branch retains its main-level identity; its own items use a two-digit local sequence after the dot. Use uppercase purpose words and one underscore after the complete identity. A generated group reserves all required main or branch-local numbers serially before writing. No two distinct items within the same numbering scope share an identity. Dotted branch-local identities must never be allocated in main.
 
 ## 5. Mandatory file header
 
@@ -108,6 +110,14 @@ SECURITY / CREDENTIAL RULES:
 VALIDATION / TESTS:
 KNOWN LIMITATIONS:
 RELATED AUTHORITIES:
+SPECIFICATION AUTHORITY:
+MSSV DOCUMENT / PATH:
+MSSV VERSION / STATUS:
+MSSV SOURCE REF / COMMIT:
+MSSV SOURCE BLOB:
+MSSV REQUIREMENT REFERENCES:
+COMPONENT ID / RESPONSIBILITY:
+IMPLEMENTATION SCOPE:
 REVISION HISTORY:
 ~~~
 
@@ -184,7 +194,7 @@ The two-way Git workflow is not qualified until it passes a disposable-repositor
 ## 13. Required end report
 
 Every managed run reports:
-- result: PASS / FAIL / PARTIAL / BLOCKED / NOT_TESTED;
+- result: use the result vocabulary and dimensions defined in §17.10; do not create local status lists;
 - exact local files created or changed;
 - exact Git paths;
 - branch and commit;
@@ -195,7 +205,7 @@ Every managed run reports:
 
 Never turn NOT_TESTED into PASS. Never say “synced” without both-direction reconciliation and remote read-back.
 
-**End of Item 002.**
+**End of Section 13.**
 
 
 ## 14. Mandatory execution controls for Phase 2 TEST_ONLY scripts A and B
@@ -221,8 +231,8 @@ This section is mandatory for the Phase 2 TEST_ONLY bootstrap (Step A), isolated
 ### 14.3 Step B — isolated test execution
 
 1. Step B is a separate, explicitly authorised test action. It must stop before Git, network, download, installation, test, branch or repository-write operations unless the owner supplies the documented explicit confirmation switch `-ConfirmStepBEffects`. The switch is an execution gate, not a substitute for explaining the effects and obtaining owner authorisation.
-2. Before any side effect, re-read the current target branch, current commit, Items 001 and 002, the complete Git tree, all required source files and the exact owner-approved Item 028 document. Record the commit ID and source blob IDs. If any required item is absent, unreadable, inconsistent, unapproved or has an unexpected hash, stop without guessing or reconstructing it.
-3. Item 028 is the already-approved `028_SESSION_START_AND_STANDING_INSTRUCTIONS.md`. Do not recreate it from its title or a prior draft. Preserve its content; only the specifically authorised local-path token in the `LOCAL ABSOLUTE PATH` field may be substituted, and only after verifying that the token occurs exactly once in that field.
+2. Before any side effect, re-read the current target branch, current commit, Items 001 and 002, the complete Git tree and all required source files. Record commit IDs and source blob IDs. Check Section 16 for the controlling Item 028 status: Item 028 is RESERVED — NOT CREATED. It is not an existing approved document. Step B remains BLOCKED until the owner explicitly resolves the Item 028-dependent precondition. Do not search for or reconstruct Item 028 to satisfy it.
+3. Do not claim that an approved Item 028 document exists, do not substitute another document, and do not alter any Item 028 content. Follow the owner decision in Section 16. This cross-reference resolves the former contradictory wording in this section.
 4. Copy only the required tracked `phase2-testonly` files into a fresh, uniquely named temporary work area. Verify each source against its expected Git blob and verify the copied bytes against the source bytes. Do not use the repository's tracked test runner if it writes a virtual environment, cache, evidence or other output into the repository.
 5. Run Python, virtual-environment creation, pip, pytest, self-check and demo with the temporary copied `phase2-testonly` directory as the working directory. Keep the source copy, virtual environment, wheelhouse, requirements, pip cache and test artefacts under `%TEMP%`. Disable pip and pytest caches and Python bytecode writes. No Python command may write into the repository.
 6. Use only the explicitly pinned Python executable and approved package versions and hashes recorded by the runner. Reject a Python executable that is an alias or does not report the required version. Verify downloaded package hashes before installation. If a package, hash, licence/provenance field or dependency is missing or mismatched, do not silently substitute another version or package.
@@ -238,7 +248,7 @@ This section is mandatory for the Phase 2 TEST_ONLY bootstrap (Step A), isolated
 2. Record every downloaded file's exact URL, package/version, filename, published digest, locally calculated digest and verification result. Record dependency metadata and licence/provenance availability without inventing missing values.
 3. Record source and copied-file paths, sizes and SHA-256 values; every command; raw output; exit code; duration where available; test count and outcomes where reported; errors; skipped or blocked checks; and the final temporary inventory.
 4. Preserve the complete manifest and raw outputs under the temporary run directory. Do not rely on console output alone.
-5. Report Step A parser results separately from Step B runtime/test results. Use only PASS, FAIL, PARTIAL, BLOCKED, NOT_TESTED, NOT_PROVED, UNKNOWN or NOT_AVAILABLE where applicable. Never convert NOT_TESTED, NOT_PROVED, UNKNOWN or NOT_AVAILABLE into PASS.
+5. Report Step A parser results separately from Step B runtime/test results. Use the result vocabulary and separate dimensions defined in §17.10. Never convert NOT_TESTED, NOT_PROVED, UNKNOWN or NOT_AVAILABLE into PASS.
 6. State explicitly whether a step was not authorised, not started, started, completed or interrupted. If it was not run, say NOT_RUN; do not imply a test result.
 7. On any mismatch or failure, stop the affected operation, preserve diagnostics and state exactly what remains untouched. Do not attempt an unapproved cleanup or rollback.
 
@@ -249,7 +259,7 @@ This section is mandatory for the Phase 2 TEST_ONLY bootstrap (Step A), isolated
 3. Main-branch changes must follow the pull-request process. A request to prepare or test does not authorise a commit, push or merge.
 4. A Git commit or successful read-back proves stored repository content only. It does not prove that Step A or Step B ran, that tests passed, or that PRIME is qualified.
 
-**End of Item 014.**
+**End of Section 14.**
 
 
 ## 15. Mandatory repository-wide branch review and companion-record control
@@ -302,7 +312,7 @@ This list is a mandatory impact check, not an instruction to edit every listed f
 4. After publication, read back the target branch commit and every changed file. Verify the expected parent/merge ancestry and exact blob identities.
 5. Report separately: branch review coverage; documentation consistency; tests actually run; publication/read-back; and software qualification. A successful documentation merge does not prove tests ran or software works.
 
-**End of Item 015.**
+**End of Section 15.**
 
 
 
@@ -415,8 +425,8 @@ For a repository-backed task:
 2. Verify the remote repository identity, active branch and exact HEAD commit.
 3. Read Item 001 and Item 002 from the target branch. Read the relevant sections of Item 005 and every other applicable authority.
 4. Inspect the complete target-branch tree and working-tree status. Preserve staged, unstaged and untracked work.
-5. Enumerate all remote branches visible to the connected account, paginate until the list is exhausted, and record each branch name and head SHA.
-6. Inspect complete recursive trees. For branches with relevant differences, inspect the actual file contents, commit history, parent relationships and diffs. A tree listing alone is not a content review.
+5. Complete repository-wide branch enumeration, recursive-tree inspection and relevant content/diff review under Section 15.1. Do not maintain a second branch-review procedure here.
+6. Record branch-review coverage, classifications and exclusions exactly as required by Section 15.1. If a relevant branch, tree or diff cannot be inspected, mark the review PARTIAL or BLOCKED and stop the affected change.
 7. Search for same-purpose files, earlier attempts, generated duplicates, dependencies and conflicting identities before assigning a number or creating a file.
 8. Never overwrite, delete, move, rename, reset, clean, stash or discard existing work merely to make the new task easier.
 9. If the repository, authority, branch, source file or remote state cannot be read, stop before writing. Record the exact blocker and source that could not be read.
@@ -846,8 +856,10 @@ Every code change updates Item 000 and Item 006. Update Item 001 for file identi
 Every PR/change campaign includes one JSON change manifest under `evidence/change_control/`. It declares project, change ID, branch, base commit, exact changed paths, requirements, files read, companion impact, tests/evidence, side effects, exclusions and limitations. Its path set MUST equal the PR diff, including the manifest itself. Every non-trivial execution creates a run manifest before the first side effect under §12 and links it to source commit/change ID. CI validates manifest structure, branch identity, exact write set and companion records. Commit raw logs/results when safe. For external artifacts, record ID, size, SHA-256, contents, URL and expiry. A manifest declares; raw outputs are evidence.
 
 ### 18.8 Permanent branches and one canonical integration branch
-Each managed project has one canonical integration branch recorded in Item 001. A materially distinct task may use one working branch. Before creating a branch, inspect all existing branches and pull requests for the same or overlapping scope. Do not create empty investigation branches, duplicate branches or parallel active branches for the same deliverable. Related work from existing branches is reconciled into the canonical integration branch; source branches are retained as read-only historical/audit references after integration. Register each branch's purpose, base/head, affected items/files, manifest, target, PR and disposition in Item 001. Do not force-push or delete retained source branches. Merge the consolidated deliverable to main through one reviewed PR, after applicable checks pass and the owner authorises the merge. One branch contains one coherent deliverable; do not create one branch per trivial edit. Draft PRs are not merge-ready.
 
+The authoritative rules for permanent project branches, canonical branch selection, project numbers, branch-local item numbering, temporary task branches, branch review, branch registration, retention and main cleanup are in Item 001 §§6, 13.7, 14 and 14.1. Follow those sections. This section does not create or repeat a second branch registry. Every branch change still requires the repository-wide preflight in §15.1, a change manifest, the required companion records and owner approval for merge or deletion.
+
+### 18.9 Automate repeatable checks, not authority
 ### 18.9 Automate repeatable checks, not authority
 Automate syntax/tests/schema/catalogue/header checks, manifest/path matching, branch/companion checks, evidence/hashes, platform CI, diff summaries and read-back where safe. Do not silently install software, run untrusted/live adapters, access production/credentials, delete/overwrite/reset/clean/force-push, merge/deploy, change owner decisions or promote evidence status. Owner approval remains necessary for consequential side effects. A workflow is not a mandatory merge gate unless GitHub branch protection/rulesets require it.
 
@@ -880,3 +892,119 @@ Automate safe, repeatable steps: environment detection, interpreter/version chec
 The owner has directed that Item 001 is the sole master register. Transfer project-level files, tracks, findings, run routes, automation backlog, branch state and evidence references into Item 001. Retire any separate project-register file after its complete contents have been transferred and read back. Do not create a parallel project inventory or project-local dotted file-number sequence. Keep specialised history, change and independent-review records because they record different event types.
 
 For related branch work, create one canonical integration branch, inspect and merge all relevant branch histories, resolve shared-file differences deliberately, retain source branches as audit references, and record every disposition in Item 001. Do not report consolidation complete until the final recursive tree, merge ancestry, changed-file read-back and exact branch head have been verified.
+
+
+## 19. Mandatory MSSV-compliant AI and code development
+
+**Status:** MANDATORY — APPLIES TO EVERY CODE-PRODUCING OR CODE-MAINTENANCE TASK.  
+**Applies to:** Every AI agent, developer, code generator, script generator, reviewer and automation workflow creating, changing, refactoring, testing or approving project code in this repository.
+
+### 19.1 M-1 — Dual-authority rule
+
+Every code task MUST use this operating authority together with:
+1. Item 001, the authoritative main-level project/file/branch register and branch-local numbering authority.
+2. The exact applicable, owner-approved Master System Specification (MSSV), which defines what the code must implement and preserve.
+3. Any registered component, schema or interface contract governing the target.
+
+Item 002 governs how the project and its code are created, structured, written, executed, tested, evidenced and published. The MSSV governs the technical architecture, required behaviour, data structures, interfaces, invariants and constraints. Neither can replace the other. All applicable authorities are compulsory, even for small code changes.
+
+### 19.2 M-2 — Exact applicable specification and version
+
+Before coding, identify the exact MSSV document, repository path, branch/ref, source commit, blob SHA, version and ratification/approval status.
+
+For PRIME system/runtime implementation, Item 005 MSSV Version 2.0.0 is the last owner-ratified and operative specification. Version 2.1.0 remains an owner-directed revision candidate and is NOT RATIFIED. It MUST NOT be silently treated as operative, used to override V2.0.0 or described as approved architecture.
+
+For another managed project, use the exact architecture/specification authority identified in Item 001 and that project's branch register. Do not substitute a similarly named Library copy, stale branch, draft, review prompt or AI summary for the registered authority.
+
+### 19.3 M-3 — Mandatory pre-code read and extraction
+
+Before creating or modifying code, the responsible AI/developer MUST:
+1. Read the current Item 001 register and identify the project, component, target branch and applicable MSSV.
+2. Read this complete Item 002 authority, including relevant creation, file-header, Git, execution, testing and evidence procedures.
+3. Read the exact applicable MSSV from its pinned source ref and read relevant sections, schemas and registered interface contracts.
+4. Record each authority's path, ref/commit, blob SHA, version and status.
+5. Extract the applicable normative requirement IDs, architecture constraints and acceptance conditions.
+6. Identify the component's responsibility, non-responsibilities, interfaces, dependencies, inputs, outputs and failure behaviour.
+7. Prepare the traceability map required by §19.4 before implementation begins.
+
+A statement such as "architecture reviewed" is not sufficient. The sources, versions and traceability map must be identifiable.
+
+### 19.4 M-4 — MSSV-to-code traceability
+
+Every code-producing change MUST preserve this trace:
+
+MSSV version/section/requirement ID → project/component responsibility → exact source file and function/class/module → test ID or exact test command and expected result → actual result and retained evidence → review/approval and release decision.
+
+Every changed code file MUST map to at least one applicable requirement. Every material requirement MUST map to its implementation or an explicit NOT_IMPLEMENTED/BLOCKED disposition, its test and its evidence. Missing links are NOT_TRACED, not assumed complete.
+
+### 19.5 M-5 — Mandatory code-file architecture header
+
+Every new or materially modified code file MUST include, in a syntax-safe comment/header, these fields:
+
+- SPECIFICATION AUTHORITY:
+- MSSV_DOCUMENT:
+- MSSV_VERSION:
+- MSSV_STATUS:
+- MSSV_SOURCE_REF:
+- MSSV_SOURCE_BLOB:
+- MSSV_REQUIREMENTS:
+- COMPONENT_ID_AND_RESPONSIBILITY:
+- IMPLEMENTATION_SCOPE: IMPLEMENTATION | TEST_ONLY | GOVERNANCE_ONLY | SUPPORT_ONLY
+
+The header MUST name exact MSSV requirement IDs/sections, not merely say "PRIME-compatible". The rest of the file header follows Section 5. For governance/support files that do not implement product behaviour, state GOVERNANCE_ONLY or SUPPORT_ONLY, identify relevant MSSV boundary provisions and explain why no product/runtime behaviour is implemented. This declaration is subject to review and is not a way to disguise product code as tooling.
+
+Do not mass-rewrite legacy code headers during unrelated work. When a legacy code file is materially modified, update its header in the same change.
+
+### 19.6 M-6 — Correct architectural placement
+
+Before implementing a capability, classify it as one of:
+- implementation of an existing canonical engine;
+- adapter to an existing canonical engine;
+- supporting component/service;
+- controlled artefact, registry or policy;
+- UI/API/integration layer;
+- test or qualification tool.
+
+Reuse existing engine identities and responsibilities. A helper, service, menu, test harness or adapter does not become a new canonical engine merely because it has code or a branch. If the requested capability does not fit an approved place, propose an architecture decision; do not invent a new engine or position.
+
+### 19.7 M-7 — No silent architecture changes
+
+Ordinary implementation work MUST NOT add, remove, duplicate, merge, split or renumber canonical engines or firing positions; alter the canonical record fields/order; change MODE 0/MODE 1 semantics; bypass ARC ORC; weaken evidence, provenance, security, storage, immutability or promotion requirements; or introduce incompatible schemas, interfaces or behaviour without the formal specification-change process and explicit owner approval.
+
+### 19.8 M-8 — Unratified candidates remain candidates
+
+Do not implement an unratified MSSV candidate as though it were operative. A separate owner-authorised experiment may test candidate material only when it is isolated, explicitly TEST_ONLY and non-normative, records the owner's approval and candidate version, cannot silently enter the production path, and is not described as architecture-compliant with the ratified baseline. It cannot be merged as baseline implementation until the required specification ratification and review occur.
+
+### 19.9 M-9 — Architecture-linked testing
+
+Tests MUST map to the requirement IDs they verify. Include positive, negative, boundary, malformed, conflict, unknown, failure/recovery and security cases where relevant. Report test discovery separately from execution; record exact commands, commit, environment, results and evidence.
+
+Parsing, a green build, exit code zero, a passing self-test, synthetic fixtures or a hash comparison do not by themselves establish semantic architecture compliance, truth, authenticity or production qualification. Independent verification remains separate from the author's own checks.
+
+### 19.10 M-10 — Change manifest and CI enforcement
+
+Every code change's active JSON change manifest MUST include:
+- the exact MSSV path, version, status, source ref/commit and blob SHA;
+- implementation scope (IMPLEMENTATION, TEST_ONLY, GOVERNANCE_ONLY or SUPPORT_ONLY);
+- applicable requirement IDs/sections and component responsibility;
+- each changed code file mapped to its requirement(s);
+- test IDs/commands and expected results;
+- actual test results and evidence references when tests have run;
+- limitations and approval state.
+
+CI MUST reject a source-code change when this traceability object is missing, the specification source/ref/blob cannot be resolved, a changed code file has no requirement mapping, or its header lacks the required MSSV version/status/requirement fields. CI can validate structure and references; semantic conformance still requires review against the actual MSSV.
+
+### 19.11 M-11 — Stop conditions
+
+Stop before implementing the affected behaviour when the applicable MSSV is missing, inaccessible, stale, unratified, ambiguous or contradictory; a required interface/decision is undefined; Item 001 does not identify the project/MSSV; requested behaviour conflicts with a ratified invariant; or required tests/evidence cannot be specified.
+
+Report the exact source, requirement ID, conflict and owner decision required. Continue only unrelated safe read-only investigation. Do not guess or silently substitute another version.
+
+### 19.12 M-12 — No architecture-by-implementation and no false completion
+
+Never alter the MSSV merely to justify code already written. Specification changes follow their separate versioning, review and ratification process. Code that has not been checked against the exact applicable MSSV MUST NOT be called architecture-compliant, integrated, qualified, complete or released.
+
+A producer's self-review is not independent approval. Owner approval, independent verification, component qualification, integration and release are distinct decisions and must be recorded separately.
+
+**End of Section 19.**
+

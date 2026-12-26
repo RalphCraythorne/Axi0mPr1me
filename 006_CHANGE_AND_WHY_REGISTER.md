@@ -648,3 +648,38 @@ After PR #21 merged, the current-publication metadata in Items 030–042 was rec
 **PRIME STEST cross-platform run 51834120997 — FAIL on all three OS jobs.** First error: SyntaxError at line 25 of Item 031, because the newly added GIT SOURCE BRANCH metadata line lacked a Python comment marker. The same header edit affected the Python source files. Correction: source-branch metadata lines are now comments in the affected Python files; the PowerShell line is also safely commented. No runtime logic was changed.
 
 The corrected branch and source headers are pushed. Current-head change-control and cross-platform reruns are required before PR #22 can merge. Do not claim PASS for the failed runs above.
+
+
+## 2.29 CHG-036 — owner-authorised register reorganisation and project branch snapshots
+
+**Owner authority:** The owner supplied an OWNER-AUTHORISED DRAFT on 2026-12-26 and stated that existing rules may be broken where necessary for this specific restructure. This is recorded as an OWNER STATEMENT and one-time restructure authority, not as blanket permission for future rule changes.
+
+**Base state:** Repository RalphCraythorne/Axi0mPr1me; target main commit 508d371c808d37c90f77245de287e1f0b7c8fa3d; root tree 6e9d64b57e7f8d78599e7aade78e5a0226fe3adf. The recursive main tree was complete (truncated=false). All eight pre-existing historical work branches were enumerated; relevant branch tips/trees and PR #20–#22 states were checked. No open PR existed at preflight. Existing main identities 000–043, including reserved 028 and provisional 029, were preserved.
+
+**Owner-approved structure:** Item 001 keeps one main-level sequence. Project identities 050–056 are assigned to 10-PRIME, 10-PRIME-39, ACTION, M2M, PCO Integrity Suite, COG2 and DRME Workbench. Each uses its own permanent project branch and local NNN.NN child identities. Filenames use NNN.NN_PURPOSE.EXT and each branch has NNN.00_PROJECT_REGISTER.json. Numbers 044–049 remain available for ordinary main-level items; 057–099 are reserved.
+
+**Permanent branch snapshots created from main 508d371c808d37c90f77245de287e1f0b7c8fa3d:**
+
+| Project | Branch / HEAD | Source items | Read-back |
+|---|---|---:|---|
+| 050 10-PRIME | project/10-prime / b03ec609b4404d3931b407d9e85b11be454460ab | 4 | Tree 7 entries, truncated=false; 4/4 original blob SHAs match; JSON register parses |
+| 051 10-PRIME-39 | project/10-prime-39 / 801cba44c894e6916b4eec664423b4adbbf1903f | 4 | Tree 7 entries, truncated=false; 4/4 original blob SHAs match; JSON register parses |
+| 052 ACTION | project/action / f2f29e8d7a481af2563e4ff540d4be98c99eaf96 | 5 | Tree 8 entries, truncated=false; 5/5 original blob SHAs match; JSON register parses |
+| 053 M2M | project/m2m / aba53e7b1caef79bdd80df6c0c15ececdca266a5 | 5 | Tree 8 entries, truncated=false; 5/5 original blob SHAs match; JSON register parses |
+| 054 PCO Integrity Suite | project/pco-integrity-suite / c1d70ad9951d08af9d2152ef5f40b4b4d4bba400 | 5 | Tree 8 entries, truncated=false; 5/5 original blob SHAs match; JSON register parses |
+| 055 COG2 | project/cog2 / 1d8abb1b4763f655643b89e9bcf761e99410904c | 4 | Tree 7 entries, truncated=false; 4/4 original blob SHAs match; JSON register parses |
+| 056 DRME Workbench | project/drme-workbench / ee1280117fe3a9bc1acb88324f34694dc4fa753e | 7 | Tree 10 entries, truncated=false; 7/7 original blob SHAs match; JSON register parses |
+
+The seven original MIGRATION_STATUS.md files are repository migration metadata, not part of the 34 counted source files. Their original paths and blob SHAs are preserved in each branch's NNN.00 register. The original bytes remain in main history. New branch README and AGENTS.md files point to Items 001, 002 and 005 on main and do not create competing authorities.
+
+**CHG-033 evidence correction:** No CHG-033-specific JSON manifest exists in the current main tree. The earlier Item 001 §15 path duplicated the CHG-032 manifest and was wrong. CHG-033's detail is retained in Item 006 §§2.25–2.25.1, FND-001 in Item 001 §13.2 and the workflow source .github/workflows/repository-change-control.yml. No new historical manifest has been invented.
+
+**Source-folder cleanup:** NOT_DONE. The seven original main folders remain in place. Each folder must be removed in its own separate commit and pull request, only after the corresponding permanent branch has been read back and verified. No source folder was deleted or altered in this proposal.
+
+**Companion record matrix:** Item 000 UPDATED; Item 001 UPDATED; Item 002 UPDATED; Item 005 NOT_AFFECTED (V2.0.0 remains ratified; V2.1.0 remains candidate); Item 006 UPDATED; Item 007 NOT_AFFECTED; Item 008 NOT_AFFECTED; Item 009 NOT_AFFECTED (no capability status or qualification claim changed).
+
+**Tests and evidence:** branch trees and JSON registers read back as stated above; original source blob SHA and byte-size mappings verified from the main and project branch trees. Documentation-only validation is limited to repository tree/read-back and JSON parsing of the seven branch registers. No runtime tests, source-code tests, PRIME STEST tests or independent architecture review were run. Repository change-control and cross-platform workflows are PENDING on the final PR head. Software/product qualification is unchanged.
+
+**Files changed in the proposal:** 000_PROJECT_HISTORY.md; 001_NUMBERING_AND_NAMING_STANDARD.md; 002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md; 006_CHANGE_AND_WHY_REGISTER.md; 013_SOURCE_IMAGE_PROVENANCE.md; .github/workflows/repository-change-control.yml; AGENTS.md; evidence/change_control/CHG-036-registered-project-lineage-reorganisation.json.
+
+**Status:** PROPOSED FOR OWNER REVIEW; project branch snapshots READBACK_VERIFIED; main source folder removal NOT_DONE; no main merge; runtime/production status unchanged.

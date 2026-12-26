@@ -1,0 +1,121 @@
+{
+  "schema": "prime-repository-change-manifest/1.0",
+  "change_id": "CHG-036",
+  "pr_manifest": true,
+  "project_id": "PRIME-GOVERNANCE",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "work/axiomprime/001-register-reorg-20261226",
+  "base_commit": "508d371c808d37c90f77245de287e1f0b7c8fa3d",
+  "owner_authorisation": "OWNER STATEMENT 2026-12-26: the owner provided the OWNER-AUTHORISED REGISTER REORGANISATION draft and stated that existing rules may be broken where necessary for this specific restructure. This authority is limited to the defined restructure and is not blanket permission for future changes.",
+  "purpose": "Reorganise Item 001 without renumbering existing identities; create seven permanent source-lineage project branches with branch-local dotted items; add mandatory MSSV-compliant code development as Item 002 Section 19; correct Item 002/013 drift; add AI entrypoint and CI traceability enforcement.",
+  "declared_changed_paths": [
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "013_SOURCE_IMAGE_PROVENANCE.md",
+    ".github/workflows/repository-change-control.yml",
+    "AGENTS.md",
+    "evidence/change_control/CHG-036-registered-project-lineage-reorganisation.json"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "UPDATED",
+      "reason": "Append owner statement and project-branch migration/numbering history."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Regroup main register; add 050–056 project identities and 057–099 reservation; update branch, project, evidence and numbering records."
+    },
+    "002": {
+      "status": "UPDATED",
+      "reason": "Version 1.3.0; correct drift and numbering; add mandatory MSSV-compliant development Section 19 M-1 through M-12."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "MSSV V2.0.0 remains owner-ratified; V2.1.0 remains candidate; architecture text unchanged."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Append CHG-036 with branch heads, source blob read-back, changed paths, tests and remaining migration work."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No independent reviewer instructions changed."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No review submission or reviewer disposition changed."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No capability status or qualification claim changed."
+    }
+  },
+  "mssv_traceability": {
+    "specification_path": "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "specification_ref": "508d371c808d37c90f77245de287e1f0b7c8fa3d",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "specification_version": "2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "implementation_scope": "GOVERNANCE_ONLY",
+    "requirement_map": [
+      {
+        "requirement_id": "M-1 through M-12",
+        "section": "Item 002 §19",
+        "component": "Repository AI/code governance",
+        "files": [
+          "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+          "AGENTS.md",
+          ".github/workflows/repository-change-control.yml"
+        ],
+        "tests": [
+          "Repository change-control workflow on exact PR head"
+        ],
+        "evidence": [
+          "CI run on exact PR head"
+        ]
+      },
+      {
+        "requirement_id": "M-4/M-10",
+        "section": "Item 002 §§19.4 and 19.10",
+        "component": "MSSV-to-code traceability validator",
+        "files": [
+          ".github/workflows/repository-change-control.yml"
+        ],
+        "tests": [
+          "Missing trace object negative control; missing code-file mapping negative control; invalid MSSV blob negative control; valid trace positive control"
+        ],
+        "evidence": [
+          "CI workflow logs for exact PR head"
+        ]
+      }
+    ],
+    "governance_reason": "This change alters repository governance and CI enforcement only. It adds no PRIME runtime/product code and does not change the MSSV."
+  },
+  "validation": {
+    "item_001_register": "Prepared; final remote read-back pending after push",
+    "item_002_section_19": "Prepared; final remote read-back pending after push",
+    "item_013_image_presence": "PASS for path and tree size: evidence/item_012/012_MATRIX_IMAGE.png exists in main tree at Git blob 07dca544a9f2bf2bf0bd487fc28e433c276d507a, 191825 bytes; SHA-256 not recomputed in this change",
+    "chg_033_manifest": "Corrected as NOT_AVAILABLE; no CHG-033-specific JSON manifest exists in main tree. Evidence is Item 006 §§2.25–2.25.1, Item 001 FND-001 and workflow source.",
+    "project_branches": "7/7 branch trees read back; truncated=false; 34/34 source blob SHAs match; 7/7 branch-local JSON registers parse.",
+    "repository_change_control": "PENDING exact PR head",
+    "prime_stest_cross_platform": "NOT_RUN in this change; no project source code was modified",
+    "runtime_or_product_tests": "NOT_RUN — documentation and source-branch relocation only",
+    "source_folder_cleanup": "NOT_DONE — each source folder requires its own separate cleanup commit and PR after branch read-back"
+  },
+  "side_effects": [
+    "Created seven permanent project branch snapshots using source blob identities from main.",
+    "Prepared governance/documentation changes on the working branch only.",
+    "No file or folder was deleted from main.",
+    "No PR merge, release or production operation performed."
+  ],
+  "limitations": [
+    "The seven source folders remain in main until separate cleanup PRs are prepared and approved.",
+    "CI has not yet run on the final PR head.",
+    "No runtime, PRIME STEST or production tests were run.",
+    "Main branch reports protected=false; ruleset enforcement remains NOT_VERIFIED."
+  ],
+  "status": "PROPOSED_FOR_OWNER_REVIEW; PROJECT_BRANCH_SNAPSHOTS_READBACK_VERIFIED; MAIN_SOURCE_FOLDERS_RETAINED; NO_MAIN_MERGE"
+}
