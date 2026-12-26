@@ -4,7 +4,7 @@
 # PURPOSE: Define regression tests for draft validation, canonical serialization, SQLite append/read-back and TEST_ONLY isolation.
 # FILE TYPE / FORMAT: Python 3 test source
 # VERSION: 0.2.1
-# STATUS: TEST_ONLY — STATIC REMEDIATION CANDIDATE; NOT_TESTED
+# STATUS: TEST_ONLY — 17/17 TESTS PASS ON WINDOWS AND UBUNTU IN RUN 51998575248
 # PROJECT: Axi0mPr1me / PRIME
 # OWNER: Repository owner
 # CREATED DATE: 2026-12-25
@@ -20,9 +20,9 @@
 # GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
 # GIT BRANCH: phase/02-record-ledger (active Phase 2 delivery)
 # GIT RELATIVE PATH: phase2-testonly/tests/test_phase2.py
-# GIT COMMIT: Original test source published with Phase 2 implementation; CHG-037 correction and current publication recorded in Item 006 §2.30.
+# GIT COMMIT: Corrected test oracle committed at 49ac22af0ade6baa85909bc4cb1a762f8687f3d8; hosted validation evidence recorded in Item 006 §2.30.2.
 # GIT PUBLICATION STATUS: Published and read-back verified on phase/02-record-ledger under CHG-037.
-# DEPENDENCIES: Python 3.11+; pytest optional development dependency; standard library fixtures
+# DEPENDENCIES: Python 3.11.9 in CI; pytest 8.4.2 from the hash-locked TEST_ONLY dependency file; standard library fixtures
 # WHAT THIS FILE DOES: Specify regression checks for deterministic object serialization and the Phase 2 ledger contracts.
 # WHAT EACH PART DOES: Existing draft/ledger tests; new mapping-order and NFC-key-collision regression tests.
 # FILES CREATED OR MODIFIED: phase2-testonly/tests/test_phase2.py; phase2-testonly/src/axiompr1me/core.py (read only); phase2-testonly/requirements-test.txt
@@ -30,8 +30,8 @@
 # FILES NEVER TOUCHED: Item 005; Item 028; Item 029; main; production data; local worktrees
 # SIDE EFFECTS: No local execution; no tests run; no production data or main-branch changes.
 # SECURITY / CREDENTIAL RULES: TEST_ONLY only; no credentials, network calls, production keys or production dispatch.
-# VALIDATION / TESTS: Static source review only. Runtime tests are NOT_RUN by standing instruction.
-# KNOWN LIMITATIONS: Runtime test correction is pending rerun. Hash framing and full Phase 2 schema freeze remain unqualified.
+# VALIDATION / TESTS: GitHub Actions run 51998575248 — 17/17 PASS on Windows Server 2022 and Ubuntu 24.04; self-check and temporary SQLite demo PASS on both.
+# KNOWN LIMITATIONS: TEST_ONLY evidence only; hash framing and full Phase 2 schema remain unratified/unqualified; durable ARC event/hash chain remains NOT_IMPLEMENTED.
 # RELATED AUTHORITIES: Items 001, 002, 005, 006, 009; Phase 2 companion documents.
 # SPECIFICATION AUTHORITY: Item 005 V2.0.0 owner-ratified; test module is TEST_ONLY.
 # MSSV DOCUMENT / PATH: 005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md
@@ -41,7 +41,7 @@
 # MSSV REQUIREMENT REFERENCES: §23 Phase 2; §23.1 record/sequence/hash/read-back acceptance.
 # COMPONENT ID / RESPONSIBILITY: PRIME-PHASE2-TESTONLY — test oracle for record and metadata digest separation.
 # IMPLEMENTATION SCOPE: TEST_ONLY
-# REVISION HISTORY: 0.2.1 — static correction candidate; no execution or qualification claimed.
+# REVISION HISTORY: 0.2.1 — correction of a sequence-sensitive test assertion; 17/17 TEST_ONLY tests pass on two hosted OS runners.
 # -----------------------------------------------------------------------------
 from concurrent.futures import ThreadPoolExecutor
 from decimal import Decimal

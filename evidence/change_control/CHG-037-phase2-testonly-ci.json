@@ -10,6 +10,7 @@
     "000_PROJECT_HISTORY.md",
     "001_NUMBERING_AND_NAMING_STANDARD.md",
     "006_CHANGE_AND_WHY_REGISTER.md",
+    "009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
     "evidence/change_control/CHG-037-phase2-testonly-ci.json",
     "phase2-testonly/pyproject.toml",
     "phase2-testonly/requirements-test.txt",
@@ -45,8 +46,8 @@
       "reason": "No independent review submission or owner review decision is created by CI."
     },
     "009": {
-      "status": "NOT_AFFECTED",
-      "reason": "No execution result existed at initial publication; Item 009 will be updated only from actual retained Actions evidence before PR review."
+      "status": "UPDATED",
+      "reason": "Adds §18 with first failed test run, corrected oracle, successful 17/17 Windows and Ubuntu run, exact artifacts and remaining qualification limitations."
     }
   },
   "mssv_traceability": {
@@ -85,17 +86,29 @@
     "branch_fast_forward": "PASS — fast-forwarded from e8d162b2b29a004c86616d4176e54c9268a7d933 to 2642eb61b8599bfcfff69d2db7953f4c8bb52301 with force=false.",
     "workflow_source": "Static review complete; first push-triggered Actions run pending.",
     "dependency_lock": "Versions and wheel SHA-256 values checked against PyPI release metadata; installation pending.",
-    "test_result": "Initial run 51998201370: 16 PASS / 1 FAIL on Windows and Ubuntu; dependency install, self-check and demo PASS on both. Failure diagnosed as a sequence-sensitive test assertion. Corrected assertion committed in this revision; rerun pending.",
+    "test_result": "PASS — corrected run 51998575248; Windows Server 2022 and Ubuntu 24.04 each passed 17/17 pytest tests, self-check, temporary SQLite demo/read-back, dependency install and pip check.",
     "local_step_b": "BLOCKED / NOT_RUN; Item 028 remains reserved.",
     "production": "NOT_QUALIFIED.",
-    "test_correction": "The test now holds the same committed ten-field record constant, including SEQUENCE, while varying external metadata. No production digest code changed."
+    "test_correction": "The test compares digest triplets for the same committed ten-field record while varying only external metadata; no production ledger/hash algorithm changed.",
+    "workflow_security": "Workflow revision uses immutable commit SHA pins for checkout v7.0.1, setup-python v7.1.0 and upload-artifact v7.0.2; checkout persist-credentials=false. A CI rerun after this workflow-only hardening is pending.",
+    "evidence_artifacts": {
+      "windows": {
+        "artifact_id": 17931389253,
+        "sha256": "e046bfe260cf04aa5453567fdc67c6864211a42c8db82a162a6ad39132616c88"
+      },
+      "ubuntu": {
+        "artifact_id": 17931089330,
+        "sha256": "b9d3802a2b0ccb4c840119e9d2815e42d0f9d972ffb17bd4bcb5f837d515a209"
+      }
+    }
   },
   "side_effects": [
     "Creates/updates only the seven declared Git paths on phase/02-record-ledger.",
     "GitHub Actions installs public hash-verified wheels into an ephemeral runner virtual environment.",
     "Phase 2 source is copied to RUNNER_TEMP; tests and demo run outside the repository checkout.",
     "No local Z: paths, production data, signing key, Item 028 content, main ref or repository secrets are accessed.",
-    "Corrects the test oracle only; no Phase 2 production/source implementation algorithm is changed."
+    "Corrects the test oracle only; no Phase 2 production/source implementation algorithm is changed.",
+    "Workflow updated to pin Actions by immutable commit SHA and disable checkout credential persistence."
   ],
   "limitations": [
     "Hosted Windows Server 2022 is not the owner's local Windows machine.",
@@ -103,6 +116,7 @@
     "Current source checks record/metadata/identity hashes on read-back but does not implement the durable ARC event/hash chain required by Item 005 §23.1.",
     "The local Step B script remains blocked under Item 002 §14.3.",
     "Owner-supplied local axiom_evidence bytes remain NOT_IMPORTED / NOT_HASHED / NOT_REVIEWED.",
-    "First CI attempt failed 16/17 tests on both platforms; correction is not considered fixed until the next complete run passes."
+    "First CI attempt failed 16/17 tests on both platforms; correction is not considered fixed until the next complete run passes.",
+    "Successful source/test validation is run 51998575248 on commit 49ac22...; revised immutable action pins require a separate rerun."
   ]
 }

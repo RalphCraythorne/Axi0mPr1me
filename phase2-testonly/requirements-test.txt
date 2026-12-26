@@ -30,8 +30,8 @@
 # FILES NEVER TOUCHED: Item 005; Item 028; main; production data; local Z: files; signing keys
 # SIDE EFFECTS: No installation by this file; CI installs only into an ephemeral runner venv.
 # SECURITY / CREDENTIAL RULES: --require-hashes; only wheels; exact versions; no private indexes or credentials.
-# VALIDATION / TESTS: Wheel SHA-256 values checked against PyPI release metadata; CI installation pending.
-# KNOWN LIMITATIONS: PyPI provenance is not uniform; hashes establish byte identity, not package safety.
+# VALIDATION / TESTS: Hash-locked install and pip check PASS on Windows and Ubuntu in run 51998575248.
+# KNOWN LIMITATIONS: PyPI provenance is not uniform; hashes establish byte identity, not package safety. This lock is for TEST_ONLY CI only.
 # RELATED AUTHORITIES: Items 001, 002, 005, 006, 009.
 # SPECIFICATION AUTHORITY: Item 005 V2.0.0 owner-ratified; this is TEST_ONLY tooling.
 # MSSV DOCUMENT / PATH: 005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md

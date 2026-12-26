@@ -286,3 +286,28 @@ The two Phase 2 source branches contained matching code/test file contents apart
 - Phase 2 regression tests NOT_RUN; Step B BLOCKED; Item 031 Termux NOT_TESTED; external AI review NOT_SENT; 25 external source repositories remain uninspected; production NOT_QUALIFIED.
 
 **Status:** DOCUMENTATION/BRANCH CONSOLIDATION MERGED; RUNTIME AND PRODUCTION QUALIFICATION UNCHANGED.
+
+## 18. Phase 2 TEST_ONLY hosted validation — 2026-12-26
+
+**Validated source commit:** `49ac22af0ade6baa85909bc4cb1a762f8687f3d8`.  
+**GitHub Actions run:** `51998575248`.  
+**Environments:** Windows Server 2022 and Ubuntu 24.04; Python 3.11.9 on both.
+
+| Validation dimension | Windows | Ubuntu |
+|---|---|---|
+| Isolated temporary source copy and virtual environment | PASS | PASS |
+| Hash-locked dependencies and `pip check` | PASS | PASS |
+| Pytest | PASS — 17/17 | PASS — 17/17 |
+| TEST_ONLY self-check | PASS | PASS |
+| Temporary SQLite commit/read-back demo | PASS | PASS |
+| Evidence artifact upload | PASS | PASS |
+
+**Test correction history:** the first hosted run `51998201370` failed one test out of 17 on each operating system. The failing assertion compared record content hashes for two different records with sequence values 1 and 2. SEQUENCE is part of the canonical ten-field record, so different record content hashes were expected. The test was corrected to calculate both digests from one exact committed record while varying only external metadata. This corrected test suite passed 17/17 on both platforms. The Phase 2 ledger implementation algorithm was not changed to obtain this result.
+
+**Artifact evidence:** Windows artifact ID `17931389253`, SHA-256 `e046bfe260cf04aa5453567fdc67c6864211a42c8db82a162a6ad39132616c88`; Ubuntu artifact ID `17931089330`, SHA-256 `b9d3802a2b0ccb4c840119e9d2815e42d0f9d972ffb17bd4bcb5f837d515a209`. Artifacts are retained for 30 days by GitHub Actions.
+
+**What this proves:** the current Phase 2 TEST_ONLY package passes its 17 named tests, self-check and illustrative SQLite commit/read-back path in the two stated hosted environments.
+
+**What this does not prove:** this does not qualify the production PRIME runtime, establish a frozen production schema/hash format, implement ARC event persistence or a durable event/hash chain, prove crash recovery or cross-process guarantees beyond the named tests, prove MODE 1 promotion, or complete Item 005 §23.1. Local Step B remains BLOCKED by the existing Item 002 §14.3 control because Item 028 remains reserved. The owner-supplied local Phase 2 evidence remains NOT_IMPORTED / NOT_HASHED / NOT_REVIEWED. Overall Phase 2 remains PARTIAL / TEST_ONLY and production remains NOT_QUALIFIED.
+
+

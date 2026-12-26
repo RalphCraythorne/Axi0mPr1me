@@ -4,7 +4,7 @@
 # PURPOSE: Declare package metadata, Python minimum and optional development dependency.
 # FILE TYPE / FORMAT: TOML
 # VERSION: 0.2.1
-# STATUS: TEST_ONLY — STATIC REMEDIATION CANDIDATE; NOT_TESTED
+# STATUS: TEST_ONLY — PACKAGE VALIDATED BY 17/17 HOSTED TESTS ON WINDOWS AND UBUNTU; NOT PRODUCTION QUALIFIED
 # PROJECT: Axi0mPr1me / PRIME
 # OWNER: Repository owner
 # CREATED DATE: 2026-12-25
@@ -30,8 +30,8 @@
 # FILES NEVER TOUCHED: Item 005, Item 028, Item 029, main, production data
 # SIDE EFFECTS: Packaging metadata only; no install or test operation.
 # SECURITY / CREDENTIAL RULES: No credentials or production dependencies.
-# VALIDATION / TESTS: Static review only; NOT_RUN.
-# KNOWN LIMITATIONS: Optional pytest dependency is not pinned by version/hash; Step B remains blocked.
+# VALIDATION / TESTS: Run 51998575248 — 17/17 pytest PASS on Windows Server 2022 and Ubuntu 24.04; TEST_ONLY self-check and temporary SQLite demo PASS on both.
+# KNOWN LIMITATIONS: Local Step B remains BLOCKED by Item 002 §14.3; package remains TEST_ONLY; production ledger and ARC event/hash-chain qualification not established.
 # RELATED AUTHORITIES: Items 001, 002, 005, 006, 009.
 # REVISION HISTORY: 0.2.1 — package patch version aligned with source correction.
 # -----------------------------------------------------------------------------

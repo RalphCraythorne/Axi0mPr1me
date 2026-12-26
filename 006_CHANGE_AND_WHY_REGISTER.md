@@ -745,3 +745,33 @@ No PRIME runtime `.py` source, Item 005 specification, production data, signing 
 
 **Disposition:** The initial test suite is FAIL (16/17) on both OSes. The self-check/demo passes do not override the test failure. The corrected test requires a new run before PASS can be reported. Production remains NOT_QUALIFIED.
 
+### 2.30.2 Corrected hosted Phase 2 TEST_ONLY rerun — PASS
+
+**Validated commit:** `49ac22af0ade6baa85909bc4cb1a762f8687f3d8`  
+**GitHub Actions run:** `51998575248`  
+**Platforms:** Windows Server 2022 and Ubuntu 24.04  
+**Python:** 3.11.9 on both platforms.
+
+| Check | Windows | Ubuntu |
+|---|---|---|
+| Temporary source copy and isolated virtual environment | PASS | PASS |
+| Hash-locked dependency install | PASS | PASS |
+| `pip check` | PASS | PASS |
+| pytest | PASS — 17/17 | PASS — 17/17 |
+| TEST_ONLY self-check | PASS | PASS |
+| Temporary SQLite demo and read-back verification | PASS | PASS |
+| Evidence artifact upload | PASS | PASS |
+
+**Correction under test:** the first attempt (run `51998201370`) failed 1 of 17 tests on both platforms because the test compared the content hashes of two distinct records with different SEQUENCE values. Since SEQUENCE is one of the ten canonical fields, that equality assertion was invalid. The corrected test computes both digest triplets over the exact same committed record and varies only external metadata. The record content hash remains equal; metadata and identity hashes differ. No production digest/ledger algorithm was changed.
+
+**Evidence artifacts:**
+
+| Platform | Artifact ID | SHA-256 |
+|---|---:|---|
+| Windows Server 2022 | `17931389253` | `e046bfe260cf04aa5453567fdc67c6864211a42c8db82a162a6ad39132616c88` |
+| Ubuntu 24.04 | `17931089330` | `b9d3802a2b0ccb4c840119e9d2815e42d0f9d972ffb17bd4bcb5f837d515a209` |
+
+Artifacts are retained by GitHub Actions for 30 days from upload. The run passes only the bounded Phase 2 TEST_ONLY suite in the stated hosted environments.
+
+**Limitations unchanged:** no owner-local Windows Step B execution; Item 028 remains RESERVED — NOT CREATED; owner-supplied local `axiom_evidence` bytes remain NOT_IMPORTED / NOT_HASHED / NOT_REVIEWED; hash framing remains unratified; the source does not yet append and verify the durable ARC event/hash chain required by Item 005 §23.1; production remains NOT_QUALIFIED.
+
