@@ -1,0 +1,74 @@
+{
+  "schema": "prime-branch-project-register/1.0",
+  "project_number": "055",
+  "project_name": "COG2",
+  "purpose": "COG2 source lineage. Additional COG2 copies exist in PCO and CURN workbench sources; duplicate resolution remains pending.",
+  "canonical_branch": "project/cog2",
+  "source_repository": "RalphCraythorne/Axi0mPr1me",
+  "source_main_commit": "508d371c808d37c90f77245de287e1f0b7c8fa3d",
+  "source_root": "_C_O_G_2_",
+  "migration_status_source": {
+    "path": "_C_O_G_2_/MIGRATION_STATUS.md",
+    "git_blob_sha": "6129ac5cafb7885772c2c07ddfa5b18358183f8c",
+    "size_bytes": 292,
+    "disposition": "REPOSITORY MIGRATION METADATA; its current meaning is carried in this branch register. Original bytes remain in main history until the separate source-folder cleanup PR."
+  },
+  "status": "BRANCH_SNAPSHOT_CREATED; MAIN_SOURCE_FOLDER_REMAINS_UNTIL_SEPARATE_CLEANUP_PR",
+  "governance_sources": {
+    "register": "https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/001_NUMBERING_AND_NAMING_STANDARD.md",
+    "operating_authority": "https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+    "prime_specification": "https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "source_main_commit": "508d371c808d37c90f77245de287e1f0b7c8fa3d",
+    "rule": "Read the current main version of Items 001, 002 and applicable MSSV before work; URLs are discovery pointers. Pin the exact fetched commit/blob in each change manifest."
+  },
+  "local_numbering": {
+    "text_reference": "55.1, 55.2, ...",
+    "filename_format": "055.01_PURPOSE.EXT",
+    "register_file": "055.00_PROJECT_REGISTER.json",
+    "main_number_consumption": "NONE — branch-local numbers do not consume additional main-level identities"
+  },
+  "items": [
+    {
+      "item_id": "55.1",
+      "filename": "055.01_COG2.py",
+      "source_path": "_C_O_G_2_/COG_ITEMS/cog2.py",
+      "source_git_blob_sha": "b8bc5014d369c660aeb99920d05e57ef934ed0bb",
+      "size_bytes": 19168,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "55.2",
+      "filename": "055.02_COG2_1.py",
+      "source_path": "_C_O_G_2_/COG_ITEMS/cog2_1.py",
+      "source_git_blob_sha": "89c39419a9dd85f157638d0ef42486523cb02b4f",
+      "size_bytes": 24006,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "55.3",
+      "filename": "055.03_COG2_EXT.py",
+      "source_path": "_C_O_G_2_/COG_ITEMS/cog2_ext.py",
+      "source_git_blob_sha": "bbb6114cc64ca54e5c50209b01d01bd2bf056276",
+      "size_bytes": 1944,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "55.4",
+      "filename": "055.04_COG_PROJECT.py",
+      "source_path": "_C_O_G_2_/COG_ITEMS/cog_project.py",
+      "source_git_blob_sha": "17bb31d497ceba791ff7765325869f2f8297d600",
+      "size_bytes": 9808,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    }
+  ],
+  "new_control_files": [
+    "README.md",
+    "AGENTS.md"
+  ],
+  "branch_only_scope": true,
+  "limitations": [
+    "This is a source-lineage branch, not proof of PRIME runtime integration or qualification.",
+    "Source-folder removal from main is pending a separate owner-reviewed commit and pull request after branch read-back verification.",
+    "No runtime tests were run as part of this source relocation."
+  ]
+}
