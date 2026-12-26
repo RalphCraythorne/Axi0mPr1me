@@ -165,3 +165,20 @@ Item 012 (field-to-engine matrix image) is now held in Git at evidence/item_012/
 
 
 - 2026-12-25 — CHG-034 merge: consolidated PR #21 merged into main by merge commit 561ce415d91f062dfeb9498a6379b97a25e28d3b. GitHub also reports PR #20 merged as an ancestor at 125d2d223a6dde2856c13b9f8cadde4b24d5b043. Main read-back verified 188 tree entries, truncated=false; Item 043 present; Phase 2 source present; separate PRIME-STEST project-register JSON absent. Item 001 is the sole master register and main is the canonical integration branch. The source work branches remain retained for audit. Phase 2 tests remain NOT_RUN, Step B BLOCKED, external AI review NOT_SENT and production NOT_QUALIFIED. | Publish the integrated branch histories and architecture requirements to the canonical repository branch | MERGED; MAIN READBACK VERIFIED; TEST/PRODUCTION STATUS UNCHANGED
+
+
+## Owner-directed AXIOM architecture and branch restructure — 2026-12-26
+
+The owner directed that Axi0mPr1me be organised around the actual PRIME architecture, capabilities, modes, engines, ARC ORC lifecycle, implementation phases and related source material—not around the old 01–30 ACTION collection-folder numbers or arbitrary 050–056 side-project slots.
+
+The numbered governance front matter remains at the beginning: Item 001 is the sole master register; Item 002 is the single general operating/code/Git instruction authority; Item 005 is the normative MSSV. Item 005 V2.0.0 remains the operative owner-ratified baseline on main. MSSV successor work is designated for a dedicated spec/mssv-next branch; no candidate changes the main baseline until owner ratification and reviewed merge.
+
+The global main-level number sequence continues from 044. The owner allocated 044–049 to six functional Axi0mPr1me component branches: PRIME runtime core; ARC ORC orchestrator; semantic tester/qualification; evidence/trust/security; data/memory/provenance; and input/reasoning/workbench. Each branch may use its own NNN.NN item sequence and subordinate NNN.00 index. The exact MSSV coverage is mapped in Item 001 §13.8. No special 050–056 allocation block is authorised.
+
+Implementation follows Item 005 §23 Phases 1–9 in order. Phase branches are short-lived, sequential delivery branches and are created only when the phase is active and a non-empty deliverable is ready. The older broader programme mobilisation/forensic/research plan is retained as historical planning lineage and is not substituted for the normative MSSV phase sequence. A read-only archive/source-corpus branch is designated for verified source preservation when a non-empty archive package is ready.
+
+The seven previously created project/* branches for 10-PRIME, 10-PRIME-39, ACTION, M2M, PCO, COG2 and DRME are to be left intact as separate source-lineage snapshots. Their earlier 050–056 labels were an incorrect assistant allocation and are not Axi0mPr1me main-level project identities. No source folder, branch or external repository is removed or modified by this decision.
+
+The owner also supplied a local Phase 2 evidence-path inventory under Z:\\__P_R_O_J_E_C_T_S__\\_G_I_T_S_\\_A_x_i_0_m__P_r_1_m_e_\\axiom_evidence\\. The named cross-process initialisation results, stress scripts, process-round records, baseline/concurrent-writer outputs, logger/pytest diagnostics, patches and patched/pristine snapshots are classified as Phase 2 record/ledger evidence. Their bytes were not accessible to this Git review and remain NOT_IMPORTED/NOT_HASHED/NOT_REVIEWED. They must be preserved and handled under the Phase 2 workstream, not a generic evidence bucket.
+
+No Item 005 architecture content, runtime source code, local Z: data, external repository or production environment was changed by this governance decision.
