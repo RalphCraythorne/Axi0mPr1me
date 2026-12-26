@@ -1,0 +1,82 @@
+{
+  "schema": "prime-branch-project-register/1.0",
+  "project_number": "054",
+  "project_name": "PCO Integrity Suite",
+  "purpose": "PCO is an experimental Python execution-restriction prototype. It is not proven to be a secure sandbox and is not approved for untrusted code.",
+  "canonical_branch": "project/pco-integrity-suite",
+  "source_repository": "RalphCraythorne/Axi0mPr1me",
+  "source_main_commit": "508d371c808d37c90f77245de287e1f0b7c8fa3d",
+  "source_root": "_P_C_O__I_N_T_E_G_R_I_T_Y__S_U_I_T_E_",
+  "migration_status_source": {
+    "path": "_P_C_O__I_N_T_E_G_R_I_T_Y__S_U_I_T_E_/MIGRATION_STATUS.md",
+    "git_blob_sha": "d3fe635822adfef7a84e760f10ba70f478f86385",
+    "size_bytes": 259,
+    "disposition": "REPOSITORY MIGRATION METADATA; its current meaning is carried in this branch register. Original bytes remain in main history until the separate source-folder cleanup PR."
+  },
+  "status": "BRANCH_SNAPSHOT_CREATED; MAIN_SOURCE_FOLDER_REMAINS_UNTIL_SEPARATE_CLEANUP_PR",
+  "governance_sources": {
+    "register": "https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/001_NUMBERING_AND_NAMING_STANDARD.md",
+    "operating_authority": "https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+    "prime_specification": "https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "source_main_commit": "508d371c808d37c90f77245de287e1f0b7c8fa3d",
+    "rule": "Read the current main version of Items 001, 002 and applicable MSSV before work; URLs are discovery pointers. Pin the exact fetched commit/blob in each change manifest."
+  },
+  "local_numbering": {
+    "text_reference": "54.1, 54.2, ...",
+    "filename_format": "054.01_PURPOSE.EXT",
+    "register_file": "054.00_PROJECT_REGISTER.json",
+    "main_number_consumption": "NONE — branch-local numbers do not consume additional main-level identities"
+  },
+  "items": [
+    {
+      "item_id": "54.1",
+      "filename": "054.01_SOURCE_README.md",
+      "source_path": "_P_C_O__I_N_T_E_G_R_I_T_Y__S_U_I_T_E_/README.md",
+      "source_git_blob_sha": "e249ee6e693782a8904ca90b9ae85b8f098e9259",
+      "size_bytes": 1339,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "54.2",
+      "filename": "054.02_AUDIT_TESTS.py",
+      "source_path": "_P_C_O__I_N_T_E_G_R_I_T_Y__S_U_I_T_E_/pco_audit_tests.py",
+      "source_git_blob_sha": "7eed01edd527ff6cad994b4bf1daa75a4fff2e79",
+      "size_bytes": 3687,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "54.3",
+      "filename": "054.03_BENCHMARK.py",
+      "source_path": "_P_C_O__I_N_T_E_G_R_I_T_Y__S_U_I_T_E_/pco_benchmark.py",
+      "source_git_blob_sha": "27a58e38caaf6bc633fa544bb4d1639c4fa4eabd",
+      "size_bytes": 6150,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "54.4",
+      "filename": "054.04_EXECUTION_GATE.py",
+      "source_path": "_P_C_O__I_N_T_E_G_R_I_T_Y__S_U_I_T_E_/pco_execution_gate.py",
+      "source_git_blob_sha": "4bc19c918c9a5b300222b30e24a44b36e7a2e38f",
+      "size_bytes": 13103,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "54.5",
+      "filename": "054.05_INTEGRITY_SUITE.py",
+      "source_path": "_P_C_O__I_N_T_E_G_R_I_T_Y__S_U_I_T_E_/pco_integrity_suite.py",
+      "source_git_blob_sha": "0709bd0773dc4a4d3d6d215c751d67973b22f4ab",
+      "size_bytes": 23121,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    }
+  ],
+  "new_control_files": [
+    "README.md",
+    "AGENTS.md"
+  ],
+  "branch_only_scope": true,
+  "limitations": [
+    "This is a source-lineage branch, not proof of PRIME runtime integration or qualification.",
+    "Source-folder removal from main is pending a separate owner-reviewed commit and pull request after branch read-back verification.",
+    "No runtime tests were run as part of this source relocation."
+  ]
+}
