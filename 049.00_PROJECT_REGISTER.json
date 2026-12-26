@@ -1,0 +1,126 @@
+{
+  "_file_header": {
+    "file_id": "049.00",
+    "canonical_filename": "049.00_PROJECT_REGISTER.json",
+    "project": "Axi0mPr1me / AXIOM",
+    "component_id": "049",
+    "component_key": "INPUT-REASONING-WORKBENCH",
+    "branch": "project/input-reasoning-workbench",
+    "version": "1.0.0",
+    "status": "INITIAL COMPONENT WORKSPACE; OWNER REVIEW REQUIRED",
+    "generated_by": "OpenAI ChatGPT GPT-6",
+    "created_date": "2026-12-26",
+    "specification": {
+      "path": "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+      "version": "2.0.0",
+      "status": "OWNER-RATIFIED",
+      "ref": "main",
+      "commit": "508d371c808d37c90f77245de287e1f0b7c8fa3d",
+      "blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560"
+    },
+    "authority": {
+      "item001": "PR #23 draft at e8d162b2b29a004c86616d4176e54c9268a7d933",
+      "item002": "PR #23 draft at e8d162b2b29a004c86616d4176e54c9268a7d933"
+    }
+  },
+  "schema": "axiom-component-branch-register/1.0",
+  "main_level_identity": "049",
+  "component_id": "INPUT-REASONING-WORKBENCH",
+  "component_name": "Input, reasoning and workbench",
+  "branch": "project/input-reasoning-workbench",
+  "branch_base_commit": "e8d162b2b29a004c86616d4176e54c9268a7d933",
+  "governance_dependency": "Draft governance PR #23; component identity is proposed and should not be integrated into main before its governing register change is approved.",
+  "status": "SCAFFOLD_CREATED; SOURCE_RECONCILIATION_NOT_DONE; IMPLEMENTATION_NOT_STARTED; TESTS_NOT_RUN",
+  "purpose": "Input/perception, reasoning, calibration, planning/action and operator workbench",
+  "mssv_coverage": {
+    "version": "2.0.0",
+    "status": "OWNER-RATIFIED",
+    "sections": "§§1.3, 5–7, 10–11, 17; Phases 1, 4, 7",
+    "requirement_scope": "Item 005 §§1.3, 5–7, 10–11, 17; Phases 1, 4, 7 and Phase 8 interfaces"
+  },
+  "boundaries": [
+    "Inventory source inputs, formats, perception adapters and their lossless-conversion contracts.",
+    "Reconcile reasoning candidates for deduction, induction, abduction, analogy, causal, temporal and spatial reasoning.",
+    "Keep confidence and calibration distinct from verification authority.",
+    "Bind planning and action to MODE 0/1 permissions and the seven-gate promotion contract.",
+    "Define operator-facing CLI/UI/API routes without weakening engine, authority or evidence checks."
+  ],
+  "source_candidates": [
+    {
+      "repo": "RalphCraythorne/_A_C_T_I_O_N_",
+      "branch": "main",
+      "commit": "1488595a38ccb6b1c5930276d8ad9f111a3a7ce6",
+      "paths": [
+        "13_REASONING_CAPABILITIES/",
+        "14_PROBABILITY_AND_CALIBRATION/",
+        "15_SELF_KNOWLEDGE_AND_METACOGNITION/",
+        "17_PERCEPTION_AND_MULTIMODAL_INPUT/",
+        "20_M2M_AND_DRME/",
+        "21_KLETOS_AND_COG2/",
+        "24_WORKBENCH_AND_CANDIDATE_PROMOTION/"
+      ],
+      "status": "SOURCE_COLLECTION_NOT_IMPORTED"
+    },
+    {
+      "repo": "RalphCraythorne/_1_0__P_R_I_M_E_",
+      "branch": "main",
+      "commit": "b846ec88cf2723a29f0d2675ec7a65a466131c7d7e3046c993a65ef3acd3fd93",
+      "paths": [
+        "ab0ut/engines/",
+        "ab0ut/orchestrators/"
+      ],
+      "status": "SOURCE_CANDIDATE_NOT_IMPORTED"
+    },
+    {
+      "repo": "RalphCraythorne/_M__2__M_",
+      "branch": "main",
+      "commit": "e2c26e4dcb4b6e5101a30a06f23bb8278ffd06a3",
+      "paths": [
+        "ingestion.py"
+      ],
+      "status": "RELATED_SOURCE_LINEAGE_NOT_IMPORTED"
+    },
+    {
+      "repo": "RalphCraythorne/CURN",
+      "branch": "main",
+      "commit": "00230b807aa5a0120fa5c522d75b031f7db8ecba",
+      "paths": [
+        "kletos/",
+        "knowledge/",
+        "memory/"
+      ],
+      "status": "RELATED_SOURCE_LINEAGE_NOT_IMPORTED"
+    }
+  ],
+  "local_items": [
+    {
+      "id": "049.01",
+      "path": "049.01_README.md",
+      "purpose": "Component charter, responsibilities, MSSV coverage and source-candidate inventory",
+      "status": "PRESENT"
+    },
+    {
+      "id": "049.02",
+      "path": "049.02_STATUS_AND_NEXT_ACTION.md",
+      "purpose": "Current state, risks and ordered next actions",
+      "status": "PRESENT"
+    }
+  ],
+  "dependencies": [
+    "Item 001 master register",
+    "Item 002 unified operating authority",
+    "Item 005 MSSV V2.0.0",
+    "PR #23 governance review"
+  ],
+  "qualification": {
+    "implementation": "NOT_STARTED",
+    "runtime_tests": "NOT_RUN",
+    "independent_review": "NOT_SENT",
+    "production": "NOT_QUALIFIED"
+  },
+  "non_claims": [
+    "No source code has been integrated by this scaffold.",
+    "No source candidate is deemed canonical or compatible merely because it is listed.",
+    "No MSSV requirement is treated as implemented without code, test and evidence traceability."
+  ]
+}
