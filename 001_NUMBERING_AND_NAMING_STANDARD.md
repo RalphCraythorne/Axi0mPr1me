@@ -289,7 +289,7 @@ The source inventory records 34 imported files from seven project sources and se
 
 Item 005 is the complete normative architecture baseline. Every requirement must map to a responsible component, implementation contract, tests and evidence. An unmapped requirement is NOT_TRACED and blocks the affected completion claim. This map does not add canonical engines or qualify any implementation.
 
-**Specification authority:** Item 005 V2.0.0 is the last owner-ratified and operative baseline on main. The embedded V2.1.0 amendments -01 through -35 are an owner-directed candidate, NOT RATIFIED. Successor work is isolated on spec/mssv-next, created from main baseline 508d371c808d37c90f77245de287e1f0b7c8fa3d. No successor MSSV commit has been made yet. It cannot override main until reviewed, ratified and merged.
+**Specification authority:** Item 005 V2.0.0 is the last owner-ratified and operative baseline on main. The embedded V2.1.0 amendments -01 through -35 are an owner-directed candidate, NOT RATIFIED. Successor work is isolated on spec/mssv-next, initially created from main baseline 508d371c808d37c90f77245de287e1f0b7c8fa3d and fast-forwarded to governance proposal head e8d162b2b29a004c86616d4176e54c9268a7d933. This fast-forward carries governance documentation only; no successor MSSV edit has been committed. It cannot override main until reviewed, ratified and merged.
 
 | Main ID | Component branch | Responsibility | MSSV coverage | Starting status |
 |---:|---|---|---|---|
@@ -357,7 +357,7 @@ Main HEAD read on 2026-12-26: 508d371c808d37c90f77245de287e1f0b7c8fa3d. Live rem
 | Main ID | Branch | Purpose | Observed HEAD / base | State |
 |---:|---|---|---|---|
 | — | main | Canonical integration; retains ratified Item 005 V2.0.0 | 508d371c808d37c90f77245de287e1f0b7c8fa3d | CURRENT; PR #22 merged |
-| — | spec/mssv-next | Sole MSSV successor-authoring branch; amend Item 005 only, not a duplicate document | 508d371c808d37c90f77245de287e1f0b7c8fa3d | CREATED from ratified main baseline; no successor edit committed yet |
+| — | spec/mssv-next | Sole MSSV successor-authoring branch; amend Item 005 only, not a duplicate document | e8d162b2b29a004c86616d4176e54c9268a7d933 (created from main 508d371c808d37c90f77245de287e1f0b7c8fa3d) | CREATED; inherited governance proposal only; no successor MSSV edit committed |
 | 044 | project/prime-runtime-core | Record contract, 39 canonical identities/positions, bindings, fields/domains and artefact interfaces | d9c5b4607749761f9a97b6816421f552c2b4288e | STARTER WORKSPACE CREATED; source reconciliation NOT_DONE; implementation NOT_STARTED |
 | 045 | project/arc-orchestrator | ARC ORC dispatch, 41-event lifecycle, aggregation, state/error, close/seal/recovery | 7c65c8a37b7805d88f3a84bb7225d269fabeb736 | STARTER WORKSPACE CREATED; source reconciliation NOT_DONE; implementation NOT_STARTED |
 | 046 | project/semantic-tester | STEST, conformance, test oracles, regression, benchmark and qualification | c144948b94992fe1237c3314ac428d944131b957 | STARTER WORKSPACE CREATED; test harness/source audit NOT_DONE; tests NOT_RUN |
@@ -365,8 +365,8 @@ Main HEAD read on 2026-12-26: 508d371c808d37c90f77245de287e1f0b7c8fa3d. Live rem
 | 048 | project/data-memory-provenance | Ledger, memory/knowledge, provenance, lossless conversion, events/Merkle, checkpoints, replay/recovery | 7fbdedf6afaf40c2e74b2b68cddab1fd9c7daa7e | STARTER WORKSPACE CREATED; Phase 2 candidate TEST_ONLY/PARTIAL; local evidence NOT_IMPORTED |
 | 049 | project/input-reasoning-workbench | Input/perception, reasoning, calibration, planning/action, candidate workbench, CLI/UI/API | 96261364faaffd8606ca4801f7ece0012c299d42 | STARTER WORKSPACE CREATED; source reconciliation NOT_DONE; tests NOT_RUN |
 | — | phase/01-application-skeleton through phase/09-independent-qualification | Short-lived sequential phase-delivery branches following Item 005 §23; create only when active and non-empty | From current approved integration point | DESIGNATED; NOT_CREATED |
-| — | phase/02-record-ledger | Phase 2 code/schema/tests and owner-supplied ledger evidence destination | 508d371c808d37c90f77245de287e1f0b7c8fa3d | CREATED from main; existing phase2-testonly/ and docs/phase2/ present; local evidence NOT_IMPORTED |
-| — | archive/source-corpus | Preservation baseline for source corpus, manifests, provenance, superseded specs and imported evidence | 508d371c808d37c90f77245de287e1f0b7c8fa3d | CREATED as baseline snapshot; archive inventory still INCOMPLETE |
+| — | phase/02-record-ledger | Phase 2 code/schema/tests and owner-supplied ledger evidence destination | e8d162b2b29a004c86616d4176e54c9268a7d933 (created from main 508d371c808d37c90f77245de287e1f0b7c8fa3d) | CREATED; inherited governance proposal only; existing Phase 2 files present; local evidence NOT_IMPORTED |
+| — | archive/source-corpus | Preservation baseline for source corpus, manifests, provenance, superseded specs and imported evidence | e8d162b2b29a004c86616d4176e54c9268a7d933 (created from main 508d371c808d37c90f77245de287e1f0b7c8fa3d) | CREATED; inherited governance proposal only; archive inventory INCOMPLETE |
 | — | project/10-prime | Preserved separate 10-PRIME source snapshot; no AXIOM main identity | b03ec609b4404d3931b407d9e85b11be454460ab | 4/4 source blobs read back; original source folder still on main |
 | — | project/10-prime-39 | Preserved 10-PRIME-39 snapshot; 39 identities/68 classes remain distinct | 801cba44c894e6916b4eec664423b4adbbf1903f | 4/4 source blobs read back; original source folder still on main |
 | — | project/action | Preserved ACTION 30-workstream collection snapshot | f2f29e8d7a481af2563e4ff540d4be98c99eaf96 | 5/5 source blobs read back; source folder still on main |
@@ -389,7 +389,7 @@ No reserved 050–056 project range is created. The earlier seven project/* sour
 
 Only Item 005 is changed on spec/mssv-next. V2.0.0 remains operative on main until a successor is owner-ratified and merged. V2.1.0 cannot qualify implementation while unratified.
 
-Phase names and order follow Item 005 §23. Create only the currently active phase branch when it has a non-empty deliverable. Phase 2's owner-supplied local evidence remains NOT_IMPORTED/NOT_HASHED pending access.
+Phase names and order follow Item 005 §23. phase/02-record-ledger was initially created from main baseline 508d371c808d37c90f77245de287e1f0b7c8fa3d and fast-forwarded to governance proposal head e8d162b2b29a004c86616d4176e54c9268a7d933; the fast-forward adds governance documentation only. Create later phase branches only when active and with a non-empty deliverable. Phase 2's owner-supplied local evidence remains NOT_IMPORTED/NOT_HASHED pending access.
 
 Do not clean up source folders, delete branches, force-push or rewrite history without explicit owner authority.
 

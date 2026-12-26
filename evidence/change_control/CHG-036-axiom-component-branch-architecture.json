@@ -189,15 +189,15 @@
     "item_002": "Prepared on governance branch; Section 19 and Section 18 consistency read-back pending.",
     "mssv_coverage": "Structural map drafted across §§0–23, Appendices A–F, and V2.1.0 candidate deltas -01 through -35.",
     "component_branches": "Six permanent component branches 044–049 CREATED from governance proposal head e8d162b2b29a004c86616d4176e54c9268a7d933; each contains only NNN.00 local register, NNN.01 README and NNN.02_STATUS_AND_NEXT_ACTION.md. Exact branch heads recorded in Item 001 §14 and Item 006 §2.29.1. Source reconciliation NOT_DONE; runtime implementation NOT_STARTED; tests NOT_RUN.",
-    "spec_branch": "CREATED from main baseline 508d371c808d37c90f77245de287e1f0b7c8fa3d; no successor candidate commit yet.",
-    "phase_branches": "phase/02-record-ledger CREATED from main baseline; Phases 1 and 3–9 remain planned short-lived branches; Phase 2 remains PARTIAL/TEST_ONLY.",
+    "spec_branch": "CREATED from main 508d371c808d37c90f77245de287e1f0b7c8fa3d; fast-forwarded to governance proposal head e8d162b2b29a004c86616d4176e54c9268a7d933; no successor MSSV edit committed.",
+    "phase_branches": "phase/02-record-ledger CREATED from main and fast-forwarded to governance proposal head e8d162b2b29a004c86616d4176e54c9268a7d933; phases 1 and 3–9 remain planned short-lived branches; Phase 2 remains PARTIAL/TEST_ONLY.",
     "phase_2_local_evidence": "Owner-supplied local paths classified; bytes NOT_ACCESSED, NOT_IMPORTED, NOT_HASHED, NOT_REVIEWED and NOT_RUN.",
     "source_snapshots": "Seven earlier project/* snapshot branches preserved; no files, branches or source folders deleted or merged.",
     "runtime_tests": "NOT_RUN — starter documentation/register scaffolds only; no source implementation or runtime tests executed.",
     "independent_review": "NOT_SENT.",
     "production_qualification": "NOT_PROVED / NOT_QUALIFIED.",
     "repository_change_control": "PENDING exact PR head.",
-    "archive_branch": "archive/source-corpus CREATED from main as a preservation baseline; source archive inventory remains INCOMPLETE / NOT_PROVED.",
+    "archive_branch": "archive/source-corpus CREATED from main and fast-forwarded to governance proposal head e8d162b2b29a004c86616d4176e54c9268a7d933 as a preservation baseline; archive inventory remains INCOMPLETE / NOT_PROVED.",
     "component_workspace_audit": "PASS — six branch trees and 18 starter file blobs verified; JSON local registers parse; documentation only."
   },
   "side_effects": [
@@ -205,7 +205,8 @@
     "No component branch, MSSV successor branch, phase branch or archive branch was created.",
     "No existing project snapshot branch, source folder, external repository, local Z: file or production environment was modified.",
     "Created spec/mssv-next, phase/02-record-ledger and archive/source-corpus refs from main baseline 508d371c808d37c90f77245de287e1f0b7c8fa3d; no file changes were made by branch creation.",
-    "Created six permanent component branch refs 044–049 with three documentation/register starter files each."
+    "Created six permanent component branch refs 044–049 with three documentation/register starter files each.",
+    "Fast-forwarded spec/mssv-next, phase/02-record-ledger and archive/source-corpus to governance proposal head e8d162b2b29a004c86616d4176e54c9268a7d933; this carries governance documentation only."
   ],
   "limitations": [
     "The six component branches are allocated and mapped but have not yet been created; creation is deferred until each has a non-empty deliverable and source manifest.",
