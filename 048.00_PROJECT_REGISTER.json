@@ -1,0 +1,110 @@
+{
+  "_file_header": {
+    "file_id": "048.00",
+    "canonical_filename": "048.00_PROJECT_REGISTER.json",
+    "project": "Axi0mPr1me / AXIOM",
+    "component_id": "048",
+    "component_key": "DATA-MEMORY-PROVENANCE",
+    "branch": "project/data-memory-provenance",
+    "version": "1.0.0",
+    "status": "INITIAL COMPONENT WORKSPACE; OWNER REVIEW REQUIRED",
+    "generated_by": "OpenAI ChatGPT GPT-6",
+    "created_date": "2026-12-26",
+    "specification": {
+      "path": "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+      "version": "2.0.0",
+      "status": "OWNER-RATIFIED",
+      "ref": "main",
+      "commit": "508d371c808d37c90f77245de287e1f0b7c8fa3d",
+      "blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560"
+    },
+    "authority": {
+      "item001": "PR #23 draft at e8d162b2b29a004c86616d4176e54c9268a7d933",
+      "item002": "PR #23 draft at e8d162b2b29a004c86616d4176e54c9268a7d933"
+    }
+  },
+  "schema": "axiom-component-branch-register/1.0",
+  "main_level_identity": "048",
+  "component_id": "DATA-MEMORY-PROVENANCE",
+  "component_name": "Data, memory and provenance",
+  "branch": "project/data-memory-provenance",
+  "branch_base_commit": "e8d162b2b29a004c86616d4176e54c9268a7d933",
+  "governance_dependency": "Draft governance PR #23; component identity is proposed and should not be integrated into main before its governing register change is approved.",
+  "status": "SCAFFOLD_CREATED; SOURCE_RECONCILIATION_NOT_DONE; IMPLEMENTATION_NOT_STARTED; TESTS_NOT_RUN",
+  "purpose": "Record ledger, memory, knowledge, provenance, lossless conversion and recovery",
+  "mssv_coverage": {
+    "version": "2.0.0",
+    "status": "OWNER-RATIFIED",
+    "sections": "§§2, 11–13, 16, 19, 22; Phases 2–3",
+    "requirement_scope": "Item 005 §§2, 11–13, 16, 19, 22; Phases 2–3 and applicable Phase 8"
+  },
+  "boundaries": [
+    "Specify and test canonical ten-field ledger records and atomic append semantics.",
+    "Maintain raw input bytes, lossless conversion maps, provenance and reconstructability.",
+    "Implement append-only bank history, function-specific stores, event/per-bank hashes and shared concept references.",
+    "Separate proposed learning from verified/accepted knowledge; version changes and support immutable correction.",
+    "Validate checkpoints, Merkle proofs, crash recovery, concurrency, backup/restore and deterministic replay."
+  ],
+  "source_candidates": [
+    {
+      "repo": "RalphCraythorne/Axi0mPr1me",
+      "branch": "main",
+      "commit": "508d371c808d37c90f77245de287e1f0b7c8fa3d",
+      "paths": [
+        "phase2-testonly/",
+        "docs/phase2/",
+        "implementation/PHASE2_FOUNDATION_MANIFEST_0_2_0.json"
+      ],
+      "status": "EXISTING_PHASE2_CANDIDATE; TESTS_NOT_RUN; STEP_B_BLOCKED"
+    },
+    {
+      "repo": "RalphCraythorne/_A_C_T_I_O_N_",
+      "branch": "main",
+      "commit": "1488595a38ccb6b1c5930276d8ad9f111a3a7ce6",
+      "paths": [
+        "22_RECOVERY_AND_INGESTION/"
+      ],
+      "status": "SOURCE_CANDIDATE_NOT_IMPORTED"
+    },
+    {
+      "repo": "RalphCraythorne/CURN",
+      "branch": "main",
+      "commit": "00230b807aa5a0120fa5c522d75b031f7db8ecba",
+      "paths": [
+        "CURN evidence/provenance/knowledge areas"
+      ],
+      "status": "RELATED_SOURCE_LINEAGE_NOT_IMPORTED"
+    }
+  ],
+  "local_items": [
+    {
+      "id": "048.01",
+      "path": "048.01_README.md",
+      "purpose": "Component charter, responsibilities, MSSV coverage and source-candidate inventory",
+      "status": "PRESENT"
+    },
+    {
+      "id": "048.02",
+      "path": "048.02_STATUS_AND_NEXT_ACTION.md",
+      "purpose": "Current state, risks and ordered next actions",
+      "status": "PRESENT"
+    }
+  ],
+  "dependencies": [
+    "Item 001 master register",
+    "Item 002 unified operating authority",
+    "Item 005 MSSV V2.0.0",
+    "PR #23 governance review"
+  ],
+  "qualification": {
+    "implementation": "NOT_STARTED",
+    "runtime_tests": "NOT_RUN",
+    "independent_review": "NOT_SENT",
+    "production": "NOT_QUALIFIED"
+  },
+  "non_claims": [
+    "No source code has been integrated by this scaffold.",
+    "No source candidate is deemed canonical or compatible merely because it is listed.",
+    "No MSSV requirement is treated as implemented without code, test and evidence traceability."
+  ]
+}
