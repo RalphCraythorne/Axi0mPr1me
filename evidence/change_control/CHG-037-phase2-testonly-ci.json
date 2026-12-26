@@ -12,7 +12,8 @@
     "006_CHANGE_AND_WHY_REGISTER.md",
     "evidence/change_control/CHG-037-phase2-testonly-ci.json",
     "phase2-testonly/pyproject.toml",
-    "phase2-testonly/requirements-test.txt"
+    "phase2-testonly/requirements-test.txt",
+    "phase2-testonly/tests/test_phase2.py"
   ],
   "companion_record_matrix": {
     "000": {
@@ -63,12 +64,14 @@
         "files": [
           ".github/workflows/phase2-testonly.yml",
           "phase2-testonly/pyproject.toml",
-          "phase2-testonly/requirements-test.txt"
+          "phase2-testonly/requirements-test.txt",
+          "phase2-testonly/tests/test_phase2.py"
         ],
         "tests": [
           "pytest suite",
           "TEST_ONLY self-check",
-          "temporary SQLite demo"
+          "temporary SQLite demo",
+          "test_metadata_time_bound_into_identity — same record, metadata-only difference"
         ],
         "evidence": [
           "GitHub Actions logs",
@@ -82,21 +85,24 @@
     "branch_fast_forward": "PASS — fast-forwarded from e8d162b2b29a004c86616d4176e54c9268a7d933 to 2642eb61b8599bfcfff69d2db7953f4c8bb52301 with force=false.",
     "workflow_source": "Static review complete; first push-triggered Actions run pending.",
     "dependency_lock": "Versions and wheel SHA-256 values checked against PyPI release metadata; installation pending.",
-    "test_result": "NOT_RUN at initial publication; report only from Actions evidence.",
+    "test_result": "Initial run 51998201370: 16 PASS / 1 FAIL on Windows and Ubuntu; dependency install, self-check and demo PASS on both. Failure diagnosed as a sequence-sensitive test assertion. Corrected assertion committed in this revision; rerun pending.",
     "local_step_b": "BLOCKED / NOT_RUN; Item 028 remains reserved.",
-    "production": "NOT_QUALIFIED."
+    "production": "NOT_QUALIFIED.",
+    "test_correction": "The test now holds the same committed ten-field record constant, including SEQUENCE, while varying external metadata. No production digest code changed."
   },
   "side_effects": [
     "Creates/updates only the seven declared Git paths on phase/02-record-ledger.",
     "GitHub Actions installs public hash-verified wheels into an ephemeral runner virtual environment.",
     "Phase 2 source is copied to RUNNER_TEMP; tests and demo run outside the repository checkout.",
-    "No local Z: paths, production data, signing key, Item 028 content, main ref or repository secrets are accessed."
+    "No local Z: paths, production data, signing key, Item 028 content, main ref or repository secrets are accessed.",
+    "Corrects the test oracle only; no Phase 2 production/source implementation algorithm is changed."
   ],
   "limitations": [
     "Hosted Windows Server 2022 is not the owner's local Windows machine.",
     "The current package remains TEST_ONLY; CI does not qualify production storage, dispatch, ARC event chains or MODE 1 promotion.",
     "Current source checks record/metadata/identity hashes on read-back but does not implement the durable ARC event/hash chain required by Item 005 §23.1.",
     "The local Step B script remains blocked under Item 002 §14.3.",
-    "Owner-supplied local axiom_evidence bytes remain NOT_IMPORTED / NOT_HASHED / NOT_REVIEWED."
+    "Owner-supplied local axiom_evidence bytes remain NOT_IMPORTED / NOT_HASHED / NOT_REVIEWED.",
+    "First CI attempt failed 16/17 tests on both platforms; correction is not considered fixed until the next complete run passes."
   ]
 }

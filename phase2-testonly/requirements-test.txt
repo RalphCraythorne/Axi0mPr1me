@@ -21,7 +21,7 @@
 # GIT BRANCH: phase/02-record-ledger
 # GIT RELATIVE PATH: phase2-testonly/requirements-test.txt
 # GIT COMMIT: Publication SHA recorded in Item 006 §2.30.
-# GIT PUBLICATION STATUS: PENDING — publication/read-back recorded in Item 006 §2.30.
+# GIT PUBLICATION STATUS: Published and read-back verified on phase/02-record-ledger; commit history recorded in Item 006 §2.30.
 # DEPENDENCIES: Python 3.11.9; pip; wheel distribution files from PyPI
 # WHAT THIS FILE DOES: Requires exact package versions and accepted wheel SHA-256 hashes.
 # WHAT EACH PART DOES: Pins pytest, iniconfig, packaging, pluggy, Pygments and Colorama.

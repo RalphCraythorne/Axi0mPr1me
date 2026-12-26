@@ -722,3 +722,26 @@ No PRIME runtime `.py` source, Item 005 specification, production data, signing 
 
 **Status:** IMPLEMENTATION-TEST AUTOMATION PUBLISHED TO PHASE 2 BRANCH; CI PENDING; TEST_ONLY; MAIN UNCHANGED.
 
+### 2.30.1 First hosted Phase 2 TEST_ONLY run — 51998201370
+
+**Commit tested:** `f893d513aa1aa1c26dd376afe682b8de2b3b5877`  
+**Runners:** Windows Server 2022 and Ubuntu 24.04; Python 3.11.9 on both.
+
+| Check | Windows | Ubuntu |
+|---|---|---|
+| Temporary source copy and venv | PASS | PASS |
+| Hash-locked dependency install | PASS | PASS |
+| `pip check` | PASS | PASS |
+| pytest | FAIL — 16 PASS / 1 FAIL | FAIL — 16 PASS / 1 FAIL |
+| TEST_ONLY self-check | PASS | PASS |
+| Temporary SQLite demo/read-back | PASS | PASS |
+| Evidence artifact upload | PASS | PASS |
+
+**Failure diagnosis:** Both runners failed `test_metadata_time_bound_into_identity` at the same assertion. The test committed two separate records and compared their content hashes while the automatically allocated `SEQUENCE` changed from 1 to 2. Since SEQUENCE is part of the canonical ten-field record, the different content hashes are expected. The test's intended assertion is that changing only external metadata, while holding the exact record (including sequence) constant, leaves the content hash unchanged but changes the metadata hash and identity hash.
+
+**Correction:** The test now uses the exact record returned by one commit for both digest calculations and varies only the metadata object. No production source algorithm is changed by this correction. Rerun is pending.
+
+**Artifacts:** Windows artifact `17931626043`, SHA-256 `5abea99482590e67cb99492b4af12e1aab414db3b9c61d00b55e5b841be74c97`; Ubuntu artifact `17930798157`, SHA-256 `f66083489839a9a826a90012e24f65d146e956f8b016463edc9a52b6da0f9775`. Both are retained by GitHub Actions for 30 days.
+
+**Disposition:** The initial test suite is FAIL (16/17) on both OSes. The self-check/demo passes do not override the test failure. The corrected test requires a new run before PASS can be reported. Production remains NOT_QUALIFIED.
+

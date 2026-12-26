@@ -21,7 +21,7 @@
 # GIT BRANCH: phase/02-record-ledger
 # GIT RELATIVE PATH: .github/workflows/phase2-testonly.yml
 # GIT COMMIT: Publication SHA recorded in Item 006 §2.30.
-# GIT PUBLICATION STATUS: PENDING — publication/read-back recorded in Item 006 §2.30.
+# GIT PUBLICATION STATUS: Published and read-back verified on phase/02-record-ledger; commit history recorded in Item 006 §2.30.
 # DEPENDENCIES: GitHub-hosted Windows Server 2022 and Ubuntu 24.04; Python 3.11.9
 # WHAT THIS FILE DOES: Runs hash-locked pytest, TEST_ONLY self-check and temporary SQLite demo.
 # WHAT EACH PART DOES: Copies source to runner temp, builds venv, installs pinned wheels, runs independent checks, uploads reports.

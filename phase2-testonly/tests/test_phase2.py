@@ -18,21 +18,29 @@
 # LOCAL ABSOLUTE PATH: NOT_AVAILABLE — repository-only edit
 # GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
 # GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
-# GIT BRANCH: work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2
+# GIT BRANCH: phase/02-record-ledger (active Phase 2 delivery)
 # GIT RELATIVE PATH: phase2-testonly/tests/test_phase2.py
-# GIT COMMIT: Initial publication commit 2cf1bf8cdea6ab909a3a890862b8a567b7e902bc; header finalisation recorded in Item 006.
-# GIT PUBLICATION STATUS: PUBLISHED TO r2 WORKING BRANCH; FILE READ-BACK VERIFIED
+# GIT COMMIT: Original test source published with Phase 2 implementation; CHG-037 correction and current publication recorded in Item 006 §2.30.
+# GIT PUBLICATION STATUS: Published and read-back verified on phase/02-record-ledger under CHG-037.
 # DEPENDENCIES: Python 3.11+; pytest optional development dependency; standard library fixtures
 # WHAT THIS FILE DOES: Specify regression checks for deterministic object serialization and the Phase 2 ledger contracts.
 # WHAT EACH PART DOES: Existing draft/ledger tests; new mapping-order and NFC-key-collision regression tests.
-# FILES CREATED OR MODIFIED: phase2-testonly/tests/test_phase2.py
+# FILES CREATED OR MODIFIED: phase2-testonly/tests/test_phase2.py; phase2-testonly/src/axiompr1me/core.py (read only); phase2-testonly/requirements-test.txt
 # FILES READ: core.py; pyproject.toml; Item 002; Item 005
 # FILES NEVER TOUCHED: Item 005; Item 028; Item 029; main; production data; local worktrees
 # SIDE EFFECTS: No local execution; no tests run; no production data or main-branch changes.
 # SECURITY / CREDENTIAL RULES: TEST_ONLY only; no credentials, network calls, production keys or production dispatch.
 # VALIDATION / TESTS: Static source review only. Runtime tests are NOT_RUN by standing instruction.
-# KNOWN LIMITATIONS: Tests are authored but NOT_RUN. Hash framing and full Phase 2 schema freeze remain unqualified.
+# KNOWN LIMITATIONS: Runtime test correction is pending rerun. Hash framing and full Phase 2 schema freeze remain unqualified.
 # RELATED AUTHORITIES: Items 001, 002, 005, 006, 009; Phase 2 companion documents.
+# SPECIFICATION AUTHORITY: Item 005 V2.0.0 owner-ratified; test module is TEST_ONLY.
+# MSSV DOCUMENT / PATH: 005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md
+# MSSV VERSION / STATUS: V2.0.0 / OWNER-RATIFIED
+# MSSV SOURCE REF / COMMIT: main / 2642eb61b8599bfcfff69d2db7953f4c8bb52301
+# MSSV SOURCE BLOB: 8a8092832c03beede824cbdabad4cafe354cb560
+# MSSV REQUIREMENT REFERENCES: §23 Phase 2; §23.1 record/sequence/hash/read-back acceptance.
+# COMPONENT ID / RESPONSIBILITY: PRIME-PHASE2-TESTONLY — test oracle for record and metadata digest separation.
+# IMPLEMENTATION SCOPE: TEST_ONLY
 # REVISION HISTORY: 0.2.1 — static correction candidate; no execution or qualification claimed.
 # -----------------------------------------------------------------------------
 from concurrent.futures import ThreadPoolExecutor
@@ -49,6 +57,7 @@ from axiompr1me.core import (
     FIELDS,
     DRAFT_FIELDS,
     canonical,
+    digest_record,
     validate,
     decode_no_duplicates,
     require_test_only,
@@ -98,13 +107,20 @@ def test_unobserved_differs_from_zero(tmp_path):
 
 def test_metadata_time_bound_into_identity(tmp_path):
     ledger = Ledger(tmp_path / "l.db", "L")
-    first = ledger.commit(pump_draft())
     draft = pump_draft()
-    draft.metadata["measurement_time"] = "2026-12-19T10:01:00"
-    second = ledger.commit(draft)
-    assert first["record_content_hash"] == second["record_content_hash"]
-    assert first["metadata_hash"] != second["metadata_hash"]
-    assert first["record_identity_hash"] != second["record_identity_hash"]
+    committed = ledger.commit(draft)
+
+    # Hold the exact ten-field record (including SEQUENCE) constant.
+    # Only the external metadata changes between digest calculations.
+    changed_metadata = dict(draft.metadata)
+    changed_metadata["measurement_time"] = "2026-12-19T10:01:00"
+
+    first = digest_record("L", committed["record"], draft.metadata)
+    second = digest_record("L", committed["record"], changed_metadata)
+
+    assert first[0] == second[0]
+    assert first[1] != second[1]
+    assert first[2] != second[2]
 
 
 def test_cause_requires_existing_record(tmp_path):
