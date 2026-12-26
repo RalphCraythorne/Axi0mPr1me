@@ -398,6 +398,7 @@ Main HEAD read on 2026-12-26: 2642eb61b8599bfcfff69d2db7953f4c8bb52301. Live rem
 | — | work/axiomprime/044-project-creation-standard-20261226 | Superseded standalone Item 044 interpretation | e9ff03ed1c501252e13073f2e164ace70dd0bd70 | No PR; do not merge; retain as audit |
 | — | work/axiomprime/architecture-restructure-20261226 | Corrected AXIOM architecture/register restructure branch | Base 508d371c808d37c90f77245de287e1f0b7c8fa3d | Current governance review branch |
 | — | work/axiomprime/050-source-integration-20261226 | Short-lived governance-only delivery branch for Item 050 source inventory and migration register | Base 2642eb61b8599bfcfff69d2db7953f4c8bb52301; final HEAD recorded in CHG-037 | PR #25 DRAFT / OPEN; no source code imported; tests NOT_RUN |
+| — | integration-20261226 | Consolidated delivery branch for PR #26: merges architecture-restructure, 050-source-integration and the component starter branches; intended consolidation path for PR #23 and PR #25 content | Base 2642eb61b8599bfcfff69d2db7953f4c8bb52301 | PR #26 open |
 
 No 050–056 category-specific project range is created. Item 050 is one normal sequential main-level document identity. The earlier seven project/* source snapshots remain separate and unchanged; their earlier labels do not become Axi0mPr1me main-level project identities. The next identity after 049 is 050 only by normal sequence.
 

@@ -688,7 +688,7 @@ Six permanent component branches were created from governance PR #23 head e8d162
 
 **Owner authority:** On 2026-12-26 the owner directed integration of the supplied generic reasoner with the semantic tester, ACTION, PRIME/PRIME39, tRaXiOm, CURN, DRME/Precog, GPRE, COG2, M2M, PCO and menus, and explicitly instructed: “use050”. This authorises one normal sequential main-level document and a governance/source-integration plan. It does not authorise a mass merge, destructive source cleanup, running installers, changing Item005 or production promotion.
 
-**Base:** `RalphCraythorne/Axi0mPr1me`, main `2642eb61b8599bfcfff69d2db7953f4c8bb52301`; Item005 V2.0.0 blob `8a8092832c03beede824cbdabad4cafe354cb560`; working branch `work/axiomprime/050-source-integration-20261226`.
+**Base:** `RalphCraythorne/Axi0mPr1me`, main `2642eb61b8599bfcfff69d2db7953f4c8bb52301`; Item005 V2.0.0 blob `8a8092832c03beede824cbdabad4cafe354cb560`; authoring branch `work/axiomprime/050-source-integration-20261226` (PR #25); delivery branch `integration-20261226` (PR #26, consolidated).
 
 **Changed scope:** Item 050 source integration/migration plan; Item001 allocation, source/branch census note and branch register; Item000 history; Item006 change record; CHG-037 manifest. Implementation scope GOVERNANCE_ONLY. No source runtime file changed.
 
