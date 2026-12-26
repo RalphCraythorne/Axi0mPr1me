@@ -318,3 +318,20 @@ Artifacts: Windows ID `17931933187`, SHA-256 `70a295c74339a66310acc26d00575a6f61
 
 The overall Phase 2 status remains PARTIAL / TEST_ONLY because the implementation still lacks the durable ARC event/hash chain and full Item 005 §23.1 acceptance; local Step B remains BLOCKED and production remains NOT_QUALIFIED.
 
+## 19. Consolidated PRIME project and phase status — 2026-12-26
+
+**Structure:** one main integration branch, one sequential main-level document register, one PRIME application, internal capability packages and phase-only development branches. The former permanent component-branch design is superseded by CHG-038.
+
+| Workstream | Current status | Evidence / limitation |
+|---|---|---|
+| Main integration | PASS — PR #28 merged | Main head at CHG-038 preparation: dcff4cea284f018d1bb856d5b3dffdcb5e14b845 |
+| Phase 1 application skeleton | NOT_QUALIFIED | phase/01-application-skeleton is an empty placeholder. Historical 13-test/wheel-install report lacks the required Windows rerun. |
+| Phase 2 record/ledger | PARTIAL / TEST_ONLY | Run 51999390697: 17/17 tests on Windows and Ubuntu; self-check and temporary SQLite demo PASS. Durable ARC event/hash chain and remaining §23.1 acceptance are not implemented/proven. |
+| Phases 3–9 | NOT_STARTED | No phase exit evidence. |
+| Theory register | INVENTORIED / NOT_VALIDATED | 79 raw CURN rows / 78 distinct names; 0 imported; 0 scientifically validated. |
+| Source migration | SECURITY_REVIEW_BLOCKED | Owner-reported Gitleaks run found 289 findings in ~1.15 GB; local report not independently inspected; pushed-history scan not evidenced. |
+| Local Phase 2 evidence | NOT_IMPORTED / NOT_HASHED / NOT_REVIEWED | Owner-supplied Z: evidence bytes not available in this review. |
+| Item 028 / local Step B | RESERVED — NOT CREATED / BLOCKED | Do not search for, recreate or substitute Item 028. |
+| Production PRIME | NOT_QUALIFIED | Hosted TEST_ONLY evidence is not production qualification. |
+
+The repository-wide document audit remains PARTIAL. The main tree contains 113 document/data/configuration-like files; this review read the principal governance, architecture, phase, source-inventory and representative lineage files, but did not read every one of the 113 files line by line. Do not represent the complete-document review as finished.
