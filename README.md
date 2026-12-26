@@ -21,7 +21,7 @@ GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
 GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
 GIT BRANCH: work/axiomprime/050-lineage-scope-clarification-20261226
 GIT RELATIVE PATH: README.md
-GIT COMMIT: NOT_RECORDED — exact task commits are in PR metadata
+GIT COMMIT: 393aa0e733dd8f82b5242791cc0e439525eaca2d — commit that introduced the identity-scope README correction; current revision is carried by the task branch head
 GIT PUBLICATION STATUS: Proposal on separate task branch; PR targets project/10-prime
 DEPENDENCIES: None
 WHAT THIS FILE DOES: Describes the project branch, its files, governing references and migration boundary.
