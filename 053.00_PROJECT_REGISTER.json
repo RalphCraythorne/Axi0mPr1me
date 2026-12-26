@@ -1,0 +1,82 @@
+{
+  "schema": "prime-branch-project-register/1.0",
+  "project_number": "053",
+  "project_name": "M2M",
+  "purpose": "M2M is a corpus-grounded truth/claim prototype. Asserted, unverified, unknown and disputed distinctions remain design lineage; the project is not a qualified Axi0mPr1me runtime.",
+  "canonical_branch": "project/m2m",
+  "source_repository": "RalphCraythorne/Axi0mPr1me",
+  "source_main_commit": "508d371c808d37c90f77245de287e1f0b7c8fa3d",
+  "source_root": "_M_2_M_",
+  "migration_status_source": {
+    "path": "_M_2_M_/MIGRATION_STATUS.md",
+    "git_blob_sha": "36cdd97105553e19ea44d9c6500f7358b39675aa",
+    "size_bytes": 147,
+    "disposition": "REPOSITORY MIGRATION METADATA; its current meaning is carried in this branch register. Original bytes remain in main history until the separate source-folder cleanup PR."
+  },
+  "status": "BRANCH_SNAPSHOT_CREATED; MAIN_SOURCE_FOLDER_REMAINS_UNTIL_SEPARATE_CLEANUP_PR",
+  "governance_sources": {
+    "register": "https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/001_NUMBERING_AND_NAMING_STANDARD.md",
+    "operating_authority": "https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+    "prime_specification": "https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "source_main_commit": "508d371c808d37c90f77245de287e1f0b7c8fa3d",
+    "rule": "Read the current main version of Items 001, 002 and applicable MSSV before work; URLs are discovery pointers. Pin the exact fetched commit/blob in each change manifest."
+  },
+  "local_numbering": {
+    "text_reference": "53.1, 53.2, ...",
+    "filename_format": "053.01_PURPOSE.EXT",
+    "register_file": "053.00_PROJECT_REGISTER.json",
+    "main_number_consumption": "NONE — branch-local numbers do not consume additional main-level identities"
+  },
+  "items": [
+    {
+      "item_id": "53.1",
+      "filename": "053.01_SOURCE_README.md",
+      "source_path": "_M_2_M_/README.md",
+      "source_git_blob_sha": "ec6d21b7618e0e986913652f90ef7439362a24c8",
+      "size_bytes": 5418,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "53.2",
+      "filename": "053.02_CLAIMS.json",
+      "source_path": "_M_2_M_/claims.json",
+      "source_git_blob_sha": "6b045f4831ecbfd7a7dba1fce46fde104e8d106a",
+      "size_bytes": 10749,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "53.3",
+      "filename": "053.03_ENGINE.py",
+      "source_path": "_M_2_M_/engine.py",
+      "source_git_blob_sha": "0906a5d8f3465dc56afab5feab1541a149b48670",
+      "size_bytes": 4899,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "53.4",
+      "filename": "053.04_PROVENANCE_MANIFEST.json",
+      "source_path": "_M_2_M_/provenance_manifest.json",
+      "source_git_blob_sha": "3ec98cea71df78516d7d4eb9c2bd4cddc7298b48",
+      "size_bytes": 2041,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "53.5",
+      "filename": "053.05_TRUTH_ENGINE.py",
+      "source_path": "_M_2_M_/truth_engine.py",
+      "source_git_blob_sha": "ad7d5e290c7bfe3c6b47da28af895c1348c909a2",
+      "size_bytes": 28455,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    }
+  ],
+  "new_control_files": [
+    "README.md",
+    "AGENTS.md"
+  ],
+  "branch_only_scope": true,
+  "limitations": [
+    "This is a source-lineage branch, not proof of PRIME runtime integration or qualification.",
+    "Source-folder removal from main is pending a separate owner-reviewed commit and pull request after branch read-back verification.",
+    "No runtime tests were run as part of this source relocation."
+  ]
+}
