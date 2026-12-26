@@ -1,0 +1,111 @@
+{
+  "_file_header": {
+    "file_id": "045.00",
+    "canonical_filename": "045.00_PROJECT_REGISTER.json",
+    "project": "Axi0mPr1me / AXIOM",
+    "component_id": "045",
+    "component_key": "ARC-ORC-ORCHESTRATOR",
+    "branch": "project/arc-orchestrator",
+    "version": "1.0.0",
+    "status": "INITIAL COMPONENT WORKSPACE; OWNER REVIEW REQUIRED",
+    "generated_by": "OpenAI ChatGPT GPT-6",
+    "created_date": "2026-12-26",
+    "specification": {
+      "path": "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+      "version": "2.0.0",
+      "status": "OWNER-RATIFIED",
+      "ref": "main",
+      "commit": "508d371c808d37c90f77245de287e1f0b7c8fa3d",
+      "blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560"
+    },
+    "authority": {
+      "item001": "PR #23 draft at e8d162b2b29a004c86616d4176e54c9268a7d933",
+      "item002": "PR #23 draft at e8d162b2b29a004c86616d4176e54c9268a7d933"
+    }
+  },
+  "schema": "axiom-component-branch-register/1.0",
+  "main_level_identity": "045",
+  "component_id": "ARC-ORC-ORCHESTRATOR",
+  "component_name": "ARC ORC orchestrator",
+  "branch": "project/arc-orchestrator",
+  "branch_base_commit": "e8d162b2b29a004c86616d4176e54c9268a7d933",
+  "governance_dependency": "Draft governance PR #23; component identity is proposed and should not be integrated into main before its governing register change is approved.",
+  "status": "SCAFFOLD_CREATED; SOURCE_RECONCILIATION_NOT_DONE; IMPLEMENTATION_NOT_STARTED; TESTS_NOT_RUN",
+  "purpose": "Controller-owned PRIME dispatch and complete run lifecycle",
+  "mssv_coverage": {
+    "version": "2.0.0",
+    "status": "OWNER-RATIFIED",
+    "sections": "§§1.3, 4.3–4.5, 8.6, 9.1, 15–16, 21",
+    "requirement_scope": "Item 005 §§1.3, 4.3–4.5, 8.6, 9.1, 15–16, 21; Phase 5"
+  },
+  "boundaries": [
+    "Keep controller policy and engine responsibilities separate.",
+    "Dispatch only the fixed canonical engine order; record required, triggered, skipped and failed slots.",
+    "Represent ARC_OPEN, all 39 firing positions and ARC_CLOSE_AND_VERIFY as the exact 41 lifecycle slots.",
+    "Implement run/claim aggregation without hiding mandatory gaps or failures.",
+    "Persist and independently verify close/seal integrity; support deterministic replay and recovery."
+  ],
+  "source_candidates": [
+    {
+      "repo": "RalphCraythorne/_A_C_T_I_O_N_",
+      "branch": "main",
+      "commit": "1488595a38ccb6b1c5930276d8ad9f111a3a7ce6",
+      "paths": [
+        "06_PLANNING_AND_ACTION/",
+        "09_LOGGING_AND_AUDIT_TRAIL/"
+      ],
+      "status": "SOURCE_CANDIDATE_NOT_IMPORTED"
+    },
+    {
+      "repo": "RalphCraythorne/_1_0__P_R_I_M_E_",
+      "branch": "main",
+      "commit": "b846ec88cf2723a29f0d2675ec7a65a466131c7d7e3046c993a65ef3acd3fd93",
+      "paths": [
+        "ab0ut/orchestrators/arc.py",
+        "ab0ut/core/orchestrator.py"
+      ],
+      "status": "SOURCE_CANDIDATE_NOT_IMPORTED"
+    },
+    {
+      "repo": "RalphCraythorne/_1_0__P_R_I_M_E__3_9_",
+      "branch": "main",
+      "commit": "8b194457e9c9490051bfd49d0d757320cb4fafb17c4865d039c5b3825e2076e9",
+      "paths": [
+        "prime39/arc.py",
+        "prime39/orchestrator.py"
+      ],
+      "status": "SOURCE_CANDIDATE_NOT_IMPORTED"
+    }
+  ],
+  "local_items": [
+    {
+      "id": "045.01",
+      "path": "045.01_README.md",
+      "purpose": "Component charter, responsibilities, MSSV coverage and source-candidate inventory",
+      "status": "PRESENT"
+    },
+    {
+      "id": "045.02",
+      "path": "045.02_STATUS_AND_NEXT_ACTION.md",
+      "purpose": "Current state, risks and ordered next actions",
+      "status": "PRESENT"
+    }
+  ],
+  "dependencies": [
+    "Item 001 master register",
+    "Item 002 unified operating authority",
+    "Item 005 MSSV V2.0.0",
+    "PR #23 governance review"
+  ],
+  "qualification": {
+    "implementation": "NOT_STARTED",
+    "runtime_tests": "NOT_RUN",
+    "independent_review": "NOT_SENT",
+    "production": "NOT_QUALIFIED"
+  },
+  "non_claims": [
+    "No source code has been integrated by this scaffold.",
+    "No source candidate is deemed canonical or compatible merely because it is listed.",
+    "No MSSV requirement is treated as implemented without code, test and evidence traceability."
+  ]
+}
