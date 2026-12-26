@@ -1,0 +1,102 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-037",
+  "project_id": "PRIME-PHASE2-TESTONLY",
+  "working_branch": "phase/02-record-ledger",
+  "base_commit": "2642eb61b8599bfcfff69d2db7953f4c8bb52301",
+  "declared_changed_paths": [
+    ".github/workflows/phase2-testonly.yml",
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "evidence/change_control/CHG-037-phase2-testonly-ci.json",
+    "phase2-testonly/pyproject.toml",
+    "phase2-testonly/requirements-test.txt"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "UPDATED",
+      "reason": "Append-only history records Phase 2 branch activation and CI addition."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Corrects live main head and records the active Phase 2 branch state."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "General operating rules are unchanged; local Step B remains blocked by its existing Item 028-dependent control."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "Ratified MSSV V2.0.0 is unchanged; workflow only tests the existing TEST_ONLY candidate."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Appends CHG-037 rationale, scope, validation and non-claims."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No reviewer instructions or review assignment changes."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No independent review submission or owner review decision is created by CI."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No execution result existed at initial publication; Item 009 will be updated only from actual retained Actions evidence before PR review."
+    }
+  },
+  "mssv_traceability": {
+    "specification_path": "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "specification_ref": "main",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "specification_version": "2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "implementation_scope": "TEST_ONLY",
+    "requirement_map": [
+      {
+        "requirement_id": "MSSV-V2.0-23-PHASE2-TEST",
+        "section": "§23 Phase 2; §23.1 acceptance/evidence",
+        "component": "PRIME-PHASE2-TESTONLY — isolated test environment",
+        "files": [
+          ".github/workflows/phase2-testonly.yml",
+          "phase2-testonly/pyproject.toml",
+          "phase2-testonly/requirements-test.txt"
+        ],
+        "tests": [
+          "pytest suite",
+          "TEST_ONLY self-check",
+          "temporary SQLite demo"
+        ],
+        "evidence": [
+          "GitHub Actions logs",
+          "JUnit report",
+          "environment and dependency artifacts"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "branch_fast_forward": "PASS — fast-forwarded from e8d162b2b29a004c86616d4176e54c9268a7d933 to 2642eb61b8599bfcfff69d2db7953f4c8bb52301 with force=false.",
+    "workflow_source": "Static review complete; first push-triggered Actions run pending.",
+    "dependency_lock": "Versions and wheel SHA-256 values checked against PyPI release metadata; installation pending.",
+    "test_result": "NOT_RUN at initial publication; report only from Actions evidence.",
+    "local_step_b": "BLOCKED / NOT_RUN; Item 028 remains reserved.",
+    "production": "NOT_QUALIFIED."
+  },
+  "side_effects": [
+    "Creates/updates only the seven declared Git paths on phase/02-record-ledger.",
+    "GitHub Actions installs public hash-verified wheels into an ephemeral runner virtual environment.",
+    "Phase 2 source is copied to RUNNER_TEMP; tests and demo run outside the repository checkout.",
+    "No local Z: paths, production data, signing key, Item 028 content, main ref or repository secrets are accessed."
+  ],
+  "limitations": [
+    "Hosted Windows Server 2022 is not the owner's local Windows machine.",
+    "The current package remains TEST_ONLY; CI does not qualify production storage, dispatch, ARC event chains or MODE 1 promotion.",
+    "Current source checks record/metadata/identity hashes on read-back but does not implement the durable ARC event/hash chain required by Item 005 §23.1.",
+    "The local Step B script remains blocked under Item 002 §14.3.",
+    "Owner-supplied local axiom_evidence bytes remain NOT_IMPORTED / NOT_HASHED / NOT_REVIEWED."
+  ]
+}

@@ -676,3 +676,49 @@ The corrected branch and source headers are pushed. Current-head change-control 
 **Status:** DOCUMENTATION/REGISTER PROPOSAL FOR OWNER REVIEW; MSSV COVERAGE MAP ADDED; COMPONENT BRANCHES 044–049 ALLOCATED BUT NOT CREATED; PHASE 2 LOCAL EVIDENCE NOT_IMPORTED; NO MAIN MERGE; RUNTIME/PRODUCTION STATUS UNCHANGED.
 
 **Branch creation follow-up:** created spec/mssv-next, phase/02-record-ledger and archive/source-corpus from main commit 508d371c808d37c90f77245de287e1f0b7c8fa3d. The three refs initially point to the same verified baseline. spec/mssv-next is reserved for successor-authoring and contains no new MSSV candidate commit. phase/02-record-ledger starts from the existing Phase 2 code/documentation baseline; local axiom_evidence bytes remain NOT_IMPORTED/NOT_HASHED/NOT_REVIEWED. archive/source-corpus is a preservation starting point only; source inventory and archive completeness remain NOT_PROVED. No component branches 044–049 have yet been created.
+
+## 2.30 CHG-037 — Activate Phase 2 delivery and add isolated cross-platform tests
+
+**Date:** 2026-12-26  
+**Repository:** RalphCraythorne/Axi0mPr1me  
+**Base:** `main` / `phase/02-record-ledger` at `2642eb61b8599bfcfff69d2db7953f4c8bb52301`.  
+**Working branch:** `phase/02-record-ledger`.
+
+### Reason
+
+The Phase 2 source and tests were present in the canonical tree, but the delivery branch was two commits behind `main` and had no unique commits. The existing Windows local Step B runner remains intentionally fail-closed because Item 028 is RESERVED — NOT CREATED. A separate CI route is required to produce an actual execution result without searching for, recreating or substituting Item 028.
+
+### Change
+
+1. Fast-forwarded `phase/02-record-ledger` from `e8d162b2b29a004c86616d4176e54c9268a7d933` to `2642eb61b8599bfcfff69d2db7953f4c8bb52301` with `force=false`. No branch-unique commit was discarded.
+2. Added `.github/workflows/phase2-testonly.yml` to run the package tests on Windows Server 2022 and Ubuntu 24.04 using Python 3.11.9.
+3. Added `phase2-testonly/requirements-test.txt` with exact versions and SHA-256 wheel hashes for pytest and its transitive runtime dependencies. Installation uses `--require-hashes`, `--only-binary=:all:` and `--no-deps`.
+4. Changed the optional development requirement in `phase2-testonly/pyproject.toml` from an open-ended pytest range to `pytest==8.4.2`.
+5. The workflow copies the tracked package into `RUNNER_TEMP`, creates a virtual environment there, and runs the tests, self-check and demo against that isolated copy. JUnit and environment metadata are uploaded as run evidence. It has read-only repository permissions and no repository credentials or production secrets.
+
+### Exact source scope
+
+No PRIME runtime `.py` source, Item 005 specification, production data, signing key, Item 028, main branch or local Z: file is changed. The test package remains TEST_ONLY. This workflow tests the current Phase 2 candidate; it does not claim a production ledger, durable ARC event, event hash chain, ratified hash framing or full §23.1 acceptance.
+
+### Companion-record disposition
+
+- Item 000: updated with the corresponding chronological event.
+- Item 001: updated live main head and Phase 2 branch state.
+- Item 002: unchanged; its local Step B and Item 028 rules remain in force.
+- Item 005: unchanged; V2.0.0 remains operative.
+- Item 006: this change record.
+- Items 007 and 008: unchanged; no independent review or owner review decision is created by CI.
+- Item 009: initial execution assessment is pending actual Actions output; it must be updated only from retained run evidence.
+
+### Validation and limitations
+
+- Git branch fast-forward/read-back: PASS.
+- Workflow source and dependency-lock static review: completed before publication.
+- GitHub Actions tests: PENDING at initial publication; no test result is claimed here.
+- Local Windows Step B: BLOCKED / NOT_RUN.
+- Local Phase 2 evidence: NOT_IMPORTED / NOT_HASHED / NOT_REVIEWED.
+- Production qualification: NOT_QUALIFIED.
+- Remaining technical gap: Phase 2 currently writes a ten-field record to SQLite and verifies row-level content/metadata/identity hashes on read-back. It does not yet append and verify the durable ARC event/hash chain required by Item 005 §23.1.
+
+**Status:** IMPLEMENTATION-TEST AUTOMATION PUBLISHED TO PHASE 2 BRANCH; CI PENDING; TEST_ONLY; MAIN UNCHANGED.
+

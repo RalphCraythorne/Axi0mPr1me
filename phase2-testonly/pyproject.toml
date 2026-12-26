@@ -18,14 +18,14 @@
 # LOCAL ABSOLUTE PATH: NOT_AVAILABLE — repository-only edit
 # GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
 # GIT REPOSITORY URL: https://github.com/RalphCraythorne/Axi0mPr1me
-# GIT BRANCH: work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2
+# GIT BRANCH: phase/02-record-ledger (active Phase 2 delivery)
 # GIT RELATIVE PATH: phase2-testonly/pyproject.toml
-# GIT COMMIT: Initial publication commit 2cf1bf8cdea6ab909a3a890862b8a567b7e902bc; header finalisation recorded in Item 006.
-# GIT PUBLICATION STATUS: PUBLISHED TO r2 WORKING BRANCH; FILE READ-BACK VERIFIED
-# DEPENDENCIES: Python 3.11+; pytest is optional and remains unpinned
+# GIT COMMIT: Original Phase 2 implementation publication 2cf1bf8cdea6ab909a3a890862b8a567b7e902bc; CHG-037 test-lock update recorded in Item 006 §2.30.
+# GIT PUBLICATION STATUS: Package present on main; active test-lock update published on phase/02-record-ledger under CHG-037.
+# DEPENDENCIES: Python 3.11+; TEST_ONLY pytest==8.4.2; hash-locked transitive wheels in requirements-test.txt
 # WHAT THIS FILE DOES: Defines package packaging and CLI entry point.
 # WHAT EACH PART DOES: Build backend, project metadata, optional dev dependency, package discovery and pytest defaults.
-# FILES CREATED OR MODIFIED: phase2-testonly/pyproject.toml
+# FILES CREATED OR MODIFIED: phase2-testonly/pyproject.toml; phase2-testonly/requirements-test.txt; .github/workflows/phase2-testonly.yml
 # FILES READ: Existing pyproject.toml; Item 002 §14
 # FILES NEVER TOUCHED: Item 005, Item 028, Item 029, main, production data
 # SIDE EFFECTS: Packaging metadata only; no install or test operation.
@@ -48,7 +48,7 @@ requires-python = ">=3.11"
 dependencies = []
 
 [project.optional-dependencies]
-dev = ["pytest>=8.0"]
+dev = ["pytest==8.4.2"]
 
 [project.scripts]
 axiompr1me = "axiompr1me.core:main"

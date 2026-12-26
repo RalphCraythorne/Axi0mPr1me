@@ -352,11 +352,11 @@ The older programme's mobilisation, ingestion/preservation, forensic-audit and r
 
 Main is the canonical Axi0mPr1me integration branch. Component branches 044–049 are the permanent functional workstreams of the Axi0mPr1me system. Specification, phase-delivery and archive branches have distinct purposes and are not interchangeable. Do not create empty branches: a branch must have a scoped, non-empty deliverable and its own README/local index where applicable.
 
-Main HEAD read on 2026-12-26: 508d371c808d37c90f77245de287e1f0b7c8fa3d. Live remote refs determine current branch heads. NOT_CREATED entries are planned destinations, not existing refs.
+Main HEAD read on 2026-12-26: 2642eb61b8599bfcfff69d2db7953f4c8bb52301. Live remote refs determine current branch heads. NOT_CREATED entries are planned destinations, not existing refs.
 
 | Main ID | Branch | Purpose | Observed HEAD / base | State |
 |---:|---|---|---|---|
-| — | main | Canonical integration; retains ratified Item 005 V2.0.0 | 508d371c808d37c90f77245de287e1f0b7c8fa3d | CURRENT; PR #22 merged |
+| — | main | Canonical integration; retains ratified Item 005 V2.0.0 | 2642eb61b8599bfcfff69d2db7953f4c8bb52301 | CURRENT; PR #22 merged; live head read-back verified 2026-12-26 |
 | — | spec/mssv-next | Sole MSSV successor-authoring branch; amend Item 005 only, not a duplicate document | 508d371c808d37c90f77245de287e1f0b7c8fa3d | CREATED from ratified main baseline; no successor edit committed yet |
 | 044 | project/prime-runtime-core | Record contract, 39 canonical identities/positions, bindings, fields/domains and artefact interfaces | Create when first scoped deliverable is ready | ALLOCATED; NOT_CREATED |
 | 045 | project/arc-orchestrator | ARC ORC dispatch, 41-event lifecycle, aggregation, state/error, close/seal/recovery | Create when first scoped deliverable is ready | ALLOCATED; NOT_CREATED |
@@ -365,7 +365,7 @@ Main HEAD read on 2026-12-26: 508d371c808d37c90f77245de287e1f0b7c8fa3d. Live rem
 | 048 | project/data-memory-provenance | Ledger, memory/knowledge, provenance, lossless conversion, events/Merkle, checkpoints, replay/recovery | Create when first scoped deliverable is ready | ALLOCATED; NOT_CREATED |
 | 049 | project/input-reasoning-workbench | Input/perception, reasoning, calibration, planning/action, candidate workbench, CLI/UI/API | Create when first scoped deliverable is ready | ALLOCATED; NOT_CREATED |
 | — | phase/01-application-skeleton through phase/09-independent-qualification | Short-lived sequential phase-delivery branches following Item 005 §23; create only when active and non-empty | From current approved integration point | DESIGNATED; NOT_CREATED |
-| — | phase/02-record-ledger | Phase 2 code/schema/tests and owner-supplied ledger evidence destination | 508d371c808d37c90f77245de287e1f0b7c8fa3d | CREATED from main; existing phase2-testonly/ and docs/phase2/ present; local evidence NOT_IMPORTED |
+| — | phase/02-record-ledger | Active sequential Phase 2 delivery: record/ledger code, schema, tests and owner-supplied ledger evidence | 2642eb61b8599bfcfff69d2db7953f4c8bb52301 | ACTIVE; fast-forwarded to current main with force=false; TEST_ONLY package present; cross-platform CI being added; local evidence NOT_IMPORTED |
 | — | archive/source-corpus | Preservation baseline for source corpus, manifests, provenance, superseded specs and imported evidence | 508d371c808d37c90f77245de287e1f0b7c8fa3d | CREATED as baseline snapshot; archive inventory still INCOMPLETE |
 | — | project/10-prime | Preserved separate 10-PRIME source snapshot; no AXIOM main identity | b03ec609b4404d3931b407d9e85b11be454460ab | 4/4 source blobs read back; original source folder still on main |
 | — | project/10-prime-39 | Preserved 10-PRIME-39 snapshot; 39 identities/68 classes remain distinct | 801cba44c894e6916b4eec664423b4adbbf1903f | 4/4 source blobs read back; original source folder still on main |
