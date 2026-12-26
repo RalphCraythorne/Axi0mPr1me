@@ -1,0 +1,195 @@
+{
+  "schema": "prime-repository-change-manifest/1.0",
+  "change_id": "CHG-037",
+  "pr_manifest": true,
+  "project_id": "AXIOM-SOURCE-INTEGRATION",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "work/axiomprime/050-source-integration-20261226",
+  "base_commit": "2642eb61b8599bfcfff69d2db7953f4c8bb52301",
+  "owner_authorisation": "OWNER-DIRECTED 2026-12-26: integrate the generic reasoner and relevant semantic tester, ACTION, PRIME/PRIME39, tRaXiOm, CURN, M2M, DRME/Precog, GPRE, COG2, KLETOS, PCO and operator-menu sources into Axi0mPr1me; explicit instruction to use main-level identity 050. This change is limited to creating the source integration register and governance migration plan. No production source import or execution is authorised by this change.",
+  "purpose": "Allocate Item 050 as the cross-repository source integration and migration register; document the 13-repository/100-branch inventory; classify candidate source families; map them to existing components 044–049; preserve Item005 V2.0.0 invariants and specify the staged Item005 Phase 1–9 migration sequence.",
+  "declared_changed_paths": [
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md",
+    "evidence/change_control/CHG-037-axiomprime-source-integration.json"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "UPDATED",
+      "reason": "Append Item050 allocation, owner instruction, inventory baseline and no-code-import status."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Allocate normal sequential identity 050, set next identity 051, add Item050 source census and register the working branch."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "Existing Item002 operating, header, Git, cross-platform and code-governance rules remain authoritative and are followed; no rule change is made."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "Item005 V2.0.0 remains owner-ratified and operative. No specification field, engine identity, firing position, mode, domain, family or Phase order is modified."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Append CHG-037 with owner scope, exact inventory, source disposition, tests, side effects and limitations."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "Independent reviewer remit is unchanged; this is not an independent review and no external review was sent."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No review submission or owner review disposition changed."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No capability, component qualification or production status is upgraded."
+    }
+  },
+  "mssv_traceability": {
+    "specification_path": "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "specification_ref": "2642eb61b8599bfcfff69d2db7953f4c8bb52301",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "specification_version": "2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "implementation_scope": "GOVERNANCE_ONLY",
+    "requirement_map": [
+      {
+        "requirement_id": "Item005 §§0–7 and §17",
+        "section": "Item005 §§0–7,17",
+        "component": "044 PRIME runtime core",
+        "files": [
+          "001_NUMBERING_AND_NAMING_STANDARD.md",
+          "050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md"
+        ],
+        "tests": [
+          "Register and invariant consistency review"
+        ],
+        "evidence": [
+          "Item050 §§3,6,9,11"
+        ]
+      },
+      {
+        "requirement_id": "Item005 §§15–16",
+        "section": "Item005 §§15–16",
+        "component": "045 ARC ORC orchestrator",
+        "files": [
+          "050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md"
+        ],
+        "tests": [
+          "Phase mapping and 41-event lifecycle requirement review"
+        ],
+        "evidence": [
+          "Item050 §§3,6,10,12"
+        ]
+      },
+      {
+        "requirement_id": "Item005 §§18–20",
+        "section": "Item005 §§18–20",
+        "component": "046 semantic tester and qualification",
+        "files": [
+          "050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md"
+        ],
+        "tests": [
+          "Source-to-test traceability review; runtime tests not run"
+        ],
+        "evidence": [
+          "Item050 §§6,11,12"
+        ]
+      },
+      {
+        "requirement_id": "Item005 §§8–9, 13–14 and 21",
+        "section": "Item005 §§8–9,13–14,21",
+        "component": "047 evidence, trust and security",
+        "files": [
+          "050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md"
+        ],
+        "tests": [
+          "Seven-gate and receipt-boundary design review; crypto tests not run"
+        ],
+        "evidence": [
+          "Item050 §§6–7,14"
+        ]
+      },
+      {
+        "requirement_id": "Item005 §§2, 11–13 and 19",
+        "section": "Item005 §§2,11–13,19",
+        "component": "048 data, memory and provenance",
+        "files": [
+          "050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md"
+        ],
+        "tests": [
+          "Source provenance/migration design review; storage tests not run"
+        ],
+        "evidence": [
+          "Item050 §§5–7,9,14"
+        ]
+      },
+      {
+        "requirement_id": "Item005 §§1, 5–7, 10 and 17",
+        "section": "Item005 §§1,5–7,10,17",
+        "component": "049 input, reasoning and workbench",
+        "files": [
+          "050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md"
+        ],
+        "tests": [
+          "Reasoning/menu/source mapping review; runtime tests not run"
+        ],
+        "evidence": [
+          "Item050 §§5–8,10,12"
+        ]
+      },
+      {
+        "requirement_id": "Item005 §23",
+        "section": "Item005 §23",
+        "component": "Sequential phase delivery",
+        "files": [
+          "050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md"
+        ],
+        "tests": [
+          "Phase-name/order check against Item005 §23"
+        ],
+        "evidence": [
+          "Item050 §10"
+        ]
+      }
+    ],
+    "governance_reason": "The change is a governance/source-integration register only. It defines candidate routing without implementing or changing runtime behaviour."
+  },
+  "validation": {
+    "source_repositories": "PASS — 13 substantive repositories inventoried from owner GitHub repository listing.",
+    "branch_refs": "PASS — 100 visible branch refs enumerated at the census point; branch census is recorded in Item050 Appendix A.",
+    "main_tree_inventory": "PASS — 13 selected default/main recursive trees read; each reported truncated=false.",
+    "branch_tree_audit": "PARTIAL — selected critical branch trees and files reviewed; all 100 branch trees not yet audited.",
+    "selected_source_readback": "PASS — selected STEST, opinion/reflection, ACTION02, ACTION13 r4, PRIME39, DRME, COG2, M2M, PCO, semantic-reasoner and menu files read from their pinned source refs.",
+    "source_selection": "DRAFT — candidates and limitations recorded; no source accepted for implementation without 044–049 review.",
+    "architecture_invariants": "PASS — document preserves 10 fields, 39 identities/positions, 41 ARC events, 128 domains, 15 families and MODE0/MODE1.",
+    "source_code_tests": "NOT_RUN — no source code executed.",
+    "migration_tests": "NOT_RUN — no source was imported or migrated.",
+    "independent_review": "NOT_SENT.",
+    "production_qualification": "NOT_PROVED / NOT_QUALIFIED.",
+    "repository_change_control": "PENDING exact PR head and hosted workflow result.",
+    "test_harness_cross_platform": "PENDING exact PR head; no STEST source changes."
+  },
+  "side_effects": [
+    "Created a short-lived governance working branch from exact current main commit 2642eb61b8599bfcfff69d2db7953f4c8bb52301.",
+    "Created Item050 and updated Items000, 001 and 006 plus the active CHG-037 manifest.",
+    "No external source repository, source branch or source directory was modified.",
+    "No source code, installer, training pipeline, PCO payload, benchmark or live system was executed.",
+    "No packages were installed and no secrets, encrypted vault plaintext, local drive or production data were accessed."
+  ],
+  "limitations": [
+    "The 100 visible branch refs were enumerated, but not every branch-specific recursive tree or file was audited.",
+    "One _tRaXiOm security-hardening branch tree read was unavailable in this pass.",
+    "Tree counts include tests, caches, logs, archives, backups and generated artefacts.",
+    "Selected source files have not been independently reviewed or function-level qualified.",
+    "No candidate source has been imported, tested in AxiomPrime or promoted.",
+    "Licence, ownership, third-party model/dataset rights and patent questions remain for their designated review process.",
+    "Item005 V2.0.0 remains operative; V2.1.0 remains unratified."
+  ],
+  "status": "ITEM_050_GOVERNANCE_REGISTER_CREATED; SOURCE_INVENTORY_PARTIAL; NO_CODE_IMPORTED; TESTS_NOT_RUN; MAIN_UNCHANGED"
+}

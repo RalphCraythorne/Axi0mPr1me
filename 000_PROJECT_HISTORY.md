@@ -30,6 +30,8 @@ Axi0mPr1me is the system being specified and built. The master specification def
 | 025 | Two-way Git controller source; not qualified |
 | 026–027 | Supplemental component test evidence SCE-001 and SCE-002; component-level only; not qualified |
 | 042 | PRIME v7.0.1 Termux run evidence; 14 synthetic TEST_ONLY controls; not production qualification |
+| 043 | Owner-supplied architecture requirements and external AI review prompt; candidate only, implementation NOT_TESTED |
+| 050 | Cross-repository source integration and migration register; governance/inventory only, no source code imported |
 
 ## 3. Version history
 
@@ -78,6 +80,7 @@ This is a one-time owner-directed reallocation. It is not standing permission to
 | 2026-12-22 | Correct Item 026 Document status line (SUBMITTED FOR OWNER REVIEW to OWNER ACCEPTED as component-level evidence only); append Item 006 section 2.5 | Stale label contradicted the recorded acceptance | PROPOSED — PENDING PULL REQUEST REVIEW |
 | 2026-12-25 | Add Item 042 Termux run evidence; update Items 000, 001, 006 and 009 | Preserve the owner's 14/14 synthetic TEST_ONLY run and its exact limitations without claiming PRIME qualification | APPENDED FOR PULL REQUEST REVIEW |
 | 2026-12-25 | Make the existing PRIME STEST Python harness cross-platform with OS confirmation/menu; correct the Windows bootstrap's stale next-number check | Make the existing semantic tester accessible on Windows, macOS, Linux and Termux without creating another numbered artefact | APPENDED FOR PULL REQUEST REVIEW |
+| 2026-12-26 | Add Item 050 as the normal sequential cross-repository source-integration register; inventory 13 primary source repositories and 100 branch refs; map candidates to 044–049 without adding canonical engines | A provenance-aware source and migration register is required before selecting/importing code from the many repositories and branches | GOVERNANCE-ONLY PROPOSAL; CODE IMPORT NOT_STARTED; TESTS NOT_RUN |
 
 ## 6.1. Additional V2.1.0 aggregation clarification
 
@@ -184,3 +187,11 @@ The owner also supplied a local Phase 2 evidence-path inventory under Z:\__P_R_O
 No Item 005 architecture content, runtime source code, local Z: data, external repository or production environment was changed by this governance decision.
 
 2026-12-26 branch setup receipt: created spec/mssv-next, phase/02-record-ledger and archive/source-corpus from the verified main baseline 508d371c808d37c90f77245de287e1f0b7c8fa3d. All three refs initially point to that same commit. The specification branch has no successor edit yet; the Phase 2 branch preserves the existing phase2-testonly and docs/phase2 baseline while owner-supplied local evidence remains NOT_IMPORTED/NOT_HASHED; the archive branch is only a preservation baseline and its inventory remains incomplete. No file was deleted, moved or rewritten by creating these refs.
+
+## 7. Item 050 — source integration and migration
+
+On 2026-12-26 the owner directed the integration of the supplied generic reasoner with the existing semantic tester and the broader ACTION, PRIME/PRIME39, CURN, DRME/Precog, GPRE, M2M, COG2, KLETOS, PCO, menu and supporting source lineages. The owner explicitly instructed use of main-level identity 050.
+
+Item 050 is one normal sequential governance document, not a seventh component branch or an additional canonical engine. It records the current 13-repository/100-branch census, source-tree counts, nested source collections, priority source files, candidate dispositions and an Item005 Phase 1–9 migration plan. All implementation is routed to the already allocated components 044–049. Source branches remain preserved and unchanged. This inventory does not claim a complete file-by-file audit of every branch or a completed code migration.
+
+At this baseline, no runtime source was imported, no legacy installer or model was executed, no tests were run for source candidates, no independent review was sent and no production capability was upgraded. Item006 CHG-037 is the detailed change and evidence record.

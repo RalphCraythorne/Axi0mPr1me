@@ -2,7 +2,7 @@
 
 **Item:** 001  
 **Purpose:** Sole authority for permanent file numbers, names, paths and the complete repository register.  
-**Effective revision:** 2026-12-22
+**Effective revision:** 2026-12-26
 
 ## 1. One global sequence
 
@@ -10,7 +10,7 @@ The main repository has one global sequential three-digit sequence. Each new mai
 
 A permanent component branch retains its main-level NNN identity. Its items use branch-local text IDs NNN.1, NNN.2, etc., filenames NNN.01_PURPOSE.EXT, NNN.02_PURPOSE.EXT, etc., and one subordinate NNN.00_PROJECT_REGISTER.json index. Branch-local identities do not consume main-level numbers and must never be allocated in main.
 
-Existing main-level identities 000–043 remain unchanged. The next allocation is 044. Do not copy folder numbers from ACTION or another source repository into the Axi0mPr1me main-level sequence.
+Existing main-level identities 000–050 remain unchanged. The next available allocation is 051. Do not copy folder numbers from ACTION or another source repository into the Axi0mPr1me main-level sequence.
 
 Item 001 is the sole main-level register. Item 002 is the one general operating/instruction authority. Item 005 is the normative PRIME architecture specification. Component implementation belongs on registered component branches. MSSV successor work belongs on a separate specification-development branch; main retains the last ratified specification until a successor is approved and merged.
 
@@ -106,8 +106,9 @@ Every managed text/source file uses the header in Item 002. It must distinguish 
 | 047 | AXIOM evidence, trust and security | MODE 0/1; seven-gate promotion; claim-bound receipts; Ed25519; reviewer independence; threat controls and PCO interfaces | ALLOCATED; component branch NOT_CREATED; production trust NOT_PROVED |
 | 048 | AXIOM data, memory and provenance | Ledger, append-only storage, function banks, KnowledgeStore, episodes, learning/forgetting, provenance, event/Merkle chains, checkpoints, replay/recovery | ALLOCATED; component branch NOT_CREATED; runtime qualification NOT_PROVED |
 | 049 | AXIOM input, reasoning and workbench | Ingestion, conversion, perception/multimodal, reasoning/calibration, planning/action, candidate workbench, CLI/UI/API | ALLOCATED; component branch NOT_CREATED; runtime qualification NOT_PROVED |
+| 050 | 050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md | Cross-repository source inventory, candidate selection, provenance, routing to 044–049 and staged migration plan; governance document only | CREATED ON WORK BRANCH; SOURCE REVIEW PARTIAL; CODE IMPORT NOT_STARTED; NOT_QUALIFIED |
 
-**Next available number:** 050, following the sequential allocations 044–049. No special 050–056 side-project range or 057–099 reserved block exists. Item 028 remains reserved and not created. Item 029 remains a separate provisional owner-authorised identity; it has not been reused or reconstructed. Recheck the register and complete Git tree before every allocation.
+**Next available number:** 051, following the sequential allocations 044–049. No special 050–056 side-project range or 057–099 reserved block exists. Item 028 remains reserved and not created. Item 029 remains a separate provisional owner-authorised identity; it has not been reused or reconstructed. Recheck the register and complete Git tree before every allocation.
 
 ## 7. Flat repository
 
@@ -348,15 +349,27 @@ The older programme's mobilisation, ingestion/preservation, forensic-audit and r
 
 **Archive branch:** archive/source-corpus is created from the main baseline as a preservation anchor for source inventories, archive manifests, source provenance and superseded source versions. The archive inventory is still incomplete; do not describe the branch as a fully verified archive yet. It has no new main-level component identity. No external repository or existing source branch is to be deleted or cleaned up by this decision.
 
+### 13.9 Item 050 — cross-repository source integration and migration register
+
+Item 050 is the normal sequential main-level document `050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md`. It is a governance/inventory document, not a permanent runtime component, engine identity or new ARC position.
+
+The pinned source census records 13 substantive source repositories and 100 visible branch refs. All 13 selected default/main trees were read from GitHub and reported `truncated=false`; all 100 branch refs were enumerated. Branch-specific tree review was selective, not exhaustive. Item 050 records exact branch names/heads, main-tree counts, nested source collections, selected file blob anchors, candidate dispositions and limits.
+
+The source inventory includes `tRaXiOm`, its embedded 30-workstream `_A_C_T_I_O_N_/`, the separate `_A_C_T_I_O_N_` repository, `_1_0__P_R_I_M_E_`, `_1_0__P_R_I_M_E__3_9_`, CURN, M2M, DRME/Precog, GPRE, COG2/COG_ITEMS, PCO, the semantic reasoner, opinion/reflection workflow and operator menus. The standalone ACTION repository and the embedded tRaXiOm ACTION tree are different inventories. AxiomPrime's own ACTION, DRME, COG2, M2M, PCO, PRIME10 and PRIME39 directories are partial source records, not complete imports.
+
+All source implementation work routes to the existing component branches 044–049. Priority candidate sources and limits are recorded in Item 050. The 39 canonical engines, 10 record fields, 41 ARC lifecycle events, 128 domains and 15 families remain unchanged. The 68 PRIME39 implementation classes are a pool to classify against the existing 39 identities, not additional canonical engines.
+
+Source repositories and source branches remain preserved. No source code was imported, no original source branch was changed, no installer or runtime was executed, tests were NOT_RUN, independent review is NOT_SENT and production qualification is NOT_PROVED.
+
 ## 14. Permanent project and work-branch registry
 
 Main is the canonical Axi0mPr1me integration branch. Component branches 044–049 are the permanent functional workstreams of the Axi0mPr1me system. Specification, phase-delivery and archive branches have distinct purposes and are not interchangeable. Do not create empty branches: a branch must have a scoped, non-empty deliverable and its own README/local index where applicable.
 
-Main HEAD read on 2026-12-26: 508d371c808d37c90f77245de287e1f0b7c8fa3d. Live remote refs determine current branch heads. NOT_CREATED entries are planned destinations, not existing refs.
+Main HEAD read on 2026-12-26: 2642eb61b8599bfcfff69d2db7953f4c8bb52301. Live remote refs determine current branch heads. NOT_CREATED entries are planned destinations, not existing refs.
 
 | Main ID | Branch | Purpose | Observed HEAD / base | State |
 |---:|---|---|---|---|
-| — | main | Canonical integration; retains ratified Item 005 V2.0.0 | 508d371c808d37c90f77245de287e1f0b7c8fa3d | CURRENT; PR #22 merged |
+| — | main | Canonical integration; retains ratified Item 005 V2.0.0 | 2642eb61b8599bfcfff69d2db7953f4c8bb52301 | CURRENT; PR #24 merged; V2.0.0 operative |
 | — | spec/mssv-next | Sole MSSV successor-authoring branch; amend Item 005 only, not a duplicate document | 508d371c808d37c90f77245de287e1f0b7c8fa3d | CREATED from ratified main baseline; no successor edit committed yet |
 | 044 | project/prime-runtime-core | Record contract, 39 canonical identities/positions, bindings, fields/domains and artefact interfaces | Create when first scoped deliverable is ready | ALLOCATED; NOT_CREATED |
 | 045 | project/arc-orchestrator | ARC ORC dispatch, 41-event lifecycle, aggregation, state/error, close/seal/recovery | Create when first scoped deliverable is ready | ALLOCATED; NOT_CREATED |
@@ -384,8 +397,9 @@ Main HEAD read on 2026-12-26: 508d371c808d37c90f77245de287e1f0b7c8fa3d. Live rem
 | — | work/axiomprime/001-register-reorg-20261226 | Superseded incorrect assistant draft assigning 050–056 to unrelated source lineages | 61df77b3cedc8047d70ff8c0d995021e1cd3426f | Do not merge; retain as audit |
 | — | work/axiomprime/044-project-creation-standard-20261226 | Superseded standalone Item 044 interpretation | e9ff03ed1c501252e13073f2e164ace70dd0bd70 | No PR; do not merge; retain as audit |
 | — | work/axiomprime/architecture-restructure-20261226 | Corrected AXIOM architecture/register restructure branch | Base 508d371c808d37c90f77245de287e1f0b7c8fa3d | Current governance review branch |
+| — | work/axiomprime/050-source-integration-20261226 | Short-lived governance-only delivery branch for Item 050 source inventory and migration register | Base 2642eb61b8599bfcfff69d2db7953f4c8bb52301; final HEAD recorded in CHG-037 | PR #25 DRAFT / OPEN; no source code imported; tests NOT_RUN |
 
-No reserved 050–056 project range is created. The earlier seven project/* source snapshots remain separate and unchanged; their earlier labels do not become Axi0mPr1me main-level project identities. The next identity after 049 is 050 only by normal sequence.
+No 050–056 category-specific project range is created. Item 050 is one normal sequential main-level document identity. The earlier seven project/* source snapshots remain separate and unchanged; their earlier labels do not become Axi0mPr1me main-level project identities. The next identity after 049 is 050 only by normal sequence.
 
 Only Item 005 is changed on spec/mssv-next. V2.0.0 remains operative on main until a successor is owner-ratified and merged. V2.1.0 cannot qualify implementation while unratified.
 
@@ -438,6 +452,6 @@ On 2026-12-26 the owner directed a coherent Axi0mPr1me component and phase archi
 
 This supersedes only the conflicting 2026-12-26 assistant draft allocation of 050–056 and its proposed special ranges. It does not delete the branches or change their contents. The wrong working branch and wrong standalone Item 044 draft remain retained as audit evidence and are not approved for merge.
 
-The next main-level identity after 049 is 050 by ordinary sequence only; no special project range is reserved.
+The next main-level identity after 050 is 051 by ordinary sequence only; no special project range is reserved.
 
 **End of Item 001.**
