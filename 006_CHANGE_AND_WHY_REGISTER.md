@@ -804,3 +804,7 @@ Checkout explicitly sets `persist-credentials: false`. The run logs confirm the 
 
 This rerun validates the hardened workflow on the same Phase 2 TEST_ONLY package. It does not expand the source's implementation scope or production qualification.
 
+### 2.30.4 Source-header traceability preflight
+
+The Phase 2 test module's header now carries both the descriptive Item 002 field labels and the exact machine-readable marker names required by `.github/workflows/repository-change-control.yml`: `MSSV_DOCUMENT`, `MSSV_VERSION`, `MSSV_STATUS`, `MSSV_SOURCE_REF`, `MSSV_SOURCE_BLOB`, `MSSV_REQUIREMENTS`, `COMPONENT_ID_AND_RESPONSIBILITY` and `IMPLEMENTATION_SCOPE`. This is metadata-only; no test logic or ledger implementation changed. The next PR-head change-control and Phase 2 CI runs will verify the complete branch diff.
+

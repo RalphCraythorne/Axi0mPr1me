@@ -193,3 +193,5 @@ No Item 005 architecture content, runtime source code, local Z: data, external r
 
 - 2026-12-26 — CHG-037 hardened workflow rerun: after pinning checkout v7.0.1, setup-python v7.1.0 and upload-artifact v7.0.2 to immutable commit SHAs and setting `persist-credentials: false`, GitHub Actions run `51999390697` completed SUCCESS on Windows Server 2022 and Ubuntu 24.04. Both environments passed all 17 tests, dependency install and `pip check`, TEST_ONLY self-check and temporary SQLite demo/read-back. The logs show the exact pinned action commit SHAs were used and no Node 20 deprecation warning. Artifacts were uploaded for both platforms. This validates the hardened workflow on the same TEST_ONLY code; production qualification remains NOT_QUALIFIED.
 
+- 2026-12-26 — CHG-037 governance-header alignment: added the exact machine-readable Item 005 traceability marker names required by the repository pull-request validator to the Phase 2 TEST_ONLY test module. This is metadata-only; no test assertion or ledger implementation changed. A new PR validation/Phase 2 CI run is required on the final branch head.
+

@@ -131,7 +131,8 @@
       "node20_deprecation_warning": false,
       "result": "PASS"
     },
-    "latest_commit": "afebfb27fe6141ac3e648b19956e7d66c46c2f95"
+    "latest_commit": "afebfb27fe6141ac3e648b19956e7d66c46c2f95",
+    "source_header_preflight": "PASS — Phase 2 test source carries all exact machine-readable MSSV traceability header markers required by repository-change-control.yml."
   },
   "side_effects": [
     "Creates/updates only the seven declared Git paths on phase/02-record-ledger.",
@@ -149,6 +150,7 @@
     "Owner-supplied local axiom_evidence bytes remain NOT_IMPORTED / NOT_HASHED / NOT_REVIEWED.",
     "First CI attempt failed 16/17 tests on both platforms; correction is not considered fixed until the next complete run passes.",
     "Successful source/test validation is run 51998575248 on commit 49ac22...; revised immutable action pins require a separate rerun.",
-    "The bounded Phase 2 TEST_ONLY suite has passed; production Phase 2 acceptance still awaits durable ARC event/hash-chain implementation, ratified hash framing and full §23.1 evidence."
+    "The bounded Phase 2 TEST_ONLY suite has passed; production Phase 2 acceptance still awaits durable ARC event/hash-chain implementation, ratified hash framing and full §23.1 evidence.",
+    "Final PR-head change-control and Phase 2 CI must still execute on the complete declared diff."
   ]
 }
