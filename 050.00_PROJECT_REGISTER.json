@@ -1,0 +1,74 @@
+{
+  "schema": "prime-branch-project-register/1.0",
+  "project_number": "050",
+  "project_name": "10-PRIME",
+  "purpose": "10-PRIME lineage: source architecture describes ten primary plus 39 subordinate components (49 coordinated components). It is a distinct source lineage, not the canonical Axi0mPr1me 39-engine authority.",
+  "canonical_branch": "project/10-prime",
+  "source_repository": "RalphCraythorne/Axi0mPr1me",
+  "source_main_commit": "508d371c808d37c90f77245de287e1f0b7c8fa3d",
+  "source_root": "_10__P_R_I_M_E_",
+  "migration_status_source": {
+    "path": "_10__P_R_I_M_E_/MIGRATION_STATUS.md",
+    "git_blob_sha": "dbb25004b124bd2c7474f01be8847c1ad3c3889d",
+    "size_bytes": 160,
+    "disposition": "REPOSITORY MIGRATION METADATA; its current meaning is carried in this branch register. Original bytes remain in main history until the separate source-folder cleanup PR."
+  },
+  "status": "BRANCH_SNAPSHOT_CREATED; MAIN_SOURCE_FOLDER_REMAINS_UNTIL_SEPARATE_CLEANUP_PR",
+  "governance_sources": {
+    "register": "https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/001_NUMBERING_AND_NAMING_STANDARD.md",
+    "operating_authority": "https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+    "prime_specification": "https://github.com/RalphCraythorne/Axi0mPr1me/blob/main/005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "source_main_commit": "508d371c808d37c90f77245de287e1f0b7c8fa3d",
+    "rule": "Read the current main version of Items 001, 002 and applicable MSSV before work; URLs are discovery pointers. Pin the exact fetched commit/blob in each change manifest."
+  },
+  "local_numbering": {
+    "text_reference": "50.1, 50.2, ...",
+    "filename_format": "050.01_PURPOSE.EXT",
+    "register_file": "050.00_PROJECT_REGISTER.json",
+    "main_number_consumption": "NONE — branch-local numbers do not consume additional main-level identities"
+  },
+  "items": [
+    {
+      "item_id": "50.1",
+      "filename": "050.01_AB0UT_PRO_OPINION_REFLECTION_README.md",
+      "source_path": "_10__P_R_I_M_E_/AB0UT_PRO_OPINION_REFLECTION_README.md",
+      "source_git_blob_sha": "e0fdcc7fa3e8c6fe60b6eebc96e87d08a1a888b5",
+      "size_bytes": 1594,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "50.2",
+      "filename": "050.02_PORTABLE_AND_CLEANUP_REVIEW.md",
+      "source_path": "_10__P_R_I_M_E_/PORTABLE_AND_CLEANUP_REVIEW.md",
+      "source_git_blob_sha": "30874e3721af48df487ec2f128757a37e732b14e",
+      "size_bytes": 7923,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "50.3",
+      "filename": "050.03_SOURCE_README.md",
+      "source_path": "_10__P_R_I_M_E_/README.md",
+      "source_git_blob_sha": "8f3403b1ef86ac97f58fe623f838fe7f3ad08ba6",
+      "size_bytes": 961,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    },
+    {
+      "item_id": "50.4",
+      "filename": "050.04_REPAIR_REPORT.md",
+      "source_path": "_10__P_R_I_M_E_/REPAIR_REPORT.md",
+      "source_git_blob_sha": "ac9c394d8d08e4b189ea34cf63a4f31cd345fdee",
+      "size_bytes": 3306,
+      "content_identity": "PRESERVED — same Git blob SHA"
+    }
+  ],
+  "new_control_files": [
+    "README.md",
+    "AGENTS.md"
+  ],
+  "branch_only_scope": true,
+  "limitations": [
+    "This is a source-lineage branch, not proof of PRIME runtime integration or qualification.",
+    "Source-folder removal from main is pending a separate owner-reviewed commit and pull request after branch read-back verification.",
+    "No runtime tests were run as part of this source relocation."
+  ]
+}
