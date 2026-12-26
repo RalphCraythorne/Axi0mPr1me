@@ -1,0 +1,121 @@
+{
+  "_file_header": {
+    "file_id": "046.00",
+    "canonical_filename": "046.00_PROJECT_REGISTER.json",
+    "project": "Axi0mPr1me / AXIOM",
+    "component_id": "046",
+    "component_key": "SEMANTIC-TESTER-QUALIFICATION",
+    "branch": "project/semantic-tester",
+    "version": "1.0.0",
+    "status": "INITIAL COMPONENT WORKSPACE; OWNER REVIEW REQUIRED",
+    "generated_by": "OpenAI ChatGPT GPT-6",
+    "created_date": "2026-12-26",
+    "specification": {
+      "path": "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+      "version": "2.0.0",
+      "status": "OWNER-RATIFIED",
+      "ref": "main",
+      "commit": "508d371c808d37c90f77245de287e1f0b7c8fa3d",
+      "blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560"
+    },
+    "authority": {
+      "item001": "PR #23 draft at e8d162b2b29a004c86616d4176e54c9268a7d933",
+      "item002": "PR #23 draft at e8d162b2b29a004c86616d4176e54c9268a7d933"
+    }
+  },
+  "schema": "axiom-component-branch-register/1.0",
+  "main_level_identity": "046",
+  "component_id": "SEMANTIC-TESTER-QUALIFICATION",
+  "component_name": "Semantic tester and qualification",
+  "branch": "project/semantic-tester",
+  "branch_base_commit": "e8d162b2b29a004c86616d4176e54c9268a7d933",
+  "governance_dependency": "Draft governance PR #23; component identity is proposed and should not be integrated into main before its governing register change is approved.",
+  "status": "SCAFFOLD_CREATED; SOURCE_RECONCILIATION_NOT_DONE; IMPLEMENTATION_NOT_STARTED; TESTS_NOT_RUN",
+  "purpose": "Requirement-driven PRIME semantic conformance and release qualification",
+  "mssv_coverage": {
+    "version": "2.0.0",
+    "status": "OWNER-RATIFIED",
+    "sections": "§§18–20, 23 Phase 9, Appendices C–F",
+    "requirement_scope": "Item 005 §§18–20, 23 Phase 9, Appendices C–F"
+  },
+  "boundaries": [
+    "Bind each test to a normative MSSV requirement and an exact source/release candidate.",
+    "Cover all 39 engine contracts/positions, 128 domains, 15 families, relevant domain/mode combinations and 41 lifecycle slots.",
+    "Test MODE 0/1 boundaries, seven-gate negatives, malformed/conflicting/unknown evidence, replay, lossless conversion and recovery.",
+    "Keep synthetic TEST_ONLY evidence separate from live-SUT, external benchmark and production evidence.",
+    "Use independent verifiers and preserve raw logs, failures, skips, timeouts and diagnostics."
+  ],
+  "source_candidates": [
+    {
+      "repo": "RalphCraythorne/Axi0mPr1me",
+      "branch": "main",
+      "commit": "508d371c808d37c90f77245de287e1f0b7c8fa3d",
+      "paths": [
+        "030_PRIME_STEST_SUITE_BOOTSTRAP.ps1",
+        "031_PRIME_STEST_SUITE_MSSV2.py",
+        "032_PRIME_STEST_CATALOGUE_MSSV2.json",
+        "033_PRIME_STEST_RECEIPT_VERIFIER_MSSV2.py",
+        "034_PRIME_STEST_SUITE_README_MSSV2.md",
+        "035_PRIME_STEST_UNIT_TESTS_MSSV2.py",
+        "036_PRIME_STEST_FIXTURE_ADAPTERS_MSSV2.py",
+        "037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py",
+        "038_PRIME_V7_0_1_TEST_SUITE.py",
+        "039_PRIME_V7_0_1_TEST_CATALOGUE.json",
+        "040_PRIME_V7_0_1_RECEIPT_VERIFIER.py",
+        "041_PRIME_V7_0_1_TEST_SUITE_README.md",
+        "042_PRIME_V7_0_1_TERMUX_RUN_EVIDENCE.md"
+      ],
+      "status": "CURRENT_REPOSITORY_SOURCES_PRESENT; NOT_RETESTED_BY_THIS_SCAFFOLD"
+    },
+    {
+      "repo": "RalphCraythorne/_A_C_T_I_O_N_",
+      "branch": "main",
+      "commit": "1488595a38ccb6b1c5930276d8ad9f111a3a7ce6",
+      "paths": [
+        "08_TESTS_AND_QUALIFICATION/",
+        "13_REASONING_CAPABILITIES/"
+      ],
+      "status": "SOURCE_COLLECTION_NOT_IMPORTED"
+    },
+    {
+      "repo": "RalphCraythorne/_1_0__P_R_I_M_E__3_9_",
+      "branch": "main",
+      "commit": "8b194457e9c9490051bfd49d0d757320cb4fafb17c4865d039c5b3825e2076e9",
+      "paths": [
+        "prime39/tests/"
+      ],
+      "status": "SOURCE_CANDIDATE_NOT_IMPORTED"
+    }
+  ],
+  "local_items": [
+    {
+      "id": "046.01",
+      "path": "046.01_README.md",
+      "purpose": "Component charter, responsibilities, MSSV coverage and source-candidate inventory",
+      "status": "PRESENT"
+    },
+    {
+      "id": "046.02",
+      "path": "046.02_STATUS_AND_NEXT_ACTION.md",
+      "purpose": "Current state, risks and ordered next actions",
+      "status": "PRESENT"
+    }
+  ],
+  "dependencies": [
+    "Item 001 master register",
+    "Item 002 unified operating authority",
+    "Item 005 MSSV V2.0.0",
+    "PR #23 governance review"
+  ],
+  "qualification": {
+    "implementation": "NOT_STARTED",
+    "runtime_tests": "NOT_RUN",
+    "independent_review": "NOT_SENT",
+    "production": "NOT_QUALIFIED"
+  },
+  "non_claims": [
+    "No source code has been integrated by this scaffold.",
+    "No source candidate is deemed canonical or compatible merely because it is listed.",
+    "No MSSV requirement is treated as implemented without code, test and evidence traceability."
+  ]
+}
