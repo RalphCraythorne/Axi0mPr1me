@@ -775,3 +775,32 @@ Artifacts are retained by GitHub Actions for 30 days from upload. The run passes
 
 **Limitations unchanged:** no owner-local Windows Step B execution; Item 028 remains RESERVED — NOT CREATED; owner-supplied local `axiom_evidence` bytes remain NOT_IMPORTED / NOT_HASHED / NOT_REVIEWED; hash framing remains unratified; the source does not yet append and verify the durable ARC event/hash chain required by Item 005 §23.1; production remains NOT_QUALIFIED.
 
+### 2.30.3 Hardened workflow rerun — PASS
+
+**Commit:** `afebfb27fe6141ac3e648b19956e7d66c46c2f95`  
+**GitHub Actions run:** `51999390697`  
+**Platforms:** Windows Server 2022 and Ubuntu 24.04.
+
+The workflow now pins the exact action commits:
+- `actions/checkout`: `3d3c42e5aac5ba805825da76410c181273ba90b1` (v7.0.1)
+- `actions/setup-python`: `6d4fd22b20465ccc0f7354476588e8df7c9ca0e0` (v7.1.0)
+- `actions/upload-artifact`: `cf430e030ddbb5b0abf93d22962f4752f3646cd9` (v7.0.2)
+
+Checkout explicitly sets `persist-credentials: false`. The run logs confirm the actions executed at the expected SHAs. There is no Node 20 deprecation warning in either job log.
+
+| Check | Windows | Ubuntu |
+|---|---|---|
+| Immutable action pins / checkout credential persistence disabled | PASS | PASS |
+| Hash-locked dependency installation and `pip check` | PASS | PASS |
+| pytest | PASS — 17/17 | PASS — 17/17 |
+| TEST_ONLY self-check | PASS | PASS |
+| Temporary SQLite demo/read-back | PASS | PASS |
+| Evidence upload | PASS | PASS |
+
+| Platform | Artifact ID | SHA-256 |
+|---|---:|---|
+| Windows Server 2022 | `17931933187` | `70a295c74339a66310acc26d00575a6f61cbd3c0dda60e2171769567bc7cfa46` |
+| Ubuntu 24.04 | `17932446200` | `69900199bfb20472c915c8d35f9bc353ec4e5729f3bd45bb6acb4ca5b8ce262f` |
+
+This rerun validates the hardened workflow on the same Phase 2 TEST_ONLY package. It does not expand the source's implementation scope or production qualification.
+

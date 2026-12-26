@@ -310,4 +310,11 @@ The two Phase 2 source branches contained matching code/test file contents apart
 
 **What this does not prove:** this does not qualify the production PRIME runtime, establish a frozen production schema/hash format, implement ARC event persistence or a durable event/hash chain, prove crash recovery or cross-process guarantees beyond the named tests, prove MODE 1 promotion, or complete Item 005 §23.1. Local Step B remains BLOCKED by the existing Item 002 §14.3 control because Item 028 remains reserved. The owner-supplied local Phase 2 evidence remains NOT_IMPORTED / NOT_HASHED / NOT_REVIEWED. Overall Phase 2 remains PARTIAL / TEST_ONLY and production remains NOT_QUALIFIED.
 
+### 18.1 Hardened workflow rerun — 2026-12-26
+
+The workflow hardening was itself executed on commit `afebfb27fe6141ac3e648b19956e7d66c46c2f95`, run `51999390697`. Both Windows Server 2022 and Ubuntu 24.04 completed successfully. Both ran 17/17 pytest tests; the hash-locked install and pip check, TEST_ONLY self-check, temporary SQLite demo/read-back and evidence upload all passed. The workflow used immutable action commit SHAs for checkout, setup-python and upload-artifact, and checkout declared `persist-credentials: false`. Logs contain no Node 20 deprecation warning.
+
+Artifacts: Windows ID `17931933187`, SHA-256 `70a295c74339a66310acc26d00575a6f61cbd3c0dda60e2171769567bc7cfa46`; Ubuntu ID `17932446200`, SHA-256 `69900199bfb20472c915c8d35f9bc353ec4e5729f3bd45bb6acb4ca5b8ce262f`.
+
+The overall Phase 2 status remains PARTIAL / TEST_ONLY because the implementation still lacks the durable ARC event/hash chain and full Item 005 §23.1 acceptance; local Step B remains BLOCKED and production remains NOT_QUALIFIED.
 

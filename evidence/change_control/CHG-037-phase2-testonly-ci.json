@@ -90,7 +90,7 @@
     "local_step_b": "BLOCKED / NOT_RUN; Item 028 remains reserved.",
     "production": "NOT_QUALIFIED.",
     "test_correction": "The test compares digest triplets for the same committed ten-field record while varying only external metadata; no production ledger/hash algorithm changed.",
-    "workflow_security": "Workflow revision uses immutable commit SHA pins for checkout v7.0.1, setup-python v7.1.0 and upload-artifact v7.0.2; checkout persist-credentials=false. A CI rerun after this workflow-only hardening is pending.",
+    "workflow_security": "PASS — workflow uses immutable action commit SHAs and checkout persist-credentials=false; confirmed from run 51999390697 logs.",
     "evidence_artifacts": {
       "windows": {
         "artifact_id": 17931389253,
@@ -100,7 +100,38 @@
         "artifact_id": 17931089330,
         "sha256": "b9d3802a2b0ccb4c840119e9d2815e42d0f9d972ffb17bd4bcb5f837d515a209"
       }
-    }
+    },
+    "hardened_workflow_rerun": {
+      "run_id": 51999390697,
+      "commit": "afebfb27fe6141ac3e648b19956e7d66c46c2f95",
+      "platforms": {
+        "windows": {
+          "runner": "windows-2022",
+          "pytest": "17/17 PASS",
+          "self_check": "PASS",
+          "sqlite_demo": "PASS",
+          "artifact_id": 17931933187,
+          "artifact_sha256": "70a295c74339a66310acc26d00575a6f61cbd3c0dda60e2171769567bc7cfa46"
+        },
+        "ubuntu": {
+          "runner": "ubuntu-24.04",
+          "pytest": "17/17 PASS",
+          "self_check": "PASS",
+          "sqlite_demo": "PASS",
+          "artifact_id": 17932446200,
+          "artifact_sha256": "69900199bfb20472c915c8d35f9bc353ec4e5729f3bd45bb6acb4ca5b8ce262f"
+        }
+      },
+      "action_commit_pins": {
+        "checkout": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+        "setup_python": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+        "upload_artifact": "cf430e030ddbb5b0abf93d22962f4752f3646cd9"
+      },
+      "checkout_persist_credentials": false,
+      "node20_deprecation_warning": false,
+      "result": "PASS"
+    },
+    "latest_commit": "afebfb27fe6141ac3e648b19956e7d66c46c2f95"
   },
   "side_effects": [
     "Creates/updates only the seven declared Git paths on phase/02-record-ledger.",
@@ -117,6 +148,7 @@
     "The local Step B script remains blocked under Item 002 §14.3.",
     "Owner-supplied local axiom_evidence bytes remain NOT_IMPORTED / NOT_HASHED / NOT_REVIEWED.",
     "First CI attempt failed 16/17 tests on both platforms; correction is not considered fixed until the next complete run passes.",
-    "Successful source/test validation is run 51998575248 on commit 49ac22...; revised immutable action pins require a separate rerun."
+    "Successful source/test validation is run 51998575248 on commit 49ac22...; revised immutable action pins require a separate rerun.",
+    "The bounded Phase 2 TEST_ONLY suite has passed; production Phase 2 acceptance still awaits durable ARC event/hash-chain implementation, ratified hash framing and full §23.1 evidence."
   ]
 }
