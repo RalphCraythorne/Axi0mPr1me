@@ -1,0 +1,172 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-038",
+  "project_id": "PRIME-INTEGRATED-APPLICATION",
+  "working_branch": "work/axiomprime/044-theory-one-register-phase-only-20261226",
+  "base_commit": "dcff4cea284f018d1bb856d5b3dffdcb5e14b845",
+  "declared_changed_paths": [
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
+    "AGENTS.md",
+    "CONSOLIDATION_STATUS.md",
+    "SOURCE_INVENTORY.md",
+    "044_THEORY_AND_FORMAL_FOUNDATIONS_REGISTER.md",
+    "045_SOURCE_INTEGRATION_AND_PHASE_DELIVERY_PLAN.md",
+    "evidence/change_control/CHG-038-one-register-phase-only.json",
+    "archive/superseded-component-branch-scaffolds/README.md",
+    "archive/superseded-component-branch-scaffolds/047.00_PROJECT_REGISTER.json",
+    "archive/superseded-component-branch-scaffolds/047.01_README.md",
+    "archive/superseded-component-branch-scaffolds/047.02_STATUS_AND_NEXT_ACTION.md",
+    "047.00_PROJECT_REGISTER.json",
+    "047.01_README.md",
+    "047.02_STATUS_AND_NEXT_ACTION.md"
+  ],
+  "owner_direction": "One integrated PRIME application; one global sequential main-level document register; only the active MSSV phase uses a development branch; phase-local PP.n identities; Theory is on the main register.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "UPDATED",
+      "reason": "Append-only history records owner direction, 044/045 allocations, superseded component model, theory inventory and source security gate."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Reallocates former 044–049 component branch identities, adds Theory 044 and plan 045, removes permanent component branch model and records phase-only branch policy."
+    },
+    "002": {
+      "status": "UPDATED",
+      "reason": "Operating authority now requires one main register, one application, phase-only branches and PP.n phase-local numbering."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "Owner-ratified MSSV V2.0.0 remains unchanged. The phase sequence and architecture remain authoritative."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Records CHG-038 rationale, source/security blockers, reallocation, branch dispositions and validation boundaries."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No independent review instructions changed."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No independent review submission or owner review decision is created by this change."
+    },
+    "009": {
+      "status": "UPDATED",
+      "reason": "Records current Phase 1, Phase 2, Theory, source migration and production qualification status."
+    }
+  },
+  "mssv_traceability": {
+    "specification_path": "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "specification_ref": "origin/main",
+    "specification_commit": "dcff4cea284f018d1bb856d5b3dffdcb5e14b845",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "specification_version": "2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "scope": "DOCUMENTATION/GOVERNANCE ONLY",
+    "requirement_map": [
+      {
+        "requirement_id": "MSSV-DOC-REGISTER",
+        "section": "Item 001 §§1–8",
+        "component": "Main-level sequential document register",
+        "files": [
+          "001_NUMBERING_AND_NAMING_STANDARD.md",
+          "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md"
+        ],
+        "tests": [
+          "Register/filename static review",
+          "PR change-control exact-path validation"
+        ],
+        "evidence": [
+          "PR diff",
+          "CHG-038 manifest"
+        ]
+      },
+      {
+        "requirement_id": "MSSV-SOURCE-PROVENANCE",
+        "section": "§19; Item 044",
+        "component": "Theory source catalogue",
+        "files": [
+          "044_THEORY_AND_FORMAL_FOUNDATIONS_REGISTER.md"
+        ],
+        "tests": [
+          "Source commit/blob read-back",
+          "Row count reconciliation"
+        ],
+        "evidence": [
+          "Pinned CURN blob SHAs",
+          "Item 044 inventory"
+        ]
+      },
+      {
+        "requirement_id": "MSSV-PHASE-SEQUENCE",
+        "section": "§23",
+        "component": "Phase-only delivery control",
+        "files": [
+          "045_SOURCE_INTEGRATION_AND_PHASE_DELIVERY_PLAN.md",
+          "001_NUMBERING_AND_NAMING_STANDARD.md",
+          "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md"
+        ],
+        "tests": [
+          "Branch/ref and PR inspection",
+          "Phase status audit"
+        ],
+        "evidence": [
+          "Git branch list",
+          "Phase CI runs"
+        ]
+      },
+      {
+        "requirement_id": "MSSV-SECURITY-MIGRATION-GATE",
+        "section": "§14, §19, §20–22",
+        "component": "Source security/provenance gate",
+        "files": [
+          "045_SOURCE_INTEGRATION_AND_PHASE_DELIVERY_PLAN.md",
+          "CONSOLIDATION_STATUS.md",
+          "SOURCE_INVENTORY.md"
+        ],
+        "tests": [
+          "Owner-reported Gitleaks result recorded; classification pending"
+        ],
+        "evidence": [
+          "Local redacted gitleaks report path supplied by owner; not available to this Git review"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "base_commit": "dcff4cea284f018d1bb856d5b3dffdcb5e14b845",
+    "branch_at_preparation": "work/axiomprime/044-theory-one-register-phase-only-20261226",
+    "specification_blob_verified": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "curn_theory_commit": "00230b807aa5a0120fa5c522d75b031f7db8ecba",
+    "theory_raw_rows": 79,
+    "theory_distinct_names_before_reviewed_deduplication": 78,
+    "component_branch_refs_preserved": true,
+    "no_source_code_imported": true,
+    "no_source_repository_modified": true,
+    "no_runtime_code_changed": true,
+    "gitleaks": "OWNER_REPORTED — Gitleaks 8.30.1 scanned ~1.15 GB and found 289 findings; report not inspected by this review; findings untriaged; full Git history scan not evidenced.",
+    "document_reading": "PARTIAL — principal governing documents and selected source files read; full 113-document line-by-line review not completed.",
+    "tests": "NOT_RUN — documentation/governance-only change; CI change-control required.",
+    "merge_status": "PENDING"
+  },
+  "side_effects": [
+    "Creates two numbered main-level documents on a working branch.",
+    "Updates Items 000, 001, 002, 006 and 009; updates AGENTS.md, consolidation/source inventory files and CHG manifest.",
+    "Moves three superseded 047 scaffold files into a clearly marked archive directory; exact contents are preserved.",
+    "Deletes only the three root-level copies whose bytes are also added unchanged under the archive directory.",
+    "Does not delete or rewrite any branch or source repository."
+  ],
+  "limitations": [
+    "No source code or Theory CSV data is imported.",
+    "Gitleaks findings remain untriaged and source migration is blocked.",
+    "Source licences and ownership are not yet verified.",
+    "Phase 1 is not qualified; Phase 2 is partial/test-only; phases 3–9 have not started.",
+    "The full line-by-line audit of all 113 document/data/config files is incomplete.",
+    "PR checks and final merge are pending."
+  ]
+}
