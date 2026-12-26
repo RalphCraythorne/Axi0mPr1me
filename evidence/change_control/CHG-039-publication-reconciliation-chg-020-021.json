@@ -7,6 +7,7 @@
   "base_commit": "dcff4cea284f018d1bb856d5b3dffdcb5e14b845",
   "declared_changed_paths": [
     "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
     "006_CHANGE_AND_WHY_REGISTER.md",
     "evidence/change_control/CHG-039-publication-reconciliation-chg-020-021.json"
   ],
@@ -17,8 +18,8 @@
       "reason": "Adds a chronological record that the two historical change publications were reconciled and read back."
     },
     "001": {
-      "status": "NOT_AFFECTED",
-      "reason": "No numbered file, filename, path, identity or register allocation changes."
+      "status": "UPDATED",
+      "reason": "Adds a register-maintenance note as required by repository change-control when existing numbered root documents 000 and 006 are changed; confirms §6 has no identity or filename allocation change."
     },
     "002": {
       "status": "NOT_AFFECTED",
@@ -100,14 +101,25 @@
       "relevant_divergent_history_branches_preserved": true
     },
     "software_tests": "NOT_RUN — documentation-only publication reconciliation; no Step A/B or PRIME tests run.",
-    "merge_status": "PENDING"
+    "merge_status": "PENDING",
+    "change_control_initial_run": {
+      "run_id": 52007273377,
+      "result": "FAIL",
+      "reason": "The repository validator treats existing numbered root documents 000 and 006 as numbered-file changes and requires Item 001 in the PR diff.",
+      "corrective_action": "Item 001 §8 now records the no-allocation register-maintenance note. The complete register and next available number remain unchanged.",
+      "rerun": "PENDING"
+    },
+    "no_identity_change": true,
+    "main_register_section6_changed": false,
+    "next_available_main_number": 50
   },
   "side_effects": [
     "Appends two publication reconciliation addenda to Item 006.",
     "Appends one reconciliation event to Item 000.",
     "Creates one evidence manifest for CHG-039.",
     "Does not edit the original CHG-020 or CHG-021 entries.",
-    "Does not change Item 001, Item 002, Item 005, Items 007–009, any branch, source file, test, capability or qualification status."
+    "Does not change Item 001, Item 002, Item 005, Items 007–009, any branch, source file, test, capability or qualification status.",
+    "Adds an Item 001 register-maintenance note solely because the repository change-control validator requires Item 001 when numbered root files are changed; no register allocation changes."
   ],
   "limitations": [
     "The 2026-12-23 branch-count figures in CHG-021-A are retained as historical observations and were not independently re-established by the 2026-12-26 review.",

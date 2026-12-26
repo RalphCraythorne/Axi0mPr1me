@@ -119,6 +119,8 @@ Every register change must have a matching Item 000 history entry and Item 006 r
 
 Branch-aware register check: before every allocation or identity change, inspect the target branch and every remote branch tip and recursive tree. Check branch-specific additions, removals, renames, reserved numbers and same-purpose candidates. A number or filename collision on any live or unresolved branch must be investigated before allocation. Record the branch and commit evidence and the disposition of relevant conflicts in Item 006. Do not treat an old branch's lower next-number value as current authority; the target branch's register governs allocation after branch conflicts are resolved. Never silently merge, cherry-pick, delete or discard branch content.
 
+**2026-12-26 — CHG-039 publication-reconciliation maintenance:** Item 000 and Item 006 receive append-only publication records for previously merged CHG-020 and CHG-021. This note is included because repository change-control requires Item 001 when a numbered root document is changed. No main-level identity, filename, path, status or allocation is added, removed, renamed or reallocated. The complete register in §6 is unchanged; the next available number remains 050.
+
 
 
 

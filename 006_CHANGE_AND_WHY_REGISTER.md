@@ -860,11 +860,12 @@ PR run `52000117869` failed at the MSSV source-ref lookup because the workflow c
 ### CHG-039 publication scope and companion-record disposition
 
 - **Changed files:** Item 000 (chronological reconciliation entry), Item 006 (the two append-only publication addenda), and the CHG-039 evidence manifest.
-- **Item 001:** NOT_AFFECTED — no new numbered document or identity was allocated.
+- **Item 001:** UPDATED — this register-maintenance note records that no number, filename, path, status or allocation changed; the §6 register itself is unchanged.
 - **Item 002:** NOT_AFFECTED — no operating rule or Step A/Step B control was changed.
 - **Item 005:** NOT_AFFECTED — no specification or requirement changed.
 - **Items 007 and 008:** NOT_AFFECTED — no reviewer instruction, review submission or owner review decision changed.
 - **Item 009:** NOT_AFFECTED — no capability or qualification status changed.
+- **Change-control validation:** Initial PR run `52007273377` failed because the repository validator requires Item 001 whenever any existing three-digit-prefixed root document is changed. Item 001 now contains the maintenance note above; the complete §6 register and next number remain unchanged. A fresh PR run is required.
 - **Tests:** Documentation-only; no Step A, Step B, Python, pytest, self-check, demo or PRIME software test was run.
 - **Branch disposition:** All 32 remote branch refs were enumerated. Their 28 unique tip commits had complete, non-truncated recursive trees. Relevant divergent history/register branches were compared and inspected for duplicate CHG-020-A/CHG-021-A entries. Older branch versions remain unmerged and preserved; no branch was deleted, rewritten, cherry-picked or merged by CHG-039.
 - **Publication status at this record's creation:** Pending review and merge of the CHG-039 pull request. Its final publication identity must be recorded by a later append-only reconciliation if required.
