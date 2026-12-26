@@ -38,7 +38,7 @@
 # MSSV_DOCUMENT: 005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md
 # MSSV_VERSION: 2.0.0
 # MSSV_STATUS: OWNER-RATIFIED
-# MSSV_SOURCE_REF: main@2642eb61b8599bfcfff69d2db7953f4c8bb52301
+# MSSV_SOURCE_REF: origin/main@2642eb61b8599bfcfff69d2db7953f4c8bb52301
 # MSSV_SOURCE_BLOB: 8a8092832c03beede824cbdabad4cafe354cb560
 # MSSV_REQUIREMENTS: Item 005 §23 Phase 2; §23.1 record, sequence, append-only ledger, read-back and integrity verification
 # COMPONENT_ID_AND_RESPONSIBILITY: PRIME-PHASE2-TESTONLY — test oracle for canonical record and metadata hash separation

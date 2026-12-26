@@ -195,3 +195,5 @@ No Item 005 architecture content, runtime source code, local Z: data, external r
 
 - 2026-12-26 — CHG-037 governance-header alignment: added the exact machine-readable Item 005 traceability marker names required by the repository pull-request validator to the Phase 2 TEST_ONLY test module. This is metadata-only; no test assertion or ledger implementation changed. A new PR validation/Phase 2 CI run is required on the final branch head.
 
+- 2026-12-26 — CHG-037 PR check correction: repository change-control run `52000117869` found that the workflow runner fetches remote branches as `origin/main` and does not create a local `main` ref. The source-ref lookup therefore failed even though the declared Item 005 blob SHA was correct. CHG-037 now cites `origin/main` consistently in the manifest and machine-readable test header. This is a traceability-reference correction only; the test logic and ledger implementation are unchanged. PR checks must rerun.
+

@@ -808,3 +808,7 @@ This rerun validates the hardened workflow on the same Phase 2 TEST_ONLY package
 
 The Phase 2 test module's header now carries both the descriptive Item 002 field labels and the exact machine-readable marker names required by `.github/workflows/repository-change-control.yml`: `MSSV_DOCUMENT`, `MSSV_VERSION`, `MSSV_STATUS`, `MSSV_SOURCE_REF`, `MSSV_SOURCE_BLOB`, `MSSV_REQUIREMENTS`, `COMPONENT_ID_AND_RESPONSIBILITY` and `IMPLEMENTATION_SCOPE`. This is metadata-only; no test logic or ledger implementation changed. The next PR-head change-control and Phase 2 CI runs will verify the complete branch diff.
 
+### 2.30.5 PR change-control ref correction
+
+PR run `52000117869` failed at the MSSV source-ref lookup because the workflow checks out remote refs into `origin/*` and does not create a local `main` ref. The declared Item 005 blob SHA was correct, but the branch name was not resolvable in that CI checkout. CHG-037 now uses `origin/main` for `mssv_traceability.specification_ref` and in the source's exact `MSSV_SOURCE_REF` header marker. The base commit remains `2642eb61b8599bfcfff69d2db7953f4c8bb52301`; the Item 005 blob remains unchanged. This change is reference metadata only. New change-control and Phase 2 PR checks are required.
+

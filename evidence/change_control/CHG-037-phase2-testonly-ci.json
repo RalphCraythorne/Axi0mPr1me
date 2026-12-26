@@ -52,7 +52,7 @@
   },
   "mssv_traceability": {
     "specification_path": "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
-    "specification_ref": "main",
+    "specification_ref": "origin/main",
     "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
     "specification_version": "2.0.0",
     "specification_status": "OWNER-RATIFIED",
@@ -132,7 +132,9 @@
       "result": "PASS"
     },
     "latest_commit": "afebfb27fe6141ac3e648b19956e7d66c46c2f95",
-    "source_header_preflight": "PASS — Phase 2 test source carries all exact machine-readable MSSV traceability header markers required by repository-change-control.yml."
+    "source_header_preflight": "PASS — Phase 2 test source carries all exact machine-readable MSSV traceability header markers required by repository-change-control.yml.",
+    "change_control_pr_run_52000117869": "FAIL — runner checked out remote branch refs as origin/main, so local ref 'main' was unavailable to git rev-parse. Corrective change: use origin/main as the MSSV specification ref; blob SHA remains the same and base commit remains main HEAD 2642eb61b8599bfcfff69d2db7953f4c8bb52301.",
+    "change_control_ref_correction": "The workflow fetches refs/heads/* into refs/remotes/origin/*. The manifest and changed source header now cite origin/main explicitly."
   },
   "side_effects": [
     "Creates/updates only the seven declared Git paths on phase/02-record-ledger.",
@@ -151,6 +153,7 @@
     "First CI attempt failed 16/17 tests on both platforms; correction is not considered fixed until the next complete run passes.",
     "Successful source/test validation is run 51998575248 on commit 49ac22...; revised immutable action pins require a separate rerun.",
     "The bounded Phase 2 TEST_ONLY suite has passed; production Phase 2 acceptance still awaits durable ARC event/hash-chain implementation, ratified hash framing and full §23.1 evidence.",
-    "Final PR-head change-control and Phase 2 CI must still execute on the complete declared diff."
+    "Final PR-head change-control and Phase 2 CI must still execute on the complete declared diff.",
+    "PR change-control run 52000117869 failed because the runner resolves origin/main rather than main; this is corrected in the latest manifest and test-source header and requires a new PR run."
   ]
 }
