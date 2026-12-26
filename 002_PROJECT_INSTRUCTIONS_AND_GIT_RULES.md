@@ -14,13 +14,13 @@
 
 ## 1. Purpose and boundary
 
-This file is the generic project-creation, file/script, local-execution, Git, testing, evidence and publication operating authority. It does NOT define PRIME's technical architecture. Item 005 is the normative PRIME architecture authority. Item 001 controls permanent main-level identities, permanent project branches and branch-local numbering. Item 000 records history. Item 006 records changes and reasons. Section 19 makes use of the applicable owner-ratified MSSV mandatory for all code work.
+This file is the generic project-creation, file/script, local-execution, Git, testing, evidence and publication operating authority. It does NOT define PRIME's technical architecture. Item 005 is the normative PRIME architecture authority. Item 001 controls the single global main-level document sequence and the short-lived phase-branch lifecycle. Item 000 records history. Item 006 records changes and reasons. Section 19 makes use of the applicable owner-ratified MSSV mandatory for all code work.
 
 ## 2. Non-negotiable rules
 
 1. Read the current Git branch, Item 001 and this file before creating or changing a managed file.
 2. Read the actual repository tree. Never guess the next number.
-3. Use one global three-digit sequence for main-level entries. A permanent project branch retains its main-level number; items inside that branch use its local NNN.NN sequence under Item 001. Dotted branch-local numbers never consume main-level numbers.
+3. Use one global three-digit sequence for permanent main-level documents. Implementation work uses only the currently active phase branch; its files use local PP.1, PP.2, PP.3 identities. Phase-local identities never consume main-level numbers. There are no permanent component/project branches.
 4. Use the exact Item 001 filename format.
 5. Every file has a complete, truthful header.
 6. Every script explains its purpose, stages, inputs, outputs, side effects and failure behaviour in comments.
@@ -32,7 +32,7 @@ This file is the generic project-creation, file/script, local-execution, Git, te
 12. Never overwrite, delete, reset, clean or force-push over user work.
 13. If a required source, path, number, authority, test or remote state is unavailable, stop.
 14. Never report an action complete without evidence.
-15. Item 001 is the single authoritative main register for managed files, main-level projects, permanent project branches, findings, run routes and evidence. Each permanent project branch may have one NNN.00_PROJECT_REGISTER.json local index for only that branch's NNN.NN items. The local index is subordinate to Item 001 and is not a second main project register.
+15. Item 001 is the single authoritative main register for managed documents, one integrated PRIME application, active phase branches, findings, run routes, source lineages and evidence. Do not create permanent component/project branches or branch-local NNN.00_PROJECT_REGISTER.json files. Phase-local PP.n file identities are subordinate to Item 001's phase registry and do not create a second project register.
 16. Item 000, Item 006 and Item 008 remain specialised append-only history, change and independent-review records. They record different event types and do not create competing project inventories.
 
 ## 3. Create a script by pasting into PowerShell
@@ -42,7 +42,7 @@ The owner must be able to create a script by copying a ready-to-run PowerShell b
 A compliant paste-and-run generator MUST:
 1. Confirm the current directory is inside the intended repository.
 2. Read the current branch and remote state.
-3. Read Item 001 from the target branch. For a main-level entry, identify the next available main-level number. For an item within a permanent project branch, read its NNN.00 register and identify the next local dotted number.
+3. Read Item 001 from the target branch. For a stable main-level document, identify the next available three-digit number. For active phase work, verify the currently active phase branch and allocate the next PP.n identity from that phase's existing files and manifest; do not create NNN.00 project registers.
 4. Check the full Git tree for collisions and reserved identities.
 5. Build the filename from that number and a clear purpose.
 6. Write the generated script to its final local path.
@@ -63,10 +63,10 @@ If the register, remote or branch cannot be read, stop before allocating a numbe
 Use Item 001:
 - Main-level file: `NNN_PURPOSE_ACRONYM.EXT`
 - Main-level file tied to a specification: `NNN_PURPOSE_MSSVn.EXT`
-- Project-branch item: `NNN.NN_PURPOSE_ACRONYM.EXT`
-- Branch-local register: `NNN.00_PROJECT_REGISTER.json`
+- Active phase-branch item: `PP.n_PURPOSE_ACRONYM.EXT`
+- No permanent component/project branch register or `NNN.00_PROJECT_REGISTER.json` is used.
 
-Main-level identities use three digits. A permanent project branch retains its main-level identity; its own items use a two-digit local sequence after the dot. Use uppercase purpose words and one underscore after the complete identity. A generated group reserves all required main or branch-local numbers serially before writing. No two distinct items within the same numbering scope share an identity. Dotted branch-local identities must never be allocated in main.
+Main-level documents use one global three-digit sequence. Phase-local implementation files use PP.n, where PP is the two-digit phase number and n is the next integer within that phase branch. Use uppercase purpose words and one underscore after the complete identity. A generated group reserves all required numbers serially before writing. No two distinct items within the same numbering scope share an identity. Phase-local identities must never be allocated in the main-level register.
 
 ## 5. Mandatory file header
 
@@ -830,7 +830,7 @@ The PRIME STEST Python harness is Item 031. Its generic menu is part of that exi
 
 
 
-## 18. AI-assisted code production, review, automation and permanent project branches — mandatory
+## 18. AI-assisted code production, review, automation and phase-only branches — mandatory
 
 Applies to the owner, every AI agent, code generator, reviewer and automation workflow contributing code or code-related documentation to this repository. It does not authorise production operations.
 
@@ -857,7 +857,7 @@ Every PR/change campaign includes one JSON change manifest under `evidence/chang
 
 ### 18.8 Permanent branches and one canonical integration branch
 
-The authoritative rules for permanent project branches, canonical branch selection, project numbers, branch-local item numbering, temporary task branches, branch review, branch registration, retention and main cleanup are in Item 001 §§6, 13.7, 14 and 14.1. Follow those sections. This section does not create or repeat a second branch registry. Every branch change still requires the repository-wide preflight in §15.1, a change manifest, the required companion records and owner approval for merge or deletion.
+The authoritative rules for the single canonical main branch, global document sequence, active phase branches, phase-local PP.n numbering, temporary task branches, branch review, retention and main cleanup are in Item 001 §§1–8, 13.8 and 14. Follow those sections. This section does not create or repeat a second branch registry. Every branch change still requires the repository-wide preflight in §15.1, a change manifest, required companion records and owner approval for consequential merge or deletion.
 
 ### 18.9 Automate repeatable checks, not authority
 ### 18.9 Automate repeatable checks, not authority
@@ -867,7 +867,7 @@ Automate syntax/tests/schema/catalogue/header checks, manifest/path matching, br
 The AI MUST inspect real branch/tree/diffs and authorities; distinguish repository facts, owner reports, local/CI execution and inference; provide complete runnable code and exact paths/commands; explain risks/recovery; keep code/tests/docs/manifests/registers consistent; run only authorised checks; preserve outputs; correct stale records. The AI should provide copy/paste commands for the owner's OS/shell (PowerShell 5.1 by default on Windows), explain side effects, automate safe checks and give a milestone summary after every milestone/document update. The owner/code-maker supplies missing decisions and authorises consequential operations; silence is not approval. The AI MUST also preserve reusable future findings, defects, root causes, workarounds, enhancements and troubleshooting knowledge in the Item 001 master register under §18.12; a one-off change log entry is not a substitute.
 
 ### 18.11 Stop and closeout
-Stop if repository, branch, authority, source, path, number, dependency, data scope or owner decision is missing/conflicting. Close only when requirements map to code/tests/evidence; files and companion records agree; manifest matches Git diff; tests have actual results/logs; source/docs have remote read-back; PR/merge state is explicit; permanent branch is registered/retained; limitations and next actions are stated.
+Stop if repository, branch, authority, source, path, number, dependency, data scope or owner decision is missing/conflicting. Close only when requirements map to code/tests/evidence; files and companion records agree; manifest matches Git diff; tests have actual results/logs; source/docs have remote read-back; PR/merge state is explicit; phase-branch disposition is recorded; limitations and next actions are stated.
 
 ### 18.12 Continuous project learning and future maintenance
 
@@ -885,13 +885,13 @@ Each project README MUST provide a short, exact run route for supported environm
 
 Automate safe, repeatable steps: environment detection, interpreter/version checks, dependency presence checks, syntax/compile checks, unit/contract tests, catalogue/schema validation, static checks, evidence packaging, digest verification, diff/manifest comparison, documentation/register completeness and report generation. Keep network, installation, production, destructive and externally consequential actions explicit and separately authorised. Record each automated check's exact command, version, result, log and scope. A successful automation step proves only what it actually tested.
 
-### 18.14 Owner-directed one-register and branch-consolidation rule
+### 18.14 Owner-directed one-register, one-application and phase-only rule
 
-The owner has directed that Item 001 is the sole main-level master register. Permanent component branches may keep a subordinate NNN.00_PROJECT_REGISTER.json index of only their own NNN.NN items. Do not create a second main-level project inventory. Keep specialised history, change and independent-review records because they record different event types.
+The owner has directed one PRIME system, one canonical integration branch and one global sequential main-level document register. Item 001 is the sole main-level register. Stable documents and project records belong on main and consume the next three-digit identity. Functional areas are internal PRIME packages/modules; they do not receive permanent project identities or permanent component branches.
 
-For related branch work, create one canonical integration branch, inspect and merge all relevant branch histories, resolve shared-file differences deliberately, retain source branches as audit references, and record every disposition in Item 001. Do not report consolidation complete until the final recursive tree, merge ancestry, changed-file read-back and exact branch head have been verified.
+Implementation proceeds through Item 005 §23 using only the currently active short-lived `phase/PP-purpose` branch. Phase deliverables use local `PP.1`, `PP.2`, etc. identities. Merge completed, reviewed phase work into main. Do not create a second project register or `NNN.00_PROJECT_REGISTER.json`.
 
-**End of Section 18.**
+Keep `spec/mssv-next` for successor Item 005 editing and `archive/source-corpus` for read-only preservation only. Keep superseded `project/*` source/scaffold branches as historical references until a separate retention decision; do not develop separate systems on them. Preserve specialised append-only history, change and independent-review records because they record different event types.
 
 ## 19. Mandatory MSSV-compliant AI and code development
 
@@ -901,7 +901,7 @@ For related branch work, create one canonical integration branch, inspect and me
 ### 19.1 M-1 — Dual-authority rule
 
 Every code task MUST use this operating authority together with:
-1. Item 001, the authoritative main-level project/file/branch register and branch-local numbering authority.
+1. Item 001, the authoritative main-level document register and phase-branch registry.
 2. The exact applicable, owner-approved Master System Specification (MSSV), which defines what the code must implement and preserve.
 3. Any registered component, schema or interface contract governing the target.
 
