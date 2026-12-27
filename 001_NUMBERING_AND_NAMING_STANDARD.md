@@ -452,3 +452,6 @@ Item 050 was allocated as the next normal main-level identity after 049. The can
 ## 17.1 Component branch read-back — 2026-12-27
 
 The six component refs 044–049 were read from GitHub. Each branch has a complete, non-truncated recursive tree and exactly three branch-local files: its `NNN.00_PROJECT_REGISTER.json`, `NNN.01_README.md` and `NNN.02_STATUS_AND_NEXT_ACTION.md`. Exact heads are recorded in §14. This supersedes the earlier `ALLOCATED; NOT_CREATED` status text for those six refs. The three files are starter/governance documents only: no source/runtime implementation was imported or tested, and no component is qualified. PR #23's mainline governance and source mappings have been reconciled; its stale earlier next-number state was not copied over Item 050.
+
+
+**2026-12-27 — CHG-039 register-maintenance note:** this publication-reconciliation change appends the CHG-020-A and CHG-021-A records without changing main-level allocations. The exact working branch is `work/axiomprime/020-021-publication-reconciliation-20261226`; its reconciled base is `d40bf78c33ef9cee3f3202dee0749bb42f3f389f`. Item 050 already exists on main, so the next available main-level number is 051.

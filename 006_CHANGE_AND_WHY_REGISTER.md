@@ -835,3 +835,67 @@ PR run `52000117869` failed at the MSSV source-ref lookup because the workflow c
 ### 2.29.2 CHG-036 component branch read-back and register correction — 2026-12-27
 
 GitHub read-back verified the six permanent component refs 044–049. Each ref has a complete, non-truncated recursive tree and exactly three component-local starter files: `NNN.00_PROJECT_REGISTER.json`, `NNN.01_README.md` and `NNN.02_STATUS_AND_NEXT_ACTION.md`. Exact head SHAs are recorded in Item 001 §14. The earlier `ALLOCATED; NOT_CREATED` statements describe the state before branch creation and are superseded by the current read-back. The starter files contain no imported runtime implementation; source reconciliation is NOT_DONE, implementation is NOT_STARTED, tests are NOT_RUN and qualification is NOT_PROVED. PR #23's useful architecture/register changes are reconciled into the canonical records. Its stale next-number value 050 was not applied because Item 050 is now allocated and the next number is 051. The PR will be closed as superseded; its source branch is retained for audit.
+
+
+## 2.31 CHG-039 — Append-only publication reconciliation for CHG-020 and CHG-021
+
+**Date recorded:** 2026-12-26  
+**Type:** Publication reconciliation only. The original CHG-020 and CHG-021 entries remain unchanged. These addenda supersede only their historical `Commit: PENDING` fields.
+
+### CHG-020-A — Publication reconciliation addendum for CHG-020
+
+- **Addendum date:** 2026-12-23.
+- **Type:** Append-only post-merge publication record. The original CHG-020 entry is unchanged and remains the historical record of what was prepared.
+- **Reason:** CHG-020 still reads "Commit: PENDING" although its pull request has since merged.
+- **Original change:** Added Item 002 §14, the Phase 2 TEST_ONLY Step A/Step B execution controls.
+- **Pull request:** #14, "Add mandatory Phase 2 TEST_ONLY execution controls", closed and merged.
+- **Merge commit:** `271ebfe8d6bc235538ab0b4862968abf146517d7`.
+- **Merge time:** `2026-12-23T02:15:55Z`.
+- **Files changed:**
+  1. `000_PROJECT_HISTORY.md`
+  2. `002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md`
+  3. `006_CHANGE_AND_WHY_REGISTER.md`
+- **Read-back:** **PASS** — verified against GitHub on 2026-12-26. PR #14 is closed and merged; its exact changed-file list matches the three paths above; merge commit `271ebfe8d6bc235538ab0b4862968abf146517d7` is an ancestor of current `main`. All three paths are present in the current main tree and their current contents were read back.
+- **Superseded field:** "Commit: PENDING" in CHG-020 is superseded by the merge commit above. The original CHG-020 entry has not been edited.
+- **Scope limit:** This addendum records publication identity only. It does not change Item 002 §14, does not record Step A or Step B as run, and does not change any capability or qualification status.
+
+### CHG-021-A — Publication reconciliation addendum for CHG-021
+
+- **Addendum date:** 2026-12-23.
+- **Type:** Append-only post-merge publication record. The original CHG-021 entry is unchanged.
+- **Reason:** CHG-021 still reads "Commit: PENDING" although its pull request has since merged.
+- **Original change:** Added the branch-wide review and companion-record controls: Item 001 §8, Item 002 §15, Item 007 and Item 008.
+- **Pull request:** #15, "Require repository-wide branch review and companion records", closed and merged.
+- **PR head:** `934fb38079b5372e5fe27cbc5472fd04d856cb94`.
+- **Merge commit:** `be0ad1f60b5ee3de260d709540b82631a6538d41`.
+- **Merge time:** `2026-12-23T02:19:33Z`.
+- **Files changed:**
+  1. `000_PROJECT_HISTORY.md`
+  2. `001_NUMBERING_AND_NAMING_STANDARD.md`
+  3. `002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md`
+  4. `006_CHANGE_AND_WHY_REGISTER.md`
+  5. `007_INDEPENDENT_AI_REVIEW_INSTRUCTIONS.md`
+  6. `008_INDEPENDENT_REVIEW_REGISTER.md`
+- **Read-back:** **PASS** — verified against GitHub on 2026-12-26. PR #15 is closed and merged; its head SHA and exact six-file changed list match the values above; merge commit `be0ad1f60b5ee3de260d709540b82631a6538d41` is an ancestor of current `main`. All six paths are present in the current main tree and their current contents were read back.
+- **Branch-count note:** CHG-021 recorded 19 branches including main (18 non-main) when it was prepared. The live listing on 2026-12-23 shows 20 including main (19 non-main). The time the extra branch appeared is not established. The original figure stays as a historical observation. This 2026-12-26 read-back does not independently re-verify the historical 2026-12-23 branch count.
+- **Superseded field:** "Commit: PENDING" in CHG-021 is superseded by the merge commit above. The original CHG-021 entry has not been edited.
+- **Scope limit:** This addendum records publication identity only. It does not delete, tag, move or classify any branch or file, and it does not change Item 005 or any capability status.
+
+### CHG-039 publication scope and companion-record disposition
+
+- **Changed files:** Item 000 (chronological reconciliation entry), Item 006 (the two append-only publication addenda), and the CHG-039 evidence manifest.
+- **Item 001:** UPDATED — this register-maintenance note records that no number, filename, path, status or allocation changed; the §6 register itself is unchanged.
+- **Item 002:** NOT_AFFECTED — no operating rule or Step A/Step B control was changed.
+- **Item 005:** NOT_AFFECTED — no specification or requirement changed.
+- **Items 007 and 008:** NOT_AFFECTED — no reviewer instruction, review submission or owner review decision changed.
+- **Item 009:** NOT_AFFECTED — no capability or qualification status changed.
+- **Change-control validation:** Initial PR run `52007273377` failed because the repository validator requires Item 001 whenever any existing three-digit-prefixed root document is changed. Item 001 now contains the maintenance note above; the complete §6 register and next number remain unchanged. A fresh PR run is required.
+- **Tests:** Documentation-only; no Step A, Step B, Python, pytest, self-check, demo or PRIME software test was run.
+- **Branch disposition:** All 32 remote branch refs were enumerated. Their 28 unique tip commits had complete, non-truncated recursive trees. Relevant divergent history/register branches were compared and inspected for duplicate CHG-020-A/CHG-021-A entries. Older branch versions remain unmerged and preserved; no branch was deleted, rewritten, cherry-picked or merged by CHG-039.
+- **Publication status at this record's creation:** Pending review and merge of the CHG-039 pull request. Its final publication identity must be recorded by a later append-only reconciliation if required.
+
+### 2.31.1 CHG-039 repository change-control result
+
+The initial PR run `52007273377` failed because repository change-control requires Item 001 whenever an existing numbered root document (including Item 000 or Item 006) is changed. After adding an Item 001 §8 maintenance note confirming no number/path allocation changed, run `52007498774` failed because the validator also requires Item 001 to contain the exact PR branch name. Item 001 now records the working branch `work/axiomprime/020-021-publication-reconciliation-20261226` and base commit `dcff4cea284f018d1bb856d5b3dffdcb5e14b845`.
+
+**Final validation:** repository change-control run `52007547936`, commit `3ebb1e5585c58496a39128589460471a610bdb8e`, completed SUCCESS. The manifest's four paths exactly match the PR diff and all required companion-record entries passed. The workflow is documentation/change-control validation only; no Step A/B or software tests ran. PR #30 remains OPEN / NOT MERGED pending owner review.
