@@ -194,11 +194,7 @@ Target: 049 for parsing/semantic analysis and 046 for tests. The semantic tester
 
 ### 5.6 Operator menus and launchers
 
-The authoritative AxiomPrime STEST menu is already in Item 031 (v1.1.0). It includes actual host OS detection, operator confirmation, separate actual-platform vs display-profile information, common menu/CLI handlers and run-manifest platform capture. It is the existing semantic-test menu; do not create a second STEST launcher.
-
-tRaXiOm contains a candidate S0039 operator menu in `__P_R_O_J_E_C_T_S__/tRaXiOm/S0039_R0001_UNIFIED_STANDALONE_MACHINE_CANDIDATE/S0039_OPERATOR_MENU.py` (blob `e934e9662c5a2e67c89c1c5e62ef3a50bbcb4ed2`). It is byte-identical to the S0039 menu in the `S0039_P0002_P0022_OPERATOR_MENU_TERMUX-1/S0039_PATCH_BUILD/` path at that source ref. It dispatches menu options to command handlers using argument arrays; it is a candidate for 049's overall operator interface after dependency and safety review.
-
-The `_F_I_L_E_S_/PYTHON_FILES/menu.py` candidate imports `pydantic` and `auditforge.*` and is not a self-contained standard-library launcher. The DRME `workbench/cli.py`, KLETOS `0kletos1.py`, COG2 dispatcher and ACTION front/menu utilities are separate launchers with varying path/dependency assumptions. Keep one product interface in 049; all menu options must call the same validated command handlers exposed by CLI/API. Item 002 §17.16 OS detection/confirmation and cross-platform evidence apply.
+**Consolidated into Item 051 — PRIME menu architecture and routing standard.** Item 051 is now the single home for the PRIME-wide router, project-menu boundaries, STEST menu boundary, candidate menu/launcher source inventory, handler equivalence, cross-platform menu requirements and routing controls. This source-integration plan retains only the fact that menu candidates were inventoried and routed to component 049 / assessment component 046. Do not maintain a second menu specification here.
 
 ## 6. Candidate source priority and exact inspected anchors
 
@@ -253,11 +249,9 @@ None of these issues invalidates the idea of using isolated algorithms. They pre
 
 ## 8. Menu and user-interface decision
 
-There must be one AxiomPrime operator interface in 049, with one set of validated command handlers shared by menu, CLI and eventual API. Item 031 retains its STEST-specific menu because it already implements the OS-aware test-harness launch contract.
+The menu and user-interface architecture, menu source candidates, project-menu ownership, handler contracts and menu-to-MSSV2 mapping are consolidated in Item 051. Item 050 is only the source-integration inventory and does not define a competing menu architecture. Component 049 remains the candidate owner of the PRIME operator workbench; Item 031 retains its separate MSSV2 / PRIME STEST assessment menu. Candidate implementation status remains NOT_STARTED until source review, integration, tests and evidence establish otherwise.
 
-tRaXiOm contains a candidate S0039 operator menu in `__P_R_O_J_E_C_T_S__/tRaXiOm/S0039_R0001_UNIFIED_STANDALONE_MACHINE_CANDIDATE/S0039_OPERATOR_MENU.py` (blob `e934e9662c5a2e67c89c1c5e62ef3a50bbcb4ed2`). It is byte-identical to the S0039 menu in the `S0039_P0002_P0022_OPERATOR_MENU_TERMUX-1/S0039_PATCH_BUILD/` path at that source ref. It dispatches menu options to command handlers using argument arrays; it is a candidate for 049's overall operator interface after dependency and safety review.
-
-The `_F_I_L_E_S_/PYTHON_FILES/menu.py` candidate imports `pydantic` and `auditforge.*` and is not a self-contained standard-library launcher. The DRME `workbench/cli.py`, KLETOS `0kletos1.py`, COG2 dispatcher and ACTION front/menu utilities are separate launchers with varying path/dependency assumptions. Keep one product interface in 049; all menu options must call the same validated command handlers exposed by CLI/API. Item 002 §17.16 OS detection/confirmation and cross-platform evidence apply.
+See Item 051 for the complete menu specification.
 
 ## 9. Duplicate, provenance and preservation rules
 
