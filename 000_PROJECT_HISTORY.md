@@ -197,3 +197,6 @@ No Item 005 architecture content, runtime source code, local Z: data, external r
 
 - 2026-12-26 — CHG-037 PR check correction: repository change-control run `52000117869` found that the workflow runner fetches remote branches as `origin/main` and does not create a local `main` ref. The source-ref lookup therefore failed even though the declared Item 005 blob SHA was correct. CHG-037 now cites `origin/main` consistently in the manifest and machine-readable test header. This is a traceability-reference correction only; the test logic and ledger implementation are unchanged. PR checks must rerun.
 
+
+
+- 2026-12-27 — CHG-038: Added Item 050 as the normal sequential main-level source-integration and migration register. Updated Item 001 with the canonical file entry and next number 051, and Item 006 with the change record. The document records a partial 13-repository/100-branch source census and routes future implementation to existing components 044–049. No source runtime was imported or executed; no migration, runtime test, independent review or production qualification is claimed. The earlier draft PR changes to Items 000/001/006 were not merged wholesale; only these minimal companion updates were applied. The seven historical project/* source snapshots remain untouched.
