@@ -1,7 +1,7 @@
 {
   "schema": "prime-repository-change-manifest/1.0",
   "change_id": "CHG-036",
-  "pr_manifest": true,
+  "pr_manifest": false,
   "project_id": "AXIOM-GOVERNANCE",
   "repository": "RalphCraythorne/Axi0mPr1me",
   "target_branch": "main",
@@ -185,33 +185,36 @@
   },
   "validation": {
     "main_base": "PASS — main HEAD and MSSV blob were read from GitHub.",
-    "item_001": "Prepared on governance branch; final read-back pending.",
-    "item_002": "Prepared on governance branch; Section 19 and Section 18 consistency read-back pending.",
+    "item_001": "PASS — current Item 001 records all six existing component branch refs and their exact heads in §14; Item 050 is registered and next number is 051.",
+    "item_002": "PASS — current main contains the unified operating/code/Git authority; this CHG-036 historical manifest does not change its rules.",
     "mssv_coverage": "Structural map drafted across §§0–23, Appendices A–F, and V2.1.0 candidate deltas -01 through -35.",
-    "component_branches": "Six identities 044–049 allocated; refs NOT_CREATED pending branch-specific deliverables.",
-    "spec_branch": "CREATED from main baseline 508d371c808d37c90f77245de287e1f0b7c8fa3d; no successor candidate commit yet.",
-    "phase_branches": "phase/02-record-ledger CREATED from main baseline; Phases 1 and 3–9 remain planned short-lived branches; Phase 2 remains PARTIAL/TEST_ONLY.",
+    "component_branches": "PASS — six component refs 044–049 exist; each recursive tree is complete and has exactly three branch-local starter docs. Exact heads are recorded in Item 001 §14. Source reconciliation NOT_DONE; implementation NOT_STARTED; tests NOT_RUN.",
+    "spec_branch": "PASS — spec/mssv-next exists and was fast-forwarded to governance proposal head e8d162b2b29a004c86616d4176e54c9268a7d933; no successor MSSV edit committed.",
+    "phase_branches": "PASS — phase/02-record-ledger exists and was fast-forwarded to governance proposal head e8d162b2b29a004c86616d4176e54c9268a7d933; Phase 1 delivery later merged via PR #31; phases 3–9 remain NOT_CREATED; Phase 2 remains PARTIAL/TEST_ONLY.",
     "phase_2_local_evidence": "Owner-supplied local paths classified; bytes NOT_ACCESSED, NOT_IMPORTED, NOT_HASHED, NOT_REVIEWED and NOT_RUN.",
     "source_snapshots": "Seven earlier project/* snapshot branches preserved; no files, branches or source folders deleted or merged.",
-    "runtime_tests": "NOT_RUN — documentation/governance only.",
+    "runtime_tests": "NOT_RUN — six component branches contain only documentation/register scaffolds; no source/runtime implementation executed.",
     "independent_review": "NOT_SENT.",
     "production_qualification": "NOT_PROVED / NOT_QUALIFIED.",
-    "repository_change_control": "PENDING exact PR head.",
-    "archive_branch": "archive/source-corpus CREATED from main as a preservation baseline; source archive inventory remains INCOMPLETE / NOT_PROVED."
+    "repository_change_control": "PR #23 closed unmerged as superseded. Its older workflow run 51880791137 completed SUCCESS on the then-reviewed PR head. The resulting component branch refs and Item 050 source-integration record were independently reconciled on main on 2026-12-27.",
+    "archive_branch": "PASS — archive/source-corpus exists and was fast-forwarded to governance proposal head e8d162b2b29a004c86616d4176e54c9268a7d933 as a preservation baseline; archive inventory remains INCOMPLETE / NOT_PROVED.",
+    "component_workspace_audit": "PASS — six component branch trees read back; all six recursive trees complete; 18 starter-file blobs present; the six branches each contain exactly three local starter docs."
   },
   "side_effects": [
-    "Prepared documentation/register changes and a change-control workflow update on a governance working branch based on main.",
-    "No component branch, MSSV successor branch, phase branch or archive branch was created.",
-    "No existing project snapshot branch, source folder, external repository, local Z: file or production environment was modified.",
-    "Created spec/mssv-next, phase/02-record-ledger and archive/source-corpus refs from main baseline 508d371c808d37c90f77245de287e1f0b7c8fa3d; no file changes were made by branch creation."
+    "Prepared governance and register changes on the historical architecture-restructure branch; PR #23 was closed without merging.",
+    "Created spec/mssv-next, phase/02-record-ledger and archive/source-corpus from the main baseline 508d371c808d37c90f77245de287e1f0b7c8fa3d; those refs were later fast-forwarded to the governance proposal head e8d162b2b29a004c86616d4176e54c9268a7d933.",
+    "Created six component refs 044–049 from the governance proposal head; each contains exactly three documentation/register starter files.",
+    "No existing seven historical project/* source snapshot branch, source folder, external source repository, local Z: file or production environment was modified."
   ],
   "limitations": [
-    "The six component branches are allocated and mapped but have not yet been created; creation is deferred until each has a non-empty deliverable and source manifest.",
-    "The owner-supplied axiom_evidence paths could not be opened from this connected GitHub repository review; contents, size, hashes and source relationships are not verified.",
-    "ACTION source tree and selected folder contents were inspected, but the entire 1,090-entry collection and all 68 implementation classes were not semantically audited.",
+    "The six component branches contain governance starter files only; source reconciliation and runtime implementation are NOT_DONE.",
+    "The owner-supplied axiom_evidence paths could not be opened from the connected GitHub review; contents, size, hashes and source relationships remain NOT_VERIFIED, NOT_IMPORTED and NOT_HASHED.",
+    "The 100 branch refs were enumerated but not every branch-specific tree/file was semantically audited.",
+    "ACTION source tree and selected folders were inspected, but the full 1,090-entry collection and all 68 implementation classes were not semantically audited.",
     "The exact identity of any repository referred to as Awesome Pi was not resolved in the connected owner repository inventory.",
-    "No runtime tests, Phase 2 tests, independent qualification or production tests were run.",
-    "archive/source-corpus currently points at the main baseline; it is not yet a curated or complete archive."
+    "No runtime tests, Phase 2 local tests, independent qualification or production tests were run.",
+    "archive/source-corpus remains an incomplete preservation baseline; it is not a complete verified archive.",
+    "PR #23 is closed and not merged; its relevant governance state was reconciled into main separately. The original branch and PR history are retained."
   ],
-  "status": "PROPOSED_FOR_OWNER_REVIEW; MAIN_UNCHANGED; MSSV_V2.0.0_REMAINS_OPERATIVE; V2.1.0_UNRATIFIED; COMPONENT_BRANCHES_044_049_ALLOCATED_NOT_CREATED; SPEC_PHASE2_ARCHIVE_BRANCHES_CREATED"
+  "status": "HISTORICAL_CHANGE_RECORD; PR_23_CLOSED_NOT_MERGED; GOVERNANCE_OUTCOMES_RECONCILED_TO_MAIN; SIX_COMPONENT_STARTER_WORKSPACES_CREATED; ITEM_050_REGISTERED; SOURCE_INTEGRATION_NOT_DONE; RUNTIME_TESTS_NOT_RUN; SOURCE_SNAPSHOT_BRANCHES_PRESERVED"
 }
