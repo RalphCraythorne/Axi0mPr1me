@@ -1,0 +1,132 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-040",
+  "project_id": "AXIOM-IMPLEMENTATION",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "phase/01-application-skeleton",
+  "base_commit": "b863035daeeca75bc87d10b401f6cd5fb0b8572d",
+  "declared_changed_paths": [
+    ".gitignore",
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
+    "evidence/change_control/CHG-038-phase1-application-skeleton.json",
+    "evidence/phase1/PHASE1_PYTEST_LOG.txt",
+    "pyproject.toml",
+    "src/axiompr1me/__init__.py",
+    "src/axiompr1me/__main__.py",
+    "src/axiompr1me/cli.py",
+    "src/axiompr1me/config.py",
+    "src/axiompr1me/errors.py",
+    "src/axiompr1me/logging_setup.py",
+    "src/axiompr1me/profile.py",
+    "src/axiompr1me/selfcheck.py",
+    "tests/test_phase1.py",
+    "evidence/change_control/CHG-040-phase1-application-skeleton.json"
+  ],
+  "files_read": [
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+    "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
+    ".github/workflows/repository-change-control.yml",
+    "phase2-testonly/pyproject.toml"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "UPDATED",
+      "reason": "Append CHG-040 Phase 1 activation, test-evidence limits and hardening summary."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Register the active Phase 1 delivery branch and record its reconciled base and status; next main-level number remains 051."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "Existing project operating and code-header rules are unchanged."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "Owner-ratified MSSV V2.0.0 is unchanged."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Append CHG-040, correct its identity and record implementation scope, targeted evidence and limitations."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "Independent-review instructions are unchanged."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No independent review submission or owner disposition is created."
+    },
+    "009": {
+      "status": "UPDATED",
+      "reason": "Record the pre-hardening 40/40 result separately from the post-hardening targeted checks and NOT_RUN full suite."
+    }
+  },
+  "mssv_traceability": {
+    "specification_path": "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "specification_ref": "origin/main",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "specification_version": "2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "implementation_scope": "IMPLEMENTATION",
+    "requirement_map": [
+      {
+        "requirement_id": "MSSV-V2.0-23-PHASE1",
+        "section": "Item 005 §23 Phase 1 — application skeleton and controlled profile boundary",
+        "component": "049 — PRIME input, reasoning and workbench",
+        "files": [
+          "pyproject.toml",
+          "src/axiompr1me/__init__.py",
+          "src/axiompr1me/__main__.py",
+          "src/axiompr1me/cli.py",
+          "src/axiompr1me/config.py",
+          "src/axiompr1me/errors.py",
+          "src/axiompr1me/logging_setup.py",
+          "src/axiompr1me/profile.py",
+          "src/axiompr1me/selfcheck.py",
+          "tests/test_phase1.py"
+        ],
+        "tests": [
+          "Phase 1 local pytest baseline 40/40 on the pre-hardening revision; not evidence for the hardened revision.",
+          "Three new regression tests cover deep conflicting markers and unreadable directory/marker failures; full updated suite not run."
+        ],
+        "evidence": [
+          "evidence/phase1/PHASE1_PYTEST_LOG.txt",
+          "Historical baseline log SHA-256 6CE8ACC02E0D304CF0987EC5A4709EB8667B6DACAC829366CE9F2E14251C5607",
+          "Four targeted local hardening checks passed."
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "prior_local_windows_pytest": "PASS 40/40 on the pre-hardening source version only; Python 3.11.9, pytest 9.2.0; exit 0; SHA-256 6CE8ACC02E0D304CF0987EC5A4709EB8667B6DACAC829366CE9F2E14251C5607.",
+    "profile_hardening": "FAIL_CLOSED — marker must be regular/non-symlink; unreadable marker/directory errors reject; all descendant directories are checked without a fixed depth limit.",
+    "targeted_profile_checks": "PASS 4/4 local isolated checks: deep conflict detection; inaccessible descendant rejection; inaccessible marker rejection; same-profile init/read-back.",
+    "updated_full_pytest": "NOT_RUN — the complete pytest suite has not been re-executed after profile hardening.",
+    "installed_package_cli_smoke": "Historical result only; not rerun on the hardened revision.",
+    "repository_change_control": "PENDING final PR-head workflow run.",
+    "phase1_full_exit_gate": "NOT_QUALIFIED",
+    "production": "NOT_AUTHORISED"
+  },
+  "side_effects": [
+    "Added the Phase 1 application package, CLI/configuration/profile modules and tests.",
+    "Hardened the profile-isolation guard to fail closed on unreadable marker or directory paths.",
+    "Added three regression tests; the full updated suite remains NOT_RUN.",
+    "Retained the former CHG-038 Phase 1 manifest as a non-active historical audit record; CHG-040 is the sole active PR manifest."
+  ],
+  "limitations": [
+    "The prior 40/40 pytest evidence predates the profile-isolation hardening and does not validate the final hardened source.",
+    "Four targeted local checks passed, but the complete updated pytest suite is NOT_RUN.",
+    "The full Phase 1 exit gate remains NOT_QUALIFIED.",
+    "No independent qualification, production deployment or production permission is claimed."
+  ],
+  "status": "PHASE1_IMPLEMENTATION_CANDIDATE; PROFILE_GUARD_HARDENED; TARGETED_CHECKS_4_OF_4; FULL_UPDATED_SUITE_NOT_RUN; NOT_QUALIFIED"
+}

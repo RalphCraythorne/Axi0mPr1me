@@ -365,7 +365,8 @@ Main HEAD observed at the start of the 2026-12-27 reconciliation: 314efc1220c2dd
 | 047 | project/evidence-trust-security | MODE, seven gates, receipts, cryptographic trust, reviewer independence, security/PCO | 8dea04ba11635ae0bc4dd11ca256ac3bb9460f17 | CREATED; 3 starter files; production trust NOT_PROVED |
 | 048 | project/data-memory-provenance | Ledger, memory/knowledge, provenance, lossless conversion, events/Merkle, checkpoints, replay/recovery | 7fbdedf6afaf40c2e74b2b68cddab1fd9c7daa7e | CREATED; 3 starter files; Phase 2 candidate TEST_ONLY/PARTIAL |
 | 049 | project/input-reasoning-workbench | Input/perception, reasoning, calibration, planning/action, candidate workbench, CLI/UI/API | 96261364faaffd8606ca4801f7ece0012c299d42 | CREATED; 3 starter files; implementation NOT_STARTED; tests NOT_RUN |
-| — | phase/01-application-skeleton through phase/09-independent-qualification | Short-lived sequential phase-delivery branches following Item 005 §23; create only when active and non-empty | From current approved integration point | DESIGNATED; NOT_CREATED |
+| — | phase/01-application-skeleton | Phase 1 application skeleton delivery, component 049 | b863035daeeca75bc87d10b401f6cd5fb0b8572d | CREATED; CHG-040 under PR #31; pre-hardening local pytest 40/40; hardened guard targeted checks 4/4 PASS; full updated suite NOT_RUN; Phase 1 NOT_QUALIFIED |
+| — | phase/03 through phase/09-independent-qualification | Short-lived sequential phase-delivery branches following Item 005 §23; create only when active and non-empty | From current approved integration point | DESIGNATED; NOT_CREATED |
 | — | phase/02-record-ledger | Active sequential Phase 2 delivery: record/ledger code, schema, tests and owner-supplied ledger evidence | afebfb27fe6141ac3e648b19956e7d66c46c2f95 | ACTIVE; hardened workflow run 51999390697 PASS: 17/17 on Windows and Ubuntu; immutable Actions pins; checkout credentials disabled; event-chain work and local evidence remain outstanding |
 | — | archive/source-corpus | Preservation baseline for source corpus, manifests, provenance, superseded specs and imported evidence | 508d371c808d37c90f77245de287e1f0b7c8fa3d | CREATED as baseline snapshot; archive inventory still INCOMPLETE |
 | — | project/10-prime | Preserved separate 10-PRIME source snapshot; no AXIOM main identity | b03ec609b4404d3931b407d9e85b11be454460ab | 4/4 source blobs read back; original source folder still on main |
@@ -455,3 +456,11 @@ The six component refs 044–049 were read from GitHub. Each branch has a comple
 
 
 **2026-12-27 — CHG-039 register-maintenance note:** this publication-reconciliation change appends the CHG-020-A and CHG-021-A records without changing main-level allocations. The exact working branch is `work/axiomprime/020-021-publication-reconciliation-20261226`; its reconciled base is `d40bf78c33ef9cee3f3202dee0749bb42f3f389f`. Item 050 already exists on main, so the next available main-level number is 051.
+
+
+## 17.3 Phase 1 delivery branch — 2026-12-27
+
+`phase/01-application-skeleton` is the active Phase 1 delivery branch for component 049. Reconciled base: `b863035daeeca75bc87d10b401f6cd5fb0b8572d`. CHG-040 is the active change manifest. The earlier CHG-038 Phase 1 manifest is retained only as a superseded audit record; CHG-038 is already assigned to Item 050 and CHG-039 to publication reconciliation. The pre-hardening local pytest run (40/40) is historical evidence; the profile-guard hardening has four targeted checks PASS, while the complete updated suite remains NOT_RUN. Phase 1 exit gate NOT_QUALIFIED.
+
+
+**PR #31 post-reconciliation receipt — 2026-12-27:** the Phase 1 branch was reconciled onto current main `b863035daeeca75bc87d10b401f6cd5fb0b8572d`. Pre-receipt branch head: `b315c80cac17fe050fdabeb4a36e80724817cb74`. The active manifest is CHG-040; PR #31 now targets the current main base. Repository change-control must be read from the refreshed final-head run, not the earlier stale-base attempt.
