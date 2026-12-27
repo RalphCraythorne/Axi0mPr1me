@@ -523,3 +523,8 @@ Axi0mPr1me main at `2642eb61b8599bfcfff69d2db7953f4c8bb52301` currently contains
 The partial AxiomPrime source folders are preservation/inventory artefacts, not proof of completed migration. Source blobs must be compared before any further import.
 
 **End of Item 050.**
+
+
+## Menu architecture cross-reference
+
+The PRIME-wide menu and AXIOM Control Centre (ACC) control-plane architecture are governed by Item 051. Item 050 remains a source inventory, provenance and staged migration plan; it does not define a competing menu architecture or authorize runtime menu imports. Menu-related source candidates found during repository review must be compared and provenance-checked before migration. The S0039 operator-menu references are candidates only, not proof of the canonical AXIOM OS menu source or authority to create a second application menu.
