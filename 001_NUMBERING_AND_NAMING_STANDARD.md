@@ -503,3 +503,6 @@ PR #32 merged Item 051 into main via `191633dfdaa705c33cd285b2fdadc2d0205986e7`.
 The GitHub branches endpoint reported `main.protected=false` at the audit point. The branch-protection API returned 403 to the connected integration, so required-check/ruleset configuration could not be inspected or changed. Treat enforcement as UNCONFIGURED / NOT_VERIFIED until an administrator applies and verifies it. The main branch is not to be labelled protected based only on passing CI.
 
 - | — | work/axiomprime/043-audit-register-reconciliation-20261227 | CHG-043 register and historical-status reconciliation | a37065e75a3ee146248be4021495d88af8c4a8fb | Working PR branch; documentation-only; final-head change-control validation pending |
+
+
+- | — | work/axiomprime/044-folder-removal-governance-record-20261227 | CHG-044 retrospective folder-removal governance record; no new numbered main-level document | 193ac4b5f0c74d31cc0027120cc04d859213cb51 | Follow-up governance-only PR; records merged PR #36 and the original missing-manifest check failure; no source/runtime change |
