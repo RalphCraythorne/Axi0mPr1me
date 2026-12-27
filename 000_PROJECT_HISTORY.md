@@ -211,3 +211,6 @@ No Item 005 architecture content, runtime source code, local Z: data, external r
 
 
 - 2026-12-27 — CHG-040: Added the Phase 1 application skeleton to the active Phase 1 delivery branch. The local Windows evidence reports 40/40 pytest checks on the pre-hardening source version (exit 0; log SHA-256 `6CE8ACC02E0D304CF0987EC5A4709EB8667B6DACAC829366CE9F2E14251C5607`). Profile isolation was then hardened to reject unreadable directories and markers and to inspect all descendant directories without a fixed depth cutoff. Three regression tests were added; four targeted local checks of the hardened guard passed. The complete pytest suite has NOT_RUN on the hardened revision. Phase 1 exit gate remains NOT_QUALIFIED; production is NOT_AUTHORISED.
+
+
+- 2026-12-27 — CHG-040 publication: PR #31 (Phase 1 application skeleton) merged into `main` via merge commit `023b466fcc62334ba76d40814bdcfae43c89065f`. Repository change-control run `52116812778` on final PR head `c0db4d72a3d7916b6e5d93666fd826a1acfe3421` completed SUCCESS; the 18 declared paths matched the PR diff. Profile isolation had been hardened to fail closed on unreadable markers/directories and to inspect all descendants. Four targeted local checks passed; the full updated pytest suite remains NOT_RUN. Phase 1 remains NOT_QUALIFIED; production remains NOT_AUTHORISED.
