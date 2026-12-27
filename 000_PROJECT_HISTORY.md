@@ -30,6 +30,8 @@ Axi0mPr1me is the system being specified and built. The master specification def
 | 025 | Two-way Git controller source; not qualified |
 | 026–027 | Supplemental component test evidence SCE-001 and SCE-002; component-level only; not qualified |
 | 042 | PRIME v7.0.1 Termux run evidence; 14 synthetic TEST_ONLY controls; not production qualification |
+| 043 | Owner-supplied architecture requirements and external AI review prompt; candidate only, implementation NOT_TESTED |
+| 050 | Cross-repository source integration and migration register; governance/inventory only, source code not imported |
 
 ## 3. Version history
 
@@ -78,6 +80,7 @@ This is a one-time owner-directed reallocation. It is not standing permission to
 | 2026-12-22 | Correct Item 026 Document status line (SUBMITTED FOR OWNER REVIEW to OWNER ACCEPTED as component-level evidence only); append Item 006 section 2.5 | Stale label contradicted the recorded acceptance | PROPOSED — PENDING PULL REQUEST REVIEW |
 | 2026-12-25 | Add Item 042 Termux run evidence; update Items 000, 001, 006 and 009 | Preserve the owner's 14/14 synthetic TEST_ONLY run and its exact limitations without claiming PRIME qualification | APPENDED FOR PULL REQUEST REVIEW |
 | 2026-12-25 | Make the existing PRIME STEST Python harness cross-platform with OS confirmation/menu; correct the Windows bootstrap's stale next-number check | Make the existing semantic tester accessible on Windows, macOS, Linux and Termux without creating another numbered artefact | APPENDED FOR PULL REQUEST REVIEW |
+| 2026-12-26 | Add Item 050 as the normal sequential cross-repository source-integration register; record a partial 13-repository/100-branch census and route candidate implementation to existing components 044–049 | Establish provenance and governed migration before importing selected source code; preserve existing architecture identities | GOVERNANCE_ONLY; SOURCE INVENTORY PARTIAL; CODE IMPORT NOT_STARTED; TESTS NOT_RUN |
 
 ## 6.1. Additional V2.1.0 aggregation clarification
 
