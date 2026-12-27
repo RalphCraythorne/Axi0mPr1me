@@ -106,8 +106,9 @@ Every managed text/source file uses the header in Item 002. It must distinguish 
 | 047 | AXIOM evidence, trust and security | MODE 0/1; seven-gate promotion; claim-bound receipts; Ed25519; reviewer independence; threat controls and PCO interfaces | ALLOCATED; component branch NOT_CREATED; production trust NOT_PROVED |
 | 048 | AXIOM data, memory and provenance | Ledger, append-only storage, function banks, KnowledgeStore, episodes, learning/forgetting, provenance, event/Merkle chains, checkpoints, replay/recovery | ALLOCATED; component branch NOT_CREATED; runtime qualification NOT_PROVED |
 | 049 | AXIOM input, reasoning and workbench | Ingestion, conversion, perception/multimodal, reasoning/calibration, planning/action, candidate workbench, CLI/UI/API | ALLOCATED; component branch NOT_CREATED; runtime qualification NOT_PROVED |
+| 050 | 050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md | Cross-repository source inventory, candidate classification, component mapping and staged migration plan | MAIN; GOVERNANCE_ONLY; SOURCE INVENTORY PARTIAL; CODE IMPORT NOT_STARTED; TESTS NOT_RUN; NOT_QUALIFIED |
 
-**Next available number:** 050, following the sequential allocations 044–049. No special 050–056 side-project range or 057–099 reserved block exists. Item 028 remains reserved and not created. Item 029 remains a separate provisional owner-authorised identity; it has not been reused or reconstructed. Recheck the register and complete Git tree before every allocation.
+**Next available number:** 051, following Item 050's normal sequential allocation after 044–049. No special 050–056 side-project range or 057–099 reserved block exists. Item 028 remains reserved and not created. Item 029 remains a separate provisional owner-authorised identity; it has not been reused or reconstructed. Recheck the register and complete Git tree before every allocation.
 
 ## 7. Flat repository
 
@@ -441,3 +442,8 @@ This supersedes only the conflicting 2026-12-26 assistant draft allocation of 05
 The next main-level identity after 049 is 050 by ordinary sequence only; no special project range is reserved.
 
 **End of Item 001.**
+
+
+## 17. Allocation record — 2026-12-27 — Item 050
+
+Item 050 was allocated as the next normal main-level identity after 049. The canonical file is `050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md`. It is a governance and source-inventory document, not a permanent component branch or canonical engine. The document records a partial census of 13 source repositories and 100 visible branch refs, selected source review, candidate routing to existing components 044–049, and the staged migration controls. No source code was imported or run. Runtime tests, migration tests, independent review and production qualification remain NOT_DONE / NOT_PROVED as stated in Item 050. The next available main-level identity is 051. No special number range is reserved.
