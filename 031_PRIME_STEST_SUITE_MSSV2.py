@@ -16,7 +16,8 @@
 # CREATED BY: GPT-6 under explicit owner instruction
 # GENERATOR / TOOL: Standard-library Python source authored for this repository change
 # PARENT FILE ID AND VERSION: 030 (PowerShell bootstrap); catalogue 032 v1.0.0; user upload SEMANTIC TEST CHAT EXPORT.txt
-# SOURCE / ORIGIN: Axi0mPr1me Item 005 MSSV2 v2.0.0; Items 001, 002, 006, 007, 009; user-supplied v6.1 test export.\n# RELATED MENU AUTHORITY: Item 051 defines the PRIME-wide router; this file remains the specialised STEST assessment interface.
+# SOURCE / ORIGIN: Axi0mPr1me Item 005 MSSV2 v2.0.0; Items 001, 002, 006, 007, 009; user-supplied v6.1 test export.
+# RELATED MENU AUTHORITY: Item 051 defines the PRIME-wide router; this file remains the specialised STEST assessment interface.
 # INPUT FILES AND VERSIONS: 032_PRIME_STEST_CATALOGUE_MSSV2.json; optional user-selected adapter module.
 # LOCAL ABSOLUTE PATH: NOT_AVAILABLE until checked out on the owner's workstation; resolved from __file__ at runtime.
 # GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
