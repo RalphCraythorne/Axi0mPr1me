@@ -129,7 +129,7 @@ Branch-aware register check: before every allocation or identity change, inspect
 
 The base-commit records in Items 000 and 013 already refer to an owner-authorised but provisional Script 029 associated with Item 012 image work. No canonical filename for that script was present in Item 001 and no such file was present in the inspected base Git tree. To avoid overwriting or silently reallocating that unresolved identity, 029 is explicitly retained as RESERVED — PROVISIONAL; NOT CREATED. The PRIME STEST package therefore uses 030–037. This record does not create, search for, recover or modify Item 028, Item 012 or Item 013.
 
-The 030–037 files are test-only harness and supporting artefacts. Their presence does not qualify the PRIME runtime. The allocation was checked against the inspected main tree at `ba9c222408260618e626bd505e717427e04a34d3`; the working branch is `work/prime-stest-suite-v1-20261225`.
+The 030–037 files are test-only harness and supporting artefacts. Their presence does not qualify the PRIME runtime. The allocation was checked against the inspected main tree at `ba9c222408260618e626bd505e717427e04a34d3`; the working branch is `work/prime-stest-suite-v1-20261225`.\n\n**2026-12-27 — CHG-041 allocation/branch record:** Item 051 is allocated as the next normal main-level identity after Item 050. The exact filename was absent from all 32 inspected remote branch trees (main plus 31 non-main tips; all recursive trees complete and non-truncated). Working branch: `work/axiomprime/051-prime-menu-standard-20261227`; base main commit: `2b9f9ecdfe31c43b29eac4d4de1c981d4a54f604`. No existing identity was reused. Item 051 is a governance/menu standard, not a runtime component or canonical engine. The next available main-level number is 052. The working branch is subject to review and merge; live branch state takes precedence over this historical base reference.
 
 
 ## 10. Allocation record — 2026-12-25 — PRIME v7.0.1 replacement suite
@@ -405,6 +405,7 @@ Main HEAD observed at the start of the 2026-12-27 reconciliation: 314efc1220c2dd
 | — | work/axiomprime/001-register-reorg-20261226 | Superseded incorrect assistant draft assigning 050–056 to unrelated source lineages | 61df77b3cedc8047d70ff8c0d995021e1cd3426f | Do not merge; retain as audit |
 | — | work/axiomprime/044-project-creation-standard-20261226 | Superseded standalone Item 044 interpretation | e9ff03ed1c501252e13073f2e164ace70dd0bd70 | No PR; do not merge; retain as audit |
 | — | work/axiomprime/architecture-restructure-20261226 | Historical source of CHG-036 component architecture and branch starter set | 64d5ddfb986dbe5869c3d98da0e5d930b638d9e4 | PR #23 superseded by verified main-register reconciliation; branch retained for audit |
+| — | work/axiomprime/051-prime-menu-standard-20261227 | Item 051 PRIME menu architecture and routing standard; documentation consolidation | base 2b9f9ecdfe31c43b29eac4d4de1c981d4a54f604 | WORKING BRANCH; PR pending; documentation-only; tests NOT_RUN |
 
 No reserved 050–056 project range is created. The earlier seven project/* source snapshots remain separate and unchanged; their earlier labels do not become Axi0mPr1me main-level project identities. The next identity after 049 is 050 only by normal sequence.
 
