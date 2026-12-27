@@ -1132,3 +1132,60 @@ The owner instructed: “Keep action delete the rest”. PR #36 removed exactly 
 ### Limitations and disposition
 
 The original PR's failed governance check remains a historical FAIL. This follow-up provides a properly declared governance record for the retrospective correction but cannot make the already-merged PR's original check pass. The repository must continue to enforce required checks on future PRs. No runtime, security, independent-verification or production-qualification status is upgraded.
+
+
+## 2.37 CHG-045 — Add ACC cross-system control-plane and complete menu specification
+
+**Date:** 2026-12-27  
+**Change ID:** CHG-045  
+**Target repository:** RalphCraythorne/Axi0mPr1me  
+**Target base:** `main` at `d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a` (verified source snapshot used for this proposal)  
+**Working branch:** `work/axiomprime/051-acc-menu-consolidation-20261227`  
+**Change type:** GOVERNANCE / DOCUMENTATION ONLY  
+**Main-level document allocation:** NONE — amend existing Item 051; do not allocate Item 052 or another new document for this menu specification.
+
+### Purpose
+
+Consolidate the supplied AXIOM Control Centre forensic handover into the existing PRIME menu architecture standard, while preserving the distinct roles of ACC, PRIME functional menus, project menus, AXIOM OS menus and the specialised Item 031 STEST menu. Establish common control requirements for dynamic gates, authorisation, evidence, change submission, synchronisation, two-way verification, merge, audit and menu dispatch.
+
+### Exact scope
+
+- Item 051: add §18, ACC architecture and complete 00–19 menu/control specification.
+- Item 002: add Section 20, mandatory common controls and implementation stop conditions.
+- Item 000: append chronological CHG-045 decision record.
+- Item 001: record this working branch without allocating a main-level document number.
+- Item 006: append this change record.
+- Item 050: existing menu candidate references remain governed by Item 051; no source migration is performed in this change.
+- Evidence manifest: declare the exact changed paths for this PR.
+
+### Preserved invariants
+
+- Item 031 remains the MSSV2 / PRIME STEST assessment operator interface.
+- Item 005 remains the operative PRIME MSSV; no normative requirement is silently amended.
+- Item 050 remains the source-integration/migration plan.
+- The global sequential three-digit main-level document register remains separate from menu identifiers.
+- Existing AXIOM OS and PRIME functionality must be preserved; no runtime menu source is modified here.
+- Historical component identities and Git branch names are not renumbered or reclassified.
+- PR #29 and PR #25 older status snapshots are not treated as current; later repository records identify them as closed without merge, while Items 050 and 051 are present on main.
+
+### Verification and limitations
+
+- Source files were fetched from the current recorded main snapshot before editing.
+- Item 051, Items 000, 001, 002 and 006 are the proposed documentation change set.
+- The supplied AXIOM OS menu source was not identified by a conclusive path/version/hash. Search results in the separate `_tRaXiOm` repository show references to an S0039 operator-menu candidate, but do not establish it as the canonical AXIOM OS menu.
+- The repository menu runtime source was not identified.
+- Existing menu options have not been exhaustively inventoried or regression-tested.
+- No runtime implementation, cryptographic authorisation mechanism, DAGRE engine, evidence service, synchronisation engine, verification service, audit ledger or merge controller is implemented by this documentation change.
+- Tests and independent security qualification: NOT_RUN.
+- No merge or production qualification is authorised or claimed by this record.
+
+### Acceptance conditions for the proposed documentation change
+
+- The complete ACC 00–19 menu and control architecture is present in Item 051.
+- Item 002 requires common controls across menus, CLI, APIs and direct handlers.
+- Item 031 and Item 005 boundaries are preserved.
+- Menu identifiers are explicitly separated from the global document register.
+- The actual AXIOM OS/repository menu sources and phase register are explicitly marked NOT_IDENTIFIED / NOT_COMPLETED rather than guessed.
+- The manifest declares exactly the final PR changed paths and is validated by repository change-control CI.
+
+**Current status:** DOCUMENTATION PROPOSAL — implementation and qualification NOT_PROVED.
