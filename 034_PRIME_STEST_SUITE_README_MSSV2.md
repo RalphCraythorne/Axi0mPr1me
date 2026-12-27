@@ -15,7 +15,7 @@
 **Git relative path:** `034_PRIME_STEST_SUITE_README_MSSV2.md`  
 **Publication status:** MERGED TO MAIN via PR #21; merge commit 561ce415d91f062dfeb9498a6379b97a25e28d3b. See Item 001 §14 and Item 006 §§2.27–2.28.  
 **Dependencies:** Python 3.11+ and the Python standard library. Git is required for source-commit reporting and the optional Windows bootstrap. Windows PowerShell 5.1 is required only for Item 030.  
-**Related files:** 030–033 and 035–037 in this branch.
+**Related files:** 030–033 and 035–037 in this branch.\n\n**Menu boundary:** Item 051 is the single PRIME-wide menu architecture and routing authority. This README documents only the specialised MSSV2 / PRIME STEST assessment operator interface in Item 031; Item 031 is not the PRIME-wide router.
 
 ## 1. Purpose and scope
 
@@ -73,7 +73,7 @@ The harness statically encodes the following Item 005 v2.0.0 contracts:
 
 The checks in 031 prove static agreement with these encoded specification values. They do not prove live dispatch, event persistence, a signed artefact registry or a qualified production system.
 
-## 5. Cross-platform installation and first launch
+## 5. Cross-platform installation and first launch\n\nThis launch menu is specific to the MSSV2 / PRIME STEST harness. It does not implement the PRIME-wide menu or project-menu routing defined by Item 051.
 
 The Python harness in Item 031 is the primary entry point. It uses the Python standard library and is intended to run on Windows, macOS, Linux and Android / Termux. No PowerShell installation is required to run Item 031. Item 030 is an optional Windows PowerShell 5.1 bootstrap and evidence wrapper; it is not the cross-platform program.
 
