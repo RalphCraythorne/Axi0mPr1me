@@ -506,3 +506,6 @@ The GitHub branches endpoint reported `main.protected=false` at the audit point.
 
 
 - | — | work/axiomprime/044-folder-removal-governance-record-20261227 | CHG-044 retrospective folder-removal governance record; no new numbered main-level document | 193ac4b5f0c74d31cc0027120cc04d859213cb51 | Follow-up governance-only PR; records merged PR #36 and the original missing-manifest check failure; no source/runtime change |
+
+
+- | — | work/axiomprime/051-acc-menu-consolidation-20261227 | CHG-045 ACC control-plane and menu specification amendment to existing Item 051 | d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a | Documentation-only proposal branch; no new main-level document number; runtime implementation and qualification NOT_PROVED |
