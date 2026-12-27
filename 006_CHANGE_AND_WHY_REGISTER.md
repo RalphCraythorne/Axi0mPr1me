@@ -1172,9 +1172,10 @@ Consolidate the supplied AXIOM Control Centre forensic handover into the existin
 
 - Source files were fetched from the current recorded main snapshot before editing.
 - Item 051, Items 000, 001, 002 and 006 are the proposed documentation change set.
-- The supplied AXIOM OS menu source was not identified by a conclusive path/version/hash. Search results in the separate `_tRaXiOm` repository show references to an S0039 operator-menu candidate, but do not establish it as the canonical AXIOM OS menu.
-- The repository menu runtime source was not identified.
-- Existing menu options have not been exhaustively inventoried or regression-tested.
+- The exact AXIOM OS menu source path/version/hash remains NOT_IDENTIFIED.
+- The separate `_tRaXiOm` repository's engineering findings identify S0039 AURA as the provisional application core with one CLI and explicitly say DO NOT ADD P0002 as a second menu. Its work log records a single `code-review` CLI route and a tested installed `traxiom` entry point. This is documentary evidence, not direct inspection of the live CLI source blob.
+- The source map references `src/traxiom/cli.py`, but that path could not be fetched from the accessible `_tRaXiOm` repository tree. Exact repository menu source path/hash remains NOT_IDENTIFIED.
+- Existing AXIOM OS and repository menu options have not been exhaustively inventoried or regression-tested.
 - No runtime implementation, cryptographic authorisation mechanism, DAGRE engine, evidence service, synchronisation engine, verification service, audit ledger or merge controller is implemented by this documentation change.
 - Tests and independent security qualification: NOT_RUN.
 - No merge or production qualification is authorised or claimed by this record.
