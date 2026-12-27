@@ -1,0 +1,78 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-044",
+  "project_id": "AXIOM-GOVERNANCE",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "work/axiomprime/044-folder-removal-governance-record-20261227",
+  "base_commit": "193ac4b5f0c74d31cc0027120cc04d859213cb51",
+  "declared_changed_paths": [
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "evidence/change_control/CHG-044-folder-removal-governance-record.json"
+  ],
+  "files_read": [
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+    "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "evidence/change_control/CHG-043-audit-register-reconciliation.json",
+    "PR #36 metadata, exact changed-file list, merge receipt and failed change-control job log"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "UPDATED",
+      "reason": "Append the authorised root cleanup, merge receipt and exact original validation limitation."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Register the CHG-044 follow-up branch and base commit; no permanent main-level document number allocated."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No project operating or Git rule changed."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "No MSSV or PRIME architecture requirement changed."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Append CHG-044 scope, exact removed paths, merge evidence, original workflow failure and limitations."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "Independent review instructions unchanged."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No independent review submission or decision changed."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No capability or qualification assessment changed."
+    }
+  },
+  "validation": {
+    "source_review": "PASS — PR #36 metadata, exact patch path list, merge receipt and workflow job log inspected.",
+    "original_pr_36_change_control": "FAIL — run 52171791721; missing exactly one pr_manifest=true record; historical result preserved.",
+    "merged_scope": "PASS — eight authorised root paths independently returned 404 on main; _A_C_T_I_O_N_ directory returned entries.",
+    "follow_up_manifest": "PENDING — exact follow-up PR-head change-control run required.",
+    "runtime_tests": "NOT_RUN — repository structure/governance-only change.",
+    "prime_runtime": "NOT_QUALIFIED — no runtime evidence added.",
+    "production": "NOT_QUALIFIED — no production claim made."
+  },
+  "side_effects": [
+    "Appended CHG-044 to Items 000 and 006.",
+    "Registered the follow-up branch in Item 001.",
+    "Added a retrospective manifest for this follow-up PR."
+  ],
+  "limitations": [
+    "This follow-up cannot retroactively change the original PR #36 check conclusion from FAIL.",
+    "No local files were inspected or modified.",
+    "No runtime, security, independent-verification or production qualification claim is made."
+  ]
+}
