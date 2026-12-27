@@ -138,15 +138,16 @@
   },
   "validation": {
     "branch_tree_review": "32 remote refs enumerated; all 32 recursive trees complete/non-truncated; exact Item 051 filename absent from all 32 trees before allocation.",
-    "document_review": "PASS — eight intended paths read back from the PR branch; final compare result must confirm the exact eight-path manifest match.",
+    "document_review": "PASS — final compare on validation commit 4ae2a40d7ed4d4ebbc6aa18b3aba8209bfad10ab confirmed the exact eight-path manifest match; all eight intended paths were read back.",
     "item031_runtime_logic": "UNCHANGED; Item 031 restored to exact main blob d21402b7f4add7eddff289cac14afa8412604bb3; no Python source path in the final PR diff.",
-    "tests": "NOT_RUN — documentation-only change.",
+    "tests": "PRIME-wide router/project-menu runtime tests NOT_RUN. Existing Item 031 STEST cross-platform CI PASS 3/3; Item 031 is unchanged.",
     "prime_router": "NOT_PROVED.",
     "project_menus": "NOT_PROVED.",
     "independent_review": "NOT_SENT.",
     "production": "NOT_AFFECTED.",
-    "pull_request": "PR #32 OPEN / NOT MERGED; live head is resolved from PR metadata.",
-    "repository_change_control": "FAIL on earlier nine-path revision: workflow treated the Item 031 header-only Python edit as code and required full source-header/MSSV traceability markers. Item 031 has been restored byte-for-byte to main and removed from the final changed-path set; final-head rerun required."
+    "pull_request": "PR #32 OPEN / NOT MERGED; merge not authorised or performed.",
+    "repository_change_control": "PASS — GitHub Actions run 52160474842 on validation commit 4ae2a40d7ed4d4ebbc6aa18b3aba8209bfad10ab.",
+    "existing_prime_stest_ci": "PASS — run 52160474777 on the same validation commit; Ubuntu, macOS and Windows jobs all passed catalogue/architecture validation, unit/platform-menu tests and bounded harness self-test. This is not a test of the new PRIME-wide Item 051 router."
   },
   "side_effects": [
     "Created Item 051 on the working branch.",
@@ -157,7 +158,7 @@
     "The complete menu-to-every-numbered-MSSV2-acceptance-condition mapping remains a follow-on detailed traceability task; Item 051 maps routes to governing sections and acceptance areas without inventing check IDs.",
     "No PRIME-wide router or project menu was implemented or executed.",
     "No software tests or independent review were run.",
-    "The first repository change-control run failed because Item 031 was initially included as a Python source change; it has been restored exactly to main, and the manifest has been narrowed to the eight remaining documentation/manifest paths. Final-head CI rerun is required."
+    "The recorded CI results apply to validation commit 4ae2a40d7ed4d4ebbc6aa18b3aba8209bfad10ab. The subsequent evidence-record updates require the latest PR head to be checked again before merge."
   ],
-  "status": "GOVERNANCE_CONSOLIDATION; ITEM_051_AUTHORED; DOCUMENTATION_ONLY; ITEM_031_UNCHANGED; PR_32_OPEN; FINAL_CHANGE_CONTROL_RERUN_REQUIRED; PRIME_ROUTER_NOT_PROVED"
+  "status": "GOVERNANCE_CONSOLIDATION; ITEM_051_AUTHORED; DOCUMENTATION_ONLY; ITEM_031_UNCHANGED; REPOSITORY_CHANGE_CONTROL_PASS; EXISTING_STEST_CI_PASS_3_OF_3; PR_32_OPEN; PRIME_ROUTER_NOT_PROVED"
 }
