@@ -989,7 +989,8 @@ All 32 remote branch refs were enumerated. The complete recursive tree for main 
 
 ### Validation and limits
 
-- Repository/tree and source inspection: PASS for the exact inspected refs and files.\n- Repository change-control CI: PASS, run 52160474842, validation commit 4ae2a40d7ed4d4ebbc6aa18b3aba8209bfad10ab.\n- Existing PRIME STEST cross-platform CI: PASS 3/3 jobs, run 52160474777 on the same validation commit; catalogue/architecture validation, unit/platform-menu tests and bounded harness self-test passed on Ubuntu, macOS and Windows.
+- Repository/tree and source inspection: PASS for the exact inspected refs and files.
+- Repository change-control CI: PASS, run 52160474842, validation commit 4ae2a40d7ed4d4ebbc6aa18b3aba8209bfad10ab.\n- Existing PRIME STEST cross-platform CI: PASS 3/3 jobs, run 52160474777 on the same validation commit; catalogue/architecture validation, unit/platform-menu tests and bounded harness self-test passed on Ubuntu, macOS and Windows.
 - Item 051 document authoring: COMPLETE on the working branch.
 - Cross-document reference/consistency review: PASS — final compare on validation commit 4ae2a40d7ed4d4ebbc6aa18b3aba8209bfad10ab confirmed the exact eight-path manifest match.
 - PRIME-wide router/project-menu runtime tests: NOT_RUN. Existing Item 031 STEST CI run 52160474777 completed SUCCESS on Ubuntu, macOS and Windows; this tests the existing assessment harness, not Item 051 routing.
