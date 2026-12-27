@@ -106,8 +106,9 @@ Every managed text/source file uses the header in Item 002. It must distinguish 
 | 047 | AXIOM evidence, trust and security | MODE 0/1; seven-gate promotion; claim-bound receipts; Ed25519; reviewer independence; threat controls and PCO interfaces | ALLOCATED; component branch NOT_CREATED; production trust NOT_PROVED |
 | 048 | AXIOM data, memory and provenance | Ledger, append-only storage, function banks, KnowledgeStore, episodes, learning/forgetting, provenance, event/Merkle chains, checkpoints, replay/recovery | ALLOCATED; component branch NOT_CREATED; runtime qualification NOT_PROVED |
 | 049 | AXIOM input, reasoning and workbench | Ingestion, conversion, perception/multimodal, reasoning/calibration, planning/action, candidate workbench, CLI/UI/API | ALLOCATED; component branch NOT_CREATED; runtime qualification NOT_PROVED |
+| 050 | 050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md | Cross-repository source inventory, candidate classification, component mapping and staged migration plan | MAIN; GOVERNANCE_ONLY; SOURCE INVENTORY PARTIAL; CODE IMPORT NOT_STARTED; TESTS NOT_RUN; NOT_QUALIFIED |
 
-**Next available number:** 050, following the sequential allocations 044–049. No special 050–056 side-project range or 057–099 reserved block exists. Item 028 remains reserved and not created. Item 029 remains a separate provisional owner-authorised identity; it has not been reused or reconstructed. Recheck the register and complete Git tree before every allocation.
+**Next available number:** 051, following Item 050's normal sequential allocation after 044–049. No special 050–056 side-project range or 057–099 reserved block exists. Item 028 remains reserved and not created. Item 029 remains a separate provisional owner-authorised identity; it has not been reused or reconstructed. Recheck the register and complete Git tree before every allocation.
 
 ## 7. Flat repository
 
@@ -293,12 +294,12 @@ Item 005 is the complete normative architecture baseline. Every requirement must
 
 | Main ID | Component branch | Responsibility | MSSV coverage | Starting status |
 |---:|---|---|---|---|
-| 044 | project/prime-runtime-core | Ten-field record; canonical engine registry; 39 identities/positions; field-engine mapping; 128 domains/15 families and controlled artefact interfaces | §§0–7, 10–11, 17; Appendices A–B; related V2.1 candidate deltas | ALLOCATED; branch NOT_CREATED; NOT_TESTED |
-| 045 | project/arc-orchestrator | ARC ORC dispatch; 41-event lifecycle; run/claim aggregation; event/state/error; close, seal and recovery | §§1.3, 4.3–4.5, 8.6, 9.1, 15–16, 21 | ALLOCATED; branch NOT_CREATED; runtime NOT_PROVED |
-| 046 | project/semantic-tester | PRIME STEST; requirement oracles; conformance, negative/adversarial tests, regression, benchmark and qualification harnesses | §§18–20, §23 Phase 9, Appendices C–F | ALLOCATED; branch NOT_CREATED; TEST_ONLY |
-| 047 | project/evidence-trust-security | MODE authority, seven-gate promotion, claim-bound receipts, Ed25519 trust, reviewer separation, permissions, threat and sandbox policy | §§8–9, 13–14, 21–22, §23 Phase 6 | ALLOCATED; branch NOT_CREATED; trusted production promotion NOT_PROVED |
-| 048 | project/data-memory-provenance | Ledger, append-only storage, function banks, KnowledgeStore, episodes, memory/learning/forgetting, raw-byte integrity, provenance, event/per-bank chains, Merkle, checkpoints, replay/recovery | §§2, 11–13, 16, 19, §23 Phases 2–3 and applicable Phase 8 | ALLOCATED; branch NOT_CREATED; Phase 2 candidate TEST_ONLY/PARTIAL |
-| 049 | project/input-reasoning-workbench | Intake, conversion, splitting, perception/multimodal, reasoning, probability/calibration, planning/action, candidate workbench, CLI/UI/API | §§1.3, 5–7, 10–11, 17, §23 Phases 1, 4, 7 | ALLOCATED; branch NOT_CREATED; integrated behaviour NOT_PROVED |
+| 044 | project/prime-runtime-core | Ten-field record; canonical engine registry; 39 identities/positions; field-engine mapping; 128 domains/15 families and controlled artefact interfaces | §§0–7, 10–11, 17; Appendices A–B; related V2.1 candidate deltas | BRANCH CREATED; 3 starter documents; source reconciliation NOT_STARTED; implementation NOT_STARTED; tests NOT_RUN; NOT_QUALIFIED |
+| 045 | project/arc-orchestrator | ARC ORC dispatch; 41-event lifecycle; run/claim aggregation; event/state/error; close, seal and recovery | §§1.3, 4.3–4.5, 8.6, 9.1, 15–16, 21 | BRANCH CREATED; 3 starter documents; implementation NOT_STARTED; tests NOT_RUN; runtime NOT_PROVED |
+| 046 | project/semantic-tester | PRIME STEST; requirement oracles; conformance, negative/adversarial tests, regression, benchmark and qualification harnesses | §§18–20, §23 Phase 9, Appendices C–F | BRANCH CREATED; 3 starter documents; test-only workspace; source audit NOT_DONE; tests NOT_RUN |
+| 047 | project/evidence-trust-security | MODE authority, seven-gate promotion, claim-bound receipts, Ed25519 trust, reviewer separation, permissions, threat and sandbox policy | §§8–9, 13–14, 21–22, §23 Phase 6 | BRANCH CREATED; 3 starter documents; implementation NOT_STARTED; trusted production promotion NOT_PROVED |
+| 048 | project/data-memory-provenance | Ledger, append-only storage, function banks, KnowledgeStore, episodes, memory/learning/forgetting, raw-byte integrity, provenance, event/per-bank chains, Merkle, checkpoints, replay/recovery | §§2, 11–13, 16, 19, §23 Phases 2–3 and applicable Phase 8 | BRANCH CREATED; 3 starter documents; Phase 2 candidate TEST_ONLY/PARTIAL; additional implementation NOT_STARTED |
+| 049 | project/input-reasoning-workbench | Intake, conversion, splitting, perception/multimodal, reasoning, probability/calibration, planning/action, candidate workbench, CLI/UI/API | §§1.3, 5–7, 10–11, 17, §23 Phases 1, 4, 7 | BRANCH CREATED; 3 starter documents; implementation NOT_STARTED; integrated behaviour NOT_PROVED |
 
 A branch's NNN.00_PROJECT_REGISTER.json indexes only its own NNN.NN items. It does not duplicate Item 001. Helpers, adapters, services, menus, tests and implementation classes do not become canonical engines merely because they have code or a branch.
 
@@ -352,20 +353,20 @@ The older programme's mobilisation, ingestion/preservation, forensic-audit and r
 
 Main is the canonical Axi0mPr1me integration branch. Component branches 044–049 are the permanent functional workstreams of the Axi0mPr1me system. Specification, phase-delivery and archive branches have distinct purposes and are not interchangeable. Do not create empty branches: a branch must have a scoped, non-empty deliverable and its own README/local index where applicable.
 
-Main HEAD read on 2026-12-26: 2642eb61b8599bfcfff69d2db7953f4c8bb52301. Live remote refs determine current branch heads. NOT_CREATED entries are planned destinations, not existing refs.
+Main HEAD observed at the start of the 2026-12-27 reconciliation: 314efc1220c2dda1dd6bd011b1415c181263177b. Live remote refs determine current branch heads; the component branch heads below were independently read back on 2026-12-27.
 
 | Main ID | Branch | Purpose | Observed HEAD / base | State |
 |---:|---|---|---|---|
 | — | main | Canonical integration; retains ratified Item 005 V2.0.0 | 2642eb61b8599bfcfff69d2db7953f4c8bb52301 | CURRENT; PR #22 merged; live head read-back verified 2026-12-26 |
 | — | spec/mssv-next | Sole MSSV successor-authoring branch; amend Item 005 only, not a duplicate document | 508d371c808d37c90f77245de287e1f0b7c8fa3d | CREATED from ratified main baseline; no successor edit committed yet |
-| 044 | project/prime-runtime-core | Record contract, 39 canonical identities/positions, bindings, fields/domains and artefact interfaces | Create when first scoped deliverable is ready | ALLOCATED; NOT_CREATED |
-| 045 | project/arc-orchestrator | ARC ORC dispatch, 41-event lifecycle, aggregation, state/error, close/seal/recovery | Create when first scoped deliverable is ready | ALLOCATED; NOT_CREATED |
-| 046 | project/semantic-tester | STEST, conformance, test oracles, regression, benchmark and qualification | Create when first scoped deliverable is ready | ALLOCATED; NOT_CREATED |
-| 047 | project/evidence-trust-security | MODE, seven gates, receipts, cryptographic trust, reviewer independence, security/PCO | Create when first scoped deliverable is ready | ALLOCATED; NOT_CREATED |
-| 048 | project/data-memory-provenance | Ledger, memory/knowledge, provenance, lossless conversion, events/Merkle, checkpoints, replay/recovery | Create when first scoped deliverable is ready | ALLOCATED; NOT_CREATED |
-| 049 | project/input-reasoning-workbench | Input/perception, reasoning, calibration, planning/action, candidate workbench, CLI/UI/API | Create when first scoped deliverable is ready | ALLOCATED; NOT_CREATED |
-| — | phase/01-application-skeleton | Short-lived sequential phase-delivery branches following Item 005 §23; create only when active and non-empty | From current approved integration point | CREATED (remote branch exists at main tip); DELIVERY PENDING under CHG-038 |
-| — | phase/02 through phase/09-independent-qualification (phase/01 is registered in the row above) | Short-lived sequential phase-delivery branches following Item 005 §23; create only when active and non-empty | From current approved integration point | DESIGNATED; NOT_CREATED except remote branch(es) found: phase/02-record-ledger (not reconciled by CHG-038) |
+| 044 | project/prime-runtime-core | Record contract, 39 canonical identities/positions, bindings, fields/domains and artefact interfaces | d9c5b4607749761f9a97b6816421f552c2b4288e | CREATED; 3 starter files; implementation NOT_STARTED; tests NOT_RUN |
+| 045 | project/arc-orchestrator | ARC ORC dispatch, 41-event lifecycle, aggregation, state/error, close/seal/recovery | 7c65c8a37b7805d88f3a84bb7225d269fabeb736 | CREATED; 3 starter files; implementation NOT_STARTED; tests NOT_RUN |
+| 046 | project/semantic-tester | STEST, conformance, test oracles, regression, benchmark and qualification | c144948b94992fe1237c3314ac428d944131b957 | CREATED; 3 starter files; test-only; tests NOT_RUN |
+| 047 | project/evidence-trust-security | MODE, seven gates, receipts, cryptographic trust, reviewer independence, security/PCO | 8dea04ba11635ae0bc4dd11ca256ac3bb9460f17 | CREATED; 3 starter files; production trust NOT_PROVED |
+| 048 | project/data-memory-provenance | Ledger, memory/knowledge, provenance, lossless conversion, events/Merkle, checkpoints, replay/recovery | 7fbdedf6afaf40c2e74b2b68cddab1fd9c7daa7e | CREATED; 3 starter files; Phase 2 candidate TEST_ONLY/PARTIAL |
+| 049 | project/input-reasoning-workbench | Input/perception, reasoning, calibration, planning/action, candidate workbench, CLI/UI/API | 96261364faaffd8606ca4801f7ece0012c299d42 | CREATED; 3 starter files; implementation NOT_STARTED; tests NOT_RUN |
+| — | phase/01-application-skeleton | Phase 1 application skeleton delivery, component 049 | b863035daeeca75bc87d10b401f6cd5fb0b8572d | CREATED; CHG-040 under PR #31; pre-hardening local pytest 40/40; hardened guard targeted checks 4/4 PASS; full updated suite NOT_RUN; Phase 1 NOT_QUALIFIED |
+| — | phase/03 through phase/09-independent-qualification | Short-lived sequential phase-delivery branches following Item 005 §23; create only when active and non-empty | From current approved integration point | DESIGNATED; NOT_CREATED |
 | — | phase/02-record-ledger | Active sequential Phase 2 delivery: record/ledger code, schema, tests and owner-supplied ledger evidence | afebfb27fe6141ac3e648b19956e7d66c46c2f95 | ACTIVE; hardened workflow run 51999390697 PASS: 17/17 on Windows and Ubuntu; immutable Actions pins; checkout credentials disabled; event-chain work and local evidence remain outstanding |
 | — | archive/source-corpus | Preservation baseline for source corpus, manifests, provenance, superseded specs and imported evidence | 508d371c808d37c90f77245de287e1f0b7c8fa3d | CREATED as baseline snapshot; archive inventory still INCOMPLETE |
 | — | project/10-prime | Preserved separate 10-PRIME source snapshot; no AXIOM main identity | b03ec609b4404d3931b407d9e85b11be454460ab | 4/4 source blobs read back; original source folder still on main |
@@ -384,7 +385,7 @@ Main HEAD read on 2026-12-26: 2642eb61b8599bfcfff69d2db7953f4c8bb52301. Live rem
 | — | work/axiomprime/item-043-merge-record-20261225 | Post-merge register/handover branch | 333cbe449b409265392859ba4a6a6180c63fdfae | PR #22 merged via 508d371c808d37c90f77245de287e1f0b7c8fa3d |
 | — | work/axiomprime/001-register-reorg-20261226 | Superseded incorrect assistant draft assigning 050–056 to unrelated source lineages | 61df77b3cedc8047d70ff8c0d995021e1cd3426f | Do not merge; retain as audit |
 | — | work/axiomprime/044-project-creation-standard-20261226 | Superseded standalone Item 044 interpretation | e9ff03ed1c501252e13073f2e164ace70dd0bd70 | No PR; do not merge; retain as audit |
-| — | work/axiomprime/architecture-restructure-20261226 | Corrected AXIOM architecture/register restructure branch | Base 508d371c808d37c90f77245de287e1f0b7c8fa3d | Current governance review branch |
+| — | work/axiomprime/architecture-restructure-20261226 | Historical source of CHG-036 component architecture and branch starter set | 64d5ddfb986dbe5869c3d98da0e5d930b638d9e4 | PR #23 superseded by verified main-register reconciliation; branch retained for audit |
 
 No reserved 050–056 project range is created. The earlier seven project/* source snapshots remain separate and unchanged; their earlier labels do not become Axi0mPr1me main-level project identities. The next identity after 049 is 050 only by normal sequence.
 
@@ -443,6 +444,20 @@ The next main-level identity after 049 is 050 by ordinary sequence only; no spec
 
 **End of Item 001.**
 
-## 2026-12-27 — Phase 1 branch status note
 
-Branch phase/01-application-skeleton (base dcff4cea284f018d1bb856d5b3dffdcb5e14b845) carries the Phase 1 application skeleton (CHG-038), component 049. Delivery status: pull request pending review.
+## 17. Allocation record — 2026-12-27 — Item 050
+
+Item 050 was allocated as the next normal main-level identity after 049. The canonical file is `050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md`. It is a governance and source-inventory document, not a permanent component branch or canonical engine. The document records a partial census of 13 source repositories and 100 visible branch refs, selected source review, candidate routing to existing components 044–049, and the staged migration controls. No source code was imported or run. Runtime tests, migration tests, independent review and production qualification remain NOT_DONE / NOT_PROVED as stated in Item 050. The next available main-level identity is 051. No special number range is reserved.
+
+
+## 17.1 Component branch read-back — 2026-12-27
+
+The six component refs 044–049 were read from GitHub. Each branch has a complete, non-truncated recursive tree and exactly three branch-local files: its `NNN.00_PROJECT_REGISTER.json`, `NNN.01_README.md` and `NNN.02_STATUS_AND_NEXT_ACTION.md`. Exact heads are recorded in §14. This supersedes the earlier `ALLOCATED; NOT_CREATED` status text for those six refs. The three files are starter/governance documents only: no source/runtime implementation was imported or tested, and no component is qualified. PR #23's mainline governance and source mappings have been reconciled; its stale earlier next-number state was not copied over Item 050.
+
+
+**2026-12-27 — CHG-039 register-maintenance note:** this publication-reconciliation change appends the CHG-020-A and CHG-021-A records without changing main-level allocations. The exact working branch is `work/axiomprime/020-021-publication-reconciliation-20261226`; its reconciled base is `d40bf78c33ef9cee3f3202dee0749bb42f3f389f`. Item 050 already exists on main, so the next available main-level number is 051.
+
+
+## 17.3 Phase 1 delivery branch — 2026-12-27
+
+`phase/01-application-skeleton` is the active Phase 1 delivery branch for component 049. Reconciled base: `b863035daeeca75bc87d10b401f6cd5fb0b8572d`. CHG-040 is the active change manifest. The earlier CHG-038 Phase 1 manifest is retained only as a superseded audit record; CHG-038 is already assigned to Item 050 and CHG-039 to publication reconciliation. The pre-hardening local pytest run (40/40) is historical evidence; the profile-guard hardening has four targeted checks PASS, while the complete updated suite remains NOT_RUN. Phase 1 exit gate NOT_QUALIFIED.
