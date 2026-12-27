@@ -1004,3 +1004,42 @@ All 32 remote branch refs were enumerated. The complete recursive tree for main 
 000_PROJECT_HISTORY.md; 001_NUMBERING_AND_NAMING_STANDARD.md; 002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md; 006_CHANGE_AND_WHY_REGISTER.md; 034_PRIME_STEST_SUITE_README_MSSV2.md; 050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md; 051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md; evidence/change_control/CHG-041-prime-menu-standard.json.
 
 **Publication:** PR #32 OPEN / NOT MERGED; live head is resolved from PR metadata. Merge not authorised or performed. The recorded CI results apply to validation commit 4ae2a40d7ed4d4ebbc6aa18b3aba8209bfad10ab; later evidence-only updates require final-head checks.
+
+
+## 2.34 CHG-042 — Suppress superseded repository change-control runs
+
+**Date:** 2026-12-27  
+**Repository:** RalphCraythorne/Axi0mPr1me  
+**Target:** main  
+**Working branch:** work/axiomprime/042-workflow-concurrency-20261227  
+**Base commit:** 191633dfdaa705c33cd285b2fdadc2d0205986e7  
+**Change type:** CI WORKFLOW MAINTENANCE; no application/runtime implementation.
+
+### Reason and change
+
+Repeated updates to a pull-request branch were starting overlapping Repository change-control runs. Add workflow-level GitHub Actions concurrency to `.github/workflows/repository-change-control.yml`:
+
+```yaml
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+```
+
+The group isolates each workflow name and Git ref. A newer run for the same workflow/ref cancels the older in-progress run. Other workflow names and other refs remain separate. This reduces redundant work; it does not guarantee that every notification or every historical run disappears.
+
+### Companion-record disposition
+
+- Item 000: UPDATED — append CHG-042 history entry.
+- Item 001: UPDATED — record the maintenance branch and its base; no main-level identity allocated; next number remains 052.
+- Item 002: NOT_AFFECTED — no general operating rule changed.
+- Item 005: NOT_AFFECTED — ratified MSSV V2.0.0 unchanged.
+- Item 006: UPDATED — this change record.
+- Items 007–008: NOT_AFFECTED — no review submission or decision.
+- Item 009: NOT_AFFECTED — no capability or qualification status change.
+- Application/runtime source and component branches: NOT_AFFECTED.
+
+### Validation and limitations
+
+The final result is determined by GitHub Actions on the exact PR head. Required checks: Repository change-control and PRIME STEST cross-platform checks. A successful run verifies the workflow change is accepted by GitHub and the declared repository-change checks pass; it does not prove PRIME-wide menu routing or production qualification. Historical failed runs remain preserved. Cancelled superseded runs are not failures of the final head.
+
+**Publication:** PR and final-head run IDs to be appended after live read-back.

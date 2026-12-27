@@ -1,0 +1,91 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-042",
+  "project_id": "AXIOM-GOVERNANCE",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "work/axiomprime/042-workflow-concurrency-20261227",
+  "base_commit": "191633dfdaa705c33cd285b2fdadc2d0205986e7",
+  "declared_changed_paths": [
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    ".github/workflows/repository-change-control.yml",
+    "evidence/change_control/CHG-042-workflow-concurrency.json"
+  ],
+  "files_read": [
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+    "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    ".github/workflows/repository-change-control.yml"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "UPDATED",
+      "reason": "Append CHG-042 workflow-maintenance history entry."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Record CHG-042 working branch and base; no main-level number allocated; next number remains 052."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No general project operating or Git rule changed."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "Ratified MSSV V2.0.0 and PRIME architecture are unchanged."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Append CHG-042 change rationale, scope, validation requirements and limitations."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No independent-review instruction changed."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No review submission or decision changed."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No capability or qualification assessment changed."
+    }
+  },
+  "validation": {
+    "source_review": "PASS — current main workflow and relevant governance records read before editing.",
+    "workflow_change": "APPLIED — workflow-level concurrency group is github.workflow plus github.ref; cancel-in-progress true.",
+    "tests": "PENDING — exact final PR-head GitHub Actions runs must complete.",
+    "runtime": "NOT_AFFECTED — no application/runtime source changed.",
+    "qualification": "NOT_AFFECTED — no PRIME qualification claim made.",
+    "repository_change_control_initial_head": {
+      "result": "PASS",
+      "run_id": 52162266655,
+      "head_sha": "a9e894b70b23d4ebb3e8bddf1892d6875264deeb",
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52162266655",
+      "details": "Manifest-to-exact-PR-diff check passed; all workflow job steps completed successfully."
+    },
+    "cross_platform_stest": {
+      "result": "NOT_TRIGGERED",
+      "reason": "The cross-platform workflow is path-filtered to STEST source/catalogue/bootstrap files. This PR changes only repository change-control workflow and governance/evidence records; no STEST path changed. Existing cross-platform checks were not represented as rerun evidence for this PR."
+    },
+    "final_head_repository_change_control": "PENDING — this evidence update creates a new PR head and triggers the final-head change-control rerun."
+  },
+  "side_effects": [
+    "Added workflow-level concurrency to repository-change-control.yml.",
+    "Appended CHG-042 to project history and change register.",
+    "Recorded the maintenance branch in Item 001.",
+    "Created the CHG-042 change-control manifest."
+  ],
+  "limitations": [
+    "Concurrency applies only within the same workflow name and Git ref.",
+    "Different workflow names are not mutually cancelled by this group.",
+    "Previously completed workflow runs and notifications are retained.",
+    "PRIME-wide menu routing and production qualification are outside this change."
+  ],
+  "status": "CI_WORKFLOW_MAINTENANCE; CONCURRENCY_CONFIGURED; INITIAL_CHANGE_CONTROL_PASS; FINAL_HEAD_VALIDATION_PENDING"
+}
