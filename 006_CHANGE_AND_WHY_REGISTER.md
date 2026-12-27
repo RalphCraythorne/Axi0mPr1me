@@ -1043,3 +1043,46 @@ The group isolates each workflow name and Git ref. A newer run for the same work
 The final result is determined by GitHub Actions on the exact PR head. Required checks: Repository change-control and PRIME STEST cross-platform checks. A successful run verifies the workflow change is accepted by GitHub and the declared repository-change checks pass; it does not prove PRIME-wide menu routing or production qualification. Historical failed runs remain preserved. Cancelled superseded runs are not failures of the final head.
 
 **Publication:** PR and final-head run IDs to be appended after live read-back.
+
+
+## 2.35 CHG-043 — Reconcile post-merge repository records
+
+**Date:** 2026-12-27  
+**Repository:** RalphCraythorne/Axi0mPr1me  
+**Target:** main  
+**Working branch:** work/axiomprime/043-audit-register-reconciliation-20261227  
+**Base commit:** a37065e75a3ee146248be4021495d88af8c4a8fb  
+**Change type:** GOVERNANCE / REGISTER CORRECTION; no runtime implementation.
+
+### Reason and changes
+
+Live GitHub metadata confirms PR #32 merged Item 051 via `191633dfdaa705c33cd285b2fdadc2d0205986e7` and PR #33 merged workflow concurrency via `a37065e75a3ee146248be4021495d88af8c4a8fb`. Item 001 still described PR #32 as open and Item 051 as branch-only. The main-level table also retained stale `NOT_CREATED` states for component branches 044–049 even though later register sections record their creation and exact branch heads. This change reconciles the master register, records PR #29 as closed without merge, and labels `CONSOLIDATION_STATUS.md` as a historical partial-migration snapshot.
+
+PR #29's one-register/phase-only proposal is not adopted: it was closed without merge, while the current main register and component branch records preserve the 044–049 functional workstreams. The closed branch is retained for audit; it is not merged or deleted.
+
+### Branch protection disposition
+
+GitHub's branches endpoint reported `main.protected=false`. The branch-protection API returned HTTP 403 to the connected integration, so the exact required-check/ruleset configuration could not be inspected or changed. This change does not claim branch protection is enabled. An administrator must configure and verify it separately.
+
+### Companion records
+
+- Item 000: UPDATED — append CHG-043 history entry.
+- Item 001: UPDATED — reconcile current component and PR states; record protection limitation.
+- Item 006: UPDATED — this change record.
+- `CONSOLIDATION_STATUS.md`: UPDATED — mark as historical partial snapshot, not current live status.
+- Item 005 and runtime/component source: NOT_CHANGED.
+
+### Validation and limits
+
+- Source metadata: PASS for PR #32 and PR #33 merge receipts and current main SHA at the base of this change.
+- Register text reconciliation: pending final diff/read-back.
+- Runtime tests: NOT_RUN; documentation-only change.
+- PRIME menu runtime: NOT_PROVED.
+- Component runtime implementation: NOT_STARTED / NOT_PROVED.
+- Phase 1 full suite: NOT_RUN on hardened revision; NOT_QUALIFIED.
+- Phase 2 Step B: BLOCKED; regression suite NOT_RUN.
+- Security scan findings: NOT independently reviewed or cleared.
+- Branch protection: UNCONFIGURED / NOT_VERIFIED.
+- Production qualification: NOT_QUALIFIED.
+
+**Publication:** PR and final-head checks to be recorded after creation and validation.
