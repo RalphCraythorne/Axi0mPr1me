@@ -989,10 +989,10 @@ All 32 remote branch refs were enumerated. The complete recursive tree for main 
 
 ### Validation and limits
 
-- Repository/tree and source inspection: PASS for the exact inspected refs and files.
+- Repository/tree and source inspection: PASS for the exact inspected refs and files.\n- Repository change-control CI: PASS, run 52160474842, validation commit 4ae2a40d7ed4d4ebbc6aa18b3aba8209bfad10ab.\n- Existing PRIME STEST cross-platform CI: PASS 3/3 jobs, run 52160474777 on the same validation commit; catalogue/architecture validation, unit/platform-menu tests and bounded harness self-test passed on Ubuntu, macOS and Windows.
 - Item 051 document authoring: COMPLETE on the working branch.
-- Cross-document reference/consistency review: PASS — eight intended paths read back from the PR branch; final diff/manifest reconciliation is rerun after the Item 031 reversion.
-- Syntax/runtime tests: NOT_RUN; Item 031 executable logic was not changed.
+- Cross-document reference/consistency review: PASS — final compare on validation commit 4ae2a40d7ed4d4ebbc6aa18b3aba8209bfad10ab confirmed the exact eight-path manifest match.
+- PRIME-wide router/project-menu runtime tests: NOT_RUN. Existing Item 031 STEST CI run 52160474777 completed SUCCESS on Ubuntu, macOS and Windows; this tests the existing assessment harness, not Item 051 routing.
 - PRIME menu implementation: NOT_PROVED.
 - Project-menu implementation: NOT_PROVED.
 - Independent review: NOT_SENT.
@@ -1002,4 +1002,4 @@ All 32 remote branch refs were enumerated. The complete recursive tree for main 
 
 000_PROJECT_HISTORY.md; 001_NUMBERING_AND_NAMING_STANDARD.md; 002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md; 006_CHANGE_AND_WHY_REGISTER.md; 034_PRIME_STEST_SUITE_README_MSSV2.md; 050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md; 051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md; evidence/change_control/CHG-041-prime-menu-standard.json.
 
-**Publication:** PR #32 OPEN / NOT MERGED; live head is resolved from PR metadata. Merge not authorised or performed.
+**Publication:** PR #32 OPEN / NOT MERGED; live head is resolved from PR metadata. Merge not authorised or performed. The recorded CI results apply to validation commit 4ae2a40d7ed4d4ebbc6aa18b3aba8209bfad10ab; later evidence-only updates require final-head checks.
