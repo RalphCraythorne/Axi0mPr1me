@@ -812,3 +812,21 @@ The Phase 2 test module's header now carries both the descriptive Item 002 field
 
 PR run `52000117869` failed at the MSSV source-ref lookup because the workflow checks out remote refs into `origin/*` and does not create a local `main` ref. The declared Item 005 blob SHA was correct, but the branch name was not resolvable in that CI checkout. CHG-037 now uses `origin/main` for `mssv_traceability.specification_ref` and in the source's exact `MSSV_SOURCE_REF` header marker. The base commit remains `2642eb61b8599bfcfff69d2db7953f4c8bb52301`; the Item 005 blob remains unchanged. This change is reference metadata only. New change-control and Phase 2 PR checks are required.
 
+
+
+## 2.31 CHG-038 — Add Item 050 source integration and migration register
+
+**Date:** 2026-12-27  
+**Owner direction:** Explicit owner instruction to create main-level Item 050 now, discard the unrelated/stale PR branch edits, and preserve existing source lineages.  
+**Repository:** RalphCraythorne/Axi0mPr1me  
+**Target:** `main`  
+**Base:** `2642eb61b8599bfcfff69d2db7953f4c8bb52301`  
+**Changed paths:** `000_PROJECT_HISTORY.md`; `001_NUMBERING_AND_NAMING_STANDARD.md`; `006_CHANGE_AND_WHY_REGISTER.md`; `050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md`; `evidence/change_control/CHG-038-axiomprime-source-integration.json`.
+
+**Change:** Added Item 050 as the normal sequential main-level governance document. Updated Item 001's master file register and next-number value to 051. Added this change record and the matching Item 000 history entry. The Item 050 source inventory records 13 repositories and 100 visible branch refs at the census point, but does not claim every branch tree or file was fully audited. Candidate implementation is routed to existing components 044–049; no seventh component or new canonical engine is created.
+
+**Disposition of PR #25:** The five-file draft PR was not merged wholesale. Its Item 050 document was retained and its metadata corrected for canonical publication. Stale/overlapping edits from the PR to Items 000, 001 and 006 were not copied; only the minimum matching companion entries above were applied. The conflicting CHG-037 identifier was not reused; this change uses CHG-038. PR closure and working-ref deletion are recorded separately from this content change.
+
+**Validation:** GitHub source-file read-back supplied the exact Item 050 document from the working branch and the current main versions of Items 000, 001 and 006. The final content writes and read-back must be checked after commit. No source runtime was imported or executed. No migration tests, runtime tests, independent review, benchmark or production qualification was performed. Status: GOVERNANCE_DOCUMENT_ADDED; SOURCE_INVENTORY_PARTIAL; CODE_IMPORT_NOT_STARTED; TESTS_NOT_RUN; PRODUCTION_NOT_QUALIFIED.
+
+**Preservation:** The seven historical `project/*` source snapshot branches remain untouched. No source repository, source branch, source folder, Item 005 content, production data or local drive was modified. No Item 051 was created.
