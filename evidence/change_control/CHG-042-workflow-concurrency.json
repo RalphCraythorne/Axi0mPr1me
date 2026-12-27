@@ -61,7 +61,19 @@
     "workflow_change": "APPLIED — workflow-level concurrency group is github.workflow plus github.ref; cancel-in-progress true.",
     "tests": "PENDING — exact final PR-head GitHub Actions runs must complete.",
     "runtime": "NOT_AFFECTED — no application/runtime source changed.",
-    "qualification": "NOT_AFFECTED — no PRIME qualification claim made."
+    "qualification": "NOT_AFFECTED — no PRIME qualification claim made.",
+    "repository_change_control_initial_head": {
+      "result": "PASS",
+      "run_id": 52162266655,
+      "head_sha": "a9e894b70b23d4ebb3e8bddf1892d6875264deeb",
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52162266655",
+      "details": "Manifest-to-exact-PR-diff check passed; all workflow job steps completed successfully."
+    },
+    "cross_platform_stest": {
+      "result": "NOT_TRIGGERED",
+      "reason": "The cross-platform workflow is path-filtered to STEST source/catalogue/bootstrap files. This PR changes only repository change-control workflow and governance/evidence records; no STEST path changed. Existing cross-platform checks were not represented as rerun evidence for this PR."
+    },
+    "final_head_repository_change_control": "PENDING — this evidence update creates a new PR head and triggers the final-head change-control rerun."
   },
   "side_effects": [
     "Added workflow-level concurrency to repository-change-control.yml.",
@@ -75,5 +87,5 @@
     "Previously completed workflow runs and notifications are retained.",
     "PRIME-wide menu routing and production qualification are outside this change."
   ],
-  "status": "CI_WORKFLOW_MAINTENANCE; CONCURRENCY_CONFIGURED; FINAL_HEAD_VALIDATION_PENDING"
+  "status": "CI_WORKFLOW_MAINTENANCE; CONCURRENCY_CONFIGURED; INITIAL_CHANGE_CONTROL_PASS; FINAL_HEAD_VALIDATION_PENDING"
 }
