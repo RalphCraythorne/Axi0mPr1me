@@ -407,7 +407,7 @@ Main HEAD observed at the start of the 2026-12-27 reconciliation: 314efc1220c2dd
 | — | work/axiomprime/001-register-reorg-20261226 | Superseded incorrect assistant draft assigning 050–056 to unrelated source lineages | 61df77b3cedc8047d70ff8c0d995021e1cd3426f | Do not merge; retain as audit |
 | — | work/axiomprime/044-project-creation-standard-20261226 | Superseded standalone Item 044 interpretation | e9ff03ed1c501252e13073f2e164ace70dd0bd70 | No PR; do not merge; retain as audit |
 | — | work/axiomprime/architecture-restructure-20261226 | Historical source of CHG-036 component architecture and branch starter set | 64d5ddfb986dbe5869c3d98da0e5d930b638d9e4 | PR #23 superseded by verified main-register reconciliation; branch retained for audit |
-| — | work/axiomprime/051-prime-menu-standard-20261227 | Item 051 PRIME menu architecture and routing standard; documentation consolidation | head a19cec703aa8db906937ec8819900697689cd5f4; base 2b9f9ecdfe31c43b29eac4d4de1c981d4a54f604 | PR #32 OPEN / NOT MERGED; documentation-only; tests NOT_RUN |
+| — | work/axiomprime/051-prime-menu-standard-20261227 | Item 051 PRIME menu architecture and routing standard; documentation consolidation | PR #32 OPEN / NOT MERGED; live head resolved from PR metadata; base 2b9f9ecdfe31c43b29eac4d4de1c981d4a54f604 | documentation-only; tests NOT_RUN |
 
 No reserved 050–056 project range is created. The earlier seven project/* source snapshots remain separate and unchanged; their earlier labels do not become Axi0mPr1me main-level project identities. The next identity after 049 is 050 only by normal sequence.
 
