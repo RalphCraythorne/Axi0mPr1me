@@ -326,3 +326,8 @@ The overall Phase 2 status remains PARTIAL / TEST_ONLY because the implementatio
 The local Windows pytest result of 40/40 (Python 3.11.9; pytest 9.2.0; exit code 0; log SHA-256 `6CE8ACC02E0D304CF0987EC5A4709EB8667B6DACAC829366CE9F2E14251C5607`) applies to the pre-hardening source version only. After the profile-isolation hardening, four targeted checks passed locally: detection of a conflicting marker deeper than three levels, rejection when a descendant directory cannot be scanned, rejection when a profile marker cannot be read, and same-profile initialization/read-back. The complete updated pytest suite is NOT_RUN. The earlier 40/40 result must not be presented as a pass for the hardened revision.
 
 The profile guard now fails closed on directory and marker inspection errors and no longer silently skips unreadable descendants. Phase 1 full exit gate remains NOT_QUALIFIED; this evidence is bounded local evidence only. No production or independent qualification is claimed.
+
+
+## 2026-12-27 — Phase 1 publication status (CHG-040)
+
+Phase 1 application skeleton merged to canonical `main` via PR #31, merge commit `023b466fcc62334ba76d40814bdcfae43c89065f`. Repository change-control passed on the exact PR head. The profile-isolation hardening has four targeted checks PASS; the complete updated pytest suite remains NOT_RUN. Therefore delivery to main is complete, but the Phase 1 exit gate remains NOT_QUALIFIED and production remains NOT_AUTHORISED.
