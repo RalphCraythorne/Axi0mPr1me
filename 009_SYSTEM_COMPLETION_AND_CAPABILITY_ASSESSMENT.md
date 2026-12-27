@@ -319,7 +319,10 @@ Artifacts: Windows ID `17931933187`, SHA-256 `70a295c74339a66310acc26d00575a6f61
 The overall Phase 2 status remains PARTIAL / TEST_ONLY because the implementation still lacks the durable ARC event/hash chain and full Item 005 §23.1 acceptance; local Step B remains BLOCKED and production remains NOT_QUALIFIED.
 
 
-## 2026-12-27 — Phase 1 local test evidence (CHG-038)
 
-An earlier local Windows run of the pre-header files passed 40/40 (Python 3.11.9, pytest 9.2.0); its Python exit code was NOT_RECORDED; log SHA-256 A4C10B4D44B00A1E9C8527083A37A70207FF2900B1853E7C833692DA4238018B. It is pre-header evidence and does not prove the final files pass.
-The final headered files were run (isolated pip --target directory, venv creation failed on this Python): ============================= 40 passed in 0.66s ==============================; exit code 0; log SHA-256 6CE8ACC02E0D304CF0987EC5A4709EB8667B6DACAC829366CE9F2E14251C5607. Local Windows evidence only. Phase 1 full exit gate NOT_QUALIFIED.
+
+## 2026-12-27 — Phase 1 application skeleton evidence (CHG-040)
+
+The local Windows pytest result of 40/40 (Python 3.11.9; pytest 9.2.0; exit code 0; log SHA-256 `6CE8ACC02E0D304CF0987EC5A4709EB8667B6DACAC829366CE9F2E14251C5607`) applies to the pre-hardening source version only. After the profile-isolation hardening, four targeted checks passed locally: detection of a conflicting marker deeper than three levels, rejection when a descendant directory cannot be scanned, rejection when a profile marker cannot be read, and same-profile initialization/read-back. The complete updated pytest suite is NOT_RUN. The earlier 40/40 result must not be presented as a pass for the hardened revision.
+
+The profile guard now fails closed on directory and marker inspection errors and no longer silently skips unreadable descendants. Phase 1 full exit gate remains NOT_QUALIFIED; this evidence is bounded local evidence only. No production or independent qualification is claimed.
