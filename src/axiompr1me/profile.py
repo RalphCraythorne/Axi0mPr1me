@@ -1,5 +1,5 @@
 # FILE: src/axiompr1me/profile.py
-# WHAT THIS FILE DOES: PRODUCTION/TEST_ONLY profile values and the isolation guard (marker files; no bypass switch).
+# WHAT THIS FILE DOES: PRODUCTION/TEST_ONLY profile values and a fail-closed isolation guard.
 # SPECIFICATION AUTHORITY: Item 005, 005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md (OWNER-RATIFIED, version 2.0.0)
 # MSSV_DOCUMENT: 005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md
 # MSSV_VERSION: 2.0.0
@@ -7,19 +7,19 @@
 # MSSV_SOURCE_REF: origin/main
 # MSSV_SOURCE_BLOB: 8a8092832c03beede824cbdabad4cafe354cb560
 # MSSV_REQUIREMENTS: MSSV-V2.0-23-PHASE1 (Item 005 section 23, Phase 1 application skeleton)
-# COMPONENT_ID_AND_RESPONSIBILITY: 049 - PRIME input/reasoning/workbench; module axiompr1me.profile; PRODUCTION/TEST_ONLY profile values and the isolation guard (marker files; no bypass switch)
+# COMPONENT_ID_AND_RESPONSIBILITY: 049 - PRIME input/reasoning/workbench; module axiompr1me.profile; PRODUCTION/TEST_ONLY profile values and fail-closed data-directory isolation guard
 # IMPLEMENTATION_SCOPE: IMPLEMENTATION
-# STATUS: Phase 1 implementation; local test evidence only; full Phase 1 exit gate NOT_QUALIFIED
+# STATUS: Phase 1 implementation; hardening changes require new test execution; full Phase 1 exit gate NOT_QUALIFIED
 import enum
 import json
 import os
+import stat
 from pathlib import Path
 
 from axiompr1me.errors import ProfileError
 
 MARKER_NAME = "PROFILE.marker.json"
 MARKER_SCHEMA = 1
-DESCENDANT_SCAN_DEPTH = 3
 
 
 class Profile(enum.Enum):
@@ -37,15 +37,21 @@ def parse_profile(value):
 
 
 def read_marker(directory):
-    """Return the Profile recorded in directory, or None if there is no marker."""
+    """Read one regular, non-symlink marker; inspection errors reject access."""
     path = Path(directory) / MARKER_NAME
-    if not path.is_file():
+    try:
+        info = path.lstat()
+    except FileNotFoundError:
         return None
+    except OSError as exc:
+        raise ProfileError("cannot inspect profile marker at %s: %s" % (path, exc)) from exc
+    if not stat.S_ISREG(info.st_mode):
+        raise ProfileError("profile marker must be a regular, non-symlink file: %s" % path)
     try:
         with open(path, "rb") as handle:
             data = json.loads(handle.read().decode("utf-8"))
-    except (OSError, ValueError) as exc:
-        raise ProfileError("corrupt profile marker at %s: %s" % (path, exc)) from exc
+    except (OSError, UnicodeDecodeError, ValueError) as exc:
+        raise ProfileError("cannot read valid profile marker at %s: %s" % (path, exc)) from exc
     if (
         not isinstance(data, dict)
         or set(data) != {"schema", "profile"}
@@ -55,31 +61,54 @@ def read_marker(directory):
     return parse_profile(data["profile"])
 
 
+def _is_directory(path):
+    """Return False only for a missing path; inspection errors fail closed."""
+    try:
+        info = Path(path).stat()
+    except FileNotFoundError:
+        return False
+    except OSError as exc:
+        raise ProfileError("cannot inspect data directory %s: %s" % (path, exc)) from exc
+    if not stat.S_ISDIR(info.st_mode):
+        raise ProfileError("data directory path is not a directory: %s" % path)
+    return True
+
+
 def _descendant_dirs(root):
+    """Enumerate every real descendant directory; never skip an inspection failure."""
     found = []
-    stack = [(root, 0)]
+    stack = [Path(root)]
     while stack:
-        current, depth = stack.pop()
-        if depth >= DESCENDANT_SCAN_DEPTH:
-            continue
+        current = stack.pop()
         try:
             with os.scandir(current) as entries:
-                children = sorted(
-                    (Path(e.path) for e in entries if e.is_dir(follow_symlinks=False)),
-                    key=lambda p: p.name,
-                )
-        except OSError:
-            continue
-        for child in children:
-            found.append(child)
-            stack.append((child, depth + 1))
+                children = []
+                for entry in entries:
+                    try:
+                        is_dir = entry.is_dir(follow_symlinks=False)
+                    except OSError as exc:
+                        raise ProfileError(
+                            "cannot inspect child of profile directory %s: %s" % (current, exc)
+                        ) from exc
+                    if is_dir:
+                        children.append(Path(entry.path))
+        except ProfileError:
+            raise
+        except OSError as exc:
+            raise ProfileError(
+                "cannot inspect profile directory %s: %s" % (current, exc)
+            ) from exc
+        children.sort(key=lambda p: p.name)
+        found.extend(children)
+        stack.extend(children)
     return found
 
 
 def check_isolation(profile, resolved):
-    """Reject if this directory, an ancestor or a descendant carries another profile."""
+    """Reject if the selected directory, an ancestor or any descendant has another profile."""
+    resolved = Path(resolved)
     candidates = [resolved, *resolved.parents]
-    if resolved.is_dir():
+    if _is_directory(resolved):
         candidates.extend(_descendant_dirs(resolved))
     for candidate in candidates:
         marker = read_marker(candidate)
@@ -97,7 +126,10 @@ def _write_marker(directory, profile):
         with open(path, "x", encoding="utf-8", newline="\n") as handle:
             handle.write(payload + "\n")
     except FileExistsError:
+        # The caller re-reads and validates the existing marker after this race.
         pass
+    except OSError as exc:
+        raise ProfileError("cannot create profile marker at %s: %s" % (path, exc)) from exc
 
 
 def enforce_profile(profile, data_dir, *, create=False):
@@ -107,13 +139,15 @@ def enforce_profile(profile, data_dir, *, create=False):
     if data_dir is None or str(data_dir) == "":
         raise ProfileError("a data directory is required")
     resolved = Path(data_dir).resolve()
-    if resolved.exists() and not resolved.is_dir():
-        raise ProfileError("data directory path is not a directory: %s" % resolved)
+    _is_directory(resolved)
     check_isolation(profile, resolved)
     if create:
-        resolved.mkdir(parents=True, exist_ok=True)
+        try:
+            resolved.mkdir(parents=True, exist_ok=True)
+        except OSError as exc:
+            raise ProfileError("cannot create data directory %s: %s" % (resolved, exc)) from exc
         _write_marker(resolved, profile)
         check_isolation(profile, resolved)
-    marker = read_marker(resolved) if resolved.is_dir() else None
+    marker = read_marker(resolved) if _is_directory(resolved) else None
     state = "INITIALISED" if marker is profile else "NOT_INITIALISED"
     return resolved, state
