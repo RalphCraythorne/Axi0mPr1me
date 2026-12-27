@@ -1,0 +1,105 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-045",
+  "project_id": "AXIOM-GOVERNANCE",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "work/axiomprime/051-acc-menu-consolidation-20261227",
+  "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
+  "declared_changed_paths": [
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md",
+    "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
+    "evidence/change_control/CHG-045-acc-menu-control-plane.json"
+  ],
+  "files_read": [
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+    "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "031_PRIME_STEST_ASSESSMENT_OPERATOR_MENU.py",
+    "032_PRIME_STEST_CATALOGUE_MSSV2.md",
+    "034_PRIME_STEST_SUITE_README_MSSV2.md",
+    "050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md",
+    "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
+    "Repository search results in _tRaXiOm for S0039 operator-menu candidate references"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "UPDATED",
+      "reason": "Append CHG-045 menu-governance decision and preserve the implementation boundary."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Register CHG-045 working branch; no new main-level document number allocated."
+    },
+    "002": {
+      "status": "UPDATED",
+      "reason": "Add mandatory cross-interface ACC/DAGRE, evidence, authorisation and verification controls."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "No normative MSSV requirement is changed; compatibility review remains required before runtime implementation."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Append exact CHG-045 scope, preserved boundaries and validation limitations."
+    },
+    "031": {
+      "status": "PRESERVED",
+      "reason": "Retains its specialised MSSV2/PRIME STEST operator-menu role."
+    },
+    "050": {
+      "status": "UPDATED",
+      "reason": "Cross-reference Item 051 as menu architecture authority; source-integration scope unchanged."
+    },
+    "051": {
+      "status": "UPDATED",
+      "reason": "Extend existing PRIME-wide menu standard with complete ACC cross-system menu/control-plane specification."
+    },
+    "034": {
+      "status": "NOT_AFFECTED",
+      "reason": "Existing STEST-specific README scope remains correct."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "Independent review instructions unchanged."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No independent review submission or decision changed."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No qualification status is upgraded."
+    }
+  },
+  "validation": {
+    "source_review": "PARTIAL — current Item 051 and companion documents read from main; Item 005/031/032 authority was previously inspected; AXIOM OS and repository runtime menu source files were not conclusively identified.",
+    "documentation": "PENDING — exact PR diff and change-control validation required.",
+    "runtime_tests": "NOT_RUN — documentation-only change.",
+    "menu_source_inventory": "NOT_COMPLETE — canonical AXIOM OS and repository menu source paths/versions/hashes not identified.",
+    "runtime_implementation": "NOT_STARTED / NOT_PROVED.",
+    "independent_security_qualification": "NOT_RUN.",
+    "production": "NOT_QUALIFIED."
+  },
+  "side_effects": [
+    "Append ACC control-plane and 00–19 menu specification to existing Item 051.",
+    "Add common control rules to Item 002.",
+    "Append CHG-045 to Items 000 and 006.",
+    "Register this working branch in Item 001 without allocating a new document number.",
+    "Cross-reference Item 051 from Item 050."
+  ],
+  "limitations": [
+    "This is a governance/specification change only; no runtime menu or control-engine source is modified.",
+    "The exact AXIOM OS menu source and repository menu source remain NOT_IDENTIFIED.",
+    "No claim is made that ACC, DAGRE, one-time authorisation, evidence, synchronisation, two-way verification, audit or merge automation is implemented.",
+    "No test, security qualification or production qualification is upgraded.",
+    "The old PR #29/PR #25 handover snapshots are treated as historical and superseded by later repository records."
+  ]
+}
