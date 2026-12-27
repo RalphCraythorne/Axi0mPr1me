@@ -10,7 +10,7 @@ The main repository has one global sequential three-digit sequence. Each new mai
 
 A permanent component branch retains its main-level NNN identity. Its items use branch-local text IDs NNN.1, NNN.2, etc., filenames NNN.01_PURPOSE.EXT, NNN.02_PURPOSE.EXT, etc., and one subordinate NNN.00_PROJECT_REGISTER.json index. Branch-local identities do not consume main-level numbers and must never be allocated in main.
 
-Existing main-level identities 000–043 remain unchanged. The next allocation is 044. Do not copy folder numbers from ACTION or another source repository into the Axi0mPr1me main-level sequence.
+Existing main-level identities 000–051 remain unchanged. The next allocation is 052. Recheck the live branch trees and register before every subsequent allocation. Do not copy folder numbers from ACTION or another source repository into the Axi0mPr1me main-level sequence.
 
 Item 001 is the sole main-level register. Item 002 is the one general operating/instruction authority. Item 005 is the normative PRIME architecture specification. Component implementation belongs on registered component branches. MSSV successor work belongs on a separate specification-development branch; main retains the last ratified specification until a successor is approved and merged.
 
@@ -107,8 +107,9 @@ Every managed text/source file uses the header in Item 002. It must distinguish 
 | 048 | AXIOM data, memory and provenance | Ledger, append-only storage, function banks, KnowledgeStore, episodes, learning/forgetting, provenance, event/Merkle chains, checkpoints, replay/recovery | ALLOCATED; component branch NOT_CREATED; runtime qualification NOT_PROVED |
 | 049 | AXIOM input, reasoning and workbench | Ingestion, conversion, perception/multimodal, reasoning/calibration, planning/action, candidate workbench, CLI/UI/API | ALLOCATED; component branch NOT_CREATED; runtime qualification NOT_PROVED |
 | 050 | 050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md | Cross-repository source inventory, candidate classification, component mapping and staged migration plan | MAIN; GOVERNANCE_ONLY; SOURCE INVENTORY PARTIAL; CODE IMPORT NOT_STARTED; TESTS NOT_RUN; NOT_QUALIFIED |
+| 051 | 051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md | Sole PRIME-wide menu architecture, query routing, project-menu boundaries and menu-to-MSSV2 mapping | WORKING BRANCH; GOVERNANCE STANDARD; ROUTER IMPLEMENTATION NOT_PROVED |
 
-**Next available number:** 051, following Item 050's normal sequential allocation after 044–049. No special 050–056 side-project range or 057–099 reserved block exists. Item 028 remains reserved and not created. Item 029 remains a separate provisional owner-authorised identity; it has not been reused or reconstructed. Recheck the register and complete Git tree before every allocation.
+**Next available number:** 052, following Item 051's normal sequential allocation after 050. No special 050–056 side-project range or 057–099 reserved block exists. Item 028 remains reserved and not created. Item 029 remains a separate provisional owner-authorised identity; it has not been reused or reconstructed. Recheck the register and complete Git tree before every allocation.
 
 ## 7. Flat repository
 
@@ -129,6 +130,8 @@ Branch-aware register check: before every allocation or identity change, inspect
 The base-commit records in Items 000 and 013 already refer to an owner-authorised but provisional Script 029 associated with Item 012 image work. No canonical filename for that script was present in Item 001 and no such file was present in the inspected base Git tree. To avoid overwriting or silently reallocating that unresolved identity, 029 is explicitly retained as RESERVED — PROVISIONAL; NOT CREATED. The PRIME STEST package therefore uses 030–037. This record does not create, search for, recover or modify Item 028, Item 012 or Item 013.
 
 The 030–037 files are test-only harness and supporting artefacts. Their presence does not qualify the PRIME runtime. The allocation was checked against the inspected main tree at `ba9c222408260618e626bd505e717427e04a34d3`; the working branch is `work/prime-stest-suite-v1-20261225`.
+
+**2026-12-27 — CHG-041 allocation/branch record:** Item 051 is allocated as the next normal main-level identity after Item 050. The exact filename was absent from all 32 inspected remote branch trees (main plus 31 non-main tips; all recursive trees complete and non-truncated). Working branch: `work/axiomprime/051-prime-menu-standard-20261227`; base main commit: `2b9f9ecdfe31c43b29eac4d4de1c981d4a54f604`. No existing identity was reused. Item 051 is a governance/menu standard, not a runtime component or canonical engine. The next available main-level number is 052. The working branch is subject to review and merge; live branch state takes precedence over this historical base reference.
 
 
 ## 10. Allocation record — 2026-12-25 — PRIME v7.0.1 replacement suite
@@ -233,8 +236,8 @@ Limitations: Item 031 on Android/Termux NOT_TESTED; live PRIME adapter NOT_TESTE
 
 | ID | Task | Status |
 |---|---|---|
-| AUTO-001 | Single project launcher with OS/runtime detection and confirmation | PARTIALLY_PRESENT in Item 031; verify against exact source |
-| AUTO-002 | One-click ordered safe checks and consolidated report | PARTIAL; inspect current menu before claiming complete |
+| AUTO-001 | PRIME-wide query router and single main menu; project-specific menus and shared validated handlers | SPECIFIED in Item 051; IMPLEMENTATION NOT_PROVED; Item 031 remains the STEST assessment menu |
+| AUTO-002 | Ordered safe checks, adaptive operation gates and consolidated reports | PARTIAL; route architecture is in Item 051; execution/verification coverage NOT_PROVED |
 | AUTO-003 | Master-register finding prompts and completeness validation | PROPOSED |
 | AUTO-004 | CI validates finding links, exact change manifest and companion records | Change-manifest workflow PRESENT; finding validation FUTURE_WORK |
 | AUTO-005 | Project menu routes to project-specific menu without a giant flat command list | PROPOSED |
@@ -363,6 +366,10 @@ Candidate implementation routes to existing components 044–049. The canonical 
 
 No source runtime was imported or run by Item 050. No installer or model was executed; source-runtime tests were NOT_RUN; independent review was NOT_SENT; production qualification is NOT_PROVED. Source branches and repositories remain preserved. See Item 050 for the pinned source inventory, exact candidates and detailed limitations.
 
+### 13.10 Item 051 — PRIME menu architecture and routing standard
+
+Item 051 is the sole main-level menu architecture authority. It defines the PRIME-wide router, top-level menu destinations, query-routing contract, project-menu boundaries, menu-operation definition, adaptive gates, menu-to-MSSV2 assessment mapping, verification, evidence and reporting. It does not replace Item 002 operating controls, Item 005 normative MSSV2 requirements, Item 031's specialised STEST assessment interface or project-specific technical specifications. Menu implementation belongs on the relevant component branch, principally component 049 for the PRIME operator workbench. The current router and project-menu implementation status remains NOT_PROVED.
+
 ## 14. Permanent project and work-branch registry
 
 Main is the canonical Axi0mPr1me integration branch. Component branches 044–049 are the permanent functional workstreams of the Axi0mPr1me system. Specification, phase-delivery and archive branches have distinct purposes and are not interchangeable. Do not create empty branches: a branch must have a scoped, non-empty deliverable and its own README/local index where applicable.
@@ -371,7 +378,7 @@ Main HEAD observed at the start of the 2026-12-27 reconciliation: 314efc1220c2dd
 
 | Main ID | Branch | Purpose | Observed HEAD / base | State |
 |---:|---|---|---|---|
-| — | main | Canonical integration; retains ratified Item 005 V2.0.0 | 2642eb61b8599bfcfff69d2db7953f4c8bb52301 | CURRENT; PR #22 merged; live head read-back verified 2026-12-26 |
+| — | main | Canonical integration; retains ratified Item 005 V2.0.0 | 2b9f9ecdfe31c43b29eac4d4de1c981d4a54f604 | CURRENT; live head read-back verified 2026-12-27 |
 | — | spec/mssv-next | Sole MSSV successor-authoring branch; amend Item 005 only, not a duplicate document | 508d371c808d37c90f77245de287e1f0b7c8fa3d | CREATED from ratified main baseline; no successor edit committed yet |
 | 044 | project/prime-runtime-core | Record contract, 39 canonical identities/positions, bindings, fields/domains and artefact interfaces | d9c5b4607749761f9a97b6816421f552c2b4288e | CREATED; 3 starter files; implementation NOT_STARTED; tests NOT_RUN |
 | 045 | project/arc-orchestrator | ARC ORC dispatch, 41-event lifecycle, aggregation, state/error, close/seal/recovery | 7c65c8a37b7805d88f3a84bb7225d269fabeb736 | CREATED; 3 starter files; implementation NOT_STARTED; tests NOT_RUN |
@@ -400,6 +407,7 @@ Main HEAD observed at the start of the 2026-12-27 reconciliation: 314efc1220c2dd
 | — | work/axiomprime/001-register-reorg-20261226 | Superseded incorrect assistant draft assigning 050–056 to unrelated source lineages | 61df77b3cedc8047d70ff8c0d995021e1cd3426f | Do not merge; retain as audit |
 | — | work/axiomprime/044-project-creation-standard-20261226 | Superseded standalone Item 044 interpretation | e9ff03ed1c501252e13073f2e164ace70dd0bd70 | No PR; do not merge; retain as audit |
 | — | work/axiomprime/architecture-restructure-20261226 | Historical source of CHG-036 component architecture and branch starter set | 64d5ddfb986dbe5869c3d98da0e5d930b638d9e4 | PR #23 superseded by verified main-register reconciliation; branch retained for audit |
+| — | work/axiomprime/051-prime-menu-standard-20261227 | Item 051 PRIME menu architecture and routing standard; documentation consolidation | PR #32 OPEN / NOT MERGED; live head resolved from PR metadata; base 2b9f9ecdfe31c43b29eac4d4de1c981d4a54f604 | documentation-only; tests NOT_RUN |
 
 No reserved 050–056 project range is created. The earlier seven project/* source snapshots remain separate and unchanged; their earlier labels do not become Axi0mPr1me main-level project identities. The next identity after 049 is 050 only by normal sequence.
 

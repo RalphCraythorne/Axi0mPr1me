@@ -91,7 +91,7 @@ The integration target is the existing six-component structure:
 | 046 | `project/semantic-tester` | STEST; requirement/test oracles; semantic, conformance, regression, negative, adversarial, benchmark and independent qualification harnesses. | Axi0mPr1me Items 031–037; ACTION Folder 08 and Folder 13 tests; semantic-reasoner tests; PCO/M2M/DRME source-specific acceptance suites. |
 | 047 | `project/evidence-trust-security` | MODE controls; seven-gate promotion; signed claim-bound receipts; key and reviewer policy; source and evidence integrity; security boundaries and PCO interface controls. | ACTION Folders 01, 02, 07 and 23; Ed25519 receipt work; 10-PRIME-39 EvidenceAttestor/ReviewGate/VerificationAuthority; PCO integrity candidates. |
 | 048 | `project/data-memory-provenance` | Append-only banks; ledger; knowledge and memory; event/record provenance; lossless byte preservation; hashes, Merkle/checkpoints; replay, recovery and reconstruction. | ACTION Folders 03, 05, 09, 16, 18 and 22; 10-PRIME-39 memory classes; M2M truth/provenance; CURN memory; DRME ledger and source manifests. |
-| 049 | `project/input-reasoning-workbench` | Input/ingestion; parsing and meaning; perception; bounded reasoning; calibration; planning and action requests; candidate workbench; CLI, UI, API and operator menu. | ACTION Folders 06, 13–17, 19–21 and 24; semantic reasoner; bounded reasoning r4; COG2 as MODE 0 only; DRME/Precog; M2M; opinion/reflection workflow; operator menus. |
+| 049 | `project/input-reasoning-workbench` | Input/ingestion; parsing and meaning; perception; bounded reasoning; calibration; planning and action requests; candidate workbench; CLI/UI/API and operator workbench governed by Item 051. | ACTION Folders 06, 13–17, 19–21 and 24; semantic reasoner; bounded reasoning r4; COG2 as MODE 0 only; DRME/Precog; M2M; opinion/reflection workflow. |
 
 **Non-negotiable invariants:** exactly 10 record fields; exactly 39 canonical firing identities and positions; 41 ARC lifecycle events; 128 domains; 15 families; MODE 0 and MODE 1. The 39 count is (6 + 29 + 4). The historical 10-parent/39-capability model, 39 current PRIME positions and 68 implementation classes are separate concepts and must be reconciled, not added together.
 
@@ -194,11 +194,7 @@ Target: 049 for parsing/semantic analysis and 046 for tests. The semantic tester
 
 ### 5.6 Operator menus and launchers
 
-The authoritative AxiomPrime STEST menu is already in Item 031 (v1.1.0). It includes actual host OS detection, operator confirmation, separate actual-platform vs display-profile information, common menu/CLI handlers and run-manifest platform capture. It is the existing semantic-test menu; do not create a second STEST launcher.
-
-tRaXiOm contains a candidate S0039 operator menu in `__P_R_O_J_E_C_T_S__/tRaXiOm/S0039_R0001_UNIFIED_STANDALONE_MACHINE_CANDIDATE/S0039_OPERATOR_MENU.py` (blob `e934e9662c5a2e67c89c1c5e62ef3a50bbcb4ed2`). It is byte-identical to the S0039 menu in the `S0039_P0002_P0022_OPERATOR_MENU_TERMUX-1/S0039_PATCH_BUILD/` path at that source ref. It dispatches menu options to command handlers using argument arrays; it is a candidate for 049's overall operator interface after dependency and safety review.
-
-The `_F_I_L_E_S_/PYTHON_FILES/menu.py` candidate imports `pydantic` and `auditforge.*` and is not a self-contained standard-library launcher. The DRME `workbench/cli.py`, KLETOS `0kletos1.py`, COG2 dispatcher and ACTION front/menu utilities are separate launchers with varying path/dependency assumptions. Keep one product interface in 049; all menu options must call the same validated command handlers exposed by CLI/API. Item 002 §17.16 OS detection/confirmation and cross-platform evidence apply.
+**Consolidated into Item 051 — PRIME menu architecture and routing standard.** Item 051 is now the single home for the PRIME-wide router, project-menu boundaries, STEST menu boundary, candidate menu/launcher source inventory, handler equivalence, cross-platform menu requirements and routing controls. This source-integration plan retains only the fact that menu candidates were inventoried and routed to component 049 / assessment component 046. Do not maintain a second menu specification here.
 
 ## 6. Candidate source priority and exact inspected anchors
 
@@ -217,7 +213,7 @@ This is a priority order for **further adaptation**, not an approval to copy or 
 | 9 | DRME / Precog reconstruction | tRaXiOm `__P_R_O_J_E_C_T_S__/PRECOG_DRME_V1.3/CURN_UNIFIED_WORKBENCH_V1_3_RECONSTRUCTION/` | 049, 048, 046 | Research, inventory, candidate contract, ledger, diagnostic, matrix and CLI patterns. | Reconstructed source; Axiom copy is partial; runner is not a secure sandbox; promotion-copy is not correctness. |
 | 10 | PCO execution integrity prototype | `PCO-integrity-suite/pco_execution_gate.py`, `cog2_runtime.py` | 047, 046 | AST restrictions, module scrub, resource limits, timeout/error outcomes, ledger/Merkle and red-team test ideas. | README explicitly says experimental and not established as a secure sandbox; POSIX-only signal/resource behaviour and fallback limits; do not run untrusted code under this assumption. |
 | 11 | Semantic reasoner prototype | tRaXiOm `_F_I_L_E_S_/PYTHON_FILES/semantic_reasoner.py`, SHA `9c5f033bad2b24aa14ffc0769e0dffac8c19812b` | 049, 046 | Natural-language parsing/triples/rule-based inference; useful bounded parser candidate. | Limited lexicon/grammar; no source authentication; inference loop unbounded; tautological assertion and stale success flag undermine current tests. |
-| 12 | S0039 operator menu | tRaXiOm `S0039_R0001_UNIFIED_STANDALONE_MACHINE_CANDIDATE/S0039_OPERATOR_MENU.py`, SHA `e934e9662c5a2e67c89c1c5e62ef3a50bbcb4ed2` | 049, 046 | Menu-to-existing command dispatch and reusable operator workflow. | Adapt to Item002 §17.16; one validated handler path; preserve direct CLI; do not copy Termux assumptions blindly. |
+| 12 | S0039 operator menu candidate | See Item 051 §13 for exact source path, blob, candidate disposition and menu-routing requirements. | 049, 046 | Source candidate only; not integrated or approved. | Apply Item 051; preserve Item 002 §17.16 cross-platform controls; one validated handler path; preserve direct CLI; do not copy Termux assumptions blindly. |
 | 13 | Generic reasoner supplied in this conversation | User-supplied `generic_reasoner.py` | 047, 048, 049, 046 | Useful candidate algorithms and API shapes: hash log, blob storage, narrow pluggable rule interface, policy, sentinels, critic input, calibration, answer binding. | Not a canonical implementation; see §7 defects. It is not currently a 39-engine dispatcher, signed-receipt authority, seven-gate workflow, 41-event ARC or 10-field record runtime. |
 
 ## 7. Specific disposition of the supplied generic_reasoner.py
@@ -253,11 +249,9 @@ None of these issues invalidates the idea of using isolated algorithms. They pre
 
 ## 8. Menu and user-interface decision
 
-There must be one AxiomPrime operator interface in 049, with one set of validated command handlers shared by menu, CLI and eventual API. Item 031 retains its STEST-specific menu because it already implements the OS-aware test-harness launch contract.
+The menu and user-interface architecture, menu source candidates, project-menu ownership, handler contracts and menu-to-MSSV2 mapping are consolidated in Item 051. Item 050 is only the source-integration inventory and does not define a competing menu architecture. Component 049 remains the candidate owner of the PRIME operator workbench; Item 031 retains its separate MSSV2 / PRIME STEST assessment menu. Candidate implementation status remains NOT_STARTED until source review, integration, tests and evidence establish otherwise.
 
-tRaXiOm contains a candidate S0039 operator menu in `__P_R_O_J_E_C_T_S__/tRaXiOm/S0039_R0001_UNIFIED_STANDALONE_MACHINE_CANDIDATE/S0039_OPERATOR_MENU.py` (blob `e934e9662c5a2e67c89c1c5e62ef3a50bbcb4ed2`). It is byte-identical to the S0039 menu in the `S0039_P0002_P0022_OPERATOR_MENU_TERMUX-1/S0039_PATCH_BUILD/` path at that source ref. It dispatches menu options to command handlers using argument arrays; it is a candidate for 049's overall operator interface after dependency and safety review.
-
-The `_F_I_L_E_S_/PYTHON_FILES/menu.py` candidate imports `pydantic` and `auditforge.*` and is not a self-contained standard-library launcher. The DRME `workbench/cli.py`, KLETOS `0kletos1.py`, COG2 dispatcher and ACTION front/menu utilities are separate launchers with varying path/dependency assumptions. Keep one product interface in 049; all menu options must call the same validated command handlers exposed by CLI/API. Item 002 §17.16 OS detection/confirmation and cross-platform evidence apply.
+See Item 051 for the complete menu specification.
 
 ## 9. Duplicate, provenance and preservation rules
 

@@ -811,24 +811,20 @@ The AI MUST distinguish repository-observed facts, locally executed facts, owner
 
 ### 17.16 Cross-platform Python applications and operator menus
 
-This rule applies to Python applications intended for Windows, macOS, Linux and Android / Termux.
+The PRIME-wide menu architecture, query-routing contract, project-menu boundaries, menu-operation schema and menu-to-MSSV2 mapping are governed by Item 051. This section retains the mandatory cross-platform implementation controls; it does not create a second menu specification.
 
-1. Use one Python implementation where the Python standard library can perform the work. Do not create separate OS-specific copies merely to provide different launch instructions.
+1. Use one Python implementation where the standard library can perform the work. Do not create OS-specific copies merely to provide different launch instructions.
 2. State the minimum supported Python version and identify each OS-specific wrapper separately. A PowerShell bootstrap is Windows-specific; it does not make the Python application Windows-only.
-3. A generic first-launch interface MUST detect the actual host OS, display the detected OS in plain language, ask the operator to confirm it, and offer explicit alternatives when detection is incorrect.
-4. A manually selected OS profile is a display/operator selection only. It MUST NOT pretend to emulate another OS or be recorded as proof that the selected OS was executed.
-5. Capture the actual runtime platform and Python version in the run manifest. Keep actual detection separate from any manually selected display profile.
-6. Preserve direct command-line operation for automation. A menu MUST dispatch to the same validated command handlers; it MUST NOT implement weaker duplicate paths.
+3. A generic first-launch interface MUST detect the actual host OS, display it in plain language, ask the operator to confirm it, and offer explicit alternatives when detection is incorrect.
+4. A manually selected OS profile is display/operator selection only. It MUST NOT pretend to emulate another OS or be recorded as proof that the selected OS was executed.
+5. Capture actual runtime platform and Python version in the run manifest. Keep actual detection separate from any manually selected display profile.
+6. Preserve direct command-line operation for automation. Menus MUST dispatch to the same validated command handlers; they MUST NOT implement weaker duplicate paths.
 7. Do not install packages automatically. Use the declared interpreter and standard library unless a separately authorised dependency is required.
 8. Test each OS on which compatibility is claimed. A successful Linux run does not prove Windows, macOS or Android / Termux compatibility. Android / Termux requires an actual Termux execution.
 9. Use argument arrays and subprocess with shell disabled where child processes are required. Avoid assumptions about drive letters, path separators, executable names, shells or temporary-directory locations.
 10. Record an OS-specific failure as an evidence result; do not silently fall back to another interpreter or platform.
 
-The PRIME STEST Python harness is Item 031. Its generic menu is part of that existing file; no separate numbered launcher is required. Item 030 remains the optional Windows PowerShell wrapper.
-
-**End of Section 17.**
-
-
+Item 031 remains the existing MSSV2 / PRIME STEST assessment operator menu. It is not the PRIME-wide main router. Item 030 remains the optional Windows PowerShell wrapper. See Item 051 for the complete menu architecture and routing contract.
 
 ## 18. AI-assisted code production, review, automation and permanent project branches — mandatory
 
@@ -881,7 +877,7 @@ At each milestone, the AI MUST retrieve relevant open findings and unresolved ri
 
 ### 18.13 Project-run instructions and automated routing
 
-Each project README MUST provide a short, exact run route for supported environments; Item 001 §13 stores the authoritative project run route and evidence references: required Python/runtime version; OS detection/confirmation behaviour; install prerequisites only when absent; command to run; ordered checks; expected output/evidence location; cleanup behaviour; and stop conditions. Use a single project menu or launcher to route to project-specific menus where this reduces operator effort. Do not create a giant menu of unrelated commands or claim platform support without execution evidence.
+Each project README MUST provide a short, exact run route for supported environments; Item 001 §13 stores the authoritative project run route and evidence references: required Python/runtime version; OS detection/confirmation behaviour; install prerequisites only when absent; command to run; ordered checks; expected output/evidence location; cleanup behaviour; and stop conditions. Use the PRIME-wide router and project-menu boundaries defined in Item 051. Do not create a giant menu of unrelated commands or claim platform support without execution evidence.
 
 Automate safe, repeatable steps: environment detection, interpreter/version checks, dependency presence checks, syntax/compile checks, unit/contract tests, catalogue/schema validation, static checks, evidence packaging, digest verification, diff/manifest comparison, documentation/register completeness and report generation. Keep network, installation, production, destructive and externally consequential actions explicit and separately authorised. Record each automated check's exact command, version, result, log and scope. A successful automation step proves only what it actually tested.
 
