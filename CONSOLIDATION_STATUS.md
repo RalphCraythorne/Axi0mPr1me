@@ -1,7 +1,9 @@
-# GitHub Project Consolidation — Live Status
+# GitHub Project Consolidation — Historical Partial-Migration Snapshot
 
 Destination container: `RalphCraythorne/Axi0mPr1me`
-Working branch: `consolidation/github-project-collapse-20261221`
+Historical working branch: `consolidation/github-project-collapse-20261221`  
+**Record status:** HISTORICAL SNAPSHOT — NOT A LIVE REPOSITORY STATUS PAGE  
+**Current canonical status:** See Item 001 §§13–15 and Item 050 for source inventory/migration state.
 
 ## Completed in this branch
 
@@ -29,3 +31,8 @@ Working branch: `consolidation/github-project-collapse-20261221`
 ## Important
 
 The source repositories contain thousands of tree entries. This branch is a real partial migration, not a completed collapse. Do not treat placeholder status files as migrated project contents. The source inventory records known locations and observed tree-entry counts. No source repository has been deleted, renamed, or changed.
+
+
+## Current-status boundary
+
+This file records the partial consolidation state of its historical working branch. It is not a current statement that the default branch has completed migration. The listed 34-file import and seven representative content comparisons remain limited evidence; the full source migration, nested-folder preservation, duplicate/conflict resolution, file-type sorting, whole-repository verification and original commit-history preservation remain incomplete unless separately proven by a newer exact-scope record. Use Item 050 as the current governed source-integration plan.

@@ -224,3 +224,6 @@ No Item 005 architecture content, runtime source code, local Z: data, external r
 
 
 - 2026-12-27 — CHG-042: Add workflow-level concurrency to Repository change-control so a newer run on the same workflow/ref cancels the older in-progress run. This limits redundant PR validation runs; it does not cancel runs from other workflow names or different refs. Validation is recorded in the CHG-042 manifest and final PR-head Actions results. No runtime code or PRIME qualification status changes.
+
+
+- 2026-12-27 — CHG-043: Reconciled stale register and consolidation statements against live GitHub metadata after PR #32 and PR #33 merged. Corrected Item 051 to MAIN, updated component 044–049 states from NOT_CREATED to the observed three-file starter state, recorded PR #29 as closed without merge, and corrected the Item 051 branch/PR record. Reclassified `CONSOLIDATION_STATUS.md` as a historical partial-migration snapshot rather than live status. No runtime source, source repository, branch ref, Item 005 requirement or qualification result was changed. Main branch protection remains unconfigured/unverified; no passing status was fabricated.

@@ -1003,7 +1003,7 @@ All 32 remote branch refs were enumerated. The complete recursive tree for main 
 
 000_PROJECT_HISTORY.md; 001_NUMBERING_AND_NAMING_STANDARD.md; 002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md; 006_CHANGE_AND_WHY_REGISTER.md; 034_PRIME_STEST_SUITE_README_MSSV2.md; 050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md; 051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md; evidence/change_control/CHG-041-prime-menu-standard.json.
 
-**Publication:** PR #32 OPEN / NOT MERGED; live head is resolved from PR metadata. Merge not authorised or performed. The recorded CI results apply to validation commit 4ae2a40d7ed4d4ebbc6aa18b3aba8209bfad10ab; later evidence-only updates require final-head checks.
+**Publication — superseding receipt:** PR #32 MERGED on 2026-12-27 via `191633dfdaa705c33cd285b2fdadc2d0205986e7`. The earlier OPEN / NOT MERGED statement records the pre-merge state only. Runtime/menu tests remain NOT_RUN; PRIME-wide router implementation remains NOT_PROVED.
 
 
 ## 2.34 CHG-042 — Suppress superseded repository change-control runs
@@ -1042,4 +1042,50 @@ The group isolates each workflow name and Git ref. A newer run for the same work
 
 The final result is determined by GitHub Actions on the exact PR head. Required checks: Repository change-control and PRIME STEST cross-platform checks. A successful run verifies the workflow change is accepted by GitHub and the declared repository-change checks pass; it does not prove PRIME-wide menu routing or production qualification. Historical failed runs remain preserved. Cancelled superseded runs are not failures of the final head.
 
-**Publication:** PR and final-head run IDs to be appended after live read-back.
+**Publication:** PR #33 MERGED on 2026-12-27 via `a37065e75a3ee146248be4021495d88af8c4a8fb`. Repository change-control run `52162337529` completed SUCCESS on final PR head `6463ae9a41172c56425138b72303f6e63206c6e6`. PRIME STEST was separately dispatched on the pre-merge main commit; it did not test PR #33. This record is superseded by CHG-043 for current register status.
+
+
+## 2.35 CHG-043 — Reconcile post-merge repository records
+
+**Date:** 2026-12-27  
+**Repository:** RalphCraythorne/Axi0mPr1me  
+**Target:** main  
+**Working branch:** work/axiomprime/043-audit-register-reconciliation-20261227  
+**Base commit:** a37065e75a3ee146248be4021495d88af8c4a8fb  
+**Change type:** GOVERNANCE / REGISTER CORRECTION; no runtime implementation.
+
+### Reason and changes
+
+Live GitHub metadata confirms PR #32 merged Item 051 via `191633dfdaa705c33cd285b2fdadc2d0205986e7` and PR #33 merged workflow concurrency via `a37065e75a3ee146248be4021495d88af8c4a8fb`. Item 001 still described PR #32 as open and Item 051 as branch-only. The main-level table also retained stale `NOT_CREATED` states for component branches 044–049 even though later register sections record their creation and exact branch heads. This change reconciles the master register, records PR #29 as closed without merge, and labels `CONSOLIDATION_STATUS.md` as a historical partial-migration snapshot.
+
+PR #29's one-register/phase-only proposal is not adopted: it was closed without merge, while the current main register and component branch records preserve the 044–049 functional workstreams. The closed branch is retained for audit; it is not merged or deleted.
+
+### Branch protection disposition
+
+GitHub's branches endpoint reported `main.protected=false`. The branch-protection API returned HTTP 403 to the connected integration, so the exact required-check/ruleset configuration could not be inspected or changed. This change does not claim branch protection is enabled. An administrator must configure and verify it separately.
+
+### Companion records
+
+- Item 000: UPDATED — append CHG-043 history entry.
+- Item 001: UPDATED — reconcile current component and PR states; record protection limitation.
+- Item 006: UPDATED — this change record.
+- `CONSOLIDATION_STATUS.md`: UPDATED — mark as historical partial snapshot, not current live status.
+- Item 005 and runtime/component source: NOT_CHANGED.
+
+### Validation and limits
+
+- Source metadata: PASS for PR #32 and PR #33 merge receipts and current main SHA at the base of this change.
+- Register text reconciliation: pending final diff/read-back.
+- Runtime tests: NOT_RUN; documentation-only change.
+- PRIME menu runtime: NOT_PROVED.
+- Component runtime implementation: NOT_STARTED / NOT_PROVED.
+- Phase 1 full suite: NOT_RUN on hardened revision; NOT_QUALIFIED.
+- Phase 2 Step B: BLOCKED; regression suite NOT_RUN.
+- Security scan findings: NOT independently reviewed or cleared.
+- Branch protection: UNCONFIGURED / NOT_VERIFIED.
+- Production qualification: NOT_QUALIFIED.
+
+**Publication:** PR and final-head checks to be recorded after creation and validation.
+
+
+**CHG-043 publication addendum:** PR #32 and PR #33 are merged. PR #29 was closed without merge and is retained as an audit branch; its proposal was not integrated. Current `main` at the CHG-043 base is `a37065e75a3ee146248be4021495d88af8c4a8fb`. The CHG-043 working branch is `work/axiomprime/043-audit-register-reconciliation-20261227`; its PR manifest declares the exact documentation-only diff. No runtime or qualification status is upgraded.
