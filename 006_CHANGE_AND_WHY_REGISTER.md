@@ -991,7 +991,7 @@ All 32 remote branch refs were enumerated. The complete recursive tree for main 
 
 - Repository/tree and source inspection: PASS for the exact inspected refs and files.
 - Item 051 document authoring: COMPLETE on the working branch.
-- Cross-document reference/consistency review: PENDING final read-back.
+- Cross-document reference/consistency review: PASS — nine intended paths read back from the PR head; manifest path set matches the exact compare result.
 - Syntax/runtime tests: NOT_RUN; Item 031 executable logic was not changed.
 - PRIME menu implementation: NOT_PROVED.
 - Project-menu implementation: NOT_PROVED.
@@ -1002,4 +1002,4 @@ All 32 remote branch refs were enumerated. The complete recursive tree for main 
 
 000_PROJECT_HISTORY.md; 001_NUMBERING_AND_NAMING_STANDARD.md; 002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md; 006_CHANGE_AND_WHY_REGISTER.md; 031_PRIME_STEST_SUITE_MSSV2.py; 034_PRIME_STEST_SUITE_README_MSSV2.md; 050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md; 051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md; evidence/change_control/CHG-041-prime-menu-standard.json.
 
-**Publication:** PR not yet created; merge not authorised or performed.
+**Publication:** PR #32 OPEN / NOT MERGED; head a19cec703aa8db906937ec8819900697689cd5f4. Merge not authorised or performed.
