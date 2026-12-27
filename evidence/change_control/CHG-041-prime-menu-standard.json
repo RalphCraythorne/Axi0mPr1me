@@ -1,0 +1,162 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-041",
+  "project_id": "AXIOM-GOVERNANCE",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "work/axiomprime/051-prime-menu-standard-20261227",
+  "base_commit": "2b9f9ecdfe31c43b29eac4d4de1c981d4a54f604",
+  "declared_changed_paths": [
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "031_PRIME_STEST_SUITE_MSSV2.py",
+    "034_PRIME_STEST_SUITE_README_MSSV2.md",
+    "050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md",
+    "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
+    "evidence/change_control/CHG-041-prime-menu-standard.json"
+  ],
+  "files_read": [
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+    "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "031_PRIME_STEST_SUITE_MSSV2.py",
+    "032_PRIME_STEST_CATALOGUE_MSSV2.json",
+    "033_PRIME_STEST_RECEIPT_VERIFIER_MSSV2.py",
+    "034_PRIME_STEST_SUITE_README_MSSV2.md",
+    "035_PRIME_STEST_UNIT_TESTS_MSSV2.py",
+    "036_PRIME_STEST_FIXTURE_ADAPTERS_MSSV2.py",
+    "037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py",
+    "050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md",
+    "049.00_PROJECT_REGISTER.json",
+    "049.01_README.md",
+    "049.02_STATUS_AND_NEXT_ACTION.md",
+    ".github/workflows/repository-change-control.yml"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "UPDATED",
+      "reason": "Append CHG-041 history entry."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Allocate Item 051; update main register, next number, routing authority and working branch record."
+    },
+    "002": {
+      "status": "UPDATED",
+      "reason": "Retain cross-platform operating rules while pointing to Item 051 for menu architecture and routing."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "Ratified MSSV V2.0.0 remains unchanged."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Append CHG-041 scope, changed paths, validation limits and companion-record disposition."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No independent-review instruction change."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No independent review submission or decision."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No capability or qualification upgrade."
+    },
+    "031-037": {
+      "status": "PARTIALLY_UPDATED",
+      "reason": "Item 031 source header and Item 034 README clarify STEST menu boundary; no executable Item 031 logic changed; Items 030,032,033,035,036,037 unchanged."
+    },
+    "050": {
+      "status": "UPDATED",
+      "reason": "Remove duplicate menu architecture text and point to Item 051."
+    },
+    "049": {
+      "status": "NOT_CHANGED",
+      "reason": "Existing component charter already assigns operator workbench responsibility; Item 051 now supplies its menu contract."
+    }
+  },
+  "mssv_traceability": {
+    "specification_path": "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "specification_ref": "main",
+    "specification_base_commit": "2b9f9ecdfe31c43b29eac4d4de1c981d4a54f604",
+    "specification_version": "2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "implementation_scope": "GOVERNANCE_ONLY",
+    "requirement_map": [
+      {
+        "requirement_id": "MENU-ARCH-ROUTING",
+        "section": "Item 051 §§1–6, 9–10",
+        "component": "PRIME router / component 049",
+        "files": [
+          "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md"
+        ],
+        "tests": [
+          "Documentation structure/reference review; runtime route tests NOT_RUN"
+        ],
+        "evidence": [
+          "Item 051; CHG-041 manifest"
+        ]
+      },
+      {
+        "requirement_id": "MSSV2-ASSESSMENT-ROUTING",
+        "section": "Item 005 §§0–23; acceptance conditions in §18.1–§18.6",
+        "component": "046 Semantic Tester / Item 031",
+        "files": [
+          "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
+          "031_PRIME_STEST_SUITE_MSSV2.py",
+          "034_PRIME_STEST_SUITE_README_MSSV2.md"
+        ],
+        "tests": [
+          "Section-level mapping documented; complete per-operation acceptance mapping and execution NOT_PROVED"
+        ],
+        "evidence": [
+          "Item 051 §§7–8"
+        ]
+      },
+      {
+        "requirement_id": "MENU-EVIDENCE-VERIFICATION",
+        "section": "Item 005 §§12–16, 18, 21; Item 051 §§10–12",
+        "component": "045, 047, 048",
+        "files": [
+          "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md"
+        ],
+        "tests": [
+          "Specification review only; implementation NOT_TESTED"
+        ],
+        "evidence": [
+          "Item 051 §§10–12"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "branch_tree_review": "32 remote refs enumerated; all 32 recursive trees complete/non-truncated; exact Item 051 filename absent from all 32 trees before allocation.",
+    "document_review": "PENDING final branch read-back.",
+    "item031_runtime_logic": "UNCHANGED; no Python runtime test run.",
+    "tests": "NOT_RUN — documentation-only change.",
+    "prime_router": "NOT_PROVED.",
+    "project_menus": "NOT_PROVED.",
+    "independent_review": "NOT_SENT.",
+    "production": "NOT_AFFECTED."
+  },
+  "side_effects": [
+    "Created Item 051 on the working branch.",
+    "Updated governance and supporting records listed in declared_changed_paths.",
+    "No runtime source logic, production data, credentials, external source repositories or component branch content changed."
+  ],
+  "limitations": [
+    "The complete menu-to-every-numbered-MSSV2-acceptance-condition mapping remains a follow-on detailed traceability task; Item 051 maps routes to governing sections and acceptance areas without inventing check IDs.",
+    "No PRIME-wide router or project menu was implemented or executed.",
+    "No software tests or independent review were run.",
+    "PR creation and merge are pending."
+  ],
+  "status": "GOVERNANCE_CONSOLIDATION; ITEM_051_AUTHORED; DOCUMENTATION_ONLY; RUNTIME_NOT_TESTED; PRIME_ROUTER_NOT_PROVED; PR_PENDING"
+}
