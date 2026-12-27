@@ -10,7 +10,7 @@ The main repository has one global sequential three-digit sequence. Each new mai
 
 A permanent component branch retains its main-level NNN identity. Its items use branch-local text IDs NNN.1, NNN.2, etc., filenames NNN.01_PURPOSE.EXT, NNN.02_PURPOSE.EXT, etc., and one subordinate NNN.00_PROJECT_REGISTER.json index. Branch-local identities do not consume main-level numbers and must never be allocated in main.
 
-Existing main-level identities 000–050 remain unchanged. The next allocation is 051. Recheck the live branch trees and register before every subsequent allocation. Do not copy folder numbers from ACTION or another source repository into the Axi0mPr1me main-level sequence.
+Existing main-level identities 000–051 remain unchanged. The next allocation is 052. Recheck the live branch trees and register before every subsequent allocation. Do not copy folder numbers from ACTION or another source repository into the Axi0mPr1me main-level sequence.
 
 Item 001 is the sole main-level register. Item 002 is the one general operating/instruction authority. Item 005 is the normative PRIME architecture specification. Component implementation belongs on registered component branches. MSSV successor work belongs on a separate specification-development branch; main retains the last ratified specification until a successor is approved and merged.
 
@@ -106,7 +106,8 @@ Every managed text/source file uses the header in Item 002. It must distinguish 
 | 047 | AXIOM evidence, trust and security | MODE 0/1; seven-gate promotion; claim-bound receipts; Ed25519; reviewer independence; threat controls and PCO interfaces | ALLOCATED; component branch NOT_CREATED; production trust NOT_PROVED |
 | 048 | AXIOM data, memory and provenance | Ledger, append-only storage, function banks, KnowledgeStore, episodes, learning/forgetting, provenance, event/Merkle chains, checkpoints, replay/recovery | ALLOCATED; component branch NOT_CREATED; runtime qualification NOT_PROVED |
 | 049 | AXIOM input, reasoning and workbench | Ingestion, conversion, perception/multimodal, reasoning/calibration, planning/action, candidate workbench, CLI/UI/API | ALLOCATED; component branch NOT_CREATED; runtime qualification NOT_PROVED |
-| 050 | 050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md | Cross-repository source inventory, candidate classification, component mapping and staged migration plan | MAIN; GOVERNANCE_ONLY; SOURCE INVENTORY PARTIAL; CODE IMPORT NOT_STARTED; TESTS NOT_RUN; NOT_QUALIFIED |\n| 051 | 051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md | Sole PRIME-wide menu architecture, query routing, project-menu boundaries and menu-to-MSSV2 mapping | WORKING BRANCH; GOVERNANCE STANDARD; ROUTER IMPLEMENTATION NOT_PROVED |
+| 050 | 050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md | Cross-repository source inventory, candidate classification, component mapping and staged migration plan | MAIN; GOVERNANCE_ONLY; SOURCE INVENTORY PARTIAL; CODE IMPORT NOT_STARTED; TESTS NOT_RUN; NOT_QUALIFIED |
+| 051 | 051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md | Sole PRIME-wide menu architecture, query routing, project-menu boundaries and menu-to-MSSV2 mapping | WORKING BRANCH; GOVERNANCE STANDARD; ROUTER IMPLEMENTATION NOT_PROVED |
 
 **Next available number:** 052, following Item 051's normal sequential allocation after 050. No special 050–056 side-project range or 057–099 reserved block exists. Item 028 remains reserved and not created. Item 029 remains a separate provisional owner-authorised identity; it has not been reused or reconstructed. Recheck the register and complete Git tree before every allocation.
 
@@ -363,7 +364,11 @@ Candidate implementation routes to existing components 044–049. The canonical 
 
 No source runtime was imported or run by Item 050. No installer or model was executed; source-runtime tests were NOT_RUN; independent review was NOT_SENT; production qualification is NOT_PROVED. Source branches and repositories remain preserved. See Item 050 for the pinned source inventory, exact candidates and detailed limitations.
 
-### 13.10 Item 051 — PRIME menu architecture and routing standard\n\nItem 051 is the sole main-level menu architecture authority. It defines the PRIME-wide router, top-level menu destinations, query-routing contract, project-menu boundaries, menu-operation definition, adaptive gates, menu-to-MSSV2 assessment mapping, verification, evidence and reporting. It does not replace Item 002 operating controls, Item 005 normative MSSV2 requirements, Item 031's specialised STEST assessment interface or project-specific technical specifications. Menu implementation belongs on the relevant component branch, principally component 049 for the PRIME operator workbench. The current router and project-menu implementation status remains NOT_PROVED.\n\n## 14. Permanent project and work-branch registry
+### 13.10 Item 051 — PRIME menu architecture and routing standard
+
+Item 051 is the sole main-level menu architecture authority. It defines the PRIME-wide router, top-level menu destinations, query-routing contract, project-menu boundaries, menu-operation definition, adaptive gates, menu-to-MSSV2 assessment mapping, verification, evidence and reporting. It does not replace Item 002 operating controls, Item 005 normative MSSV2 requirements, Item 031's specialised STEST assessment interface or project-specific technical specifications. Menu implementation belongs on the relevant component branch, principally component 049 for the PRIME operator workbench. The current router and project-menu implementation status remains NOT_PROVED.
+
+## 14. Permanent project and work-branch registry
 
 Main is the canonical Axi0mPr1me integration branch. Component branches 044–049 are the permanent functional workstreams of the Axi0mPr1me system. Specification, phase-delivery and archive branches have distinct purposes and are not interchangeable. Do not create empty branches: a branch must have a scoped, non-empty deliverable and its own README/local index where applicable.
 
