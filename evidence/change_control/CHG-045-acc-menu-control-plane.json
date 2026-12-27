@@ -27,7 +27,11 @@
     "034_PRIME_STEST_SUITE_README_MSSV2.md",
     "050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md",
     "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
-    "Repository search results in _tRaXiOm for S0039 operator-menu candidate references"
+    "Repository search results in _tRaXiOm for S0039 operator-menu candidate references",
+    "RalphCraythorne/_tRaXiOm:DISTRIBUTIONS/ENGINEERING_FINDINGS_AND_S00_CAPABILITY_MAP.md",
+    "RalphCraythorne/_tRaXiOm:DISTRIBUTIONS/WORK_LOG_20261216.md",
+    "RalphCraythorne/_tRaXiOm:DISTRIBUTIONS/INTEGRATION_DECISIONS_AND_REMAINING_WORK.md",
+    "RalphCraythorne/_tRaXiOm:native_averitec/S0036_UNIFIED_APPLICATION_0_7_0/S0036_UNIFIED_APPLICATION_0_7_0-SOURCE_MAP.json"
   ],
   "companion_record_matrix": {
     "000": {
@@ -80,10 +84,10 @@
     }
   },
   "validation": {
-    "source_review": "PARTIAL — current Item 051 and companion documents read from main; Item 005/031/032 authority was previously inspected; AXIOM OS and repository runtime menu source files were not conclusively identified.",
+    "source_review": "PARTIAL — current Axi0mPr1me governing records reviewed; _tRaXiOm engineering findings/work log/integration decisions/source map inspected. S0039 one-CLI/no-second-menu direction is documented, but exact runtime CLI source path/blob and AXIOM OS menu source remain NOT_IDENTIFIED.",
     "documentation": "PENDING — exact PR diff and change-control validation required.",
     "runtime_tests": "NOT_RUN — documentation-only change.",
-    "menu_source_inventory": "NOT_COMPLETE — canonical AXIOM OS and repository menu source paths/versions/hashes not identified.",
+    "menu_source_inventory": "PARTIAL — S0039 one-CLI/no-second-menu architecture and P0002 exclusion identified from repository documentation; exact live CLI source and AXIOM OS menu source paths/versions/hashes remain NOT_IDENTIFIED.",
     "runtime_implementation": "NOT_STARTED / NOT_PROVED.",
     "independent_security_qualification": "NOT_RUN.",
     "production": "NOT_QUALIFIED."
