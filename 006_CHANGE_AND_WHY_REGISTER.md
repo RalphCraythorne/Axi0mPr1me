@@ -934,3 +934,72 @@ Items 000, 001 and 009 record the change and evidence. Item 002 and Item 005 are
 ### 2.32.1 CHG-040 publication and repository-control receipt
 
 PR #31 merged into `main` on 2026-12-27. Final reviewed PR head: `c0db4d72a3d7916b6e5d93666fd826a1acfe3421`. Merge commit: `023b466fcc62334ba76d40814bdcfae43c89065f`. Repository change-control run `52116812778` completed SUCCESS against the refreshed PR base `b863035daeeca75bc87d10b401f6cd5fb0b8572d`; its manifest declared paths matched the exact 18-path PR diff and the check verified one active `pr_manifest=true` record. Earlier stale-base run `52116729378` failed because it examined a superseded event base and counted the separately merged CHG-039 manifest; it is historical failed-run evidence, not the final-head result. Software testing remains bounded: four targeted profile-guard checks passed locally, but the complete updated pytest suite has NOT_RUN after hardening. Phase 1 remains NOT_QUALIFIED; production remains NOT_AUTHORISED.
+
+## 2.33 CHG-041 — Consolidate PRIME menu architecture and routing into Item 051
+
+**Date:** 2026-12-27  
+**Repository:** RalphCraythorne/Axi0mPr1me  
+**Target:** main  
+**Working branch:** work/axiomprime/051-prime-menu-standard-20261227  
+**Base commit:** 2b9f9ecdfe31c43b29eac4d4de1c981d4a54f604  
+**Change type:** GOVERNANCE / DOCUMENTATION CONSOLIDATION; no runtime implementation.
+
+### Owner direction
+
+Consolidate all PRIME-wide menu architecture, menu routing, project-menu boundaries, menu-to-MSSV2 mapping, operation definitions, adaptive gates, verification/evidence/reporting requirements and menu-source inventory into one dedicated main-level document. Preserve Item 031 as the MSSV2 / PRIME STEST assessment operator interface. Do not create a second STEST menu or modify Item 005.
+
+### Change
+
+Created Item 051, 051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md, as the single PRIME-wide menu architecture and routing authority.
+
+Amended:
+- Item 001: registered Item 051, corrected the current next-number statement to 052, updated AUTO-001/AUTO-002 menu backlog descriptions, added §13.10 and recorded the current main HEAD.
+- Item 002: retained mandatory cross-platform execution controls in §17.16 and delegated menu architecture/routing to Item 051; §18.13 now points to Item 051.
+- Item 031: clarified in its source header that it remains the specialised STEST assessment interface, not the PRIME-wide router. No executable logic changed.
+- Item 034: clarified that it documents the STEST menu only.
+- Item 050 §§5.6 and 8: removed duplicated menu architecture/source-candidate descriptions and replaced them with references to Item 051. Menu source candidates and routing details are consolidated in Item 051.
+
+### Responsibility and authority boundaries
+
+- Item 051: PRIME-wide menu architecture and routing.
+- Item 001: sole numbering/project/branch register.
+- Item 002: general operating and cross-platform controls.
+- Item 005 V2.0.0: normative PRIME/MSSV2 architecture; unchanged.
+- Item 031: MSSV2 / PRIME STEST assessment operator interface.
+- Item 033: receipt hash/structure verifier; unchanged.
+- Component 049: project-specific PRIME input/reasoning workbench and candidate operator-interface implementation.
+- Components 044–048: own their registered functional operations and handlers.
+
+### Branch and allocation checks
+
+All 32 remote branch refs were enumerated. The complete recursive tree for main and each of the 31 non-main branch tips was fetched with truncated=false. The exact proposed Item 051 filename was absent from all 32 inspected trees. No existing Item 033 file or identity was changed or reused. Main HEAD at the start of this change was 2b9f9ecdfe31c43b29eac4d4de1c981d4a54f604. The next main-level identity after allocating Item 051 is 052.
+
+### Companion-record disposition
+
+- Item 000: UPDATED — chronological CHG-041 entry.
+- Item 001: UPDATED — Item 051 allocation, register, next number, project menu authority, branch record and current main head.
+- Item 002: UPDATED — cross-platform/menu operating rule and routing references.
+- Item 005: NOT_AFFECTED — ratified MSSV V2.0.0 unchanged.
+- Item 006: UPDATED — this CHG-041 record.
+- Items 007–008: NOT_AFFECTED — no independent review submission or reviewer decision.
+- Item 009: NOT_AFFECTED — no capability or qualification claim upgraded.
+- Items 030–037: Items 031 and 034 documentation/header references updated; all other files unchanged. No Item 031 executable logic changed.
+- Item 050: UPDATED — duplicate menu architecture material replaced by Item 051 references.
+- Component branch 049: NOT_CHANGED — its existing charter already assigns the operator workbench responsibility; Item 051 now defines the governing menu contract.
+
+### Validation and limits
+
+- Repository/tree and source inspection: PASS for the exact inspected refs and files.
+- Item 051 document authoring: COMPLETE on the working branch.
+- Cross-document reference/consistency review: PENDING final read-back.
+- Syntax/runtime tests: NOT_RUN; Item 031 executable logic was not changed.
+- PRIME menu implementation: NOT_PROVED.
+- Project-menu implementation: NOT_PROVED.
+- Independent review: NOT_SENT.
+- Production qualification: NOT_AFFECTED; no qualification claim is made.
+
+### Exact intended changed paths
+
+000_PROJECT_HISTORY.md; 001_NUMBERING_AND_NAMING_STANDARD.md; 002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md; 006_CHANGE_AND_WHY_REGISTER.md; 031_PRIME_STEST_SUITE_MSSV2.py; 034_PRIME_STEST_SUITE_README_MSSV2.md; 050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md; 051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md; evidence/change_control/CHG-041-prime-menu-standard.json.
+
+**Publication:** PR not yet created; merge not authorised or performed.
