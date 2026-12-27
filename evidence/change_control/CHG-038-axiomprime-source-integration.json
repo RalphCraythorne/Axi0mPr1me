@@ -1,0 +1,63 @@
+{
+  "schema": "prime-repository-change-manifest/1.0",
+  "change_id": "CHG-038",
+  "pr_manifest": false,
+  "project_id": "AXIOM-SOURCE-INTEGRATION",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": null,
+  "base_commit": "2642eb61b8599bfcfff69d2db7953f4c8bb52301",
+  "owner_authorisation": "OWNER-DIRECTED 2026-12-27: add the normal sequential main-level Item 050 now; do not merge unrelated PR #25 edits; preserve historical source branches.",
+  "purpose": "Publish Item 050 as a governance-only source inventory, candidate classification, existing-component mapping and staged migration plan.",
+  "declared_changed_paths": [
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md",
+    "evidence/change_control/CHG-038-axiomprime-source-integration.json"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "UPDATED",
+      "reason": "Append the matching Item 050 history entry."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Register Item 050 and advance next available number to 051."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No operating instruction changed."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "Ratified MSSV V2.0.0 remains unchanged."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Append CHG-038."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No review instruction changed."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No review disposition changed."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No capability or qualification status changed."
+    }
+  },
+  "implementation_scope": "GOVERNANCE_ONLY",
+  "source_inventory": "PARTIAL — 13 repositories and 100 visible branch refs at the recorded census point; not every branch tree/file audited.",
+  "source_import": "NOT_STARTED",
+  "runtime_tests": "NOT_RUN",
+  "migration_tests": "NOT_RUN",
+  "independent_review": "NOT_SENT",
+  "production_qualification": "NOT_PROVED",
+  "preservation": "Seven historical project/* source snapshot branches retained; no source runtime or production data changed.",
+  "pr_25_disposition": "Not merged wholesale; only Item 050 and minimal corrected companion records retained on main.",
+  "status": "ITEM_050_PUBLISHED; SOURCE_INVENTORY_PARTIAL; CODE_IMPORT_NOT_STARTED; TESTS_NOT_RUN; PRODUCTION_NOT_QUALIFIED"
+}
