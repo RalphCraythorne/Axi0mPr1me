@@ -493,3 +493,367 @@ The PRIME menu system may be marked implemented only when:
 - an independent review confirms the implementation against this standard and Item 005.
 
 **Initial disposition:** Item 051 consolidates the architecture and routing specification. It does not assert that the PRIME-wide menu system has been implemented, tested or qualified.
+
+
+---
+
+## 18. AXIOM Control Centre (ACC) — shared cross-system control plane
+
+### 18.1 Purpose and authority
+
+The AXIOM Control Centre (ACC) is the proposed shared control plane for AXIOM OS and Axi0mPr1me/PRIME. It governs controlled operations across conversations and commitments, instructions and authorisations, file changes, repository/Git operations, branches, synchronisation, testing, independent verification, evidence, audit and releases.
+
+ACC is a control plane, not a replacement reasoning engine, project runtime, database, or second ARC ORC. AXIOM OS and PRIME retain their domain-specific functions. Their controlled interfaces must call the same applicable control contracts. Neither menu may expose an alternate path that bypasses mandatory controls.
+
+The separation of duties is mandatory:
+
+1. ACC coordinates and enforces control policy.
+2. DAGRE evaluates approved operation-specific requirements.
+3. The Authorisation Engine verifies the owner's action-bound approval.
+4. The Change Controller constrains the exact proposal, target and manifest.
+5. The relevant engine/component performs the requested operation.
+6. The Synchronisation Engine compares and transfers the authorised state.
+7. The Verification Engine checks the actual postcondition independently.
+8. The Evidence Engine captures and binds proof to the operation.
+9. The Audit Ledger records the actor, decision, action, evidence and outcome.
+10. The Menu Controller exposes only currently permitted routes.
+
+ARC ORC remains the PRIME execution controller defined by Item 005. ACC must not become a second ARC ORC or add a fortieth PRIME firing identity.
+
+### 18.2 Core components and boundaries
+
+| Component | Responsibility | Boundary |
+|---|---|---|
+| ACC | Central cross-system control plane | Coordinates; does not impersonate project handlers or ARC ORC. |
+| DAGRE | Dynamic Adaptive Gate and Requirement Engine | Evaluates approved requirements; does not invent policy, acceptance criteria or requirement IDs. |
+| Evidence Engine | Collects, binds, validates and retrieves evidence | Separates byte integrity, provenance, authenticity and truth. |
+| Authorisation Engine | Creates and verifies one-time owner approval challenges | Must not expose reusable secrets or allow AI self-approval. |
+| Change Controller | Controls proposal, manifest, diff, submission and result | Acts only on the exact authorised manifest. |
+| Synchronisation Engine | Compares and synchronises approved local/remote state | Records exact refs, commits, paths and read-back results. |
+| Verification Engine | Independently checks actual postconditions | Does not rely solely on producer claims or producer self-tests. |
+| Audit Ledger | Records actions, decisions, evidence and outcomes | Append-only, provenance-aware and tamper-evident; no unsupported immutability claim. |
+| Menu Controller | Routes users to authorised operations | No direct-write route may bypass ACC/DAGRE controls. |
+
+### 18.3 Control-plane relationship
+
+```text
+AXIOM OS MENU ─┐
+               ├──> ACC MENU CONTROLLER
+PRIME MENU ────┘          |
+                          +--> DAGRE prerequisite evaluation
+                          +--> Authorisation Engine
+                          +--> Change Controller
+                          +--> Synchronisation Engine
+                          +--> Evidence Engine
+                          +--> Verification Engine
+                          +--> Audit Ledger
+                          |
+                          +--> registered AXIOM OS / PRIME / project handlers
+```
+
+A menu is an interface, not an authority. A user reaching an operation through a menu, CLI, API, scheduled task or direct handler call must encounter the same permission, prerequisite, authorisation, validation and evidence controls. Menu-only enforcement is insufficient.
+
+### 18.4 Permanent ACC menu (00–19)
+
+These numbers are ACC interface identifiers only. They do not consume, reserve or alter the global sequential three-digit document register in Item 001. They are distinct from PRIME functional-menu options, project-specific menus, Item 031's STEST menu, component identities and Git branch names.
+
+| No. | Operation | Required function |
+|---:|---|---|
+| 00 | Exit | Leave ACC safely; preserve and report any operation already in progress. |
+| 01 | Control Centre | Dashboard of active work, gate states, blockers, evidence freshness and next permitted action. |
+| 02 | Conversation and Commitment Register | Record decisions, commitments, instructions, authorisations, owners, due states and provenance. |
+| 03 | Change Proposals and Manifests | Create and inspect exact file/patch, target repository, base/head, operation, scope and postcondition manifests. |
+| 04 | Confirmation Authorisation | Issue, bind, validate, expire, consume and revoke one-time owner approvals. |
+| 05 | File and Folder Management | Discover, preview, create, modify, move, copy, archive and delete only through controlled handlers. |
+| 06 | Repository and Git Management | Inspect repository, refs, commits, working-tree state, PRs, checks and permitted Git operations. |
+| 07 | Branch Conflict Resolution | Inspect conflicts, present exact alternatives and require authorised resolution; never silently discard work. |
+| 08 | Immediate Synchronisation | Perform manifest-scoped sync, compare local/remote state and verify remote read-back. |
+| 09 | Owner and AI Verification | Capture separate owner verification and AI evidence-visibility confirmation. |
+| 10 | Immediate Branch Merge | Merge an eligible AI-originated branch into its registered parent after all applicable gates pass. |
+| 11 | Testing and Validation | Run declared tests against exact source/revision and preserve raw outputs and environment details. |
+| 12 | Evidence and Change Records | Inspect, validate, bind and retrieve receipts, manifests, hashes, test outputs and change records. |
+| 13 | Recovery and Failed Changes | Diagnose and recover failed, interrupted, conflicting or partially applied operations without overwriting unreviewed work. |
+| 14 | Numbering and Naming Control | Validate the global register, canonical filenames, subordinate numbering and identity constraints. |
+| 15 | Phase Management | Inspect phase definitions, dependencies, entry/exit criteria and evidence-backed progression. |
+| 16 | Security and Permissions | Inspect roles, capabilities, secrets handling, access decisions and security events. |
+| 17 | Audit History | Query the append-only action, decision, evidence and outcome ledger. |
+| 18 | AXIOM OS Operations | Route to registered AXIOM OS operations through ACC controls while preserving existing AXIOM OS functionality. |
+| 19 | PRIME Integration and Qualification | Route to PRIME/project menus, integration, MSSV2 assessment and qualification handlers without bypassing Item 005. |
+
+### 18.5 Menu layers and ownership
+
+The system has distinct menu layers with explicit ownership:
+
+- **ACC menu (00–19):** cross-system governance and controlled-operation routing.
+- **PRIME main menu:** PRIME-wide functional operations and routing as defined in the earlier sections of this standard.
+- **Project menus:** project-specific tasks, views and commands. A project menu owns its domain presentation, not the shared control policy.
+- **AXIOM OS menu:** preserves existing AXIOM OS capabilities and presents them through ACC-controlled interfaces.
+- **Item 031 menu:** remains the specialised MSSV2 / PRIME STEST assessment operator interface. It is not the ACC menu or PRIME-wide router.
+- **CLI/API/scheduled interfaces:** invoke the same validated handlers and controls as the menus; they are not weaker alternate interfaces.
+
+Project menus may add project-specific options but may not redefine global authorisation, evidence, synchronisation, verification, numbering or merge policy. Every menu option must resolve to a registered operation identity and handler, or return an explicit unsupported/blocked result.
+
+### 18.6 Rule 001 — action-bound owner authorisation
+
+No controlled action proceeds without the authorisation required by its approved policy.
+
+- Challenges/codes must be generated using a cryptographically secure random source.
+- Each code is single-use, expires, and is invalidated on successful consumption, revocation or expiry.
+- Approval is bound to a canonical change manifest and operation context: repository, base ref, target branch, exact changed paths, content/diff hashes, requested action and relevant postcondition.
+- Any change to the approved manifest or operation context invalidates the authorisation and requires a new approval.
+- Git must never contain reusable confirmation secrets, private keys, recovery codes or plaintext approval codes.
+- Store only the minimum necessary verifier/receipt material, protected with an appropriate keyed or cryptographic construction. Never store a reusable plaintext code.
+- The owner is the approval authority. An AI producer cannot authorise, verify as owner, or independently approve its own change.
+- An approval receipt must identify the exact manifest and approval event; a hash alone is not proof that the owner approved it.
+
+The precise cryptographic protocol, key lifecycle, storage boundary, threat model and recovery procedure require a reviewed technical specification and security tests before implementation is claimed secure.
+
+### 18.7 Rule 002 — dynamic prerequisites through DAGRE
+
+Every operation selection triggers a fresh evaluation of that operation's approved prerequisite graph. DAGRE must determine:
+
+- requirements already satisfied with still-valid evidence;
+- requirements that failed;
+- missing requirements;
+- requirements not yet proved or not yet tested;
+- conflicts or contradictory evidence;
+- requirements that do not apply, with an explicit reason;
+- evidence expiry, revocation or invalidation;
+- the next permitted action and any dependency path.
+
+Requirements must be sourced from approved specifications, policies, registers and operation contracts. DAGRE must not create requirements, acceptance thresholds or requirement identifiers merely because an AI considers them useful.
+
+A prerequisite is satisfied only while its evidence remains applicable to the exact operation, target, revision and context. A changed branch head, manifest, file, policy, environment or dependency must invalidate affected evidence and trigger reevaluation.
+
+### 18.8 Rule 003 — intelligent blocking and return navigation
+
+When an operation is blocked, the interface must state:
+
+1. the requested operation and its current status;
+2. the exact failed, missing, stale, conflicting or unproved requirement;
+3. the governing source and why the requirement exists;
+4. the evidence needed to satisfy it;
+5. the menu operation or registered handler that can produce that evidence;
+6. the consequences of proceeding without it;
+7. the next permitted action;
+8. how to return to the original operation after remediation.
+
+Where safe, provide a direct navigation route to the required operation. Navigation must not grant authority or bypass the prerequisite. The original operation context must be retained so the user can resume after the gate is reevaluated.
+
+### 18.9 Rule 004 — evidence-backed progression and status vocabulary
+
+A PASS requires reproducible, independently checkable evidence appropriate to the requirement. Examples include exact file hashes, actual Git commit and ref identities, captured test output, repository state, local/remote comparisons, authorisation receipts, owner confirmation and independent verification records.
+
+The following status vocabulary is mandatory across ACC:
+
+| Status | Meaning |
+|---|---|
+| PASS | Requirement independently verified against valid evidence. |
+| FAIL | Check was performed and failed. |
+| BLOCKED | A required prerequisite is unmet; operation cannot proceed. |
+| NOT_PROVED | Available evidence is insufficient to establish the claim. |
+| NOT_TESTED | No applicable test/check has been performed. |
+| NOT_CONFIRMED | Required owner or AI visibility confirmation is outstanding. |
+| NOT_AVAILABLE | Required resource or evidence source is unavailable. |
+| NOT_APPLICABLE | Requirement does not apply; the reason is recorded. |
+| CONFLICT | Evidence, source records or state disagree. |
+| LOCKED | Downstream operation is inaccessible until dependencies pass; not a substitute for a prerequisite's underlying status. |
+
+No state may be upgraded merely because a menu was visited, a script exited zero, a hash matched, a producer reported success or a test was skipped. A hash establishes byte identity only; it does not establish correctness, authorisation or truth.
+
+### 18.10 Rule 005 — human-controlled change submission
+
+The owner must be able to receive proposed files or patches, apply them locally, inspect the exact modifications, commit the result and submit it for inspection. ACC must inspect the actual submitted result, not assume that the proposal was applied unchanged.
+
+The operation record must distinguish at least:
+
+- AI-proposed patch;
+- owner-received artifact;
+- owner-applied working-tree state;
+- reviewed diff;
+- committed state;
+- submitted remote state;
+- independently inspected state;
+- merged state.
+
+Each transition requires its own evidence. The owner may reject or modify a proposal; any modification changes the manifest and invalidates an approval bound to the prior version.
+
+### 18.11 Rule 006 — two-way verification
+
+Where a controlled submission requires two-way verification, record two distinct confirmations:
+
+**A. ACC / Control Centre verification**
+- Inspect actual repository or filesystem state.
+- Recompute the relevant manifest and hashes.
+- Check target branch, changed paths, commit identity and postconditions.
+- Run or inspect the required validation evidence.
+- Record exact results, limitations and verifier identity.
+
+**B. AI evidence-visibility verification**
+- The AI must independently access the submitted changes or verifiable repository evidence.
+- It must inspect the actual diff/content and relevant commit/PR evidence, not rely on a user paraphrase or earlier conversation summary.
+- It must identify the exact revision inspected and the limitations of its access.
+- If it cannot access or verify the evidence, record NOT_CONFIRMED.
+
+These are separate evidence records. A successful ACC check does not imply AI visibility; AI visibility does not imply independent correctness or owner approval.
+
+### 18.12 Rule 007 — AI-originated synchronisation and merge sequence
+
+For an AI-originated change, the intended controlled sequence is:
+
+1. AI prepares a manifest-scoped change on the registered working branch.
+2. ACC reevaluates prerequisites and validates the owner authorisation bound to that exact manifest.
+3. The authorised change is applied and immediately synchronised to the owner-controlled repository/workspace.
+4. Synchronisation is independently read back and compared with the approved manifest.
+5. The owner inspects the actual change with AI access to the same verifiable evidence.
+6. ACC records owner verification and AI visibility as separate receipts.
+7. If all applicable gates pass, the branch is merged immediately into its registered correct parent, without an extra discretionary approval stage.
+8. The merge result is read back from the remote repository, verified against the expected parent/commit and recorded in the audit ledger.
+
+“Immediate” means no unnecessary discretionary wait after all required controls pass. It does not override branch protection, required checks, conflicts, missing evidence, failed tests, owner verification, permissions or repository policy. Merge is blocked if any applicable requirement fails, is stale, is conflicted, or is NOT_CONFIRMED. A user instruction cannot turn a failed gate into PASS.
+
+### 18.13 DAGRE live progression model
+
+The following is an illustrative operation-specific progression, not a universal fixed gate list:
+
+| Example gate | Example requirement | Example state |
+|---:|---|---|
+| 1 | Identify repository | PASS only with verified repository identity |
+| 2 | Identify branch and intended parent | PASS only with verified refs |
+| 3 | Prepare exact change manifest | PASS only with a complete, read-back manifest |
+| 4 | Obtain action-bound owner authorisation | BLOCKED until valid approval receipt |
+| 5 | Implement authorised change | LOCKED until prerequisites pass |
+| 6 | Synchronise and read back | LOCKED until implementation is evidenced |
+| 7 | Owner verification | LOCKED until exact submitted diff is available |
+| 8 | AI evidence-visibility verification | LOCKED until AI can inspect the exact revision |
+| 9 | Merge into registered parent | LOCKED until all applicable gates pass |
+| 10 | Verify merge and record completion | LOCKED until merge read-back succeeds |
+
+DAGRE must not hard-code this as the gate sequence for every action. Read-only inspection, local file creation, deletion, release and production actions have different approved requirements. The operation contract supplies the graph; DAGRE evaluates it dynamically.
+
+### 18.14 Operation contract and menu dispatch
+
+Every menu item must have a machine-readable or otherwise strictly validated operation contract containing, at minimum:
+
+- stable operation ID and menu location;
+- human-readable purpose and scope;
+- owning project/component and handler identity;
+- governing specification, policy and requirement references;
+- read/write/delete/network side effects;
+- target resources and permitted path/ref scope;
+- required inputs and validation rules;
+- prerequisite graph and evidence freshness rules;
+- permission and authorisation class;
+- preview/dry-run behaviour where applicable;
+- execution handler and timeout/retry/idempotency behaviour;
+- expected postconditions;
+- independent verification procedure;
+- evidence and audit fields;
+- failure, conflict, rollback/recovery and cancellation behaviour;
+- next actions and return-navigation target.
+
+The Menu Controller must dispatch to the same validated operation handler used by CLI/API automation. A menu wrapper must not contain an alternative implementation with weaker controls. Direct invocation of a handler must enforce its own controls rather than trusting that the caller used the menu.
+
+### 18.15 Evidence, receipt and audit requirements
+
+Each controlled operation should produce a linked evidence package with:
+
+- operation/event ID and manifest ID;
+- actor and role;
+- authorisation receipt reference, where required;
+- exact repository, branch, base/head and commit identifiers, where applicable;
+- exact paths and content/diff hashes;
+- environment and tool/version details;
+- commands/actions and raw outputs;
+- prerequisite evaluation snapshot;
+- test and verification results;
+- owner and AI visibility receipts, where applicable;
+- synchronisation and merge read-back evidence;
+- final status, limitations and next permitted action.
+
+The ledger must preserve failed, blocked, interrupted, skipped and recovered operations, not only successful ones. Corrections are appended as new linked events; prior evidence is not silently rewritten. Cryptographic integrity does not by itself prove that an event is truthful or independently witnessed.
+
+### 18.16 Mandatory negative and adversarial tests
+
+Before implementation qualification, demonstrate that the controls block or safely handle:
+
+- missing authorisation;
+- reused, expired, revoked or malformed confirmation codes;
+- changed manifest after approval;
+- wrong repository, branch or merge parent;
+- unresolved or newly introduced conflicts;
+- failed or partial synchronisation;
+- remote read-back mismatch;
+- missing owner verification;
+- AI inability to inspect submitted evidence;
+- unavailable, stale or invalidated evidence;
+- failed, skipped or incomplete required tests;
+- direct handler/API/CLI invocation that attempts to bypass DAGRE;
+- forged or replayed receipts;
+- concurrent controller operations and race conditions;
+- interrupted apply/commit/push/merge operations;
+- rollback/recovery when the remote accepted a write but the client did not receive confirmation.
+
+Tests must include successful controls and adversarial failure cases, with raw output, exact revision, environment and independent review. Passing a synthetic test does not establish production security.
+
+### 18.17 Documentation and integration map
+
+| Record / area | Required relationship |
+|---|---|
+| Item 000 | Chronological record of the ACC/menu governance decision and evidence. |
+| Item 001 | Preserve global sequential three-digit document numbering; menu numbers 00–19 are interface identifiers, not document allocations. |
+| Item 002 | Enforce common controls for menus, CLI, APIs, direct handlers, synchronisation and change submission. |
+| Item 005 | Remains the operative PRIME MSSV; ACC must be checked for compatibility and any required normative amendment must follow the controlled MSSV change process. |
+| Item 006 | Record rationale, exact paths, change manifest, validation and limitations. |
+| Item 031 | Preserve as the MSSV2/PRIME STEST operator menu; do not repurpose as ACC. |
+| Item 032 | Supply the authoritative STEST acceptance catalogue; ACC route mapping must use actual applicable IDs, not invented IDs. |
+| Item 034 | STEST-specific README only; link to this standard for the PRIME-wide/ACC menu architecture. |
+| Item 050 | Source inventory/migration plan; use Item 051 for menu architecture and routing requirements. |
+| Item 051 | Sole PRIME-wide menu architecture and the ACC cross-system menu/control-plane specification. |
+| AXIOM OS menu source | Must be identified, versioned and hashed before runtime integration; preserve its existing functionality. |
+| Repository/Git menu source | Must be identified and mapped to ACC operation contracts before runtime integration. |
+| Phase register | Must link phase entry/exit criteria to DAGRE operation requirements and evidence, without inventing phase names. |
+| Technical implementation | Must define interfaces, cryptographic protocol, secret storage, evidence receipts, event ledger and independent verification. |
+
+### 18.18 Existing source and status reconciliation
+
+The supplied historical handovers contain snapshots from different inspection points. They are not all current-state evidence. The following distinctions govern this standard:
+
+- Item 050 is registered on `main`; its source inventory remains governance/inventory work, not completed code migration.
+- Item 051 is already the permanent main-level menu standard; this ACC addition amends that existing item and allocates no new main-level document number.
+- The older PR #29 handover reported OPEN/NOT MERGEABLE and a proposed next number 051. Later repository records report PR #29 CLOSED without merge and Item 051 merged to `main` via PR #32. The older state is historical and must not be used as the current state.
+- The older PR #25 handover reported a conflict over Item 050 publication. Later repository records report PR #25 CLOSED without merge, Item 050 published on `main`, and its obsolete working branch deleted. These later records supersede the older handover snapshot.
+- Component identities 044–049 are not document-number allocations and must not be renumbered to make an older proposal consistent.
+- The last verified Item 001 register lists Item 051 as MAIN and the next number must be read from the current register at the time of any future allocation. This ACC change creates no new main-level item.
+
+### 18.19 Implementation boundary and unresolved source identification
+
+This change adds and consolidates the governance specification. It does not implement ACC, DAGRE, the authorisation service, evidence service, synchronisation engine, two-way verification, audit ledger or merge controller.
+
+A repository search found references to an S0039 operator-menu candidate in the `_tRaXiOm` repository, including a work-log entry and engineering findings. That is not sufficient to establish it as the canonical AXIOM OS menu source. The exact AXIOM OS menu file, version and hash remain NOT_IDENTIFIED. The repository-level menu source likewise remains to be identified and inspected. No runtime menu was modified in this documentation change.
+
+The next implementation work must first recover and hash both actual menu sources and the current authoritative phase register; then map every existing option to an ACC operation contract while preserving existing functionality. No phase name, route, MSSV acceptance ID, permission or security property may be invented to fill a gap.
+
+### 18.20 Completion criteria and truthful status
+
+| Area | Status after this documentation amendment |
+|---|---|
+| ACC concept and component boundaries | SPECIFIED |
+| ACC permanent menu 00–19 | SPECIFIED |
+| Relationship to PRIME and AXIOM OS menus | SPECIFIED; runtime integration NOT_PROVED |
+| DAGRE operation-specific progression | SPECIFIED; implementation NOT_PROVED |
+| Authorisation protocol | REQUIREMENTS SPECIFIED; implementation/security NOT_PROVED |
+| Evidence and audit requirements | SPECIFIED; implementation NOT_PROVED |
+| Human-controlled change submission | SPECIFIED; implementation NOT_PROVED |
+| Two-way verification | SPECIFIED; implementation NOT_PROVED |
+| Synchronisation and conditional immediate merge | SPECIFIED; implementation NOT_PROVED |
+| AXIOM OS menu source identity/hash | NOT_IDENTIFIED |
+| Repository menu source identity/hash | NOT_IDENTIFIED |
+| Phase register mapping | NOT_COMPLETED |
+| Runtime implementation | NOT_STARTED / NOT_PROVED |
+| Integration and adversarial tests | NOT_RUN |
+| Independent security qualification | NOT_RUN |
+
+ACC may be described as implemented only after the actual menu sources are identified, every route is mapped to a validated operation contract, all direct interfaces enforce the same controls, the required negative/adversarial tests pass on the exact implementation revision, evidence is independently inspected, and the owner accepts the resulting verification record. No claim of 100% security or correctness is permitted.
+
+**Governing principle:** NO VALID AUTHORISATION — NO ACTION. NO VERIFIED PREREQUISITES — NO PROGRESSION. NO EVIDENCE — NO PASS. NO OWNER VERIFICATION — NO MERGE. NO VERIFIED RESULT — NO COMPLETION CLAIM.
