@@ -26,7 +26,8 @@ from axiompr1me.cli import main
 from axiompr1me.config import load_config
 from axiompr1me.errors import ConfigError, ProfileError
 from axiompr1me.logging_setup import LOGGER_NAME, close_logging, configure_logging
-from axiompr1me.profile import MARKER_NAME, Profile, parse_profile
+from axiompr1me import profile as profile_module
+from axiompr1me.profile import MARKER_NAME, Profile, check_isolation, parse_profile, read_marker
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -245,3 +246,51 @@ def test_module_entry_point_as_a_subprocess(tmp_path):
     check = subprocess.run(cmd + ["self-check"], env=env, capture_output=True, text=True)
     assert init.returncode == 0 and check.returncode == 0
     assert json.loads(check.stdout)["overall"] == "PASS"
+
+
+
+def test_profile_guard_checks_deep_descendants(tmp_path):
+    root = tmp_path / "root"
+    deepest = root / "a" / "b" / "c" / "d"
+    deepest.mkdir(parents=True)
+    (deepest / MARKER_NAME).write_text(
+        json.dumps({"profile": "PRODUCTION", "schema": 1}), encoding="utf-8"
+    )
+    with pytest.raises(ProfileError, match="isolation"):
+        check_isolation(Profile.TEST_ONLY, root)
+
+
+def test_profile_guard_fails_closed_when_descendant_cannot_be_scanned(tmp_path, monkeypatch):
+    root = tmp_path / "root"
+    blocked = root / "blocked"
+    blocked.mkdir(parents=True)
+    real_scandir = profile_module.os.scandir
+
+    def denied(path):
+        if Path(path) == blocked:
+            raise PermissionError("simulated access denied")
+        return real_scandir(path)
+
+    monkeypatch.setattr(profile_module.os, "scandir", denied)
+    with pytest.raises(ProfileError, match="cannot inspect profile directory"):
+        check_isolation(Profile.TEST_ONLY, root)
+
+
+def test_profile_guard_fails_closed_when_marker_cannot_be_read(tmp_path, monkeypatch):
+    directory = tmp_path / "marker-dir"
+    directory.mkdir()
+    marker = directory / MARKER_NAME
+    marker.write_text(
+        json.dumps({"profile": "TEST_ONLY", "schema": 1}), encoding="utf-8"
+    )
+    import builtins
+    real_open = builtins.open
+
+    def denied(path, *args, **kwargs):
+        if Path(path) == marker:
+            raise PermissionError("simulated marker read denial")
+        return real_open(path, *args, **kwargs)
+
+    monkeypatch.setattr(builtins, "open", denied)
+    with pytest.raises(ProfileError, match="cannot read valid profile marker"):
+        read_marker(directory)
