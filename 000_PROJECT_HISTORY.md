@@ -230,3 +230,6 @@ No Item 005 architecture content, runtime source code, local Z: data, external r
 
 
 - 2026-12-27 — CHG-044: Record the completed owner-authorised GitHub root cleanup from PR #36. Eight unrelated project/archive folders were removed from `main`; `_A_C_T_I_O_N_` was retained. PR #36 merged as `193ac4b5f0c74d31cc0027120cc04d859213cb51`. The original PR's repository change-control check failed because its diff had no `pr_manifest=true` declaration. This follow-up records the historical change and its limitation; it does not retroactively convert the failed original check into PASS. The eight paths were independently checked absent from `main`, and `_A_C_T_I_O_N_` was confirmed present. Local copies were not accessed or changed.
+
+
+- 2026-12-27 — CHG-045: Remove path filters from the PRIME STEST `pull_request` trigger so the Ubuntu, macOS and Windows check contexts are emitted for every pull request targeting `main`. This supports consistent required-check selection; it does not itself enforce branch protection. The exact PR-head cross-platform and repository change-control results are recorded in the CHG-045 manifest. No runtime implementation or qualification claim changes.
