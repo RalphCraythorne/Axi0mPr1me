@@ -1002,3 +1002,42 @@ Never alter the MSSV merely to justify code already written. Specification chang
 A producer's self-review is not independent approval. Owner approval, independent verification, component qualification, integration and release are distinct decisions and must be recorded separately.
 
 **End of Section 19.**
+
+
+---
+
+## 20. ACC, menu routing and controlled operations
+
+### 20.1 Shared control-plane rule
+
+All controlled AXIOM OS, PRIME, project-menu, CLI, API, scheduled and direct-handler operations MUST use the applicable ACC control contract. A menu is not an authority boundary. A route that bypasses permission checks, DAGRE prerequisites, action-bound authorisation, evidence capture, verification or audit is non-compliant.
+
+The ACC architecture, 00–19 operation list, component boundaries, DAGRE progression, status vocabulary, authorisation requirements, two-way verification and conditional immediate-merge sequence are specified in Item 051 §18. Item 051 is the sole PRIME-wide menu architecture reference. Item 031 remains the specialised MSSV2/PRIME STEST assessment operator interface.
+
+### 20.2 Approved requirements only
+
+DAGRE MUST evaluate requirements from approved specifications, policies, registers and operation contracts. It MUST NOT invent requirements, requirement IDs, phase names, acceptance thresholds or approval roles. Missing or contradictory authority results in BLOCKED or NOT_PROVED, not an inferred PASS.
+
+### 20.3 No bypass and common handler
+
+Menu, CLI, API and direct-handler invocation MUST dispatch through the same validated operation handler and enforce the same controls. Handler-level checks are mandatory; menu-only checks are insufficient. Project menus may define project-specific presentation and operations but may not weaken global controls.
+
+### 20.4 Evidence and status
+
+PASS requires valid, applicable and independently checkable evidence. A successful exit code, menu selection, hash match, producer self-test or AI assertion alone is insufficient. Preserve FAIL, BLOCKED, NOT_PROVED, NOT_TESTED, NOT_CONFIRMED, NOT_AVAILABLE, NOT_APPLICABLE and CONFLICT distinctly. Evidence invalidated by a changed manifest, target, revision, policy or environment MUST be reevaluated.
+
+### 20.5 Owner authority and AI separation
+
+The owner remains the approval authority for controlled changes. AI-produced changes cannot self-authorise or self-approve. One-time approval material MUST be cryptographically random, single-use, expiring and bound to the exact canonical change manifest and operation context. Reusable secrets MUST NOT be committed to Git. The technical protocol and secret lifecycle require independent security review before any security claim.
+
+### 20.6 Two-way verification and merge
+
+Where applicable, ACC verification and AI evidence-visibility verification MUST be separate records. If the AI cannot access the exact submitted evidence, record NOT_CONFIRMED. AI-originated changes are synchronised and read back, inspected by the owner with AI visibility of the same evidence, and merged immediately into the registered parent once all applicable checks and approvals pass. “Immediate” removes unnecessary discretionary waiting only; it does not override failed checks, conflicts, missing evidence, repository policy or required owner verification.
+
+### 20.7 Preserve existing menu functionality
+
+Existing AXIOM OS and PRIME menu functionality MUST be inventoried and preserved before runtime integration. Do not replace an existing menu based only on a design proposal. Record source path, version, content hash, existing options, side effects and test baseline before modifying it. New ACC routing is additive until equivalence and regression tests prove that existing operations remain available and correctly controlled.
+
+### 20.8 Stop conditions
+
+Stop implementation of the affected route if the actual source menu, governing requirement, phase register, handler, target resource, approval authority or required evidence is unavailable or ambiguous. Record the exact missing authority/evidence and continue only unrelated safe read-only work. Do not infer source identity from a filename search excerpt or infer implementation from this specification.
