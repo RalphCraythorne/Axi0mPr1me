@@ -364,7 +364,8 @@ Main HEAD read on 2026-12-26: 2642eb61b8599bfcfff69d2db7953f4c8bb52301. Live rem
 | 047 | project/evidence-trust-security | MODE, seven gates, receipts, cryptographic trust, reviewer independence, security/PCO | Create when first scoped deliverable is ready | ALLOCATED; NOT_CREATED |
 | 048 | project/data-memory-provenance | Ledger, memory/knowledge, provenance, lossless conversion, events/Merkle, checkpoints, replay/recovery | Create when first scoped deliverable is ready | ALLOCATED; NOT_CREATED |
 | 049 | project/input-reasoning-workbench | Input/perception, reasoning, calibration, planning/action, candidate workbench, CLI/UI/API | Create when first scoped deliverable is ready | ALLOCATED; NOT_CREATED |
-| — | phase/01-application-skeleton through phase/09-independent-qualification | Short-lived sequential phase-delivery branches following Item 005 §23; create only when active and non-empty | From current approved integration point | DESIGNATED; NOT_CREATED |
+| — | phase/01-application-skeleton | Short-lived sequential phase-delivery branches following Item 005 §23; create only when active and non-empty | From current approved integration point | CREATED (remote branch exists at main tip); DELIVERY PENDING under CHG-038 |
+| — | phase/02 through phase/09-independent-qualification (phase/01 is registered in the row above) | Short-lived sequential phase-delivery branches following Item 005 §23; create only when active and non-empty | From current approved integration point | DESIGNATED; NOT_CREATED except remote branch(es) found: phase/02-record-ledger (not reconciled by CHG-038) |
 | — | phase/02-record-ledger | Active sequential Phase 2 delivery: record/ledger code, schema, tests and owner-supplied ledger evidence | afebfb27fe6141ac3e648b19956e7d66c46c2f95 | ACTIVE; hardened workflow run 51999390697 PASS: 17/17 on Windows and Ubuntu; immutable Actions pins; checkout credentials disabled; event-chain work and local evidence remain outstanding |
 | — | archive/source-corpus | Preservation baseline for source corpus, manifests, provenance, superseded specs and imported evidence | 508d371c808d37c90f77245de287e1f0b7c8fa3d | CREATED as baseline snapshot; archive inventory still INCOMPLETE |
 | — | project/10-prime | Preserved separate 10-PRIME source snapshot; no AXIOM main identity | b03ec609b4404d3931b407d9e85b11be454460ab | 4/4 source blobs read back; original source folder still on main |
@@ -441,3 +442,7 @@ This supersedes only the conflicting 2026-12-26 assistant draft allocation of 05
 The next main-level identity after 049 is 050 by ordinary sequence only; no special project range is reserved.
 
 **End of Item 001.**
+
+## 2026-12-27 — Phase 1 branch status note
+
+Branch phase/01-application-skeleton (base dcff4cea284f018d1bb856d5b3dffdcb5e14b845) carries the Phase 1 application skeleton (CHG-038), component 049. Delivery status: pull request pending review.

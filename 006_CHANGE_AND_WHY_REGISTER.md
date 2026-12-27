@@ -812,3 +812,24 @@ The Phase 2 test module's header now carries both the descriptive Item 002 field
 
 PR run `52000117869` failed at the MSSV source-ref lookup because the workflow checks out remote refs into `origin/*` and does not create a local `main` ref. The declared Item 005 blob SHA was correct, but the branch name was not resolvable in that CI checkout. CHG-037 now uses `origin/main` for `mssv_traceability.specification_ref` and in the source's exact `MSSV_SOURCE_REF` header marker. The base commit remains `2642eb61b8599bfcfff69d2db7953f4c8bb52301`; the Item 005 blob remains unchanged. This change is reference metadata only. New change-control and Phase 2 PR checks are required.
 
+
+## 2.31 CHG-038 — Phase 1 application skeleton
+
+**Date:** 2026-12-27
+**Repository:** RalphCraythorne/Axi0mPr1me
+**Baseline:** main and phase/01-application-skeleton at dcff4cea284f018d1bb856d5b3dffdcb5e14b845.
+**Working branch:** phase/01-application-skeleton.
+
+### Change-ID disposition
+
+CHG-037 remains assigned to the Phase 2 TEST_ONLY CI change on main. CHG-038 was proposed for the Phase 1 application-skeleton implementation by an AI assistant during repository review and accepted by the owner on 2026-12-27.
+
+The Item 050 source-integration proposal also uses CHG-037 in PR #25 and its expanded descendant PR #26. On rebasing PR #26 onto a base containing this record, its integration change must be renumbered CHG-039. PR #25 is not to be merged separately while PR #26 remains the expanded proposal. This record does not merge, rebase, close or change either PR.
+
+### Implementation and evidence
+
+Ten Phase 1 files under pyproject.toml, src/axiompr1me/ and tests/ (component 049 per Item 001 section 13.8). Local Windows run (isolated pip --target directory, venv creation failed on this Python) after pip install: ============================= 40 passed in 0.66s ============================== (platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0). Python exit code: 0. Log SHA-256: 6CE8ACC02E0D304CF0987EC5A4709EB8667B6DACAC829366CE9F2E14251C5607. CLI smoke on the installed package (version, config, init, self-check, config determinism): version=0 config=0 init=0 self-check=0 config_deterministic=True. The pytest suite runs with pythonpath=src and so does not itself prove the installed package.
+
+### Limitations
+
+Local Windows evidence only. Phase 1 full exit gate NOT_QUALIFIED. No production capability. No independent qualification.

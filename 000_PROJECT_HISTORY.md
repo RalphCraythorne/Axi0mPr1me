@@ -197,3 +197,7 @@ No Item 005 architecture content, runtime source code, local Z: data, external r
 
 - 2026-12-26 — CHG-037 PR check correction: repository change-control run `52000117869` found that the workflow runner fetches remote branches as `origin/main` and does not create a local `main` ref. The source-ref lookup therefore failed even though the declared Item 005 blob SHA was correct. CHG-037 now cites `origin/main` consistently in the manifest and machine-readable test header. This is a traceability-reference correction only; the test logic and ledger implementation are unchanged. PR checks must rerun.
 
+
+## 2026-12-27 — Phase 1 application skeleton activated (CHG-038)
+
+Phase 1 files added on phase/01-application-skeleton from main dcff4cea284f018d1bb856d5b3dffdcb5e14b845. Local test evidence recorded in Item 006 section 2.31. Full Phase 1 exit gate NOT_QUALIFIED.

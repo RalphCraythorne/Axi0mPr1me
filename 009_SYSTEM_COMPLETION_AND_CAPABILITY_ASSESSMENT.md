@@ -318,3 +318,8 @@ Artifacts: Windows ID `17931933187`, SHA-256 `70a295c74339a66310acc26d00575a6f61
 
 The overall Phase 2 status remains PARTIAL / TEST_ONLY because the implementation still lacks the durable ARC event/hash chain and full Item 005 §23.1 acceptance; local Step B remains BLOCKED and production remains NOT_QUALIFIED.
 
+
+## 2026-12-27 — Phase 1 local test evidence (CHG-038)
+
+An earlier local Windows run of the pre-header files passed 40/40 (Python 3.11.9, pytest 9.2.0); its Python exit code was NOT_RECORDED; log SHA-256 A4C10B4D44B00A1E9C8527083A37A70207FF2900B1853E7C833692DA4238018B. It is pre-header evidence and does not prove the final files pass.
+The final headered files were run (isolated pip --target directory, venv creation failed on this Python): ============================= 40 passed in 0.66s ==============================; exit code 0; log SHA-256 6CE8ACC02E0D304CF0987EC5A4709EB8667B6DACAC829366CE9F2E14251C5607. Local Windows evidence only. Phase 1 full exit gate NOT_QUALIFIED.

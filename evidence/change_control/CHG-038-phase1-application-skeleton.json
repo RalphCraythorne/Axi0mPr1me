@@ -1,0 +1,133 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-038",
+  "project_id": "AXIOM-IMPLEMENTATION",
+  "working_branch": "phase/01-application-skeleton",
+  "base_commit": "dcff4cea284f018d1bb856d5b3dffdcb5e14b845",
+  "declared_changed_paths": [
+    ".gitignore",
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
+    "evidence/change_control/CHG-038-phase1-application-skeleton.json",
+    "evidence/phase1/PHASE1_PYTEST_LOG.txt",
+    "pyproject.toml",
+    "src/axiompr1me/__init__.py",
+    "src/axiompr1me/__main__.py",
+    "src/axiompr1me/cli.py",
+    "src/axiompr1me/config.py",
+    "src/axiompr1me/errors.py",
+    "src/axiompr1me/logging_setup.py",
+    "src/axiompr1me/profile.py",
+    "src/axiompr1me/selfcheck.py",
+    "tests/test_phase1.py"
+  ],
+  "files_read": [
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+    "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
+    ".github/workflows/repository-change-control.yml",
+    "evidence/change_control/CHG-037-phase2-testonly-ci.json",
+    "phase2-testonly/pyproject.toml"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "reason": "Append-only Phase 1 activation entry.",
+      "status": "UPDATED"
+    },
+    "001": {
+      "reason": "Reconcile Phase 1 branch register line and append status note.",
+      "status": "UPDATED"
+    },
+    "002": {
+      "reason": "Existing operating and code-header rules unchanged.",
+      "status": "NOT_AFFECTED"
+    },
+    "005": {
+      "reason": "Ratified MSSV V2.0.0 unchanged.",
+      "status": "NOT_AFFECTED"
+    },
+    "006": {
+      "reason": "Append CHG-038 record with evidence and limitations.",
+      "status": "UPDATED"
+    },
+    "007": {
+      "reason": "Review instructions unchanged.",
+      "status": "NOT_AFFECTED"
+    },
+    "008": {
+      "reason": "No independent review decision created.",
+      "status": "NOT_AFFECTED"
+    },
+    "009": {
+      "reason": "Record local test evidence without upgrading qualification.",
+      "status": "UPDATED"
+    }
+  },
+  "mssv_traceability": {
+    "specification_path": "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "specification_ref": "origin/main",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "specification_version": "2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "implementation_scope": "IMPLEMENTATION",
+    "requirement_map": [
+      {
+        "requirement_id": "MSSV-V2.0-23-PHASE1",
+        "section": "§23 Phase 1",
+        "component": "049 - PRIME input/reasoning/workbench (Phase 1 application skeleton)",
+        "files": [
+          "pyproject.toml",
+          "src/axiompr1me/__init__.py",
+          "src/axiompr1me/__main__.py",
+          "src/axiompr1me/cli.py",
+          "src/axiompr1me/config.py",
+          "src/axiompr1me/errors.py",
+          "src/axiompr1me/logging_setup.py",
+          "src/axiompr1me/profile.py",
+          "src/axiompr1me/selfcheck.py",
+          "tests/test_phase1.py"
+        ],
+        "tests": [
+          "Phase 1 pytest suite: ============================= 40 passed in 0.66s ==============================",
+          "platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0"
+        ],
+        "evidence": [
+          "evidence/phase1/PHASE1_PYTEST_LOG.txt",
+          "SHA256 6CE8ACC02E0D304CF0987EC5A4709EB8667B6DACAC829366CE9F2E14251C5607"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "pytest_result": "PASS: ============================= 40 passed in 0.66s ==============================",
+    "pytest_exit_code": "0",
+    "clean_install": "pip install . succeeded (isolated pip --target directory, venv creation failed on this Python); pytest ran with pythonpath=src, so the suite does not prove the installed package",
+    "cli_smoke": "Installed package, TEST_ONLY: version=0 config=0 init=0 self-check=0 config_deterministic=True",
+    "phase1_full_exit_gate": "NOT_QUALIFIED",
+    "repository_change_control": "PENDING",
+    "production": "NOT_AUTHORISED"
+  },
+  "side_effects": [
+    "Local isolated pip install under LOCALAPPDATA.",
+    "One local Phase 1 pytest run and CLI smoke run."
+  ],
+  "exclusions": [
+    "_deps/**",
+    "**/__pycache__/**",
+    "**/.pytest_cache/**",
+    "**/.venv/**",
+    "**/*.egg-info/**",
+    "build/**",
+    "dist/**"
+  ],
+  "limitations": [
+    "Local Windows evidence only.",
+    "No production capability is established.",
+    "No independent qualification is claimed."
+  ]
+}
