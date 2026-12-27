@@ -955,7 +955,7 @@ Created Item 051, 051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md, as the si
 Amended:
 - Item 001: registered Item 051, corrected the current next-number statement to 052, updated AUTO-001/AUTO-002 menu backlog descriptions, added §13.10 and recorded the current main HEAD.
 - Item 002: retained mandatory cross-platform execution controls in §17.16 and delegated menu architecture/routing to Item 051; §18.13 now points to Item 051.
-- Item 031: clarified in its source header that it remains the specialised STEST assessment interface, not the PRIME-wide router. No executable logic changed.
+- Item 031: NOT_CHANGED; its existing MSSV2 / PRIME STEST assessment interface remains intact.
 - Item 034: clarified that it documents the STEST menu only.
 - Item 050 §§5.6 and 8: removed duplicated menu architecture/source-candidate descriptions and replaced them with references to Item 051. Menu source candidates and routing details are consolidated in Item 051.
 
@@ -983,7 +983,7 @@ All 32 remote branch refs were enumerated. The complete recursive tree for main 
 - Item 006: UPDATED — this CHG-041 record.
 - Items 007–008: NOT_AFFECTED — no independent review submission or reviewer decision.
 - Item 009: NOT_AFFECTED — no capability or qualification claim upgraded.
-- Items 030–037: Items 031 and 034 documentation/header references updated; all other files unchanged. No Item 031 executable logic changed.
+- Items 030–037: Item 034 README updated; Item 031 source and all other package files unchanged.
 - Item 050: UPDATED — duplicate menu architecture material replaced by Item 051 references.
 - Component branch 049: NOT_CHANGED — its existing charter already assigns the operator workbench responsibility; Item 051 now defines the governing menu contract.
 
@@ -991,7 +991,7 @@ All 32 remote branch refs were enumerated. The complete recursive tree for main 
 
 - Repository/tree and source inspection: PASS for the exact inspected refs and files.
 - Item 051 document authoring: COMPLETE on the working branch.
-- Cross-document reference/consistency review: PASS — nine intended paths read back from the PR head; manifest path set matches the exact compare result.
+- Cross-document reference/consistency review: PASS — eight intended paths read back from the PR branch; final diff/manifest reconciliation is rerun after the Item 031 reversion.
 - Syntax/runtime tests: NOT_RUN; Item 031 executable logic was not changed.
 - PRIME menu implementation: NOT_PROVED.
 - Project-menu implementation: NOT_PROVED.
@@ -1000,6 +1000,6 @@ All 32 remote branch refs were enumerated. The complete recursive tree for main 
 
 ### Exact intended changed paths
 
-000_PROJECT_HISTORY.md; 001_NUMBERING_AND_NAMING_STANDARD.md; 002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md; 006_CHANGE_AND_WHY_REGISTER.md; 031_PRIME_STEST_SUITE_MSSV2.py; 034_PRIME_STEST_SUITE_README_MSSV2.md; 050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md; 051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md; evidence/change_control/CHG-041-prime-menu-standard.json.
+000_PROJECT_HISTORY.md; 001_NUMBERING_AND_NAMING_STANDARD.md; 002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md; 006_CHANGE_AND_WHY_REGISTER.md; 034_PRIME_STEST_SUITE_README_MSSV2.md; 050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md; 051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md; evidence/change_control/CHG-041-prime-menu-standard.json.
 
-**Publication:** PR #32 OPEN / NOT MERGED; head a19cec703aa8db906937ec8819900697689cd5f4. Merge not authorised or performed.
+**Publication:** PR #32 OPEN / NOT MERGED; live head is resolved from PR metadata. Merge not authorised or performed.
