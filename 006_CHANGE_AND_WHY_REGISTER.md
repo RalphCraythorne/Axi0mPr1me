@@ -929,3 +929,8 @@ Phase 1 exit gate remains NOT_QUALIFIED. No independent qualification, productio
 ### Companion records and validation
 
 Items 000, 001 and 009 record the change and evidence. Item 002 and Item 005 are unchanged. The CHG-040 manifest declares the complete 18-path PR diff. Repository change-control must pass on the final PR head before merge. Runtime/full-suite validation remains NOT_RUN on the hardened revision.
+
+
+### 2.32.1 CHG-040 publication and repository-control receipt
+
+PR #31 merged into `main` on 2026-12-27. Final reviewed PR head: `c0db4d72a3d7916b6e5d93666fd826a1acfe3421`. Merge commit: `023b466fcc62334ba76d40814bdcfae43c89065f`. Repository change-control run `52116812778` completed SUCCESS against the refreshed PR base `b863035daeeca75bc87d10b401f6cd5fb0b8572d`; its manifest declared paths matched the exact 18-path PR diff and the check verified one active `pr_manifest=true` record. Earlier stale-base run `52116729378` failed because it examined a superseded event base and counted the separately merged CHG-039 manifest; it is historical failed-run evidence, not the final-head result. Software testing remains bounded: four targeted profile-guard checks passed locally, but the complete updated pytest suite has NOT_RUN after hardening. Phase 1 remains NOT_QUALIFIED; production remains NOT_AUTHORISED.
