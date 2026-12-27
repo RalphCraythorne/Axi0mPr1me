@@ -1,7 +1,7 @@
 {
   "schema": "axiompr1me-change/1.0",
-  "pr_manifest": true,
-  "change_id": "CHG-038",
+  "pr_manifest": false,
+  "change_id": "CHG-038-SUPERSEDED-PHASE1-CLAIM",
   "project_id": "AXIOM-IMPLEMENTATION",
   "working_branch": "phase/01-application-skeleton",
   "base_commit": "dcff4cea284f018d1bb856d5b3dffdcb5e14b845",
@@ -129,5 +129,9 @@
     "Local Windows evidence only.",
     "No production capability is established.",
     "No independent qualification is claimed."
-  ]
+  ],
+  "original_change_id": "CHG-038",
+  "superseded_by": "CHG-040",
+  "status": "HISTORICAL_ONLY; NOT THE ACTIVE PR MANIFEST",
+  "disposition": "The former Phase 1 CHG-038 claim conflicted with the already allocated Item 050 CHG-038. Retained for audit only; the Phase 1 change is now CHG-040."
 }
