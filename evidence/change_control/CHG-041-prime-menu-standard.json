@@ -12,7 +12,6 @@
     "001_NUMBERING_AND_NAMING_STANDARD.md",
     "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
     "006_CHANGE_AND_WHY_REGISTER.md",
-    "031_PRIME_STEST_SUITE_MSSV2.py",
     "034_PRIME_STEST_SUITE_README_MSSV2.md",
     "050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md",
     "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
@@ -72,7 +71,7 @@
     },
     "031-037": {
       "status": "PARTIALLY_UPDATED",
-      "reason": "Item 031 source header and Item 034 README clarify STEST menu boundary; no executable Item 031 logic changed; Items 030,032,033,035,036,037 unchanged."
+      "reason": "Item 034 README clarifies STEST menu boundary; Item 031 remains byte-identical to main and unchanged; Items 030,032,033,035,036,037 unchanged."
     },
     "050": {
       "status": "UPDATED",
@@ -139,14 +138,15 @@
   },
   "validation": {
     "branch_tree_review": "32 remote refs enumerated; all 32 recursive trees complete/non-truncated; exact Item 051 filename absent from all 32 trees before allocation.",
-    "document_review": "PASS — all nine declared paths read back from the PR branch; compare result confirms the exact nine-path manifest match.",
-    "item031_runtime_logic": "UNCHANGED; no Python runtime test run.",
+    "document_review": "PASS — eight intended paths read back from the PR branch; final compare result must confirm the exact eight-path manifest match.",
+    "item031_runtime_logic": "UNCHANGED; Item 031 restored to exact main blob d21402b7f4add7eddff289cac14afa8412604bb3; no Python source path in the final PR diff.",
     "tests": "NOT_RUN — documentation-only change.",
     "prime_router": "NOT_PROVED.",
     "project_menus": "NOT_PROVED.",
     "independent_review": "NOT_SENT.",
     "production": "NOT_AFFECTED.",
-    "pull_request": "PR #32 OPEN / NOT MERGED; merge not authorised or performed."
+    "pull_request": "PR #32 OPEN / NOT MERGED; live head is resolved from PR metadata.",
+    "repository_change_control": "FAIL on earlier nine-path revision: workflow treated the Item 031 header-only Python edit as code and required full source-header/MSSV traceability markers. Item 031 has been restored byte-for-byte to main and removed from the final changed-path set; final-head rerun required."
   },
   "side_effects": [
     "Created Item 051 on the working branch.",
@@ -157,7 +157,7 @@
     "The complete menu-to-every-numbered-MSSV2-acceptance-condition mapping remains a follow-on detailed traceability task; Item 051 maps routes to governing sections and acceptance areas without inventing check IDs.",
     "No PRIME-wide router or project menu was implemented or executed.",
     "No software tests or independent review were run.",
-    "PR creation and merge are pending."
+    "The first repository change-control run failed because Item 031 was initially included as a Python source change; it has been restored exactly to main, and the manifest has been narrowed to the eight remaining documentation/manifest paths. Final-head CI rerun is required."
   ],
-  "status": "GOVERNANCE_CONSOLIDATION; ITEM_051_AUTHORED; DOCUMENTATION_ONLY; PR_32_OPEN; RUNTIME_NOT_TESTED; PRIME_ROUTER_NOT_PROVED"
+  "status": "GOVERNANCE_CONSOLIDATION; ITEM_051_AUTHORED; DOCUMENTATION_ONLY; ITEM_031_UNCHANGED; PR_32_OPEN; FINAL_CHANGE_CONTROL_RERUN_REQUIRED; PRIME_ROUTER_NOT_PROVED"
 }
