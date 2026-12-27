@@ -489,3 +489,8 @@ The six component refs 044–049 were read from GitHub. Each branch has a comple
 
 
 **PR #31 merge receipt — 2026-12-27:** PR #31 merged to main. Merge commit: `023b466fcc62334ba76d40814bdcfae43c89065f`. Repository change-control run `52116812778` completed SUCCESS for the exact 18-path PR diff. The full updated pytest suite remains NOT_RUN; Phase 1 remains NOT_QUALIFIED and production NOT_AUTHORISED.
+
+
+## 18. Workflow concurrency maintenance — 2026-12-27
+
+CHG-042 records the dedicated working branch `work/axiomprime/042-workflow-concurrency-20261227`, based on main commit `191633dfdaa705c33cd285b2fdadc2d0205986e7`. The change adds workflow-level concurrency to `.github/workflows/repository-change-control.yml`, grouping by workflow name and Git ref and cancelling an older in-progress run when a newer run enters the same group. This is a workflow-maintenance branch, not a main-level numbered document or component-branch identity. The global main-level next number remains 052. The branch and PR disposition are to be reconciled after final-head validation.
