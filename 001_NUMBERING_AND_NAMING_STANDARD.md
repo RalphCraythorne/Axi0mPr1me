@@ -349,6 +349,20 @@ The older programme's mobilisation, ingestion/preservation, forensic-audit and r
 
 **Archive branch:** archive/source-corpus is created from the main baseline as a preservation anchor for source inventories, archive manifests, source provenance and superseded source versions. The archive inventory is still incomplete; do not describe the branch as a fully verified archive yet. It has no new main-level component identity. No external repository or existing source branch is to be deleted or cleaned up by this decision.
 
+
+
+### 13.9 Item 050 — cross-repository source integration and migration register
+
+Item 050 is the normal sequential main-level document `050_AXIOMPR1ME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md`. It is a governance and source-inventory document, not a permanent runtime component, canonical engine identity or additional ARC position.
+
+The recorded census covers 13 substantive source repositories and 100 visible branch refs. The 13 selected default/main trees were read to completion and reported `truncated=false`; all 100 branch refs were enumerated. Branch-specific review of all 100 heads was not exhaustive. Item 050 records the observed refs/heads, selected source files and blob anchors, nested collections, candidate dispositions and migration limitations.
+
+The source set includes tRaXiOm and its embedded 30-workstream ACTION collection, the separate ACTION repository, 10-PRIME, 10-PRIME-39, CURN, M2M, DRME/Precog, GPRE, COG2/COG_ITEMS, PCO, semantic-reasoner sources, opinion/reflection workflow and operator menus. The embedded tRaXiOm ACTION tree and standalone ACTION repository are different inventories. Axi0mPr1me's own imported folders are partial source records, not complete source migrations.
+
+Candidate implementation routes to existing components 044–049. The canonical 39 engines/positions, 10 record fields, 41 ARC lifecycle events, 128 domains and 15 families remain unchanged. PRIME39's 68 implementation classes are a classification pool, not extra canonical engines.
+
+No source runtime was imported or run by Item 050. No installer or model was executed; source-runtime tests were NOT_RUN; independent review was NOT_SENT; production qualification is NOT_PROVED. Source branches and repositories remain preserved. See Item 050 for the pinned source inventory, exact candidates and detailed limitations.
+
 ## 14. Permanent project and work-branch registry
 
 Main is the canonical Axi0mPr1me integration branch. Component branches 044–049 are the permanent functional workstreams of the Axi0mPr1me system. Specification, phase-delivery and archive branches have distinct purposes and are not interchangeable. Do not create empty branches: a branch must have a scoped, non-empty deliverable and its own README/local index where applicable.
