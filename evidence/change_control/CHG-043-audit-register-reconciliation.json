@@ -1,0 +1,80 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-043",
+  "project_id": "AXIOM-GOVERNANCE",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "work/axiomprime/043-audit-register-reconciliation-20261227",
+  "base_commit": "a37065e75a3ee146248be4021495d88af8c4a8fb",
+  "declared_changed_paths": [
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "CONSOLIDATION_STATUS.md",
+    "evidence/change_control/CHG-043-audit-register-reconciliation.json"
+  ],
+  "files_read": [
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+    "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "CONSOLIDATION_STATUS.md",
+    "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "UPDATED",
+      "reason": "Append CHG-043 history record."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Reconcile actual component branch creation, PR #32 and PR #33 merge receipts, PR #29 closed-without-merge disposition, and CHG-043 branch registration."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No operating instruction changed."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "Ratified MSSV V2.0.0 unchanged."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Append CHG-043 and superseding publication receipts."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No review instructions changed."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No independent review submission or decision changed."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No capability or qualification claim upgraded."
+    }
+  },
+  "validation": {
+    "source_review": "PASS — live GitHub PR metadata and main branch/ref records inspected.",
+    "register_reconciliation": "APPLIED — stale PR #32 open state and component NOT_CREATED state corrected; PR #29 closure without merge recorded.",
+    "consolidation_status": "APPLIED — historical partial snapshot clearly distinguished from current live status.",
+    "branch_protection": "NOT_CONFIGURED / NOT_VERIFIED — branches endpoint reported main.protected=false; branch-protection API denied access with HTTP 403.",
+    "runtime_tests": "NOT_RUN — documentation-only change.",
+    "prime_runtime": "NOT_QUALIFIED — no runtime evidence added.",
+    "final_head_change_control": "PENDING — GitHub Actions exact PR-head run required."
+  },
+  "side_effects": [
+    "Corrected Item 001 status and branch register entries.",
+    "Appended CHG-043 to Items 000 and 006.",
+    "Relabelled CONSOLIDATION_STATUS.md as a historical partial-migration snapshot."
+  ],
+  "limitations": [
+    "No source code or runtime implementation changed.",
+    "No branch refs were deleted or rewritten.",
+    "No test or qualification result was fabricated.",
+    "Main branch protection could not be configured through the connected GitHub permissions."
+  ]
+}
