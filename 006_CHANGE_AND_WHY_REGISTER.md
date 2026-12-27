@@ -813,23 +813,119 @@ The Phase 2 test module's header now carries both the descriptive Item 002 field
 PR run `52000117869` failed at the MSSV source-ref lookup because the workflow checks out remote refs into `origin/*` and does not create a local `main` ref. The declared Item 005 blob SHA was correct, but the branch name was not resolvable in that CI checkout. CHG-037 now uses `origin/main` for `mssv_traceability.specification_ref` and in the source's exact `MSSV_SOURCE_REF` header marker. The base commit remains `2642eb61b8599bfcfff69d2db7953f4c8bb52301`; the Item 005 blob remains unchanged. This change is reference metadata only. New change-control and Phase 2 PR checks are required.
 
 
-## 2.31 CHG-038 — Phase 1 application skeleton
 
-**Date:** 2026-12-27
-**Repository:** RalphCraythorne/Axi0mPr1me
-**Baseline:** main and phase/01-application-skeleton at dcff4cea284f018d1bb856d5b3dffdcb5e14b845.
-**Working branch:** phase/01-application-skeleton.
+## 2.31 CHG-038 — Add Item 050 source integration and migration register
 
-### Change-ID disposition
+**Date:** 2026-12-27  
+**Owner direction:** Explicit owner instruction to create main-level Item 050 now, discard the unrelated/stale PR branch edits, and preserve existing source lineages.  
+**Repository:** RalphCraythorne/Axi0mPr1me  
+**Target:** `main`  
+**Base:** `2642eb61b8599bfcfff69d2db7953f4c8bb52301`  
+**Changed paths:** `000_PROJECT_HISTORY.md`; `001_NUMBERING_AND_NAMING_STANDARD.md`; `006_CHANGE_AND_WHY_REGISTER.md`; `050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md`; `evidence/change_control/CHG-038-axiomprime-source-integration.json`.
 
-CHG-037 remains assigned to the Phase 2 TEST_ONLY CI change on main. CHG-038 was proposed for the Phase 1 application-skeleton implementation by an AI assistant during repository review and accepted by the owner on 2026-12-27.
+**Change:** Added Item 050 as the normal sequential main-level governance document. Updated Item 001's master file register and next-number value to 051. Added this change record and the matching Item 000 history entry. The Item 050 source inventory records 13 repositories and 100 visible branch refs at the census point, but does not claim every branch tree or file was fully audited. Candidate implementation is routed to existing components 044–049; no seventh component or new canonical engine is created.
 
-The Item 050 source-integration proposal also uses CHG-037 in PR #25 and its expanded descendant PR #26. On rebasing PR #26 onto a base containing this record, its integration change must be renumbered CHG-039. PR #25 is not to be merged separately while PR #26 remains the expanded proposal. This record does not merge, rebase, close or change either PR.
+**Disposition of PR #25:** The five-file draft PR was not merged wholesale. Its Item 050 document was retained and its metadata corrected for canonical publication. Stale/overlapping edits from the PR to Items 000, 001 and 006 were not copied; only the minimum matching companion entries above were applied. The conflicting CHG-037 identifier was not reused; this change uses CHG-038. PR closure and working-ref deletion are recorded separately from this content change.
 
-### Implementation and evidence
+**Validation:** GitHub source-file read-back supplied the exact Item 050 document from the working branch and the current main versions of Items 000, 001 and 006. The final content writes and read-back must be checked after commit. No source runtime was imported or executed. No migration tests, runtime tests, independent review, benchmark or production qualification was performed. Status: GOVERNANCE_DOCUMENT_ADDED; SOURCE_INVENTORY_PARTIAL; CODE_IMPORT_NOT_STARTED; TESTS_NOT_RUN; PRODUCTION_NOT_QUALIFIED.
 
-Ten Phase 1 files under pyproject.toml, src/axiompr1me/ and tests/ (component 049 per Item 001 section 13.8). Local Windows run (isolated pip --target directory, venv creation failed on this Python) after pip install: ============================= 40 passed in 0.66s ============================== (platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0). Python exit code: 0. Log SHA-256: 6CE8ACC02E0D304CF0987EC5A4709EB8667B6DACAC829366CE9F2E14251C5607. CLI smoke on the installed package (version, config, init, self-check, config determinism): version=0 config=0 init=0 self-check=0 config_deterministic=True. The pytest suite runs with pythonpath=src and so does not itself prove the installed package.
+**Preservation:** The seven historical `project/*` source snapshot branches remain untouched. No source repository, source branch, source folder, Item 005 content, production data or local drive was modified. No Item 051 was created.
 
-### Limitations
 
-Local Windows evidence only. Phase 1 full exit gate NOT_QUALIFIED. No production capability. No independent qualification.
+### 2.29.2 CHG-036 component branch read-back and register correction — 2026-12-27
+
+GitHub read-back verified the six permanent component refs 044–049. Each ref has a complete, non-truncated recursive tree and exactly three component-local starter files: `NNN.00_PROJECT_REGISTER.json`, `NNN.01_README.md` and `NNN.02_STATUS_AND_NEXT_ACTION.md`. Exact head SHAs are recorded in Item 001 §14. The earlier `ALLOCATED; NOT_CREATED` statements describe the state before branch creation and are superseded by the current read-back. The starter files contain no imported runtime implementation; source reconciliation is NOT_DONE, implementation is NOT_STARTED, tests are NOT_RUN and qualification is NOT_PROVED. PR #23's useful architecture/register changes are reconciled into the canonical records. Its stale next-number value 050 was not applied because Item 050 is now allocated and the next number is 051. The PR will be closed as superseded; its source branch is retained for audit.
+
+
+## 2.31 CHG-039 — Append-only publication reconciliation for CHG-020 and CHG-021
+
+**Date recorded:** 2026-12-26  
+**Type:** Publication reconciliation only. The original CHG-020 and CHG-021 entries remain unchanged. These addenda supersede only their historical `Commit: PENDING` fields.
+
+### CHG-020-A — Publication reconciliation addendum for CHG-020
+
+- **Addendum date:** 2026-12-23.
+- **Type:** Append-only post-merge publication record. The original CHG-020 entry is unchanged and remains the historical record of what was prepared.
+- **Reason:** CHG-020 still reads "Commit: PENDING" although its pull request has since merged.
+- **Original change:** Added Item 002 §14, the Phase 2 TEST_ONLY Step A/Step B execution controls.
+- **Pull request:** #14, "Add mandatory Phase 2 TEST_ONLY execution controls", closed and merged.
+- **Merge commit:** `271ebfe8d6bc235538ab0b4862968abf146517d7`.
+- **Merge time:** `2026-12-23T02:15:55Z`.
+- **Files changed:**
+  1. `000_PROJECT_HISTORY.md`
+  2. `002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md`
+  3. `006_CHANGE_AND_WHY_REGISTER.md`
+- **Read-back:** **PASS** — verified against GitHub on 2026-12-26. PR #14 is closed and merged; its exact changed-file list matches the three paths above; merge commit `271ebfe8d6bc235538ab0b4862968abf146517d7` is an ancestor of current `main`. All three paths are present in the current main tree and their current contents were read back.
+- **Superseded field:** "Commit: PENDING" in CHG-020 is superseded by the merge commit above. The original CHG-020 entry has not been edited.
+- **Scope limit:** This addendum records publication identity only. It does not change Item 002 §14, does not record Step A or Step B as run, and does not change any capability or qualification status.
+
+### CHG-021-A — Publication reconciliation addendum for CHG-021
+
+- **Addendum date:** 2026-12-23.
+- **Type:** Append-only post-merge publication record. The original CHG-021 entry is unchanged.
+- **Reason:** CHG-021 still reads "Commit: PENDING" although its pull request has since merged.
+- **Original change:** Added the branch-wide review and companion-record controls: Item 001 §8, Item 002 §15, Item 007 and Item 008.
+- **Pull request:** #15, "Require repository-wide branch review and companion records", closed and merged.
+- **PR head:** `934fb38079b5372e5fe27cbc5472fd04d856cb94`.
+- **Merge commit:** `be0ad1f60b5ee3de260d709540b82631a6538d41`.
+- **Merge time:** `2026-12-23T02:19:33Z`.
+- **Files changed:**
+  1. `000_PROJECT_HISTORY.md`
+  2. `001_NUMBERING_AND_NAMING_STANDARD.md`
+  3. `002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md`
+  4. `006_CHANGE_AND_WHY_REGISTER.md`
+  5. `007_INDEPENDENT_AI_REVIEW_INSTRUCTIONS.md`
+  6. `008_INDEPENDENT_REVIEW_REGISTER.md`
+- **Read-back:** **PASS** — verified against GitHub on 2026-12-26. PR #15 is closed and merged; its head SHA and exact six-file changed list match the values above; merge commit `be0ad1f60b5ee3de260d709540b82631a6538d41` is an ancestor of current `main`. All six paths are present in the current main tree and their current contents were read back.
+- **Branch-count note:** CHG-021 recorded 19 branches including main (18 non-main) when it was prepared. The live listing on 2026-12-23 shows 20 including main (19 non-main). The time the extra branch appeared is not established. The original figure stays as a historical observation. This 2026-12-26 read-back does not independently re-verify the historical 2026-12-23 branch count.
+- **Superseded field:** "Commit: PENDING" in CHG-021 is superseded by the merge commit above. The original CHG-021 entry has not been edited.
+- **Scope limit:** This addendum records publication identity only. It does not delete, tag, move or classify any branch or file, and it does not change Item 005 or any capability status.
+
+### CHG-039 publication scope and companion-record disposition
+
+- **Changed files:** Item 000 (chronological reconciliation entry), Item 006 (the two append-only publication addenda), and the CHG-039 evidence manifest.
+- **Item 001:** UPDATED — this register-maintenance note records that no number, filename, path, status or allocation changed; the §6 register itself is unchanged.
+- **Item 002:** NOT_AFFECTED — no operating rule or Step A/Step B control was changed.
+- **Item 005:** NOT_AFFECTED — no specification or requirement changed.
+- **Items 007 and 008:** NOT_AFFECTED — no reviewer instruction, review submission or owner review decision changed.
+- **Item 009:** NOT_AFFECTED — no capability or qualification status changed.
+- **Change-control validation:** Initial PR run `52007273377` failed because the repository validator requires Item 001 whenever any existing three-digit-prefixed root document is changed. Item 001 now contains the maintenance note above; the complete §6 register and next number remain unchanged. A fresh PR run is required.
+- **Tests:** Documentation-only; no Step A, Step B, Python, pytest, self-check, demo or PRIME software test was run.
+- **Branch disposition:** All 32 remote branch refs were enumerated. Their 28 unique tip commits had complete, non-truncated recursive trees. Relevant divergent history/register branches were compared and inspected for duplicate CHG-020-A/CHG-021-A entries. Older branch versions remain unmerged and preserved; no branch was deleted, rewritten, cherry-picked or merged by CHG-039.
+- **Publication status at this record's creation:** Pending review and merge of the CHG-039 pull request. Its final publication identity must be recorded by a later append-only reconciliation if required.
+
+### 2.31.1 CHG-039 repository change-control result
+
+The initial PR run `52007273377` failed because repository change-control requires Item 001 whenever an existing numbered root document (including Item 000 or Item 006) is changed. After adding an Item 001 §8 maintenance note confirming no number/path allocation changed, run `52007498774` failed because the validator also requires Item 001 to contain the exact PR branch name. Item 001 now records the working branch `work/axiomprime/020-021-publication-reconciliation-20261226` and base commit `dcff4cea284f018d1bb856d5b3dffdcb5e14b845`.
+
+**Final validation:** repository change-control run `52007547936`, commit `3ebb1e5585c58496a39128589460471a610bdb8e`, completed SUCCESS. The manifest's four paths exactly match the PR diff and all required companion-record entries passed. The workflow is documentation/change-control validation only; no Step A/B or software tests ran. PR #30 remains OPEN / NOT MERGED pending owner review.
+
+
+
+## 2.32 CHG-040 — Phase 1 application skeleton and profile-isolation hardening
+
+**Date:** 2026-12-27  
+**Repository:** RalphCraythorne/Axi0mPr1me  
+**Target:** main  
+**Working branch:** phase/01-application-skeleton  
+**Reconciled base:** b863035daeeca75bc87d10b401f6cd5fb0b8572d  
+**Component:** 049 — PRIME input, reasoning and workbench  
+**Specification:** Item 005 V2.0.0, §23 Phase 1; source blob 8a8092832c03beede824cbdabad4cafe354cb560.
+
+### Change-ID correction
+
+CHG-038 is already allocated to the Item 050 source-integration register. CHG-039 is allocated to the CHG-020/CHG-021 publication reconciliation. The Phase 1 application-skeleton change is therefore CHG-040. The earlier file `evidence/change_control/CHG-038-phase1-application-skeleton.json` is retained as a non-active superseded audit manifest; it is not a second active change record.
+
+### Implementation
+
+Adds the Phase 1 Python package, CLI, configuration, logging, profile handling and test suite. Profile isolation was hardened after review: marker files must be regular non-symlink files; marker-read and directory-inspection failures reject access; and all descendant directories are checked without a fixed three-level cutoff. Directory creation and marker-write failures are reported as ProfileError and remain fail-closed.
+
+### Evidence and limits
+
+The owner-supplied local Windows run reported 40/40 pytest checks, exit code 0, SHA-256 `6CE8ACC02E0D304CF0987EC5A4709EB8667B6DACAC829366CE9F2E14251C5607`. That run predates the profile-isolation hardening and the three new regression tests; it is not evidence that the final hardened revision passed the full suite. Four targeted local checks of the hardened profile guard passed: deep conflicting marker detection, unreadable descendant rejection, unreadable marker rejection and same-profile initialisation/read-back. The full updated pytest suite is NOT_RUN. The isolated `pip --target` installation and installed-package CLI smoke were performed on the earlier revision and were not repeated after hardening.
+
+Phase 1 exit gate remains NOT_QUALIFIED. No independent qualification, production deployment or production permission is claimed. Production remains NOT_AUTHORISED.
+
+### Companion records and validation
+
+Items 000, 001 and 009 record the change and evidence. Item 002 and Item 005 are unchanged. The CHG-040 manifest declares the complete 18-path PR diff. Repository change-control must pass on the final PR head before merge. Runtime/full-suite validation remains NOT_RUN on the hardened revision.
