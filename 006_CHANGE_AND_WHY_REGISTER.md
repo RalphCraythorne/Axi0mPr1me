@@ -1132,3 +1132,33 @@ The owner instructed: “Keep action delete the rest”. PR #36 removed exactly 
 ### Limitations and disposition
 
 The original PR's failed governance check remains a historical FAIL. This follow-up provides a properly declared governance record for the retrospective correction but cannot make the already-merged PR's original check pass. The repository must continue to enforce required checks on future PRs. No runtime, security, independent-verification or production-qualification status is upgraded.
+
+
+## 2.37 CHG-045 — Run PRIME STEST on every pull request to main
+
+**Date:** 2026-12-27  
+**Repository:** RalphCraythorne/Axi0mPr1me  
+**Target:** main  
+**Working branch:** work/axiomprime/045-stest-required-check-coverage-governance-20261227  
+**Base commit:** d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a  
+**Change type:** CI WORKFLOW / GOVERNANCE; no runtime implementation.
+
+### Change
+
+Removed the `paths` filter from the `pull_request` trigger in `.github/workflows/prime-stest-cross-platform.yml`. The workflow now emits the three platform STEST contexts for every pull request targeting `main`, not only PRs touching the STEST source/catalogue/bootstrap files. `workflow_dispatch` remains available.
+
+### Reason
+
+The active `PRIME-MAIN-PROTECTION` ruleset currently has an empty `required_status_checks` list. Consistent check emission is a prerequisite for selecting the exact contexts as required checks. This workflow change does not itself configure the ruleset or enforce required checks.
+
+### Validation
+
+- Repository change-control: PENDING exact final PR-head run.
+- PRIME STEST Ubuntu/macOS/Windows: PENDING exact final PR-head run.
+- Runtime implementation: NOT_CHANGED.
+- PRIME production qualification: NOT_AFFECTED; remains NOT_QUALIFIED.
+- Branch ruleset: NOT_CONFIGURED — required status check list was observed empty at the time of this change.
+
+### Limitations
+
+The workflow makes checks available; an administrator must separately configure the ruleset to require them and verify enforcement. A passing STEST run validates the STEST package on the tested commit, not PRIME-wide runtime capability or production qualification.
