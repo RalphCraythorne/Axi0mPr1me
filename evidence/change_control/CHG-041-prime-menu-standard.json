@@ -139,13 +139,14 @@
   },
   "validation": {
     "branch_tree_review": "32 remote refs enumerated; all 32 recursive trees complete/non-truncated; exact Item 051 filename absent from all 32 trees before allocation.",
-    "document_review": "PENDING final branch read-back.",
+    "document_review": "PASS — all nine declared paths read back from the PR branch; compare result confirms the exact nine-path manifest match.",
     "item031_runtime_logic": "UNCHANGED; no Python runtime test run.",
     "tests": "NOT_RUN — documentation-only change.",
     "prime_router": "NOT_PROVED.",
     "project_menus": "NOT_PROVED.",
     "independent_review": "NOT_SENT.",
-    "production": "NOT_AFFECTED."
+    "production": "NOT_AFFECTED.",
+    "pull_request": "PR #32 OPEN / NOT MERGED; merge not authorised or performed."
   },
   "side_effects": [
     "Created Item 051 on the working branch.",
@@ -158,5 +159,5 @@
     "No software tests or independent review were run.",
     "PR creation and merge are pending."
   ],
-  "status": "GOVERNANCE_CONSOLIDATION; ITEM_051_AUTHORED; DOCUMENTATION_ONLY; RUNTIME_NOT_TESTED; PRIME_ROUTER_NOT_PROVED; PR_PENDING"
+  "status": "GOVERNANCE_CONSOLIDATION; ITEM_051_AUTHORED; DOCUMENTATION_ONLY; PR_32_OPEN; RUNTIME_NOT_TESTED; PRIME_ROUTER_NOT_PROVED"
 }
