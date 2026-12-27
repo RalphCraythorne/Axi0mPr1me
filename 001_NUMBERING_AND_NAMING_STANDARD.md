@@ -461,3 +461,6 @@ The six component refs 044–049 were read from GitHub. Each branch has a comple
 ## 17.3 Phase 1 delivery branch — 2026-12-27
 
 `phase/01-application-skeleton` is the active Phase 1 delivery branch for component 049. Reconciled base: `b863035daeeca75bc87d10b401f6cd5fb0b8572d`. CHG-040 is the active change manifest. The earlier CHG-038 Phase 1 manifest is retained only as a superseded audit record; CHG-038 is already assigned to Item 050 and CHG-039 to publication reconciliation. The pre-hardening local pytest run (40/40) is historical evidence; the profile-guard hardening has four targeted checks PASS, while the complete updated suite remains NOT_RUN. Phase 1 exit gate NOT_QUALIFIED.
+
+
+**PR #31 post-reconciliation receipt — 2026-12-27:** the Phase 1 branch was reconciled onto current main `b863035daeeca75bc87d10b401f6cd5fb0b8572d`. Pre-receipt branch head: `b315c80cac17fe050fdabeb4a36e80724817cb74`. The active manifest is CHG-040; PR #31 now targets the current main base. Repository change-control must be read from the refreshed final-head run, not the earlier stale-base attempt.
