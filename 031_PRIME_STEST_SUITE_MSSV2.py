@@ -4,7 +4,7 @@
 # TITLE: PRIME STEST Suite — MSSV2 Specification and Runtime Assurance Harness
 # PURPOSE: Validate the source-derived reasoning catalogue, check Axi0mPr1me MSSV2 structural contracts,
 #          execute bounded adapter tests, perform nine negative controls, collect reproducible evidence, and
-#          provide a cross-platform OS-aware first-launch menu.
+#          provide the MSSV2 / PRIME STEST assessment operator menu (not the PRIME-wide router).
 # FILE TYPE / FORMAT: Python 3 source
 # VERSION: 1.1.0
 # STATUS: TEST_ONLY / CROSS-PLATFORM INTERACTIVE AND CLI HARNESS; NOT A PRODUCTION QUALIFICATION AUTHORITY
@@ -16,7 +16,7 @@
 # CREATED BY: GPT-6 under explicit owner instruction
 # GENERATOR / TOOL: Standard-library Python source authored for this repository change
 # PARENT FILE ID AND VERSION: 030 (PowerShell bootstrap); catalogue 032 v1.0.0; user upload SEMANTIC TEST CHAT EXPORT.txt
-# SOURCE / ORIGIN: Axi0mPr1me Item 005 MSSV2 v2.0.0; Items 001, 002, 006, 007, 009; user-supplied v6.1 test export.
+# SOURCE / ORIGIN: Axi0mPr1me Item 005 MSSV2 v2.0.0; Items 001, 002, 006, 007, 009; user-supplied v6.1 test export.\n# RELATED MENU AUTHORITY: Item 051 defines the PRIME-wide router; this file remains the specialised STEST assessment interface.
 # INPUT FILES AND VERSIONS: 032_PRIME_STEST_CATALOGUE_MSSV2.json; optional user-selected adapter module.
 # LOCAL ABSOLUTE PATH: NOT_AVAILABLE until checked out on the owner's workstation; resolved from __file__ at runtime.
 # GIT REPOSITORY: RalphCraythorne/Axi0mPr1me
