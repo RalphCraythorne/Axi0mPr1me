@@ -1,0 +1,11 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0
+rootdir: Z:\_BUILD\Axi0mPr1me_phase1_wt
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.16.0
+collected 40 items
+
+tests\test_phase1.py ........................................            [100%]
+
+============================= 40 passed in 0.66s ==============================

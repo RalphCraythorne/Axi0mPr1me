@@ -899,3 +899,33 @@ GitHub read-back verified the six permanent component refs 044–049. Each ref h
 The initial PR run `52007273377` failed because repository change-control requires Item 001 whenever an existing numbered root document (including Item 000 or Item 006) is changed. After adding an Item 001 §8 maintenance note confirming no number/path allocation changed, run `52007498774` failed because the validator also requires Item 001 to contain the exact PR branch name. Item 001 now records the working branch `work/axiomprime/020-021-publication-reconciliation-20261226` and base commit `dcff4cea284f018d1bb856d5b3dffdcb5e14b845`.
 
 **Final validation:** repository change-control run `52007547936`, commit `3ebb1e5585c58496a39128589460471a610bdb8e`, completed SUCCESS. The manifest's four paths exactly match the PR diff and all required companion-record entries passed. The workflow is documentation/change-control validation only; no Step A/B or software tests ran. PR #30 remains OPEN / NOT MERGED pending owner review.
+
+
+
+## 2.32 CHG-040 — Phase 1 application skeleton and profile-isolation hardening
+
+**Date:** 2026-12-27  
+**Repository:** RalphCraythorne/Axi0mPr1me  
+**Target:** main  
+**Working branch:** phase/01-application-skeleton  
+**Reconciled base:** b863035daeeca75bc87d10b401f6cd5fb0b8572d  
+**Component:** 049 — PRIME input, reasoning and workbench  
+**Specification:** Item 005 V2.0.0, §23 Phase 1; source blob 8a8092832c03beede824cbdabad4cafe354cb560.
+
+### Change-ID correction
+
+CHG-038 is already allocated to the Item 050 source-integration register. CHG-039 is allocated to the CHG-020/CHG-021 publication reconciliation. The Phase 1 application-skeleton change is therefore CHG-040. The earlier file `evidence/change_control/CHG-038-phase1-application-skeleton.json` is retained as a non-active superseded audit manifest; it is not a second active change record.
+
+### Implementation
+
+Adds the Phase 1 Python package, CLI, configuration, logging, profile handling and test suite. Profile isolation was hardened after review: marker files must be regular non-symlink files; marker-read and directory-inspection failures reject access; and all descendant directories are checked without a fixed three-level cutoff. Directory creation and marker-write failures are reported as ProfileError and remain fail-closed.
+
+### Evidence and limits
+
+The owner-supplied local Windows run reported 40/40 pytest checks, exit code 0, SHA-256 `6CE8ACC02E0D304CF0987EC5A4709EB8667B6DACAC829366CE9F2E14251C5607`. That run predates the profile-isolation hardening and the three new regression tests; it is not evidence that the final hardened revision passed the full suite. Four targeted local checks of the hardened profile guard passed: deep conflicting marker detection, unreadable descendant rejection, unreadable marker rejection and same-profile initialisation/read-back. The full updated pytest suite is NOT_RUN. The isolated `pip --target` installation and installed-package CLI smoke were performed on the earlier revision and were not repeated after hardening.
+
+Phase 1 exit gate remains NOT_QUALIFIED. No independent qualification, production deployment or production permission is claimed. Production remains NOT_AUTHORISED.
+
+### Companion records and validation
+
+Items 000, 001 and 009 record the change and evidence. Item 002 and Item 005 are unchanged. The CHG-040 manifest declares the complete 18-path PR diff. Repository change-control must pass on the final PR head before merge. Runtime/full-suite validation remains NOT_RUN on the hardened revision.

@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environments
+.venv/
+venv/
+_deps/
+
+# Test artefacts
+.pytest_cache/
+
+# Build output
+build/
+dist/
