@@ -830,7 +830,14 @@ The supplied historical handovers contain snapshots from different inspection po
 
 This change adds and consolidates the governance specification. It does not implement ACC, DAGRE, the authorisation service, evidence service, synchronisation engine, two-way verification, audit ledger or merge controller.
 
-A repository search found references to an S0039 operator-menu candidate in the `_tRaXiOm` repository, including a work-log entry and engineering findings. That is not sufficient to establish it as the canonical AXIOM OS menu source. The exact AXIOM OS menu file, version and hash remain NOT_IDENTIFIED. The repository-level menu source likewise remains to be identified and inspected. No runtime menu was modified in this documentation change.
+Repository evidence in `RalphCraythorne/_tRaXiOm` provides a more specific constraint for the repository application menu:
+
+- `DISTRIBUTIONS/ENGINEERING_FINDINGS_AND_S00_CAPABILITY_MAP.md` describes S0039 AURA as the provisional canonical application core with one workspace, one store and one CLI.
+- The same findings explicitly classify the separate P0002 operator-menu module as DO NOT ADD AS SECOND MENU. Its recovered isolated menu tests were reported as 7/7, but it was reconstructed/extended in a chat export and was not byte-identical to the original.
+- `DISTRIBUTIONS/WORK_LOG_20261216.md` records that P0002 was kept out of the integrated application, that a single `code-review` CLI route was selected, and that the installed `traxiom` entry point exposed the expected CLI commands.
+- The source map references `src/traxiom/cli.py` as the single CLI destination, but that exact path could not be fetched from the accessible `_tRaXiOm` repository tree during this review.
+
+This is documentary evidence for the **one application / one CLI / no second menu** constraint, not direct source-level verification of the live menu implementation. The exact current CLI source blob/path and its hash remain NOT_IDENTIFIED. The AXIOM OS menu source is also NOT_IDENTIFIED. No runtime menu was modified in this documentation change. The recovered P0002 menu must not be imported as a second menu; its useful operations may only be considered for integration into the one existing CLI after exact source recovery, owner decision and tests.
 
 The next implementation work must first recover and hash both actual menu sources and the current authoritative phase register; then map every existing option to an ACC operation contract while preserving existing functionality. No phase name, route, MSSV acceptance ID, permission or security property may be invented to fill a gap.
 
