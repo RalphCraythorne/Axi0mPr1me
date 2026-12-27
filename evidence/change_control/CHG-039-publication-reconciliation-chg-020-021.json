@@ -1,0 +1,143 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-039",
+  "project_id": "PRIME-REPOSITORY-PUBLICATION-RECORDS",
+  "working_branch": "work/axiomprime/020-021-publication-reconciliation-20261226",
+  "base_commit": "d40bf78c33ef9cee3f3202dee0749bb42f3f389f",
+  "declared_changed_paths": [
+    "000_PROJECT_HISTORY.md",
+    "001_NUMBERING_AND_NAMING_STANDARD.md",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "evidence/change_control/CHG-039-publication-reconciliation-chg-020-021.json"
+  ],
+  "purpose": "Append publication reconciliation addenda CHG-020-A and CHG-021-A without editing the original CHG-020 or CHG-021 entries.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "UPDATED",
+      "reason": "Adds a chronological record that the two historical change publications were reconciled and read back."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Adds a register-maintenance note as required by repository change-control when existing numbered root documents 000 and 006 are changed; confirms §6 has no identity or filename allocation change."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No operating rule or Phase 2 execution control changes."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "No normative architecture or specification requirement changes."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Appends CHG-020-A and CHG-021-A with verified PR state, merge commits, times, changed-file lists, read-back and scope limits; original entries remain unchanged."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No independent-review instruction changes."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No review submission, finding, decision or owner disposition changes."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No capability or qualification status changes."
+    }
+  },
+  "validation": {
+    "main_base_commit": "d40bf78c33ef9cee3f3202dee0749bb42f3f389f",
+    "main_base_tree": "29102040f2f906285fa2c9feb08432de9d9f0256",
+    "original_chg020_record_found": true,
+    "original_chg021_record_found": true,
+    "original_pending_fields_preserved": true,
+    "pr14": {
+      "number": 14,
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-12-23T02:15:55Z",
+      "merge_commit": "271ebfe8d6bc235538ab0b4862968abf146517d7",
+      "expected_files": [
+        "000_PROJECT_HISTORY.md",
+        "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+        "006_CHANGE_AND_WHY_REGISTER.md"
+      ],
+      "github_changed_files_match": true,
+      "merge_commit_is_ancestor_of_main": true
+    },
+    "pr15": {
+      "number": 15,
+      "state": "closed",
+      "merged": true,
+      "head_sha": "934fb38079b5372e5fe27cbc5472fd04d856cb94",
+      "merged_at": "2026-12-23T02:19:33Z",
+      "merge_commit": "be0ad1f60b5ee3de260d709540b82631a6538d41",
+      "expected_files": [
+        "000_PROJECT_HISTORY.md",
+        "001_NUMBERING_AND_NAMING_STANDARD.md",
+        "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+        "006_CHANGE_AND_WHY_REGISTER.md",
+        "007_INDEPENDENT_AI_REVIEW_INSTRUCTIONS.md",
+        "008_INDEPENDENT_REVIEW_REGISTER.md"
+      ],
+      "github_changed_files_match": true,
+      "merge_commit_is_ancestor_of_main": true
+    },
+    "current_main_tree": {
+      "commit": "d40bf78c33ef9cee3f3202dee0749bb42f3f389f",
+      "entries": 197,
+      "truncated": false,
+      "all_required_pr14_pr15_paths_present": true,
+      "changed_content_read_back": true
+    },
+    "branch_review": {
+      "remote_branch_refs": 32,
+      "unique_tip_commits": 28,
+      "recursive_trees_checked": 28,
+      "truncated_trees": 0,
+      "all_branches_protected": false,
+      "duplicate_publication_addenda_found_on_current_main_or_relevant_divergent_logs": false,
+      "relevant_divergent_history_branches_preserved": true
+    },
+    "software_tests": "NOT_RUN — documentation-only publication reconciliation; no Step A/B or PRIME tests run.",
+    "merge_status": "OPEN — reconciled to current main; final change-control rerun required.",
+    "change_control_initial_run": {
+      "run_id": 52007273377,
+      "result": "FAIL",
+      "reason": "Repository validator requires Item 001 in any PR diff containing changed three-digit-prefixed root documents, including 000 and 006."
+    },
+    "no_identity_change": true,
+    "main_register_section6_changed": false,
+    "next_available_main_number": 51,
+    "item001_branch_record": "PASS — Item 001 contains this exact working branch and reconciled base commit.",
+    "change_control_followup_run": {
+      "run_id": 52007498774,
+      "result": "FAIL",
+      "reason": "Repository validator requires the exact PR branch name in Item 001 when Item 001 is changed."
+    },
+    "change_control_final_run": {
+      "run_id": 52007547936,
+      "commit": "3ebb1e5585c58496a39128589460471a610bdb8e",
+      "result": "PASS",
+      "exact_manifest_path_match": true,
+      "companion_record_matrix": "PASS",
+      "owner_merge_approval": "PENDING"
+    },
+    "latest_branch_head": "3ebb1e5585c58496a39128589460471a610bdb8e",
+    "rebase_note": "Working branch rebased by a two-parent reconciliation commit onto current main; original PR branch head retained as second parent."
+  },
+  "side_effects": [
+    "Appends two publication reconciliation addenda to Item 006.",
+    "Appends one reconciliation event to Item 000.",
+    "Creates one evidence manifest for CHG-039.",
+    "Does not edit the original CHG-020 or CHG-021 entries.",
+    "Does not change Item 001, Item 002, Item 005, Items 007–009, any branch, source file, test, capability or qualification status.",
+    "Adds an Item 001 register-maintenance note solely because the repository change-control validator requires Item 001 when numbered root files are changed; no register allocation changes."
+  ],
+  "limitations": [
+    "The 2026-12-23 branch-count figures in CHG-021-A are retained as historical observations and were not independently re-established by the 2026-12-26 review.",
+    "This record does not prove that Phase 2 Step A or Step B was run.",
+    "CHG-039 itself is pending its own pull-request review/merge and requires a publication reconciliation only after that merge."
+  ]
+}
