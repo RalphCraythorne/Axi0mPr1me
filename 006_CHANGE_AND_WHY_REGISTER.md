@@ -1089,3 +1089,46 @@ GitHub's branches endpoint reported `main.protected=false`. The branch-protectio
 
 
 **CHG-043 publication addendum:** PR #32 and PR #33 are merged. PR #29 was closed without merge and is retained as an audit branch; its proposal was not integrated. Current `main` at the CHG-043 base is `a37065e75a3ee146248be4021495d88af8c4a8fb`. The CHG-043 working branch is `work/axiomprime/043-audit-register-reconciliation-20261227`; its PR manifest declares the exact documentation-only diff. No runtime or qualification status is upgraded.
+
+
+## 2.36 CHG-044 — Record authorised root-folder removal and validation limitation
+
+**Date:** 2026-12-27  
+**Repository:** RalphCraythorne/Axi0mPr1me  
+**Target:** main  
+**Original PR:** #36 — https://github.com/RalphCraythorne/Axi0mPr1me/pull/36  
+**Original working branch:** work/axiomprime/remove-unrelated-project-folders-20261227  
+**Original base:** 1bb2a495f53aaf6572de1a1803aa2510cf02a3d3  
+**Merge commit:** 193ac4b5f0c74d31cc0027120cc04d859213cb51  
+**Follow-up branch:** work/axiomprime/044-folder-removal-governance-record-20261227  
+**Follow-up base:** 193ac4b5f0c74d31cc0027120cc04d859213cb51  
+**Change type:** OWNER-AUTHORISED REPOSITORY STRUCTURE CLEANUP; RETROSPECTIVE GOVERNANCE RECORD.
+
+### Authorised scope and result
+
+The owner instructed: “Keep action delete the rest”. PR #36 removed exactly these eight root folders from the repository: `_10__P_R_I_M_E_`, `_10__P_R_I_M_E__39_`, `_C_O_G_2_`, `_D_R_M_E__W_O_R_K_B_E_N_C_H_`, `_M_2_M_`, `_P_C_O__I_N_T_E_G_R_I_T_Y__S_U_I_T_E_`, `_F_I_L_E_S_`, and `_BRANCH_DUPLICATES`. `_A_C_T_I_O_N_` was retained. No local device or local file operation was performed.
+
+### Verification
+
+- PR #36 merged: REPOSITORY-OBSERVED; merge commit above.
+- All eight authorised root paths absent from `main`: PASS — GitHub Contents API returned 404 for each exact path after merge.
+- `_A_C_T_I_O_N_` present on `main`: PASS — GitHub Contents API returned its directory entries.
+- Original PR #36 change-control workflow: FAIL — exact PR-head job `Verify declared change and companion records`, run `52171791721`, reported `Expected exactly one pr_manifest=true record; found []`.
+- This follow-up does not rewrite that historical failure. Its own manifest declares the exact follow-up PR diff and will be checked independently.
+- Runtime tests: NOT_RUN — deletion-only repository structure change.
+- Local copies unchanged: NOT_INSPECTED / NOT_MODIFIED by this operation; no claim is made about their current state.
+
+### Companion records
+
+- Item 000: UPDATED — append historical decision and verified outcome.
+- Item 001: UPDATED — register the follow-up branch and base; no permanent main-level document number allocated.
+- Item 002: NOT_AFFECTED — no operating rule changed.
+- Item 005: NOT_AFFECTED — no system architecture requirement changed.
+- Item 006: UPDATED — this detailed change record.
+- Item 007: NOT_AFFECTED — review instructions unchanged.
+- Item 008: NOT_AFFECTED — no independent review submission or decision changed.
+- Item 009: NOT_AFFECTED — no capability or qualification claim upgraded.
+
+### Limitations and disposition
+
+The original PR's failed governance check remains a historical FAIL. This follow-up provides a properly declared governance record for the retrospective correction but cannot make the already-merged PR's original check pass. The repository must continue to enforce required checks on future PRs. No runtime, security, independent-verification or production-qualification status is upgraded.
