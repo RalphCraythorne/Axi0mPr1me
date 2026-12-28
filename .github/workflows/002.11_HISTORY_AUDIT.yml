@@ -1,0 +1,159 @@
+# File identity: 002.11
+# Owner: Item 002 — item/002-project-instructions
+# Purpose: audit every main commit in chronological order and preserve the first invariant failure.
+name: Item 002 repository history audit
+
+on:
+  push:
+    branches:
+      - item/002-project-instructions
+    paths:
+      - ".github/workflows/002.11_HISTORY_AUDIT.yml"
+      - "002_PROJECT_INSTRUCTIONS/002.10_REPOSITORY_HISTORY_VALIDATOR.md"
+      - ".github/workflows/repository-change-control.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: axiompr1me-main-history-audit
+  cancel-in-progress: false
+
+jobs:
+  history-audit:
+    name: Audit chronological main history
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - name: Checkout full Git history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: item/002-project-instructions
+      - name: Fetch current main
+        shell: pwsh
+        run: git fetch origin +refs/heads/main:refs/remotes/origin/main
+      - name: Run earliest-fault validator
+        shell: pwsh
+        run: |
+          @'
+          import json
+          import re
+          import subprocess
+          from datetime import datetime, timezone
+          from pathlib import PurePosixPath
+
+          ROOT = subprocess.check_output(["git", "rev-parse", "refs/remotes/origin/main"], text=True).strip()
+          RATIFIED_BLOB = "8a8092832c03beede824cbdabad4cafe354cb560"
+          ID_RX = re.compile(r"(?<!\\d)(\\d{3})[._-](\\d{2,3})(?!\\d)")
+          FIXED = {"README.md", "AGENTS.md", ".gitignore", "pyproject.toml", "requirements.txt"}
+          FORBIDDEN_ROOTS = {
+              "10-PRIME", "10-PRIME-39", "M2M", "PCO", "COG2", "DRME",
+              "HISTORICAL_REFERENCE", "tRaXiOm", "HISTORICAL_REFERENCE"
+          }
+
+          def git(*args):
+              return subprocess.check_output(["git", *args])
+
+          commits = git("rev-list", "--reverse", ROOT).decode().splitlines()
+          result = {
+              "schema": "axiompr1me-history-audit/1.0",
+              "audit_time_utc": datetime.now(timezone.utc).isoformat(),
+              "main_head": ROOT,
+              "commits_examined": 0,
+              "earliest_fault": None,
+              "historical_invariant_result": "NOT_TESTED",
+              "workflow_execution": "RUNNING"
+          }
+
+          for position, commit in enumerate(commits, start=1):
+              raw = git("ls-tree", "-r", "-z", "--full-tree", commit)
+              entries = []
+              for record in raw.split(b"\\0"):
+                  if not record:
+                      continue
+                  meta, path_bytes = record.split(b"\\t", 1)
+                  mode, kind, sha = meta.decode().split()
+                  path = path_bytes.decode("utf-8", "surrogateescape")
+                  if kind == "blob":
+                      entries.append((path, sha))
+              paths = [p for p, _ in entries]
+              errors = []
+              seen_ids = {}
+
+              for path, sha in entries:
+                  leaf = PurePosixPath(path).name
+                  parts = PurePosixPath(path).parts
+                  if leaf == "000_PROJECT_HISTORY.md":
+                      errors.append("FORBIDDEN_PROJECT_HISTORY_FILE:" + path)
+                  if leaf == "__init__.py":
+                      errors.append("FORBIDDEN_INIT_PY:" + path)
+                  if parts and parts[0] in FORBIDDEN_ROOTS:
+                      errors.append("FORBIDDEN_LEGACY_PROJECT_ROOT:" + parts[0])
+                  match = ID_RX.search(leaf)
+                  if match:
+                      file_id = match.group(0).replace("_", ".").replace("-", ".")
+                      if file_id in seen_ids and seen_ids[file_id] != path:
+                          errors.append("DUPLICATE_FILE_ID:" + file_id + ":" + seen_ids[file_id] + ":" + path)
+                      else:
+                          seen_ids[file_id] = path
+                  elif path not in FIXED and not (path.startswith(".github/workflows/") and ID_RX.search(leaf)):
+                      errors.append("FILENAME_MISSING_ITEM_FILE_ID:" + path)
+
+              ratified_paths = [p for p in paths if re.search(r"/003\\.01_[^/]+\\.md$", "/" + p)]
+              if not ratified_paths:
+                  errors.append("RATIFIED_MSSV_003_01_MISSING")
+              else:
+                  for path in ratified_paths:
+                      actual = git("rev-parse", f"{commit}:{path}").decode().strip()
+                      if actual != RATIFIED_BLOB:
+                          errors.append("RATIFIED_MSSV_BLOB_MISMATCH:" + path + ":" + actual)
+
+              candidate_paths = [p for p in paths if re.search(r"/003\\.02_[^/]+\\.md$", "/" + p)]
+              if not candidate_paths:
+                  errors.append("UNRATIFIED_CANDIDATE_003_02_MISSING")
+              else:
+                  for path in candidate_paths:
+                      try:
+                          text = git("show", f"{commit}:{path}").decode("utf-8")
+                      except Exception:
+                          errors.append("CANDIDATE_UNREADABLE:" + path)
+                          continue
+                      if "V2.1.0" not in text or "UNRATIFIED" not in text.upper():
+                          errors.append("CANDIDATE_NOT_MARKED_UNRATIFIED:" + path)
+
+              requirement_paths = [p for p in paths if re.search(r"/003\\.03_[^/]+\\.csv$", "/" + p)]
+              if not requirement_paths:
+                  errors.append("REQUIREMENTS_REGISTER_003_03_MISSING")
+
+              result["commits_examined"] = position
+              if errors:
+                  result["earliest_fault"] = {
+                      "position": position,
+                      "commit": commit,
+                      "tree": git("rev-parse", f"{commit}^{{tree}}").decode().strip(),
+                      "violations": sorted(set(errors))
+                  }
+                  result["historical_invariant_result"] = "FAIL"
+                  break
+
+          if result["earliest_fault"] is None:
+              result["historical_invariant_result"] = "PASS"
+          result["workflow_execution"] = "PASS"
+          out = "history-audit-" + re.sub(r"[^a-z0-9-]", "-", __import__("platform").system().lower()) + ".json"
+          with open(out, "w", encoding="utf-8") as f:
+              json.dump(result, f, indent=2)
+              f.write("\\n")
+          print(json.dumps(result, indent=2))
+          '@ | Set-Content -Path validator_runtime.py -Encoding utf8
+          python validator_runtime.py
+      - name: Upload historical audit receipt
+        uses: actions/upload-artifact@v4
+        with:
+          name: history-audit-${{ matrix.os }}
+          path: history-audit-*.json
+          if-no-files-found: error
