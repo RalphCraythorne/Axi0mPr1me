@@ -1,0 +1,61 @@
+{
+  "item": "040",
+  "name": "ACTION",
+  "branch": "item/040-action",
+  "folder": "ACTION",
+  "ownership_rule": "Only this branch owns Item 040 files.",
+  "purpose": "Only retained legacy project, fully rewritten and indexed under the new global item/file identities.",
+  "subfolder_policy": "Plain grouping names only; every file inside the subfolder still has an item-specific file ID registered in 001.02.",
+  "file_identifier_rule": "040.FF — two-digit serial while below 100 files; never reused",
+  "planned_files": [
+    {
+      "file_id": "040.01",
+      "filename": "PROJECT_REGISTER.json",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "040.02",
+      "filename": "MASTER_INDEX.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "040.03",
+      "filename": "FIELDS.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "040.04",
+      "filename": "ENGINES.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "040.05",
+      "filename": "FIRING_ORDER.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "040.06",
+      "filename": "MAPPING.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "040.07",
+      "filename": "README.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "040.08",
+      "filename": "MIGRATION_STATUS.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    }
+  ],
+  "status": "NOT_STARTED — see Item 006 master TODO."
+}
