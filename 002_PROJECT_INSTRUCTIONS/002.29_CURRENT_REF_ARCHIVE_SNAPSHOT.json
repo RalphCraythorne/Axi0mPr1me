@@ -584,5 +584,17 @@
       "archive_tag": "archive/work/prime-stest-suite-v1-20261225--fd714e0",
       "protected": false
     }
-  ]
+  ],
+  "capture_basis": {
+    "main_sha_at_initial_capture": "8b428771271db83d2f943f2cc58a55b046155463",
+    "tagger_branch": "item/002-project-instructions",
+    "tagger_branch_sha_at_initial_capture": "8b428771271db83d2f943f2cc58a55b046155463",
+    "reason": "This snapshot and its identity-fixed workflow are committed on the Item002 branch. The workflow commit itself advances that branch. During the workflow run, the live tagger-branch head is therefore taken from GITHUB_SHA and independently checked against the live remote branch; all other 95 heads must match this snapshot exactly."
+  },
+  "self_ref_execution_rule": {
+    "branch": "item/002-project-instructions",
+    "expected_event_ref": "refs/heads/item/002-project-instructions",
+    "sha_source": "GITHUB_SHA",
+    "validation": "The live branch head must equal GITHUB_SHA at workflow start. Replace the baseline commit_sha for this one ref with that event SHA for tag generation and read-back."
+  }
 }
