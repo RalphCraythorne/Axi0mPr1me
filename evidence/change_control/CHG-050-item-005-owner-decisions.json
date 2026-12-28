@@ -33,7 +33,7 @@
     },
     "001": {
       "status": "FOLLOW_UP_PR_REQUIRED",
-      "reason": "The source file ID 005.04 is retired only after this PR merges; new owner register 005.06 and CHG-050 manifest ID 005.07 must be recorded in Item001 file/retired-ID registers through PR176."
+      "reason": "New file IDs 005.06 and 005.07 are introduced and legacy File ID 005.04 is removed after its decisions are merged. The Item001 owner PR176 records the destination file IDs, candidate blob/path/size and source retirement on post-merge read-back."
     },
     "002": {
       "status": "NOT_AFFECTED",
@@ -61,7 +61,7 @@
     },
     "042": {
       "status": "NOT_AFFECTED",
-      "reason": "CHG-050 is the Item005-owned fixed-path change-control manifest and is assigned file ID 005.07; no Item042 owner file is changed."
+      "reason": "CHG-050 is an Item005-owned fixed-path manifest with file ID 005.07; no Item042 owner file is modified."
     }
   },
   "register_followups": {
@@ -95,7 +95,32 @@
     "legacy_file_id_retired_after_merge": "005.04",
     "manifest_file_id": "005.07",
     "csv_schema_validation": "NOT_TESTED_PENDING_CI",
-    "owner_decisions_created_by_migration": 0
+    "owner_decisions_created_by_migration": 0,
+    "file_register": "PENDING_PR176_MERGE_AND_POST_MERGE_READBACK",
+    "legacy_open_decision_migration": {
+      "legacy_id": "005.04",
+      "legacy_source_blob_sha": "d65be1d200db3b672f439846e2651c8981c2abe5",
+      "legacy_source_rows": 13,
+      "destination_file_id": "005.06",
+      "destination_blob_sha": "99982e616fa4d704234b52933c47ac1ee142be2f",
+      "preserved_legacy_ids": [
+        "O-01",
+        "O-02",
+        "O-03",
+        "O-04",
+        "O-05",
+        "O-06",
+        "O-07",
+        "O-08",
+        "O-09",
+        "O-10",
+        "O-11",
+        "O-12",
+        "O-13"
+      ],
+      "old_source_removed_in_candidate": true,
+      "source_identity_retires_only_after_merge": true
+    }
   },
   "side_effects": [
     "Updates Item005.00 project register and 005.01 change register.",
@@ -113,5 +138,24 @@
     "003.01 remains DRAFT / NOT_RATIFIED.",
     "The migration preserves open questions as open; it does not provide decisions for O-01…O-13.",
     "The Item001 file/retired-ID register follow-up is linked in PR176 and must merge/read back before this PR can merge."
-  ]
+  ],
+  "file_ids": {
+    "005.04": {
+      "path": "docs/phase2/OPEN_DECISION_REGISTER.csv",
+      "status": "LEGACY_SOURCE_REMOVED_IN_THIS_PR; RETIRE_AFTER_MERGE",
+      "destination": "005.06_OWNER_DECISION_REGISTER.csv"
+    },
+    "005.05": {
+      "path": "005_CHANGE_AND_REVIEW_CONTROL/005.05_CHANGE_ID_ALLOCATION.csv",
+      "status": "CURRENT"
+    },
+    "005.06": {
+      "path": "005_CHANGE_AND_REVIEW_CONTROL/005.06_OWNER_DECISION_REGISTER.csv",
+      "status": "NEW_CANONICAL"
+    },
+    "005.07": {
+      "path": "evidence/change_control/CHG-050-item-005-owner-decisions.json",
+      "status": "FIXED_PATH_MANIFEST"
+    }
+  }
 }
