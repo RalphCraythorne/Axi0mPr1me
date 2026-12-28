@@ -2,7 +2,7 @@
   "schema": "Axi0mPr1me change-control manifest",
   "change_id": "CHG-054",
   "project_id": "AXIOMPRIME",
-  "pr_manifest": true,
+  "pr_manifest": false,
   "working_branch": "item/002-project-instructions",
   "base_branch": "main",
   "base_commit": "577b72380cd016c43a5d31d457c04e371b15a6bc",
@@ -190,5 +190,7 @@
   ],
   "file_id": "002.07",
   "owner_item": "002",
-  "owner_branch": "item/002-project-instructions"
+  "owner_branch": "item/002-project-instructions",
+  "record_role": "SUPPLEMENTAL_CHANGE_CONTEXT",
+  "note": "The authoritative exact-PR manifest for this Item002 PR is CHG-057. This record preserves the original PR39 control-consolidation source and lineage."
 }
