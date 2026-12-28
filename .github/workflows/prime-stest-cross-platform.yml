@@ -41,14 +41,39 @@ jobs:
             $parseErrors | ForEach-Object { Write-Error $_.Message }
             throw 'PowerShell 5.1 parser rejected the bootstrap script.'
           }
-          $item001 = Get-Content -LiteralPath (Join-Path $env:GITHUB_WORKSPACE '001_NUMBERING_AND_NAMING_STANDARD.md') -Raw
-          $match = [regex]::Match($item001, '(?im)^\*\*Next available number:\*\*\s*(\d{3})')
-          if (-not $match.Success) { throw 'Dynamic next-number field was not found in Item 001.' }
-          foreach ($required in @('030_PRIME_STEST_SUITE_BOOTSTRAP.ps1', '031_PRIME_STEST_SUITE_MSSV2.py', '037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py')) {
-            if ($item001 -notmatch [regex]::Escape($required)) { throw "Item 001 does not register required STEST file: $required" }
+          $item001Path = Join-Path $env:GITHUB_WORKSPACE '001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md'
+          $fileRegisterPath = Join-Path $env:GITHUB_WORKSPACE '001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json'
+          $branchRegisterPath = Join-Path $env:GITHUB_WORKSPACE '001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json'
+          foreach ($requiredPath in @($item001Path, $fileRegisterPath, $branchRegisterPath)) {
+            if (-not (Test-Path -LiteralPath $requiredPath -PathType Leaf)) {
+              throw "Canonical Item 001 register file is missing: $requiredPath"
+            }
           }
-          Write-Output ('POWERSHELL_51_PARSE=PASS')
-          Write-Output ('DYNAMIC_ITEM001_NEXT_NUMBER=' + $match.Groups[1].Value)
+          $fileRegister = Get-Content -LiteralPath $fileRegisterPath -Raw | ConvertFrom-Json
+          $branchRegister = Get-Content -LiteralPath $branchRegisterPath -Raw | ConvertFrom-Json
+          $requiredFiles = @(
+            @{ FileId = '034.01'; Path = '030_PRIME_STEST_SUITE_BOOTSTRAP.ps1' },
+            @{ FileId = '034.02'; Path = '031_PRIME_STEST_SUITE_MSSV2.py' },
+            @{ FileId = '034.03'; Path = '032_PRIME_STEST_CATALOGUE_MSSV2.json' },
+            @{ FileId = '034.04'; Path = '033_PRIME_STEST_RECEIPT_VERIFIER_MSSV2.py' },
+            @{ FileId = '034.05'; Path = '034_PRIME_STEST_SUITE_README_MSSV2.md' },
+            @{ FileId = '034.06'; Path = '035_PRIME_STEST_UNIT_TESTS_MSSV2.py' },
+            @{ FileId = '034.07'; Path = '036_PRIME_STEST_FIXTURE_ADAPTERS_MSSV2.py' },
+            @{ FileId = '034.08'; Path = '037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py' }
+          )
+          foreach ($requiredFile in $requiredFiles) {
+            $matches = @($fileRegister.current_tree_files | Where-Object { $_.file_id -eq $requiredFile.FileId })
+            if ($matches.Count -ne 1) { throw "Item 001 must register exactly one $($requiredFile.FileId) file." }
+            if ($matches[0].path -ne $requiredFile.Path) {
+              throw "Item 001 maps $($requiredFile.FileId) to '$($matches[0].path)', expected '$($requiredFile.Path)'."
+            }
+          }
+          $item034Branch = @($branchRegister.current_branches | Where-Object { $_.name -eq 'item/034-stest-suite' })
+          if ($item034Branch.Count -ne 1) { throw 'Item 001 must register exactly one permanent Item 034 branch.' }
+          Write-Output 'POWERSHELL_51_PARSE=PASS'
+          Write-Output 'CANONICAL_ITEM001_REGISTER_PATHS=PASS'
+          Write-Output 'STEST_FILE_ID_AND_PATH_MAPPING=PASS'
+          Write-Output ('ITEM034_BRANCH_HEAD=' + $item034Branch[0].head_sha)
       - name: Validate repository change-control workflow source
         shell: bash
         run: |
