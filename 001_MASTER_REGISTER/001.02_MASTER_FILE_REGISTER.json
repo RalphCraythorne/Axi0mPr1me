@@ -1,0 +1,1041 @@
+{
+  "schema": "Axi0mPr1me master file register",
+  "register_file_id": "001.02",
+  "version_state": "single canonical target register; no parallel versioned documents",
+  "baseline": {
+    "branch": "main",
+    "commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
+    "tree": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
+    "recursive_tree_complete": true,
+    "tree_entry_count": 136,
+    "blob_count": 112
+  },
+  "numbering": {
+    "main_item": "NNN",
+    "file": "NNN.FF",
+    "item_branch": "item/NNN-name",
+    "subfolders": "plain grouping names only",
+    "unique_id_per_file": true,
+    "no_reuse": true,
+    "path_fixed_exceptions_registered": true
+  },
+  "validator": {
+    "required": true,
+    "fail_on_unregistered_file": true,
+    "fail_on_duplicate_id": true,
+    "fail_on_missing_item_branch": true,
+    "fail_on_invalid_owner": true,
+    "fail_on_file_path_mismatch": true
+  },
+  "source_inventory_status": "captured from main only; other 36 non-main branch trees still require independent reconciliation",
+  "source_inventory": [
+    {
+      "source_path": ".github/workflows/phase2-testonly.yml",
+      "source_blob_sha": "16532d2874d035dc51eaf5d3d9959bb3adbd3278",
+      "size_bytes": 8599,
+      "target_file_id": "039.04",
+      "target_path": ".github/workflows/phase2-testonly.yml",
+      "disposition": "REMOVE_AFTER_TESTONLY_DISPOSITION",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": ".github/workflows/prime-stest-cross-platform.yml",
+      "source_blob_sha": "5d4c5c9b38a21befa23cdcff99a6dce8cd96d849",
+      "size_bytes": 3150,
+      "target_file_id": "041.02",
+      "target_path": ".github/workflows/prime-stest-cross-platform.yml",
+      "disposition": "KEEP_FIXED_PATH_REGISTERED_AND_REVIEW",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": ".github/workflows/repository-change-control.yml",
+      "source_blob_sha": "a4873673414bb64f023c6ba43bd65efc41584a13",
+      "size_bytes": 9054,
+      "target_file_id": "041.01",
+      "target_path": ".github/workflows/repository-change-control.yml",
+      "disposition": "KEEP_FIXED_PATH_REGISTERED_AND_REVIEW",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": ".gitignore",
+      "source_blob_sha": "189f1902780ab1d8bfeb8619ef3d6f4e3b04d236",
+      "size_bytes": 142,
+      "target_file_id": "000.04",
+      "target_path": ".gitignore",
+      "disposition": "KEEP_FIXED_PATH_REGISTERED",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "000_PROJECT_HISTORY.md",
+      "source_blob_sha": "1c55483248e637ef5c10347a41a3ba277ad64a14",
+      "size_bytes": 41258,
+      "target_file_id": "000.01",
+      "target_path": "000_PROJECT_FOUNDATION/000.01_PROJECT_FOUNDATION.md",
+      "disposition": "MERGE_FOUNDATION_CONTENT_THEN_REMOVE_OLD_COPY",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "001_NUMBERING_AND_NAMING_STANDARD.md",
+      "source_blob_sha": "86cfac6f3c5108fba7e663fa76d069121618fe89",
+      "size_bytes": 66034,
+      "target_file_id": "001.01",
+      "target_path": "001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md",
+      "disposition": "REWRITE_CANONICAL",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+      "source_blob_sha": "a67a2d649ba1e527e6218e15bfdd0d7f53b93ed8",
+      "size_bytes": 85288,
+      "target_file_id": "002.01-002.06",
+      "target_path": "002_PROJECT_INSTRUCTIONS/",
+      "disposition": "SPLIT_BY_AUTHORITY_TOPIC",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "003_MASTER_SYSTEM_SPECIFICATION_MSSV1.md",
+      "source_blob_sha": "04a9cff633cddc064855dd81d869cfe9cd87c656",
+      "size_bytes": 155492,
+      "target_file_id": "003.01-003.02",
+      "target_path": "003_MASTER_SYSTEM_SPECIFICATION/",
+      "disposition": "MERGE_ALL_USEFUL_CONTENT_INTO_ONE_SPEC_AND_REQUIREMENTS_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "004_FINDINGS_PROMPTING_MSSV2.md",
+      "source_blob_sha": "c3b1dd09abc36b96504ad042fe396e91fb29d5f4",
+      "size_bytes": 11641,
+      "target_file_id": "003.01-003.02",
+      "target_path": "003_MASTER_SYSTEM_SPECIFICATION/",
+      "disposition": "MERGE_ALL_USEFUL_CONTENT_INTO_ONE_SPEC_AND_REQUIREMENTS_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+      "source_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+      "size_bytes": 201061,
+      "target_file_id": "003.01-003.02",
+      "target_path": "003_MASTER_SYSTEM_SPECIFICATION/",
+      "disposition": "MERGE_ALL_USEFUL_CONTENT_INTO_ONE_SPEC_AND_REQUIREMENTS_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "006_CHANGE_AND_WHY_REGISTER.md",
+      "source_blob_sha": "012daa563e24b3d97424043de679a27df4631cd9",
+      "size_bytes": 140185,
+      "target_file_id": "005.01",
+      "target_path": "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
+      "disposition": "CONSOLIDATE_AND_REWRITE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "007_INDEPENDENT_AI_REVIEW_INSTRUCTIONS.md",
+      "source_blob_sha": "2d37770f1c23df18afe072645712c1b2b56781af",
+      "size_bytes": 13766,
+      "target_file_id": "005.02",
+      "target_path": "005_CHANGE_AND_REVIEW_CONTROL/005.02_REVIEW_INSTRUCTIONS.md",
+      "disposition": "MERGE_USEFUL_REVIEW_RULES",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "008_INDEPENDENT_REVIEW_REGISTER.md",
+      "source_blob_sha": "5d54125ec0da13741017d8c2c81e0f84c9f67ff4",
+      "size_bytes": 22715,
+      "target_file_id": "005.03",
+      "target_path": "005_CHANGE_AND_REVIEW_CONTROL/005.03_REVIEW_REGISTER.md",
+      "disposition": "CONSOLIDATE_FINDINGS_AND_OWNER_DISPOSITIONS",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
+      "source_blob_sha": "bc049c60639d0fa6c1fa440ab8203002c07dbb38",
+      "size_bytes": 32674,
+      "target_file_id": "006.01-006.03",
+      "target_path": "006_PROGRAM_STATUS_AND_TODO/",
+      "disposition": "CONSOLIDATE_STATUS_AND_GATES",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "010_OTHER_PROJECTS_REVIEW.md",
+      "source_blob_sha": "6bba6d68a6db748b7d3c9e758be8c9715b46042c",
+      "size_bytes": 33099,
+      "target_file_id": "039.03",
+      "target_path": "039_SOURCE_INTEGRATION_AND_MIGRATION/039.03_OTHER_PROJECTS_REVIEW.md",
+      "disposition": "REWRITE_AS_SOURCE_DISPOSITION",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "013_SOURCE_IMAGE_PROVENANCE.md",
+      "source_blob_sha": "2ee5cbc57d7805ece3e6e6dce0de4363bd07ce6c",
+      "size_bytes": 2778,
+      "target_file_id": "004.04",
+      "target_path": "004_SOURCE_IMAGE_EVIDENCE/004.04_SOURCE_IMAGE_PROVENANCE.md",
+      "disposition": "CONSOLIDATE_PROVENANCE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "014_EXECUTION_AND_GIT_PROCEDURE.md",
+      "source_blob_sha": "da0653b31a88a19b3bacbb59553f57b98562e76c",
+      "size_bytes": 679,
+      "target_file_id": "002.01",
+      "target_path": "002_PROJECT_INSTRUCTIONS/",
+      "disposition": "MERGE_INTO_GIT_RULES",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "016_TOOLS_LOCATION_AND_PURPOSE.md",
+      "source_blob_sha": "efd3b88e19fc9a4234e1a055259942ed53551a9c",
+      "size_bytes": 554,
+      "target_file_id": "002.02-002.03",
+      "target_path": "002_PROJECT_INSTRUCTIONS/",
+      "disposition": "MERGE_AND_VERIFY_CURRENT_TOOL_RULES",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "018_MASTER_SYSTEM_SPECIFICATION_MSSV0.md",
+      "source_blob_sha": "b3c15ba6348cfa1cc73b265927f50fc478511761",
+      "size_bytes": 125790,
+      "target_file_id": "003.01-003.02",
+      "target_path": "003_MASTER_SYSTEM_SPECIFICATION/",
+      "disposition": "MERGE_ALL_USEFUL_CONTENT_INTO_ONE_SPEC_AND_REQUIREMENTS_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "019_MASTER_SYSTEM_SPECIFICATION_PREDECESSOR_MSSV1.md",
+      "source_blob_sha": "741b49dee12f61a64a47e658e3394ef3837b0662",
+      "size_bytes": 144692,
+      "target_file_id": "003.01-003.02",
+      "target_path": "003_MASTER_SYSTEM_SPECIFICATION/",
+      "disposition": "MERGE_ALL_USEFUL_CONTENT_INTO_ONE_SPEC_AND_REQUIREMENTS_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "020_ARCHITECTURE_DRAFT_ORIGINAL.md",
+      "source_blob_sha": "3e7452d5b67a60c5c5d02a74a9a0df230e2b2df9",
+      "size_bytes": 12700,
+      "target_file_id": "003.01-003.02",
+      "target_path": "003_MASTER_SYSTEM_SPECIFICATION/",
+      "disposition": "MERGE_ALL_USEFUL_CONTENT_INTO_ONE_SPEC_AND_REQUIREMENTS_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "021_ARCHITECTURE_DRAFT_CORRECTED.md",
+      "source_blob_sha": "ade67d18cc27c1e92611fc696c84141e1b5d61ef",
+      "size_bytes": 16553,
+      "target_file_id": "003.01-003.02",
+      "target_path": "003_MASTER_SYSTEM_SPECIFICATION/",
+      "disposition": "MERGE_ALL_USEFUL_CONTENT_INTO_ONE_SPEC_AND_REQUIREMENTS_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "022_GIT_CORRECTION_REVIEW_2026_12_20.md",
+      "source_blob_sha": "e4a1a43bdbf17da4e9776dee4c28309c1179be45",
+      "size_bytes": 3614,
+      "target_file_id": "005.02",
+      "target_path": "005_CHANGE_AND_REVIEW_CONTROL/005.02_REVIEW_INSTRUCTIONS.md",
+      "disposition": "MERGE_USEFUL_REVIEW_RULES",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "023_INDEPENDENT_REVIEW_S2_MSSV1.md",
+      "source_blob_sha": "c1820c1b4329e478f8f2ba5f0f19aba5017cee80",
+      "size_bytes": 81108,
+      "target_file_id": "005.03",
+      "target_path": "005_CHANGE_AND_REVIEW_CONTROL/005.03_REVIEW_REGISTER.md",
+      "disposition": "CONSOLIDATE_FINDINGS_AND_OWNER_DISPOSITIONS",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "024_INDEPENDENT_REVIEW_S4_MSSV1.md",
+      "source_blob_sha": "95c3b42123a1105bcaba253b7fb24df30611b532",
+      "size_bytes": 99660,
+      "target_file_id": "005.03",
+      "target_path": "005_CHANGE_AND_REVIEW_CONTROL/005.03_REVIEW_REGISTER.md",
+      "disposition": "CONSOLIDATE_FINDINGS_AND_OWNER_DISPOSITIONS",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "025_TWO_WAY_GIT_SYNCHRONISATION_CONTROLLER.ps1",
+      "source_blob_sha": "525f763ca743b1184b8a87f3c653e78c8d30688a",
+      "size_bytes": 10912,
+      "target_file_id": "041.05",
+      "target_path": "041_REPOSITORY_AUTOMATION/041.05_GIT_SYNCHRONISATION_CONTROLLER.ps1",
+      "disposition": "MOVE_REVIEW_AND_TEST",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "026_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE001.md",
+      "source_blob_sha": "268392018b6ed5cf4e6c9f2a6b47bcfcc72a1020",
+      "size_bytes": 8944,
+      "target_file_id": "042.001-042.002",
+      "target_path": "042_EVIDENCE_RECORDS/",
+      "disposition": "CONSOLIDATE_AS_EVIDENCE_RECEIPTS",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "027_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE002.md",
+      "source_blob_sha": "2e1188a5f14c00c5c1d38b6027474a68c08cfc5c",
+      "size_bytes": 14706,
+      "target_file_id": "042.001-042.002",
+      "target_path": "042_EVIDENCE_RECORDS/",
+      "disposition": "CONSOLIDATE_AS_EVIDENCE_RECEIPTS",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "030_PRIME_STEST_SUITE_BOOTSTRAP.ps1",
+      "source_blob_sha": "ac78b8eeecd3f5a8cdf80e1430c2c156362749e1",
+      "size_bytes": 23782,
+      "target_file_id": "034.01",
+      "target_path": "034_STEST_SUITE/",
+      "disposition": "MERGE_INTO_ONE_CANONICAL_STEST_SUITE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "031_PRIME_STEST_SUITE_MSSV2.py",
+      "source_blob_sha": "d21402b7f4add7eddff289cac14afa8412604bb3",
+      "size_bytes": 109100,
+      "target_file_id": "034.02",
+      "target_path": "034_STEST_SUITE/",
+      "disposition": "MERGE_INTO_ONE_CANONICAL_STEST_SUITE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "032_PRIME_STEST_CATALOGUE_MSSV2.json",
+      "source_blob_sha": "82f91529cf3520dcd621287ceddbe6c4327c0612",
+      "size_bytes": 111759,
+      "target_file_id": "034.03",
+      "target_path": "034_STEST_SUITE/",
+      "disposition": "MERGE_INTO_ONE_CANONICAL_STEST_SUITE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "033_PRIME_STEST_RECEIPT_VERIFIER_MSSV2.py",
+      "source_blob_sha": "fbc2c834e1d86a310c0766f93f33795e445d1df9",
+      "size_bytes": 9346,
+      "target_file_id": "034.04",
+      "target_path": "034_STEST_SUITE/",
+      "disposition": "MERGE_INTO_ONE_CANONICAL_STEST_SUITE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "034_PRIME_STEST_SUITE_README_MSSV2.md",
+      "source_blob_sha": "9fc17f4780a8d457e22881fb4b66ab4e87d220d4",
+      "size_bytes": 22849,
+      "target_file_id": "034.05",
+      "target_path": "034_STEST_SUITE/",
+      "disposition": "MERGE_INTO_ONE_CANONICAL_STEST_SUITE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "035_PRIME_STEST_UNIT_TESTS_MSSV2.py",
+      "source_blob_sha": "1d64850e83cdb67536b702c5757ff860bbbef659",
+      "size_bytes": 21268,
+      "target_file_id": "034.06",
+      "target_path": "034_STEST_SUITE/",
+      "disposition": "MERGE_INTO_ONE_CANONICAL_STEST_SUITE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "036_PRIME_STEST_FIXTURE_ADAPTERS_MSSV2.py",
+      "source_blob_sha": "dd6b02ec3c0bd6a6b0a4134d9f4dede0e3c72e36",
+      "size_bytes": 4916,
+      "target_file_id": "034.07",
+      "target_path": "034_STEST_SUITE/",
+      "disposition": "MERGE_INTO_ONE_CANONICAL_STEST_SUITE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py",
+      "source_blob_sha": "57c58ac39d82651d255eeacbb83c908c5b46e829",
+      "size_bytes": 5791,
+      "target_file_id": "034.08",
+      "target_path": "034_STEST_SUITE/",
+      "disposition": "MERGE_INTO_ONE_CANONICAL_STEST_SUITE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "038_PRIME_V7_0_1_TEST_SUITE.py",
+      "source_blob_sha": "71605f6ba12bd44658463ea1f18cd982e65522cf",
+      "size_bytes": 15963,
+      "target_file_id": "034.01-034.08",
+      "target_path": "034_STEST_SUITE/",
+      "disposition": "RECONCILE_AND_MERGE_INTO_ONE_STEST_SUITE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "039_PRIME_V7_0_1_TEST_CATALOGUE.json",
+      "source_blob_sha": "5a911a9784fb02dda248b49ed1c6912e1648ad4e",
+      "size_bytes": 3153,
+      "target_file_id": "034.01-034.08",
+      "target_path": "034_STEST_SUITE/",
+      "disposition": "RECONCILE_AND_MERGE_INTO_ONE_STEST_SUITE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "040_PRIME_V7_0_1_RECEIPT_VERIFIER.py",
+      "source_blob_sha": "ab7f7e92daf60fe0dd39bbaa3f6e1ab1bc5ef2f1",
+      "size_bytes": 4866,
+      "target_file_id": "034.01-034.08",
+      "target_path": "034_STEST_SUITE/",
+      "disposition": "RECONCILE_AND_MERGE_INTO_ONE_STEST_SUITE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "041_PRIME_V7_0_1_TEST_SUITE_README.md",
+      "source_blob_sha": "52b683b0a1b1f78a32c3d95cb9cf634931c3884d",
+      "size_bytes": 6382,
+      "target_file_id": "034.01-034.08",
+      "target_path": "034_STEST_SUITE/",
+      "disposition": "RECONCILE_AND_MERGE_INTO_ONE_STEST_SUITE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "042_PRIME_V7_0_1_TERMUX_RUN_EVIDENCE.md",
+      "source_blob_sha": "cf18e783b41b45923f1caf3e8ab4cd8e1adec160",
+      "size_bytes": 11343,
+      "target_file_id": "042.003",
+      "target_path": "042_EVIDENCE_RECORDS/",
+      "disposition": "CONSOLIDATE_RAW_EVIDENCE_AND_HASHES",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "043_ARCHITECTURE_REQUIREMENTS_AND_EXTERNAL_AI_REVIEW_PROMPT.md",
+      "source_blob_sha": "f22f9d59e4911eb59eb9c0d53d249ba63df34796",
+      "size_bytes": 35297,
+      "target_file_id": "003.01-003.02",
+      "target_path": "003_MASTER_SYSTEM_SPECIFICATION/",
+      "disposition": "MERGE_ALL_USEFUL_CONTENT_INTO_ONE_SPEC_AND_REQUIREMENTS_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "047.00_PROJECT_REGISTER.json",
+      "source_blob_sha": "756847bc4104b55fdd0ef40bb738af1fa7386206",
+      "size_bytes": 4255,
+      "target_file_id": "024.01-024.06",
+      "target_path": "024_EVIDENCE_AND_PROMOTION_GATES/",
+      "disposition": "MERGE_COMPONENT_STARTER_DOCS",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "047.01_README.md",
+      "source_blob_sha": "5e2e44eff901e1c81b7f481f75ee5c959c9617ea",
+      "size_bytes": 5646,
+      "target_file_id": "024.01-024.06",
+      "target_path": "024_EVIDENCE_AND_PROMOTION_GATES/",
+      "disposition": "MERGE_COMPONENT_STARTER_DOCS",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "047.02_STATUS_AND_NEXT_ACTION.md",
+      "source_blob_sha": "0ad13fd2d1be0f03896f8c4a56b5e45b8c33bff8",
+      "size_bytes": 4255,
+      "target_file_id": "024.01-024.06",
+      "target_path": "024_EVIDENCE_AND_PROMOTION_GATES/",
+      "disposition": "MERGE_COMPONENT_STARTER_DOCS",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md",
+      "source_blob_sha": "0bacdd1f70b1fed0f04a9ce9c2d4bcf1188f6e52",
+      "size_bytes": 60087,
+      "target_file_id": "039.01",
+      "target_path": "039_SOURCE_INTEGRATION_AND_MIGRATION/039.01_INTEGRATION_AND_MIGRATION_PLAN.md",
+      "disposition": "REWRITE_CANONICAL",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
+      "source_blob_sha": "cad52b47952eee3de7b931b66afbe076b30a84a5",
+      "size_bytes": 29947,
+      "target_file_id": "030.01",
+      "target_path": "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_STANDARD.md",
+      "disposition": "MERGE_MENU_AND_ACC_PROPOSALS_INTO_ONE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "AGENTS.md",
+      "source_blob_sha": "3b8c21f3c0a6a3b660ab46a3e7c6674160ba0071",
+      "size_bytes": 1202,
+      "target_file_id": "000.03",
+      "target_path": "AGENTS.md",
+      "disposition": "REWRITE_AND_KEEP_FIXED_PATH",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "CONSOLIDATION_STATUS.md",
+      "source_blob_sha": "3508b598ed7746dde8fd56546e5dbafddd81ce39",
+      "size_bytes": 2301,
+      "target_file_id": "006.01-006.03",
+      "target_path": "006_PROGRAM_STATUS_AND_TODO/",
+      "disposition": "CONSOLIDATE_STATUS_AND_GATES",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "SOURCE_INVENTORY.md",
+      "source_blob_sha": "c03d730ee9688fdc557de5b071ce050acab2baa5",
+      "size_bytes": 2143,
+      "target_file_id": "039.02",
+      "target_path": "039_SOURCE_INTEGRATION_AND_MIGRATION/039.02_SOURCE_INVENTORY.csv",
+      "disposition": "NORMALISE_AND_MERGE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "_A_C_T_I_O_N_/00_MASTER_INDEX.md",
+      "source_blob_sha": "f3b67718308d809135f870d9a912ea033535a256",
+      "size_bytes": 5061,
+      "target_file_id": "040.02",
+      "target_path": "040_ACTION/040.02_MASTER_INDEX.md",
+      "disposition": "REWRITE_NUMBERED",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "_A_C_T_I_O_N_/01_FIELDS.md",
+      "source_blob_sha": "9051a9deca22fdc84fc6b6eb6a956fd2a235a4e9",
+      "size_bytes": 1070,
+      "target_file_id": "040.03",
+      "target_path": "040_ACTION/040.03_FIELDS.md",
+      "disposition": "REWRITE_NUMBERED",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "_A_C_T_I_O_N_/02_ENGINES.md",
+      "source_blob_sha": "7c3548adcad920f5104799f7536ef5ba57424d21",
+      "size_bytes": 2204,
+      "target_file_id": "040.04",
+      "target_path": "040_ACTION/040.04_ENGINES.md",
+      "disposition": "REWRITE_NUMBERED",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "_A_C_T_I_O_N_/03_FIRING_ORDER.md",
+      "source_blob_sha": "abafed51d7d8189f90c81549a1dec3b83ed43323",
+      "size_bytes": 2468,
+      "target_file_id": "040.05",
+      "target_path": "040_ACTION/040.05_FIRING_ORDER.md",
+      "disposition": "REWRITE_NUMBERED",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "_A_C_T_I_O_N_/04_MAPPING.md",
+      "source_blob_sha": "506bcd2fa436b05234042ed33a09a7788e5bd3c1",
+      "size_bytes": 1116,
+      "target_file_id": "040.06",
+      "target_path": "040_ACTION/040.06_MAPPING.md",
+      "disposition": "REWRITE_NUMBERED",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "_A_C_T_I_O_N_/MIGRATION_STATUS.md",
+      "source_blob_sha": "438c807e1330e8ae0fb8ddeea510aedf99079c62",
+      "size_bytes": 264,
+      "target_file_id": "040.08",
+      "target_path": "040_ACTION/040.08_MIGRATION_STATUS.md",
+      "disposition": "MERGE_INTO_ACTION_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "docs/PHASE2_FOUNDATION_0_2_0_GIT_HANDOVER.md",
+      "source_blob_sha": "a92044e5ed3a6cd24fba1da07f8a5ee3a8306b79",
+      "size_bytes": 7699,
+      "target_file_id": "039.04",
+      "target_path": "039_SOURCE_INTEGRATION_AND_MIGRATION/",
+      "disposition": "RECONCILE_AS_PHASE2_SOURCE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "docs/forensic/handover/AXIOMPRIME_GIT_AND_PROJECT_HANDOVER_2026-12-20.md",
+      "source_blob_sha": "5066291e0a930112d8a27a87980686912ac54bbf",
+      "size_bytes": 30279,
+      "target_file_id": "039.04",
+      "target_path": "039_SOURCE_INTEGRATION_AND_MIGRATION/039.04_RECONCILIATION_REGISTER.csv",
+      "disposition": "EXTRACT_VERIFIABLE_REQUIREMENTS_AND_DISPOSITION",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "docs/phase2/IMPLEMENTATION_PHASE_PLAN.md",
+      "source_blob_sha": "08f338cf62bba73b222eadffa10b8ba9ad5314bc",
+      "size_bytes": 3759,
+      "target_file_id": "006.02",
+      "target_path": "006_PROGRAM_STATUS_AND_TODO/006.02_MASTER_TODO_LIST.md",
+      "disposition": "REBUILD_TODO",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "docs/phase2/MISSING_CONTROLLED_INPUTS.csv",
+      "source_blob_sha": "099bab4f42c0e5fc1f3f05ce05619765505fed45",
+      "size_bytes": 1446,
+      "target_file_id": "006.04",
+      "target_path": "006_PROGRAM_STATUS_AND_TODO/006.04_MISSING_INPUTS_REGISTER.csv",
+      "disposition": "MERGE_AND_NORMALISE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "docs/phase2/OPEN_DECISION_REGISTER.csv",
+      "source_blob_sha": "d65be1d200db3b672f439846e2651c8981c2abe5",
+      "size_bytes": 2087,
+      "target_file_id": "005.04",
+      "target_path": "005_CHANGE_AND_REVIEW_CONTROL/005.04_OWNER_DECISION_REGISTER.csv",
+      "disposition": "MERGE_AND_RESOLVE_STATUS",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "docs/phase2/RECONCILIATION_AND_AMENDMENT_REGISTER.md",
+      "source_blob_sha": "2c6fa6c57f5b3a3b784dc4458da0b886e0c5b4c6",
+      "size_bytes": 6600,
+      "target_file_id": "005.01",
+      "target_path": "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
+      "disposition": "MERGE_DECISIONS_AND_RATIONALE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "docs/phase2/RECORD_HASH_FRAMING_DECISION.md",
+      "source_blob_sha": "d5b6ea848acc5c0da4f7c0e805aaf8faa0ba4e18",
+      "size_bytes": 3488,
+      "target_file_id": "027.01",
+      "target_path": "027_LEDGER_AND_STORAGE/027.01_LEDGER_DESIGN.md",
+      "disposition": "MERGE_HASH_FRAMING_DECISION",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "evidence/change_control/CHG-031-prime-stest-governance.json",
+      "source_blob_sha": "5f4181bfd487b8a41d712ab1c48df9e691092194",
+      "size_bytes": 6056,
+      "target_file_id": "042.001-042.NNN",
+      "target_path": "042_EVIDENCE_RECORDS/",
+      "disposition": "ALLOCATE_UNIQUE_EVIDENCE_FILE_ID_AND_MERGE_WITH_CHANGE_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "evidence/change_control/CHG-032-project-package-and-forward-learning.json",
+      "source_blob_sha": "435b2f52577879bd8f2ef71d71a5d01e73d4d4bc",
+      "size_bytes": 6048,
+      "target_file_id": "042.001-042.NNN",
+      "target_path": "042_EVIDENCE_RECORDS/",
+      "disposition": "ALLOCATE_UNIQUE_EVIDENCE_FILE_ID_AND_MERGE_WITH_CHANGE_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "evidence/change_control/CHG-034-architecture-requirements-consolidation.json",
+      "source_blob_sha": "cc720bc1ed637fdf41e2cf56d2b3a0eb473f25e2",
+      "size_bytes": 14800,
+      "target_file_id": "042.001-042.NNN",
+      "target_path": "042_EVIDENCE_RECORDS/",
+      "disposition": "ALLOCATE_UNIQUE_EVIDENCE_FILE_ID_AND_MERGE_WITH_CHANGE_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "evidence/change_control/CHG-035-post-merge-register-update.json",
+      "source_blob_sha": "9fcc5d5cd2a5aef6b0ad0eaede980f1001158bf3",
+      "size_bytes": 7014,
+      "target_file_id": "042.001-042.NNN",
+      "target_path": "042_EVIDENCE_RECORDS/",
+      "disposition": "ALLOCATE_UNIQUE_EVIDENCE_FILE_ID_AND_MERGE_WITH_CHANGE_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "evidence/change_control/CHG-036-axiom-component-branch-architecture.json",
+      "source_blob_sha": "3538265f6063680e15a1686e44942d8a417b14ff",
+      "size_bytes": 11653,
+      "target_file_id": "042.001-042.NNN",
+      "target_path": "042_EVIDENCE_RECORDS/",
+      "disposition": "ALLOCATE_UNIQUE_EVIDENCE_FILE_ID_AND_MERGE_WITH_CHANGE_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "evidence/change_control/CHG-037-phase2-testonly-ci.json",
+      "source_blob_sha": "899f8204d3262a0cc551afba659baed4075a9f7f",
+      "size_bytes": 8295,
+      "target_file_id": "042.001-042.NNN",
+      "target_path": "042_EVIDENCE_RECORDS/",
+      "disposition": "ALLOCATE_UNIQUE_EVIDENCE_FILE_ID_AND_MERGE_WITH_CHANGE_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "evidence/change_control/CHG-038-axiomprime-source-integration.json",
+      "source_blob_sha": "8940d9178df3228cc9a584e9bd5509554e7be411",
+      "size_bytes": 2550,
+      "target_file_id": "042.001-042.NNN",
+      "target_path": "042_EVIDENCE_RECORDS/",
+      "disposition": "ALLOCATE_UNIQUE_EVIDENCE_FILE_ID_AND_MERGE_WITH_CHANGE_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "evidence/change_control/CHG-038-phase1-application-skeleton.json",
+      "source_blob_sha": "0022ca9ab01e43e4659fdfb34b2e5bbded0414c0",
+      "size_bytes": 4992,
+      "target_file_id": "042.001-042.NNN",
+      "target_path": "042_EVIDENCE_RECORDS/",
+      "disposition": "ALLOCATE_UNIQUE_EVIDENCE_FILE_ID_AND_MERGE_WITH_CHANGE_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "evidence/change_control/CHG-039-publication-reconciliation-chg-020-021.json",
+      "source_blob_sha": "5688e68354caca14048bb435eb8143a86170305e",
+      "size_bytes": 6332,
+      "target_file_id": "042.001-042.NNN",
+      "target_path": "042_EVIDENCE_RECORDS/",
+      "disposition": "ALLOCATE_UNIQUE_EVIDENCE_FILE_ID_AND_MERGE_WITH_CHANGE_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "evidence/change_control/CHG-040-phase1-application-skeleton.json",
+      "source_blob_sha": "b1c8f0c381ccf167b00e2ecabf30d55e8ed5ecf5",
+      "size_bytes": 6097,
+      "target_file_id": "042.001-042.NNN",
+      "target_path": "042_EVIDENCE_RECORDS/",
+      "disposition": "ALLOCATE_UNIQUE_EVIDENCE_FILE_ID_AND_MERGE_WITH_CHANGE_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "evidence/change_control/CHG-041-prime-menu-standard.json",
+      "source_blob_sha": "a1c623441f6e64b7c05ba4f236659fb18cf89d93",
+      "size_bytes": 7389,
+      "target_file_id": "042.001-042.NNN",
+      "target_path": "042_EVIDENCE_RECORDS/",
+      "disposition": "ALLOCATE_UNIQUE_EVIDENCE_FILE_ID_AND_MERGE_WITH_CHANGE_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "evidence/change_control/CHG-042-workflow-concurrency.json",
+      "source_blob_sha": "1faa97130fecc873a4e2b5008f3c1fb21f451ff2",
+      "size_bytes": 4039,
+      "target_file_id": "042.001-042.NNN",
+      "target_path": "042_EVIDENCE_RECORDS/",
+      "disposition": "ALLOCATE_UNIQUE_EVIDENCE_FILE_ID_AND_MERGE_WITH_CHANGE_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "evidence/change_control/CHG-043-audit-register-reconciliation.json",
+      "source_blob_sha": "e6f4747cc14b366fdddf78a64dbd1ba03b81aaa2",
+      "size_bytes": 3200,
+      "target_file_id": "042.001-042.NNN",
+      "target_path": "042_EVIDENCE_RECORDS/",
+      "disposition": "ALLOCATE_UNIQUE_EVIDENCE_FILE_ID_AND_MERGE_WITH_CHANGE_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "evidence/change_control/CHG-044-folder-removal-governance-record.json",
+      "source_blob_sha": "a1fcf68e4bb150d33d5e2a15d2a94c1537ba01e0",
+      "size_bytes": 3269,
+      "target_file_id": "042.001-042.NNN",
+      "target_path": "042_EVIDENCE_RECORDS/",
+      "disposition": "ALLOCATE_UNIQUE_EVIDENCE_FILE_ID_AND_MERGE_WITH_CHANGE_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "evidence/item_012/012_MATRIX_IMAGE.png",
+      "source_blob_sha": "07dca544a9f2bf2bf0bd487fc28e433c276d507a",
+      "size_bytes": 191825,
+      "target_file_id": "004.01",
+      "target_path": "004_SOURCE_IMAGE_EVIDENCE/004.01_MATRIX_IMAGE.png",
+      "disposition": "MOVE_AND_HASH",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "evidence/item_012/ITEM_012_EVIDENCE_RECORD.md",
+      "source_blob_sha": "1d8855e90e25ecefad494b61288c8eb2ab98fa88",
+      "size_bytes": 1038,
+      "target_file_id": "004.02",
+      "target_path": "004_SOURCE_IMAGE_EVIDENCE/004.02_IMAGE_EVIDENCE_RECORD.md",
+      "disposition": "CONSOLIDATE_AND_REWRITE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "evidence/item_012/field_to_engine_matrix_transcription.txt",
+      "source_blob_sha": "b34f9f34afc0955a0727702614a51015acc0d15b",
+      "size_bytes": 3127,
+      "target_file_id": "004.03",
+      "target_path": "004_SOURCE_IMAGE_EVIDENCE/004.03_MATRIX_TRANSCRIPTION.txt",
+      "disposition": "MOVE_AND_VERIFY_TRANSCRIPTION",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "evidence/phase1/PHASE1_PYTEST_LOG.txt",
+      "source_blob_sha": "0133e4ddfbc77276730af502d7584a7785eb8920",
+      "size_bytes": 438,
+      "target_file_id": "042.001-042.NNN",
+      "target_path": "042_EVIDENCE_RECORDS/",
+      "disposition": "MOVE_EACH_RAW_LOG_AND_MANIFEST_WITH_HASH",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "evidence/prime_stest_ci/51736476632/linux.job.log",
+      "source_blob_sha": "8865bd197dcd868fea135e69c27810c8e89e5b94",
+      "size_bytes": 49114,
+      "target_file_id": "042.001-042.NNN",
+      "target_path": "042_EVIDENCE_RECORDS/",
+      "disposition": "MOVE_EACH_RAW_LOG_AND_MANIFEST_WITH_HASH",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "evidence/prime_stest_ci/51736476632/macos.job.log",
+      "source_blob_sha": "2fc281c821bf74173aa204d1b52ae7f5ffa7e567",
+      "size_bytes": 48419,
+      "target_file_id": "042.001-042.NNN",
+      "target_path": "042_EVIDENCE_RECORDS/",
+      "disposition": "MOVE_EACH_RAW_LOG_AND_MANIFEST_WITH_HASH",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "evidence/prime_stest_ci/51736476632/manifest.json",
+      "source_blob_sha": "1ff59c77a495858cc223666f8774afb34901519e",
+      "size_bytes": 5147,
+      "target_file_id": "042.001-042.NNN",
+      "target_path": "042_EVIDENCE_RECORDS/",
+      "disposition": "MOVE_EACH_RAW_LOG_AND_MANIFEST_WITH_HASH",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "evidence/prime_stest_ci/51736476632/windows.job.log",
+      "source_blob_sha": "23f5ae68aeedbaaa6de82b4d394aa8143574a1f5",
+      "size_bytes": 51885,
+      "target_file_id": "042.001-042.NNN",
+      "target_path": "042_EVIDENCE_RECORDS/",
+      "disposition": "MOVE_EACH_RAW_LOG_AND_MANIFEST_WITH_HASH",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "implementation/PHASE2_FOUNDATION_MANIFEST_0_2_0.json",
+      "source_blob_sha": "25c2c837ab1ae67448abde68578b0b6b218a7c40",
+      "size_bytes": 2055,
+      "target_file_id": "039.04",
+      "target_path": "039_SOURCE_INTEGRATION_AND_MIGRATION/039.04_RECONCILIATION_REGISTER.csv",
+      "disposition": "HASH_AND_COMPARE_SOURCE_ARCHIVE_THEN_DISPOSE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "implementation/source/Axi0mPr1me_PHASE2_SOURCE_0_2_0.tar.gz.b64.part01",
+      "source_blob_sha": "7b1def5473164b6fa77d90820d37968cfc39a357",
+      "size_bytes": 14000,
+      "target_file_id": "039.04",
+      "target_path": "039_SOURCE_INTEGRATION_AND_MIGRATION/039.04_RECONCILIATION_REGISTER.csv",
+      "disposition": "HASH_AND_COMPARE_SOURCE_ARCHIVE_THEN_DISPOSE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "implementation/source/Axi0mPr1me_PHASE2_SOURCE_0_2_0.tar.gz.b64.part02",
+      "source_blob_sha": "e0c7054285508d3ab72f83eeab8e35c648b0a444",
+      "size_bytes": 14000,
+      "target_file_id": "039.04",
+      "target_path": "039_SOURCE_INTEGRATION_AND_MIGRATION/039.04_RECONCILIATION_REGISTER.csv",
+      "disposition": "HASH_AND_COMPARE_SOURCE_ARCHIVE_THEN_DISPOSE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "implementation/source/Axi0mPr1me_PHASE2_SOURCE_0_2_0.tar.gz.b64.part03",
+      "source_blob_sha": "42e14c2e30328e42a5783debdc20ec55e3c70aed",
+      "size_bytes": 14000,
+      "target_file_id": "039.04",
+      "target_path": "039_SOURCE_INTEGRATION_AND_MIGRATION/039.04_RECONCILIATION_REGISTER.csv",
+      "disposition": "HASH_AND_COMPARE_SOURCE_ARCHIVE_THEN_DISPOSE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "implementation/source/Axi0mPr1me_PHASE2_SOURCE_0_2_0.tar.gz.b64.part04",
+      "source_blob_sha": "3713a5af702b8a61926952b2fc23e540e3e97542",
+      "size_bytes": 13832,
+      "target_file_id": "039.04",
+      "target_path": "039_SOURCE_INTEGRATION_AND_MIGRATION/039.04_RECONCILIATION_REGISTER.csv",
+      "disposition": "HASH_AND_COMPARE_SOURCE_ARCHIVE_THEN_DISPOSE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "phase2-testonly/README.md",
+      "source_blob_sha": "f677637e04ea95a7ac2b02db9112cdbdeb104007",
+      "size_bytes": 5317,
+      "target_file_id": "039.04;037.02;033.01",
+      "target_path": "039_SOURCE_INTEGRATION_AND_MIGRATION/",
+      "disposition": "RECONCILE_TESTONLY_BUILD_AND_DOCS",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "phase2-testonly/pyproject.toml",
+      "source_blob_sha": "ca0e7ea6d5837ad89c54a44e9c1a26b796a0c0f8",
+      "size_bytes": 3306,
+      "target_file_id": "039.04;037.02;033.01",
+      "target_path": "039_SOURCE_INTEGRATION_AND_MIGRATION/",
+      "disposition": "RECONCILE_TESTONLY_BUILD_AND_DOCS",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "phase2-testonly/requirements-test.txt",
+      "source_blob_sha": "0b45a699e9b771eccc49ec6e95ca376614434306",
+      "size_bytes": 3619,
+      "target_file_id": "039.04;037.02;033.01",
+      "target_path": "039_SOURCE_INTEGRATION_AND_MIGRATION/",
+      "disposition": "RECONCILE_TESTONLY_BUILD_AND_DOCS",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "phase2-testonly/scripts/RUN_PHASE2_TESTONLY.ps1",
+      "source_blob_sha": "ee654f33ac0e07def529383fd2c7067735bb2924",
+      "size_bytes": 3926,
+      "target_file_id": "034.01",
+      "target_path": "034_STEST_SUITE/",
+      "disposition": "REVIEW_TEST_HARNESS_SCRIPT",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "phase2-testonly/src/axiompr1me/__init__.py",
+      "source_blob_sha": "cc3cddb2902823db745b6c3df1de009434a9b6f0",
+      "size_bytes": 2201,
+      "target_file_id": "039.04;037.02;033.01",
+      "target_path": "039_SOURCE_INTEGRATION_AND_MIGRATION/",
+      "disposition": "RECONCILE_TESTONLY_BUILD_AND_DOCS",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "phase2-testonly/src/axiompr1me/__main__.py",
+      "source_blob_sha": "dfc67b33ca6d8403734f3807d2e5d8ff847377ba",
+      "size_bytes": 2212,
+      "target_file_id": "039.04;037.02;033.01",
+      "target_path": "039_SOURCE_INTEGRATION_AND_MIGRATION/",
+      "disposition": "RECONCILE_TESTONLY_BUILD_AND_DOCS",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "phase2-testonly/src/axiompr1me/core.py",
+      "source_blob_sha": "cc7bef12bb3144d0c7cd1fa190290a1383d74fb4",
+      "size_bytes": 19804,
+      "target_file_id": "008.02-008.05;027.02-027.06",
+      "target_path": "008_RECORD_MODEL/;027_LEDGER_AND_STORAGE/",
+      "disposition": "TEST_ONLY_SOURCE_REVIEW_NOT_PRODUCTION",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "phase2-testonly/tests/test_phase2.py",
+      "source_blob_sha": "8630c34d9a48d8870cd40313dba033e52787d3fa",
+      "size_bytes": 9279,
+      "target_file_id": "033.04",
+      "target_path": "033_CONFORMANCE_AND_INTEGRATION_TESTS/",
+      "disposition": "REVIEW_AND_MERGE_TESTS_WITHOUT_PROMOTING_CODE",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "pyproject.toml",
+      "source_blob_sha": "e5748c20a413579f8238476e2decb62464478a25",
+      "size_bytes": 491,
+      "target_file_id": "037.02",
+      "target_path": "pyproject.toml",
+      "disposition": "KEEP_FIXED_PATH_REGISTERED_AND_BUILD_TEST",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "specification-history/01_Axi0mPr1me_MASTER_SPECIFICATION_v1_0_1.md",
+      "source_blob_sha": "6dfcf5f8f12cc4c2b574f7862d7873f23e227153",
+      "size_bytes": 155065,
+      "target_file_id": "003.01-003.02",
+      "target_path": "003_MASTER_SYSTEM_SPECIFICATION/",
+      "disposition": "MERGE_ALL_USEFUL_CONTENT_INTO_ONE_SPEC_AND_REQUIREMENTS_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "specification-history/02_Axi0mPr1me_MASTER_SPECIFICATION_FINDINGS_PROMOTING_TO_V2.md",
+      "source_blob_sha": "650b66d69e73970f92559277018b8181e20b7d3b",
+      "size_bytes": 10567,
+      "target_file_id": "003.01-003.02",
+      "target_path": "003_MASTER_SYSTEM_SPECIFICATION/",
+      "disposition": "MERGE_ALL_USEFUL_CONTENT_INTO_ONE_SPEC_AND_REQUIREMENTS_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "specification-history/03_Axi0mPr1me_MASTER_SPECIFICATION_v2_0_0.md",
+      "source_blob_sha": "13fd9a916d1f2932ee737e56d44de022e29a8bf5",
+      "size_bytes": 173837,
+      "target_file_id": "003.01-003.02",
+      "target_path": "003_MASTER_SYSTEM_SPECIFICATION/",
+      "disposition": "MERGE_ALL_USEFUL_CONTENT_INTO_ONE_SPEC_AND_REQUIREMENTS_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "specification-history/04_Axi0mPr1me_MASTER_SPECIFICATION_v2_FINDINGS.md",
+      "source_blob_sha": "6e6ad269797bb7460b077a49648dd33584b56e3f",
+      "size_bytes": 11184,
+      "target_file_id": "003.01-003.02",
+      "target_path": "003_MASTER_SYSTEM_SPECIFICATION/",
+      "disposition": "MERGE_ALL_USEFUL_CONTENT_INTO_ONE_SPEC_AND_REQUIREMENTS_REGISTER",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "src/axiompr1me/__init__.py",
+      "source_blob_sha": "259e941238cbf3bfe6ff1dc41586efc18854403f",
+      "size_bytes": 862,
+      "target_file_id": "007.05",
+      "target_path": "src/axiompr1me/__init__.py",
+      "disposition": "KEEP_FIXED_IMPORT_PATH_REGISTERED_REVIEW_PACKAGE_LAYOUT",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "src/axiompr1me/__main__.py",
+      "source_blob_sha": "7ca3af92c905f3d9cbdec925707ee5111f02805e",
+      "size_bytes": 851,
+      "target_file_id": "031.03",
+      "target_path": "src/axiompr1me/__main__.py",
+      "disposition": "KEEP_FIXED_IMPORT_PATH_REGISTERED_REVIEW_PACKAGE_LAYOUT",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "src/axiompr1me/cli.py",
+      "source_blob_sha": "1085a1bd2f8848716f65d000ee6c2b5dd8d98729",
+      "size_bytes": 3460,
+      "target_file_id": "031.02",
+      "target_path": "src/axiompr1me/cli.py",
+      "disposition": "KEEP_FIXED_IMPORT_PATH_REGISTERED_REVIEW_PACKAGE_LAYOUT",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "src/axiompr1me/config.py",
+      "source_blob_sha": "11c53e011eca42d45b20438bdb75e17464da522a",
+      "size_bytes": 4173,
+      "target_file_id": "007.01",
+      "target_path": "src/axiompr1me/config.py",
+      "disposition": "KEEP_FIXED_IMPORT_PATH_REGISTERED_REVIEW_PACKAGE_LAYOUT",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "src/axiompr1me/errors.py",
+      "source_blob_sha": "0505250cc1d6645fa060cf598a8196a27b50a7bf",
+      "size_bytes": 1100,
+      "target_file_id": "007.02",
+      "target_path": "src/axiompr1me/errors.py",
+      "disposition": "KEEP_FIXED_IMPORT_PATH_REGISTERED_REVIEW_PACKAGE_LAYOUT",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "src/axiompr1me/logging_setup.py",
+      "source_blob_sha": "59f7b18c3308da3baffe3be147f6efcd5d466859",
+      "size_bytes": 1811,
+      "target_file_id": "032.02",
+      "target_path": "src/axiompr1me/logging_setup.py",
+      "disposition": "KEEP_FIXED_IMPORT_PATH_REGISTERED_REVIEW_PACKAGE_LAYOUT",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "src/axiompr1me/profile.py",
+      "source_blob_sha": "d092c53faef56ba8320771cc840e48ec6e3d03df",
+      "size_bytes": 6062,
+      "target_file_id": "007.03",
+      "target_path": "src/axiompr1me/profile.py",
+      "disposition": "KEEP_FIXED_IMPORT_PATH_REGISTERED_REVIEW_PACKAGE_LAYOUT",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "src/axiompr1me/selfcheck.py",
+      "source_blob_sha": "12fb7f32b52a6b8d07da7edffb096c732e9c1915",
+      "size_bytes": 2545,
+      "target_file_id": "007.04",
+      "target_path": "src/axiompr1me/selfcheck.py",
+      "disposition": "KEEP_FIXED_IMPORT_PATH_REGISTERED_REVIEW_PACKAGE_LAYOUT",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    },
+    {
+      "source_path": "tests/test_phase1.py",
+      "source_blob_sha": "31f709f276545015eaa39f628fe6ff6cd1ef7349",
+      "size_bytes": 12029,
+      "target_file_id": "033.03",
+      "target_path": "tests/test_phase1.py",
+      "disposition": "KEEP_TEST_PATH_REGISTERED_AND_RENUMBER_CONTENT",
+      "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
+    }
+  ]
+}

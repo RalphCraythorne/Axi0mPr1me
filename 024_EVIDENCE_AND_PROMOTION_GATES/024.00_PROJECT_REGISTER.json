@@ -1,0 +1,49 @@
+{
+  "item": "024",
+  "name": "EVIDENCE_AND_PROMOTION_GATES",
+  "branch": "item/024-evidence-and-promotion-gates",
+  "folder": "EVIDENCE_AND_PROMOTION_GATES",
+  "ownership_rule": "Only this branch owns Item 024 files.",
+  "purpose": "Seven-gate state machine, evidence intake, reviewer independence and promotion controls.",
+  "subfolder_policy": "Plain grouping names only; no branch per subfolder.",
+  "file_identifier_rule": "024.FF; each exact file has one permanent suffix.",
+  "planned_files": [
+    {
+      "file_id": "024.01",
+      "filename": "GATE_STATE_MACHINE.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "024.02",
+      "filename": "gates.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "024.03",
+      "filename": "evidence_intake.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "024.04",
+      "filename": "independence.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "024.05",
+      "filename": "promotion.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "024.06",
+      "filename": "__init__.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    }
+  ],
+  "status": "NOT_STARTED — see Item 006 master TODO."
+}
