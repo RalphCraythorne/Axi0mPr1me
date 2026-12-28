@@ -51,7 +51,11 @@
     },
     "041": {
       "status": "UPDATED",
-      "reason": "Correct Item 001.02 path validation and support both NNN_ and NNN.FF path forms."
+      "reason": "The repository change-control workflow path validation is corrected and dynamically validates changed numbered items."
+    },
+    "042": {
+      "status": "UPDATED",
+      "reason": "This change-control manifest records the PR #173 failure and PR #174 corrective result."
     }
   },
   "validation": {
@@ -83,7 +87,8 @@
       "conclusion": "SUCCESS",
       "non_author_review": "NOT_PRESENT",
       "merge_status": "OPEN_NOT_MERGED"
-    }
+    },
+    "workflow_companion_matrix": "DYNAMIC_CHANGED_ITEM_CHECK"
   },
   "side_effects": [
     "Refreshes the exact live file and branch registers after PR #173.",
