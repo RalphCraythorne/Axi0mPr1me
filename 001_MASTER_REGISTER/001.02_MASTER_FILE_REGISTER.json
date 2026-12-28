@@ -1162,7 +1162,7 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": "2584e755a71cd5472f573c5e5f0624b346857e75",
-      "size_bytes": 144356,
+      "size_bytes": 144712,
       "status": "CANONICAL",
       "next_action": "KEEP; self blob SHA intentionally not embedded. Verify from post-merge Git tree.",
       "candidate_target_file_id": null,
@@ -1174,8 +1174,8 @@
       "file_id": "001.03",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "c604eaa0739070d57e8d6e9b8a7cc31cda34bba9",
-      "size_bytes": 518622,
+      "blob_sha": "35a26d1d587ad1f5747da20607489c38e1affa70",
+      "size_bytes": 518585,
       "status": "CANONICAL",
       "next_action": "KEEP",
       "candidate_target_file_id": null,
@@ -2425,8 +2425,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "d65be1d200db3b672f439846e2651c8981c2abe5",
       "size_bytes": 2087,
-      "status": "SOURCE_MERGED_IN_PR177_PENDING_MERGE",
-      "next_action": "Content copied into canonical 005.06 with O-01…O-13 preserved as OD-LEGACY records; remove this legacy path in PR177 and retire ID 005.04 only after merge/read-back.",
+      "status": "SOURCE_CONTENT_MERGED_IN_PR177_CANDIDATE",
+      "next_action": "Remove docs/phase2/OPEN_DECISION_REGISTER.csv in PR177; retire file ID 005.04 only after merge and exact post-merge read-back.",
       "candidate_target_file_id": "005.06",
       "candidate_target_path": "005_CHANGE_AND_REVIEW_CONTROL/005.06_OWNER_DECISION_REGISTER.csv"
     },
@@ -3012,7 +3012,7 @@
       },
       "pr177": {
         "branch": "item/005-change-and-review-control-correction",
-        "head_sha": "b5ed82ba04667cfba24b2a802692c3c4b1a44065",
+        "head_sha": "10ed7f33dd4c1ddf3dab08e288ebcb37f74a378c",
         "new_file_ids": [
           "005.05",
           "005.06",
@@ -3022,10 +3022,17 @@
           "005.00",
           "005.01"
         ],
-        "retired_source_file_ids": [
+        "source_retirement_file_ids": [
           "005.04"
         ],
-        "pending_source_removal_path": "docs/phase2/OPEN_DECISION_REGISTER.csv",
+        "exact_changed_paths": [
+          "005_CHANGE_AND_REVIEW_CONTROL/005.00_PROJECT_REGISTER.json",
+          "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
+          "005_CHANGE_AND_REVIEW_CONTROL/005.05_CHANGE_ID_ALLOCATION.csv",
+          "005_CHANGE_AND_REVIEW_CONTROL/005.06_OWNER_DECISION_REGISTER.csv",
+          "docs/phase2/OPEN_DECISION_REGISTER.csv",
+          "evidence/change_control/CHG-050-item-005-owner-decisions.json"
+        ],
         "status": "PENDING_PR177_CI_REVIEW_MERGE_AND_POST_MERGE_READBACK"
       }
     }
@@ -3074,7 +3081,7 @@
     {
       "file_id": "005.07",
       "path": "evidence/change_control/CHG-050-item-005-owner-decisions.json",
-      "reason": "Item005 owner decision/change allocation PR manifest; fixed GitHub evidence path registered as Item005.07."
+      "reason": "Item005 owner PR manifest; fixed GitHub change-control path registered with owner file ID 005.07."
     }
   ],
   "canonical_and_source_file_ids_assigned": true,
@@ -3273,8 +3280,8 @@
     {
       "file_id": "005.07",
       "path": "evidence/change_control/CHG-050-item-005-owner-decisions.json",
-      "blob_sha": "a9c4ed828e52acc68da1fa66dba825594c368baf",
-      "size_bytes": 6434,
+      "blob_sha": "56303be53aa49eb7d5bd4b252e352be65d4efb47",
+      "size_bytes": 7030,
       "owning_item": "005",
       "owning_branch": "item/005-change-and-review-control-correction",
       "source_pr": 177,
@@ -3379,7 +3386,7 @@
         "O-12",
         "O-13"
       ],
-      "status": "DELETE_IN_PR177_CANDIDATE; RETIRE_ID_ONLY_AFTER_MERGE_AND_READBACK"
+      "status": "REMOVED_IN_PR177_CANDIDATE; RETIRE_ID_005.04_ONLY_AFTER_MERGE_AND_READBACK"
     }
   ]
 }
