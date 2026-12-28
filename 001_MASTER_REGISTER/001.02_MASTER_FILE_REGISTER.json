@@ -1210,7 +1210,7 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": "738cb4138a4a381d054ee6a9d40a6f6267f61493",
-      "size_bytes": 615588,
+      "size_bytes": 615594,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
@@ -2689,7 +2689,7 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": "94413e257e346b1247a83bf23e6bdb6a05e32a21",
-      "size_bytes": 7094,
+      "size_bytes": 7098,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
