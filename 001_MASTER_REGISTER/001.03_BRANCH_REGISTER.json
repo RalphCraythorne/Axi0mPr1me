@@ -11575,6 +11575,137 @@
         "destination_path": null,
         "drop_reason": null
       }
-    ]
-  }
+    ],
+    "unique_blob_shas": 270,
+    "blob_shas_already_present_anywhere_in_main": 2,
+    "novel_blob_shas_not_present_anywhere_in_main": 268,
+    "novel_content_bytes": 6860760,
+    "family_triage_status": "PRELIMINARY_REGISTER_AND_README_REVIEW_ONLY"
+  },
+  "preliminary_source_family_assessments": [
+    {
+      "source_prefix": "050",
+      "source_name": "10-PRIME",
+      "branches": [
+        "project/10-prime",
+        "work/axiomprime/050-lineage-scope-clarification-20261226"
+      ],
+      "evidence_blob_shas": [
+        "a3ceb467b435cd95494acbd342561902bc91b30b",
+        "e0fdcc7fa3e8c6fe60b6eebc96e87d08a1a888b5",
+        "30874e3721af48df487ec2f128757a37e732b14e",
+        "8f3403b1ef86ac97f58fe623f838fe7f3ad08ba6",
+        "ac9c394d8d08e4b189ea34cf63a4f31cd345fdee",
+        "8d089b383f0c5003e03b4fbc7f5be275cc0c4462"
+      ],
+      "preliminary_finding": "The project register expressly describes ten primary plus 39 subordinate components (49 coordinated components) as a distinct source lineage, not the canonical Axi0mPr1me 39-engine authority. The branch also carries AVeriTeC portable/cleanup and reflection support notes.",
+      "disposition": "DO_NOT_PROMOTE_AS_CANONICAL_ARCHITECTURE",
+      "candidate_main_item": null,
+      "review_scope": "PROJECT REGISTER AND README/REPORT PREVIEW ONLY; inspect scripts and validate their targets/ownership before any migration."
+    },
+    {
+      "source_prefix": "051",
+      "source_name": "10-PRIME-39",
+      "branches": [
+        "project/10-prime-39"
+      ],
+      "evidence_blob_shas": [
+        "02923c6204579494cfd5852625ecccf685098138",
+        "0718e69009a4a18d566cd580e085e75b4318f4f5",
+        "5c2707fd14c699ea8809c8829c513e5fafb7bc7a",
+        "70ec2a93368e1094b0292a65f26ce23a1fea4369",
+        "5c304fb67cdec943b7961e59b4d4b90bcbf4d6de"
+      ],
+      "preliminary_finding": "The project register states 39 firing identities and a 68-class implementation pool, explicitly candidate source lineage, not the operative Axi0mPr1me architecture. Its build report is dated 2026-12-17 and records 188 tests, 187 passed, zero failures/errors and one skipped; this is historical branch evidence, not a current verified run.",
+      "disposition": "DO_NOT_PROMOTE_68_CLASS_POOL_AS_CANONICAL",
+      "candidate_main_item": null,
+      "review_scope": "REGISTER, BUILD REPORT, CHANGELOG AND ENGINE REGISTRY PREVIEW; source tests/code require independent review and fresh execution."
+    },
+    {
+      "source_prefix": "052",
+      "source_name": "ACTION",
+      "branches": [
+        "project/action"
+      ],
+      "evidence_blob_shas": [
+        "27fd82fac08996b0cf728fee38e745033f0fc55d",
+        "f3b67718308d809135f870d9a912ea033535a256",
+        "9051a9deca22fdc84fc6b6eb6a956fd2a235a4e9",
+        "7c3548adcad920f5104799f7536ef5ba57424d21",
+        "abafed51d7d8189f90c81549a1dec3b83ed43323",
+        "506bcd2fa436b05234042ed33a09a7788e5bd3c1"
+      ],
+      "preliminary_finding": "This lineage describes 30 ACTION workstreams, the ten-field record and a fixed 39-step order. The current Item 040 already consolidates the 30 workstreams; its 052 material must be compared against Item 040 and canonical 003.01, particularly ordering/ACT semantics, before migration.",
+      "disposition": "COMPARE_WITH_ITEM_040_THEN_MERGE_ONLY_NON_DUPLICATE_COMPATIBLE_CONTENT",
+      "candidate_main_item": "040",
+      "review_scope": "REGISTER AND FIVE GOVERNANCE DOCUMENTS PREVIEW; full row-by-row comparison and source-content review remain open."
+    },
+    {
+      "source_prefix": "053",
+      "source_name": "M2M",
+      "branches": [
+        "project/m2m"
+      ],
+      "evidence_blob_shas": [
+        "98b6333edd5caee20bc3d58cbfdd576c725b6c8f",
+        "ec6d21b7618e0e986913652f90ef7439362a24c8",
+        "6b045f4831ecbfd7a7dba1fce46fde104e8d106a",
+        "3ec98cea71df78516d7d4eb9c2bd4cddc7298b48"
+      ],
+      "preliminary_finding": "Corpus-grounded claim/review prototype. Its README separates asserted true/false values from proof, preserves UNVERIFIED status, treats missing as UNKNOWN, and exposes disputed assertions. Provenance points to an external branched-context corpus and records extraction hashes.",
+      "disposition": "CANDIDATE_FOR_ITEM_029_AND_ITEM_024_REVIEW; DO_NOT_PROMOTE_CLAIMS_AS_VERIFIED",
+      "candidate_main_item": "029 / 024",
+      "review_scope": "REGISTER, README, claims sample and provenance manifest preview; full code/test/provenance review remains open."
+    },
+    {
+      "source_prefix": "054",
+      "source_name": "PCO Integrity Suite",
+      "branches": [
+        "project/pco-integrity-suite"
+      ],
+      "evidence_blob_shas": [
+        "6c7e1317dfaa3aabafc07229d18c0c753f0aa206",
+        "e249ee6e693782a8904ca90b9ae85b8f098e9259",
+        "7eed01edd527ff6cad994b4bf1daa75a4fff2e79"
+      ],
+      "preliminary_finding": "Experimental Python execution-restriction prototype. Its own README says there is no demonstrated filesystem isolation, network isolation or independent OS security boundary and explicitly says it is not a secure sandbox or suitable for untrusted Python.",
+      "disposition": "CANDIDATE_FOR_ITEM_026_AND_035_REVIEW_ONLY; SECURITY_NOT_QUALIFIED",
+      "candidate_main_item": "026 / 035",
+      "review_scope": "REGISTER, README and test file inventory preview; full code review and adversarial testing remain open."
+    },
+    {
+      "source_prefix": "055",
+      "source_name": "COG2",
+      "branches": [
+        "project/cog2"
+      ],
+      "evidence_blob_shas": [
+        "9ff9c9e7e2403ff89df7ca3f2686083baeda36c8",
+        "b8bc5014d369c660aeb99920d05e57ef934ed0bb",
+        "89c39419a9dd85f157638d0ef42486523cb02b4f",
+        "bbb6114cc64ca54e5c50209b01d01bd2bf056276",
+        "17bb31d497ceba791ff7765325869f2f8297d600"
+      ],
+      "preliminary_finding": "COG2 project register itself states additional COG2 copies occur in PCO and CURN sources and duplicate resolution remains pending. Contains four Python modules.",
+      "disposition": "HOLD_FOR_CROSS_SOURCE_CONTENT_DEDUP_AND_CONTRACT_MAPPING",
+      "candidate_main_item": null,
+      "review_scope": "REGISTER AND FILE INVENTORY PREVIEW; compare duplicate blobs/content across PCO, CURN and current main."
+    },
+    {
+      "source_prefix": "056",
+      "source_name": "DRME Workbench",
+      "branches": [
+        "project/drme-workbench"
+      ],
+      "evidence_blob_shas": [
+        "002f2fee3e5451af41ddac741ee3226a0ac5da4c",
+        "12036d633c785e27f14844ec14304313a4946871",
+        "b457eebca33b098db26db6dd1d2b37aee6ab0f31"
+      ],
+      "preliminary_finding": "The project register and README say this is a reconstruction, not recovered original source. README warns it is not an OS sandbox and that its SHA-256-linked JSONL ledger is not a Merkle tree or externally anchored.",
+      "disposition": "CANDIDATE_FOR_ITEM_027 / 031 / 038 REVIEW; DO_NOT_LABEL_RECOVERED_OR_SANDBOXED",
+      "candidate_main_item": "027 / 031 / 038",
+      "review_scope": "REGISTER, PROVENANCE AND README PREVIEW; implementation and tests remain unreviewed."
+    }
+  ]
 }
