@@ -1,0 +1,115 @@
+{
+  "schema": "Axi0mPr1me change-control manifest",
+  "change_id": "CHG-054",
+  "project_id": "AXIOMPRIME",
+  "pr_manifest": true,
+  "working_branch": "item/002-project-instructions",
+  "base_branch": "main",
+  "base_commit": "577b72380cd016c43a5d31d457c04e371b15a6bc",
+  "declared_changed_paths": [
+    "002_PROJECT_INSTRUCTIONS/002.00_PROJECT_REGISTER.json",
+    "002_PROJECT_INSTRUCTIONS/002.03_AI_AND_CODE_PRODUCTION_RULES.md",
+    "002_PROJECT_INSTRUCTIONS/002.05_BRANCH_AND_PR_RULES.md",
+    "002_PROJECT_INSTRUCTIONS/002.06_EVIDENCE_AND_STATUS_RULES.md",
+    "evidence/change_control/CHG-054-item-002-common-control-consolidation.json"
+  ],
+  "change_summary": "Merge the useful cross-interface ACC/DAGRE control requirements from PR39 into the existing Item002 operating rules. Preserve one shared control contract across menus, CLI, API, scheduled and direct handlers; prohibit bypass; require approved requirements only, owner-bound action approval, owner-specific PRs, controlled synchronisation, independent postcondition verification and evidence binding. No runtime implementation is added.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "Project history is not changed by this Item002 operating-rule update."
+    },
+    "001": {
+      "status": "FOLLOW_UP_PR_REQUIRED",
+      "reason": "The new CHG-054 manifest has owner file ID 002.07 and requires fixed-path file/blob registration by the Item001 register owner PR176."
+    },
+    "002": {
+      "status": "UPDATED",
+      "reason": "Adds the common cross-interface control, no-bypass, owner-approval, synchronisation and two-way verification requirements to the current Item002.03, .05 and .06 files."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "CHG-054 is allocated in the separate Item005 owner branch PR177; no Item005 file is modified here."
+    },
+    "006": {
+      "status": "NOT_AFFECTED",
+      "reason": "The Item006 TODO/release-gate follow-up is recorded separately in PR178; no Item006 file is modified here."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "Application core code is not modified."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "Record model is not modified."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "Engine contracts and ARC ORC are not modified."
+    },
+    "030": {
+      "status": "NOT_AFFECTED",
+      "reason": "The Item030 menu/ACC/DAGRE design is referenced as a source, not modified in this PR."
+    },
+    "042": {
+      "status": "NOT_AFFECTED",
+      "reason": "The CHG-054 change-control manifest is an Item002 fixed-path companion record with Item001 registration follow-up; no Item042 owner file is changed."
+    }
+  },
+  "register_followups": {
+    "001": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
+      "branch": "item/001-master-register-correction",
+      "head_sha": "18ced89da19bf4317e7e4380578b3dcf553b073d"
+    },
+    "005": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/177",
+      "branch": "item/005-change-and-review-control-correction",
+      "head_sha": "1bc5d289efa7d81cfae9d230851d5f5ba858c0a2"
+    },
+    "006": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/178",
+      "branch": "item/006-program-status-and-todo-correction",
+      "head_sha": "fd81a845197623246d2517264e1efee4ab9d304e"
+    }
+  },
+  "files_read": [
+    "003_MASTER_SYSTEM_SPECIFICATION/003.01_MASTER_SYSTEM_SPECIFICATION.md",
+    "003_MASTER_SYSTEM_SPECIFICATION/003.02_REQUIREMENTS_REGISTER.csv",
+    "002_PROJECT_INSTRUCTIONS/002.01_GIT_RULES.md",
+    "002_PROJECT_INSTRUCTIONS/002.02_WINDOWS_EXECUTION_RULES.md",
+    "002_PROJECT_INSTRUCTIONS/002.03_AI_AND_CODE_PRODUCTION_RULES.md",
+    "002_PROJECT_INSTRUCTIONS/002.04_FILE_HEADER_AND_COMPANION_RECORD_RULES.md",
+    "002_PROJECT_INSTRUCTIONS/002.05_BRANCH_AND_PR_RULES.md",
+    "002_PROJECT_INSTRUCTIONS/002.06_EVIDENCE_AND_STATUS_RULES.md",
+    "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md",
+    "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md (legacy content on PR39 source branch)"
+  ],
+  "side_effects": [
+    "Updates existing Item002 operating rules only; does not create another specification, duplicate menu, new engine or main-level item.",
+    "Adds cross-interface no-bypass and common validated-handler requirements.",
+    "Adds approved-requirement-only DAGRE operation, fail-closed treatment of missing/conflicting authority and no invented acceptance criteria.",
+    "Adds owner-bound action approval and separation of owner, author, AI and independent verifier.",
+    "Adds controlled synchronisation, exact read-back, postcondition verification and owner-specific PR rules.",
+    "Adds separate owner/independent verification and evidence binding requirements.",
+    "Adds a fixed-path CHG-054 manifest assigned file ID 002.07; Item001 register follow-up remains pending.",
+    "No runtime or engine source code is changed; no tests or security qualification are claimed."
+  ],
+  "validation": {
+    "documentation_consolidation": "CONTENT_MIGRATED_TO_CURRENT_ITEM002_FILES",
+    "automated_tests": "NOT_TESTED",
+    "runtime_implementation": "NOT_CHANGED",
+    "authorisation_cryptographic_implementation": "NOT_IMPLEMENTED",
+    "independent_security_review": "NOT_TESTED",
+    "owner_ratification": "PENDING_NON_AUTHOR_REVIEW",
+    "change_control": "PENDING_CI",
+    "physical_filename_rule": "EXISTING_ITEM002_FILENAMES_ALREADY_CONTAIN_NNN.FF_PREFIXES"
+  },
+  "limitations": [
+    "003.01 owner ratification and independent review remain pending.",
+    "Item001 must register the CHG-054 fixed-path manifest under file ID 002.07 before merge; this is linked in PR176.",
+    "Item005 CHG allocation is recorded separately in PR177; Item006 TODO follow-up is separate in PR178.",
+    "ACC/DAGRE, owner authorisation, synchronisation and verification engines are not implemented by this documentation change.",
+    "Cryptographic protocol and key custody require independent security design and testing before implementation or security claims."
+  ]
+}

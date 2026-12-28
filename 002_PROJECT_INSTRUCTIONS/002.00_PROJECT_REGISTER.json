@@ -43,7 +43,16 @@
       "filename": "EVIDENCE_AND_STATUS_RULES.md",
       "path_exception": false,
       "status": "PLANNED"
+    },
+    {
+      "file_id": "002.07",
+      "filename": "CHG-054-item-002-common-control-consolidation.json",
+      "path": "evidence/change_control/CHG-054-item-002-common-control-consolidation.json",
+      "path_exception": true,
+      "status": "PR_CHANGE_CONTROL_MANIFEST; FIXED_PATH; ITEM001_REGISTRATION_FOLLOWUP_PENDING"
     }
   ],
-  "status": "NOT_STARTED — content migration, reconciliation and tests remain in the master TODO."
+  "status": "ACTIVE_OPERATING_AUTHORITY; CHG-054 CONTROL ADDITIONS PENDING PR REVIEW AND MERGE",
+  "last_change_id": "CHG-054",
+  "last_change_summary": "Added common ACC/DAGRE cross-interface no-bypass, approved-requirement, owner-authorisation, owner-specific change, synchronisation and two-way verification rules."
 }
