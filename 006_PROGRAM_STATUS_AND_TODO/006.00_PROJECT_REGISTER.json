@@ -1,0 +1,27 @@
+{
+  "item": "006",
+  "name": "006_PROGRAM_STATUS_AND_TODO",
+  "branch": "item/006-program-status-and-todo",
+  "folder": "006_PROGRAM_STATUS_AND_TODO",
+  "ownership_rule": "Only files owned by Item 006 are changed on this branch.",
+  "purpose": "Owns the single current capability assessment, master TODO, release gates and missing-input register.",
+  "canonical_files": [
+    {
+      "file_id": "006.01",
+      "filename": "006.01_CAPABILITY_ASSESSMENT.md"
+    },
+    {
+      "file_id": "006.02",
+      "filename": "006.02_MASTER_TODO_LIST.md"
+    },
+    {
+      "file_id": "006.03",
+      "filename": "006.03_RELEASE_GATES.md"
+    },
+    {
+      "file_id": "006.04",
+      "filename": "006.04_MISSING_INPUTS_REGISTER.csv"
+    }
+  ],
+  "status": "NEW_TODO_AND_GATES_MERGED"
+}
