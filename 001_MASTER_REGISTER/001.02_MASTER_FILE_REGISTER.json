@@ -3629,7 +3629,14 @@
     "register_self_hash": "EXCLUDED_AND_VERIFIED_BY_REMOTE_TREE",
     "target_owner_model": "17_ITEMS_000_TO_016",
     "pending_register_updates": 4,
-    "pending_manifest_file_id": "001.05"
+    "pending_manifest_file_id": "001.05",
+    "item004_pending_pure_move": {
+      "old_folder": "004_SOURCE_IMAGE_EVIDENCE",
+      "new_folder": "004_MATRIX_AND_PROVENANCE",
+      "file_count": 5,
+      "all_blob_shas_preserved": true,
+      "status": "PENDING_ITEM004_PR_MERGE"
+    }
   },
   "fixed_path_exceptions": [
     {
@@ -4903,6 +4910,143 @@
       "source_branch": "item/001-master-register-correction",
       "status": "PENDING_PR_001_REGISTER_REFRESH_AND_MAIN_READBACK",
       "purpose": "Exact change-control manifest for Item001 17-item register/crosswalk refresh"
+    },
+    {
+      "file_id": "004.10",
+      "path": "evidence/change_control/CHG-061-item-004-matrix-provenance-migration.json",
+      "owning_item": "004",
+      "owning_branch": "item/004-matrix-and-provenance",
+      "purpose": "Item004 exact change-control manifest for matrix/provenance owner-folder migration",
+      "change_id": "CHG-061",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_ITEM004_PR",
+      "source_pr": "Item004 PR pending"
+    }
+  ],
+  "reserved_file_allocations": [
+    {
+      "file_id": "004.10",
+      "path": "evidence/change_control/CHG-061-item-004-matrix-provenance-migration.json",
+      "owning_item": "004",
+      "owning_branch": "item/004-matrix-and-provenance",
+      "purpose": "Item004 exact change-control manifest for matrix/provenance owner-folder migration",
+      "change_id": "CHG-061",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_ITEM004_PR"
+    }
+  ],
+  "pending_merge_files": [
+    {
+      "file_id": "004.05",
+      "path": "004_MATRIX_AND_PROVENANCE/004.05_PROJECT_REGISTER.json",
+      "blob_sha": "2b24d80f7c0ce433f0f8485e06d14fd07b1830d0",
+      "size_bytes": 1195,
+      "owning_item": "004",
+      "owning_branch": "item/004-matrix-and-provenance",
+      "source_path": "004_SOURCE_IMAGE_EVIDENCE/004.00_PROJECT_REGISTER.json",
+      "source_blob_sha": "7a76d0ecf8179c87079a7001cc61c04daa4119aa",
+      "source_pr": "Item004 PR pending",
+      "status": "PENDING_ITEM004_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "004.06",
+      "path": "004_MATRIX_AND_PROVENANCE/004.06_MATRIX_IMAGE.png",
+      "blob_sha": "07dca544a9f2bf2bf0bd487fc28e433c276d507a",
+      "size_bytes": 191825,
+      "owning_item": "004",
+      "owning_branch": "item/004-matrix-and-provenance",
+      "source_path": "004_SOURCE_IMAGE_EVIDENCE/004.01_MATRIX_IMAGE.png",
+      "source_blob_sha": "07dca544a9f2bf2bf0bd487fc28e433c276d507a",
+      "source_pr": "Item004 PR pending",
+      "status": "PENDING_ITEM004_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "004.07",
+      "path": "004_MATRIX_AND_PROVENANCE/004.07_IMAGE_EVIDENCE_RECORD.md",
+      "blob_sha": "98c5699c081e4153ef44a5006ec814e78e226c2d",
+      "size_bytes": 2381,
+      "owning_item": "004",
+      "owning_branch": "item/004-matrix-and-provenance",
+      "source_path": "004_SOURCE_IMAGE_EVIDENCE/004.02_IMAGE_EVIDENCE_RECORD.md",
+      "source_blob_sha": "aef095bc3495fce2d3f0a1dc65f9db3d37db2062",
+      "source_pr": "Item004 PR pending",
+      "status": "PENDING_ITEM004_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "004.08",
+      "path": "004_MATRIX_AND_PROVENANCE/004.08_MATRIX_TRANSCRIPTION.txt",
+      "blob_sha": "b7f2b9ed18c6d1806559a5a2900ef8cab16d96c6",
+      "size_bytes": 3127,
+      "owning_item": "004",
+      "owning_branch": "item/004-matrix-and-provenance",
+      "source_path": "004_SOURCE_IMAGE_EVIDENCE/004.03_MATRIX_TRANSCRIPTION.txt",
+      "source_blob_sha": "b34f9f34afc0955a0727702614a51015acc0d15b",
+      "source_pr": "Item004 PR pending",
+      "status": "PENDING_ITEM004_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "004.09",
+      "path": "004_MATRIX_AND_PROVENANCE/004.09_SOURCE_IMAGE_PROVENANCE.md",
+      "blob_sha": "b6ab7fb50513099ac34417af65abf64ac80119eb",
+      "size_bytes": 2047,
+      "owning_item": "004",
+      "owning_branch": "item/004-matrix-and-provenance",
+      "source_path": "004_SOURCE_IMAGE_EVIDENCE/004.04_SOURCE_IMAGE_PROVENANCE.md",
+      "source_blob_sha": "e01f291370ff6995a4692980fcfcd417a3ddb01e",
+      "source_pr": "Item004 PR pending",
+      "status": "PENDING_ITEM004_MERGE_AND_READBACK"
+    }
+  ],
+  "pending_source_retirements": [
+    {
+      "file_id": "004.05",
+      "path": "004_SOURCE_IMAGE_EVIDENCE/004.00_PROJECT_REGISTER.json",
+      "old_main_blob_sha": "7a76d0ecf8179c87079a7001cc61c04daa4119aa",
+      "new_path": "004_MATRIX_AND_PROVENANCE/004.05_PROJECT_REGISTER.json",
+      "new_blob_sha": "2b24d80f7c0ce433f0f8485e06d14fd07b1830d0",
+      "owning_item": "004",
+      "status": "PENDING_ITEM004_PR_MERGE_AND_READBACK",
+      "disposition": "PURE_MOVE; PRESERVE BLOB BYTES AND FILE ID"
+    },
+    {
+      "file_id": "004.06",
+      "path": "004_SOURCE_IMAGE_EVIDENCE/004.01_MATRIX_IMAGE.png",
+      "old_main_blob_sha": "07dca544a9f2bf2bf0bd487fc28e433c276d507a",
+      "new_path": "004_MATRIX_AND_PROVENANCE/004.06_MATRIX_IMAGE.png",
+      "new_blob_sha": "07dca544a9f2bf2bf0bd487fc28e433c276d507a",
+      "owning_item": "004",
+      "status": "PENDING_ITEM004_PR_MERGE_AND_READBACK",
+      "disposition": "PURE_MOVE; PRESERVE BLOB BYTES AND FILE ID"
+    },
+    {
+      "file_id": "004.07",
+      "path": "004_SOURCE_IMAGE_EVIDENCE/004.02_IMAGE_EVIDENCE_RECORD.md",
+      "old_main_blob_sha": "aef095bc3495fce2d3f0a1dc65f9db3d37db2062",
+      "new_path": "004_MATRIX_AND_PROVENANCE/004.07_IMAGE_EVIDENCE_RECORD.md",
+      "new_blob_sha": "98c5699c081e4153ef44a5006ec814e78e226c2d",
+      "owning_item": "004",
+      "status": "PENDING_ITEM004_PR_MERGE_AND_READBACK",
+      "disposition": "PURE_MOVE; PRESERVE BLOB BYTES AND FILE ID"
+    },
+    {
+      "file_id": "004.08",
+      "path": "004_SOURCE_IMAGE_EVIDENCE/004.03_MATRIX_TRANSCRIPTION.txt",
+      "old_main_blob_sha": "b34f9f34afc0955a0727702614a51015acc0d15b",
+      "new_path": "004_MATRIX_AND_PROVENANCE/004.08_MATRIX_TRANSCRIPTION.txt",
+      "new_blob_sha": "b7f2b9ed18c6d1806559a5a2900ef8cab16d96c6",
+      "owning_item": "004",
+      "status": "PENDING_ITEM004_PR_MERGE_AND_READBACK",
+      "disposition": "PURE_MOVE; PRESERVE BLOB BYTES AND FILE ID"
+    },
+    {
+      "file_id": "004.09",
+      "path": "004_SOURCE_IMAGE_EVIDENCE/004.04_SOURCE_IMAGE_PROVENANCE.md",
+      "old_main_blob_sha": "e01f291370ff6995a4692980fcfcd417a3ddb01e",
+      "new_path": "004_MATRIX_AND_PROVENANCE/004.09_SOURCE_IMAGE_PROVENANCE.md",
+      "new_blob_sha": "b6ab7fb50513099ac34417af65abf64ac80119eb",
+      "owning_item": "004",
+      "status": "PENDING_ITEM004_PR_MERGE_AND_READBACK",
+      "disposition": "PURE_MOVE; PRESERVE BLOB BYTES AND FILE ID"
     }
   ]
 }
