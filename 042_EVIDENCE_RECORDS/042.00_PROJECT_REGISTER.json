@@ -1,19 +1,31 @@
 {
-  "item": "042",
+  "item": "009",
   "name": "EVIDENCE_RECORDS",
-  "branch": "item/042-evidence-records",
-  "folder": "EVIDENCE_RECORDS",
-  "ownership_rule": "Only this branch owns Item 042 files.",
+  "branch": "item/009-semantic-tester",
+  "folder": "042_EVIDENCE_RECORDS",
+  "ownership_rule": "This evidence register is owned by Item009; only the Item009 branch may change its contents.",
   "purpose": "One uniquely numbered record for every change, CI execution, test result, receipt and review evidence item.",
   "subfolder_policy": "Plain grouping names only; every file inside the subfolder still has an item-specific file ID registered in 001.02.",
-  "file_identifier_rule": "042.FFF — three-digit serial, never reused",
+  "file_identifier_rule": "009.FF — each evidence file has a unique Item009 file ID registered in 001.02.",
   "planned_files": [
     {
       "file_id": "042.001-NN",
       "filename": "EVIDENCE_RECORDS/",
       "path_exception": false,
       "status": "ALLOCATE_UNIQUE_ID_FOR_EACH_CONCRETE_FILE"
+    },
+    {
+      "file_id": "009.30",
+      "filename": "evidence/change_control/CHG-067-item-009-windows-phase1-phase2-baseline.json",
+      "path_exception": true,
+      "status": "ADDED_IN_THIS_PR"
+    },
+    {
+      "file_id": "009.31",
+      "filename": "evidence/windows/009.31_WINDOWS_PHASE1_PHASE2_BASELINE_RECEIPT.md",
+      "path_exception": true,
+      "status": "ADDED_IN_THIS_PR"
     }
   ],
-  "status": "NOT_STARTED — see Item 006 master TODO."
+  "status": "UPDATED — CHG-067 Windows-only TEST_ONLY baseline receipt recorded; Phase 1 43-test lineage and Phase 2 hash-locked requirements evidence recorded; Ubuntu NOT_TESTED; qualification NOT_QUALIFIED."
 }
