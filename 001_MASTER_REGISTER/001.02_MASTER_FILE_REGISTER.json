@@ -3068,6 +3068,27 @@
       "root_readme_file_id": "000.05",
       "root_readme_blob_sha": "81f9c659e6aa7f5b8b645c13b41b17dcc14959fc",
       "status": "PENDING_ITEM000_PR"
+    },
+    "pending_item002_stage_runner": {
+      "file_ids": [
+        "002.13",
+        "002.14",
+        "002.15",
+        "002.16",
+        "002.17",
+        "002.18",
+        "002.19",
+        "002.20",
+        "002.21",
+        "002.22",
+        "002.23",
+        "002.24",
+        "002.25",
+        "002.26",
+        "002.27",
+        "002.28"
+      ],
+      "status": "PENDING_ITEM002_CHG060_PR"
     }
   },
   "fixed_path_exceptions": [
@@ -3424,6 +3445,136 @@
       "owning_branch": "item/000-project-foundation",
       "path_exception": true,
       "status": "PENDING_ITEM000_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "002.13",
+      "path": "002_PROJECT_INSTRUCTIONS/002.13_STAGE_00_ARCHIVE.ps1",
+      "blob_sha": "5ca705a00fb5fcb3f87df70f9d2358e2c39ab6e8",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "status": "PENDING_ITEM002_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "002.14",
+      "path": "002_PROJECT_INSTRUCTIONS/002.14_STAGE_01_HISTORY_AUDIT.ps1",
+      "blob_sha": "35919dbf5b746f00e20f09c637f5985d5bfececa",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "status": "PENDING_ITEM002_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "002.15",
+      "path": "002_PROJECT_INSTRUCTIONS/002.15_STAGE_02_FOUNDATION.ps1",
+      "blob_sha": "161bcffeacee4478f61ad704dcd51093916e531a",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "status": "PENDING_ITEM002_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "002.16",
+      "path": "002_PROJECT_INSTRUCTIONS/002.16_STAGE_03_PLATFORM.ps1",
+      "blob_sha": "1d89ebc42c41a5b34083501cd75b55bd1a62fd2a",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "status": "PENDING_ITEM002_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "002.17",
+      "path": "002_PROJECT_INSTRUCTIONS/002.17_STAGE_04_CONTROLLED_ARTEFACTS.ps1",
+      "blob_sha": "68edd226c0bccad9ceec1cb878f0f3a07db40a61",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "status": "PENDING_ITEM002_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "002.18",
+      "path": "002_PROJECT_INSTRUCTIONS/002.18_STAGE_05_RUNTIME_ARC.ps1",
+      "blob_sha": "8ef13b4ab1f67dc9e01ac60407e6229e6ab14c3d",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "status": "PENDING_ITEM002_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "002.19",
+      "path": "002_PROJECT_INSTRUCTIONS/002.19_STAGE_06_EVIDENCE_DATA.ps1",
+      "blob_sha": "800bff19e4b96c14e338689ae29e0e8b8f56e3ba",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "status": "PENDING_ITEM002_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "002.20",
+      "path": "002_PROJECT_INSTRUCTIONS/002.20_STAGE_07_INTERFACES_MENU_ACTION.ps1",
+      "blob_sha": "d2abd7cd6c39f70ad2d183969bdd87759dfbe42f",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "status": "PENDING_ITEM002_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "002.21",
+      "path": "002_PROJECT_INSTRUCTIONS/002.21_STAGE_08_SEMANTIC_TESTER.ps1",
+      "blob_sha": "6e9cd884f7d0359c6a1a876ab5e7c973583878c3",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "status": "PENDING_ITEM002_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "002.22",
+      "path": "002_PROJECT_INSTRUCTIONS/002.22_STAGE_09_SOURCE_MIGRATION.ps1",
+      "blob_sha": "736d3ede287ecfee8187c1f8f3b126067cd4d187",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "status": "PENDING_ITEM002_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "002.23",
+      "path": "002_PROJECT_INSTRUCTIONS/002.23_STAGE_10_FINAL_VERIFY.ps1",
+      "blob_sha": "e00cf8410c26eef186a70ee9288529ae3999749c",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "status": "PENDING_ITEM002_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "002.24",
+      "path": "002_PROJECT_INSTRUCTIONS/002.24_MAIN_RULESET.json",
+      "blob_sha": "d2e852b9928a0e4036ea4fd702fab0c3c739e144",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "status": "PENDING_ITEM002_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "002.25",
+      "path": "002_PROJECT_INSTRUCTIONS/002.25_RULESET_OWNER_CONFIGURATION.md",
+      "blob_sha": "5771207244b28a875782bf707a9228ec40740890",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "status": "PENDING_ITEM002_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "002.26",
+      "path": "002_PROJECT_INSTRUCTIONS/002.26_REPOSITORY_HISTORY_VALIDATOR.py",
+      "blob_sha": "549f6eb9e770fb238ec9c9894761f6c241c512d7",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "status": "PENDING_ITEM002_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "002.27",
+      "path": "evidence/change_control/CHG-060-item-002-stage-runner-and-ruleset.json",
+      "blob_sha": "4dad7f673f3f4644d62da92d94395bb10be41ef7",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "path_exception": true,
+      "status": "PENDING_ITEM002_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "002.28",
+      "path": ".github/workflows/002.28_STAGE_STATIC_VALIDATION.yml",
+      "blob_sha": "d44f36b21bcbfc0b720dcfe6224715de376d2378",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "path_exception": true,
+      "status": "PENDING_ITEM002_PR_MERGE_AND_READBACK"
     }
   ],
   "pending_merge_files_status": "PENDING_PR180; NOT_COUNTED AS CURRENT_MAIN_BLOB; UPDATE CURRENT_TREE_FILES ONLY AFTER MAIN MERGE READBACK",
@@ -3431,14 +3582,14 @@
     {
       "file_id": "002.00",
       "path": "002_PROJECT_INSTRUCTIONS/002.00_PROJECT_REGISTER.json",
-      "old_main_blob_sha": "7c3d27c6fc88dfe68b0485d85675ea8d8c4d6693",
-      "candidate_blob_sha": "1b98489f5475773e5ba237eed266dc74e13a0ee9",
+      "old_main_blob_sha": "8b37e7c7d81d0931a17651d77cf1ec18ddeb3bea",
+      "candidate_blob_sha": "f254152b4ef4cb9f5f9db7cf7abd1583e43745db",
       "candidate_size_bytes": 2041,
       "owner_item": "002",
       "owner_branch": "item/002-project-instructions",
       "candidate_branch_head": "2a3427c09fd2499a1ffc2068d4530244385a5351",
       "source_pr": 181,
-      "status": "PENDING_PR181_MERGE_AND_READBACK",
+      "status": "PENDING_ITEM002_CHG060_PR_MERGE_AND_READBACK",
       "owning_item": "002",
       "owning_branch": "item/002-project-instructions"
     },
