@@ -23,7 +23,7 @@
     "PR #173 and PRs #175–#177 exact-head CI read-backs",
     "main ruleset 30653722 read-back"
   ],
-  "change_summary": "Refresh Item006 master TODO, capability assessment, release gates and missing-input register with current owner-directed work, exact PR-head CI evidence and blockers. Future required STEST platforms are Ubuntu + Windows only; macOS has been removed from the active matrix by owner direction dated 2026-12-28.",
+  "change_summary": "Refresh Item006 master TODO, capability assessment, release gates and missing-input register with current owner-directed work, exact PR-head CI evidence and blockers. Future required STEST platforms are Ubuntu + Windows only; macOS has been removed from the active matrix by owner direction dated 2026-12-28. Current execution read-back includes PR180 Item030 menu/ACC/DAGRE design consolidation, 84 refs, 82 source-pending file rows and exact PR175–180 status distinctions.",
   "companion_record_matrix": {
     "000": {
       "status": "NOT_AFFECTED",
@@ -147,7 +147,63 @@
     "pr179_head": "8897797aa77f9008c581c292df59bb3a4e8a52fa",
     "pr179_change_control_run": 52251925269,
     "pr179_change_control": "SUCCESS",
-    "current_correction_prs_change_control": "SUCCESS_ON_EXACT_HEADS_PR175_TO_PR179"
+    "current_correction_prs_change_control": "SUCCESS_ON_EXACT_HEADS_PR175_TO_PR179",
+    "pr_status_readback": {
+      "175": {
+        "head": "f1d80feff001aad25f0d4fe814a942116b9b75f9",
+        "change_control": "SUCCESS",
+        "stest_ubuntu": "SUCCESS",
+        "stest_windows": "SUCCESS"
+      },
+      "176": {
+        "head": "818efaae54e6201197f2a21546048cb9d83019d3",
+        "change_control": "QUEUED"
+      },
+      "177": {
+        "head": "e13c4a5753dfccb672bf392d1ee1285cce043c7f",
+        "change_control": "SUCCESS"
+      },
+      "178": {
+        "head": "7a040bc9d46d6fa56d17e8916ff9b1249e6113e2",
+        "change_control": "SUCCESS"
+      },
+      "179": {
+        "head": "741959a62f273bac50bb9c03a7c15bfde724a871",
+        "change_control": "QUEUED"
+      },
+      "180": {
+        "head": "01c982f99470384594117e91080169fd72b053a9",
+        "change_control": "SUCCESS"
+      }
+    },
+    "branch_snapshot": {
+      "total": 84,
+      "main": 1,
+      "permanent_item": 43,
+      "temporary_correction": 4,
+      "legacy": 36
+    },
+    "candidate_master_file_register": {
+      "live_blobs": 161,
+      "unique_file_ids": 161,
+      "canonical_controlled": 79,
+      "source_pending": 82
+    },
+    "old_branch_inventory": {
+      "branch_refs": 36,
+      "distinct_trees": 33,
+      "path_blob_pairs": 305,
+      "unique_paths": 189,
+      "static_code_blobs_triaged": 37,
+      "non_code_blobs_pending": 233
+    },
+    "item030": {
+      "standard": "030.01",
+      "source_pr": 39,
+      "consolidation_pr": 180,
+      "implementation": "NOT_STARTED",
+      "tests": "NOT_TESTED"
+    }
   },
   "side_effects": [
     "Refreshes Item006 TODO and capability status using exact GitHub evidence.",
