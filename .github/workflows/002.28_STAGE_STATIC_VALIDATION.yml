@@ -1,0 +1,108 @@
+# File identity: 002.28
+# Owner: Item 002 — item/002-project-instructions
+# Purpose: syntax/CLI checks and chronological history audit on Ubuntu and Windows.
+name: Item 002 stage static validation
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "002_PROJECT_INSTRUCTIONS/002.13_STAGE_*.ps1"
+      - "002_PROJECT_INSTRUCTIONS/002.14_STAGE_*.ps1"
+      - "002_PROJECT_INSTRUCTIONS/002.15_STAGE_*.ps1"
+      - "002_PROJECT_INSTRUCTIONS/002.16_STAGE_*.ps1"
+      - "002_PROJECT_INSTRUCTIONS/002.17_STAGE_*.ps1"
+      - "002_PROJECT_INSTRUCTIONS/002.18_STAGE_*.ps1"
+      - "002_PROJECT_INSTRUCTIONS/002.19_STAGE_*.ps1"
+      - "002_PROJECT_INSTRUCTIONS/002.20_STAGE_*.ps1"
+      - "002_PROJECT_INSTRUCTIONS/002.21_STAGE_*.ps1"
+      - "002_PROJECT_INSTRUCTIONS/002.22_STAGE_*.ps1"
+      - "002_PROJECT_INSTRUCTIONS/002.23_STAGE_*.ps1"
+      - "002_PROJECT_INSTRUCTIONS/002.24_MAIN_RULESET.json"
+      - "002_PROJECT_INSTRUCTIONS/002.26_REPOSITORY_HISTORY_VALIDATOR.py"
+      - ".github/workflows/002.28_STAGE_STATIC_VALIDATION.yml"
+  push:
+    branches:
+      - item/002-project-instructions
+    paths:
+      - "002_PROJECT_INSTRUCTIONS/002.13_STAGE_*.ps1"
+      - "002_PROJECT_INSTRUCTIONS/002.14_STAGE_*.ps1"
+      - "002_PROJECT_INSTRUCTIONS/002.15_STAGE_*.ps1"
+      - "002_PROJECT_INSTRUCTIONS/002.16_STAGE_*.ps1"
+      - "002_PROJECT_INSTRUCTIONS/002.17_STAGE_*.ps1"
+      - "002_PROJECT_INSTRUCTIONS/002.18_STAGE_*.ps1"
+      - "002_PROJECT_INSTRUCTIONS/002.19_STAGE_*.ps1"
+      - "002_PROJECT_INSTRUCTIONS/002.20_STAGE_*.ps1"
+      - "002_PROJECT_INSTRUCTIONS/002.21_STAGE_*.ps1"
+      - "002_PROJECT_INSTRUCTIONS/002.22_STAGE_*.ps1"
+      - "002_PROJECT_INSTRUCTIONS/002.23_STAGE_*.ps1"
+      - "002_PROJECT_INSTRUCTIONS/002.24_MAIN_RULESET.json"
+      - "002_PROJECT_INSTRUCTIONS/002.26_REPOSITORY_HISTORY_VALIDATOR.py"
+      - ".github/workflows/002.28_STAGE_STATIC_VALIDATION.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: item002-stage-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  static-validation:
+    name: Item002 static validation (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - name: Checkout complete history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Fetch main history
+        shell: pwsh
+        run: git fetch origin +refs/heads/main:refs/remotes/origin/main
+      - name: Compile repository validator
+        shell: pwsh
+        run: python -m py_compile 002_PROJECT_INSTRUCTIONS/002.26_REPOSITORY_HISTORY_VALIDATOR.py
+      - name: Parse importable ruleset JSON
+        shell: pwsh
+        run: |
+          python -m json.tool 002_PROJECT_INSTRUCTIONS/002.24_MAIN_RULESET.json > $null
+          if ($LASTEXITCODE -ne 0) { throw "Ruleset JSON syntax failed." }
+      - name: Parse all stage PowerShell scripts
+        shell: pwsh
+        run: |
+          $files = Get-ChildItem 002_PROJECT_INSTRUCTIONS -Filter "002.*_STAGE_*.ps1"
+          if ($files.Count -ne 11) { throw "Expected 11 stage scripts; found $($files.Count)." }
+          foreach ($file in $files) {
+            $tokens = $null
+            $errors = $null
+            [System.Management.Automation.Language.Parser]::ParseFile($file.FullName, [ref]$tokens, [ref]$errors) | Out-Null
+            if ($errors.Count -gt 0) {
+              $errors | ForEach-Object { Write-Error "$($file.Name): $_" }
+              throw "PowerShell parse failed for $($file.Name)"
+            }
+            Write-Output "POWERSHELL_PARSE_PASS=$($file.Name)"
+          }
+      - name: Run chronological main-history audit
+        shell: pwsh
+        run: |
+          $receipt = Join-Path $env:RUNNER_TEMP "history-audit.json"
+          python 002_PROJECT_INSTRUCTIONS/002.26_REPOSITORY_HISTORY_VALIDATOR.py --repo-root . --mode history --receipt $receipt
+          if ($LASTEXITCODE -ne 0) { throw "History audit failed to execute." }
+          $result = Get-Content $receipt -Raw | ConvertFrom-Json
+          Write-Output "HISTORY_AUDIT_EXECUTION=PASS"
+          Write-Output "HISTORICAL_INVARIANT_RESULT=$($result.historical_invariant_result)"
+          Write-Output "COMMITS_EXAMINED=$($result.commits_examined)"
+      - name: Upload audit receipt
+        uses: actions/upload-artifact@v4
+        with:
+          name: item002-history-audit-${{ matrix.os }}
+          path: ${{ runner.temp }}/history-audit.json
+          if-no-files-found: error
