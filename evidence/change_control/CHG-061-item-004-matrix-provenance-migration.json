@@ -6,7 +6,7 @@
   "repository": "RalphCraythorne/Axi0mPr1me",
   "target_branch": "main",
   "working_branch": "item/004-matrix-and-provenance",
-  "base_commit": "8b428771271db83d2f943f2cc58a55b046155463",
+  "base_commit": "8afad7378d5d30ece80226ac843fd4577feed6d8",
   "declared_changed_paths": [
     "004_MATRIX_AND_PROVENANCE/004.05_PROJECT_REGISTER.json",
     "004_MATRIX_AND_PROVENANCE/004.06_MATRIX_IMAGE.png",
@@ -153,7 +153,11 @@
     "current_pr_base": "8b428771271db83d2f943f2cc58a55b046155463",
     "item005_change": "NOT_AFFECTED; ITEM005 CONTENT UNCHANGED",
     "content_review": "RECORDED; seven changed paths exactly match the manifest. Matrix image Git blob is byte-identical; image visual verification and transcription semantic validation remain NOT_TESTED. Text path/identifier updates are intentional. Item005 remains untouched.",
-    "merge_label": "owner-directed merge, review not independent"
+    "merge_label": "owner-directed merge, review not independent",
+    "manifest_base_commit_updated_to": "8afad7378d5d30ece80226ac843fd4577feed6d8",
+    "main_sha_at_manifest_refresh": "8afad7378d5d30ece80226ac843fd4577feed6d8",
+    "prior_manifest_base_commit": "8b428771271db83d2f943f2cc58a55b046155463",
+    "base_refresh_reason": "PR187 was rebased by a non-force merge of main after PR186 merged. Exact target paths and seven-file scope are unchanged."
   },
   "source_file_map": [
     {
