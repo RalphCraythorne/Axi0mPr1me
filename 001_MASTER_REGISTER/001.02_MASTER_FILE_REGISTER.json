@@ -1162,7 +1162,7 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": "2584e755a71cd5472f573c5e5f0624b346857e75",
-      "size_bytes": 140396,
+      "size_bytes": 140471,
       "status": "CANONICAL",
       "next_action": "KEEP; self blob SHA intentionally not embedded. Verify from post-merge Git tree.",
       "candidate_target_file_id": null,
@@ -1174,8 +1174,8 @@
       "file_id": "001.03",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "5a13724eaac69e912085638f1502598ab9351135",
-      "size_bytes": 518647,
+      "blob_sha": "c604eaa0739070d57e8d6e9b8a7cc31cda34bba9",
+      "size_bytes": 518622,
       "status": "CANONICAL",
       "next_action": "KEEP",
       "candidate_target_file_id": null,
@@ -3217,14 +3217,15 @@
     {
       "file_id": "002.07",
       "path": "evidence/change_control/CHG-054-item-002-common-control-consolidation.json",
-      "blob_sha": "24eb87dd894a862b160dc6911561a95e61758c0d",
-      "size_bytes": 6760,
+      "blob_sha": "04d409618c34e9f1a5867f501538a206b7a892f2",
+      "size_bytes": 7870,
       "owning_item": "002",
       "owning_branch": "item/002-project-instructions",
       "source_pr": 181,
       "status": "PENDING_PR181_MERGE_AND_POST_MERGE_READBACK",
       "path_exception": true,
-      "note": "Fixed-path change-control manifest. File ID is 002.07 because the manifest is owned by the Item002 change/operating-rules PR; do not assign it to Item042 merely because it resides under evidence/change_control."
+      "note": "Fixed-path change-control manifest. File ID is 002.07 because the manifest is owned by the Item002 change/operating-rules PR; do not assign it to Item042 merely because it resides under evidence/change_control.",
+      "candidate_branch_head": "2a3427c09fd2499a1ffc2068d4530244385a5351"
     }
   ],
   "pending_merge_files_status": "PENDING_PR180; NOT_COUNTED AS CURRENT_MAIN_BLOB; UPDATE CURRENT_TREE_FILES ONLY AFTER MAIN MERGE READBACK",
@@ -3237,7 +3238,7 @@
       "candidate_size_bytes": 2041,
       "owner_item": "002",
       "owner_branch": "item/002-project-instructions",
-      "candidate_branch_head": "0abc50699188584919efbc93fc92ed93d1305bc0",
+      "candidate_branch_head": "2a3427c09fd2499a1ffc2068d4530244385a5351",
       "source_pr": 181,
       "status": "PENDING_PR181_MERGE_AND_POST_MERGE_READBACK"
     },
@@ -3249,7 +3250,7 @@
       "candidate_size_bytes": 6285,
       "owner_item": "002",
       "owner_branch": "item/002-project-instructions",
-      "candidate_branch_head": "0abc50699188584919efbc93fc92ed93d1305bc0",
+      "candidate_branch_head": "2a3427c09fd2499a1ffc2068d4530244385a5351",
       "source_pr": 181,
       "status": "PENDING_PR181_MERGE_AND_POST_MERGE_READBACK"
     },
@@ -3261,7 +3262,7 @@
       "candidate_size_bytes": 5471,
       "owner_item": "002",
       "owner_branch": "item/002-project-instructions",
-      "candidate_branch_head": "0abc50699188584919efbc93fc92ed93d1305bc0",
+      "candidate_branch_head": "2a3427c09fd2499a1ffc2068d4530244385a5351",
       "source_pr": 181,
       "status": "PENDING_PR181_MERGE_AND_POST_MERGE_READBACK"
     },
@@ -3273,7 +3274,7 @@
       "candidate_size_bytes": 5291,
       "owner_item": "002",
       "owner_branch": "item/002-project-instructions",
-      "candidate_branch_head": "0abc50699188584919efbc93fc92ed93d1305bc0",
+      "candidate_branch_head": "2a3427c09fd2499a1ffc2068d4530244385a5351",
       "source_pr": 181,
       "status": "PENDING_PR181_MERGE_AND_POST_MERGE_READBACK"
     }
