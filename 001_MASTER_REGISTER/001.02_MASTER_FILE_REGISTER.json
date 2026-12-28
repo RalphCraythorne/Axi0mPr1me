@@ -1162,7 +1162,7 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": "2584e755a71cd5472f573c5e5f0624b346857e75",
-      "size_bytes": 140471,
+      "size_bytes": 144356,
       "status": "CANONICAL",
       "next_action": "KEEP; self blob SHA intentionally not embedded. Verify from post-merge Git tree.",
       "candidate_target_file_id": null,
@@ -1186,8 +1186,8 @@
       "file_id": "001.04",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "9c1d28ac585b382ea2e5a76634a4ef82e0806e1b",
-      "size_bytes": 36899,
+      "blob_sha": "078edfa55c2289523b987590f32d8c4ca3745fba",
+      "size_bytes": 38286,
       "status": "CANONICAL",
       "next_action": "KEEP",
       "candidate_target_file_id": null,
@@ -2425,10 +2425,10 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "d65be1d200db3b672f439846e2651c8981c2abe5",
       "size_bytes": 2087,
-      "status": "SOURCE_OR_MIGRATION_PENDING",
-      "next_action": "MERGE_OWNER_DECISIONS",
-      "candidate_target_file_id": "005.04",
-      "candidate_target_path": "005_CHANGE_AND_REVIEW_CONTROL/005.04_OWNER_DECISION_REGISTER.csv"
+      "status": "SOURCE_MERGED_IN_PR177_PENDING_MERGE",
+      "next_action": "Content copied into canonical 005.06 with O-01…O-13 preserved as OD-LEGACY records; remove this legacy path in PR177 and retire ID 005.04 only after merge/read-back.",
+      "candidate_target_file_id": "005.06",
+      "candidate_target_path": "005_CHANGE_AND_REVIEW_CONTROL/005.06_OWNER_DECISION_REGISTER.csv"
     },
     {
       "path": "docs/phase2/RECONCILIATION_AND_AMENDMENT_REGISTER.md",
@@ -3009,6 +3009,24 @@
         ],
         "manifest_blob_sha": "24eb87dd894a862b160dc6911561a95e61758c0d",
         "status": "OPEN_PENDING_CHANGE_CONTROL_AND_REVIEW"
+      },
+      "pr177": {
+        "branch": "item/005-change-and-review-control-correction",
+        "head_sha": "b5ed82ba04667cfba24b2a802692c3c4b1a44065",
+        "new_file_ids": [
+          "005.05",
+          "005.06",
+          "005.07"
+        ],
+        "modified_file_ids": [
+          "005.00",
+          "005.01"
+        ],
+        "retired_source_file_ids": [
+          "005.04"
+        ],
+        "pending_source_removal_path": "docs/phase2/OPEN_DECISION_REGISTER.csv",
+        "status": "PENDING_PR177_CI_REVIEW_MERGE_AND_POST_MERGE_READBACK"
       }
     }
   },
@@ -3052,6 +3070,11 @@
       "file_id": "033.03",
       "path": "tests/test_phase1.py",
       "reason": "Existing test discovery path; may be renamed after runner validation"
+    },
+    {
+      "file_id": "005.07",
+      "path": "evidence/change_control/CHG-050-item-005-owner-decisions.json",
+      "reason": "Item005 owner decision/change allocation PR manifest; fixed GitHub evidence path registered as Item005.07."
     }
   ],
   "canonical_and_source_file_ids_assigned": true,
@@ -3226,6 +3249,37 @@
       "path_exception": true,
       "note": "Fixed-path change-control manifest. File ID is 002.07 because the manifest is owned by the Item002 change/operating-rules PR; do not assign it to Item042 merely because it resides under evidence/change_control.",
       "candidate_branch_head": "2a3427c09fd2499a1ffc2068d4530244385a5351"
+    },
+    {
+      "file_id": "005.05",
+      "path": "005_CHANGE_AND_REVIEW_CONTROL/005.05_CHANGE_ID_ALLOCATION.csv",
+      "blob_sha": "18998345deec15a0ce77881f9f93605d07c5723b",
+      "size_bytes": 2148,
+      "owning_item": "005",
+      "owning_branch": "item/005-change-and-review-control-correction",
+      "source_pr": 177,
+      "status": "PENDING_PR177_MERGE_AND_POST_MERGE_READBACK"
+    },
+    {
+      "file_id": "005.06",
+      "path": "005_CHANGE_AND_REVIEW_CONTROL/005.06_OWNER_DECISION_REGISTER.csv",
+      "blob_sha": "99982e616fa4d704234b52933c47ac1ee142be2f",
+      "size_bytes": 11081,
+      "owning_item": "005",
+      "owning_branch": "item/005-change-and-review-control-correction",
+      "source_pr": 177,
+      "status": "PENDING_PR177_MERGE_AND_POST_MERGE_READBACK"
+    },
+    {
+      "file_id": "005.07",
+      "path": "evidence/change_control/CHG-050-item-005-owner-decisions.json",
+      "blob_sha": "a9c4ed828e52acc68da1fa66dba825594c368baf",
+      "size_bytes": 6434,
+      "owning_item": "005",
+      "owning_branch": "item/005-change-and-review-control-correction",
+      "source_pr": 177,
+      "status": "PENDING_PR177_MERGE_AND_POST_MERGE_READBACK",
+      "path_exception": true
     }
   ],
   "pending_merge_files_status": "PENDING_PR180; NOT_COUNTED AS CURRENT_MAIN_BLOB; UPDATE CURRENT_TREE_FILES ONLY AFTER MAIN MERGE READBACK",
@@ -3277,7 +3331,55 @@
       "candidate_branch_head": "2a3427c09fd2499a1ffc2068d4530244385a5351",
       "source_pr": 181,
       "status": "PENDING_PR181_MERGE_AND_POST_MERGE_READBACK"
+    },
+    {
+      "file_id": "005.00",
+      "path": "005_CHANGE_AND_REVIEW_CONTROL/005.00_PROJECT_REGISTER.json",
+      "old_main_blob_sha": "af01e5880cf880be277bb776ed35194b51b7c3df",
+      "candidate_blob_sha": "fe5659b58cd144e27fc5b5e363aaa4771b138a3c",
+      "candidate_size_bytes": 1915,
+      "owning_item": "005",
+      "owning_branch": "item/005-change-and-review-control-correction",
+      "source_pr": 177,
+      "status": "PENDING_PR177_MERGE_AND_POST_MERGE_READBACK"
+    },
+    {
+      "file_id": "005.01",
+      "path": "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
+      "old_main_blob_sha": "ee6aa5e9be1e3daf01ac556912d7ccb44e0f3601",
+      "candidate_blob_sha": "99c82a61070200575fbe1916ba0f98f3273471a5",
+      "candidate_size_bytes": 15663,
+      "owning_item": "005",
+      "owning_branch": "item/005-change-and-review-control-correction",
+      "source_pr": 177,
+      "status": "PENDING_PR177_MERGE_AND_POST_MERGE_READBACK"
     }
   ],
-  "pending_merge_updates_status": "CANDIDATE_BLOBS_TRACKED_SEPARATELY; DO_NOT_OVERWRITE_CURRENT_MAIN_BLOB_ROWS UNTIL OWNER PR MERGES"
+  "pending_merge_updates_status": "CANDIDATE_BLOBS_TRACKED_SEPARATELY; DO_NOT_OVERWRITE_CURRENT_MAIN_BLOB_ROWS UNTIL OWNER PR MERGES",
+  "pending_source_retirements": [
+    {
+      "file_id": "005.04",
+      "source_path": "docs/phase2/OPEN_DECISION_REGISTER.csv",
+      "source_blob_sha": "d65be1d200db3b672f439846e2651c8981c2abe5",
+      "destination_file_id": "005.06",
+      "destination_path": "005_CHANGE_AND_REVIEW_CONTROL/005.06_OWNER_DECISION_REGISTER.csv",
+      "destination_blob_sha": "99982e616fa4d704234b52933c47ac1ee142be2f",
+      "source_decision_ids": [
+        "O-01",
+        "O-02",
+        "O-03",
+        "O-04",
+        "O-05",
+        "O-06",
+        "O-07",
+        "O-08",
+        "O-09",
+        "O-10",
+        "O-11",
+        "O-12",
+        "O-13"
+      ],
+      "status": "DELETE_IN_PR177_CANDIDATE; RETIRE_ID_ONLY_AFTER_MERGE_AND_READBACK"
+    }
+  ]
 }
