@@ -5,8 +5,8 @@
   "project_id": "AXIOMPRIME",
   "repository": "RalphCraythorne/Axi0mPr1me",
   "target_branch": "main",
-  "working_branch": "item/005-change-and-review-control-correction",
-  "base_commit": "577b72380cd016c43a5d31d457c04e371b15a6bc",
+  "working_branch": "item/005-change-and-review-control",
+  "base_commit": "8b428771271db83d2f943f2cc58a55b046155463",
   "declared_changed_paths": [
     "005_CHANGE_AND_REVIEW_CONTROL/005.00_PROJECT_REGISTER.json",
     "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
@@ -66,17 +66,17 @@
   },
   "register_followups": {
     "001": {
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
-      "branch": "item/001-master-register-correction",
-      "head_sha": "eec8141cd30eeac29a56d864d15697f53b1391b2"
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/187",
+      "branch": "item/001-master-register",
+      "head_sha": "e307cc8e487aa3d70916e44ffbab3de81e800c9f"
     }
   },
   "validation": {
-    "owner_decisions": "DRAFT_RECORDED",
+    "owner_decisions": "DRAFT_RECORDED; legacy IDs preserved, no decisions invented",
     "s5_design": "NOT_RATIFIED",
     "independent_review": "NOT_TESTED",
     "repository_change_control": "PENDING_EXACT_HEAD_CI",
-    "owner_review": "PENDING_NON_AUTHOR_REVIEW",
+    "owner_review": "OWNER_DIRECTED_MERGE_ALLOWED; INDEPENDENT_REVIEW_NOT_DONE",
     "merge": "NOT_AUTHORIZED",
     "linked_register_followups": {
       "001": {
@@ -126,7 +126,9 @@
     "unified_owner_decision_file": "005.06",
     "legacy_decisions_preserved": 13,
     "legacy_source_removed_in_candidate": true,
-    "source_identity_retirement": "PENDING_POST_MERGE_READBACK"
+    "source_identity_retirement": "PENDING_POST_MERGE_READBACK",
+    "current_permanent_owner_branch": "60ed734a4d7fc1933ee05d6c345ddaeec9c8b97e",
+    "current_main_base": "8b428771271db83d2f943f2cc58a55b046155463"
   },
   "side_effects": [
     "Adds the Item005 change-ID allocator 005.05.",
