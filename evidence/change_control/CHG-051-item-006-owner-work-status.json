@@ -23,7 +23,7 @@
     "PR #173 and PRs #175–#177 exact-head CI read-backs",
     "main ruleset 30653722 read-back"
   ],
-  "change_summary": "Refresh Item006 master TODO, capability assessment, release gates and missing-input register with current owner-directed work, exact PR-head CI evidence and blockers. Future required STEST platforms are Ubuntu + Windows only; macOS has been removed from the active matrix by owner direction dated 2026-12-28. Current execution read-back includes PR180 Item030 menu/ACC/DAGRE design consolidation, 84 refs, 82 source-pending file rows and exact PR175–180 status distinctions.",
+  "change_summary": "Refresh Item006 master TODO, capability assessment, release gates and missing-input register with current owner-directed work, exact PR-head CI evidence and blockers. Future required STEST platforms are Ubuntu + Windows only; macOS has been removed from the active matrix by owner direction dated 2026-12-28. Current execution read-back includes PR180 Item030 menu/ACC/DAGRE design consolidation, 84 refs, 82 source-pending file rows and exact PR175–180 status distinctions. Latest exact-head readback: PRs #175–#179 pass change-control; PR180 exact head 09ffc88565963d91c1865fc6aa5fefaf5e32a523 fails on the old main validator's Item001 in-same-PR requirement; no PR has a non-author review.",
   "companion_record_matrix": {
     "000": {
       "status": "NOT_AFFECTED",
@@ -203,7 +203,39 @@
       "consolidation_pr": 180,
       "implementation": "NOT_STARTED",
       "tests": "NOT_TESTED"
-    }
+    },
+    "latest_pr_head_status": {
+      "175": {
+        "head": "f1d80feff001aad25f0d4fe814a942116b9b75f9",
+        "change_control": "PASS",
+        "stest": [
+          "ubuntu-latest",
+          "windows-latest"
+        ]
+      },
+      "176": {
+        "head": "18ced89da19bf4317e7e4380578b3dcf553b073d",
+        "change_control": "PASS"
+      },
+      "177": {
+        "head": "e13c4a5753dfccb672bf392d1ee1285cce043c7f",
+        "change_control": "PASS"
+      },
+      "178": {
+        "head": "fd81a845197623246d2517264e1efee4ab9d304e",
+        "change_control": "PASS"
+      },
+      "179": {
+        "head": "741959a62f273bac50bb9c03a7c15bfde724a871",
+        "change_control": "PASS"
+      },
+      "180": {
+        "head": "09ffc88565963d91c1865fc6aa5fefaf5e32a523",
+        "change_control": "FAIL_OLD_MAIN_WORKFLOW_REQUIRES_ITEM001_IN_SAME_PR"
+      }
+    },
+    "non_author_reviews": 0,
+    "merge_status": "OPEN_NOT_MERGED"
   },
   "side_effects": [
     "Refreshes Item006 TODO and capability status using exact GitHub evidence.",
