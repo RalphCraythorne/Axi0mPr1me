@@ -9042,11 +9042,11 @@
           "c671b6fe19c03a13f6bbe7f1a96d9b6346b83314"
         ],
         "main_path_exists": true,
-        "content_review_status": "CONTENT_CONSOLIDATED_TO_030.01_PENDING_REVIEW_AND_MERGE",
+        "content_review_status": "CONSOLIDATED_TO_030.01_PENDING_REVIEW_AND_MERGE",
         "destination_file_id": "030.01",
         "destination_path": "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md",
         "drop_reason": null,
-        "disposition": "MERGE_DESIGN_CONTENT_ONLY; DO_NOT_CREATE_MAIN_ITEM051; RETAIN_SOURCE_BRANCH_UNTIL_OTHER_FILES_DISPOSED"
+        "disposition": "MERGE_DESIGN_CONTENT_ONLY; SOURCE_BRANCH RETAINED UNTIL REMAINING FILES DISPOSED"
       },
       {
         "path": "051.00_PROJECT_REGISTER.json",
@@ -12125,5 +12125,25 @@
       "head_sha": "0c1c352d0a12bdfd09ef8398c039368d213e2d0c",
       "status": "TEMPORARY_OWNER_CORRECTION_BRANCH; NOT_A_PERMANENT_ITEM_BRANCH"
     }
-  ]
+  ],
+  "legacy_root_source_file_reconciliation": {
+    "source": "MAIN-ROOT-051-MENU-STANDARD",
+    "source_path": "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
+    "source_blob_sha": "cad52b47952eee3de7b931b66afbe076b30a84a5",
+    "source_file_id": "039.58",
+    "source_owner": "039",
+    "source_bytes": 29697,
+    "destination_file_id": "030.01",
+    "destination_path": "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md",
+    "destination_blob_sha": "f9daa57f8ff3ade34ed997ffac38e269e2d25a9d",
+    "destination_pr": 180,
+    "comparison": {
+      "old_main_line_count": 496,
+      "later_source_line_count": 867,
+      "old_main_nonblank_lines_absent_from_later_source": 0,
+      "result": "All old main root document lines are present in the later PR39 source; later source contains added ACC/DAGRE material. Destination 030.01 is derived from the later source and corrects ownership references."
+    },
+    "disposition": "REMOVE_LEGACY_ROOT_COPY_AFTER_PR180_MERGE; CONTENT_CONSOLIDATED_INTO_030.01; RETIRE_SOURCE_ID_039.58_AFTER_READBACK",
+    "status": "PENDING_PR180_MERGE_AND_POST_MERGE_READBACK"
+  }
 }
