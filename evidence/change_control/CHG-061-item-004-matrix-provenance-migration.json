@@ -132,6 +132,11 @@
     "current_pr_file_list": [
       "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
       "evidence/change_control/CHG-062-item-001-item004-pathmap.json"
+    ],
+    "current_pr_head": "e307cc8e487aa3d70916e44ffbab3de81e800c9f",
+    "current_pr_changed_paths": [
+      "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+      "evidence/change_control/CHG-062-item-001-item004-pathmap.json"
     ]
   },
   "source_file_map": [
