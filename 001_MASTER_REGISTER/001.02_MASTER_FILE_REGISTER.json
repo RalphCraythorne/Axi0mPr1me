@@ -27,7 +27,7 @@
     "fail_on_invalid_owner": true,
     "fail_on_file_path_mismatch": true
   },
-  "source_inventory_status": "167 current main blobs are registered with unique IDs. Item 004 image evidence was migrated in PR #167 with exact Git blob identity preserved for the image and transcription. 53 other source files remain pending content reconciliation.",
+  "source_inventory_status": "167 current tracked blobs have unique IDs. ACTION old source docs were consolidated into 040.01–040.07 in PR #169; old file IDs 040.00 and 040.08 are retired and will not be reused. 53 other source files remain pending reconciliation.",
   "source_inventory": [
     {
       "source_path": ".github/workflows/phase2-testonly.yml",
@@ -1041,10 +1041,10 @@
   "register_state": "CURRENT_MAIN_TREE_WITH_CANONICAL_AND_SOURCE_IDENTITIES",
   "live_main_snapshot": {
     "branch": "main",
-    "commit": "d09fa90fda89aab6f23baa1abcae3792a34d4574",
-    "tree_sha": "2c9a42c442e322e9a5183742f5d58d030a2e559d",
+    "commit": "447a3d7e6fd88388f05bb56d7b23eb0e5f19c4cf",
+    "tree_sha": "adf977f04ce7d27dd08e8f8ad016b06cd65debb2",
     "recursive_tree_complete": true,
-    "tree_entry_count": 233,
+    "tree_entry_count": 232,
     "blob_count": 167
   },
   "current_tree_files": [
@@ -1162,12 +1162,12 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": null,
-      "size_bytes": 131274,
+      "size_bytes": 131348,
       "status": "CANONICAL",
       "next_action": "KEEP",
       "candidate_target_file_id": null,
       "candidate_target_path": null,
-      "blob_sha_status": "SELF_HASH_NOT_EMBEDDED; verify exact blob SHA from live Git tree"
+      "blob_sha_status": "SELF_HASH_NOT_EMBEDDED; verify against live Git tree"
     },
     {
       "path": "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
@@ -2106,18 +2106,6 @@
       "candidate_target_path": null
     },
     {
-      "path": "040_ACTION/040.00_PROJECT_REGISTER.json",
-      "file_id": "040.00",
-      "owning_item": "040",
-      "owning_branch": "item/040-action",
-      "blob_sha": "a4a3075920375be23e0d65ee5f7a99c122d4b56a",
-      "size_bytes": 1647,
-      "status": "CANONICAL",
-      "next_action": "KEEP",
-      "candidate_target_file_id": null,
-      "candidate_target_path": null
-    },
-    {
       "path": "040_PRIME_V7_0_1_RECEIPT_VERIFIER.py",
       "file_id": "039.29",
       "owning_item": "039",
@@ -2296,78 +2284,6 @@
       "next_action": "NORMALISE_TO_CSV",
       "candidate_target_file_id": "039.02",
       "candidate_target_path": "039_SOURCE_INTEGRATION_AND_MIGRATION/039.02_SOURCE_INVENTORY.csv"
-    },
-    {
-      "path": "_A_C_T_I_O_N_/00_MASTER_INDEX.md",
-      "file_id": "040.02",
-      "owning_item": "040",
-      "owning_branch": "item/040-action",
-      "blob_sha": "f3b67718308d809135f870d9a912ea033535a256",
-      "size_bytes": 5061,
-      "status": "SOURCE_OR_MIGRATION_PENDING",
-      "next_action": "REWRITE_AND_MOVE",
-      "candidate_target_file_id": "040.02",
-      "candidate_target_path": "040_ACTION/040.02_MASTER_INDEX.md"
-    },
-    {
-      "path": "_A_C_T_I_O_N_/01_FIELDS.md",
-      "file_id": "040.03",
-      "owning_item": "040",
-      "owning_branch": "item/040-action",
-      "blob_sha": "9051a9deca22fdc84fc6b6eb6a956fd2a235a4e9",
-      "size_bytes": 1070,
-      "status": "SOURCE_OR_MIGRATION_PENDING",
-      "next_action": "REWRITE_AND_MOVE",
-      "candidate_target_file_id": "040.03",
-      "candidate_target_path": "040_ACTION/040.03_FIELDS.md"
-    },
-    {
-      "path": "_A_C_T_I_O_N_/02_ENGINES.md",
-      "file_id": "040.04",
-      "owning_item": "040",
-      "owning_branch": "item/040-action",
-      "blob_sha": "7c3548adcad920f5104799f7536ef5ba57424d21",
-      "size_bytes": 2204,
-      "status": "SOURCE_OR_MIGRATION_PENDING",
-      "next_action": "REWRITE_AND_MOVE",
-      "candidate_target_file_id": "040.04",
-      "candidate_target_path": "040_ACTION/040.04_ENGINES.md"
-    },
-    {
-      "path": "_A_C_T_I_O_N_/03_FIRING_ORDER.md",
-      "file_id": "040.05",
-      "owning_item": "040",
-      "owning_branch": "item/040-action",
-      "blob_sha": "abafed51d7d8189f90c81549a1dec3b83ed43323",
-      "size_bytes": 2468,
-      "status": "SOURCE_OR_MIGRATION_PENDING",
-      "next_action": "REWRITE_AND_MOVE",
-      "candidate_target_file_id": "040.05",
-      "candidate_target_path": "040_ACTION/040.05_FIRING_ORDER.md"
-    },
-    {
-      "path": "_A_C_T_I_O_N_/04_MAPPING.md",
-      "file_id": "040.06",
-      "owning_item": "040",
-      "owning_branch": "item/040-action",
-      "blob_sha": "506bcd2fa436b05234042ed33a09a7788e5bd3c1",
-      "size_bytes": 1116,
-      "status": "SOURCE_OR_MIGRATION_PENDING",
-      "next_action": "REWRITE_AND_MOVE",
-      "candidate_target_file_id": "040.06",
-      "candidate_target_path": "040_ACTION/040.06_MAPPING.md"
-    },
-    {
-      "path": "_A_C_T_I_O_N_/MIGRATION_STATUS.md",
-      "file_id": "040.08",
-      "owning_item": "040",
-      "owning_branch": "item/040-action",
-      "blob_sha": "438c807e1330e8ae0fb8ddeea510aedf99079c62",
-      "size_bytes": 264,
-      "status": "SOURCE_OR_MIGRATION_PENDING",
-      "next_action": "MERGE_AND_MOVE",
-      "candidate_target_file_id": "040.08",
-      "candidate_target_path": "040_ACTION/040.08_MIGRATION_STATUS.md"
     },
     {
       "path": "docs/PHASE2_FOUNDATION_0_2_0_GIT_HANDOVER.md",
@@ -3051,9 +2967,89 @@
       "candidate_target_file_id": "039.04_RECONCILIATION_REGISTER.csv",
       "blob_sha": "a274c3f979a2e50a95edce28c36853f1311f7069",
       "size_bytes": 14186
+    },
+    {
+      "path": "040_ACTION/040.02_MASTER_INDEX.md",
+      "file_id": "040.02",
+      "owning_item": "040",
+      "owning_branch": "item/040-action",
+      "blob_sha": "19ca54f38c43161050946f286ef647609b575f60",
+      "size_bytes": 4419,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Consolidated and read back in PR #169",
+      "source_path": "_A_C_T_I_O_N_/00_MASTER_INDEX.md",
+      "source_blob_sha": "f3b67718308d809135f870d9a912ea033535a256"
+    },
+    {
+      "path": "040_ACTION/040.03_FIELDS.md",
+      "file_id": "040.03",
+      "owning_item": "040",
+      "owning_branch": "item/040-action",
+      "blob_sha": "26117c32ea214ee1b2590c9ed9cb898dd83d1693",
+      "size_bytes": 899,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Consolidated and read back in PR #169",
+      "source_path": "_A_C_T_I_O_N_/01_FIELDS.md",
+      "source_blob_sha": "9051a9deca22fdc84fc6b6eb6a956fd2a235a4e9"
+    },
+    {
+      "path": "040_ACTION/040.04_ENGINES.md",
+      "file_id": "040.04",
+      "owning_item": "040",
+      "owning_branch": "item/040-action",
+      "blob_sha": "fca9653788cc4678bda1275aae67bb0777d66d8f",
+      "size_bytes": 1952,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Consolidated and read back in PR #169",
+      "source_path": "_A_C_T_I_O_N_/02_ENGINES.md",
+      "source_blob_sha": "7c3548adcad920f5104799f7536ef5ba57424d21"
+    },
+    {
+      "path": "040_ACTION/040.05_FIRING_ORDER.md",
+      "file_id": "040.05",
+      "owning_item": "040",
+      "owning_branch": "item/040-action",
+      "blob_sha": "1eb1b26a8f0bfb8cee09994a923dac7e48c9106a",
+      "size_bytes": 1362,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Consolidated and read back in PR #169",
+      "source_path": "_A_C_T_I_O_N_/03_FIRING_ORDER.md",
+      "source_blob_sha": "abafed51d7d8189f90c81549a1dec3b83ed43323"
+    },
+    {
+      "path": "040_ACTION/040.06_MAPPING.md",
+      "file_id": "040.06",
+      "owning_item": "040",
+      "owning_branch": "item/040-action",
+      "blob_sha": "6337c04141defad371b1eb417787a90d5b290bf8",
+      "size_bytes": 1265,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Consolidated and read back in PR #169",
+      "source_path": "_A_C_T_I_O_N_/04_MAPPING.md",
+      "source_blob_sha": "506bcd2fa436b05234042ed33a09a7788e5bd3c1"
+    },
+    {
+      "path": "040_ACTION/040.01_PROJECT_REGISTER.json",
+      "file_id": "040.01",
+      "owning_item": "040",
+      "owning_branch": "item/040-action",
+      "blob_sha": "66400a54a6956e1710ebf42a3bac8f2429f98081",
+      "size_bytes": 8119,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Created and read back in PR #169"
+    },
+    {
+      "path": "040_ACTION/040.07_README.md",
+      "file_id": "040.07",
+      "owning_item": "040",
+      "owning_branch": "item/040-action",
+      "blob_sha": "4320f13006ec3b50c6cc18221cda80b1705b0464",
+      "size_bytes": 1225,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Created and read back in PR #169"
     }
   ],
-  "canonical_file_count": 5,
+  "canonical_file_count": 114,
   "legacy_source_file_count": 53,
   "all_live_blobs_accounted": true,
   "validation": {
@@ -3109,5 +3105,21 @@
     }
   ],
   "canonical_and_source_file_ids_assigned": 116,
-  "unassigned_legacy_source_file_count": 50
+  "unassigned_legacy_source_file_count": 50,
+  "retired_file_ids": [
+    {
+      "file_id": "040.00",
+      "old_path": "040_ACTION/040.00_PROJECT_REGISTER.json",
+      "old_blob_sha": "a4a3075920375be23e0d65ee5f7a99c122d4b56a",
+      "disposition": "Generic Item 040 ownership register replaced by 040.01; old file removed.",
+      "retired_in_pr": 169
+    },
+    {
+      "file_id": "040.08",
+      "old_path": "_A_C_T_I_O_N_/MIGRATION_STATUS.md",
+      "old_blob_sha": "438c807e1330e8ae0fb8ddeea510aedf99079c62",
+      "disposition": "Content merged into 040.01; old file removed.",
+      "retired_in_pr": 169
+    }
+  ]
 }
