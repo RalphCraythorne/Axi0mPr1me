@@ -2,59 +2,56 @@
   "change_id": "CHG-047",
   "project_id": "AXIOMPRIME",
   "pr_manifest": true,
-  "working_branch": "item/003-master-system-specification",
+  "working_branch": "item/001-master-register",
   "base_branch": "main",
-  "base_commit": "c3bdd4ab79722a3377f48c1771432160da3d6f14",
+  "base_commit": "577b72380cd016c43a5d31d457c04e371b15a6bc",
   "declared_changed_paths": [
-    "003_MASTER_SYSTEM_SPECIFICATION/003.01_MASTER_SYSTEM_SPECIFICATION.md",
-    "003_MASTER_SYSTEM_SPECIFICATION/003.02_REQUIREMENTS_REGISTER.csv",
-    "003_MASTER_SYSTEM_SPECIFICATION_MSSV1.md",
-    "004_FINDINGS_PROMPTING_MSSV2.md",
-    "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
-    "018_MASTER_SYSTEM_SPECIFICATION_MSSV0.md",
-    "019_MASTER_SYSTEM_SPECIFICATION_PREDECESSOR_MSSV1.md",
-    "020_ARCHITECTURE_DRAFT_ORIGINAL.md",
-    "021_ARCHITECTURE_DRAFT_CORRECTED.md",
-    "043_ARCHITECTURE_REQUIREMENTS_AND_EXTERNAL_AI_REVIEW_PROMPT.md",
-    "evidence/change_control/CHG-047-canonical-specification-consolidation.json",
-    "evidence/change_control/CHG-047-canonical-specification-consolidation.json",
-    "specification-history/02_Axi0mPr1me_MASTER_SPECIFICATION_FINDINGS_PROMOTING_TO_V2.md",
-    "specification-history/03_Axi0mPr1me_MASTER_SPECIFICATION_v2_0_0.md",
-    "specification-history/04_Axi0mPr1me_MASTER_SPECIFICATION_v2_FINDINGS.md"
+    ".github/workflows/repository-change-control.yml",
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+    "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
+    "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
+    "006_PROGRAM_STATUS_AND_TODO/006.01_CAPABILITY_ASSESSMENT.md",
+    "006_PROGRAM_STATUS_AND_TODO/006.02_MASTER_TODO_LIST.md",
+    "006_PROGRAM_STATUS_AND_TODO/006.03_RELEASE_GATES.md",
+    "evidence/change_control/CHG-047-canonical-specification-consolidation.json"
   ],
-  "change_summary": "Consolidate the PRIME technical requirements, architecture corrections and accepted findings into exactly one current specification (003.01) and one permanent requirements register (003.02). Remove separate predecessor/candidate files and the specification-history folder from the live tree.",
+  "change_summary": "CHG-047 corrective follow-up: refresh the current master file and branch registers, correct the stale Item 001 validation path, and record the original PR #173 check failure and current outstanding gates.",
   "companion_record_matrix": {
     "000": {
       "status": "NOT_AFFECTED",
-      "reason": "Project foundation and root navigation do not change."
+      "reason": "Project foundation is unchanged."
     },
     "001": {
       "status": "UPDATED",
-      "reason": "Register update is linked follow-up on item/001-master-register: add 003.01/003.02, retire source-file IDs and refresh exact blob/path/branch records."
+      "reason": "Refresh 001.02 and 001.03 from exact current GitHub tree and branch read-back."
     },
     "002": {
       "status": "NOT_AFFECTED",
-      "reason": "Current operating rules from PR #171 already establish single specification and owner branch model."
+      "reason": "Current operating instructions remain unchanged."
     },
     "005": {
       "status": "UPDATED",
-      "reason": "CHG-047 allocation and rationale are recorded in linked Item 005 change-register update."
+      "reason": "Record original PR #173 merge, exact failed check and corrective disposition."
     },
     "006": {
       "status": "UPDATED",
-      "reason": "The replacement TODO records spec consolidation complete while validation, tests and qualification remain outstanding."
+      "reason": "Refresh TODO, capability assessment and release gates after PR #173."
     },
     "007": {
       "status": "NOT_AFFECTED",
-      "reason": "No reviewer instructions or review submissions are modified by this PR."
+      "reason": "Reviewer instructions unchanged; independent review remains pending."
     },
     "008": {
       "status": "NOT_AFFECTED",
-      "reason": "No independent-review register file is changed in this PR; accepted design findings are integrated into the spec."
+      "reason": "Review register unchanged; no review claimed."
     },
     "009": {
       "status": "NOT_AFFECTED",
-      "reason": "No engine contracts, tests or implementation files change in this PR; specification-to-test traceability is in 003.02 and remains pending."
+      "reason": "Engine contracts and runtime code unchanged; requirement traceability remains incomplete."
+    },
+    "041": {
+      "status": "UPDATED",
+      "reason": "Correct Item 001.02 path validation and support both NNN_ and NNN.FF path forms."
     }
   },
   "validation": {
@@ -67,24 +64,39 @@
     "package_build": "NOT_TESTED",
     "independent_technical_review": "NOT_TESTED",
     "owner_ratification": "PENDING_OWNER_REVIEW",
-    "requirements_register_unique_ids": true
+    "requirements_register_unique_ids": true,
+    "change_control_followup": "PENDING_PR_CI_AND_READBACK",
+    "original_pr_173_change_control": {
+      "run_id": 52199128823,
+      "job_id": 161416569114,
+      "head_sha": "dfb50315c4436ec89a22e6a65d8e0a35e389f6ed",
+      "conclusion": "FAILURE",
+      "exact_failures": [
+        "Manifest paths must be a unique list",
+        "Numbered file change requires Item 001 update"
+      ],
+      "merged_despite_failure": true
+    }
   },
   "side_effects": [
-    "Adds one canonical specification and one requirement register.",
-    "Removes predecessor/candidate spec files and the old specification-history folder from the live tree.",
-    "Git commit history retains the original source commits; no separate live history folder is retained.",
-    "Does not modify runtime source, tests, controlled artefact bytes, signing keys or production data."
+    "Refreshes the exact live file and branch registers after PR #173.",
+    "Registers the canonical specification and requirements register and retires removed source IDs without reuse.",
+    "Records the original PR #173 failed change-control result.",
+    "Updates capability, TODO and release-gate records.",
+    "Corrects the repository-change-control workflow to validate the nested canonical Item 001.02 file-register path.",
+    "Preserves all 36 additional branches and remaining legacy/source files; performs no branch/source deletion."
   ],
   "limitations": [
-    "This is a consolidation and design correction, not implementation or qualification.",
-    "Numeric domain-classification thresholds, resource profile values, legal/jurisdiction determinations and other owner-controlled inputs remain unresolved and are recorded in Item 006.",
-    "The generated requirement register requires review for ID completeness, component ownership and test/evidence traceability.",
-    "No test has been executed against implementation code as part of this PR.",
-    "The specification does not become ratified solely because this PR is merged; owner approval remains pending."
+    "PR #173's failed workflow result remains FAIL and is not rewritten by this corrective PR.",
+    "Owner ratification and independent technical review of 003.01 remain pending.",
+    "003.02 requirement-to-owner/code/test/evidence traceability remains incomplete.",
+    "Runtime implementation, package build, full tests and production qualification are not performed.",
+    "Archive tag creation and old branch deletion remain blocked.",
+    "Register and branch-head values are a pre-merge snapshot and require post-merge GitHub read-back."
   ],
   "mssv_traceability": {
     "specification_path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MASTER_SYSTEM_SPECIFICATION.md",
-    "specification_ref": "item/003-master-system-specification",
+    "specification_ref": "main",
     "specification_blob_sha": "aa3f5f7dd26883877f521835bc63f028d9191256",
     "specification_version": "SINGLE_CANONICAL_CONSOLIDATED",
     "specification_status": "OWNER-REVIEW-PENDING",
@@ -93,5 +105,35 @@
     "requirement_register_blob_sha": "8d8d07df725434e6bb7c7da460a27f1e5bcd2eac",
     "requirement_register_path": "003_MASTER_SYSTEM_SPECIFICATION/003.02_REQUIREMENTS_REGISTER.csv",
     "requirement_register_row_count": 72
+  },
+  "originating_pr": {
+    "number": 173,
+    "branch": "item/003-master-system-specification",
+    "base_commit": "c3bdd4ab79722a3377f48c1771432160da3d6f14",
+    "head_sha": "dfb50315c4436ec89a22e6a65d8e0a35e389f6ed",
+    "merge_commit": "577b72380cd016c43a5d31d457c04e371b15a6bc",
+    "change_control_run_id": 52199128823,
+    "change_control_job_id": 161416569114,
+    "change_control_conclusion": "FAILURE",
+    "failure_reasons": [
+      "Manifest paths must be a unique list",
+      "Numbered file change requires Item 001 update"
+    ],
+    "merged_despite_failure": true
+  },
+  "corrective_followup": {
+    "branch": "item/001-master-register",
+    "base_commit": "577b72380cd016c43a5d31d457c04e371b15a6bc",
+    "paths": [
+      ".github/workflows/repository-change-control.yml",
+      "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+      "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
+      "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
+      "006_PROGRAM_STATUS_AND_TODO/006.01_CAPABILITY_ASSESSMENT.md",
+      "006_PROGRAM_STATUS_AND_TODO/006.02_MASTER_TODO_LIST.md",
+      "006_PROGRAM_STATUS_AND_TODO/006.03_RELEASE_GATES.md",
+      "evidence/change_control/CHG-047-canonical-specification-consolidation.json"
+    ],
+    "status": "PENDING_PR_CI_AND_POST_MERGE_REGISTER_READBACK"
   }
 }
