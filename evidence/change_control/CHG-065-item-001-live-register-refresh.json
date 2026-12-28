@@ -154,10 +154,17 @@
     "macos": "NOT_USED",
     "item006_pr188_status": "MERGED; owner-directed merge, review not independent",
     "item006_main_destination_paths": 9,
-    "item006_main_readback": "PASS; all 9 destination paths and exact blobs present in main; 8 old source paths absent.",
+    "item006_main_readback": "PASS; all nine destination paths and exact blobs present; all eight old source paths absent.",
     "item006_merge_commit": "e1c31035b8af897f33ab5953052f0c086e1020a4",
     "item006_project_register_blob": "0a420789e4e0de5f1d3847388f7fa4434867cae7",
-    "item001_register_followup_pr190": "OPEN; not approved for merge by the current merge list; exact-head checks required."
+    "item001_register_followup_pr190": "OPEN; not approved for merge by the current merge list; exact-head checks required.",
+    "item006_manifest_blob": "3ee001a4327585b10c669d32d32d674ea42ea44d",
+    "item00103_branch_register_blob": "fb3c801006c2a6e9ddeb9bf34b1019a94d063cf7",
+    "item00103_branch_count": 96,
+    "item00103_permanent_target_count": 17,
+    "item00103_non_target_count": 78,
+    "item00103_heads_changed_since_stage_b": 6,
+    "item00103_branch_snapshot_self_reference": "The Item001 row captures the Item001 branch head as observed immediately before the Item001.03 self-updating commit. The live PR #190 head is authoritative for the final branch tip."
   },
   "side_effects": [
     "Refreshes the main file register and all live branch-head records.",
