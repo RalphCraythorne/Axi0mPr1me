@@ -1,6 +1,6 @@
 {
   "schema": "axiompr1me-change/1.0",
-  "pr_manifest": true,
+  "pr_manifest": false,
   "change_id": "CHG-063",
   "project_id": "AXIOMPRIME",
   "repository": "RalphCraythorne/Axi0mPr1me",
