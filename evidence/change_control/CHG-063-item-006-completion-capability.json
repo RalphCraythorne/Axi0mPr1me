@@ -186,7 +186,7 @@
     "owner_execution": "NOT_TESTED",
     "independent_review": "NOT_TESTED",
     "production_qualification": "NOT_QUALIFIED",
-    "current_pr_head": "41ac24c1ae20f1e0c69e3cd4b46d4433e440f6dc",
+    "current_pr_head": "511d624169fc1ca55c1213729f09c81737c6354f",
     "current_pr_changed_paths": [
       "006_COMPLETION_AND_CAPABILITY/006.05_PROJECT_REGISTER.json",
       "006_COMPLETION_AND_CAPABILITY/006.06_CAPABILITY_ASSESSMENT.md",
