@@ -99,7 +99,9 @@
     "original_log_sha256_values": "Recorded in receipt; originals retained offline by owner.",
     "committed_text_line_endings": "May differ from owner's originals; original hashes are separately recorded.",
     "implementation_changes": 0,
-    "item005": "UNCHANGED"
+    "item005": "UNCHANGED",
+    "committed_receipt_sha256": "AE31422DC1A0E69A9ECF5142D35016B269440866EB285EE62E4A8022B4C064B6",
+    "owner_local_receipt_sha256": "06B5FF014C37A29B82E17234B3E3E6988AFFFE565E878745DE94C58BE7CBB541"
   },
   "side_effects": [
     "Adds the Windows Phase1/Phase2 baseline receipt.",
