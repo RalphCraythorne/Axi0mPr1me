@@ -9,7 +9,6 @@
   "base_commit": "577b72380cd016c43a5d31d457c04e371b15a6bc",
   "declared_changed_paths": [
     "042_EVIDENCE_RECORDS/042.00_PROJECT_REGISTER.json",
-    "042_EVIDENCE_RECORDS/042.001_CHANGE_AND_CI_EVIDENCE_INDEX.json",
     "042_EVIDENCE_RECORDS/042.022_CHANGE_AND_CI_EVIDENCE_INDEX.json",
     "evidence/change_control/CHG-052-item-042-evidence-index.json"
   ],
