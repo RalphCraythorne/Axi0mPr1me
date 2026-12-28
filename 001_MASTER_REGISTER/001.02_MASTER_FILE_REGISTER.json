@@ -1162,7 +1162,7 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": "2584e755a71cd5472f573c5e5f0624b346857e75",
-      "size_bytes": 136956,
+      "size_bytes": 140396,
       "status": "CANONICAL",
       "next_action": "KEEP; self blob SHA intentionally not embedded. Verify from post-merge Git tree.",
       "candidate_target_file_id": null,
@@ -2995,7 +2995,22 @@
       "note": "The register row set is regenerated from the exact main recursive Git tree; 001.02 self blob SHA is intentionally excluded from its own payload."
     },
     "pending_pr_file_mapping_count": 1,
-    "pending_pr_file_mapping_ids_unique": true
+    "pending_pr_file_mapping_ids_unique": true,
+    "pending_merge_tracking": {
+      "pr181": {
+        "branch": "item/002-project-instructions",
+        "head_sha": "0abc50699188584919efbc93fc92ed93d1305bc0",
+        "new_file_id": "002.07",
+        "modified_existing_file_ids": [
+          "002.00",
+          "002.03",
+          "002.05",
+          "002.06"
+        ],
+        "manifest_blob_sha": "24eb87dd894a862b160dc6911561a95e61758c0d",
+        "status": "OPEN_PENDING_CHANGE_CONTROL_AND_REVIEW"
+      }
+    }
   },
   "fixed_path_exceptions": [
     {
@@ -3198,7 +3213,70 @@
       "status": "PENDING_PR180_MERGE_AND_POST_MERGE_READBACK",
       "replaces_legacy_source_path": "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
       "preserves_file_identity": "The legacy root copy receives its own source identity 039.58; the new consolidated canonical file is 030.01."
+    },
+    {
+      "file_id": "002.07",
+      "path": "evidence/change_control/CHG-054-item-002-common-control-consolidation.json",
+      "blob_sha": "24eb87dd894a862b160dc6911561a95e61758c0d",
+      "size_bytes": 6760,
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "source_pr": 181,
+      "status": "PENDING_PR181_MERGE_AND_POST_MERGE_READBACK",
+      "path_exception": true,
+      "note": "Fixed-path change-control manifest. File ID is 002.07 because the manifest is owned by the Item002 change/operating-rules PR; do not assign it to Item042 merely because it resides under evidence/change_control."
     }
   ],
-  "pending_merge_files_status": "PENDING_PR180; NOT_COUNTED AS CURRENT_MAIN_BLOB; UPDATE CURRENT_TREE_FILES ONLY AFTER MAIN MERGE READBACK"
+  "pending_merge_files_status": "PENDING_PR180; NOT_COUNTED AS CURRENT_MAIN_BLOB; UPDATE CURRENT_TREE_FILES ONLY AFTER MAIN MERGE READBACK",
+  "pending_merge_updates": [
+    {
+      "file_id": "002.00",
+      "path": "002_PROJECT_INSTRUCTIONS/002.00_PROJECT_REGISTER.json",
+      "old_main_blob_sha": "7c3d27c6fc88dfe68b0485d85675ea8d8c4d6693",
+      "candidate_blob_sha": "1b98489f5475773e5ba237eed266dc74e13a0ee9",
+      "candidate_size_bytes": 2041,
+      "owner_item": "002",
+      "owner_branch": "item/002-project-instructions",
+      "candidate_branch_head": "0abc50699188584919efbc93fc92ed93d1305bc0",
+      "source_pr": 181,
+      "status": "PENDING_PR181_MERGE_AND_POST_MERGE_READBACK"
+    },
+    {
+      "file_id": "002.03",
+      "path": "002_PROJECT_INSTRUCTIONS/002.03_AI_AND_CODE_PRODUCTION_RULES.md",
+      "old_main_blob_sha": "ebdaf7d512ab42a91a01517363e6b75cd4c9a930",
+      "candidate_blob_sha": "4ef804fa17eb3ccdc661afbd5c6ae931e4dd4ff2",
+      "candidate_size_bytes": 6285,
+      "owner_item": "002",
+      "owner_branch": "item/002-project-instructions",
+      "candidate_branch_head": "0abc50699188584919efbc93fc92ed93d1305bc0",
+      "source_pr": 181,
+      "status": "PENDING_PR181_MERGE_AND_POST_MERGE_READBACK"
+    },
+    {
+      "file_id": "002.05",
+      "path": "002_PROJECT_INSTRUCTIONS/002.05_BRANCH_AND_PR_RULES.md",
+      "old_main_blob_sha": "6775e856858e83f7225125087b9b2fb223f158d7",
+      "candidate_blob_sha": "73ed1d84ef476f44f4b3bf65ddb237e2cc02ab5f",
+      "candidate_size_bytes": 5471,
+      "owner_item": "002",
+      "owner_branch": "item/002-project-instructions",
+      "candidate_branch_head": "0abc50699188584919efbc93fc92ed93d1305bc0",
+      "source_pr": 181,
+      "status": "PENDING_PR181_MERGE_AND_POST_MERGE_READBACK"
+    },
+    {
+      "file_id": "002.06",
+      "path": "002_PROJECT_INSTRUCTIONS/002.06_EVIDENCE_AND_STATUS_RULES.md",
+      "old_main_blob_sha": "e83afd1506ba94a8966a8ed1211860863cf51bb1",
+      "candidate_blob_sha": "d010199f07aeeecc53af919afa7ec87a02ad8fcf",
+      "candidate_size_bytes": 5291,
+      "owner_item": "002",
+      "owner_branch": "item/002-project-instructions",
+      "candidate_branch_head": "0abc50699188584919efbc93fc92ed93d1305bc0",
+      "source_pr": 181,
+      "status": "PENDING_PR181_MERGE_AND_POST_MERGE_READBACK"
+    }
+  ],
+  "pending_merge_updates_status": "CANDIDATE_BLOBS_TRACKED_SEPARATELY; DO_NOT_OVERWRITE_CURRENT_MAIN_BLOB_ROWS UNTIL OWNER PR MERGES"
 }
