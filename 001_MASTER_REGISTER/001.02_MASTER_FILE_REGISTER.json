@@ -3051,7 +3051,7 @@
     "pr39_menu_content_target": "030.01",
     "pr39_item002_content_target": "002.03/002.05/002.06",
     "pr39_change_history_target": "005.01/005.05",
-    "reserved_file_allocation_count": 8,
+    "reserved_file_allocation_count": 11,
     "reserved_ids_unique": true,
     "pending_spec_restoration": {
       "source_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
@@ -3060,7 +3060,8 @@
       "candidate_status": "UNRATIFIED",
       "requirements_register_file_id": "003.03",
       "status": "PENDING_ITEM003_PR_MERGE"
-    }
+    },
+    "target_layout_file_mapping": "17_ITEM_LAYOUT_PENDING_ITEM000_PR_AND_CROSSWALK"
   },
   "fixed_path_exceptions": [
     {
@@ -3399,6 +3400,14 @@
       "path_exception": true,
       "source_pr": "pending PR for Item003.01–003.03 restoration",
       "status": "PENDING_ITEM003_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "000.02",
+      "path": "000_PROJECT_FOUNDATION/000.02_START_HERE.md",
+      "blob_sha": "70bc87db97da75776a2980c9634318650ac34880",
+      "owning_item": "000",
+      "owning_branch": "item/000-project-foundation",
+      "status": "PENDING_ITEM000_PR_MERGE_AND_READBACK"
     }
   ],
   "pending_merge_files_status": "PENDING_PR180; NOT_COUNTED AS CURRENT_MAIN_BLOB; UPDATE CURRENT_TREE_FILES ONLY AFTER MAIN MERGE READBACK",
@@ -3523,6 +3532,44 @@
       "owning_item": "003",
       "owning_branch": "item/003-master-system-specification",
       "status": "PENDING_ITEM003_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "000.00",
+      "path": "000_PROJECT_FOUNDATION/000.00_PROJECT_REGISTER.json",
+      "old_main_blob_sha": "2c9dda544edf7c23e570b6c3c3c6bb7263da0a0d",
+      "candidate_blob_sha": "fd6fef2081151756cf0e96332483349ab08f6777",
+      "owning_item": "000",
+      "owning_branch": "item/000-project-foundation",
+      "status": "PENDING_ITEM000_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "000.01",
+      "path": "000_PROJECT_FOUNDATION/000.01_PROJECT_FOUNDATION.md",
+      "old_main_blob_sha": "45cdbea265bcbb5e3ce1393c7405b0773ae858e8",
+      "candidate_blob_sha": "a38f6b12105a17006479cdfacaa0879c0b5aed2c",
+      "owning_item": "000",
+      "owning_branch": "item/000-project-foundation",
+      "status": "PENDING_ITEM000_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "000.05",
+      "path": "README.md",
+      "old_main_blob_sha": "8624850f5aa5353ee576e2cbce5e9131fa5cc97a",
+      "candidate_blob_sha": "81f9c659e6aa7f5b8b645c13b41b17dcc14959fc",
+      "owning_item": "000",
+      "owning_branch": "item/000-project-foundation",
+      "path_exception": true,
+      "status": "PENDING_ITEM000_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "000.03",
+      "path": "AGENTS.md",
+      "old_main_blob_sha": "595a2283ce4331ed07e7424edd8336f850c62456",
+      "candidate_blob_sha": "faa72fd78d272f2bf8de83d7630e4d23d235a96a",
+      "owning_item": "000",
+      "owning_branch": "item/000-project-foundation",
+      "path_exception": true,
+      "status": "PENDING_ITEM000_PR_MERGE_AND_READBACK"
     }
   ],
   "pending_merge_updates_status": "CANDIDATE_BLOBS_TRACKED_SEPARATELY; DO_NOT_OVERWRITE_CURRENT_MAIN_BLOB_ROWS UNTIL OWNER PR MERGES",
@@ -3564,9 +3611,46 @@
       "old_main_blob_sha": "8d8d07df725434e6bb7c7da460a27f1e5bcd2eac",
       "disposition": "MOVED_TO_003.03_REQUIREMENTS_REGISTER; remove old path once Item003 PR merges",
       "status": "PENDING_ITEM003_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "000.02",
+      "path": "README.md",
+      "old_main_blob_sha": "8624850f5aa5353ee576e2cbce5e9131fa5cc97a",
+      "disposition": "OWNER_DIRECTED_ID_REALLOCATION: ROOT README BECOMES 000.05; 000.02 ASSIGNED TO START-HERE PAGE",
+      "status": "PENDING_ITEM000_PR_MERGE_AND_READBACK",
+      "next_action": "Keep historical mapping in crosswalk; never leave duplicate live ID 000.02."
     }
   ],
   "reserved_file_allocations": [
+    {
+      "file_id": "000.02",
+      "path": "000_PROJECT_FOUNDATION/000.02_START_HERE.md",
+      "owning_item": "000",
+      "owning_branch": "item/000-project-foundation",
+      "purpose": "Operator start page with eleven stage commands, expected outputs and receipt locations",
+      "change_id": "CHG-059",
+      "status": "RESERVED_PENDING_PR"
+    },
+    {
+      "file_id": "000.05",
+      "path": "README.md",
+      "owning_item": "000",
+      "owning_branch": "item/000-project-foundation",
+      "purpose": "Fixed-path root repository entry point linking to 000.02 Start Here",
+      "change_id": "CHG-059",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_PR"
+    },
+    {
+      "file_id": "000.06",
+      "path": "evidence/change_control/CHG-059-item-000-foundation-start-here.json",
+      "owning_item": "000",
+      "owning_branch": "item/000-project-foundation",
+      "purpose": "Item000 exact change-control manifest",
+      "change_id": "CHG-059",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_PR"
+    },
     {
       "file_id": "002.10",
       "path": "002_PROJECT_INSTRUCTIONS/002.10_REPOSITORY_HISTORY_VALIDATOR.md",
