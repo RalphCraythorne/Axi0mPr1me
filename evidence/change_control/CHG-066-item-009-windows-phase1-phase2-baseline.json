@@ -6,8 +6,8 @@
   "project_id": "AXIOMPRIME",
   "repository": "RalphCraythorne/Axi0mPr1me",
   "target_branch": "main",
-  "working_branch": "work/item-009/windows-phase1-phase2-evidence-20261228",
-  "base_commit": "0bce8e6e3f7d0223c420fbb52c9fa934827516f1",
+  "working_branch": "work/item-009/windows-phase1-phase2-evidence-20261228-mainbase",
+  "base_commit": "a9dad2496c9d8325dda151acf134befe26523287",
   "declared_changed_paths": [
     "042_EVIDENCE_RECORDS/042.00_PROJECT_REGISTER.json",
     "evidence/change_control/CHG-066-item-009-windows-phase1-phase2-baseline.json",
@@ -18,7 +18,7 @@
     "042_EVIDENCE_RECORDS/042.00_PROJECT_REGISTER.json",
     "Owner-supplied Windows execution transcript and SHA-256 list"
   ],
-  "change_summary": "Publish the owner-supplied Windows Phase 1 and Phase 2 TEST_ONLY baseline receipt, record its evidence hashes and line-ending limitations, and reconcile the Item009 evidence-register companion entry. No implementation or test code is changed.",
+  "change_summary": "Publish the owner-supplied Windows Phase 1 and Phase 2 TEST_ONLY baseline receipt on a clean work branch based on the current main head, record its evidence hashes and line-ending limitations, and reconcile the Item009 evidence-register companion entry. No implementation or test code is changed.",
   "companion_record_matrix": {
     "000": {
       "status": "NOT_AFFECTED",
@@ -110,5 +110,6 @@
     "No original log bytes were supplied to this session; only the owner's transcript and SHA-256 values were available.",
     "No Ubuntu run is evidenced.",
     "No independent reproduction or qualification is claimed."
-  ]
+  ],
+  "source_item_branch": "item/009-semantic-tester"
 }
