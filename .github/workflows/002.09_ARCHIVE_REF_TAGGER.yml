@@ -1,0 +1,87 @@
+# File identity: 002.09
+# Owner: Item 002 — item/002-project-instructions
+# Purpose: create and verify annotated archive tags for the exact pre-remake refs in 002.08.
+# Scope: tag writes only. No branch deletion and no history rewrite.
+name: Item 002 archive ref tagger
+
+on:
+  push:
+    branches:
+      - item/002-project-instructions
+    paths:
+      - "002_PROJECT_INSTRUCTIONS/002.08_ARCHIVE_REF_SNAPSHOT.json"
+      - ".github/workflows/002.09_ARCHIVE_REF_TAGGER.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: axiompr1me-archive-ref-tagging
+  cancel-in-progress: false
+
+jobs:
+  archive-refs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout full repository history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.sha }}
+      - name: Verify and create annotated archive tags
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git fetch --force --prune origin '+refs/heads/*:refs/remotes/origin/*'
+          git fetch --force --tags origin
+          python - <<'PY' > "$RUNNER_TEMP/archive-tags.tsv"
+          import json
+          from pathlib import Path
+          p = Path("002_PROJECT_INSTRUCTIONS/002.08_ARCHIVE_REF_SNAPSHOT.json")
+          data = json.loads(p.read_text(encoding="utf-8"))
+          refs = data.get("refs")
+          if data.get("ref_count") != 84 or not isinstance(refs, list) or len(refs) != 84:
+              raise SystemExit("ARCHIVE_SNAPSHOT_INVALID: expected exactly 84 recorded refs")
+          names = [x.get("name") for x in refs]
+          tags = [x.get("archive_tag") for x in refs]
+          shas = [x.get("commit_sha") for x in refs]
+          if len(set(names)) != len(names) or len(set(tags)) != len(tags):
+              raise SystemExit("ARCHIVE_SNAPSHOT_INVALID: duplicate branch or tag")
+          for ref, tag, sha in zip(names, tags, shas):
+              if not isinstance(ref, str) or not isinstance(tag, str) or not isinstance(sha, str) or len(sha) != 40:
+                  raise SystemExit("ARCHIVE_SNAPSHOT_INVALID: malformed ref row")
+              if tag != "archive/" + ref:
+                  raise SystemExit("ARCHIVE_SNAPSHOT_INVALID: archive tag does not match branch")
+              print(ref + "\t" + tag + "\t" + sha)
+          PY
+          count=0
+          while IFS=$'\t' read -r branch tag sha; do
+            test -n "$branch" && test -n "$tag" && test -n "$sha"
+            git cat-file -e "${sha}^{commit}"
+            if git show-ref --verify --quiet "refs/tags/$tag"; then
+              target="$(git rev-parse "$tag^{commit}")"
+              if [[ "$target" != "$sha" ]]; then
+                echo "ARCHIVE_TAG_CONFLICT=$tag expected=$sha actual=$target" >&2
+                exit 1
+              fi
+              echo "ARCHIVE_TAG_ALREADY_VERIFIED=$tag TARGET_SHA=$target"
+            else
+              git tag -a "$tag" "$sha" -m "Axi0mPr1me pre-remake archive: $branch at $sha"
+              git push origin "refs/tags/$tag"
+              target="$(git rev-parse "$tag^{commit}")"
+              test "$target" = "$sha"
+              echo "ARCHIVE_TAG_CREATED=$tag TARGET_SHA=$target"
+            fi
+            count=$((count + 1))
+          done < "$RUNNER_TEMP/archive-tags.tsv"
+          test "$count" -eq 84
+          git ls-remote --tags origin > "$RUNNER_TEMP/remote-tags.txt"
+          while IFS=$'\t' read -r branch tag sha; do
+            remote_target="$(awk -v ref="refs/tags/$tag^{}" '$2 == ref {print $1}' "$RUNNER_TEMP/remote-tags.txt")"
+            test "$remote_target" = "$sha"
+            echo "ARCHIVE_TAG_REMOTE_READBACK_PASS=$tag TARGET_SHA=$remote_target"
+          done < "$RUNNER_TEMP/archive-tags.tsv"
+          echo "ARCHIVE_TAG_TOTAL=$count"
