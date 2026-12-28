@@ -8,17 +8,8 @@
   "working_branch": "item/004-matrix-and-provenance",
   "base_commit": "8b428771271db83d2f943f2cc58a55b046155463",
   "declared_changed_paths": [
-    "004_SOURCE_IMAGE_EVIDENCE/004.00_PROJECT_REGISTER.json",
-    "004_SOURCE_IMAGE_EVIDENCE/004.01_MATRIX_IMAGE.png",
-    "004_SOURCE_IMAGE_EVIDENCE/004.02_IMAGE_EVIDENCE_RECORD.md",
-    "004_SOURCE_IMAGE_EVIDENCE/004.03_MATRIX_TRANSCRIPTION.txt",
-    "004_SOURCE_IMAGE_EVIDENCE/004.04_SOURCE_IMAGE_PROVENANCE.md",
-    "004_MATRIX_AND_PROVENANCE/004.05_PROJECT_REGISTER.json",
-    "004_MATRIX_AND_PROVENANCE/004.06_MATRIX_IMAGE.png",
-    "004_MATRIX_AND_PROVENANCE/004.07_IMAGE_EVIDENCE_RECORD.md",
-    "004_MATRIX_AND_PROVENANCE/004.08_MATRIX_TRANSCRIPTION.txt",
-    "004_MATRIX_AND_PROVENANCE/004.09_SOURCE_IMAGE_PROVENANCE.md",
-    "evidence/change_control/CHG-061-item-004-matrix-provenance-migration.json"
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+    "evidence/change_control/CHG-062-item-001-item004-pathmap.json"
   ],
   "files_read": [
     "001.02 current owner/path register",
@@ -137,7 +128,11 @@
     "production_qualification": "NOT_QUALIFIED",
     "item004_current_head": "a4640d69d896a4dae96d28a181000cff0f8009a6",
     "item001_followup_head": "4c77fefaab6763f82b2c1ee5f6ca10d8fa4a9f63",
-    "item005_followup_head": "51bf5305157282e6f4d060fb81a2e5646a744b1b"
+    "item005_followup_head": "51bf5305157282e6f4d060fb81a2e5646a744b1b",
+    "current_pr_file_list": [
+      "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+      "evidence/change_control/CHG-062-item-001-item004-pathmap.json"
+    ]
   },
   "source_file_map": [
     {
