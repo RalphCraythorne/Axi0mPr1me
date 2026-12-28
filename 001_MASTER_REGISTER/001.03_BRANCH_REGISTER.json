@@ -614,7 +614,7 @@
         "head_sha": "741959a62f273bac50bb9c03a7c15bfde724a871"
       }
     ],
-    "note": "Exact GitHub branch refs read before this register update; item/001 branch advances as its registers are refreshed."
+    "note": "Exact GitHub refs refreshed before the current Item001 branch-register commit."
   },
   "current_branches": [
     {
@@ -639,7 +639,7 @@
     },
     {
       "name": "item/001-master-register-correction",
-      "head_sha": "782e64ad60696b923c5234b2f665ab475d9eb849",
+      "head_sha": "a83799d4c48a973d75dc92bab18d4ee078e25cf9",
       "protected": false
     },
     {
@@ -664,7 +664,7 @@
     },
     {
       "name": "item/005-change-and-review-control-correction",
-      "head_sha": "1509f4a7ae3e2a949e8ec39bf673a031e31f84a2",
+      "head_sha": "10ed7f33dd4c1ddf3dab08e288ebcb37f74a378c",
       "protected": false
     },
     {
