@@ -22,7 +22,7 @@
     "36 non-item branch refs and 33 unique tree snapshots",
     "005.04 DRAFT owner decision register source prepared for Item005 PR",
     "PR #173 historical change-control FAIL",
-    "PR #179 exact-head evidence index 042.022 blob db6314ff4d47c87e46db9fcdf2fdd1f534663c71"
+    "PR #179 exact file path 042_EVIDENCE_RECORDS/042.022_CHANGE_AND_CI_EVIDENCE_INDEX.json; blob 619dc9a2d44434e3492a5a8b7ae6932aedfa64bd"
   ],
   "change_summary": "Item001 exact main tree register refresh, complete old-branch archive tag target plan, branch inventory refresh, and crosswalk from legacy component scaffolds/prototype lineages to existing owner items with evidence-based draft dispositions. Adds a separate pending-PR mapping for new Item042 evidence file 042.022; it is not counted as a current main-tree blob before merge.",
   "companion_record_matrix": {
@@ -80,7 +80,7 @@
     "owner_review": "PENDING_NON_AUTHOR_REVIEW",
     "post_merge_readback": "PENDING",
     "pending_pr_file_mappings": 1,
-    "pending_pr_file_mapping_042_022": "PENDING_PR_179_MERGE; exact blob SHA recorded"
+    "pending_pr_file_mapping_042_022": "PENDING_PR_179_MERGE; refreshed exact blob SHA 619dc9a2d44434e3492a5a8b7ae6932aedfa64bd"
   },
   "side_effects": [
     "Refreshes 001.02 from exact main tree paths, current blob SHAs and sizes; self hash is deliberately omitted.",
