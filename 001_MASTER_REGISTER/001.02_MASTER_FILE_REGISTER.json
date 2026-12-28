@@ -1162,7 +1162,7 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": "2584e755a71cd5472f573c5e5f0624b346857e75",
-      "size_bytes": 146689,
+      "size_bytes": 146883,
       "status": "CANONICAL",
       "next_action": "KEEP; self blob SHA intentionally not embedded. Verify from post-merge Git tree.",
       "candidate_target_file_id": null,
@@ -1174,8 +1174,8 @@
       "file_id": "001.03",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "b3991f58d2d94fa201efbabd97e725d9d37f9af0",
-      "size_bytes": 518576,
+      "blob_sha": "44a190ef65f1c85d63cb69bdb3f617e34f985986",
+      "size_bytes": 522974,
       "status": "CANONICAL",
       "next_action": "KEEP",
       "candidate_target_file_id": null,
@@ -1186,8 +1186,8 @@
       "file_id": "001.04",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "078edfa55c2289523b987590f32d8c4ca3745fba",
-      "size_bytes": 38286,
+      "blob_sha": "20044acd31288996b86c247f96a89b911ac0bc0f",
+      "size_bytes": 46248,
       "status": "CANONICAL",
       "next_action": "KEEP",
       "candidate_target_file_id": null,
@@ -3046,7 +3046,11 @@
         ],
         "status": "OPEN_CHANGE_CONTROL_PASS_ON_PRIOR_HEAD; LATEST CI PENDING"
       }
-    }
+    },
+    "pr39_source_files_dispositioned": 7,
+    "pr39_menu_content_target": "030.01",
+    "pr39_item002_content_target": "002.03/002.05/002.06",
+    "pr39_change_history_target": "005.01/005.05"
   },
   "fixed_path_exceptions": [
     {
