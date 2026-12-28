@@ -1162,7 +1162,7 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": "2584e755a71cd5472f573c5e5f0624b346857e75",
-      "size_bytes": 135855,
+      "size_bytes": 136956,
       "status": "CANONICAL",
       "next_action": "KEEP; self blob SHA intentionally not embedded. Verify from post-merge Git tree.",
       "candidate_target_file_id": null,
@@ -1174,8 +1174,8 @@
       "file_id": "001.03",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "80b5929c660c698c4f673805e2afbe26f3f02cd4",
-      "size_bytes": 517988,
+      "blob_sha": "d447e061d53cad4737ef93515c41f9d3e8c696bf",
+      "size_bytes": 519095,
       "status": "CANONICAL",
       "next_action": "KEEP",
       "candidate_target_file_id": null,
@@ -1186,8 +1186,8 @@
       "file_id": "001.04",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "864bc4b7b728ceb9dbdc9031fdda5974b0983918",
-      "size_bytes": 35449,
+      "blob_sha": "9c1d28ac585b382ea2e5a76634a4ef82e0806e1b",
+      "size_bytes": 36899,
       "status": "CANONICAL",
       "next_action": "KEEP",
       "candidate_target_file_id": null,
@@ -2312,15 +2312,15 @@
     },
     {
       "path": "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
-      "file_id": "030.01",
-      "owning_item": "030",
-      "owning_branch": "item/030-menu-acc-and-dagre",
+      "file_id": "039.58",
+      "owning_item": "039",
+      "owning_branch": "item/039-source-integration-and-migration",
       "blob_sha": "cad52b47952eee3de7b931b66afbe076b30a84a5",
       "size_bytes": 29947,
-      "status": "SOURCE_OR_MIGRATION_PENDING",
-      "next_action": "MERGE_WITH_ACC_DAGRE",
+      "status": "LEGACY_SOURCE_SUPERSEDED_BY_PR180; PENDING_MERGE",
+      "next_action": "After PR180 merges, remove this old root source path and add destination file 030.01 at 030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md. Its complete nonblank content is included in the later source and retained in the destination.",
       "candidate_target_file_id": "030.01",
-      "candidate_target_path": "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_STANDARD.md"
+      "candidate_target_path": "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md"
     },
     {
       "path": "AGENTS.md",
@@ -3184,5 +3184,21 @@
       "status": "PENDING_PR_MERGE_NOT_PART_OF_MAIN_SNAPSHOT",
       "next_action": "After PR #179 is approved and merged, read back this exact path and blob from main, then promote the row into current_tree_files without reusing the ID."
     }
-  ]
+  ],
+  "pending_merge_files": [
+    {
+      "file_id": "030.01",
+      "path": "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md",
+      "blob_sha": "f9daa57f8ff3ade34ed997ffac38e269e2d25a9d",
+      "size_bytes": 58444,
+      "owning_item": "030",
+      "owning_branch": "item/030-menu-acc-and-dagre",
+      "source_pr": 39,
+      "destination_pr": 180,
+      "status": "PENDING_PR180_MERGE_AND_POST_MERGE_READBACK",
+      "replaces_legacy_source_path": "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
+      "preserves_file_identity": "The legacy root copy receives its own source identity 039.58; the new consolidated canonical file is 030.01."
+    }
+  ],
+  "pending_merge_files_status": "PENDING_PR180; NOT_COUNTED AS CURRENT_MAIN_BLOB; UPDATE CURRENT_TREE_FILES ONLY AFTER MAIN MERGE READBACK"
 }
