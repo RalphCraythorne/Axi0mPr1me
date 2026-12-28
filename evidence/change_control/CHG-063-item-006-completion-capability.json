@@ -6,7 +6,7 @@
   "repository": "RalphCraythorne/Axi0mPr1me",
   "target_branch": "main",
   "working_branch": "item/006-completion-and-capability",
-  "base_commit": "8afad7378d5d30ece80226ac843fd4577feed6d8",
+  "base_commit": "f03d2d0637c4e53a77fa3a1124d4913ba29039a1",
   "declared_changed_paths": [
     "006_COMPLETION_AND_CAPABILITY/006.05_PROJECT_REGISTER.json",
     "006_COMPLETION_AND_CAPABILITY/006.06_CAPABILITY_ASSESSMENT.md",
@@ -106,9 +106,10 @@
   },
   "register_followups": {
     "001": {
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/187",
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/186",
       "branch": "item/001-master-register",
-      "head_sha": "99d54141c198686a94aef8b0936bbe8db47ad47d"
+      "head_sha": "84c73c66277b435b7074bd16afd52c5eb26d1195",
+      "note": "PR #186 merged; Item001 001.02 needs a subsequent linked update to register the final Item006 destination paths/blob SHAs after this PR merges."
     },
     "005": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/177",
@@ -204,13 +205,39 @@
       "evidence/change_control/CHG-063-item-006-completion-capability.json"
     ],
     "merge_main_commit": "8afad7378d5d30ece80226ac843fd4577feed6d8",
-    "manifest_base_refreshed_to": "8afad7378d5d30ece80226ac843fd4577feed6d8",
-    "base_refresh_reason": "A non-force two-parent merge of current main was added to the owner branch; this commit changes no declared PR paths.",
+    "manifest_base_refreshed_to": "f03d2d0637c4e53a77fa3a1124d4913ba29039a1",
+    "base_refresh_reason": "The latest main commit was merged into this owner branch as a non-force two-parent merge; declared changed paths are unchanged.",
     "master_todo_target_blob_sha": "4a44b12dda09acbcffbe2cb3eed8919515f981eb",
     "master_todo_target_path": "006_COMPLETION_AND_CAPABILITY/006.07_MASTER_TODO_LIST.md",
     "master_todo_updated_to_binding_authority": true,
     "owner_action_count": 9,
-    "updated_branch_head_before_manifest_refresh": "613eeaa43525e18c57f285ab19e5cf9297ee72ed"
+    "updated_branch_head_before_manifest_refresh": "613eeaa43525e18c57f285ab19e5cf9297ee72ed",
+    "main_commit_merged": "f03d2d0637c4e53a77fa3a1124d4913ba29039a1",
+    "link_by_link_review": {
+      "external_workflow_links": [
+        {
+          "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51736476632",
+          "run_head": "633b1daf87806ab842269a25fad0f6074c7a91e1",
+          "conclusion": "success",
+          "scope": "historical exact-head receipt"
+        },
+        {
+          "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51777768632",
+          "run_head": "f4eacd20c4a60f92e0016c93e99c22bec7873dfc",
+          "conclusion": "success",
+          "scope": "historical exact-head repository change-control"
+        },
+        {
+          "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/51777768630",
+          "run_head": "f4eacd20c4a60f92e0016c93e99c22bec7873dfc",
+          "conclusion": "success",
+          "scope": "historical exact-head STEST"
+        }
+      ],
+      "relative_markdown_links": "NONE_FOUND",
+      "broken_links": "NONE_FOUND",
+      "review_scope": "Eight Item006 target files and CHG-063 manifest; historical workflow evidence links all exist and each run head was read back."
+    }
   },
   "side_effects": [
     "Moves the completion/capability records to the owner-approved Item006 folder.",
