@@ -1,0 +1,49 @@
+{
+  "item": "002",
+  "name": "PROJECT_INSTRUCTIONS",
+  "branch": "item/002-project-instructions",
+  "folder": "PROJECT_INSTRUCTIONS",
+  "ownership_rule": "This branch exclusively owns Item 002 and every registered file whose ID begins 002.",
+  "purpose": "One operating authority split into six practical sections: Git, Windows execution, AI/code creation, file identity/headers, branches/PRs and evidence/status.",
+  "subfolder_policy": "Plain grouping names only; no branch is created for a subfolder.",
+  "file_identifier_rule": "002.FF; suffix is never reused.",
+  "planned_files": [
+    {
+      "file_id": "002.01",
+      "filename": "GIT_RULES.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "002.02",
+      "filename": "WINDOWS_EXECUTION_RULES.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "002.03",
+      "filename": "AI_AND_CODE_PRODUCTION_RULES.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "002.04",
+      "filename": "FILE_HEADER_AND_COMPANION_RECORD_RULES.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "002.05",
+      "filename": "BRANCH_AND_PR_RULES.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "002.06",
+      "filename": "EVIDENCE_AND_STATUS_RULES.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    }
+  ],
+  "status": "NOT_STARTED — content migration, reconciliation and tests remain in the master TODO."
+}

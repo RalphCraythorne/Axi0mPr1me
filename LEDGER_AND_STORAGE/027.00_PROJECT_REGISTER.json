@@ -1,0 +1,55 @@
+{
+  "item": "027",
+  "name": "LEDGER_AND_STORAGE",
+  "branch": "item/027-ledger-and-storage",
+  "folder": "LEDGER_AND_STORAGE",
+  "ownership_rule": "Only this branch owns Item 027 files.",
+  "purpose": "Append-only ledger, sequence allocation, event chaining, Merkle proofs and storage backend.",
+  "subfolder_policy": "Plain grouping names only; every file inside the subfolder still has an item-specific file ID registered in 001.02.",
+  "file_identifier_rule": "027.FF — two-digit serial while below 100 files; never reused",
+  "planned_files": [
+    {
+      "file_id": "027.01",
+      "filename": "LEDGER_DESIGN.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "027.02",
+      "filename": "ledger.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "027.03",
+      "filename": "sequence_allocator.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "027.04",
+      "filename": "event_chain.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "027.05",
+      "filename": "merkle.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "027.06",
+      "filename": "storage_backend.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "027.07",
+      "filename": "__init__.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    }
+  ],
+  "status": "NOT_STARTED — see Item 006 master TODO."
+}
