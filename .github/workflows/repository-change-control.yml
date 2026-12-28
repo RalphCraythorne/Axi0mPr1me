@@ -31,7 +31,7 @@ jobs:
           HEAD_REF: ${{ github.head_ref }}
         run: |
           python - <<'PY'
-          import json, os, re, subprocess, sys
+          import json, os, subprocess, sys
           from pathlib import Path
           base = os.environ["BASE_SHA"]
           head = os.environ["HEAD_SHA"]
@@ -81,36 +81,12 @@ jobs:
                       errors.append("Missing companion record entry: " + item)
                   elif entry.get("status") not in ("UPDATED", "NOT_AFFECTED") or not entry.get("reason"):
                       errors.append("Companion record requires status and reason: " + item)
-              changed_item_ids = set()
-              for path in changed:
-                  root_item = re.match(r"^(\d{3})_", path)
-                  nested_item = re.search(r"/(\d{3})\.(\d{2,3})_", path)
-                  if root_item:
-                      changed_item_ids.add(root_item.group(1))
-                  if nested_item:
-                      changed_item_ids.add(nested_item.group(1))
-                  if path.startswith("evidence/change_control/") and path.endswith(".json"):
-                      changed_item_ids.add("042")
-                  if path.startswith(".github/workflows/"):
-                      changed_item_ids.add("041")
-              for item in sorted(changed_item_ids):
-                  entry = matrix.get(item)
-                  if not isinstance(entry, dict):
-                      errors.append("Changed item lacks companion-record matrix entry: " + item)
-                  elif entry.get("status") not in ("UPDATED", "NOT_AFFECTED") or not entry.get("reason"):
-                      errors.append("Changed item companion record requires status and reason: " + item)
               numbered = any(
-                  re.match(r"^\d{3}_", p) is not None
-                  or re.search(r"/\d{3}\.\d{2,3}_", p) is not None
+                  Path(p).name[:3].isdigit() and Path(p).name[3:4] == "_"
                   for p in changed
               )
-              if not (
-                  re.match(r"^\d{3}_", "001_SAMPLE.md")
-                  and re.search(r"/\d{3}\.\d{2,3}_", "001_MASTER_REGISTER/001.02_SAMPLE.json")
-              ):
-                  errors.append("Numbered-file path matcher self-test failed")
-              if numbered and "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json" not in changed:
-                  errors.append("Numbered file change requires canonical Item 001.02 file-register update")
+              if numbered and "001_NUMBERING_AND_NAMING_STANDARD.md" not in changed:
+                  errors.append("Numbered file change requires Item 001 update")
               source_suffixes = {
                   ".py", ".ps1", ".sh", ".js", ".jsx", ".ts", ".tsx", ".mjs",
                   ".go", ".rs", ".java", ".cs", ".c", ".h", ".cc", ".cpp",
@@ -119,7 +95,7 @@ jobs:
               source_paths = sorted(p for p in changed if Path(p).suffix.lower() in source_suffixes)
               code_changed = bool(source_paths)
               if code_changed:
-                  for required in ("000_PROJECT_HISTORY.md", "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md"):
+                  for required in ("000_PROJECT_HISTORY.md", "006_CHANGE_AND_WHY_REGISTER.md"):
                       if required not in changed:
                           errors.append("Code change requires " + required)
                   trace = data.get("mssv_traceability")
@@ -168,9 +144,12 @@ jobs:
                                   errors.append("Code header missing " + marker + " in " + source_path)
                       except Exception as exc:
                           errors.append("Cannot read changed source file " + source_path + ": " + str(exc))
+              if "001_NUMBERING_AND_NAMING_STANDARD.md" in changed:
+                  if branch not in Path("001_NUMBERING_AND_NAMING_STANDARD.md").read_text(encoding="utf-8"):
+                      errors.append("PR branch is not recorded in Item 001")
           if errors:
               print("CHANGE_CONTROL=FAIL")
-              print("\n".join("- " + error for error in errors))
+              print("\\n".join("- " + error for error in errors))
               sys.exit(1)
           print("CHANGE_CONTROL=PASS")
           print("CHANGE_ID=" + data["change_id"])

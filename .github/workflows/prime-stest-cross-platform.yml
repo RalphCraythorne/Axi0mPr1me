@@ -49,6 +49,41 @@ jobs:
           }
           Write-Output ('POWERSHELL_51_PARSE=PASS')
           Write-Output ('DYNAMIC_ITEM001_NEXT_NUMBER=' + $match.Groups[1].Value)
+      - name: Validate repository change-control workflow source
+        run: |
+          python -m pip install --disable-pip-version-check PyYAML
+          python - <<'PY'
+          import ast
+          import re
+          import textwrap
+          from pathlib import Path
+          import yaml
+
+          workflow_path = Path(".github/workflows/repository-change-control.yml")
+          workflow_text = workflow_path.read_text(encoding="utf-8")
+          if "006_CHANGE_AND_WHY_REGISTER.md" in workflow_text:
+              raise SystemExit("Obsolete Item 006 register path remains")
+          if "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md" not in workflow_text:
+              raise SystemExit("Canonical Item 005 register path missing")
+
+          lines = workflow_text.splitlines()
+          start = next((i for i, line in enumerate(lines) if line.strip() == "python - <<'PY'"), None)
+          if start is None:
+              raise SystemExit("Embedded change-control Python block not found")
+          end = next((i for i in range(start + 1, len(lines)) if lines[i].strip() == "PY"), None)
+          if end is None:
+              raise SystemExit("Embedded change-control Python terminator not found")
+          embedded = textwrap.dedent("\n".join(lines[start + 1:end]))
+          ast.parse(embedded)
+
+          yaml.safe_load(workflow_text)
+          assert re.match(r"^(\\d{3})_", "001_SAMPLE.md")
+          assert re.search(r"/(\\d{3})\\.(\\d{2,3})_", "001_MASTER_REGISTER/001.02_SAMPLE.json")
+          print("CHANGE_CONTROL_YAML_PARSE=PASS")
+          print("CHANGE_CONTROL_EMBEDDED_PYTHON_AST=PASS")
+          print("NUMBERED_PATH_MATCHER_SELF_TEST=PASS")
+          print("CURRENT_ITEM_005_PATH=PASS")
+          PY
       - name: Run bounded harness self-test
         run: python -B 031_PRIME_STEST_SUITE_MSSV2.py self-test --out-root "${{ runner.temp }}/prime-stest-self-test"
       - name: Preserve bounded self-test evidence
