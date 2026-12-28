@@ -1,0 +1,110 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-068",
+  "project_id": "AXIOMPRIME",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "work/axiomprime/chg-manifest-link-corrections-20261228",
+  "base_commit": "a9dad2496c9d8325dda151acf134befe26523287",
+  "declared_changed_paths": [
+    "evidence/change_control/CHG-061-item-004-matrix-provenance-migration.json",
+    "evidence/change_control/CHG-062-item-001-item004-pathmap.json",
+    "evidence/change_control/CHG-063-item-006-completion-capability.json",
+    "evidence/change_control/CHG-068-manifest-link-corrections.json"
+  ],
+  "files_read": [
+    "CHG-061 Item004 migration manifest",
+    "CHG-062 Item001 pathmap manifest",
+    "CHG-063 Item006 completion/capability manifest",
+    "PR #187, PR #186 and PR #188 metadata"
+  ],
+  "change_summary": "Correct the pull-request URL references in the three already-merged Item004, Item001 and Item006 change manifests. Retain those original manifests as historical records and use this single active CHG-068 manifest to describe the current link-correction PR.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item000-owned record or content is changed."
+    },
+    "001": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "The CHG-062 manifest URL is corrected to PR #186; no Item001-owned master register file is changed in this PR."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item002-owned record or content is changed."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item003-owned record or content is changed."
+    },
+    "004": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "The CHG-061 manifest URL is corrected to PR #187; no Item004-owned source or project register is changed in this PR."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item005-owned file or CHG allocator is changed."
+    },
+    "006": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "The CHG-063 manifest URL is corrected to PR #188; no Item006-owned source or project register is changed in this PR."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item007-owned file or runtime code is changed."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item008-owned record is changed."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item009-owned record is changed."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item010-owned record is changed."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item011-owned record is changed."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item012-owned record is changed."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item013-owned record is changed."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item014-owned record is changed."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item015-owned record is changed."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item016-owned record is changed."
+    }
+  },
+  "validation": {
+    "chg061_pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/187",
+    "chg062_pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/186",
+    "chg063_pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/188",
+    "original_manifests": "Retained; pr_manifest=false marks them historical rather than active manifests for this new PR.",
+    "implementation_changes": 0,
+    "item005": "UNCHANGED"
+  },
+  "side_effects": [
+    "Corrects three PR URL references.",
+    "Retains the three original CHG records as historical manifests.",
+    "Adds one active CHG-068 manifest for this correction PR."
+  ],
+  "limitations": [
+    "No Item001, Item004 or Item006 owned register/source content is modified.",
+    "No Item005 allocator changes."
+  ]
+}
