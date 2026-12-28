@@ -77,8 +77,8 @@ jobs:
           ast.parse(embedded)
 
           yaml.safe_load(workflow_text)
-          assert re.match(r"^(\\d{3})_", "001_SAMPLE.md")
-          assert re.search(r"/(\\d{3})\\.(\\d{2,3})_", "001_MASTER_REGISTER/001.02_SAMPLE.json")
+          assert re.match(r"^(\d{3})_", "001_SAMPLE.md")
+          assert re.search(r"/(\d{3})\.(\d{2,3})_", "001_MASTER_REGISTER/001.02_SAMPLE.json")
           print("CHANGE_CONTROL_YAML_PARSE=PASS")
           print("CHANGE_CONTROL_EMBEDDED_PYTHON_AST=PASS")
           print("NUMBERED_PATH_MATCHER_SELF_TEST=PASS")
