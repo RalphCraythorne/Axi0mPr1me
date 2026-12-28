@@ -1,3 +1,17 @@
+# File identity: 004.08
+# Owner: Item 004 — item/004-matrix-and-provenance
+# Purpose: derived text transcription of the owner-provided field-to-engine source image.
+# SOURCE_IMAGE: 004_MATRIX_AND_PROVENANCE/004.06_MATRIX_IMAGE.png
+# SOURCE_GIT_BLOB: 07dca544a9f2bf2bf0bd487fc28e433c276d507a
+# SPECIFICATION AUTHORITY: 003.01 MSSV V2.0.0; source transcription does not amend normative architecture.
+# MSSV_SOURCE_BLOB: 8a8092832c03beede824cbdabad4cafe354cb560
+# MSSV_VERSION: 2.0.0
+# MSSV_STATUS: OWNER-RATIFIED
+# MSSV_REQUIREMENTS: REQ-0014,REQ-0015,REQ-0065,REQ-0068
+# COMPONENT_ID_AND_RESPONSIBILITY: Item004 source image/transcription/provenance only.
+# IMPLEMENTATION_SCOPE: SUPPORT_ONLY
+# STATUS: DERIVED_TRANSCRIPTION; IMAGE_IS_ORIGINAL_SOURCE; INDEPENDENT_VISUAL_RECHECK_NOT_TESTED
+
 1. LEGEND — 39 COLUMNS
 
 01 INPUT
