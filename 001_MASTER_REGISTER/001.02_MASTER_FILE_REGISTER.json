@@ -27,7 +27,7 @@
     "fail_on_invalid_owner": true,
     "fail_on_file_path_mismatch": true
   },
-  "source_inventory_status": "167 current tracked blobs have unique IDs. ACTION old source docs were consolidated into 040.01–040.07 in PR #169; old file IDs 040.00 and 040.08 are retired and will not be reused. 53 other source files remain pending reconciliation.",
+  "source_inventory_status": "170 current main blobs have unique IDs. Item 002 operating rules were consolidated into six files in PR #171; retired old source IDs 039.08, 039.16 and 039.17. 53 other main source files remain pending content reconciliation.",
   "source_inventory": [
     {
       "source_path": ".github/workflows/phase2-testonly.yml",
@@ -1041,11 +1041,11 @@
   "register_state": "CURRENT_MAIN_TREE_WITH_CANONICAL_AND_SOURCE_IDENTITIES",
   "live_main_snapshot": {
     "branch": "main",
-    "commit": "447a3d7e6fd88388f05bb56d7b23eb0e5f19c4cf",
-    "tree_sha": "adf977f04ce7d27dd08e8f8ad016b06cd65debb2",
+    "commit": "cebe024f66c7cf51fea3ff603c828ec6106578f9",
+    "tree_sha": "26a81a1d5ba5960078e1cfb70fe4ca78f8dd5b50",
     "recursive_tree_complete": true,
-    "tree_entry_count": 232,
-    "blob_count": 167
+    "tree_entry_count": 235,
+    "blob_count": 170
   },
   "current_tree_files": [
     {
@@ -1162,7 +1162,7 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": null,
-      "size_bytes": 131348,
+      "size_bytes": 131913,
       "status": "CANONICAL",
       "next_action": "KEEP",
       "candidate_target_file_id": null,
@@ -1174,8 +1174,8 @@
       "file_id": "001.03",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "932be79da3ac78e66f864fadaa30d65095cffe4c",
-      "size_bytes": 41086,
+      "blob_sha": "26f1a4fc976f47da754838740afdd848caa5ec60",
+      "size_bytes": 41139,
       "status": "CANONICAL",
       "next_action": "KEEP",
       "candidate_target_file_id": null,
@@ -1216,18 +1216,6 @@
       "next_action": "KEEP",
       "candidate_target_file_id": null,
       "candidate_target_path": null
-    },
-    {
-      "path": "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
-      "file_id": "039.08",
-      "owning_item": "039",
-      "owning_branch": "item/039-source-integration-and-migration",
-      "blob_sha": "a67a2d649ba1e527e6218e15bfdd0d7f53b93ed8",
-      "size_bytes": 85288,
-      "status": "SOURCE_PENDING_RECONCILIATION",
-      "next_action": "Review exact contents and merge useful material into the destination; then remove this source copy.",
-      "candidate_target_file_id": "002.01–002.06",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/"
     },
     {
       "path": "003_MASTER_SYSTEM_SPECIFICATION/003.00_PROJECT_REGISTER.json",
@@ -1542,18 +1530,6 @@
       "candidate_target_path": null
     },
     {
-      "path": "014_EXECUTION_AND_GIT_PROCEDURE.md",
-      "file_id": "039.16",
-      "owning_item": "039",
-      "owning_branch": "item/039-source-integration-and-migration",
-      "blob_sha": "da0653b31a88a19b3bacbb59553f57b98562e76c",
-      "size_bytes": 679,
-      "status": "SOURCE_PENDING_RECONCILIATION",
-      "next_action": "Review exact contents and merge useful material into the destination; then remove this source copy.",
-      "candidate_target_file_id": "002.01–002.06",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/"
-    },
-    {
       "path": "015_DOMAIN_ONTOLOGY/015.00_PROJECT_REGISTER.json",
       "file_id": "015.00",
       "owning_item": "015",
@@ -1576,18 +1552,6 @@
       "next_action": "KEEP",
       "candidate_target_file_id": null,
       "candidate_target_path": null
-    },
-    {
-      "path": "016_TOOLS_LOCATION_AND_PURPOSE.md",
-      "file_id": "039.17",
-      "owning_item": "039",
-      "owning_branch": "item/039-source-integration-and-migration",
-      "blob_sha": "efd3b88e19fc9a4234e1a055259942ed53551a9c",
-      "size_bytes": 554,
-      "status": "SOURCE_PENDING_RECONCILIATION",
-      "next_action": "Review exact contents and merge useful material into the destination; then remove this source copy.",
-      "candidate_target_file_id": "002.01–002.06",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/"
     },
     {
       "path": "017_CRITICALITY_TABLE/017.00_PROJECT_REGISTER.json",
@@ -3047,10 +3011,76 @@
       "size_bytes": 1225,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Created and read back in PR #169"
+    },
+    {
+      "path": "002_PROJECT_INSTRUCTIONS/002.01_GIT_RULES.md",
+      "file_id": "002.01",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "blob_sha": "56fcd916b9bb8feadb4ece34bc00bc4dee25e004",
+      "size_bytes": 3158,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Consolidated and merged in PR #171",
+      "source_path": "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md; 014_EXECUTION_AND_GIT_PROCEDURE.md; 016_TOOLS_LOCATION_AND_PURPOSE.md"
+    },
+    {
+      "path": "002_PROJECT_INSTRUCTIONS/002.02_WINDOWS_EXECUTION_RULES.md",
+      "file_id": "002.02",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "blob_sha": "2a53741b0789a2c7e7bc5478aaee5f091315959f",
+      "size_bytes": 3684,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Consolidated and merged in PR #171",
+      "source_path": "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md; 014_EXECUTION_AND_GIT_PROCEDURE.md; 016_TOOLS_LOCATION_AND_PURPOSE.md"
+    },
+    {
+      "path": "002_PROJECT_INSTRUCTIONS/002.03_AI_AND_CODE_PRODUCTION_RULES.md",
+      "file_id": "002.03",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "blob_sha": "ebdaf7d512ab42a91a01517363e6b75cd4c9a930",
+      "size_bytes": 3015,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Consolidated and merged in PR #171",
+      "source_path": "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md; 014_EXECUTION_AND_GIT_PROCEDURE.md; 016_TOOLS_LOCATION_AND_PURPOSE.md"
+    },
+    {
+      "path": "002_PROJECT_INSTRUCTIONS/002.04_FILE_HEADER_AND_COMPANION_RECORD_RULES.md",
+      "file_id": "002.04",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "blob_sha": "174adf1fbf2dba8142b8869dedbbb794248d93f2",
+      "size_bytes": 3761,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Consolidated and merged in PR #171",
+      "source_path": "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md; 014_EXECUTION_AND_GIT_PROCEDURE.md; 016_TOOLS_LOCATION_AND_PURPOSE.md"
+    },
+    {
+      "path": "002_PROJECT_INSTRUCTIONS/002.05_BRANCH_AND_PR_RULES.md",
+      "file_id": "002.05",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "blob_sha": "6775e856858e83f7225125087b9b2fb223f158d7",
+      "size_bytes": 3075,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Consolidated and merged in PR #171",
+      "source_path": "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md; 014_EXECUTION_AND_GIT_PROCEDURE.md; 016_TOOLS_LOCATION_AND_PURPOSE.md"
+    },
+    {
+      "path": "002_PROJECT_INSTRUCTIONS/002.06_EVIDENCE_AND_STATUS_RULES.md",
+      "file_id": "002.06",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "blob_sha": "e83afd1506ba94a8966a8ed1211860863cf51bb1",
+      "size_bytes": 3451,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Consolidated and merged in PR #171",
+      "source_path": "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md; 014_EXECUTION_AND_GIT_PROCEDURE.md; 016_TOOLS_LOCATION_AND_PURPOSE.md"
     }
   ],
-  "canonical_file_count": 114,
-  "legacy_source_file_count": 53,
+  "canonical_file_count": 120,
+  "legacy_source_file_count": 50,
   "all_live_blobs_accounted": true,
   "validation": {
     "unique_assigned_file_ids": true,
@@ -3060,7 +3090,7 @@
     "stale_paths": [],
     "all_live_blobs_have_ids": true,
     "all_blob_shas_current_except_self": true,
-    "source_files_pending_reconciliation": 53
+    "source_files_pending_reconciliation": 50
   },
   "fixed_path_exceptions": [
     {
@@ -3120,6 +3150,27 @@
       "old_blob_sha": "438c807e1330e8ae0fb8ddeea510aedf99079c62",
       "disposition": "Content merged into 040.01; old file removed.",
       "retired_in_pr": 169
+    },
+    {
+      "file_id": "039.08",
+      "old_path": "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+      "old_blob_sha": "a67a2d649ba1e527e6218e15bfdd0d7f53b93ed8",
+      "disposition": "Content consolidated into 002.01–002.06 in PR #171; old path removed. The old file ID is retired and never reused.",
+      "retired_in_pr": 171
+    },
+    {
+      "file_id": "039.16",
+      "old_path": "014_EXECUTION_AND_GIT_PROCEDURE.md",
+      "old_blob_sha": "da0653b31a88a19b3bacbb59553f57b98562e76c",
+      "disposition": "Content consolidated into 002.01–002.06 in PR #171; old path removed. The old file ID is retired and never reused.",
+      "retired_in_pr": 171
+    },
+    {
+      "file_id": "039.17",
+      "old_path": "016_TOOLS_LOCATION_AND_PURPOSE.md",
+      "old_blob_sha": "efd3b88e19fc9a4234e1a055259942ed53551a9c",
+      "disposition": "Content consolidated into 002.01–002.06 in PR #171; old path removed. The old file ID is retired and never reused.",
+      "retired_in_pr": 171
     }
   ]
 }
