@@ -18,9 +18,12 @@
     "002_PROJECT_INSTRUCTIONS/002.05_BRANCH_AND_PR_RULES.md",
     "002_PROJECT_INSTRUCTIONS/002.06_EVIDENCE_AND_STATUS_RULES.md",
     "PR #38 workflow diff at exact head 781325e44b167d35b550340aecc1b5b264214db4",
-    "PR #174 candidate change-control workflow"
+    "PR #174 candidate change-control workflow",
+    "001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md",
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+    "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json"
   ],
-  "change_summary": "Item 041-owned CI workflow correction: fix dynamic companion-record validation indentation; point code changes at the current Item 005 register; validate changed item ownership; replay PR #38's removal of STEST pull_request path filters so all three platform jobs are emitted for every PR to main. The validator supports one-owner-item PRs by accepting explicit linked Item 001 / Item 000 / Item 005 follow-up PRs rather than forcing cross-owner files into the same PR.",
+  "change_summary": "Item 041-owned CI workflow correction: fix dynamic companion-record validation indentation; point code changes at the current Item 005 register; validate changed item ownership; replay PR #38's removal of STEST pull_request path filters so all three platform jobs are emitted for every PR to main. The validator supports one-owner-item PRs by accepting explicit linked Item 001 / Item 000 / Item 005 follow-up PRs rather than forcing cross-owner files into the same PR. The Windows PowerShell 5.1 check now reads the active nested Item 001.01/001.02/001.03 files, verifies all eight registered STEST file IDs and their exact paths, and verifies the permanent Item 034 branch. It no longer relies on the obsolete root Item 001 numbering file or a retired dynamic next-number field.",
   "companion_record_matrix": {
     "000": {
       "status": "NOT_AFFECTED",
@@ -64,18 +67,50 @@
     }
   },
   "validation": {
-    "embedded_python_source": "PENDING_LOCAL_COMPILE",
-    "yaml_syntax": "PENDING_LOCAL_PARSE",
-    "repository_change_control": "PENDING_EXACT_FINAL_HEAD",
-    "prime_stest_ubuntu": "PENDING_EXACT_FINAL_HEAD",
-    "prime_stest_macos": "PENDING_EXACT_FINAL_HEAD",
-    "prime_stest_windows": "PENDING_EXACT_FINAL_HEAD",
+    "embedded_python_source": "PASS_ON_PRIOR_HEAD; RECHECK_AFTER_CURRENT_CHANGE",
+    "yaml_syntax": "PASS_ON_PRIOR_HEAD; RECHECK_AFTER_CURRENT_CHANGE",
+    "repository_change_control": "PENDING_EXACT_NEW_HEAD",
+    "prime_stest_ubuntu": "PENDING_EXACT_NEW_HEAD",
+    "prime_stest_macos": "PENDING_EXACT_NEW_HEAD",
+    "prime_stest_windows": "PENDING_EXACT_NEW_HEAD",
     "check_names": "PENDING_EXACT_FINAL_HEAD_READBACK",
     "ruleset": "NOT_CONFIGURED",
     "non_author_review": "PENDING",
     "runtime_implementation": "NOT_CHANGED",
     "production_qualification": "NOT_QUALIFIED",
-    "owner_specific_followups": "DRAFT_LINKED_PR_REQUIREMENTS_ADDED; exact PR links and SHAs required when used."
+    "owner_specific_followups": "DRAFT_LINKED_PR_REQUIREMENTS_ADDED; exact PR links and SHAs required when used.",
+    "prior_candidate_head": {
+      "head_sha": "69236c7137c215c35d8d5b961d1942cd0da41601",
+      "repository_change_control_run_id": 52219876974,
+      "repository_change_control": "SUCCESS",
+      "prime_stest_run_id": 52219876968,
+      "prime_stest_platform_jobs": {
+        "ubuntu": {
+          "job_id": 161483044023,
+          "conclusion": "SUCCESS",
+          "unit_tests": 51,
+          "scope": "TEST_ONLY harness/schema/catalogue/lifecycle/receipt/menu checks"
+        },
+        "macos": {
+          "job_id": 161483043564,
+          "conclusion": "SUCCESS",
+          "unit_tests": 51,
+          "scope": "TEST_ONLY harness/schema/catalogue/lifecycle/receipt/menu checks"
+        },
+        "windows": {
+          "job_id": 161483043985,
+          "conclusion": "SUCCESS",
+          "unit_tests": 51,
+          "powershell_51_parser": "PASS",
+          "scope": "TEST_ONLY harness/schema/catalogue/lifecycle/receipt/menu checks"
+        }
+      },
+      "runtime_adapter_execution": "NOT_RUN",
+      "live_prime_runtime_qualification": "NOT_QUALIFIED"
+    },
+    "windows_current_item001_register_check": "UPDATED; PENDING_EXACT_NEW_HEAD",
+    "runtime_adapter_execution": "NOT_TESTED",
+    "runtime_qualification": "NOT_QUALIFIED"
   },
   "side_effects": [
     "Corrects indentation of the dynamic changed-item companion-record validator.",
