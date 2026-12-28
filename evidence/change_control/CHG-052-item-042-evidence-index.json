@@ -73,7 +73,15 @@
     "ruleset": "FAIL_MISCONFIGURED_WRITE_BLOCKED",
     "branch_deletions": 0,
     "archive_tags_created": 0,
-    "specification_ratified": false
+    "specification_ratified": false,
+    "linked_register_followups": {
+      "001": {
+        "pr_number": 176,
+        "branch": "item/001-master-register-correction",
+        "head_sha": "9fe53812fbcc0a7820d31677f718fc7152cc555b",
+        "status": "OPEN_PENDING_MERGE"
+      }
+    }
   },
   "side_effects": [
     "Creates one Item042 evidence index and records exact CI and review states.",
