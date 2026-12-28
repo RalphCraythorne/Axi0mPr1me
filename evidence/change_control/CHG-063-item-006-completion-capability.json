@@ -1,0 +1,203 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-063",
+  "project_id": "AXIOMPRIME",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "item/006-completion-and-capability",
+  "base_commit": "8b428771271db83d2f943f2cc58a55b046155463",
+  "declared_changed_paths": [
+    "006_PROGRAM_STATUS_AND_TODO/006.00_PROJECT_REGISTER.json",
+    "006_PROGRAM_STATUS_AND_TODO/006.01_CAPABILITY_ASSESSMENT.md",
+    "006_PROGRAM_STATUS_AND_TODO/006.02_MASTER_TODO_LIST.md",
+    "006_PROGRAM_STATUS_AND_TODO/006.03_RELEASE_GATES.md",
+    "006_PROGRAM_STATUS_AND_TODO/006.04_MISSING_INPUTS_REGISTER.csv",
+    "009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
+    "docs/phase2/IMPLEMENTATION_PHASE_PLAN.md",
+    "docs/phase2/MISSING_CONTROLLED_INPUTS.csv",
+    "006_COMPLETION_AND_CAPABILITY/006.05_PROJECT_REGISTER.json",
+    "006_COMPLETION_AND_CAPABILITY/006.06_CAPABILITY_ASSESSMENT.md",
+    "006_COMPLETION_AND_CAPABILITY/006.07_MASTER_TODO_LIST.md",
+    "006_COMPLETION_AND_CAPABILITY/006.08_RELEASE_GATES.md",
+    "006_COMPLETION_AND_CAPABILITY/006.09_MISSING_INPUTS_REGISTER.csv",
+    "006_COMPLETION_AND_CAPABILITY/006.10_009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
+    "006_COMPLETION_AND_CAPABILITY/006.11_IMPLEMENTATION_PHASE_PLAN.md",
+    "006_COMPLETION_AND_CAPABILITY/006.12_MISSING_CONTROLLED_INPUTS.csv",
+    "evidence/change_control/CHG-063-item-006-completion-capability.json"
+  ],
+  "files_read": [
+    "001.02 owner/file ID target map",
+    "001.01 17-item naming standard",
+    "006.00 source project register",
+    "006.01 capability assessment",
+    "006.02 master TODO",
+    "006.03 release gates",
+    "006.04 missing-input register",
+    "latest Item006 correction branch and main source paths"
+  ],
+  "change_summary": "Move the five Item006 completion/capability files into the owner-approved 006_COMPLETION_AND_CAPABILITY folder, preserve Item001-allocated file IDs and source content, and update project owner/branch/file headers in a separate content-correction commit.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 000-owned files change in this Item006-only PR."
+    },
+    "001": {
+      "status": "FOLLOW_UP_PR_REQUIRED",
+      "reason": "Item001 must promote the five final Item006 paths/blob SHAs and CHG-063 manifest in the authoritative 001.02 file register after this PR merges."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 002-owned files change in this Item006-only PR."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 003-owned files change in this Item006-only PR."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 004-owned files change in this Item006-only PR."
+    },
+    "005": {
+      "status": "FOLLOW_UP_PR_REQUIRED",
+      "reason": "Item005 allocates CHG-063 and records the rationale in 005.01/005.05."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Moves Item006 project register, capability assessment, master TODO, release gates and missing-input register into the new 006_COMPLETION_AND_CAPABILITY folder, preserving unique file IDs and owner content."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 007-owned files change in this Item006-only PR."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 008-owned files change in this Item006-only PR."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 009-owned files change in this Item006-only PR."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 010-owned files change in this Item006-only PR."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 011-owned files change in this Item006-only PR."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 012-owned files change in this Item006-only PR."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 013-owned files change in this Item006-only PR."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 014-owned files change in this Item006-only PR."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 015-owned files change in this Item006-only PR."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 016-owned files change in this Item006-only PR."
+    }
+  },
+  "register_followups": {
+    "001": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/187",
+      "branch": "item/001-master-register",
+      "head_sha": "99d54141c198686a94aef8b0936bbe8db47ad47d"
+    },
+    "005": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/177",
+      "branch": "item/005-change-and-review-control-correction",
+      "head_sha": "059025fe189d4ac747fa61d02411668d59bc1d57"
+    }
+  },
+  "validation": {
+    "main_base": "8b428771271db83d2f943f2cc58a55b046155463",
+    "item006_head": "24680af4076c8336d3d2de533abf9237aa977485",
+    "source_file_count": 5,
+    "item006_file_map": [
+      {
+        "file_id": "006.05",
+        "old_path": "006_PROGRAM_STATUS_AND_TODO/006.00_PROJECT_REGISTER.json",
+        "target_path": "006_COMPLETION_AND_CAPABILITY/006.05_PROJECT_REGISTER.json",
+        "source_blob_sha": "cada1db493d1fb3a3943b8348f1e47f9714e29ed",
+        "new_blob_sha": "eb022839d1fc94986d3e3565c473e440512277c6"
+      },
+      {
+        "file_id": "006.06",
+        "old_path": "006_PROGRAM_STATUS_AND_TODO/006.01_CAPABILITY_ASSESSMENT.md",
+        "target_path": "006_COMPLETION_AND_CAPABILITY/006.06_CAPABILITY_ASSESSMENT.md",
+        "source_blob_sha": "26e48e690c63118400551269ef3c593ad0fbfc5e",
+        "new_blob_sha": "0a7d6f3d5120fae053746ec0bae39b6f50056727"
+      },
+      {
+        "file_id": "006.07",
+        "old_path": "006_PROGRAM_STATUS_AND_TODO/006.02_MASTER_TODO_LIST.md",
+        "target_path": "006_COMPLETION_AND_CAPABILITY/006.07_MASTER_TODO_LIST.md",
+        "source_blob_sha": "ce4f56e74e2c306d7834995b4f3ddaad613d645e",
+        "new_blob_sha": "c4da27fef234a9f61e15de287f9b3afde1615c5e"
+      },
+      {
+        "file_id": "006.08",
+        "old_path": "006_PROGRAM_STATUS_AND_TODO/006.03_RELEASE_GATES.md",
+        "target_path": "006_COMPLETION_AND_CAPABILITY/006.08_RELEASE_GATES.md",
+        "source_blob_sha": "411adb1298e0e095817823ae9fd599933b82b20a",
+        "new_blob_sha": "4708eb0fffa007db3edc27730f4a02a8e368a51b"
+      },
+      {
+        "file_id": "006.09",
+        "old_path": "006_PROGRAM_STATUS_AND_TODO/006.04_MISSING_INPUTS_REGISTER.csv",
+        "target_path": "006_COMPLETION_AND_CAPABILITY/006.09_MISSING_INPUTS_REGISTER.csv",
+        "source_blob_sha": "62bd800f9fa47dc4dad52f336cd6fb625e9fc398",
+        "new_blob_sha": "55e7888a1dae42b978bff24b4dff0945bb618097"
+      },
+      {
+        "file_id": "006.10",
+        "old_path": "009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
+        "target_path": "006_COMPLETION_AND_CAPABILITY/006.10_009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
+        "source_blob_sha": "bc049c60639d0fa6c1fa440ab8203002c07dbb38",
+        "new_blob_sha": "bc049c60639d0fa6c1fa440ab8203002c07dbb38"
+      },
+      {
+        "file_id": "006.11",
+        "old_path": "docs/phase2/IMPLEMENTATION_PHASE_PLAN.md",
+        "target_path": "006_COMPLETION_AND_CAPABILITY/006.11_IMPLEMENTATION_PHASE_PLAN.md",
+        "source_blob_sha": "08f338cf62bba73b222eadffa10b8ba9ad5314bc",
+        "new_blob_sha": "08f338cf62bba73b222eadffa10b8ba9ad5314bc"
+      },
+      {
+        "file_id": "006.12",
+        "old_path": "docs/phase2/MISSING_CONTROLLED_INPUTS.csv",
+        "target_path": "006_COMPLETION_AND_CAPABILITY/006.12_MISSING_CONTROLLED_INPUTS.csv",
+        "source_blob_sha": "099bab4f42c0e5fc1f3f05ce05619765505fed45",
+        "new_blob_sha": "099bab4f42c0e5fc1f3f05ce05619765505fed45"
+      }
+    ],
+    "all_target_paths_present": true,
+    "old_paths_removed_from_candidate": true,
+    "latest_item006_correction_source_used": "YES_WHERE_SOURCE_PATH_EXISTS",
+    "task_statuses_preserved": "YES; no item promoted without evidence",
+    "tests": "NOT_TESTED",
+    "owner_execution": "NOT_TESTED",
+    "independent_review": "NOT_TESTED",
+    "production_qualification": "NOT_QUALIFIED"
+  },
+  "side_effects": [
+    "Moves the completion/capability records to the owner-approved Item006 folder.",
+    "Preserves the latest candidate TODO content and all unresolved task states.",
+    "Updates the Item006 register and document path/branch metadata."
+  ],
+  "limitations": [
+    "Independent review and owner-stage execution remain NOT_TESTED.",
+    "Item001 file register follow-up is required after merge/read-back.",
+    "No test result or qualification state is promoted by this move."
+  ]
+}
