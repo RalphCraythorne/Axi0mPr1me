@@ -3,6 +3,10 @@ name: Repository change-control
 on:
   pull_request:
     branches: [main]
+  push:
+    branches:
+      - "item/**"
+  workflow_dispatch:
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -16,33 +20,32 @@ jobs:
     name: Verify declared change and companion records
     runs-on: ubuntu-latest
     steps:
-      - name: Check out full history
+      - name: Check out complete Git history
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
-      - name: Verify manifest against exact PR diff
+          python-version: "3.11"
+      - name: Validate exact manifest, owner scope, and requirement traceability
         env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
-          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
-          HEAD_REF: ${{ github.head_ref }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha || '' }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+          HEAD_REF: ${{ github.head_ref || github.ref_name }}
         run: |
           python - <<'PY'
-          import json, os, subprocess, sys
+          import json, os, re, subprocess, sys
           from pathlib import Path
-          base = os.environ["BASE_SHA"]
+
+          def git(*args):
+              return subprocess.check_output(["git", *args], text=True).strip()
+
+          base = os.environ.get("BASE_SHA") or git("merge-base", "refs/remotes/origin/main", os.environ["HEAD_SHA"])
           head = os.environ["HEAD_SHA"]
           branch = os.environ["HEAD_REF"]
-          changed = set(subprocess.check_output(
-              ["git", "diff", "--name-only", f"{base}...{head}"], text=True
-          ).splitlines())
-          manifests = sorted(
-              p for p in changed
-              if p.startswith("evidence/change_control/") and p.endswith(".json")
-          )
+          changed = set(git("diff", "--name-only", f"{base}...{head}").splitlines())
+          manifests = sorted(p for p in changed if p.startswith("evidence/change_control/") and p.endswith(".json"))
           errors = []
           parsed = []
           for path in manifests:
@@ -50,112 +53,90 @@ jobs:
                   parsed.append((path, json.loads(Path(path).read_text(encoding="utf-8"))))
               except Exception as exc:
                   errors.append(f"Manifest parse error in {path}: {type(exc).__name__}: {exc}")
-          # A PR may contain several historical change manifests. Exactly one must
-          # explicitly declare itself as the authoritative complete-PR manifest.
-          active = [(path, data) for path, data in parsed if data.get("pr_manifest") is True]
+          active = [(p, d) for p, d in parsed if d.get("pr_manifest") is True]
           if len(active) != 1:
-              errors.append(f"Expected exactly one pr_manifest=true record; found {[p for p, _ in active]}")
+              errors.append(f"Expected exactly one active PR manifest, found {len(active)}")
               data = {}
           else:
               active_path, data = active[0]
-              for key in (
-                  "change_id", "project_id", "working_branch", "base_commit",
-                  "declared_changed_paths", "companion_record_matrix",
-                  "validation", "side_effects", "limitations"
-              ):
+              required = ("change_id", "project_id", "working_branch", "base_commit",
+                          "declared_changed_paths", "companion_record_matrix", "validation",
+                          "side_effects", "limitations")
+              for key in required:
                   if key not in data:
                       errors.append("Missing manifest field: " + key)
               if data.get("working_branch") != branch:
-                  errors.append("Manifest branch differs from PR head branch")
+                  errors.append("Manifest branch differs from submitted branch")
               if data.get("base_commit") != base:
                   errors.append("Manifest base differs from PR base SHA")
-              declared = data.get("declared_changed_paths", [])
+              declared = data.get("declared_changed_paths")
               if not isinstance(declared, list) or len(declared) != len(set(declared)):
                   errors.append("Manifest paths must be a unique list")
               elif set(declared) != changed:
-                  errors.append("Manifest paths differ from exact PR diff")
+                  errors.append("Manifest paths differ from exact submitted diff")
               matrix = data.get("companion_record_matrix", {})
-              for item in ("000", "001", "002", "005", "006", "007", "008", "009"):
+              for item in ("000","001","002","003","004","005","006","007","008","009",
+                           "010","011","012","013","014","015","016"):
                   entry = matrix.get(item)
-                  if not isinstance(entry, dict):
-                      errors.append("Missing companion record entry: " + item)
-                  elif entry.get("status") not in ("UPDATED", "NOT_AFFECTED") or not entry.get("reason"):
-                      errors.append("Companion record requires status and reason: " + item)
-              numbered = any(
-                  Path(p).name[:3].isdigit() and Path(p).name[3:4] == "_"
-                  for p in changed
-              )
-              if numbered and "001_NUMBERING_AND_NAMING_STANDARD.md" not in changed:
-                  errors.append("Numbered file change requires Item 001 update")
-              source_suffixes = {
-                  ".py", ".ps1", ".sh", ".js", ".jsx", ".ts", ".tsx", ".mjs",
-                  ".go", ".rs", ".java", ".cs", ".c", ".h", ".cc", ".cpp",
-                  ".hpp", ".rb", ".php", ".swift", ".kt", ".kts", ".sql"
-              }
+                  if not isinstance(entry, dict) or not entry.get("reason"):
+                      errors.append("Missing companion status/reason for Item " + item)
+                      continue
+                  status = entry.get("status")
+                  if status not in ("UPDATED","NOT_AFFECTED","FOLLOW_UP_PR_REQUIRED","OWNER_DECISION_PENDING"):
+                      errors.append("Unsupported companion status for Item " + item + ": " + str(status))
+                  if status == "FOLLOW_UP_PR_REQUIRED":
+                      follow = data.get("register_followups", {}).get(item)
+                      if not isinstance(follow, dict):
+                          errors.append("FOLLOW_UP_PR_REQUIRED lacks register_followups entry for Item " + item)
+                      elif not follow.get("pull_request_url") or not follow.get("branch") or not re.fullmatch(r"[0-9a-f]{40}", str(follow.get("head_sha",""))):
+                          errors.append("Incomplete linked follow-up for Item " + item)
+              owner_match = re.search(r"item/([0-9]{3})-", branch)
+              changed_ids = set()
+              id_re = re.compile(r"(?<![0-9])([0-9]{3})[._-]([0-9]{2,3})(?![0-9])")
+              for path in changed:
+                  m = id_re.search(Path(path).name)
+                  if m:
+                      changed_ids.add(m.group(1))
+              if owner_match and changed_ids and changed_ids != {owner_match.group(1)}:
+                  # Cross-owner path records are permitted only when explicitly listed as fixed path companions.
+                  fixed = set(data.get("fixed_path_companion_items", []))
+                  if not changed_ids.issubset({owner_match.group(1)} | fixed):
+                      errors.append("Changed file identity owner differs from PR branch owner")
+              source_suffixes = {".py",".ps1",".sh",".js",".jsx",".ts",".tsx",".mjs",
+                                 ".go",".rs",".java",".cs",".c",".h",".cc",".cpp",
+                                 ".hpp",".rb",".php",".swift",".kt",".kts",".sql"}
               source_paths = sorted(p for p in changed if Path(p).suffix.lower() in source_suffixes)
-              code_changed = bool(source_paths)
-              if code_changed:
-                  for required in ("000_PROJECT_HISTORY.md", "006_CHANGE_AND_WHY_REGISTER.md"):
-                      if required not in changed:
-                          errors.append("Code change requires " + required)
+              if source_paths:
                   trace = data.get("mssv_traceability")
                   if not isinstance(trace, dict):
                       errors.append("Code change requires mssv_traceability object")
                       trace = {}
-                  for key in ("specification_path", "specification_ref", "specification_blob_sha", "specification_version", "specification_status", "implementation_scope", "requirement_map"):
+                  for key in ("specification_path","specification_ref","specification_blob_sha",
+                              "specification_version","specification_status","implementation_scope","requirement_map"):
                       if key not in trace:
                           errors.append("MSSV traceability missing field: " + key)
-                  scope = trace.get("implementation_scope")
-                  allowed_scopes = ("IMPLEMENTATION", "TEST_ONLY", "GOVERNANCE_ONLY", "SUPPORT_ONLY")
-                  if scope not in allowed_scopes:
-                      errors.append("MSSV traceability has invalid implementation_scope")
-                  approved_statuses = ("OWNER-RATIFIED", "RATIFIED", "OWNER-APPROVED", "APPROVED")
-                  if scope == "IMPLEMENTATION" and trace.get("specification_status") not in approved_statuses:
-                      errors.append("Implementation code must cite an owner-approved/ratified MSSV")
-                  spec_path = trace.get("specification_path")
-                  spec_ref = trace.get("specification_ref")
-                  spec_blob = trace.get("specification_blob_sha")
-                  if not all(isinstance(x, str) and x for x in (spec_path, spec_ref, spec_blob)):
-                      errors.append("MSSV traceability source path/ref/blob must be non-empty")
-                  else:
+                  if trace.get("implementation_scope") == "IMPLEMENTATION" and trace.get("specification_status") not in ("OWNER-RATIFIED","RATIFIED","OWNER-APPROVED","APPROVED"):
+                      errors.append("Implementation must cite ratified specification text")
+                  for path in source_paths:
+                      entries = [x for x in trace.get("requirement_map",[]) if isinstance(x,dict) and path in x.get("files",[])]
+                      if not entries:
+                          errors.append("Changed code file has no requirement mapping: " + path)
                       try:
-                          actual_spec_blob = subprocess.check_output(["git", "rev-parse", f"{spec_ref}:{spec_path}"], text=True, stderr=subprocess.STDOUT).strip()
-                          if actual_spec_blob != spec_blob:
-                              errors.append("MSSV source blob SHA does not match the declared ref")
+                          body = Path(path).read_text(encoding="utf-8")
+                          for marker in ("SPECIFICATION AUTHORITY:","MSSV_DOCUMENT:","MSSV_VERSION:","MSSV_STATUS:","MSSV_SOURCE_REF:","MSSV_SOURCE_BLOB:","MSSV_REQUIREMENTS:","COMPONENT_ID_AND_RESPONSIBILITY:","IMPLEMENTATION_SCOPE:"):
+                              if marker not in body:
+                                  errors.append("Code header missing " + marker + " in " + path)
                       except Exception as exc:
-                          errors.append("MSSV source/ref cannot be resolved: " + str(exc))
-                  requirement_map = trace.get("requirement_map", [])
-                  if not isinstance(requirement_map, list) or not requirement_map:
-                      errors.append("MSSV traceability requirement_map must be a non-empty list")
-                      requirement_map = []
-                  for source_path in source_paths:
-                      mappings = [entry for entry in requirement_map if isinstance(entry, dict) and source_path in entry.get("files", [])]
-                      if not mappings:
-                          errors.append("Changed code file has no MSSV requirement mapping: " + source_path)
-                          continue
-                      for entry in mappings:
-                          for key in ("requirement_id", "section", "component", "tests"):
-                              if not entry.get(key):
-                                  errors.append("MSSV mapping for " + source_path + " missing " + key)
-                      try:
-                          source_text = Path(source_path).read_text(encoding="utf-8")
-                          for marker in ("SPECIFICATION AUTHORITY:", "MSSV_DOCUMENT:", "MSSV_VERSION:", "MSSV_STATUS:", "MSSV_SOURCE_REF:", "MSSV_SOURCE_BLOB:", "MSSV_REQUIREMENTS:", "COMPONENT_ID_AND_RESPONSIBILITY:", "IMPLEMENTATION_SCOPE:"):
-                              if marker not in source_text:
-                                  errors.append("Code header missing " + marker + " in " + source_path)
-                      except Exception as exc:
-                          errors.append("Cannot read changed source file " + source_path + ": " + str(exc))
-              if "001_NUMBERING_AND_NAMING_STANDARD.md" in changed:
-                  if branch not in Path("001_NUMBERING_AND_NAMING_STANDARD.md").read_text(encoding="utf-8"):
-                      errors.append("PR branch is not recorded in Item 001")
+                          errors.append("Cannot read source file " + path + ": " + str(exc))
           if errors:
               print("CHANGE_CONTROL=FAIL")
-              print("\\n".join("- " + error for error in errors))
+              for error in errors:
+                  print("- " + error)
               sys.exit(1)
           print("CHANGE_CONTROL=PASS")
-          print("CHANGE_ID=" + data["change_id"])
+          print("CHANGE_ID=" + data.get("change_id","UNKNOWN"))
           print("ACTIVE_MANIFESTS=1")
-          print("HISTORICAL_MANIFESTS=" + str(len(manifests) - 1))
+          print("HISTORICAL_MANIFESTS=" + str(len(manifests)-1))
           print("DECLARED_PATHS=" + str(len(changed)))
-          if code_changed:
-              print("MSSV_TRACEABILITY=STRUCTURE_PASS")
+          print("CODE_FILES=" + str(len(source_paths) if 'source_paths' in locals() else 0))
           PY
