@@ -27,7 +27,7 @@
     "fail_on_invalid_owner": true,
     "fail_on_file_path_mismatch": true
   },
-  "source_inventory_status": "167 current main blobs have unique file IDs and current blob SHAs, except 001.02 itself which is explicitly excluded from self-hashing and must be read from the live Git tree. 53 legacy source files remain pending content reconciliation.",
+  "source_inventory_status": "167 current main blobs are registered with unique IDs. Item 004 image evidence was migrated in PR #167 with exact Git blob identity preserved for the image and transcription. 53 other source files remain pending content reconciliation.",
   "source_inventory": [
     {
       "source_path": ".github/workflows/phase2-testonly.yml",
@@ -1041,10 +1041,10 @@
   "register_state": "CURRENT_MAIN_TREE_WITH_CANONICAL_AND_SOURCE_IDENTITIES",
   "live_main_snapshot": {
     "branch": "main",
-    "commit": "249f11d8b395341b34fc26adbaceed6b9b3294e0",
-    "tree_sha": "79968785be3286481b97b624fe64c4fb2e88ef52",
+    "commit": "d09fa90fda89aab6f23baa1abcae3792a34d4574",
+    "tree_sha": "2c9a42c442e322e9a5183742f5d58d030a2e559d",
     "recursive_tree_complete": true,
-    "tree_entry_count": 234,
+    "tree_entry_count": 233,
     "blob_count": 167
   },
   "current_tree_files": [
@@ -1162,12 +1162,12 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": null,
-      "size_bytes": 130592,
+      "size_bytes": 131274,
       "status": "CANONICAL",
       "next_action": "KEEP",
       "candidate_target_file_id": null,
       "candidate_target_path": null,
-      "blob_sha_status": "SELF_HASH_NOT_EMBEDDED; verify exact blob SHA from the live Git tree"
+      "blob_sha_status": "SELF_HASH_NOT_EMBEDDED; verify exact blob SHA from live Git tree"
     },
     {
       "path": "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
@@ -1518,14 +1518,14 @@
       "candidate_target_path": null
     },
     {
-      "path": "013_SOURCE_IMAGE_PROVENANCE.md",
+      "path": "004_SOURCE_IMAGE_EVIDENCE/004.04_SOURCE_IMAGE_PROVENANCE.md",
       "file_id": "004.04",
       "owning_item": "004",
       "owning_branch": "item/004-source-image-evidence",
-      "blob_sha": "2ee5cbc57d7805ece3e6e6dce0de4363bd07ce6c",
-      "size_bytes": 2778,
-      "status": "SOURCE_OR_MIGRATION_PENDING",
-      "next_action": "MOVE_AND_VERIFY",
+      "blob_sha": "e01f291370ff6995a4692980fcfcd417a3ddb01e",
+      "size_bytes": 2047,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "MOVED_AND_READ_BACK_IN_PR_167",
       "candidate_target_file_id": "004.04",
       "candidate_target_path": "004_SOURCE_IMAGE_EVIDENCE/004.04_SOURCE_IMAGE_PROVENANCE.md"
     },
@@ -2622,38 +2622,38 @@
       "candidate_target_path": "042_EVIDENCE_RECORDS/"
     },
     {
-      "path": "evidence/item_012/012_MATRIX_IMAGE.png",
+      "path": "004_SOURCE_IMAGE_EVIDENCE/004.01_MATRIX_IMAGE.png",
       "file_id": "004.01",
       "owning_item": "004",
       "owning_branch": "item/004-source-image-evidence",
       "blob_sha": "07dca544a9f2bf2bf0bd487fc28e433c276d507a",
       "size_bytes": 191825,
-      "status": "SOURCE_OR_MIGRATION_PENDING",
-      "next_action": "MOVE_AND_HASH",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "MOVED_AND_READ_BACK_IN_PR_167",
       "candidate_target_file_id": "004.01",
       "candidate_target_path": "004_SOURCE_IMAGE_EVIDENCE/004.01_MATRIX_IMAGE.png"
     },
     {
-      "path": "evidence/item_012/ITEM_012_EVIDENCE_RECORD.md",
+      "path": "004_SOURCE_IMAGE_EVIDENCE/004.02_IMAGE_EVIDENCE_RECORD.md",
       "file_id": "004.02",
       "owning_item": "004",
       "owning_branch": "item/004-source-image-evidence",
-      "blob_sha": "1d8855e90e25ecefad494b61288c8eb2ab98fa88",
-      "size_bytes": 1038,
-      "status": "SOURCE_OR_MIGRATION_PENDING",
-      "next_action": "MERGE_AND_REWRITE",
+      "blob_sha": "aef095bc3495fce2d3f0a1dc65f9db3d37db2062",
+      "size_bytes": 2381,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "MOVED_AND_READ_BACK_IN_PR_167",
       "candidate_target_file_id": "004.02",
       "candidate_target_path": "004_SOURCE_IMAGE_EVIDENCE/004.02_IMAGE_EVIDENCE_RECORD.md"
     },
     {
-      "path": "evidence/item_012/field_to_engine_matrix_transcription.txt",
+      "path": "004_SOURCE_IMAGE_EVIDENCE/004.03_MATRIX_TRANSCRIPTION.txt",
       "file_id": "004.03",
       "owning_item": "004",
       "owning_branch": "item/004-source-image-evidence",
       "blob_sha": "b34f9f34afc0955a0727702614a51015acc0d15b",
       "size_bytes": 3127,
-      "status": "SOURCE_OR_MIGRATION_PENDING",
-      "next_action": "VERIFY_AND_MOVE",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "MOVED_AND_READ_BACK_IN_PR_167",
       "candidate_target_file_id": "004.03",
       "candidate_target_path": "004_SOURCE_IMAGE_EVIDENCE/004.03_MATRIX_TRANSCRIPTION.txt"
     },
@@ -3053,17 +3053,18 @@
       "size_bytes": 14186
     }
   ],
-  "canonical_file_count": 114,
+  "canonical_file_count": 5,
   "legacy_source_file_count": 53,
   "all_live_blobs_accounted": true,
   "validation": {
     "unique_assigned_file_ids": true,
     "duplicate_assigned_file_ids": [],
     "all_live_blobs_have_register_rows": true,
+    "missing_paths": [],
+    "stale_paths": [],
     "all_live_blobs_have_ids": true,
     "all_blob_shas_current_except_self": true,
-    "source_files_pending_reconciliation": 53,
-    "source_reconciliation_complete": false
+    "source_files_pending_reconciliation": 53
   },
   "fixed_path_exceptions": [
     {
