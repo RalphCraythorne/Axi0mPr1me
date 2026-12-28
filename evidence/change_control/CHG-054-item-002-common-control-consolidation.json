@@ -26,7 +26,7 @@
     },
     "001": {
       "status": "NOT_AFFECTED",
-      "reason": "No Item001-owned source path changes in this PR. File IDs for Item002's new snapshot, workflow and audit protocol are reserved in the linked Item001 register follow-up; no Item001 content is edited by this Item002-only PR."
+      "reason": "Item001 content is not changed by this PR. New Item002.08–002.11 identities and fixed workflow paths are reserved in the Item001 correction branch and are linked through the register follow-up."
     },
     "002": {
       "status": "UPDATED",
@@ -59,6 +59,42 @@
     "042": {
       "status": "NOT_AFFECTED",
       "reason": "The CHG-054 change-control manifest is an Item002 fixed-path companion record with Item001 registration follow-up; no Item042 owner file is changed."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "The Item003 specification files are not modified by this Item002 operating-controls and validator change."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "The Item004 matrix and provenance material is not modified."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "Evidence trust, cryptographic keys and gate implementation are not modified."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "Ledger, banks, memory and migration implementation are not modified."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "CLI, API, adapters, packaging and observability implementation are not modified."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "Controlled artefacts are not modified."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "Legacy source integration dispositions are not changed by this Item002 PR."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "PRIME menu/ACC/DAGRE design ownership remains with the separate Item015 successor migration."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "ACTION content is not modified."
     }
   },
   "register_followups": {
