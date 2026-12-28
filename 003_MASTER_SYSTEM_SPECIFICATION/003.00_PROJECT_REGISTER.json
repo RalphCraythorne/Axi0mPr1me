@@ -10,16 +10,66 @@
   "planned_files": [
     {
       "file_id": "003.01",
-      "filename": "MASTER_SYSTEM_SPECIFICATION.md",
-      "path_exception": false,
-      "status": "PLANNED"
+      "filename": "003.01_MSSV_V2_0_0_RATIFIED.md",
+      "path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+      "blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+      "version": "2.0.0",
+      "status": "OWNER_RATIFIED_EXACT_SOURCE_RESTORED"
     },
     {
       "file_id": "003.02",
-      "filename": "REQUIREMENTS_REGISTER.csv",
-      "path_exception": false,
-      "status": "PLANNED"
+      "filename": "003.02_MSSV_V2_1_0_CANDIDATE.md",
+      "path": "003_MASTER_SYSTEM_SPECIFICATION/003.02_MSSV_V2_1_0_CANDIDATE.md",
+      "blob_sha": "1ac387c79accfe5cf80053ae8eb4c566956216e7",
+      "version": "2.1.0",
+      "status": "UNRATIFIED_CANDIDATE"
+    },
+    {
+      "file_id": "003.03",
+      "filename": "003.03_REQUIREMENTS_REGISTER.csv",
+      "path": "003_MASTER_SYSTEM_SPECIFICATION/003.03_REQUIREMENTS_REGISTER.csv",
+      "blob_sha": "8d8d07df725434e6bb7c7da460a27f1e5bcd2eac",
+      "status": "CURRENT_REGISTER_CANDIDATE_RECONCILIATION_PENDING"
+    },
+    {
+      "file_id": "003.04",
+      "filename": "CHG-058-item-003-mssv-restoration.json",
+      "path": "evidence/change_control/CHG-058-item-003-mssv-restoration.json",
+      "path_exception": true,
+      "status": "ITEM003_CHANGE_CONTROL_MANIFEST"
     }
   ],
-  "status": "NOT_STARTED — content migration, reconciliation and tests remain in the master TODO."
+  "status": "003.01 V2.0.0 RESTORED BYTE-EXACT; 003.02 V2.1.0 UNRATIFIED; 003.03 REQUIREMENTS REGISTER; CHG-058 MANIFEST REGISTERED.",
+  "canonical_files": [
+    {
+      "file_id": "003.01",
+      "filename": "003.01_MSSV_V2_0_0_RATIFIED.md",
+      "path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+      "blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+      "version": "2.0.0",
+      "status": "OWNER_RATIFIED_EXACT_SOURCE_RESTORED"
+    },
+    {
+      "file_id": "003.02",
+      "filename": "003.02_MSSV_V2_1_0_CANDIDATE.md",
+      "path": "003_MASTER_SYSTEM_SPECIFICATION/003.02_MSSV_V2_1_0_CANDIDATE.md",
+      "blob_sha": "1ac387c79accfe5cf80053ae8eb4c566956216e7",
+      "version": "2.1.0",
+      "status": "UNRATIFIED_CANDIDATE"
+    },
+    {
+      "file_id": "003.03",
+      "filename": "003.03_REQUIREMENTS_REGISTER.csv",
+      "path": "003_MASTER_SYSTEM_SPECIFICATION/003.03_REQUIREMENTS_REGISTER.csv",
+      "blob_sha": "8d8d07df725434e6bb7c7da460a27f1e5bcd2eac",
+      "status": "CURRENT_REGISTER_CANDIDATE_RECONCILIATION_PENDING"
+    },
+    {
+      "file_id": "003.04",
+      "filename": "CHG-058-item-003-mssv-restoration.json",
+      "path": "evidence/change_control/CHG-058-item-003-mssv-restoration.json",
+      "path_exception": true,
+      "status": "ITEM003_CHANGE_CONTROL_MANIFEST"
+    }
+  ]
 }

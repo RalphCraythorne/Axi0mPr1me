@@ -1,0 +1,140 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-058",
+  "project_id": "AXIOMPRIME",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "item/003-master-system-specification",
+  "base_commit": "0bce8e6e3f7d0223c420fbb52c9fa934827516f1",
+  "declared_changed_paths": [
+    "003_MASTER_SYSTEM_SPECIFICATION/003.00_PROJECT_REGISTER.json",
+    "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+    "003_MASTER_SYSTEM_SPECIFICATION/003.02_MSSV_V2_1_0_CANDIDATE.md",
+    "003_MASTER_SYSTEM_SPECIFICATION/003.03_REQUIREMENTS_REGISTER.csv",
+    "evidence/change_control/CHG-058-item-003-mssv-restoration.json"
+  ],
+  "files_read": [
+    "Original pre-PR173 MSSV V2.0.0 source blob 8a8092832c03beede824cbdabad4cafe354cb560",
+    "Consolidated rewrite currently on main at 003.01",
+    "Current 003.02 requirements catalogue",
+    "Item003.00 project register",
+    "Item001.02 candidate register and pending file identity follow-up"
+  ],
+  "change_summary": "Restore ratified MSSV V2.0.0 byte-for-byte from original source blob 8a8092832c03beede824cbdabad4cafe354cb560 into Item003.01; move consolidated rewrite to separate explicitly UNRATIFIED V2.1.0 candidate Item003.02; move requirements catalogue to Item003.03; remove superseded Item003.01/003.02 paths.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 000-owned source file is changed by this Item003-only specification restoration PR."
+    },
+    "001": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 001-owned source file is changed by this Item003-only specification restoration PR."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 002-owned source file is changed by this Item003-only specification restoration PR."
+    },
+    "003": {
+      "status": "UPDATED",
+      "reason": "Item003 restores the exact ratified V2.0.0 blob as 003.01, moves the consolidated rewrite to unratified 003.02 and the requirement catalogue to 003.03."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 004-owned source file is changed by this Item003-only specification restoration PR."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 005-owned source file is changed by this Item003-only specification restoration PR."
+    },
+    "006": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 006-owned source file is changed by this Item003-only specification restoration PR."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 007-owned source file is changed by this Item003-only specification restoration PR."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 008-owned source file is changed by this Item003-only specification restoration PR."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 009-owned source file is changed by this Item003-only specification restoration PR."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 010-owned source file is changed by this Item003-only specification restoration PR."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 011-owned source file is changed by this Item003-only specification restoration PR."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 012-owned source file is changed by this Item003-only specification restoration PR."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 013-owned source file is changed by this Item003-only specification restoration PR."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 014-owned source file is changed by this Item003-only specification restoration PR."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 015-owned source file is changed by this Item003-only specification restoration PR."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 016-owned source file is changed by this Item003-only specification restoration PR."
+    }
+  },
+  "register_followups": {
+    "001": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
+      "branch": "item/001-master-register-correction",
+      "head_sha": "e825289d12e9e31457ca19f68b9a0350a1df617b"
+    },
+    "005": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/177",
+      "branch": "item/005-change-and-review-control-correction",
+      "head_sha": "3e2167f502f678e68d767a239a4f8ba04672ade9"
+    }
+  },
+  "validation": {
+    "v20_source_blob": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "v20_restored_blob": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "byte_exact_restore": "PASS",
+    "restored_characters": 200565,
+    "v21_candidate_blob": "1ac387c79accfe5cf80053ae8eb4c566956216e7",
+    "v21_candidate": "UNRATIFIED_NOT_OPERATIVE",
+    "candidate_contains_original_v21_amendments": true,
+    "requirements_register_blob": "8d8d07df725434e6bb7c7da460a27f1e5bcd2eac",
+    "requirements_data_rows": 72,
+    "csv_schema_test": "NOT_TESTED",
+    "semantic_traceability_review": "NOT_TESTED",
+    "independent_review": "NOT_TESTED",
+    "implementation_tests": "NOT_TESTED",
+    "production_qualification": "NOT_QUALIFIED",
+    "owner_ratification_of_v21": "NOT_GRANTED",
+    "exact_candidate_head": "865c254ea7bedcf772c40bee0ac13bcc783c7521",
+    "merge_base": "0bce8e6e3f7d0223c420fbb52c9fa934827516f1",
+    "old_consolidated_path_removed": true,
+    "old_requirements_path_removed": true
+  },
+  "side_effects": [
+    "Restores the exact ratified source content without editing or reformatting it.",
+    "Moves the consolidated document body into 003.02 with V2.1.0 explicitly unratified and non-operative.",
+    "Preserves the original V2.1.0 amendment appendix in the candidate.",
+    "Moves the requirements CSV without changing its contents or existing requirement IDs.",
+    "Removes the previous consolidated document and requirements file paths after their content is relocated."
+  ],
+  "limitations": [
+    "This PR is a specification/source-restoration change; it does not ratify V2.1.0.",
+    "The 003.01 source blob itself includes its original clearly marked V2.1.0 candidate appendix; that source content is preserved byte-for-byte and does not grant operative effect to V2.1.0.",
+    "Full requirement-to-code/test/evidence mapping and independent technical review remain NOT_TESTED."
+  ]
+}
