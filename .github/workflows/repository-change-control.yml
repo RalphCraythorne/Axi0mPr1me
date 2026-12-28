@@ -79,7 +79,7 @@ jobs:
                   entry = matrix.get(item)
                   if not isinstance(entry, dict):
                       errors.append("Missing companion record entry: " + item)
-                  elif entry.get("status") not in ("UPDATED", "NOT_AFFECTED") or not entry.get("reason"):
+                  elif entry.get("status") not in ("UPDATED", "NOT_AFFECTED", "FOLLOW_UP_PR_REQUIRED") or not entry.get("reason"):
                       errors.append("Companion record requires status and reason: " + item)
               changed_item_ids = set()
               for path in changed:
@@ -97,7 +97,7 @@ jobs:
                   entry = matrix.get(item)
                   if not isinstance(entry, dict):
                       errors.append("Changed item lacks companion-record matrix entry: " + item)
-                  elif entry.get("status") not in ("UPDATED", "NOT_AFFECTED") or not entry.get("reason"):
+                  elif entry.get("status") not in ("UPDATED", "NOT_AFFECTED", "FOLLOW_UP_PR_REQUIRED") or not entry.get("reason"):
                       errors.append("Changed item companion record requires status and reason: " + item)
               numbered = any(
                   re.match(r"^\d{3}_", p) is not None
@@ -109,8 +109,25 @@ jobs:
                   and re.search(r"/\d{3}\.\d{2,3}_", "001_MASTER_REGISTER/001.02_SAMPLE.json")
               ):
                   errors.append("Numbered-file path matcher self-test failed")
+              register_followups = data.get("register_followups", {})
+              def require_followup(item):
+                  followup = register_followups.get(item)
+                  matrix_entry = matrix.get(item)
+                  if not isinstance(followup, dict):
+                      errors.append("Missing linked owner-item follow-up PR for " + item)
+                      return
+                  for key in ("pull_request_url", "branch", "head_sha"):
+                      if not isinstance(followup.get(key), str) or not followup.get(key):
+                          errors.append("Register follow-up for " + item + " missing " + key)
+                  if not followup.get("branch", "").startswith("item/" + item + "-"):
+                      errors.append("Register follow-up branch does not belong to Item " + item)
+                  if not str(followup.get("pull_request_url", "")).startswith("https://github.com/"):
+                      errors.append("Register follow-up PR URL must be a GitHub HTTPS URL")
+                  if not isinstance(matrix_entry, dict) or matrix_entry.get("status") != "FOLLOW_UP_PR_REQUIRED":
+                      errors.append("Companion matrix must mark " + item + " as FOLLOW_UP_PR_REQUIRED")
+
               if numbered and "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json" not in changed:
-                  errors.append("Numbered file change requires canonical Item 001.02 file-register update")
+                  require_followup("001")
               source_suffixes = {
                   ".py", ".ps1", ".sh", ".js", ".jsx", ".ts", ".tsx", ".mjs",
                   ".go", ".rs", ".java", ".cs", ".c", ".h", ".cc", ".cpp",
@@ -119,9 +136,10 @@ jobs:
               source_paths = sorted(p for p in changed if Path(p).suffix.lower() in source_suffixes)
               code_changed = bool(source_paths)
               if code_changed:
-                  for required in ("000_PROJECT_HISTORY.md", "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md"):
-                      if required not in changed:
-                          errors.append("Code change requires " + required)
+                  if "000_PROJECT_HISTORY.md" not in changed:
+                      require_followup("000")
+                  if "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md" not in changed:
+                      require_followup("005")
                   trace = data.get("mssv_traceability")
                   if not isinstance(trace, dict):
                       errors.append("Code change requires mssv_traceability object")
