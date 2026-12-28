@@ -4,11 +4,13 @@
   "version_state": "single canonical target register; no parallel versioned documents",
   "baseline": {
     "branch": "main",
-    "commit": "942aedb58c54f0d38fab7de98890c2d73ebfcf72",
-    "tree": "76c8f932eeee6e12504ed795ec2745abb5fa22fa",
+    "commit": "715765dcf4237d66e6916d69ba91266f1724f589",
+    "tree": "dee3e3a4046cf131d1d85f8e68c4511fb141a6e0",
     "recursive_tree_complete": true,
-    "tree_entry_count": 261,
-    "blob_count": 196
+    "tree_entry_count": 262,
+    "blob_count": 197,
+    "branch_ref_count": 100,
+    "unique_branch_tip_count": 89
   },
   "numbering": {
     "main_item": "NNN (000–016)",
@@ -1043,17 +1045,19 @@
       "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
     }
   ],
-  "register_state": "PR_A_CANDIDATE_REGISTER_REFRESH; BASE_MAIN_196_BLOBS_AND_99_REFS; CANDIDATE_BRANCH_197_BLOBS; SOURCE_RECONCILIATION_PENDING",
+  "register_state": "PR1_CANDIDATE_REGISTER_REFRESH; MAIN_715765_BASELINE_197_BLOBS_AND_100_REFS; THREE_NEW_FILES_PENDING_PR1_MERGE; CHG071_PROVISIONAL_PENDING_IN_PR189",
   "live_main_snapshot": {
     "branch": "main",
-    "commit": "942aedb58c54f0d38fab7de98890c2d73ebfcf72",
-    "tree_sha": "76c8f932eeee6e12504ed795ec2745abb5fa22fa",
+    "commit": "715765dcf4237d66e6916d69ba91266f1724f589",
+    "tree_sha": "dee3e3a4046cf131d1d85f8e68c4511fb141a6e0",
     "recursive_tree_complete": true,
-    "tree_entry_count": 261,
-    "blob_count": 196,
-    "main_head_sha": "942aedb58c54f0d38fab7de98890c2d73ebfcf72",
-    "captured_at_utc": "2026-12-29T00:00:00+02:00",
-    "readback": "GITHUB_COMMIT_TREE_AND_RECURSIVE_TREE_READBACK"
+    "tree_entry_count": 262,
+    "blob_count": 197,
+    "main_head_sha": "715765dcf4237d66e6916d69ba91266f1724f589",
+    "branch_ref_count": 100,
+    "unique_branch_tip_count": 89,
+    "captured_at_utc": "2026-12-28T23:40:24.055Z",
+    "readback": "GITHUB_COMMIT_TREE_AND_RECURSIVE_TREE_READBACK; ALL_197_REGISTER_ROWS_MATCH_PATH_BLOB_SHA_AND_SIZE"
   },
   "current_tree_files": [
     {
@@ -3174,8 +3178,8 @@
     ],
     "register_self_hash": "EXCLUDED_AND_VERIFIED_BY_REMOTE_TREE",
     "target_owner_model": "17_ITEMS_000_TO_016",
-    "pending_register_updates": 6,
-    "pending_manifest_file_id": "001.16",
+    "pending_register_updates": 1,
+    "pending_manifest_file_id": "007.09",
     "item004_pending_pure_move": {
       "old_folder": "004_SOURCE_IMAGE_EVIDENCE",
       "new_folder": "004_MATRIX_AND_PROVENANCE",
@@ -3186,27 +3190,69 @@
     "item004_pending_file_map_count": 5,
     "item004_pending_file_map_status": "PENDING_ITEM004_PR_AND_MAIN_READBACK",
     "chg062_manifest_id": "001.12",
-    "snapshot_main_sha": "942aedb58c54f0d38fab7de98890c2d73ebfcf72",
-    "snapshot_tree_sha": "76c8f932eeee6e12504ed795ec2745abb5fa22fa",
-    "snapshot_blob_count": 196,
+    "snapshot_main_sha": "715765dcf4237d66e6916d69ba91266f1724f589",
+    "snapshot_tree_sha": "dee3e3a4046cf131d1d85f8e68c4511fb141a6e0",
+    "snapshot_blob_count": 197,
     "current_file_records": 197,
     "unregistered_main_blob_count": 0,
     "stale_current_file_records": 0,
-    "stage": "PR_A_CANDIDATE_AFTER_PR_192_AND_PR_193_MERGES",
-    "pending_new_manifest": "CHG-069 / 001.16; ITEM005_ALLOCATION_PENDING_IN_PR_189",
-    "pending_merge_file_count": 6,
-    "live_main_baseline": "942aedb58c54f0d38fab7de98890c2d73ebfcf72",
+    "stage": "PR1_CANDIDATE_AFTER_PR194_MAIN_READBACK",
+    "pending_new_manifest": "CHG-071 / 007.09; PROVISIONAL_PENDING_ITEM005_ALLOCATION_IN_PR_189",
+    "pending_merge_file_count": 3,
+    "live_main_baseline": "715765dcf4237d66e6916d69ba91266f1724f589",
     "pending_item001_manifest_blob_sha": "e7e304f9a718656c4de9a60f09e008d4a42479f2",
     "pending_item001_manifest_size_bytes": 9632,
     "main_baseline": "e1c31035b8af897f33ab5953052f0c086e1020a4",
     "baseline_main_sha": "e1c31035b8af897f33ab5953052f0c086e1020a4",
-    "base_main_blob_count": 196,
-    "candidate_branch_blob_count": 197,
+    "base_main_blob_count": 197,
+    "candidate_branch_blob_count": 200,
     "item005": "UNCHANGED",
     "change_id_allocation": {
       "PR_A": "CHG-069",
       "PR_B": "CHG-070",
       "status": "PENDING_ITEM005_ALLOCATION_IN_PR_189"
+    },
+    "candidate_branch_tree_entry_count": 265,
+    "branch_ref_count": 100,
+    "unique_branch_tip_count": 89,
+    "candidate_branch_ref_count": 101,
+    "candidate_branch_unique_tip_count": 90,
+    "pr194_post_merge_readback": {
+      "pull_request": 194,
+      "merge_commit": "715765dcf4237d66e6916d69ba91266f1724f589",
+      "previous_main": "942aedb58c54f0d38fab7de98890c2d73ebfcf72",
+      "merged_head": "e743c51d978cd65f7e2fcf6d19dcbb06ced1d049",
+      "tree_sha": "dee3e3a4046cf131d1d85f8e68c4511fb141a6e0",
+      "tree_entry_count": 262,
+      "blob_count": 197,
+      "branch_ref_count": 100,
+      "unique_branch_tip_count": 89,
+      "prior_pending_register_changes": "MERGED_AND_READ_BACK_FROM_MAIN",
+      "exact_register_comparison": "197_OF_197_PATHS_BLOB_SHAS_AND_SIZES_MATCH"
+    },
+    "pending_merge_file_ids": [
+      "007.08",
+      "009.32",
+      "007.09"
+    ],
+    "candidate_file_ids_unique": true,
+    "candidate_fixed_path_ids_reserved": true,
+    "current_pr1": {
+      "working_branch": "work/item-007/prime-menu-router-20261229",
+      "base_commit": "715765dcf4237d66e6916d69ba91266f1724f589",
+      "change_id": "CHG-071",
+      "manifest_file_id": "007.09",
+      "router_file_id": "007.08",
+      "router_test_file_id": "009.32",
+      "state": "PENDING_PR_CREATION",
+      "chg_allocation_status": "PROVISIONAL_PENDING_ITEM005_ALLOCATION_IN_PR_189",
+      "python_tests": "NOT_TESTED"
+    },
+    "chg071_allocation": {
+      "change_id": "CHG-071",
+      "status": "PROVISIONAL_PENDING_ITEM005_ALLOCATION_IN_PR_189",
+      "allocator_pr": 189,
+      "item005_modified": false
     }
   },
   "fixed_path_exceptions": [
@@ -3323,6 +3369,24 @@
       "path": "tests/test_phase1.py",
       "owning_item": "009",
       "reason": "registered module/test path until clean namespace/package/test discovery migration"
+    },
+    {
+      "file_id": "007.08",
+      "path": "src/axiompr1me/router.py",
+      "owning_item": "007",
+      "reason": "Shared operation-router module owned by Item007; distinct from existing Item012 CLI and ARC ORC runtime control."
+    },
+    {
+      "file_id": "009.32",
+      "path": "menu_router_tests/router/test_router.py",
+      "owning_item": "009",
+      "reason": "Dedicated router test suite kept outside root tests/ discovery and run explicitly."
+    },
+    {
+      "file_id": "007.09",
+      "path": "evidence/change_control/CHG-071-item-007-prime-menu-router.json",
+      "owning_item": "007",
+      "reason": "Fixed-path PR1 change-control manifest."
     }
   ],
   "canonical_and_source_file_ids_assigned": false,
@@ -4458,75 +4522,52 @@
   ],
   "pending_merge_updates": [
     {
-      "file_id": "001.00",
-      "path": "001_MASTER_REGISTER/001.00_PROJECT_REGISTER.json",
-      "old_main_blob_sha": "dad7c7832b730d09ec14eda0134b8bb23e7c5e4f",
-      "candidate_blob_sha": "c2233327c5513dca6808f8c2210cf4e1183792be",
-      "owning_item": "001",
-      "owning_branch": "item/001-master-register",
-      "candidate_source_branch": "work/item-001/post-merge-register-refresh-20261229",
-      "status": "PENDING_PR_A_MERGE_AND_MAIN_READBACK"
-    },
-    {
       "file_id": "001.02",
       "path": "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
-      "old_main_blob_sha": "aa5900d095a02e2fcfed6f9eac3c9ea2e2a6410c",
+      "old_main_blob_sha": "90d2b919db4bb2c7cdc0f84db196a226544c5cd9",
       "candidate_blob_sha": null,
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "candidate_source_branch": "work/item-001/post-merge-register-refresh-20261229",
-      "status": "PENDING_PR_A_MERGE; SELF_HASH_EXCLUDED"
-    },
-    {
-      "file_id": "001.03",
-      "path": "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
-      "old_main_blob_sha": "b0f59adbd71bc07fd2e20f0f3124ee91ed8640d3",
-      "candidate_blob_sha": "738cb4138a4a381d054ee6a9d40a6f6267f61493",
-      "owning_item": "001",
-      "owning_branch": "item/001-master-register",
-      "candidate_source_branch": "work/item-001/post-merge-register-refresh-20261229",
-      "status": "PENDING_PR_A_MERGE_AND_MAIN_READBACK"
-    },
-    {
-      "file_id": "001.12",
-      "path": "evidence/change_control/CHG-062-item-001-item004-pathmap.json",
-      "old_main_blob_sha": "6d32b0eeab17a2a2dba764cce8d8a752df32784d",
-      "candidate_blob_sha": "94413e257e346b1247a83bf23e6bdb6a05e32a21",
-      "owning_item": "001",
-      "owning_branch": "item/001-master-register",
-      "candidate_source_branch": "work/item-001/post-merge-register-refresh-20261229",
-      "status": "PENDING_PR_A_MERGE_AND_MAIN_READBACK"
-    },
-    {
-      "file_id": "001.15",
-      "path": "evidence/change_control/CHG-068-manifest-link-corrections.json",
-      "old_main_blob_sha": "23c4968fd017d2298595ebdb1d4d5f98740ad23e",
-      "candidate_blob_sha": "1ba25c62f3fc5019cd58490974a10f74f0fe0259",
-      "owning_item": "001",
-      "owning_branch": "item/001-master-register",
-      "candidate_source_branch": "work/item-001/post-merge-register-refresh-20261229",
-      "status": "PENDING_PR_A_MERGE_AND_MAIN_READBACK"
-    },
-    {
-      "file_id": "001.16",
-      "path": "evidence/change_control/CHG-069-item-001-post-merge-register-reconciliation.json",
-      "old_main_blob_sha": null,
-      "candidate_blob_sha": "7f1c1563fbf5519c8d1b50cc6f96d5f96688f2de",
-      "owning_item": "001",
-      "owning_branch": "item/001-master-register",
-      "candidate_source_branch": "work/item-001/post-merge-register-refresh-20261229",
-      "status": "NEW_FILE_PENDING_PR_A_MERGE_AND_ITEM005_ALLOCATION_IN_PR_189"
+      "candidate_source_branch": "work/item-007/prime-menu-router-20261229",
+      "status": "PENDING_PR1_MERGE; SELF_HASH_EXCLUDED"
     }
   ],
   "pending_pr_file_mappings": [
     {
-      "file_id": "001.16",
-      "path": "evidence/change_control/CHG-069-item-001-post-merge-register-reconciliation.json",
+      "file_id": "001.02",
+      "path": "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "source_branch": "work/item-001/post-merge-register-refresh-20261229",
-      "status": "PENDING_PR_A_MERGE_AND_ITEM005_ALLOCATION_IN_PR_189",
-      "purpose": "Active PR A Item001 master-register reconciliation manifest; CHG-069 provisional pending #189."
+      "source_branch": "work/item-007/prime-menu-router-20261229",
+      "status": "PENDING_PR1_MERGE; SELF_HASH_EXCLUDED",
+      "purpose": "Refresh main baseline after PR194 and register the three new PR1 files."
+    },
+    {
+      "file_id": "007.08",
+      "path": "src/axiompr1me/router.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "source_branch": "work/item-007/prime-menu-router-20261229",
+      "status": "PENDING_PR1_MERGE",
+      "purpose": "Shared registered-operation router."
+    },
+    {
+      "file_id": "009.32",
+      "path": "menu_router_tests/router/test_router.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "source_branch": "work/item-007/prime-menu-router-20261229",
+      "status": "PENDING_PR1_MERGE",
+      "purpose": "Fourteen router unit tests in a suite outside root tests/ discovery."
+    },
+    {
+      "file_id": "007.09",
+      "path": "evidence/change_control/CHG-071-item-007-prime-menu-router.json",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "source_branch": "work/item-007/prime-menu-router-20261229",
+      "status": "PENDING_PR1_MERGE; CHG_ALLOCATION_PENDING_IN_PR189",
+      "purpose": "PR1 active change-control manifest."
     }
   ],
   "reserved_file_allocations": [
@@ -4589,62 +4630,70 @@
       "change_id": "CHG-069",
       "path_exception": true,
       "status": "PENDING_PR_A_AND_ITEM005_ALLOCATION_IN_PR_189"
+    },
+    {
+      "file_id": "007.08",
+      "path": "src/axiompr1me/router.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Shared registered-operation router; fixed Python module path.",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_PR1_MERGE"
+    },
+    {
+      "file_id": "009.32",
+      "path": "menu_router_tests/router/test_router.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Dedicated router test suite outside root tests/ discovery.",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_PR1_MERGE"
+    },
+    {
+      "file_id": "007.09",
+      "path": "evidence/change_control/CHG-071-item-007-prime-menu-router.json",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Item007 PR1 change-control manifest.",
+      "change_id": "CHG-071",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_PR1_MERGE; CHG_ALLOCATION_PENDING_IN_PR189"
     }
   ],
   "pending_merge_files": [
     {
-      "file_id": "001.00",
-      "path": "001_MASTER_REGISTER/001.00_PROJECT_REGISTER.json",
-      "blob_sha": "c2233327c5513dca6808f8c2210cf4e1183792be",
-      "owning_item": "001",
-      "owning_branch": "item/001-master-register",
-      "source_pr": "PR_A_PENDING_OPEN",
-      "status": "PENDING_PR_A_MERGE_AND_MAIN_READBACK"
+      "file_id": "007.08",
+      "path": "src/axiompr1me/router.py",
+      "blob_sha": "9aa63565e1691f4d066dadac20ef6dcb8425d68d",
+      "size_bytes": 13961,
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "source_pr": "PR1_PENDING_OPEN",
+      "source_branch": "work/item-007/prime-menu-router-20261229",
+      "status": "NEW_FILE_PENDING_PR1_MERGE"
     },
     {
-      "file_id": "001.02",
-      "path": "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
-      "blob_sha": null,
-      "owning_item": "001",
-      "owning_branch": "item/001-master-register",
-      "source_pr": "PR_A_PENDING_OPEN",
-      "status": "PENDING_PR_A_MERGE; SELF_HASH_EXCLUDED"
+      "file_id": "009.32",
+      "path": "menu_router_tests/router/test_router.py",
+      "blob_sha": "b97439a3661b7c1822ebc2dfeeb2ba8e15f7495b",
+      "size_bytes": 9350,
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "source_pr": "PR1_PENDING_OPEN",
+      "source_branch": "work/item-007/prime-menu-router-20261229",
+      "status": "NEW_FILE_PENDING_PR1_MERGE"
     },
     {
-      "file_id": "001.03",
-      "path": "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
-      "blob_sha": "738cb4138a4a381d054ee6a9d40a6f6267f61493",
-      "owning_item": "001",
-      "owning_branch": "item/001-master-register",
-      "source_pr": "PR_A_PENDING_OPEN",
-      "status": "PENDING_PR_A_MERGE_AND_MAIN_READBACK"
-    },
-    {
-      "file_id": "001.12",
-      "path": "evidence/change_control/CHG-062-item-001-item004-pathmap.json",
-      "blob_sha": "94413e257e346b1247a83bf23e6bdb6a05e32a21",
-      "owning_item": "001",
-      "owning_branch": "item/001-master-register",
-      "source_pr": "PR_A_PENDING_OPEN",
-      "status": "PENDING_PR_A_MERGE_AND_MAIN_READBACK"
-    },
-    {
-      "file_id": "001.15",
-      "path": "evidence/change_control/CHG-068-manifest-link-corrections.json",
-      "blob_sha": "1ba25c62f3fc5019cd58490974a10f74f0fe0259",
-      "owning_item": "001",
-      "owning_branch": "item/001-master-register",
-      "source_pr": "PR_A_PENDING_OPEN",
-      "status": "PENDING_PR_A_MERGE_AND_MAIN_READBACK"
-    },
-    {
-      "file_id": "001.16",
-      "path": "evidence/change_control/CHG-069-item-001-post-merge-register-reconciliation.json",
-      "blob_sha": "7f1c1563fbf5519c8d1b50cc6f96d5f96688f2de",
-      "owning_item": "001",
-      "owning_branch": "item/001-master-register",
-      "source_pr": "PR_A_PENDING_OPEN",
-      "status": "NEW_FILE_PENDING_PR_A_MERGE_AND_ITEM005_ALLOCATION_IN_PR_189"
+      "file_id": "007.09",
+      "path": "evidence/change_control/CHG-071-item-007-prime-menu-router.json",
+      "blob_sha": "04575f1f737d59ad04458b89758dee5a6201822d",
+      "size_bytes": 9373,
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "source_pr": "PR1_PENDING_OPEN",
+      "source_branch": "work/item-007/prime-menu-router-20261229",
+      "change_id": "CHG-071",
+      "status": "NEW_FILE_PENDING_PR1_MERGE; CHG_ALLOCATION_PENDING_IN_PR189"
     }
   ],
   "pending_source_retirements": [
