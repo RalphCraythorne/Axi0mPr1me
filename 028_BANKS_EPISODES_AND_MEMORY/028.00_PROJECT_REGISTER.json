@@ -1,0 +1,49 @@
+{
+  "item": "028",
+  "name": "BANKS_EPISODES_AND_MEMORY",
+  "branch": "item/028-banks-episodes-and-memory",
+  "folder": "BANKS_EPISODES_AND_MEMORY",
+  "ownership_rule": "Only this branch owns Item 028 files.",
+  "purpose": "Episode model, banks, bank chains and working memory.",
+  "subfolder_policy": "Plain grouping names only; every file inside the subfolder still has an item-specific file ID registered in 001.02.",
+  "file_identifier_rule": "028.FF — two-digit serial while below 100 files; never reused",
+  "planned_files": [
+    {
+      "file_id": "028.01",
+      "filename": "MEMORY_DESIGN.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "028.02",
+      "filename": "episodes.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "028.03",
+      "filename": "banks.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "028.04",
+      "filename": "bank_chain.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "028.05",
+      "filename": "working_memory.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "028.06",
+      "filename": "__init__.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    }
+  ],
+  "status": "NOT_STARTED — see Item 006 master TODO."
+}
