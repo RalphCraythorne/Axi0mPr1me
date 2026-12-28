@@ -1,0 +1,136 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-059",
+  "project_id": "AXIOMPRIME",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "item/000-project-foundation",
+  "base_commit": "e6f7688de77cd239249af0546783c593131cc037",
+  "declared_changed_paths": [
+    "000_PROJECT_FOUNDATION/000.00_PROJECT_REGISTER.json",
+    "000_PROJECT_FOUNDATION/000.01_PROJECT_FOUNDATION.md",
+    "000_PROJECT_FOUNDATION/000.02_START_HERE.md",
+    "AGENTS.md",
+    "README.md",
+    "evidence/change_control/CHG-059-item-000-foundation-start-here.json"
+  ],
+  "files_read": [
+    "000.00 Item000 project register",
+    "000.01 project foundation orientation",
+    "001.01 numbering authority and 001.02 pending file map",
+    "002.01–002.06 operating authority and 002.02 Windows execution rules",
+    "003.01 ratified MSSV V2.0.0 and 003.02 unratified V2.1.0",
+    "005.01 owner-binding 17-item authority and 005.05 CHG allocation",
+    "006.02 TODO and 006.03 release gates"
+  ],
+  "change_summary": "Rebuild Item000 foundation and navigation for the binding 17-item/18-branch structure. Add 000.02_START_HERE.md with eleven ordered stage commands, expected outputs and evidence locations; make root README point to it; update AGENTS navigation and the project register.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "UPDATED",
+      "reason": "Item000 foundation, stage runbook, root README and AGENTS navigation are updated for the 17-item branch layout."
+    },
+    "001": {
+      "status": "FOLLOW_UP_PR_REQUIRED",
+      "reason": "Item001 must register the new 000.02 Start Here, reallocated README identity 000.05, and exact Item000 blobs on the master file register."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 002 owner-owned content is changed by this Item000-only PR."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 003 owner-owned content is changed by this Item000-only PR."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 004 owner-owned content is changed by this Item000-only PR."
+    },
+    "005": {
+      "status": "FOLLOW_UP_PR_REQUIRED",
+      "reason": "Item005 allocates CHG-059 and records the reason/change in the canonical WHY register."
+    },
+    "006": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 006 owner-owned content is changed by this Item000-only PR."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 007 owner-owned content is changed by this Item000-only PR."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 008 owner-owned content is changed by this Item000-only PR."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 009 owner-owned content is changed by this Item000-only PR."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 010 owner-owned content is changed by this Item000-only PR."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 011 owner-owned content is changed by this Item000-only PR."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 012 owner-owned content is changed by this Item000-only PR."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 013 owner-owned content is changed by this Item000-only PR."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 014 owner-owned content is changed by this Item000-only PR."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 015 owner-owned content is changed by this Item000-only PR."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 016 owner-owned content is changed by this Item000-only PR."
+    }
+  },
+  "register_followups": {
+    "001": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
+      "branch": "item/001-master-register-correction",
+      "head_sha": "1162ad6164810915d895c76242df2c84b6df3767"
+    },
+    "005": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/177",
+      "branch": "item/005-change-and-review-control-correction",
+      "head_sha": "fe1bd4db2731ce9b86c53286e378c83b305aabe2"
+    }
+  },
+  "validation": {
+    "target_main_items": 17,
+    "target_permanent_branches": 18,
+    "readme_points_to_start_here": true,
+    "start_here_lists_stages": 11,
+    "start_here_scripts": "RESERVED_IN_ITEM001_AND_TO_BE_IMPLEMENTED_IN_ITEM002; NOT_TESTED",
+    "start_here_receipt_paths_declared": true,
+    "root_readme_fixed_path_owner": "000",
+    "root_agents_fixed_path_owner": "000",
+    "owner_mapping_alignment": "PASS_BY_CONTENT_INSPECTION; FULL_001_CROSSWALK_READBACK_PENDING",
+    "file_register": "PENDING_PR176_AND_POST_MERGE_READBACK",
+    "change_register": "PENDING_PR177_AND_POST_MERGE_READBACK",
+    "local_execution": "NOT_TESTED",
+    "production_qualification": "NOT_QUALIFIED"
+  },
+  "side_effects": [
+    "Changes root README to direct operators to the numbered Item000 Start Here page.",
+    "Rewrites Item000 foundation so its ownership map matches 000–016.",
+    "Rewrites AGENTS.md to use the 17-item owners, exact ratified specification and Item002 controls.",
+    "Moves the previous provisional root README identity from 000.02 to 000.05; the new 000.02 identity is the Start Here runbook."
+  ],
+  "limitations": [
+    "The stage scripts named by the runbook are reserved in the Item001 candidate register and are not all implemented yet.",
+    "This documentation PR does not execute the stages or certify their outputs.",
+    "Source history remains in Item005.01; the separate project-history file is scheduled for migration/removal only after content is incorporated into Item005.01."
+  ]
+}
