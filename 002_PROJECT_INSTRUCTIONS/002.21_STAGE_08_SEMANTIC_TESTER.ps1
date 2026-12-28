@@ -1,3 +1,12 @@
+# SPECIFICATION AUTHORITY: Item 003.01 §§18–20 and controlled Item002 operating authority.
+# MSSV_DOCUMENT: 003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md
+# MSSV_VERSION: 2.0.0
+# MSSV_STATUS: OWNER-RATIFIED
+# MSSV_SOURCE_REF: main
+# MSSV_SOURCE_BLOB: 8a8092832c03beede824cbdabad4cafe354cb560
+# MSSV_REQUIREMENTS: REQ-0065,REQ-0068,REQ-0069
+# COMPONENT_ID_AND_RESPONSIBILITY: Item002 stage execution and repository control, not PRIME runtime logic.
+# IMPLEMENTATION_SCOPE: GOVERNANCE_ONLY
 # File identity: 002.21_STAGE_08_SEMANTIC_TESTER.ps1
 # Owner: Item 002 — item/002-project-instructions
 # Purpose: Validate Item009 semantic tester and requirement traceability
