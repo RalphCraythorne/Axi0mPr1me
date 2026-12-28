@@ -104,7 +104,7 @@
     "001": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
       "branch": "item/001-master-register-correction",
-      "head_sha": "87d85c7bd81a8de9ed906bcf388ffc9eb1673acd"
+      "head_sha": "540b9cd70e2f436ef4894a7fc17a4329ad9876af"
     }
   },
   "validation": {
@@ -135,7 +135,8 @@
     "owner_authority": "2026-12-28 owner-directed merge permitted after exact-head checks; review not independent",
     "runtime_implementation": "NOT_CHANGED",
     "security_qualification": "NOT_TESTED",
-    "production_qualification": "NOT_QUALIFIED"
+    "production_qualification": "NOT_QUALIFIED",
+    "register_followup_readback": "Item001 candidate register read back with pending IDs 002.07–002.12 and new Item003.01–003.03; owner register PR remains unmerged."
   },
   "side_effects": [
     "Adds a complete immutable snapshot and annotated archive tags for all 84 branch refs at their exact pre-rebuild commit SHAs.",
