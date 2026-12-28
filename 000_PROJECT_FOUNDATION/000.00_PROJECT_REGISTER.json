@@ -12,7 +12,10 @@
     "000.02": "000_PROJECT_FOUNDATION/000.02_START_HERE.md",
     "000.03": "AGENTS.md (fixed root path)",
     "000.04": ".gitignore (fixed root path)",
-    "000.05": "README.md (fixed root path; prior provisional 000.02 mapping retired by owner-directed target renumbering)"
+    "000.05": "README.md (fixed root path; prior provisional 000.02 mapping retired by owner-directed target renumbering)",
+    "000.06": "evidence/change_control/CHG-059-item-000-foundation-start-here.json (fixed path manifest)"
   },
-  "status": "17_ITEM_LAYOUT_FOUNDATION; STAGE_RUNBOOK_ESTABLISHED; PROJECT_BUILD_AND_EXECUTION_REMAIN_IN_PROGRESS"
+  "status": "17_ITEM_LAYOUT_FOUNDATION_AND_START_RUNBOOK_ADDED; ITEM001_REGISTER_AND_EXACT_HEAD_CHECK_PENDING",
+  "change_id": "CHG-059",
+  "change_summary": "Rebuild Item000 foundation/navigation for 17 owner items; README points to 000.02 Start Here."
 }
