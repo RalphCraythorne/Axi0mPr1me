@@ -1261,5 +1261,139 @@
       "disposition": "MERGE_13_LEGACY_OPEN_DECISIONS_INTO_005.06; DELETE_OLD_SOURCE_COPY_IN_PR177; RETIRE_FILE_ID_005.04_AFTER_MERGE_READBACK",
       "status": "PENDING_PR177_MERGE_AND_POST_MERGE_READBACK"
     }
-  ]
+  ],
+  "pr39_source_file_dispositions": [
+    {
+      "source_pr": 39,
+      "source_branch": "work/axiomprime/051-acc-menu-consolidation-20261227",
+      "source_path": "000_PROJECT_HISTORY.md",
+      "source_blob_sha": "1bd6eb73954a0474322a6aabe26609b98e9b419b",
+      "source_file_id": null,
+      "disposition": "RECORD_AS_HISTORICAL_SOURCE; narrative/decision preserved in current 005.01 CHG-045 history; do not re-import parallel Item000 note",
+      "status": "DECISION_RECORDED_PENDING_FINAL_SOURCE_BRANCH_RETIREMENT",
+      "destination": "005.01 CHG-045 historical record",
+      "evidence_status": "SOURCE_BLOB_SHA_READ_FROM_PR39_FILE_DIFF; DESTINATION_STATUS_AS_STATED"
+    },
+    {
+      "source_pr": 39,
+      "source_branch": "work/axiomprime/051-acc-menu-consolidation-20261227",
+      "source_path": "001_NUMBERING_AND_NAMING_STANDARD.md",
+      "source_blob_sha": "446a60b968961beb4e3911eadf86578f483d7b9c",
+      "source_file_id": null,
+      "disposition": "DUPLICATE_BRANCH_SNAPSHOT; branch identity preserved in 001.03 exact ref register; do not restore obsolete root numbering authority",
+      "status": "DECISION_RECORDED_PENDING_FINAL_SOURCE_BRANCH_RETIREMENT",
+      "destination": "001.03_BRANCH_REGISTER.json",
+      "evidence_status": "SOURCE_BLOB_SHA_READ_FROM_PR39_FILE_DIFF; DESTINATION_STATUS_AS_STATED"
+    },
+    {
+      "source_pr": 39,
+      "source_branch": "work/axiomprime/051-acc-menu-consolidation-20261227",
+      "source_path": "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+      "source_blob_sha": "a9b5ad3eb7dbb75fa9385e3cec4e2926834da179",
+      "source_file_id": null,
+      "disposition": "MERGED_OPERATING_RULES; Section20 controls moved to current 002.03, 002.05, 002.06 in PR181; do not import obsolete root instruction document",
+      "status": "DECISION_RECORDED_PENDING_FINAL_SOURCE_BRANCH_RETIREMENT",
+      "destination": "002.03 / 002.05 / 002.06",
+      "evidence_status": "SOURCE_BLOB_SHA_READ_FROM_PR39_FILE_DIFF; DESTINATION_STATUS_AS_STATED"
+    },
+    {
+      "source_pr": 39,
+      "source_branch": "work/axiomprime/051-acc-menu-consolidation-20261227",
+      "source_path": "006_CHANGE_AND_WHY_REGISTER.md",
+      "source_blob_sha": "3ddb075a4db545e072ddc7e716047a9b0485b000",
+      "source_file_id": null,
+      "disposition": "HISTORICAL_CHANGE_DUPLICATE; CHG-045 narrative, limitations and dispositions preserved in current 005.01 and unique ID in 005.05; no root Item006 change register",
+      "status": "DECISION_RECORDED_PENDING_FINAL_SOURCE_BRANCH_RETIREMENT",
+      "destination": "005.01 / 005.05",
+      "evidence_status": "SOURCE_BLOB_SHA_READ_FROM_PR39_FILE_DIFF; DESTINATION_STATUS_AS_STATED"
+    },
+    {
+      "source_pr": 39,
+      "source_branch": "work/axiomprime/051-acc-menu-consolidation-20261227",
+      "source_path": "050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md",
+      "source_blob_sha": "e0b31eefee7d34f2789b4e5a8f27807e3d087e80",
+      "source_file_id": null,
+      "disposition": "STALE_CROSS_REFERENCE; menu authority link to Item051 is superseded by Item030.01; Item039 owns source integration crosswalk and disposition; do not restore root Item050 plan copy",
+      "status": "DECISION_RECORDED_PENDING_FINAL_SOURCE_BRANCH_RETIREMENT",
+      "destination": "039_SOURCE_INTEGRATION_AND_MIGRATION",
+      "evidence_status": "SOURCE_BLOB_SHA_READ_FROM_PR39_FILE_DIFF; DESTINATION_STATUS_AS_STATED"
+    },
+    {
+      "source_pr": 39,
+      "source_branch": "work/axiomprime/051-acc-menu-consolidation-20261227",
+      "source_path": "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
+      "source_blob_sha": "0ea249f4308fe5d926b94edcd5977da623789a81",
+      "source_file_id": null,
+      "disposition": "MERGED_INTO_030.01; canonical design is PR180 destination; old root copy deleted in PR180 candidate after content comparison",
+      "status": "DECISION_RECORDED_PENDING_FINAL_SOURCE_BRANCH_RETIREMENT",
+      "destination": "030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md",
+      "evidence_status": "SOURCE_BLOB_SHA_READ_FROM_PR39_FILE_DIFF; DESTINATION_STATUS_AS_STATED"
+    },
+    {
+      "source_pr": 39,
+      "source_branch": "work/axiomprime/051-acc-menu-consolidation-20261227",
+      "source_path": "evidence/change_control/CHG-045-acc-menu-control-plane.json",
+      "source_blob_sha": "7d4fda3a7b61265c8555d1249764d5ce7f2e42c6",
+      "source_file_id": null,
+      "disposition": "HISTORICAL_MANIFEST_ONLY; preserve source blob and historical failed/unmerged proposal facts in Item005; do not import as active manifest",
+      "status": "DECISION_RECORDED_PENDING_FINAL_SOURCE_BRANCH_RETIREMENT",
+      "destination": "005.01 CHG-045 historical record; no active manifest",
+      "evidence_status": "SOURCE_BLOB_SHA_READ_FROM_PR39_FILE_DIFF; DESTINATION_STATUS_AS_STATED"
+    }
+  ],
+  "pr39_source_disposition_summary": {
+    "source_pr": 39,
+    "source_branch": "work/axiomprime/051-acc-menu-consolidation-20261227",
+    "source_changed_files": 7,
+    "dispositions": [
+      {
+        "path": "000_PROJECT_HISTORY.md",
+        "blob_sha": "1bd6eb73954a0474322a6aabe26609b98e9b419b",
+        "disposition": "RECORD_AS_HISTORICAL_SOURCE; narrative/decision preserved in current 005.01 CHG-045 history; do not re-import parallel Item000 note",
+        "destination": "005.01 CHG-045 historical record"
+      },
+      {
+        "path": "001_NUMBERING_AND_NAMING_STANDARD.md",
+        "blob_sha": "446a60b968961beb4e3911eadf86578f483d7b9c",
+        "disposition": "DUPLICATE_BRANCH_SNAPSHOT; branch identity preserved in 001.03 exact ref register; do not restore obsolete root numbering authority",
+        "destination": "001.03_BRANCH_REGISTER.json"
+      },
+      {
+        "path": "002_PROJECT_INSTRUCTIONS_AND_GIT_RULES.md",
+        "blob_sha": "a9b5ad3eb7dbb75fa9385e3cec4e2926834da179",
+        "disposition": "MERGED_OPERATING_RULES; Section20 controls moved to current 002.03, 002.05, 002.06 in PR181; do not import obsolete root instruction document",
+        "destination": "002.03 / 002.05 / 002.06"
+      },
+      {
+        "path": "006_CHANGE_AND_WHY_REGISTER.md",
+        "blob_sha": "3ddb075a4db545e072ddc7e716047a9b0485b000",
+        "disposition": "HISTORICAL_CHANGE_DUPLICATE; CHG-045 narrative, limitations and dispositions preserved in current 005.01 and unique ID in 005.05; no root Item006 change register",
+        "destination": "005.01 / 005.05"
+      },
+      {
+        "path": "050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md",
+        "blob_sha": "e0b31eefee7d34f2789b4e5a8f27807e3d087e80",
+        "disposition": "STALE_CROSS_REFERENCE; menu authority link to Item051 is superseded by Item030.01; Item039 owns source integration crosswalk and disposition; do not restore root Item050 plan copy",
+        "destination": "039_SOURCE_INTEGRATION_AND_MIGRATION"
+      },
+      {
+        "path": "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
+        "blob_sha": "0ea249f4308fe5d926b94edcd5977da623789a81",
+        "disposition": "MERGED_INTO_030.01; canonical design is PR180 destination; old root copy deleted in PR180 candidate after content comparison",
+        "destination": "030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md"
+      },
+      {
+        "path": "evidence/change_control/CHG-045-acc-menu-control-plane.json",
+        "blob_sha": "7d4fda3a7b61265c8555d1249764d5ce7f2e42c6",
+        "disposition": "HISTORICAL_MANIFEST_ONLY; preserve source blob and historical failed/unmerged proposal facts in Item005; do not import as active manifest",
+        "destination": "005.01 CHG-045 historical record; no active manifest"
+      }
+    ],
+    "new_main_item_051_created": false,
+    "old_root_menu_copy_removed_in_pr180_candidate": true,
+    "menu_design_destination": "030.01",
+    "item002_control_destination": "002.03, 002.05, 002.06",
+    "change_history_destination": "005.01 / 005.05",
+    "source_branch_retirement": "PENDING_REVIEW_OF_ALL_OTHER_UNIQUE_BRANCH_FILES; DO NOT DELETE"
+  }
 }
