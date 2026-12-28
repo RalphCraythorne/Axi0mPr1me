@@ -1,0 +1,243 @@
+{
+  "schema": "Axi0mPr1me ACTION project register",
+  "file_id": "040.01",
+  "name": "ACTION",
+  "owning_item": "040",
+  "owning_branch": "item/040-action",
+  "purpose": "ACTION is the single retained legacy workstream collection within Axi0mPr1me. It is a source/workstream index, not a second PRIME specification or an alternative engine system.",
+  "authority": "The single canonical PRIME specification is 003.01. Controlled engine IDs and bindings are authoritative in 018.01; firing positions are in 003.01 and 009.01–009.39.",
+  "scope": "Thirty ACTION workstreams, retained as one project collection. Other old projects are not recreated as sibling repositories or folders.",
+  "source_snapshot": {
+    "source_branch": "project/action",
+    "source_branch_head": "f2f29e8d7a481af2563e4ff540d4be98c99eaf96",
+    "source_main_folder": "_A_C_T_I_O_N_",
+    "imported_document_count": 5,
+    "imported_document_blobs": {
+      "040.02_MASTER_INDEX.md": "f3b67718308d809135f870d9a912ea033535a256",
+      "040.03_FIELDS.md": "9051a9deca22fdc84fc6b6eb6a956fd2a235a4e9",
+      "040.04_ENGINES.md": "7c3548adcad920f5104799f7536ef5ba57424d21",
+      "040.05_FIRING_ORDER.md": "abafed51d7d8189f90c81549a1dec3b83ed43323",
+      "040.06_MAPPING.md": "506bcd2fa436b05234042ed33a09a7788e5bd3c1"
+    },
+    "broader_source_collection": "The previous ACTION documents report a 1,090-entry external source collection. That larger collection is not present in the inspected project/action branch tree and is NOT_IMPORTED / NOT_VERIFIED in this migration."
+  },
+  "files": [
+    {
+      "file_id": "040.01",
+      "path": "040_ACTION/040.01_PROJECT_REGISTER.json"
+    },
+    {
+      "file_id": "040.02",
+      "path": "040_ACTION/040.02_MASTER_INDEX.md"
+    },
+    {
+      "file_id": "040.03",
+      "path": "040_ACTION/040.03_FIELDS.md"
+    },
+    {
+      "file_id": "040.04",
+      "path": "040_ACTION/040.04_ENGINES.md"
+    },
+    {
+      "file_id": "040.05",
+      "path": "040_ACTION/040.05_FIRING_ORDER.md"
+    },
+    {
+      "file_id": "040.06",
+      "path": "040_ACTION/040.06_MAPPING.md"
+    },
+    {
+      "file_id": "040.07",
+      "path": "040_ACTION/040.07_README.md"
+    }
+  ],
+  "workstreams": [
+    {
+      "number": "01",
+      "name": "MODE_CONTROL_AND_AUTHORITY",
+      "scope": "MODE 0/1, authority and permission",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "02",
+      "name": "AUTHENTICATED_EVIDENCE_AND_RECEIPTS",
+      "scope": "Signed receipts and independent review",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "03",
+      "name": "KNOWLEDGE_AND_MEMORY",
+      "scope": "Knowledge store and memory",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "04",
+      "name": "ENGINE_REGISTRY_AND_PRIME10",
+      "scope": "Engine identity and source integration",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "05",
+      "name": "REPLAY_AND_VERIFICATION",
+      "scope": "Replay, verification, checkpoints and proof",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "06",
+      "name": "PLANNING_AND_ACTION",
+      "scope": "Planning, authorisation and execution",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "07",
+      "name": "SECURITY_AND_SECRET_ROTATION",
+      "scope": "Key handling, isolation and security",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "08",
+      "name": "TESTS_AND_QUALIFICATION",
+      "scope": "Tests, acceptance and qualification",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "09",
+      "name": "LOGGING_AND_AUDIT_TRAIL",
+      "scope": "Logging, ledger and provenance",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "10",
+      "name": "AVERITEC",
+      "scope": "External evidence benchmark",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "11",
+      "name": "EVIDENCE_INTEGRITY_BENCHMARK",
+      "scope": "Adversarial evidence tests",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "12",
+      "name": "EXTERNAL_BENCHMARKS",
+      "scope": "External reasoning benchmarks",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "13",
+      "name": "REASONING_CAPABILITIES",
+      "scope": "Deduction, induction, abduction, analogy, causal, temporal and spatial reasoning",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "14",
+      "name": "PROBABILITY_AND_CALIBRATION",
+      "scope": "Confidence and calibration",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "15",
+      "name": "SELF_KNOWLEDGE_AND_METACOGNITION",
+      "scope": "Capability, accuracy and limitation reporting",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "16",
+      "name": "MEMORY_TYPES_AND_CONTINUAL_LEARNING",
+      "scope": "Episodic, semantic, procedural, working and continual memory",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "17",
+      "name": "PERCEPTION_AND_MULTIMODAL_INPUT",
+      "scope": "Document, handwriting, image, audio and video input",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "18",
+      "name": "PROVENANCE_AND_LOSSLESS_CONVERSION",
+      "scope": "Source lineage, transformation and reconstruction",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "19",
+      "name": "CURN_AND_TRUTH_LOGIC",
+      "scope": "Evidence, proof, UNKNOWN and conflict",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "20",
+      "name": "M2M_AND_DRME",
+      "scope": "Decomposition, relations and semantic lifecycle",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "21",
+      "name": "KLETOS_AND_COG2",
+      "scope": "Memory, observation and consensus",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "22",
+      "name": "RECOVERY_AND_INGESTION",
+      "scope": "Recovery, ingestion, migration and rollback",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "23",
+      "name": "EXECUTION_SANDBOX_AND_PCO",
+      "scope": "Execution restrictions and escape testing",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "24",
+      "name": "WORKBENCH_AND_CANDIDATE_PROMOTION",
+      "scope": "Candidate registry, quarantine and promotion",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "25",
+      "name": "ARCHIVE_AND_SOURCE_DISCOVERY",
+      "scope": "Source discovery and reuse",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "26",
+      "name": "DEMOS_AND_PUBLIC_SCORECARD",
+      "scope": "Demonstrations and scorecards",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "27",
+      "name": "LICENCE_AND_OWNERSHIP",
+      "scope": "Licence and ownership review",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "28",
+      "name": "PATENT_AND_PRIOR_ART",
+      "scope": "Invention and prior-art assessment",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "29",
+      "name": "ENTERPRISE_PILOT_AND_CUSTOMERS",
+      "scope": "Pilot and customer evidence",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    },
+    {
+      "number": "30",
+      "name": "INVESTOR_DATA_ROOM_AND_COMMERCIALS",
+      "scope": "Costs, market evidence and commercial material",
+      "status": "NOT_REVALIDATED_IN_REMAKE"
+    }
+  ],
+  "status": "PARTIAL — source documentation consolidated into Item 040; source-code collection, workstream content audits and testing remain open",
+  "exclusions": [
+    "The historical 10-parent/39-child proposal does not define PRIME's 39 firing positions.",
+    "The historical 68 implementation-folder count is not adopted as the number of PRIME engines.",
+    "No separate 10-PRIME, 10-PRIME-39, M2M, PCO, COG2 or DRME folder is recreated.",
+    "No runtime integration or qualification is claimed from these source documents."
+  ]
+}
