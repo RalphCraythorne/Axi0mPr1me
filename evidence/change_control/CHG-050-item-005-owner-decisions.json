@@ -29,8 +29,8 @@
       "reason": "No project-history file changed; change rationale is recorded here."
     },
     "001": {
-      "status": "FOLLOW_UP_PR_REQUIRED",
-      "reason": "Item001 register update is separately linked to PR #176, not bundled into Item005."
+      "status": "NOT_AFFECTED",
+      "reason": "Item001 register/crosswalk is not changed in this PR; the separate Item001 follow-up is PR #176 and remains linked below."
     },
     "002": {
       "status": "NOT_AFFECTED",
