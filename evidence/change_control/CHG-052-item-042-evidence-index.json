@@ -10,6 +10,7 @@
   "declared_changed_paths": [
     "042_EVIDENCE_RECORDS/042.00_PROJECT_REGISTER.json",
     "042_EVIDENCE_RECORDS/042.001_CHANGE_AND_CI_EVIDENCE_INDEX.json",
+    "042_EVIDENCE_RECORDS/042.022_CHANGE_AND_CI_EVIDENCE_INDEX.json",
     "evidence/change_control/CHG-052-item-042-evidence-index.json"
   ],
   "files_read": [
@@ -18,7 +19,7 @@
     "ruleset 30653722 read-back",
     "Item001 branch and legacy source inventory in PR #176"
   ],
-  "change_summary": "Add and refresh one Item042 evidence index covering exact PR heads and CI results, the current 84-ref repository inventory, review/author status, ruleset read-back, legacy-source inventory and unresolved limitations. Future required STEST platforms are Ubuntu and Windows only; macOS is excluded by owner direction.",
+  "change_summary": "Add and refresh one Item042 evidence index covering exact PR heads and CI results, the current 84-ref repository inventory, review/author status, ruleset read-back, legacy-source inventory and unresolved limitations. Future required STEST platforms are Ubuntu and Windows only; macOS is excluded by owner direction. The new evidence index has unique file ID 042.022; existing source ID 042.001 is not reused.",
   "companion_record_matrix": {
     "000": {
       "status": "NOT_AFFECTED",
@@ -112,7 +113,13 @@
     "pr179_pre_index_update_head": "0c1c352d0a12bdfd09ef8398c039368d213e2d0c",
     "pr179_pre_index_update_change_control": "SUCCESS",
     "pr176_head": "fef9d92f53fc0aa38143ae7bc6d0d2176230afa8",
-    "pr176_change_control": "SUCCESS"
+    "pr176_change_control": "SUCCESS",
+    "new_evidence_index": {
+      "file_id": "042.022",
+      "path": "042_EVIDENCE_RECORDS/042.022_CHANGE_AND_CI_EVIDENCE_INDEX.json",
+      "blob_sha": "db6314ff4d47c87e46db9fcdf2fdd1f534663c71",
+      "status": "PENDING_REGISTER_FOLLOWUP_AND_PR_MERGE"
+    }
   },
   "side_effects": [
     "Creates one Item042 evidence index and records exact CI and review states.",
@@ -120,9 +127,9 @@
     "Records exact archive-tag target inventory and the current inability to create tags."
   ],
   "limitations": [
-    "Item001 master register follow-up is required to register 042.001 after this PR's final blob SHA is known.",
     "This PR author is RalphCraythorne and requires a non-author reviewer.",
     "No ruleset mutation, tag creation, branch deletion, merge or specification ratification is performed.",
-    "macOS is excluded from future required STEST platforms by owner direction; prior macOS results remain historical only."
+    "macOS is excluded from future required STEST platforms by owner direction; prior macOS results remain historical only.",
+    "Item001 master file register follow-up must record 042.022 and its exact blob SHA before PR #179 is considered fully reconciled."
   ]
 }
