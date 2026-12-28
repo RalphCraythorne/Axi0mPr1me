@@ -32,8 +32,8 @@
       "reason": "No project-history file changed; change rationale is recorded here."
     },
     "001": {
-      "status": "FOLLOW_UP_PR_REQUIRED",
-      "reason": "PR176 must register new Item005 file IDs 005.05, 005.06 and 005.07, and retire legacy source file ID 005.04 after the source path is removed and read back."
+      "status": "NOT_AFFECTED",
+      "reason": "This PR changes only Item005-owned files. The Item001 file-ID registration and retirement follow-up is tracked separately in PR176; its candidate register is being updated before the Item005 migration is eligible for merge."
     },
     "002": {
       "status": "NOT_AFFECTED",
@@ -68,7 +68,7 @@
     "001": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
       "branch": "item/001-master-register-correction",
-      "head_sha": "3f447249ff33afb52fc2e15ee9ed54fb6ef49a66"
+      "head_sha": "eec8141cd30eeac29a56d864d15697f53b1391b2"
     }
   },
   "validation": {
@@ -82,7 +82,7 @@
       "001": {
         "pr_number": 176,
         "branch": "item/001-master-register-correction",
-        "head_sha": "9fe53812fbcc0a7820d31677f718fc7152cc555b",
+        "head_sha": "eec8141cd30eeac29a56d864d15697f53b1391b2",
         "status": "OPEN_PENDING_MERGE"
       }
     },
