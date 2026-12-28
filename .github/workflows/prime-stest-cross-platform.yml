@@ -50,6 +50,7 @@ jobs:
           Write-Output ('POWERSHELL_51_PARSE=PASS')
           Write-Output ('DYNAMIC_ITEM001_NEXT_NUMBER=' + $match.Groups[1].Value)
       - name: Validate repository change-control workflow source
+        shell: bash
         run: |
           python -m pip install --disable-pip-version-check PyYAML
           python - <<'PY'
