@@ -74,7 +74,15 @@
     "independent_review": "NOT_TESTED",
     "repository_change_control": "PENDING_EXACT_HEAD_CI",
     "owner_review": "PENDING_NON_AUTHOR_REVIEW",
-    "merge": "NOT_AUTHORIZED"
+    "merge": "NOT_AUTHORIZED",
+    "linked_register_followups": {
+      "001": {
+        "pr_number": 176,
+        "branch": "item/001-master-register-correction",
+        "head_sha": "9fe53812fbcc0a7820d31677f718fc7152cc555b",
+        "status": "OPEN_PENDING_MERGE"
+      }
+    }
   },
   "side_effects": [
     "Record PR #173 failed check as historical FAIL.",
