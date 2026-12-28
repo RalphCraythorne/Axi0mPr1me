@@ -1,24 +1,22 @@
-# Axi0mPr1me agent instructions
+# Axi0mPr1me agent entry instructions
 
-This file is the fixed-path navigation entry (file ID 000.03 in Item 001). It is not a second instruction authority.
+**Owner:** Item 000  
+**File identity:** 000.03 (fixed root path)
 
-Before changing the repository:
-1. Read `001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md`.
-2. Read `001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json` and confirm the file ID and owning item branch.
-3. Read the applicable part of Item 002.
-4. Read the applicable requirements in the one canonical specification, `003.01`, when that consolidation is complete.
-5. Work only on the permanent branch for the file's owning main item.
-6. Update the file register, change/why record, TODO and evidence records as applicable.
-7. Run relevant tests against the exact commit and retain raw output and hashes.
-8. Read the changed paths, commit SHA and blob SHAs back from GitHub.
+Before a repository change:
+1. Read `000_PROJECT_FOUNDATION/000.02_START_HERE.md`.
+2. Read the Item001 numbering/file/branch registers and the owning item register.
+3. Read Item002 operating, Git, platform, file-header, PR and evidence rules.
+4. Read exact applicable requirements in `003.01_MSSV_V2_0_0_RATIFIED.md`. `003.02` is unratified and non-operative.
+5. Work only on the permanent branch of the owning item. Cross-item work is separated into owner-specific PRs.
+6. Record the exact changed paths, source/base/head SHAs, blob SHAs, tests actually run and retained receipts.
+7. Report unexecuted checks as NOT_TESTED; do not promote a failed, skipped or unrun check to PASS.
 
 Rules:
-- One main number = one folder = one permanent item branch.
-- One exact file = one unique NNN.FF identity, or an explicitly registered fixed-path exception.
-- Do not create temporary, work, phase or project branches.
-- Do not create parallel versions, historical-reference folders or duplicate canonical documents.
-- Merge useful old content into one corrected canonical file; record dropped material and reasons in the reconciliation register.
-- ACTION is the only old project collection retained, under Item 040.
-- Never promote TEST_ONLY code by moving it.
-- A hash is not a signature; source presence is not qualification.
-- Report unexecuted checks as NOT_TESTED, not PASS.
+- Final layout: 17 main items, 000–016, and 18 branches including main.
+- Preserve every source branch until each file has an accepted/rejected disposition and the final owner-confirmed retirement report exists.
+- Do not create `__init__.py`; use namespace packages and prove clean imports on Windows and Ubuntu.
+- Phase 2 source remains TEST_ONLY. Moving it does not promote it.
+- Do not create parallel specifications, a separate project-history file or obsolete project folders.
+- `005.01` is the only current WHY/history/change explanation record.
+- A hash proves byte identity only; it does not prove authorship, authority, truth, review or qualification.

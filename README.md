@@ -1,23 +1,26 @@
 # Axi0mPr1me
 
-Axi0mPr1me (PRIME) — structured reasoning, evidence and controlled execution.
+Axi0mPr1me (PRIME) — a structured reasoning and evidence-governed execution system.
 
 ## Start here
 
-1. Read `AGENTS.md` for navigation and agent boundaries.
-2. Read `001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md`.
-3. Read `002_PROJECT_INSTRUCTIONS/` for operating, code, test and Git rules.
-4. Read the single canonical system specification `003_MASTER_SYSTEM_SPECIFICATION/003.01_MASTER_SYSTEM_SPECIFICATION.md` when it is complete.
-5. Read `006_PROGRAM_STATUS_AND_TODO/006.02_MASTER_TODO_LIST.md` for current work and status.
+**Read [000.02_START_HERE.md](000_PROJECT_FOUNDATION/000.02_START_HERE.md)** for the ordered Windows PowerShell stage commands, expected outputs and evidence locations.
+
+Then read:
+1. [AGENTS.md](AGENTS.md) for repository navigation and agent boundaries.
+2. Item001 for numbering, file ownership and branch mapping.
+3. Item002 for the operating authority, validation rules and scripts.
+4. [003.01 — Ratified MSSV V2.0.0](003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md). Do not treat the separate V2.1.0 candidate as operative.
+5. Item006 for current completion, TODO and release status.
 
 ## Identity
 
-Each main item has one folder and one permanent branch, `item/NNN-name`. Each exact managed file has an `NNN.FF` identity. See the master file register in Item 001 for exact path-to-ID mappings, including required fixed filenames.
+The target contains 17 main items (000–016) and exactly 18 permanent branches: `main` plus one owner branch per item. The master file register gives each managed file one unique identity and owner.
 
-## Project status
+## Status
 
-The repository is undergoing an owner-authorised complete remake. Do not assume that a folder, source file, passing historical test, workflow or document means that the corresponding system component is implemented or qualified. Use retained evidence and the current TODO.
+The repository is being rebuilt under the owner's binding 17-item layout. Old source branches and files are retained only while their content is reconciled and their original refs are protected by archive tags. No runtime capability is considered implemented or qualified merely because a design document or source file exists.
 
-## Scope
+## Authority
 
-ACTION is retained as Item 040. Other old project structures are not recreated. Useful source material is merged into the single canonical file owned by the appropriate item.
+The ratified technical authority is Item003.01. Operating instructions are Item002. Change and history rationale is held only in Item005.01. Completion and release status are held in Item006. Source dispositions are held in Item014.
