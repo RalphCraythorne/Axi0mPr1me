@@ -19,8 +19,8 @@
       "reason": "Project foundation and identity are unchanged."
     },
     "001": {
-      "status": "NOT_AFFECTED",
-      "reason": "This PR changes only Item030 design/ownership files and the Item042 manifest. The master file-ID/blob registration is handled separately by PR176; no Item001 file is modified in this PR."
+      "status": "FOLLOW_UP_PR_REQUIRED",
+      "reason": "This PR moves a numbered legacy file and introduces canonical Item030.01. Exact source-file identity 039.58 and destination File ID 030.01 are being registered separately in Item001 owner PR176; merge order requires the PR176 master-register update first."
     },
     "002": {
       "status": "NOT_AFFECTED",
@@ -56,28 +56,32 @@
     },
     "039": {
       "status": "FOLLOW_UP_PR_REQUIRED",
-      "reason": "The legacy source blob must receive a final MERGE/DUPLICATE/DROP disposition in the Item039 source reconciliation register."
+      "reason": "The old root menu source is part of Item039 source integration. Its content is consolidated into 030.01; source ID 039.58 and its MERGE/DUPLICATE/DROP crosswalk are recorded in the Item001/Item039 source registers."
     },
     "042": {
       "status": "UPDATED",
       "reason": "CHG-053 captures exact source blob, target paths, ownership follow-ups and non-implementation limitations."
+    },
+    "051": {
+      "status": "NOT_AFFECTED",
+      "reason": "The removed 051-prefixed root path is a legacy source filename, not a current main item or permanent Item051 owner. Its source record is governed by Item039 and consolidated into Item030.01."
     }
   },
   "register_followups": {
     "001": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
       "branch": "item/001-master-register-correction",
-      "head_sha": "ede913f0a84b35dd5fb9065be432c837ccdc8868"
+      "head_sha": "18ced89da19bf4317e7e4380578b3dcf553b073d"
     },
     "006": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/178",
       "branch": "item/006-program-status-and-todo-correction",
-      "head_sha": "90e53ff0bce5f6ac5f78b60e1c548889d6bf8212"
+      "head_sha": "fd81a845197623246d2517264e1efee4ab9d304e"
     },
     "039": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
       "branch": "item/001-master-register-correction",
-      "head_sha": "ede913f0a84b35dd5fb9065be432c837ccdc8868"
+      "head_sha": "18ced89da19bf4317e7e4380578b3dcf553b073d"
     }
   },
   "source_lineage": {
@@ -98,7 +102,7 @@
       "later_source_blob_sha": "0ea249f4308fe5d926b94edcd5977da623789a81",
       "later_source_bytes": 57118,
       "comparison": "All 496 old-root lines, including all nonblank text lines after whitespace normalization, were found in the later PR39 source; the later source adds 282 nonblank lines including ACC/DAGRE §§18.1–18.20.",
-      "disposition": "REMOVE_OLD_ROOT_COPY_FROM_LIVE_TREE; ITS CONTENT IS INCLUDED IN 030.01; OLD SOURCE ID IS RE-IDENTIFIED AS LEGACY SOURCE FILE 039.58 AND RETIRED ON MERGE."
+      "disposition": "REMOVE_LEGACY_ROOT_COPY_IN_PR180; CONTENT CONSOLIDATED INTO 030.01; LEGACY SOURCE FILE ID 039.58; MASTER REGISTER FOLLOW-UP PR176 MUST MERGE FIRST"
     }
   },
   "validation": {
@@ -136,13 +140,14 @@
     "companion_record_validation": "READY_FOR_CURRENT_MAIN_VALIDATOR",
     "source_document": "INSPECTED",
     "content_consolidation": "COMPLETED_ON_ITEM030_CANDIDATE_BRANCH",
-    "file_id_registration": "PENDING_PR176",
+    "file_id_registration": "PENDING_PR176_MERGE",
     "todo_and_release_gate_registration": "PENDING_PR178",
     "change_control": "PENDING_RERUN",
     "non_author_review": "NOT_PRESENT",
     "merge_status": "OPEN_NOT_MERGED",
     "old_root_copy_subsumed_by_new_source": true,
-    "old_root_file_delete_in_same_pr": true
+    "old_root_file_delete_in_same_pr": true,
+    "current_main_workflow": "OLD_MAIN_WORKFLOW_DOES_NOT_SUPPORT_FOLLOW_UP_PR_REQUIRED; EXPECT_CHANGE_CONTROL_FAILURE_UNTIL_PR175_WORKFLOW_IS_IN_MAIN"
   },
   "limitations": [
     "Independent technical review and owner approval are required before implementation.",
@@ -153,7 +158,8 @@
     "File ID 030.01 must be added to the master file register by the linked Item001 follow-up before merge.",
     "Item006 TODO and release gates must record this consolidation through the linked Item006 follow-up.",
     "Runtime PRIME router, ACC, DAGRE and authorisation implementation remain NOT_STARTED; security qualification and runtime tests remain NOT_TESTED.",
-    "PR #39 source branch remains retained until Item039 gives its exact branch files final MERGE/DUPLICATE/DROP dispositions."
+    "PR #39 source branch remains retained until Item039 gives its exact branch files final MERGE/DUPLICATE/DROP dispositions.",
+    "This PR removes the legacy root-level menu standard after exact line comparison showed all 496 old-root lines are present in the later source used to create 030.01. File ID 039.58 is registered for the retired source; canonical destination remains 030.01."
   ],
   "side_effects": [
     "Adds the single canonical Item030.01 PRIME menu / ACC / DAGRE design standard to the existing permanent Item030 folder.",
