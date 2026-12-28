@@ -19,346 +19,303 @@
     {
       "item": "000",
       "name": "item/000-project-foundation",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "8f61a99493bbb90becc70b64c41b141bc545478e",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "001",
       "name": "item/001-master-register",
-      "head_sha": "281101f778faed215c29622e28c6e72ffcb80d53",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "9618d04252e8ad673ea12b8bccf12ba85c47bb10",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "002",
       "name": "item/002-project-instructions",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "998d6f8439cf22f6f2706fcb5e82f26b895fab12",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "003",
       "name": "item/003-master-system-specification",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "d9cd126778d2c77d4ef350daf533d975976870fe",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "004",
       "name": "item/004-source-image-evidence",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "56d69ac52fbe1304dcbe68caa2c8d8f2e513a053",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "005",
       "name": "item/005-change-and-review-control",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "dbbbf7267cf8dc3d88b1780f15e59d8c50232da4",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "006",
       "name": "item/006-program-status-and-todo",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "7c2646f4cccc1e2a398722c34a12a2af214a9a6c",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "007",
       "name": "item/007-application-core",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "e7a02d96a373f39d274b68e068e1ef1eac01906f",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "008",
       "name": "item/008-record-model",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "3bc2461bfeccb792b53929853c212503d4c804f2",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "009",
       "name": "item/009-engine-contracts",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "feeb09bc31278cdc73ab9878f56cf3626e15c4c9",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "010",
       "name": "item/010-engine-contract-tests",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "8eae0b743e69818531418b20db22ee2a5ee95a79",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "011",
       "name": "item/011-engines",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "eaad4b09885c9d6d724d7d9b4de6976cddbe9db8",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "012",
       "name": "item/012-dispatcher",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "67849eb50adc5d9d3f886f772698e2ecea1b4f48",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "013",
       "name": "item/013-domain-classification",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "41c0d4d649c033001b6bf51809dfda941fbd2282",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "014",
       "name": "item/014-arc-orchestrator",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "305ac4bcb0e9da9674a09c1ddd53fe1d06e62152",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "015",
       "name": "item/015-domain-ontology",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "59ea97b681a6b1d666891e791af9afeed53ac62b",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "016",
       "name": "item/016-activation-matrix",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "8711bb0da3091afd2dbed17ec7d102d3e8c5128b",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "017",
       "name": "item/017-criticality-table",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "20891dc194b7b267259ce41ba0ee24a8bd973285",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "018",
       "name": "item/018-engine-binding-manifest",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "5eca89e17720608c5450bb990b740b4c815d528d",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "019",
       "name": "item/019-vocabularies",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "41ea11a6965c276b63a27f9b4345fbc92a8c382b",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "020",
       "name": "item/020-schemas",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "336be1fc2c9a0f9f273193dff1dd49219bd092ff",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "021",
       "name": "item/021-authority-and-keys",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "288a2bb47a7560aaf7905145b903f5a950cb6834",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "022",
       "name": "item/022-aggregation-and-migration-rules",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "1ed1c77f0d12c699d32de5baf8f15b27598c81a3",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "023",
       "name": "item/023-artefact-manifest",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "27bf7d91a3856c48c5c918243a5f37f66a5db67c",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "024",
       "name": "item/024-evidence-and-promotion-gates",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "106748d0099c8dbbde1e7750a9e00fa0943c05b5",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "025",
       "name": "item/025-signing-and-receipts",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "f99661dc9355f9a82aa2bf7580907f45e92794fb",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "026",
       "name": "item/026-security",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "ccfc73a6d2024cb43ed87760472c2082f07a38f3",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "027",
       "name": "item/027-ledger-and-storage",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "668756ca46e8fe774d469e92b23ab660edc37024",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "028",
       "name": "item/028-banks-episodes-and-memory",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "b7630ad0172e8d0e8678efe4be0a37dc4d9f07ab",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "029",
       "name": "item/029-correction-and-knowledge",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "1de3cdcbecb1553d60a202bcda4f9cce53f7606e",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "030",
       "name": "item/030-menu-acc-and-dagre",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "bc1d95b17a15ea8e492b036426607aa553478de1",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "031",
       "name": "item/031-api-cli-and-adapters",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "d8cf5695ed4c123e1d22b5a8d3000aaa465643a1",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "032",
       "name": "item/032-observability-and-audit",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "f600827885add75e7adbc593217415ffcace8ae5",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "033",
       "name": "item/033-conformance-and-integration-tests",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "70c53c3fb45b66918b75e03e1583f3a17d2006b6",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "034",
       "name": "item/034-stest-suite",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "437aa02a3dc75788cfb6625b0b7e80377453727b",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "035",
       "name": "item/035-security-and-recovery-tests",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "11defa3217620d6c61a6bffdb06fd970896476ed",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "036",
       "name": "item/036-qualification",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "b5d46db9bce1a7972e42f981f9e2226d71a7ad02",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "037",
       "name": "item/037-deployment-and-packaging",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "925eea873706a98302432a3b829481c0dee66c48",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "038",
       "name": "item/038-backup-restore-and-recovery",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "37347297926cdd10685c60b223093fe6c92a8a8e",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "039",
       "name": "item/039-source-integration-and-migration",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "712ef660fc62c073b0698cb9ffddf9ad3d48a9ed",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "040",
       "name": "item/040-action",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "428c029e00b7ce0e5d92537a89fbe2f7792fb60b",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "041",
       "name": "item/041-repository-automation",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "a00f2bf089480cdce38935af8f4c866700bb4589",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "042",
       "name": "item/042-evidence-records",
-      "head_sha": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "base_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a",
-      "status": "CREATED_FROM_BASELINE",
-      "protected": false
+      "head_sha": "09bc5e5a0f61d2c883f46d900bb87424b9501286",
+      "protected": false,
+      "status": "PERMANENT_ITEM_BRANCH"
     }
   ],
   "pre_remake_branch_heads": [
@@ -627,5 +584,645 @@
     "tag_creation": "BLOCKED_TOOL_NOT_EXPOSED",
     "final_branch_count": 44,
     "cleanup_condition": "all 112 baseline main files and all non-main branch unique files reconciled; tags independently created and read back; owner notified"
-  }
+  },
+  "current_snapshot": {
+    "captured_on": "2026-12-28",
+    "main_head_sha": "267f0393c578993f8de6f93c1e65c1d51e9b8b87",
+    "total_current_branches": 80,
+    "item_branch_count": 43,
+    "original_non_main_branch_count": 36,
+    "required_item_branches_present": true,
+    "missing_item_branches": [],
+    "branch_register_commit_pending": "this update"
+  },
+  "current_branches": [
+    {
+      "name": "archive/source-corpus",
+      "head_sha": "e8d162b2b29a004c86616d4176e54c9268a7d933",
+      "protected": false
+    },
+    {
+      "name": "integration-20261226",
+      "head_sha": "585bbd8f73e0a8cd25ea746a77a8a5e63e116f1a",
+      "protected": false
+    },
+    {
+      "name": "item/000-project-foundation",
+      "head_sha": "8f61a99493bbb90becc70b64c41b141bc545478e",
+      "protected": false
+    },
+    {
+      "name": "item/001-master-register",
+      "head_sha": "9618d04252e8ad673ea12b8bccf12ba85c47bb10",
+      "protected": false
+    },
+    {
+      "name": "item/002-project-instructions",
+      "head_sha": "998d6f8439cf22f6f2706fcb5e82f26b895fab12",
+      "protected": false
+    },
+    {
+      "name": "item/003-master-system-specification",
+      "head_sha": "d9cd126778d2c77d4ef350daf533d975976870fe",
+      "protected": false
+    },
+    {
+      "name": "item/004-source-image-evidence",
+      "head_sha": "56d69ac52fbe1304dcbe68caa2c8d8f2e513a053",
+      "protected": false
+    },
+    {
+      "name": "item/005-change-and-review-control",
+      "head_sha": "dbbbf7267cf8dc3d88b1780f15e59d8c50232da4",
+      "protected": false
+    },
+    {
+      "name": "item/006-program-status-and-todo",
+      "head_sha": "7c2646f4cccc1e2a398722c34a12a2af214a9a6c",
+      "protected": false
+    },
+    {
+      "name": "item/007-application-core",
+      "head_sha": "e7a02d96a373f39d274b68e068e1ef1eac01906f",
+      "protected": false
+    },
+    {
+      "name": "item/008-record-model",
+      "head_sha": "3bc2461bfeccb792b53929853c212503d4c804f2",
+      "protected": false
+    },
+    {
+      "name": "item/009-engine-contracts",
+      "head_sha": "feeb09bc31278cdc73ab9878f56cf3626e15c4c9",
+      "protected": false
+    },
+    {
+      "name": "item/010-engine-contract-tests",
+      "head_sha": "8eae0b743e69818531418b20db22ee2a5ee95a79",
+      "protected": false
+    },
+    {
+      "name": "item/011-engines",
+      "head_sha": "eaad4b09885c9d6d724d7d9b4de6976cddbe9db8",
+      "protected": false
+    },
+    {
+      "name": "item/012-dispatcher",
+      "head_sha": "67849eb50adc5d9d3f886f772698e2ecea1b4f48",
+      "protected": false
+    },
+    {
+      "name": "item/013-domain-classification",
+      "head_sha": "41c0d4d649c033001b6bf51809dfda941fbd2282",
+      "protected": false
+    },
+    {
+      "name": "item/014-arc-orchestrator",
+      "head_sha": "305ac4bcb0e9da9674a09c1ddd53fe1d06e62152",
+      "protected": false
+    },
+    {
+      "name": "item/015-domain-ontology",
+      "head_sha": "59ea97b681a6b1d666891e791af9afeed53ac62b",
+      "protected": false
+    },
+    {
+      "name": "item/016-activation-matrix",
+      "head_sha": "8711bb0da3091afd2dbed17ec7d102d3e8c5128b",
+      "protected": false
+    },
+    {
+      "name": "item/017-criticality-table",
+      "head_sha": "20891dc194b7b267259ce41ba0ee24a8bd973285",
+      "protected": false
+    },
+    {
+      "name": "item/018-engine-binding-manifest",
+      "head_sha": "5eca89e17720608c5450bb990b740b4c815d528d",
+      "protected": false
+    },
+    {
+      "name": "item/019-vocabularies",
+      "head_sha": "41ea11a6965c276b63a27f9b4345fbc92a8c382b",
+      "protected": false
+    },
+    {
+      "name": "item/020-schemas",
+      "head_sha": "336be1fc2c9a0f9f273193dff1dd49219bd092ff",
+      "protected": false
+    },
+    {
+      "name": "item/021-authority-and-keys",
+      "head_sha": "288a2bb47a7560aaf7905145b903f5a950cb6834",
+      "protected": false
+    },
+    {
+      "name": "item/022-aggregation-and-migration-rules",
+      "head_sha": "1ed1c77f0d12c699d32de5baf8f15b27598c81a3",
+      "protected": false
+    },
+    {
+      "name": "item/023-artefact-manifest",
+      "head_sha": "27bf7d91a3856c48c5c918243a5f37f66a5db67c",
+      "protected": false
+    },
+    {
+      "name": "item/024-evidence-and-promotion-gates",
+      "head_sha": "106748d0099c8dbbde1e7750a9e00fa0943c05b5",
+      "protected": false
+    },
+    {
+      "name": "item/025-signing-and-receipts",
+      "head_sha": "f99661dc9355f9a82aa2bf7580907f45e92794fb",
+      "protected": false
+    },
+    {
+      "name": "item/026-security",
+      "head_sha": "ccfc73a6d2024cb43ed87760472c2082f07a38f3",
+      "protected": false
+    },
+    {
+      "name": "item/027-ledger-and-storage",
+      "head_sha": "668756ca46e8fe774d469e92b23ab660edc37024",
+      "protected": false
+    },
+    {
+      "name": "item/028-banks-episodes-and-memory",
+      "head_sha": "b7630ad0172e8d0e8678efe4be0a37dc4d9f07ab",
+      "protected": false
+    },
+    {
+      "name": "item/029-correction-and-knowledge",
+      "head_sha": "1de3cdcbecb1553d60a202bcda4f9cce53f7606e",
+      "protected": false
+    },
+    {
+      "name": "item/030-menu-acc-and-dagre",
+      "head_sha": "bc1d95b17a15ea8e492b036426607aa553478de1",
+      "protected": false
+    },
+    {
+      "name": "item/031-api-cli-and-adapters",
+      "head_sha": "d8cf5695ed4c123e1d22b5a8d3000aaa465643a1",
+      "protected": false
+    },
+    {
+      "name": "item/032-observability-and-audit",
+      "head_sha": "f600827885add75e7adbc593217415ffcace8ae5",
+      "protected": false
+    },
+    {
+      "name": "item/033-conformance-and-integration-tests",
+      "head_sha": "70c53c3fb45b66918b75e03e1583f3a17d2006b6",
+      "protected": false
+    },
+    {
+      "name": "item/034-stest-suite",
+      "head_sha": "437aa02a3dc75788cfb6625b0b7e80377453727b",
+      "protected": false
+    },
+    {
+      "name": "item/035-security-and-recovery-tests",
+      "head_sha": "11defa3217620d6c61a6bffdb06fd970896476ed",
+      "protected": false
+    },
+    {
+      "name": "item/036-qualification",
+      "head_sha": "b5d46db9bce1a7972e42f981f9e2226d71a7ad02",
+      "protected": false
+    },
+    {
+      "name": "item/037-deployment-and-packaging",
+      "head_sha": "925eea873706a98302432a3b829481c0dee66c48",
+      "protected": false
+    },
+    {
+      "name": "item/038-backup-restore-and-recovery",
+      "head_sha": "37347297926cdd10685c60b223093fe6c92a8a8e",
+      "protected": false
+    },
+    {
+      "name": "item/039-source-integration-and-migration",
+      "head_sha": "712ef660fc62c073b0698cb9ffddf9ad3d48a9ed",
+      "protected": false
+    },
+    {
+      "name": "item/040-action",
+      "head_sha": "428c029e00b7ce0e5d92537a89fbe2f7792fb60b",
+      "protected": false
+    },
+    {
+      "name": "item/041-repository-automation",
+      "head_sha": "a00f2bf089480cdce38935af8f4c866700bb4589",
+      "protected": false
+    },
+    {
+      "name": "item/042-evidence-records",
+      "head_sha": "09bc5e5a0f61d2c883f46d900bb87424b9501286",
+      "protected": false
+    },
+    {
+      "name": "main",
+      "head_sha": "267f0393c578993f8de6f93c1e65c1d51e9b8b87",
+      "protected": true
+    },
+    {
+      "name": "phase/01-application-skeleton",
+      "head_sha": "c0db4d72a3d7916b6e5d93666fd826a1acfe3421",
+      "protected": false
+    },
+    {
+      "name": "phase/02-record-ledger",
+      "head_sha": "dcff4cea284f018d1bb856d5b3dffdcb5e14b845",
+      "protected": false
+    },
+    {
+      "name": "project/action",
+      "head_sha": "f2f29e8d7a481af2563e4ff540d4be98c99eaf96",
+      "protected": false
+    },
+    {
+      "name": "project/arc-orchestrator",
+      "head_sha": "7c65c8a37b7805d88f3a84bb7225d269fabeb736",
+      "protected": false
+    },
+    {
+      "name": "project/cog2",
+      "head_sha": "1d8abb1b4763f655643b89e9bcf761e99410904c",
+      "protected": false
+    },
+    {
+      "name": "project/data-memory-provenance",
+      "head_sha": "7fbdedf6afaf40c2e74b2b68cddab1fd9c7daa7e",
+      "protected": false
+    },
+    {
+      "name": "project/drme-workbench",
+      "head_sha": "ee1280117fe3a9bc1acb88324f34694dc4fa753e",
+      "protected": false
+    },
+    {
+      "name": "project/evidence-trust-security",
+      "head_sha": "8dea04ba11635ae0bc4dd11ca256ac3bb9460f17",
+      "protected": false
+    },
+    {
+      "name": "project/input-reasoning-workbench",
+      "head_sha": "96261364faaffd8606ca4801f7ece0012c299d42",
+      "protected": false
+    },
+    {
+      "name": "project/m2m",
+      "head_sha": "aba53e7b1caef79bdd80df6c0c15ececdca266a5",
+      "protected": false
+    },
+    {
+      "name": "project/pco-integrity-suite",
+      "head_sha": "c1d70ad9951d08af9d2152ef5f40b4b4d4bba400",
+      "protected": false
+    },
+    {
+      "name": "project/prime-runtime-core",
+      "head_sha": "d9c5b4607749761f9a97b6816421f552c2b4288e",
+      "protected": false
+    },
+    {
+      "name": "project/semantic-tester",
+      "head_sha": "c144948b94992fe1237c3314ac428d944131b957",
+      "protected": false
+    },
+    {
+      "name": "project/10-prime",
+      "head_sha": "6b64592e541fd6f6a2582b4e3449ce2acc0dbdef",
+      "protected": false
+    },
+    {
+      "name": "project/10-prime-39",
+      "head_sha": "801cba44c894e6916b4eec664423b4adbbf1903f",
+      "protected": false
+    },
+    {
+      "name": "spec/mssv-next",
+      "head_sha": "e8d162b2b29a004c86616d4176e54c9268a7d933",
+      "protected": false
+    },
+    {
+      "name": "work/axiomprime/architecture-restructure-20261226",
+      "head_sha": "64d5ddfb986dbe5869c3d98da0e5d930b638d9e4",
+      "protected": false
+    },
+    {
+      "name": "work/axiomprime/item-043-merge-record-20261225",
+      "head_sha": "333cbe449b409265392859ba4a6a6180c63fdfae",
+      "protected": false
+    },
+    {
+      "name": "work/axiomprime/nine-architecture-requirements-investigation-20261225",
+      "head_sha": "fd714e00351197486b73926b6ef4952f20c0d4ad",
+      "protected": false
+    },
+    {
+      "name": "work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2",
+      "head_sha": "5267694c75195c4d0950580996af941c44b78ace",
+      "protected": false
+    },
+    {
+      "name": "work/axiomprime/phase2-canonical-serialization-remediation-20261225",
+      "head_sha": "8b42b16fd8ea340c86367cf5df9d87e7017158c8",
+      "protected": false
+    },
+    {
+      "name": "work/axiomprime/project-consolidation-item-043-20261225",
+      "head_sha": "718c66481c4dc3f90fabc5ed890ebc7302ef5d63",
+      "protected": false
+    },
+    {
+      "name": "work/axiomprime/001-register-reorg-20261226",
+      "head_sha": "61df77b3cedc8047d70ff8c0d995021e1cd3426f",
+      "protected": false
+    },
+    {
+      "name": "work/axiomprime/020-021-publication-reconciliation-20261226",
+      "head_sha": "61557616ba7f39371c36017f4f1d2ad1c936b279",
+      "protected": false
+    },
+    {
+      "name": "work/axiomprime/043-audit-register-reconciliation-20261227",
+      "head_sha": "ad78d5f7383bac0cd6fc2c4e403edeea486fcc35",
+      "protected": false
+    },
+    {
+      "name": "work/axiomprime/044-folder-removal-governance-record-20261227",
+      "head_sha": "e5f15846b2e6c83dd447f50c438673563bcd5625",
+      "protected": false
+    },
+    {
+      "name": "work/axiomprime/044-project-creation-standard-20261226",
+      "head_sha": "e9ff03ed1c501252e13073f2e164ace70dd0bd70",
+      "protected": false
+    },
+    {
+      "name": "work/axiomprime/044-theory-one-register-phase-only-20261226",
+      "head_sha": "7837a8b4c1c0b29ca959327df9744f8dc7b2790b",
+      "protected": false
+    },
+    {
+      "name": "work/axiomprime/045-stest-required-check-coverage-governance-20261227",
+      "head_sha": "781325e44b167d35b550340aecc1b5b264214db4",
+      "protected": false
+    },
+    {
+      "name": "work/axiomprime/050-lineage-scope-clarification-20261226",
+      "head_sha": "402c9b5233c13fb69ffc0fc5b502195dab879add",
+      "protected": false
+    },
+    {
+      "name": "work/axiomprime/051-acc-menu-consolidation-20261227",
+      "head_sha": "bd2e7f8b44588452014d22f5143388d83e34d2c6",
+      "protected": false
+    },
+    {
+      "name": "work/axiomprime/052-stest-required-check-coverage-20261227",
+      "head_sha": "a784fe02868fbfb10559f30e9382a79ac9274c5a",
+      "protected": false
+    },
+    {
+      "name": "work/prime-stest-merge-record-20261225",
+      "head_sha": "5c80edbda3f2aba17c19a15b666d8fe54ceab33c",
+      "protected": false
+    },
+    {
+      "name": "work/prime-stest-suite-v1-20261225",
+      "head_sha": "fd714e00351197486b73926b6ef4952f20c0d4ad",
+      "protected": false
+    }
+  ],
+  "remaining_pre_remake_branches": [
+    {
+      "name": "archive/source-corpus",
+      "head_sha": "e8d162b2b29a004c86616d4176e54c9268a7d933",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "integration-20261226",
+      "head_sha": "585bbd8f73e0a8cd25ea746a77a8a5e63e116f1a",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "phase/01-application-skeleton",
+      "head_sha": "c0db4d72a3d7916b6e5d93666fd826a1acfe3421",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "phase/02-record-ledger",
+      "head_sha": "dcff4cea284f018d1bb856d5b3dffdcb5e14b845",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "project/10-prime",
+      "head_sha": "6b64592e541fd6f6a2582b4e3449ce2acc0dbdef",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "project/10-prime-39",
+      "head_sha": "801cba44c894e6916b4eec664423b4adbbf1903f",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "project/action",
+      "head_sha": "f2f29e8d7a481af2563e4ff540d4be98c99eaf96",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "project/arc-orchestrator",
+      "head_sha": "7c65c8a37b7805d88f3a84bb7225d269fabeb736",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "project/cog2",
+      "head_sha": "1d8abb1b4763f655643b89e9bcf761e99410904c",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "project/data-memory-provenance",
+      "head_sha": "7fbdedf6afaf40c2e74b2b68cddab1fd9c7daa7e",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "project/drme-workbench",
+      "head_sha": "ee1280117fe3a9bc1acb88324f34694dc4fa753e",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "project/evidence-trust-security",
+      "head_sha": "8dea04ba11635ae0bc4dd11ca256ac3bb9460f17",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "project/input-reasoning-workbench",
+      "head_sha": "96261364faaffd8606ca4801f7ece0012c299d42",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "project/m2m",
+      "head_sha": "aba53e7b1caef79bdd80df6c0c15ececdca266a5",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "project/pco-integrity-suite",
+      "head_sha": "c1d70ad9951d08af9d2152ef5f40b4b4d4bba400",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "project/prime-runtime-core",
+      "head_sha": "d9c5b4607749761f9a97b6816421f552c2b4288e",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "project/semantic-tester",
+      "head_sha": "c144948b94992fe1237c3314ac428d944131b957",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "spec/mssv-next",
+      "head_sha": "e8d162b2b29a004c86616d4176e54c9268a7d933",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "work/axiomprime/001-register-reorg-20261226",
+      "head_sha": "61df77b3cedc8047d70ff8c0d995021e1cd3426f",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "work/axiomprime/020-021-publication-reconciliation-20261226",
+      "head_sha": "61557616ba7f39371c36017f4f1d2ad1c936b279",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "work/axiomprime/043-audit-register-reconciliation-20261227",
+      "head_sha": "ad78d5f7383bac0cd6fc2c4e403edeea486fcc35",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "work/axiomprime/044-folder-removal-governance-record-20261227",
+      "head_sha": "e5f15846b2e6c83dd447f50c438673563bcd5625",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "work/axiomprime/044-project-creation-standard-20261226",
+      "head_sha": "e9ff03ed1c501252e13073f2e164ace70dd0bd70",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "work/axiomprime/044-theory-one-register-phase-only-20261226",
+      "head_sha": "7837a8b4c1c0b29ca959327df9744f8dc7b2790b",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "work/axiomprime/045-stest-required-check-coverage-governance-20261227",
+      "head_sha": "781325e44b167d35b550340aecc1b5b264214db4",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "work/axiomprime/050-lineage-scope-clarification-20261226",
+      "head_sha": "402c9b5233c13fb69ffc0fc5b502195dab879add",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "work/axiomprime/051-acc-menu-consolidation-20261227",
+      "head_sha": "bd2e7f8b44588452014d22f5143388d83e34d2c6",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "work/axiomprime/052-stest-required-check-coverage-20261227",
+      "head_sha": "a784fe02868fbfb10559f30e9382a79ac9274c5a",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "work/axiomprime/architecture-restructure-20261226",
+      "head_sha": "64d5ddfb986dbe5869c3d98da0e5d930b638d9e4",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "work/axiomprime/item-043-merge-record-20261225",
+      "head_sha": "333cbe449b409265392859ba4a6a6180c63fdfae",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "work/axiomprime/nine-architecture-requirements-investigation-20261225",
+      "head_sha": "fd714e00351197486b73926b6ef4952f20c0d4ad",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "work/axiomprime/phase2-canonical-serialization-remediation-20261225",
+      "head_sha": "8b42b16fd8ea340c86367cf5df9d87e7017158c8",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2",
+      "head_sha": "5267694c75195c4d0950580996af941c44b78ace",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "work/axiomprime/project-consolidation-item-043-20261225",
+      "head_sha": "718c66481c4dc3f90fabc5ed890ebc7302ef5d63",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "work/prime-stest-merge-record-20261225",
+      "head_sha": "5c80edbda3f2aba17c19a15b666d8fe54ceab33c",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    },
+    {
+      "name": "work/prime-stest-suite-v1-20261225",
+      "head_sha": "fd714e00351197486b73926b6ef4952f20c0d4ad",
+      "protected": false,
+      "status": "RECONCILIATION_AND_RETIREMENT_PENDING"
+    }
+  ],
+  "final_policy": {
+    "main": "required default branch",
+    "permanent_item_branches": 43,
+    "required_total": 44,
+    "currently_observed": 80,
+    "extra_old_branches_to_reconcile_and_retire": 36,
+    "branch_deletion": "NOT DONE; reconcile unique files and create/verify archive tags before deletion"
+  },
+  "tag_status": "NOT CREATED — create-tag action is not exposed by the connected GitHub tools",
+  "branch_work_completed": "All 43 item branches exist. Each numbered item folder and its .00 register is merged to main. Implementation and source migration remain incomplete."
 }
