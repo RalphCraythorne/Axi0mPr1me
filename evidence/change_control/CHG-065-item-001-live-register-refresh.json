@@ -1,0 +1,167 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "file_id": "001.13",
+  "change_id": "CHG-065",
+  "project_id": "AXIOMPRIME",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "item/001-master-register",
+  "base_commit": "f03d2d0637c4e53a77fa3a1124d4913ba29039a1",
+  "declared_changed_paths": [
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+    "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
+    "evidence/change_control/CHG-065-item-001-live-register-refresh.json"
+  ],
+  "files_read": [
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+    "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
+    "GitHub main commit f03d2d0637c4e53a77fa3a1124d4913ba29039a1 and recursive tree 1edfdaa3a272480d1bf6709b8666357ca7cda0ff",
+    "GitHub live branch refs: 96 unique names",
+    "Item002.29 current-ref snapshot and Item002.30 96-tag read-back receipt",
+    "PR #186 and PR #187 merge state and main tree blob read-back",
+    "PR #188 current head 8b447453edcd7649e5d7c67699bb730f910e62e0 and CHG-063 manifest",
+    "PR #189 content-review blocker and exact-head workflow evidence",
+    "Stage B legacy mismatch record for archive/item/002-project-instructions"
+  ],
+  "change_summary": "Refresh the canonical Item001.02 file/blob register and Item001.03 branch register to the live main tree and all 96 current GitHub branch refs. Register Item004 merged destination blobs as current, Item006 destination paths as pending PR #188, and exact Stage B tag evidence. Preserve the exact 17-item/18-branch target and keep UNIQUE_WORK branches protected.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 000-owned file is changed by this Item001 register-refresh PR."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Refreshes the exact main file register to 190 live blobs, records all 96 live branch heads, maintains the 17-item/18-branch binding target and reconciles the merged Item004 migration."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 002-owned file is changed by this Item001 register-refresh PR."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 003-owned file is changed by this Item001 register-refresh PR."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 004-owned file is changed by this Item001 register-refresh PR."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 005-owned file is changed by this Item001 register-refresh PR."
+    },
+    "006": {
+      "status": "FOLLOW_UP_PR_REQUIRED",
+      "reason": "Item006 files and CHG-063 manifest are pending in PR #188; the exact destination paths and blob SHAs are registered as pending until PR #188 merges and main is read back."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 007-owned file is changed by this Item001 register-refresh PR."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 008-owned file is changed by this Item001 register-refresh PR."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 009-owned file is changed by this Item001 register-refresh PR."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 010-owned file is changed by this Item001 register-refresh PR."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 011-owned file is changed by this Item001 register-refresh PR."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 012-owned file is changed by this Item001 register-refresh PR."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 013-owned file is changed by this Item001 register-refresh PR."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 014-owned file is changed by this Item001 register-refresh PR."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 015-owned file is changed by this Item001 register-refresh PR."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 016-owned file is changed by this Item001 register-refresh PR."
+    }
+  },
+  "register_followups": {
+    "006": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/188",
+      "branch": "item/006-completion-and-capability",
+      "head_sha": "8b447453edcd7649e5d7c67699bb730f910e62e0",
+      "purpose": "Item006 completion/capability files and CHG-063 manifest; pending until PR #188 merges and main blob/path read-back is complete."
+    }
+  },
+  "validation": {
+    "main_head_sha": "f03d2d0637c4e53a77fa3a1124d4913ba29039a1",
+    "main_tree_sha": "1edfdaa3a272480d1bf6709b8666357ca7cda0ff",
+    "main_tree_entry_count": 254,
+    "main_blob_count": 190,
+    "item00102_current_file_record_count": 190,
+    "item00102_unique_path_count": 190,
+    "item00102_unique_file_id_count": 190,
+    "unregistered_main_blob_paths": 0,
+    "stale_current_file_paths": 0,
+    "duplicate_file_ids": 0,
+    "item004_pr186_status": "MERGED; owner-directed merge, review not independent",
+    "item004_pr187_status": "MERGED; owner-directed merge, review not independent",
+    "item004_main_destination_paths": 5,
+    "item004_main_destination_blob_sha": {
+      "004_MATRIX_AND_PROVENANCE/004.05_PROJECT_REGISTER.json": "2b24d80f7c0ce433f0f8485e06d14fd07b1830d0",
+      "004_MATRIX_AND_PROVENANCE/004.06_MATRIX_IMAGE.png": "07dca544a9f2bf2bf0bd487fc28e433c276d507a",
+      "004_MATRIX_AND_PROVENANCE/004.07_IMAGE_EVIDENCE_RECORD.md": "98c5699c081e4153ef44a5006ec814e78e226c2d",
+      "004_MATRIX_AND_PROVENANCE/004.08_MATRIX_TRANSCRIPTION.txt": "b7f2b9ed18c6d1806559a5a2900ef8cab16d96c6",
+      "004_MATRIX_AND_PROVENANCE/004.09_SOURCE_IMAGE_PROVENANCE.md": "b6ab7fb50513099ac34417af65abf64ac80119eb"
+    },
+    "item004_old_source_folder": "ABSENT_FROM_MAIN_AFTER_PR187",
+    "item006_pr188": "OPEN; exact head 8b447453edcd7649e5d7c67699bb730f910e62e0; all CHG-063 changed paths registered as pending main read-back.",
+    "item006_pending_file_count": 9,
+    "live_branch_count": 96,
+    "unique_live_branch_names": 96,
+    "permanent_item_branch_count": 17,
+    "final_required_branch_count": 18,
+    "non_target_branch_count": 78,
+    "stage_b_archive_tag_count": 96,
+    "stage_b_receipt_json_sha256": "723657d94c4fcbef00cc15ea597292d8f97d81d1672bfc4651bd8b0a1261caf9",
+    "stage_b_receipt_zip_sha256": "11cb9c2176757e9844eb4a3b0109dd44ac984a0f4a07cf75b5e9a5d444409467",
+    "stage_b_new_head_tags_matching_current_heads": 90,
+    "current_heads_needing_new_tags_before_stage_j": [
+      "item/001-master-register",
+      "item/002-project-instructions",
+      "item/004-matrix-and-provenance",
+      "item/005-change-and-review-control",
+      "item/006-completion-and-capability",
+      "main"
+    ],
+    "stage_j_excluded_branch": "item/002-project-instructions",
+    "stage_j_exclusion_reason": "Its legacy archive tag correctly points to 2a3427c09fd2499a1ffc2068d4530244385a5351 while the current old snapshot row incorrectly records 60dc852dfb35521f0776538a343d387e4615c65c. Leave tag and snapshot untouched pending written owner approval.",
+    "mssv": "003.01 V2.0.0 ratified and exact blob 8a8092832c03beede824cbdabad4cafe354cb560; this PR does not modify it.",
+    "item005": "UNCHANGED; no Item005 file is modified.",
+    "unique_work_branches": "PRESERVED; never retired by this change.",
+    "windows_tests": "NOT_REQUIRED; register-only JSON update.",
+    "ubuntu_tests": "NOT_REQUIRED; register-only JSON update.",
+    "macos": "NOT_USED"
+  },
+  "side_effects": [
+    "Refreshes the main file register and all live branch-head records.",
+    "Marks the Item004 migrated destination paths and blob SHAs current after merged main read-back.",
+    "Keeps all nine Item006 target paths pending until PR #188 merges and main read-back is verified.",
+    "Records that six branch heads have moved since Stage B and need new immutable archive tags before Stage J."
+  ],
+  "limitations": [
+    "The Item001 branch snapshot records the live GitHub branch heads captured immediately before its own final PR commit; the PR branch's resulting head is separately read back from the PR metadata.",
+    "The current Stage B receipt remains valid for the original 96 archived SHAs; changed branch heads require new tags and read-back before Stage J.",
+    "No branch or tag is deleted, moved or rewritten by this change."
+  ]
+}
