@@ -1,0 +1,37 @@
+{
+  "item": "033",
+  "name": "CONFORMANCE_AND_INTEGRATION_TESTS",
+  "branch": "item/033-conformance-and-integration-tests",
+  "folder": "CONFORMANCE_AND_INTEGRATION_TESTS",
+  "ownership_rule": "Only this branch owns Item 033 files.",
+  "purpose": "One traceable conformance and integration test suite with test type labels.",
+  "subfolder_policy": "Plain grouping names only; every file inside the subfolder still has an item-specific file ID registered in 001.02.",
+  "file_identifier_rule": "033.FF — two-digit serial while below 100 files; never reused",
+  "planned_files": [
+    {
+      "file_id": "033.01",
+      "filename": "TEST_STRATEGY.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "033.02",
+      "filename": "REQUIREMENT_TRACEABILITY.csv",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "033.03",
+      "filename": "test_phase1.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "033.04-NN",
+      "filename": "TEST_MODULE_AND_REQUIREMENT_GROUP_FILES/",
+      "path_exception": false,
+      "status": "ALLOCATE_UNIQUE_ID_FOR_EACH_CONCRETE_FILE"
+    }
+  ],
+  "status": "NOT_STARTED — see Item 006 master TODO."
+}
