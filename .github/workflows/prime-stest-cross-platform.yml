@@ -3,16 +3,6 @@ name: PRIME STEST cross-platform checks
 on:
   pull_request:
     branches: [main]
-    paths:
-      - "030_PRIME_STEST_SUITE_BOOTSTRAP.ps1"
-      - "031_PRIME_STEST_SUITE_MSSV2.py"
-      - "032_PRIME_STEST_CATALOGUE_MSSV2.json"
-      - "033_PRIME_STEST_RECEIPT_VERIFIER_MSSV2.py"
-      - "034_PRIME_STEST_SUITE_README_MSSV2.md"
-      - "035_PRIME_STEST_UNIT_TESTS_MSSV2.py"
-      - "036_PRIME_STEST_FIXTURE_ADAPTERS_MSSV2.py"
-      - "037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py"
-      - ".github/workflows/prime-stest-cross-platform.yml"
   workflow_dispatch:
 
 permissions:

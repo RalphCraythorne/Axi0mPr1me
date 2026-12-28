@@ -1,0 +1,91 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-048",
+  "project_id": "AXIOMPRIME",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "item/041-repository-automation",
+  "base_commit": "577b72380cd016c43a5d31d457c04e371b15a6bc",
+  "declared_changed_paths": [
+    ".github/workflows/prime-stest-cross-platform.yml",
+    ".github/workflows/repository-change-control.yml",
+    "evidence/change_control/CHG-048-item-041-workflow-and-stest-check-coverage.json"
+  ],
+  "files_read": [
+    ".github/workflows/repository-change-control.yml",
+    ".github/workflows/prime-stest-cross-platform.yml",
+    "002_PROJECT_INSTRUCTIONS/002.05_BRANCH_AND_PR_RULES.md",
+    "002_PROJECT_INSTRUCTIONS/002.06_EVIDENCE_AND_STATUS_RULES.md",
+    "PR #38 workflow diff at exact head 781325e44b167d35b550340aecc1b5b264214db4",
+    "PR #174 candidate change-control workflow"
+  ],
+  "change_summary": "Item 041-owned CI workflow correction: fix dynamic companion-record validation indentation; point code changes at the current Item 005 register; validate changed item ownership; replay PR #38's removal of STEST pull_request path filters so all three platform jobs are emitted for every PR to main.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "Project history is unchanged; this owner-specific automation change is described in the Item 042 change manifest."
+    },
+    "001": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 001 numbered file changes are included."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "This PR implements existing PR/process authority. The separately requested additions to 002.05 and 002.06 will be submitted on the Item 002 branch."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "No architecture/change-register file is changed; source-change validation is pointed to the current Item 005.01 path."
+    },
+    "006": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 006 status file is changed."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "Independent review instructions are unchanged."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No independent review record is changed."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No capability or qualification record is changed."
+    },
+    "041": {
+      "status": "UPDATED",
+      "reason": "Both repository GitHub Actions workflows are owned repository automation assets."
+    },
+    "042": {
+      "status": "UPDATED",
+      "reason": "The CHG-048 manifest records the exact workflow changes, validation and limitations."
+    }
+  },
+  "validation": {
+    "embedded_python_source": "PENDING_LOCAL_COMPILE",
+    "yaml_syntax": "PENDING_LOCAL_PARSE",
+    "repository_change_control": "PENDING_EXACT_FINAL_HEAD",
+    "prime_stest_ubuntu": "PENDING_EXACT_FINAL_HEAD",
+    "prime_stest_macos": "PENDING_EXACT_FINAL_HEAD",
+    "prime_stest_windows": "PENDING_EXACT_FINAL_HEAD",
+    "check_names": "PENDING_EXACT_FINAL_HEAD_READBACK",
+    "ruleset": "NOT_CONFIGURED",
+    "non_author_review": "PENDING",
+    "runtime_implementation": "NOT_CHANGED",
+    "production_qualification": "NOT_QUALIFIED"
+  },
+  "side_effects": [
+    "Corrects indentation of the dynamic changed-item companion-record validator.",
+    "Detects root NNN_ and nested NNN.FF items, maps workflow files to 041 and change manifests to 042.",
+    "Requires the current 005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md path for implementation-source changes.",
+    "Removes the STEST pull_request path filters while retaining the main target and workflow_dispatch."
+  ],
+  "limitations": [
+    "Only PR #38's STEST workflow file is replayed; its obsolete Item 001/006 document edits and manifest are not copied.",
+    "Main ruleset 30653722 still has no required status checks and zero required approvals; this PR does not change it.",
+    "The pull_request change-control run executes the base-branch workflow. The changed workflow source itself must be syntax-checked separately.",
+    "No merge, deletion, tag creation, runtime implementation or production qualification is included."
+  ]
+}
