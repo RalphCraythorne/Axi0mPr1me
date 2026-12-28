@@ -3052,7 +3052,15 @@
     "pr39_item002_content_target": "002.03/002.05/002.06",
     "pr39_change_history_target": "005.01/005.05",
     "reserved_file_allocation_count": 8,
-    "reserved_ids_unique": true
+    "reserved_ids_unique": true,
+    "pending_spec_restoration": {
+      "source_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+      "restored_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+      "byte_exact": true,
+      "candidate_status": "UNRATIFIED",
+      "requirements_register_file_id": "003.03",
+      "status": "PENDING_ITEM003_PR_MERGE"
+    }
   },
   "fixed_path_exceptions": [
     {
@@ -3304,6 +3312,39 @@
       "source_pr": 177,
       "status": "PENDING_PR177_MERGE_AND_POST_MERGE_READBACK",
       "path_exception": true
+    },
+    {
+      "file_id": "003.01",
+      "path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+      "blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+      "size_bytes": 200565,
+      "owning_item": "003",
+      "owning_branch": "item/003-master-system-specification",
+      "source_branch": "pre-PR173 blob 8a8092832c03beede824cbdabad4cafe354cb560",
+      "status": "PENDING_PR_ITEM003_MERGE_AND_READBACK",
+      "notes": "Exact byte-preserving restore. The blob SHA was reproduced and read back exactly."
+    },
+    {
+      "file_id": "003.02",
+      "path": "003_MASTER_SYSTEM_SPECIFICATION/003.02_MSSV_V2_1_0_CANDIDATE.md",
+      "blob_sha": "1ac387c79accfe5cf80053ae8eb4c566956216e7",
+      "size_bytes": 171280,
+      "owning_item": "003",
+      "owning_branch": "item/003-master-system-specification",
+      "source_branch": "item/003-master-system-specification",
+      "status": "PENDING_PR_ITEM003_MERGE_AND_READBACK",
+      "notes": "Consolidated candidate explicitly marked UNRATIFIED; includes the original V2.1.0 amendment appendix."
+    },
+    {
+      "file_id": "003.03",
+      "path": "003_MASTER_SYSTEM_SPECIFICATION/003.03_REQUIREMENTS_REGISTER.csv",
+      "blob_sha": "8d8d07df725434e6bb7c7da460a27f1e5bcd2eac",
+      "size_bytes": 28180,
+      "owning_item": "003",
+      "owning_branch": "item/003-master-system-specification",
+      "source_branch": "item/003-master-system-specification",
+      "status": "PENDING_PR_ITEM003_MERGE_AND_READBACK",
+      "notes": "Requirements register moved from former 003.02 path."
     }
   ],
   "pending_merge_files_status": "PENDING_PR180; NOT_COUNTED AS CURRENT_MAIN_BLOB; UPDATE CURRENT_TREE_FILES ONLY AFTER MAIN MERGE READBACK",
@@ -3417,6 +3458,15 @@
       "owning_branch": "item/006-program-status-and-todo-correction",
       "source_pr": 178,
       "status": "PENDING_PR178_MERGE_AND_POST_MERGE_READBACK"
+    },
+    {
+      "file_id": "003.00",
+      "path": "003_MASTER_SYSTEM_SPECIFICATION/003.00_PROJECT_REGISTER.json",
+      "old_main_blob_sha": "373a0019af93bdbaf46b86bc8827df87c0232b38",
+      "candidate_blob_sha": "c7bfcf47368156420c14f7d75c9a8b5d79d90bed",
+      "owning_item": "003",
+      "owning_branch": "item/003-master-system-specification",
+      "status": "PENDING_ITEM003_PR_MERGE_AND_READBACK"
     }
   ],
   "pending_merge_updates_status": "CANDIDATE_BLOBS_TRACKED_SEPARATELY; DO_NOT_OVERWRITE_CURRENT_MAIN_BLOB_ROWS UNTIL OWNER PR MERGES",
@@ -3444,6 +3494,20 @@
         "O-13"
       ],
       "status": "REMOVED_IN_PR177_CANDIDATE; RETIRE_ID_005.04_ONLY_AFTER_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "003.01",
+      "path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MASTER_SYSTEM_SPECIFICATION.md",
+      "old_main_blob_sha": "aa3f5f7dd26883877f521835bc63f028d9191256",
+      "disposition": "RENUMBERED_TO_003.02_CANDIDATE; remove old path once Item003 PR merges",
+      "status": "PENDING_ITEM003_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "003.02",
+      "path": "003_MASTER_SYSTEM_SPECIFICATION/003.02_REQUIREMENTS_REGISTER.csv",
+      "old_main_blob_sha": "8d8d07df725434e6bb7c7da460a27f1e5bcd2eac",
+      "disposition": "MOVED_TO_003.03_REQUIREMENTS_REGISTER; remove old path once Item003 PR merges",
+      "status": "PENDING_ITEM003_PR_MERGE_AND_READBACK"
     }
   ],
   "reserved_file_allocations": [
