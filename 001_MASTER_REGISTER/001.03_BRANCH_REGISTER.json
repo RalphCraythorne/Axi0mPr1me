@@ -1521,7 +1521,6 @@
     "main_tree_sha": "494bef3f5ac41f64dcc14327030f22593c2b8113",
     "main_tree_blobs": 161,
     "branch_reference_count": 36,
-    "distinct_head_and_tree_count": 34,
     "recursive_tree_responses_complete": true,
     "truncated_tree_responses": 0,
     "comparison_method": "For each branch blob, compare path and blob SHA against main. A branch path is counted when absent from main or when the same path has a different blob SHA. This metric does not by itself classify semantic usefulness or deletions.",
@@ -1961,6 +1960,24 @@
         "recursive_tree_truncated": false,
         "classification": "AUDIT_COMPLETE; CONTENT_RECONCILIATION_PENDING"
       }
+    ],
+    "distinct_head_count": 34,
+    "distinct_tree_count": 33,
+    "duplicate_head_groups": [
+      [
+        "archive/source-corpus",
+        "spec/mssv-next"
+      ],
+      [
+        "work/axiomprime/nine-architecture-requirements-investigation-20261225",
+        "work/prime-stest-suite-v1-20261225"
+      ]
+    ],
+    "duplicate_tree_group_with_distinct_heads": [
+      [
+        "project/10-prime",
+        "work/axiomprime/050-lineage-scope-clarification-20261226"
+      ]
     ]
   }
 }
