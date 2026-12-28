@@ -66,12 +66,12 @@
     "001": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
       "branch": "item/001-master-register-correction",
-      "head_sha": "9fe53812fbcc0a7820d31677f718fc7152cc555b"
+      "head_sha": "7d51467e7383d6372ae177b8002843d2262916a4"
     },
     "005": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/177",
       "branch": "item/005-change-and-review-control-correction",
-      "head_sha": "98acd85490a78e5dcc4416198a36bae3dc38bbb3"
+      "head_sha": "e13c4a5753dfccb672bf392d1ee1285cce043c7f"
     }
   },
   "validation": {
@@ -79,29 +79,28 @@
     "item041_head": "f1d80feff001aad25f0d4fe814a942116b9b75f9",
     "item041_change_control_run": 52251088218,
     "item041_stest_run": 52251088304,
-    "item001_head": "9fe53812fbcc0a7820d31677f718fc7152cc555b",
-    "item001_change_control_run": 52219740572,
+    "item001_head": "7d51467e7383d6372ae177b8002843d2262916a4",
+    "item001_change_control_run": 52251850176,
     "item001_change_control": "SUCCESS",
-    "item005_head": "98acd85490a78e5dcc4416198a36bae3dc38bbb3",
-    "item005_change_control_run": 52220255337,
-    "item005_change_control": "FAILURE",
-    "item005_failure": "Companion record requires status and reason: 001",
+    "item005_head": "e13c4a5753dfccb672bf392d1ee1285cce043c7f",
+    "item005_change_control_run": 52251455549,
+    "item005_change_control": "SUCCESS",
     "ruleset": "FAIL_MISCONFIGURED_WRITE_BLOCKED",
     "owner_review": "PENDING_NON_AUTHOR_REVIEW",
     "specification_ratification": "NOT_RATIFIED",
     "runtime_qualification": "NOT_QUALIFIED",
-    "this_pr_change_control": "PENDING_EXACT_HEAD_CI",
+    "this_pr_change_control": "SUCCESS",
     "linked_register_followups": {
       "001": {
         "pr_number": 176,
         "branch": "item/001-master-register-correction",
-        "head_sha": "9fe53812fbcc0a7820d31677f718fc7152cc555b",
+        "head_sha": "7d51467e7383d6372ae177b8002843d2262916a4",
         "status": "OPEN_PENDING_MERGE"
       },
       "005": {
         "pr_number": 177,
         "branch": "item/005-change-and-review-control-correction",
-        "head_sha": "98acd85490a78e5dcc4416198a36bae3dc38bbb3",
+        "head_sha": "e13c4a5753dfccb672bf392d1ee1285cce043c7f",
         "status": "OPEN_PENDING_MERGE"
       }
     },
@@ -136,7 +135,19 @@
         "powershell_51_parser": "PASS",
         "item001_register_path_check": "PASS"
       }
-    }
+    },
+    "item005_historical_failure": {
+      "head_sha": "98acd85490a78e5dcc4416198a36bae3dc38bbb3",
+      "run_id": 52220255337,
+      "error": "Companion record requires status and reason: 001",
+      "resolution": "Changed cross-owner companion status to NOT_AFFECTED with explicit linked PR; current exact head passes."
+    },
+    "this_pr_change_control_run_id": 52251463162,
+    "this_pr_exact_head": "c7da019bd1fd59fdcb2951a61b30f95db77bfb53",
+    "pr179_head": "8897797aa77f9008c581c292df59bb3a4e8a52fa",
+    "pr179_change_control_run": 52251925269,
+    "pr179_change_control": "SUCCESS",
+    "current_correction_prs_change_control": "SUCCESS_ON_EXACT_HEADS_PR175_TO_PR179"
   },
   "side_effects": [
     "Refreshes Item006 TODO and capability status using exact GitHub evidence.",
