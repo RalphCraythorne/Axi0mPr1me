@@ -15,11 +15,11 @@
       "status": "ALLOCATE_UNIQUE_ID_FOR_EACH_CONCRETE_FILE"
     },
     {
-      "file_id": "042.001",
-      "filename": "042.001_CHANGE_AND_CI_EVIDENCE_INDEX.json",
+      "file_id": "042.022",
+      "filename": "042.022_CHANGE_AND_CI_EVIDENCE_INDEX.json",
       "path_exception": false,
       "status": "DRAFT_EVIDENCE_INDEX"
     }
   ],
-  "status": "DRAFT_EVIDENCE_INDEX_ADDED; NOT_OWNER_REVIEWED"
+  "status": "DRAFT_EVIDENCE_INDEX_ADDED_AS_042.022; NOT_OWNER_REVIEWED; ID_042.001_REMAINS_ASSIGNED_TO_EXISTING_CHG-031"
 }
