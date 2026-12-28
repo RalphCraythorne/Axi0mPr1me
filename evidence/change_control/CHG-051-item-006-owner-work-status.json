@@ -23,7 +23,7 @@
     "PR #173 and PRs #175–#177 exact-head CI read-backs",
     "main ruleset 30653722 read-back"
   ],
-  "change_summary": "Refresh Item006 master TODO, capability assessment, release gates and missing-input register with current owner-directed work, exact PR-head CI evidence and blockers.",
+  "change_summary": "Refresh Item006 master TODO, capability assessment, release gates and missing-input register with current owner-directed work, exact PR-head CI evidence and blockers. Future required STEST platforms are Ubuntu + Windows only; macOS has been removed from the active matrix by owner direction dated 2026-12-28.",
   "companion_record_matrix": {
     "000": {
       "status": "NOT_AFFECTED",
@@ -76,10 +76,9 @@
   },
   "validation": {
     "main_head": "577b72380cd016c43a5d31d457c04e371b15a6bc",
-    "item041_head": "69236c7137c215c35d8d5b961d1942cd0da41601",
-    "item041_change_control_run": 52219876974,
-    "item041_stest_run": 52219876968,
-    "item041_all_platforms": "SUCCESS",
+    "item041_head": "f1d80feff001aad25f0d4fe814a942116b9b75f9",
+    "item041_change_control_run": 52251088218,
+    "item041_stest_run": 52251088304,
     "item001_head": "9fe53812fbcc0a7820d31677f718fc7152cc555b",
     "item001_change_control_run": 52219740572,
     "item001_change_control": "SUCCESS",
@@ -105,6 +104,24 @@
         "head_sha": "98acd85490a78e5dcc4416198a36bae3dc38bbb3",
         "status": "OPEN_PENDING_MERGE"
       }
+    },
+    "item041_change_control": "PENDING",
+    "item041_required_platforms": [
+      "ubuntu-latest",
+      "windows-latest"
+    ],
+    "item041_macos": "NOT_REQUIRED_FROM_2026-12-28_OWNER_DIRECTION",
+    "item041_previous_head_three_platform_results": {
+      "head_sha": "69236c7137c215c35d8d5b961d1942cd0da41601",
+      "change_control_run": 52219876974,
+      "change_control": "SUCCESS",
+      "stest_run": 52219876968,
+      "platforms": [
+        "ubuntu-latest",
+        "windows-latest",
+        "macos-latest"
+      ],
+      "scope": "Historical only; does not define future required platform coverage."
     }
   },
   "side_effects": [
@@ -116,6 +133,7 @@
     "No main merge, tag creation, branch deletion or specification ratification is performed.",
     "PR #177 exact-head change-control failure is due to the current main validator not accepting FOLLOW_UP_PR_REQUIRED; rerun after Item041 is approved and merged.",
     "Ruleset write, non-author review and annotated tag write remain blocked.",
-    "PR #175 STEST is the legacy harness, not the requested unified conformance suite."
+    "PR #175 STEST is the legacy harness, not the requested unified conformance suite.",
+    "macOS has no future required CI coverage from 2026-12-28 by owner direction."
   ]
 }
