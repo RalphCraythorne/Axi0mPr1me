@@ -62,6 +62,42 @@
     "042": {
       "status": "NOT_AFFECTED",
       "reason": "CHG-050 is Item005-owned and registered as Item005.07 at the fixed change-control manifest path; no Item042 owner file changes."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No MSSV, specification requirement or Item003-owned artefact is changed by this Item005 register migration."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No matrix image, source image evidence or Item004 provenance file is changed."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No evidence gate, receipt, reviewer independence, key, checkpoint or threat-model file is changed."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No ledger, bank, Merkle, correction, backup or memory provenance implementation is changed."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "No input API, harness, adapter, observability or packaging file is changed."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No controlled ontology, activation matrix, criticality, engine binding, schema, vocabulary or test-vector file is changed."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No source-integration inventory, migration plan or source-corpus file is changed."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Project Menu, Program Menu, ACC/DAGRE or menu-control file is changed."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No ACTION owner file or ACTION-derived implementation is changed."
     }
   },
   "register_followups": {
