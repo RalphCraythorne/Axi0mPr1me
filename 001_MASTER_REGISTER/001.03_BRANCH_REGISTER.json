@@ -11856,5 +11856,108 @@
   "component_scaffold_troubleshooting": {
     "finding": "The 044–049 project branches are only 3-file component scaffolds (project register, README, status/next-action). Their own metadata says implementation not started, tests not run, source reconciliation not done and owner review required.",
     "rule": "The 044–049 prefixes are legacy branch-local source labels only; do not create permanent main-level items 044–049. Migrate compatible charter/source references into the already allocated main items listed above."
+  },
+  "code_blob_static_triage": {
+    "review_method": "All 37 distinct source-code blob SHAs in the old-branch union were fetched and scanned for imports, function/class structure, TEST_ONLY/authority markers, and common execution, process, network, filesystem, persistence and cryptographic APIs. This is static triage, not full manual line-by-line review or execution.",
+    "unique_code_blobs": 37,
+    "all_unique_code_blobs_fetched": true,
+    "static_triage_complete": true,
+    "execution_status": "NOT_TESTED",
+    "full_line_by_line_review": "NOT_DONE",
+    "families": [
+      {
+        "name": "COG2 cognitive prototypes",
+        "blob_shas": [
+          "17bb31d497ceba791ff7765325869f2f8297d600",
+          "89c39419a9dd85f157638d0ef42486523cb02b4f",
+          "bbb6114cc64ca54e5c50209b01d01bd2bf056276",
+          "b8bc5014d369c660aeb99920d05e57ef934ed0bb"
+        ],
+        "finding": "Pure-Python MLP, character n-gram, forward-chaining rules and vector memory. Uses local file persistence and SHA-256 token hashing; an extension delegates existing commands to cog2.py using subprocess. Static scan found no eval/exec/pickle or network use in these files.",
+        "disposition": "CANDIDATE_FOR_ITEM_007/011/029 REVIEW; DO_NOT_PROMOTE WITHOUT CONTRACT/QUALITY REVIEW",
+        "verification": "NOT_TESTED"
+      },
+      {
+        "name": "M2M / corpus-grounded truth prototypes",
+        "blob_shas": [
+          "0906a5d8f3465dc56afab5feab1541a149b48670",
+          "ad7d5e290c7bfe3c6b47da28af895c1348c909a2"
+        ],
+        "finding": "Compatibility/demo entry point plus corpus-indexing TruthEngine with separate asserted and verified views, UNKNOWN/unverified handling, and filesystem-backed provenance indexing. Static scan found no eval/exec/pickle, subprocess or network usage in the reviewed blobs.",
+        "disposition": "CANDIDATE_FOR_ITEM_024/029; CLAIMS REMAIN UNVERIFIED UNTIL SOURCE AND EVIDENCE REVIEW",
+        "verification": "NOT_TESTED"
+      },
+      {
+        "name": "PCO execution-restriction prototype",
+        "blob_shas": [
+          "7eed01edd527ff6cad994b4bf1daa75a4fff2e79",
+          "27a58e38caaf6bc633fa544bb4d1639c4fa4eabd",
+          "4bc19c918c9a5b300222b30e24a44b36e7a2e38f",
+          "0709bd0773dc4a4d3d6d215c751d67973b22f4ab"
+        ],
+        "finding": "AST policy analyzer, child-process/RLIMIT/module-scrub logic, comparative benchmark and audit tests. The prototype includes dynamic execution (exec/eval) and process/shell/network APIs as part of the execution harness. Its README and tests explicitly state filesystem, network and process isolation are NOT ESTABLISHED and it is not a secure sandbox.",
+        "disposition": "DO_NOT_USE_AS_SECURITY_BOUNDARY; CANDIDATE_FOR_ITEM_026/035 NEGATIVE-TEST/RESEARCH ONLY",
+        "verification": "NOT_TESTED"
+      },
+      {
+        "name": "DRME reconstruction/workbench",
+        "blob_shas": [
+          "cfb616f5ddacb966046e3985e71847d9374ea85d",
+          "cf7864bc2153d0ca39715d2691967910182bbf8c",
+          "60cb28649fb4661d2cc563a8cf5fccd43570ded1"
+        ],
+        "finding": "CLI, filesystem JSON/JSONL and SHA-256-linked event ledger with tests for tamper detection, syntax inventory and blocked missing sources. The README describes a reconstruction, not recovered original source; the ledger is not a Merkle tree or externally anchored.",
+        "disposition": "CANDIDATE_FOR_ITEM_027/031/038 REVIEW; DO_NOT_LABEL AS RECOVERED SOURCE OR MERKLE/EXTERNAL ANCHOR",
+        "verification": "NOT_TESTED"
+      },
+      {
+        "name": "PRIME STEST MSSV2 harness",
+        "blob_shas": [
+          "3fe71e6f738da41b96894a92ac424bfc319949bb",
+          "edfc69ecbb4704a04a0fb51bdbbed240ea5c59e4",
+          "24ee9a67eccc0e53fc9d87750158beea1b694a55",
+          "9c353af62d9c49e2e67c8c1574a6ffe936653496",
+          "6dc3c0ce258cf76884aaa2c5741c813ace22d246",
+          "84e5feab6485e958377905c5ed16c68b7e3d8e71",
+          "c4c21363026a7ccebc346dfb728128787b355756",
+          "db9ac71b6c9f1666b011cdfe8d82bd5890d2f1d4",
+          "bab3c3236d5e690a6fb09a43f633f5a0d141821c"
+        ],
+        "finding": "Two bootstrap variants, two suite versions, receipt verifier, unit tests and fixture/HTTP adapters. Source labels TEST_ONLY; harness references MSSV2 v2.0.0 and older Item 001/002/005 paths. Suite uses multiprocessing/process isolation and configurable adapters; receipt verifier validates duplicate-safe JSONL/canonical hashes only, not Ed25519 signatures or signer authority.",
+        "disposition": "KEEP TEST_ONLY; ADAPT TO 003.01/002.06 AND CURRENT ITEM STRUCTURE BEFORE EXECUTING; NOT PRODUCTION QUALIFICATION",
+        "verification": "NOT_TESTED"
+      },
+      {
+        "name": "PRIME v7.0.1 TEST_ONLY suite",
+        "blob_shas": [
+          "a54d42d89f76c65e5fa1e96172ad2fb2a62ed273",
+          "f53eb0c7edd0ca66e31d4a9e41da91d7edfbd200",
+          "f093cebfd919f5eded8d8840dd6947364d1c82d9",
+          "8cb5dfc86835e1e9586dc944ec3297f160dbeb09"
+        ],
+        "finding": "Two suite variants and two independent receipt verifiers. Explicit TEST_ONLY source-authored replacements, with subprocess timeout probes and filesystem receipt output. Not a production suite and not a current implementation qualification run.",
+        "disposition": "RETAIN AS TEST_ONLY SOURCE; RECONCILE VERSION AND AUTHORITY BEFORE REUSE",
+        "verification": "NOT_TESTED"
+      },
+      {
+        "name": "Phase 2 record/SQLite TEST_ONLY candidate",
+        "blob_shas": [
+          "5840e7b4b673d20204aa8e67336a84e9bb326343",
+          "87008b3ec2028f5f4e8e6d9ca4b05022dfd3de5a",
+          "4eea6454363e34f4a28d6bd329a84c2f083b4078",
+          "7d6942bad81af726d4b30da96bb163becfec85c3",
+          "215b990e3c8ea9deb087f231bb01a4a245c06383",
+          "d4031a46deff596a4593926a5ed2bf8ebf0d4872",
+          "06813af9b5626e2c335393052834233be3669350",
+          "9ed39148b36ff6f2ccbfcdf5101da0195a97c20f",
+          "bcda27f82edcc922334b99619a07a8adf919226f",
+          "dfc852a20c5a5c3676df4cbbf0eaa4e52ecb9741",
+          "fac9102c74b9f9fd13125b9bf29e87875c6f3d4d"
+        ],
+        "finding": "Explicit TEST_ONLY guard. Nine non-SEQUENCE fields are staged; commit allocates SEQUENCE and persists the exact ten-field record. SQLite uses append-only UPDATE/DELETE triggers; tests specify concurrent commits, duplicate-key rejection, MODE bool/float rejection, CAUSE existence, read-back and key-boundary checks. Canonical serialization uses its own NFC/field-order implementation and domain-separated SHA-256 framing, not proof of RFC 8785 JCS conformance. Package headers say NOT_TESTED.",
+        "disposition": "KEEP ISOLATED TEST_ONLY; COMPARE AGAINST 003.01 JCS/Ed25519/ARC REQUIREMENTS BEFORE ANY PROMOTION",
+        "verification": "NOT_TESTED"
+      }
+    ]
   }
 }
