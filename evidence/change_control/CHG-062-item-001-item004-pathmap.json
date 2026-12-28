@@ -8,8 +8,13 @@
   "working_branch": "item/001-master-register",
   "base_commit": "8b428771271db83d2f943f2cc58a55b046155463",
   "declared_changed_paths": [
-    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
-    "evidence/change_control/CHG-062-item-001-item004-pathmap.json"
+    "004_MATRIX_AND_PROVENANCE/004.05_PROJECT_REGISTER.json",
+    "004_MATRIX_AND_PROVENANCE/004.06_MATRIX_IMAGE.png",
+    "004_MATRIX_AND_PROVENANCE/004.07_IMAGE_EVIDENCE_RECORD.md",
+    "004_MATRIX_AND_PROVENANCE/004.08_MATRIX_TRANSCRIPTION.txt",
+    "004_MATRIX_AND_PROVENANCE/004.09_SOURCE_IMAGE_PROVENANCE.md",
+    "004_SOURCE_IMAGE_EVIDENCE/004.00_PROJECT_REGISTER.json",
+    "evidence/change_control/CHG-061-item-004-matrix-provenance-migration.json"
   ],
   "files_read": [
     "001.02 current 187-blob owner/file register",
@@ -18,7 +23,7 @@
     "Item004 owner branch recursive tree",
     "Item005 CHG-062 allocation in 005.05"
   ],
-  "change_summary": "Register Item004's pure-moved matrix/provenance target files and final blob SHAs as pending until Item004 PR merge/read-back. Reserve and register the Item001.06 CHG-062 follow-up manifest.",
+  "change_summary": "Update the Item001.02 file register with pending target paths and exact blob SHAs for both Item004 and Item006 owner migrations; reserve their change manifests and retain all previous source paths until target PR merge/readback.",
   "companion_record_matrix": {
     "000": {
       "status": "NOT_AFFECTED",
@@ -93,12 +98,17 @@
     "004": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/186",
       "branch": "item/004-matrix-and-provenance",
-      "head_sha": "af6ad3fec27833b33018b8aca497e5d2b15bf3bf"
+      "head_sha": "0a5ff05868e3a30f3b16d8657920b1f9ef4999f4"
+    },
+    "006": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/188",
+      "branch": "item/006-completion-and-capability",
+      "head_sha": "511d624169fc1ca55c1213729f09c81737c6354f"
     },
     "005": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/177",
       "branch": "item/005-change-and-review-control-correction",
-      "head_sha": "7781812ec6f74938aefba0e0f8208f9e1946b193"
+      "head_sha": "059025fe189d4ac747fa61d02411668d59bc1d57"
     }
   },
   "validation": {
@@ -137,7 +147,21 @@
     "image_git_blob_identity_preserved": true,
     "image_sha256_recomputed": "NOT_TESTED",
     "branch_count_final_18": "NOT_TESTED",
-    "physical_source_reconciliation": "PARTIAL — one five-file path move prepared; semantic source review pending"
+    "physical_source_reconciliation": "PARTIAL — one five-file path move prepared; semantic source review pending",
+    "item004_followup_head": "0a5ff05868e3a30f3b16d8657920b1f9ef4999f4",
+    "item006_followup_head": "511d624169fc1ca55c1213729f09c81737c6354f",
+    "item005_followup_head": "059025fe189d4ac747fa61d02411668d59bc1d57",
+    "current_pr_base": "8b428771271db83d2f943f2cc58a55b046155463",
+    "current_pr_head": "0a5ff05868e3a30f3b16d8657920b1f9ef4999f4",
+    "exact_changed_paths": [
+      "004_MATRIX_AND_PROVENANCE/004.05_PROJECT_REGISTER.json",
+      "004_MATRIX_AND_PROVENANCE/004.06_MATRIX_IMAGE.png",
+      "004_MATRIX_AND_PROVENANCE/004.07_IMAGE_EVIDENCE_RECORD.md",
+      "004_MATRIX_AND_PROVENANCE/004.08_MATRIX_TRANSCRIPTION.txt",
+      "004_MATRIX_AND_PROVENANCE/004.09_SOURCE_IMAGE_PROVENANCE.md",
+      "004_SOURCE_IMAGE_EVIDENCE/004.00_PROJECT_REGISTER.json",
+      "evidence/change_control/CHG-061-item-004-matrix-provenance-migration.json"
+    ]
   },
   "side_effects": [
     "Reserves CHG-062 manifest as Item001.06.",
