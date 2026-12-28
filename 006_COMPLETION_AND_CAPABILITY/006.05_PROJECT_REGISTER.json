@@ -1,0 +1,67 @@
+{
+  "item": "006",
+  "name": "COMPLETION_AND_CAPABILITY",
+  "branch": "item/006-completion-and-capability",
+  "folder": "006_COMPLETION_AND_CAPABILITY",
+  "ownership_rule": "Item006 owns completion/capability assessment, master TODO, missing inputs and release gates only.",
+  "purpose": "Owns the single current capability assessment, master TODO, release gates and missing-input register.",
+  "canonical_files": [
+    {
+      "file_id": "006.05",
+      "filename": "006.05_PROJECT_REGISTER.json",
+      "path": "006_COMPLETION_AND_CAPABILITY/006.05_PROJECT_REGISTER.json",
+      "status": "MOVED_TO_TARGET_OWNER_FOLDER"
+    },
+    {
+      "file_id": "006.06",
+      "filename": "006.06_CAPABILITY_ASSESSMENT.md",
+      "path": "006_COMPLETION_AND_CAPABILITY/006.06_CAPABILITY_ASSESSMENT.md",
+      "status": "MOVED_TO_TARGET_OWNER_FOLDER"
+    },
+    {
+      "file_id": "006.07",
+      "filename": "006.07_MASTER_TODO_LIST.md",
+      "path": "006_COMPLETION_AND_CAPABILITY/006.07_MASTER_TODO_LIST.md",
+      "status": "MOVED_TO_TARGET_OWNER_FOLDER"
+    },
+    {
+      "file_id": "006.08",
+      "filename": "006.08_RELEASE_GATES.md",
+      "path": "006_COMPLETION_AND_CAPABILITY/006.08_RELEASE_GATES.md",
+      "status": "MOVED_TO_TARGET_OWNER_FOLDER"
+    },
+    {
+      "file_id": "006.09",
+      "filename": "006.09_MISSING_INPUTS_REGISTER.csv",
+      "path": "006_COMPLETION_AND_CAPABILITY/006.09_MISSING_INPUTS_REGISTER.csv",
+      "status": "MOVED_TO_TARGET_OWNER_FOLDER"
+    },
+    {
+      "file_id": "006.10",
+      "filename": "006.10_009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
+      "path": "006_COMPLETION_AND_CAPABILITY/006.10_009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
+      "status": "MOVED_TO_TARGET_OWNER_FOLDER"
+    },
+    {
+      "file_id": "006.11",
+      "filename": "006.11_IMPLEMENTATION_PHASE_PLAN.md",
+      "path": "006_COMPLETION_AND_CAPABILITY/006.11_IMPLEMENTATION_PHASE_PLAN.md",
+      "status": "MOVED_TO_TARGET_OWNER_FOLDER"
+    },
+    {
+      "file_id": "006.12",
+      "filename": "006.12_MISSING_CONTROLLED_INPUTS.csv",
+      "path": "006_COMPLETION_AND_CAPABILITY/006.12_MISSING_CONTROLLED_INPUTS.csv",
+      "status": "MOVED_TO_TARGET_OWNER_FOLDER"
+    },
+    {
+      "file_id": "006.13",
+      "filename": "CHG-063-item-006-completion-capability.json",
+      "path": "evidence/change_control/CHG-063-item-006-completion-capability.json",
+      "path_exception": true,
+      "status": "CHANGE_CONTROL_MANIFEST"
+    }
+  ],
+  "status": "17_ITEM_LAYOUT_OWNER_FOLDER_AND_FILES_MOVED; CHG-063 MANIFEST FILE ID 006.13 REGISTERED; CONTENT REVIEW AND RECEIPT RECONCILIATION PENDING",
+  "last_change_id": "CHG-063"
+}
