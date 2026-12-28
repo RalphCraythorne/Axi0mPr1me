@@ -3118,7 +3118,10 @@
     "current_file_records": 190,
     "unregistered_main_blob_count": 0,
     "stale_current_file_records": 0,
-    "stage": "PR187_MERGED; ITEM006_FILES_PENDING_PR188"
+    "stage": "PR187_MERGED; ITEM006_FILES_PENDING_PR188",
+    "pending_new_manifest": "CHG-065 / 001.13",
+    "pending_merge_file_count": 10,
+    "live_main_baseline": "f03d2d0637c4e53a77fa3a1124d4913ba29039a1"
   },
   "fixed_path_exceptions": [
     {
@@ -4434,7 +4437,7 @@
       "purpose": "Item001 live file and branch register refresh manifest",
       "change_id": "CHG-065",
       "path_exception": true,
-      "status": "RESERVED_FOR_PR"
+      "status": "RESERVED_FOR_THIS_PR"
     }
   ],
   "pending_merge_files": [
@@ -4545,6 +4548,17 @@
       "source_blob_sha": null,
       "source_pr": "PR #188",
       "status": "PENDING_PR_188_MERGE_AND_MAIN_READBACK"
+    },
+    {
+      "file_id": "001.13",
+      "path": "evidence/change_control/CHG-065-item-001-live-register-refresh.json",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "source_path": null,
+      "source_blob_sha": null,
+      "source_pr": "Item001 register-refresh PR",
+      "status": "PENDING_THIS_PR_AND_MAIN_READBACK",
+      "purpose": "Change-control manifest for live Item001.02 and Item001.03 refresh to current main and all 96 branch heads."
     }
   ],
   "pending_source_retirements": [
