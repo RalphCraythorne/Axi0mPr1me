@@ -60,12 +60,12 @@
     "001": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
       "branch": "item/001-master-register-correction",
-      "head_sha": "18ced89da19bf4317e7e4380578b3dcf553b073d"
+      "head_sha": "782e64ad60696b923c5234b2f665ab475d9eb849"
     },
     "005": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/177",
       "branch": "item/005-change-and-review-control-correction",
-      "head_sha": "1bc5d289efa7d81cfae9d230851d5f5ba858c0a2"
+      "head_sha": "1509f4a7ae3e2a949e8ec39bf673a031e31f84a2"
     },
     "006": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/178",
@@ -109,9 +109,32 @@
     "owner_ratification": "PENDING_NON_AUTHOR_REVIEW",
     "change_control": "PENDING_CI",
     "physical_filename_rule": "EXISTING_ITEM002_FILENAMES_ALREADY_CONTAIN_NNN.FF_PREFIXES",
-    "change_id_allocation": "PR177_CHG054_ROW_ADDED; PENDING_PR177_MERGE",
+    "change_id_allocation": "ALLOCATED_IN_ITEM005_OWNER_BRANCH; PR177_OPEN_NON_AUTHOR_REVIEW_PENDING",
     "file_register": "002.07_FIXED_PATH_MANIFEST_REGISTERED_BY_PR176_FOLLOWUP_PENDING",
-    "pr_status": "CHANGE_CONTROL_PENDING; NON_AUTHOR_REVIEW_PENDING"
+    "pr_status": "CHANGE_CONTROL_PENDING; NON_AUTHOR_REVIEW_PENDING",
+    "current_main_workflow": "OLD_MAIN_WORKFLOW_REQUIRES_STATIC_MATRIX_STATUS; EXPECT FOLLOW_UP_PR_REQUIRED TO FAIL UNTIL PR175 WORKFLOW MERGED",
+    "latest_owner_pr_heads": {
+      "001": {
+        "branch": "item/001-master-register-correction",
+        "head_sha": "782e64ad60696b923c5234b2f665ab475d9eb849",
+        "pr_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176"
+      },
+      "005": {
+        "branch": "item/005-change-and-review-control-correction",
+        "head_sha": "1509f4a7ae3e2a949e8ec39bf673a031e31f84a2",
+        "pr_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/177"
+      },
+      "006": {
+        "branch": "item/006-program-status-and-todo-correction",
+        "head_sha": "a6bb6b6bd1d62dbf717f5ff48b4fdc865a4a2306",
+        "pr_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/178"
+      },
+      "042": {
+        "branch": "item/042-evidence-records-correction",
+        "head_sha": "741959a62f273bac50bb9c03a7c15bfde724a871",
+        "pr_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/179"
+      }
+    }
   },
   "limitations": [
     "003.01 owner ratification and independent review remain pending.",
