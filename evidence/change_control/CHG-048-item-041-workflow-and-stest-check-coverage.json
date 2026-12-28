@@ -20,7 +20,7 @@
     "PR #38 workflow diff at exact head 781325e44b167d35b550340aecc1b5b264214db4",
     "PR #174 candidate change-control workflow"
   ],
-  "change_summary": "Item 041-owned CI workflow correction: fix dynamic companion-record validation indentation; point code changes at the current Item 005 register; validate changed item ownership; replay PR #38's removal of STEST pull_request path filters so all three platform jobs are emitted for every PR to main.",
+  "change_summary": "Item 041-owned CI workflow correction: fix dynamic companion-record validation indentation; point code changes at the current Item 005 register; validate changed item ownership; replay PR #38's removal of STEST pull_request path filters so all three platform jobs are emitted for every PR to main. The validator supports one-owner-item PRs by accepting explicit linked Item 001 / Item 000 / Item 005 follow-up PRs rather than forcing cross-owner files into the same PR.",
   "companion_record_matrix": {
     "000": {
       "status": "NOT_AFFECTED",
@@ -74,18 +74,21 @@
     "ruleset": "NOT_CONFIGURED",
     "non_author_review": "PENDING",
     "runtime_implementation": "NOT_CHANGED",
-    "production_qualification": "NOT_QUALIFIED"
+    "production_qualification": "NOT_QUALIFIED",
+    "owner_specific_followups": "DRAFT_LINKED_PR_REQUIREMENTS_ADDED; exact PR links and SHAs required when used."
   },
   "side_effects": [
     "Corrects indentation of the dynamic changed-item companion-record validator.",
     "Detects root NNN_ and nested NNN.FF items, maps workflow files to 041 and change manifests to 042.",
     "Requires the current 005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md path for implementation-source changes.",
-    "Removes the STEST pull_request path filters while retaining the main target and workflow_dispatch."
+    "Removes the STEST pull_request path filters while retaining the main target and workflow_dispatch.",
+    "Allows mandatory cross-owner register/history/change-record updates to be tracked as linked owner-specific follow-up PRs, preserving the one-owner-item PR rule."
   ],
   "limitations": [
     "Only PR #38's STEST workflow file is replayed; its obsolete Item 001/006 document edits and manifest are not copied.",
     "Main ruleset 30653722 still has no required status checks and zero required approvals; this PR does not change it.",
     "The pull_request change-control run executes the base-branch workflow. The changed workflow source itself must be syntax-checked separately.",
-    "No merge, deletion, tag creation, runtime implementation or production qualification is included."
+    "No merge, deletion, tag creation, runtime implementation or production qualification is included.",
+    "A numbered/code PR that relies on a follow-up entry remains pending until the linked owner PR is merged and its registers are read back; the change-control check does not claim that a not-yet-merged follow-up is complete."
   ]
 }
