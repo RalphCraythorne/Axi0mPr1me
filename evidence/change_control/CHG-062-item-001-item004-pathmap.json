@@ -93,7 +93,7 @@
     "004": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/187",
       "branch": "item/004-matrix-and-provenance",
-      "head_sha": "6045ba20f1466eaf78c5b23ebcd812c50e39da61"
+      "head_sha": "b005b4cefd9a83b5e790fae555d814e7f1db8f4c"
     }
   },
   "validation": {
@@ -125,19 +125,19 @@
         "blob_sha": "b6ab7fb50513099ac34417af65abf64ac80119eb"
       }
     ],
-    "current_item001_branch_head": "cb7037e1981a1ac1b12c105e47feee057382fac7",
-    "current_item004_branch_head": "af6ad3fec27833b33018b8aca497e5d2b15bf3bf",
+    "current_item001_branch_head": "e42aad9b1aedc6e83faa14daee05457aacc413f2",
+    "current_item004_branch_head": "b005b4cefd9a83b5e790fae555d814e7f1db8f4c",
     "all_target_blobs_present_in_item004_tree": true,
     "target_rows_current_in_main": "NO — pending Item004 merge/read-back",
     "image_git_blob_identity_preserved": true,
     "image_sha256_recomputed": "NOT_TESTED",
     "branch_count_final_18": "NOT_TESTED",
     "physical_source_reconciliation": "PARTIAL — one five-file path move prepared; semantic source review pending",
-    "item004_followup_head": "0a5ff05868e3a30f3b16d8657920b1f9ef4999f4",
+    "item004_followup_head": "b005b4cefd9a83b5e790fae555d814e7f1db8f4c",
     "item006_followup_head": "511d624169fc1ca55c1213729f09c81737c6354f",
     "item005_followup_head": "059025fe189d4ac747fa61d02411668d59bc1d57",
     "current_pr_base": "8b428771271db83d2f943f2cc58a55b046155463",
-    "current_pr_head": "e307cc8e487aa3d70916e44ffbab3de81e800c9f",
+    "current_pr_head": "e42aad9b1aedc6e83faa14daee05457aacc413f2",
     "exact_changed_paths": [
       "004_MATRIX_AND_PROVENANCE/004.05_PROJECT_REGISTER.json",
       "004_MATRIX_AND_PROVENANCE/004.06_MATRIX_IMAGE.png",
@@ -158,7 +158,9 @@
       "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
       "evidence/change_control/CHG-062-item-001-item004-pathmap.json"
     ],
-    "item005_change": "NOT_AFFECTED; ITEM005 CONTENT UNCHANGED"
+    "item005_change": "NOT_AFFECTED; ITEM005 CONTENT UNCHANGED",
+    "content_review": "RECORDED; exact declared paths match two-file diff; register entries clearly marked pending until PR187 post-merge read-back; Item005 unchanged.",
+    "merge_label": "owner-directed merge, review not independent"
   },
   "side_effects": [
     "Reserves CHG-062 manifest as Item001.06.",
