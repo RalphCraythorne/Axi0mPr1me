@@ -39,7 +39,7 @@
     },
     {
       "name": "item/002-project-instructions",
-      "commit_sha": "2a3427c09fd2499a1ffc2068d4530244385a5351",
+      "commit_sha": "60dc852dfb35521f0776538a343d387e4615c65c",
       "protected": false,
       "archive_tag": "archive/item/002-project-instructions"
     },
@@ -512,5 +512,7 @@
       "archive_tag": "archive/work/prime-stest-suite-v1-20261225"
     }
   ],
-  "verification_policy": "Every archive tag is annotated, points to the exact listed commit SHA, is pushed without force and is independently read back before any history rewrite."
+  "verification_policy": "Every archive tag is annotated, points to the exact listed commit SHA, is pushed without force and is independently read back before any history rewrite.",
+  "updated_at_utc": "2026-12-28T08:56:55.136Z",
+  "note": "Refreshed immediately before archive tagging. Each archive tag points to this exact recorded branch head."
 }
