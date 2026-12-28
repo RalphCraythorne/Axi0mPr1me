@@ -3051,7 +3051,7 @@
     "pr39_menu_content_target": "030.01",
     "pr39_item002_content_target": "002.03/002.05/002.06",
     "pr39_change_history_target": "005.01/005.05",
-    "reserved_file_allocation_count": 3,
+    "reserved_file_allocation_count": 8,
     "reserved_ids_unique": true
   },
   "fixed_path_exceptions": [
@@ -3447,6 +3447,51 @@
     }
   ],
   "reserved_file_allocations": [
+    {
+      "file_id": "002.10",
+      "path": "002_PROJECT_INSTRUCTIONS/002.10_REPOSITORY_HISTORY_VALIDATOR.py",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Validate each main commit against the final 17-item repository invariants and identify earliest failing commit",
+      "change_id": "CHG-057",
+      "status": "RESERVED_AWAITING_CONTENT"
+    },
+    {
+      "file_id": "002.11",
+      "path": ".github/workflows/002.11_HISTORY_AUDIT.yml",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Run the history validator with full Git history on Windows and Ubuntu and preserve a machine-readable audit receipt",
+      "change_id": "CHG-057",
+      "status": "RESERVED_AWAITING_CONTENT"
+    },
+    {
+      "file_id": "003.01",
+      "path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+      "owning_item": "003",
+      "owning_branch": "item/003-master-system-specification",
+      "purpose": "Exact restored owner-ratified MSSV V2.0.0 source blob",
+      "change_id": "CHG-058",
+      "status": "RESERVED_EXACT_SOURCE_RESTORE"
+    },
+    {
+      "file_id": "003.02",
+      "path": "003_MASTER_SYSTEM_SPECIFICATION/003.02_MSSV_V2_1_0_CANDIDATE.md",
+      "owning_item": "003",
+      "owning_branch": "item/003-master-system-specification",
+      "purpose": "Consolidated MSSV V2.1.0 revision candidate; explicitly unratified",
+      "change_id": "CHG-058",
+      "status": "RESERVED_UNRATIFIED_CANDIDATE"
+    },
+    {
+      "file_id": "003.03",
+      "path": "003_MASTER_SYSTEM_SPECIFICATION/003.03_REQUIREMENTS_REGISTER.csv",
+      "owning_item": "003",
+      "owning_branch": "item/003-master-system-specification",
+      "purpose": "Stable requirements register for the restored and candidate specification",
+      "change_id": "CHG-058",
+      "status": "RESERVED_REQUIREMENTS_REGISTER"
+    },
     {
       "file_id": "030.02",
       "path": "030_MENU_ACC_AND_DAGRE/030.02_DAGRE_GRAPH_SCHEMA.json",
