@@ -1755,7 +1755,7 @@
     "pairs_shared_by_multiple_source_trees": 152,
     "deduplication_key": "repository_path + Git blob SHA",
     "meaning": "Each row is a distinct exact path/blob combination found in at least one old branch tree that is absent or differs from the same path on main. source_branches/source_trees enumerate where the exact bytes occur. This is structural deduplication, not semantic review.",
-    "content_review": "PARTIAL_STATIC_CODE_TRIAGE; NON_CODE_CONTENT_REVIEW_NOT_DONE",
+    "content_review": "PARTIAL_STATIC_CODE_TRIAGE_AND_SELECTED_DOCUMENT_CONSOLIDATION",
     "destination_or_drop_disposition": "NOT_DONE",
     "records": [
       {
@@ -9042,10 +9042,11 @@
           "c671b6fe19c03a13f6bbe7f1a96d9b6346b83314"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
-        "destination_file_id": null,
-        "destination_path": null,
-        "drop_reason": null
+        "content_review_status": "CONTENT_CONSOLIDATED_TO_030.01_PENDING_REVIEW_AND_MERGE",
+        "destination_file_id": "030.01",
+        "destination_path": "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md",
+        "drop_reason": null,
+        "disposition": "MERGE_DESIGN_CONTENT_ONLY; DO_NOT_CREATE_MAIN_ITEM051; RETAIN_SOURCE_BRANCH_UNTIL_OTHER_FILES_DISPOSED"
       },
       {
         "path": "051.00_PROJECT_REGISTER.json",
