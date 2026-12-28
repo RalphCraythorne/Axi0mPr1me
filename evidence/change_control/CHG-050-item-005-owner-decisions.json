@@ -25,7 +25,7 @@
     "PRs #173–#176, workflow runs, ruleset 30653722 read-back",
     "docs/phase2/OPEN_DECISION_REGISTER.csv (legacy source blob d65be1d200db3b672f439846e2651c8981c2abe5)"
   ],
-  "change_summary": "Item005 owner-only change register and decision register update, with separate Item042 change manifest.",
+  "change_summary": "Item005 owner change register and unique CHG allocation; merge thirteen legacy Phase 2 open decisions into canonical owner decision register 005.06; remove obsolete source copy and preserve original decision IDs O-01…O-13.",
   "companion_record_matrix": {
     "000": {
       "status": "NOT_AFFECTED",
@@ -33,7 +33,7 @@
     },
     "001": {
       "status": "FOLLOW_UP_PR_REQUIRED",
-      "reason": "New file IDs 005.06 and 005.07 are introduced and legacy File ID 005.04 is removed after its decisions are merged. The Item001 owner PR176 records the destination file IDs, candidate blob/path/size and source retirement on post-merge read-back."
+      "reason": "PR176 must register new Item005 file IDs 005.05, 005.06 and 005.07, and retire legacy source file ID 005.04 after the source path is removed and read back."
     },
     "002": {
       "status": "NOT_AFFECTED",
@@ -61,7 +61,7 @@
     },
     "042": {
       "status": "NOT_AFFECTED",
-      "reason": "CHG-050 is an Item005-owned fixed-path manifest with file ID 005.07; no Item042 owner file is modified."
+      "reason": "CHG-050 is Item005-owned and registered as Item005.07 at the fixed change-control manifest path; no Item042 owner file changes."
     }
   },
   "register_followups": {
@@ -120,16 +120,22 @@
       ],
       "old_source_removed_in_candidate": true,
       "source_identity_retires_only_after_merge": true
-    }
+    },
+    "declared_paths_unique": true,
+    "redundant_unmerged_file_005_04": "REMOVED_FROM_CANDIDATE",
+    "unified_owner_decision_file": "005.06",
+    "legacy_decisions_preserved": 13,
+    "legacy_source_removed_in_candidate": true,
+    "source_identity_retirement": "PENDING_POST_MERGE_READBACK"
   },
   "side_effects": [
-    "Updates Item005.00 project register and 005.01 change register.",
-    "Preserves the CHG allocator as 005.05 and records the CHG-054 PR181 link.",
-    "Creates the consolidated owner decision register at 005.06.",
-    "Copies all thirteen legacy O-01…O-13 records into 005.06 with original IDs, status, detail and source blob preserved.",
-    "Deletes docs/phase2/OPEN_DECISION_REGISTER.csv only after its records are included in 005.06.",
-    "Assigns this CHG-050 manifest File ID 005.07 as a fixed-path owner file.",
-    "Requires PR176 to record 005.06/005.07 and retire 005.04 after merge/read-back."
+    "Adds the Item005 change-ID allocator 005.05.",
+    "Adds unified Item005 owner decision register 005.06 with the current OD-0001…OD-0018 records and thirteen migrated legacy decisions O-01…O-13.",
+    "Preserves each migrated legacy question's exact source ID, detail, phase, original OPEN status, and owner_decision_required indicator.",
+    "Removes the obsolete source path docs/phase2/OPEN_DECISION_REGISTER.csv after its contents have been merged into 005.06.",
+    "Leaves permanent source File ID 005.04 retired only after merge/read-back; never reuses it.",
+    "Registers the fixed-path CHG-050 manifest as Item005.07.",
+    "Links Item001 PR176 to register 005.05–005.07 and retire 005.04 after post-merge read-back."
   ],
   "limitations": [
     "Ruleset 30653722 remains misconfigured and is read-only to this connector.",
@@ -157,5 +163,8 @@
       "path": "evidence/change_control/CHG-050-item-005-owner-decisions.json",
       "status": "FIXED_PATH_MANIFEST"
     }
-  }
+  },
+  "file_id": "005.07",
+  "owner_item": "005",
+  "owner_branch": "item/005-change-and-review-control-correction"
 }
