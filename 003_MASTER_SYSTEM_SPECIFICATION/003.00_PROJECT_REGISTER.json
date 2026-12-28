@@ -30,9 +30,16 @@
       "path": "003_MASTER_SYSTEM_SPECIFICATION/003.03_REQUIREMENTS_REGISTER.csv",
       "blob_sha": "8d8d07df725434e6bb7c7da460a27f1e5bcd2eac",
       "status": "CURRENT_REGISTER_CANDIDATE_RECONCILIATION_PENDING"
+    },
+    {
+      "file_id": "003.04",
+      "filename": "CHG-058-item-003-mssv-restoration.json",
+      "path": "evidence/change_control/CHG-058-item-003-mssv-restoration.json",
+      "path_exception": true,
+      "status": "ITEM003_CHANGE_CONTROL_MANIFEST"
     }
   ],
-  "status": "003.01 V2.0.0 EXACT SOURCE RESTORED; 003.02 V2.1.0 UNRATIFIED CANDIDATE; 003.03 REQUIREMENTS REGISTER MOVED; RECONCILIATION AND VALIDATION IN PROGRESS.",
+  "status": "003.01 V2.0.0 RESTORED BYTE-EXACT; 003.02 V2.1.0 UNRATIFIED; 003.03 REQUIREMENTS REGISTER; CHG-058 MANIFEST REGISTERED.",
   "canonical_files": [
     {
       "file_id": "003.01",
@@ -56,6 +63,13 @@
       "path": "003_MASTER_SYSTEM_SPECIFICATION/003.03_REQUIREMENTS_REGISTER.csv",
       "blob_sha": "8d8d07df725434e6bb7c7da460a27f1e5bcd2eac",
       "status": "CURRENT_REGISTER_CANDIDATE_RECONCILIATION_PENDING"
+    },
+    {
+      "file_id": "003.04",
+      "filename": "CHG-058-item-003-mssv-restoration.json",
+      "path": "evidence/change_control/CHG-058-item-003-mssv-restoration.json",
+      "path_exception": true,
+      "status": "ITEM003_CHANGE_CONTROL_MANIFEST"
     }
   ]
 }
