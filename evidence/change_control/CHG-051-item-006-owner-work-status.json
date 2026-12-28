@@ -91,7 +91,21 @@
     "owner_review": "PENDING_NON_AUTHOR_REVIEW",
     "specification_ratification": "NOT_RATIFIED",
     "runtime_qualification": "NOT_QUALIFIED",
-    "this_pr_change_control": "PENDING_EXACT_HEAD_CI"
+    "this_pr_change_control": "PENDING_EXACT_HEAD_CI",
+    "linked_register_followups": {
+      "001": {
+        "pr_number": 176,
+        "branch": "item/001-master-register-correction",
+        "head_sha": "9fe53812fbcc0a7820d31677f718fc7152cc555b",
+        "status": "OPEN_PENDING_MERGE"
+      },
+      "005": {
+        "pr_number": 177,
+        "branch": "item/005-change-and-review-control-correction",
+        "head_sha": "98acd85490a78e5dcc4416198a36bae3dc38bbb3",
+        "status": "OPEN_PENDING_MERGE"
+      }
+    }
   },
   "side_effects": [
     "Refreshes Item006 TODO and capability status using exact GitHub evidence.",
