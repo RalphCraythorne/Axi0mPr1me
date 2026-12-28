@@ -1,13 +1,24 @@
-# Axi0mPr1me repository discovery pointer
+# Axi0mPr1me agent instructions
 
-This is a navigation pointer only. It is not a separate instruction authority.
+This file is the fixed-path navigation entry (file ID 000.03 in Item 001). It is not a second instruction authority.
 
-Before work:
-1. Read Item 001 for the single global main-level sequence, component-branch register, MSSV coverage map and current source/evidence state.
-2. Read Item 002 for the unified operating, code-development, testing, evidence and Git rules.
-3. Read the exact applicable specification. For PRIME runtime work, Item 005 V2.0.0 is the current owner-ratified baseline on main. V2.1.0 remains unratified. Successor specification work belongs on spec/mssv-next.
-4. Read the target component branch's README and NNN.00 local index, if that branch has been created.
-5. Follow the MSSV Phase 1–9 sequence in Item 005 §23. Do not treat the broader historical programme stages as replacements.
-6. Every code change must satisfy Item 002 §19 and map MSSV requirements to component responsibilities, exact files, tests and evidence.
+Before changing the repository:
+1. Read `001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md`.
+2. Read `001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json` and confirm the file ID and owning item branch.
+3. Read the applicable part of Item 002.
+4. Read the applicable requirements in the one canonical specification, `003.01`, when that consolidation is complete.
+5. Work only on the permanent branch for the file's owning main item.
+6. Update the file register, change/why record, TODO and evidence records as applicable.
+7. Run relevant tests against the exact commit and retain raw output and hashes.
+8. Read the changed paths, commit SHA and blob SHAs back from GitHub.
 
-Never treat the 68 implementation classes as 68 canonical engines. The operative architecture has 39 canonical firing identities and positions. Do not merge source-lineage branches or promote candidates without explicit review and owner authority.
+Rules:
+- One main number = one folder = one permanent item branch.
+- One exact file = one unique NNN.FF identity, or an explicitly registered fixed-path exception.
+- Do not create temporary, work, phase or project branches.
+- Do not create parallel versions, historical-reference folders or duplicate canonical documents.
+- Merge useful old content into one corrected canonical file; record dropped material and reasons in the reconciliation register.
+- ACTION is the only old project collection retained, under Item 040.
+- Never promote TEST_ONLY code by moving it.
+- A hash is not a signature; source presence is not qualification.
+- Report unexecuted checks as NOT_TESTED, not PASS.

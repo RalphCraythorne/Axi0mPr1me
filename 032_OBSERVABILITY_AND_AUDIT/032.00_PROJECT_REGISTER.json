@@ -1,0 +1,43 @@
+{
+  "item": "032",
+  "name": "OBSERVABILITY_AND_AUDIT",
+  "branch": "item/032-observability-and-audit",
+  "folder": "OBSERVABILITY_AND_AUDIT",
+  "ownership_rule": "Only this branch owns Item 032 files.",
+  "purpose": "Logging setup, audit export, metrics and observability policy.",
+  "subfolder_policy": "Plain grouping names only; every file inside the subfolder still has an item-specific file ID registered in 001.02.",
+  "file_identifier_rule": "032.FF — two-digit serial while below 100 files; never reused",
+  "planned_files": [
+    {
+      "file_id": "032.01",
+      "filename": "DESIGN.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "032.02",
+      "filename": "logging_setup.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "032.03",
+      "filename": "audit_export.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "032.04",
+      "filename": "metrics.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "032.05",
+      "filename": "__init__.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    }
+  ],
+  "status": "NOT_STARTED — see Item 006 master TODO."
+}
