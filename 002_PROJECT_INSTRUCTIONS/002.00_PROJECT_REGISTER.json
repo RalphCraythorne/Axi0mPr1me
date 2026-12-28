@@ -54,5 +54,5 @@
   ],
   "status": "ACTIVE_OPERATING_AUTHORITY; CHG-054 CONTROL ADDITIONS PENDING PR REVIEW AND MERGE",
   "last_change_id": "CHG-054",
-  "last_change_summary": "Added common ACC/DAGRE cross-interface no-bypass, approved-requirement, owner-authorisation, owner-specific change, synchronisation and two-way verification rules."
+  "last_change_summary": "Common ACC/DAGRE cross-interface operating controls added in 002.03, 002.05 and 002.06."
 }

@@ -70,7 +70,12 @@
     "006": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/178",
       "branch": "item/006-program-status-and-todo-correction",
-      "head_sha": "fd81a845197623246d2517264e1efee4ab9d304e"
+      "head_sha": "a6bb6b6bd1d62dbf717f5ff48b4fdc865a4a2306"
+    },
+    "042": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/179",
+      "branch": "item/042-evidence-records-correction",
+      "head_sha": "741959a62f273bac50bb9c03a7c15bfde724a871"
     }
   },
   "files_read": [
@@ -103,7 +108,10 @@
     "independent_security_review": "NOT_TESTED",
     "owner_ratification": "PENDING_NON_AUTHOR_REVIEW",
     "change_control": "PENDING_CI",
-    "physical_filename_rule": "EXISTING_ITEM002_FILENAMES_ALREADY_CONTAIN_NNN.FF_PREFIXES"
+    "physical_filename_rule": "EXISTING_ITEM002_FILENAMES_ALREADY_CONTAIN_NNN.FF_PREFIXES",
+    "change_id_allocation": "PR177_CHG054_ROW_ADDED; PENDING_PR177_MERGE",
+    "file_register": "002.07_FIXED_PATH_MANIFEST_REGISTERED_BY_PR176_FOLLOWUP_PENDING",
+    "pr_status": "CHANGE_CONTROL_PENDING; NON_AUTHOR_REVIEW_PENDING"
   },
   "limitations": [
     "003.01 owner ratification and independent review remain pending.",
@@ -111,5 +119,8 @@
     "Item005 CHG allocation is recorded separately in PR177; Item006 TODO follow-up is separate in PR178.",
     "ACC/DAGRE, owner authorisation, synchronisation and verification engines are not implemented by this documentation change.",
     "Cryptographic protocol and key custody require independent security design and testing before implementation or security claims."
-  ]
+  ],
+  "file_id": "002.07",
+  "owner_item": "002",
+  "owner_branch": "item/002-project-instructions"
 }
