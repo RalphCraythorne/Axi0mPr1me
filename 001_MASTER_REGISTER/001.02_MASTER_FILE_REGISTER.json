@@ -3449,10 +3449,10 @@
   "reserved_file_allocations": [
     {
       "file_id": "002.10",
-      "path": "002_PROJECT_INSTRUCTIONS/002.10_REPOSITORY_HISTORY_VALIDATOR.py",
+      "path": "002_PROJECT_INSTRUCTIONS/002.10_REPOSITORY_HISTORY_VALIDATOR.md",
       "owning_item": "002",
       "owning_branch": "item/002-project-instructions",
-      "purpose": "Validate each main commit against the final 17-item repository invariants and identify earliest failing commit",
+      "purpose": "Specification and operator instructions for the historical repository invariant audit",
       "change_id": "CHG-057",
       "status": "RESERVED_AWAITING_CONTENT"
     },
