@@ -1,0 +1,208 @@
+{
+  "item": "009",
+  "name": "ENGINE_CONTRACTS",
+  "branch": "item/009-engine-contracts",
+  "folder": "ENGINE_CONTRACTS",
+  "ownership_rule": "This branch exclusively owns Item 009 and every registered file whose ID begins 009.",
+  "purpose": "One normative contract per canonical firing position; suffix is position, not engine ID.",
+  "subfolder_policy": "Plain grouping names only; no branch is created for a subfolder.",
+  "file_identifier_rule": "009.FF; suffix is never reused.",
+  "planned_files": [
+    {
+      "file_id": "009.01",
+      "filename": "01_RECEIVE_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.02",
+      "filename": "02_REGISTER_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.03",
+      "filename": "03_CONVERT_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.04",
+      "filename": "04_SPLIT_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.05",
+      "filename": "05_READ_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.06",
+      "filename": "06_WORD_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.07",
+      "filename": "07_DEFINE_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.08",
+      "filename": "08_NAME_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.09",
+      "filename": "09_PLACE_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.10",
+      "filename": "10_PACK_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.11",
+      "filename": "11_ORDER_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.12",
+      "filename": "12_MAP_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.13",
+      "filename": "13_GRID_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.14",
+      "filename": "14_SEE_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.15",
+      "filename": "15_STATE_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.16",
+      "filename": "16_ACT_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.17",
+      "filename": "17_TRACE_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.18",
+      "filename": "18_LINK_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.19",
+      "filename": "19_CHANGE_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.20",
+      "filename": "20_SORT_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.21",
+      "filename": "21_COMPARE_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.22",
+      "filename": "22_DIFFER_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.23",
+      "filename": "23_OPERATE_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.24",
+      "filename": "24_CALCULATE_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.25",
+      "filename": "25_DEDUCE_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.26",
+      "filename": "26_INFER_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.27",
+      "filename": "27_PREDICT_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.28",
+      "filename": "28_WHY_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.29",
+      "filename": "29_CONCLUDE_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.30",
+      "filename": "30_PROVE_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.31",
+      "filename": "31_RULE_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.32",
+      "filename": "32_CHECK_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.33",
+      "filename": "33_AGREE_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.34",
+      "filename": "34_CLASH_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.35",
+      "filename": "35_LOG_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.36",
+      "filename": "36_GROUP_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.37",
+      "filename": "37_INDEX_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.38",
+      "filename": "38_ARRANGE_CONTRACT.md",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "009.39",
+      "filename": "39_KNOW_CONTRACT.md",
+      "status": "PLANNED"
+    }
+  ],
+  "status": "NOT_STARTED — content migration, reconciliation and tests remain in the master TODO."
+}

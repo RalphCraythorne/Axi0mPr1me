@@ -1,0 +1,27 @@
+{
+  "item": "001",
+  "name": "001_MASTER_REGISTER",
+  "branch": "item/001-master-register",
+  "folder": "001_MASTER_REGISTER",
+  "ownership_rule": "Only files owned by Item 001 are changed on this branch.",
+  "purpose": "Owns the numbering standard and the single global file, branch and crosswalk registers.",
+  "canonical_files": [
+    {
+      "file_id": "001.01",
+      "filename": "001.01_NUMBERING_AND_NAMING_STANDARD.md"
+    },
+    {
+      "file_id": "001.02",
+      "filename": "001.02_MASTER_FILE_REGISTER.json"
+    },
+    {
+      "file_id": "001.03",
+      "filename": "001.03_BRANCH_REGISTER.json"
+    },
+    {
+      "file_id": "001.04",
+      "filename": "001.04_CROSSWALK_OLD_TO_NEW.json"
+    }
+  ],
+  "status": "FOUNDATION_MERGED; REGISTER_REFRESH_REQUIRED"
+}
