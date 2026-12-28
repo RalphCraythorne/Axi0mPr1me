@@ -25,8 +25,8 @@
       "reason": "No project history or foundation files changed."
     },
     "001": {
-      "status": "FOLLOW_UP_PR_REQUIRED",
-      "reason": "Master register must register Item042.001 and its new blob in linked Item001 PR #176 after this branch's exact blob SHA is known."
+      "status": "NOT_AFFECTED",
+      "reason": "The Item001 register is not changed in this Item042 PR; PR #176 is the linked register follow-up after the new evidence file's exact blob is known."
     },
     "002": {
       "status": "NOT_AFFECTED",
