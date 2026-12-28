@@ -73,10 +73,10 @@ jobs:
           for position, commit in enumerate(commits, start=1):
               raw = git("ls-tree", "-r", "-z", "--full-tree", commit)
               entries = []
-              for record in raw.split(b"\\0"):
+              for record in raw.split(bytes([0])):
                   if not record:
                       continue
-                  meta, path_bytes = record.split(b"\\t", 1)
+                  meta, path_bytes = record.split(bytes([9]), 1)
                   mode, kind, sha = meta.decode().split()
                   path = path_bytes.decode("utf-8", "surrogateescape")
                   if kind == "blob":
@@ -147,7 +147,7 @@ jobs:
           out = "history-audit-" + re.sub(r"[^a-z0-9-]", "-", __import__("platform").system().lower()) + ".json"
           with open(out, "w", encoding="utf-8") as f:
               json.dump(result, f, indent=2)
-              f.write("\\n")
+              f.write(chr(10))
           print(json.dumps(result, indent=2))
           '@ | Set-Content -Path validator_runtime.py -Encoding utf8
           python validator_runtime.py
