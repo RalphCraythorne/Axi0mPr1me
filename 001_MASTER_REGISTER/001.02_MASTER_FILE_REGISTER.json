@@ -1163,7 +1163,7 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": null,
-      "size_bytes": 136114,
+      "size_bytes": 136421,
       "status": "CANONICAL",
       "next_action": "KEEP; self blob SHA intentionally not embedded. Verify from post-merge Git tree.",
       "candidate_target_file_id": null,
@@ -1175,8 +1175,8 @@
       "file_id": "001.03",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "3b70f58c3c548645f456d8768d353c64ddbcaf26",
-      "size_bytes": 500048,
+      "blob_sha": "20e053a4fb176db681759ea055a9a9a0dfa60e53",
+      "size_bytes": 500154,
       "status": "CANONICAL",
       "next_action": "KEEP",
       "candidate_target_file_id": null,
@@ -3012,7 +3012,14 @@
       "unique_branch_blob_shas": 270,
       "component_scaffold_branches_triaged": 6,
       "prototype_source_families_triaged": 7,
-      "main_item_numbers_allocated_for_component_scaffolds": 0
+      "main_item_numbers_allocated_for_component_scaffolds": 0,
+      "branch_paths_absent_from_main": 149,
+      "branch_existing_paths_with_alternate_blobs": 40,
+      "branch_pairs_absent_main_path": 159,
+      "branch_pairs_existing_main_path": 146,
+      "branch_unique_blob_shas": 270,
+      "branch_novel_blob_shas": 268,
+      "branch_novel_blob_bytes": 6860760
     }
   },
   "fixed_path_exceptions": [
