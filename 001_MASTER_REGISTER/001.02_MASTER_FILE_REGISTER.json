@@ -3051,7 +3051,7 @@
     "pr39_menu_content_target": "030.01",
     "pr39_item002_content_target": "002.03/002.05/002.06",
     "pr39_change_history_target": "005.01/005.05",
-    "reserved_file_allocation_count": 26,
+    "reserved_file_allocation_count": 27,
     "reserved_ids_unique": true,
     "pending_spec_restoration": {
       "source_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
@@ -3817,6 +3817,16 @@
       "owning_item": "002",
       "owning_branch": "item/002-project-instructions",
       "purpose": "Item002 exact PR manifest for stages 00–10, reusable history validator and ruleset package",
+      "change_id": "CHG-060",
+      "status": "RESERVED_AWAITING_IMPLEMENTATION",
+      "path_exception": true
+    },
+    {
+      "file_id": "002.28",
+      "path": ".github/workflows/002.28_STAGE_STATIC_VALIDATION.yml",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Static syntax checks for Item002 stage PowerShell scripts and Python validator on Ubuntu and Windows",
       "change_id": "CHG-060",
       "status": "RESERVED_AWAITING_IMPLEMENTATION",
       "path_exception": true
