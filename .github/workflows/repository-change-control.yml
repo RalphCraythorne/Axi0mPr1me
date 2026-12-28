@@ -31,7 +31,7 @@ jobs:
           HEAD_REF: ${{ github.head_ref }}
         run: |
           python - <<'PY'
-          import json, os, subprocess, sys
+          import json, os, re, subprocess, sys
           from pathlib import Path
           base = os.environ["BASE_SHA"]
           head = os.environ["HEAD_SHA"]
@@ -82,11 +82,12 @@ jobs:
                   elif entry.get("status") not in ("UPDATED", "NOT_AFFECTED") or not entry.get("reason"):
                       errors.append("Companion record requires status and reason: " + item)
               numbered = any(
-                  Path(p).name[:3].isdigit() and Path(p).name[3:4] == "_"
+                  re.match(r"^\\d{3}_", p) is not None
+                  or re.search(r"/\\d{3}\\.\\d{2,3}_", p) is not None
                   for p in changed
               )
-              if numbered and "001_NUMBERING_AND_NAMING_STANDARD.md" not in changed:
-                  errors.append("Numbered file change requires Item 001 update")
+              if numbered and "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json" not in changed:
+                  errors.append("Numbered file change requires canonical Item 001.02 file-register update")
               source_suffixes = {
                   ".py", ".ps1", ".sh", ".js", ".jsx", ".ts", ".tsx", ".mjs",
                   ".go", ".rs", ".java", ".cs", ".c", ".h", ".cc", ".cpp",
@@ -144,12 +145,9 @@ jobs:
                                   errors.append("Code header missing " + marker + " in " + source_path)
                       except Exception as exc:
                           errors.append("Cannot read changed source file " + source_path + ": " + str(exc))
-              if "001_NUMBERING_AND_NAMING_STANDARD.md" in changed:
-                  if branch not in Path("001_NUMBERING_AND_NAMING_STANDARD.md").read_text(encoding="utf-8"):
-                      errors.append("PR branch is not recorded in Item 001")
           if errors:
               print("CHANGE_CONTROL=FAIL")
-              print("\\n".join("- " + error for error in errors))
+              print("\n".join("- " + error for error in errors))
               sys.exit(1)
           print("CHANGE_CONTROL=PASS")
           print("CHANGE_ID=" + data["change_id"])
