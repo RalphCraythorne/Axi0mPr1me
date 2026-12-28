@@ -4,11 +4,11 @@
   "version_state": "single canonical target register; no parallel versioned documents",
   "baseline": {
     "branch": "main",
-    "commit": "e1c31035b8af897f33ab5953052f0c086e1020a4",
-    "tree": "73d7ed9fdc270817e07be51c2d8ef0a1d12a6f59",
+    "commit": "0cb92503d19380ee721d9f316b08c7997b658ce1",
+    "tree": "7f9572ae0cb0cf6ca3276eba6aad424f7e998514",
     "recursive_tree_complete": true,
-    "tree_entry_count": 255,
-    "blob_count": 191
+    "tree_entry_count": 256,
+    "blob_count": 192
   },
   "numbering": {
     "main_item": "NNN (000–016)",
@@ -1047,12 +1047,12 @@
   "live_main_snapshot": {
     "branch": "main",
     "commit": "c06361f110359cb72d9d5b2b5f4224afea9c91f0",
-    "tree_sha": "73d7ed9fdc270817e07be51c2d8ef0a1d12a6f59",
+    "tree_sha": "7f9572ae0cb0cf6ca3276eba6aad424f7e998514",
     "recursive_tree_complete": true,
-    "tree_entry_count": 255,
-    "blob_count": 191,
-    "main_head_sha": "e1c31035b8af897f33ab5953052f0c086e1020a4",
-    "captured_at_utc": "2026-12-28T14:05:03.364Z",
+    "tree_entry_count": 256,
+    "blob_count": 192,
+    "main_head_sha": "0cb92503d19380ee721d9f316b08c7997b658ce1",
+    "captured_at_utc": "2026-12-28T16:12:10.425Z",
     "readback": "GITHUB_TREE_API_READBACK_COMPLETE"
   },
   "current_tree_files": [
@@ -1064,7 +1064,7 @@
       "blob_sha": "c40d747dbaa90c44c9c164dc6bbab0f1448679ea",
       "size_bytes": 3956,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -1075,7 +1075,7 @@
       "blob_sha": "a60eb1cbee086957b39a749cf3cf6a5756aacd99",
       "size_bytes": 6869,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -1086,7 +1086,7 @@
       "blob_sha": "d44f36b21bcbfc0b720dcfe6224715de376d2378",
       "size_bytes": 4634,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -1097,7 +1097,7 @@
       "blob_sha": "16532d2874d035dc51eaf5d3d9959bb3adbd3278",
       "size_bytes": 8599,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -1108,7 +1108,7 @@
       "blob_sha": "5d4c5c9b38a21befa23cdcff99a6dce8cd96d849",
       "size_bytes": 3150,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -1119,7 +1119,7 @@
       "blob_sha": "0a541e65ba68723702c935546fe67c5115798e75",
       "size_bytes": 7902,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -1130,7 +1130,7 @@
       "blob_sha": "189f1902780ab1d8bfeb8619ef3d6f4e3b04d236",
       "size_bytes": 142,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -1141,7 +1141,7 @@
       "blob_sha": "9de4959d3742ad3c37a31e7347376dd87cfd0559",
       "size_bytes": 1340,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "000_PROJECT_FOUNDATION/000.01_PROJECT_FOUNDATION.md",
@@ -1151,7 +1151,7 @@
       "blob_sha": "a38f6b12105a17006479cdfacaa0879c0b5aed2c",
       "size_bytes": 4616,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "000_PROJECT_FOUNDATION/000.02_START_HERE.md",
@@ -1161,7 +1161,7 @@
       "blob_sha": "70bc87db97da75776a2980c9634318650ac34880",
       "size_bytes": 5495,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "000_PROJECT_HISTORY.md",
@@ -1171,7 +1171,7 @@
       "blob_sha": "1c55483248e637ef5c10347a41a3ba277ad64a14",
       "size_bytes": 41258,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "001_MASTER_REGISTER/001.00_PROJECT_REGISTER.json",
@@ -1181,7 +1181,7 @@
       "blob_sha": "dad7c7832b730d09ec14eda0134b8bb23e7c5e4f",
       "size_bytes": 1911,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md",
@@ -1191,7 +1191,7 @@
       "blob_sha": "0754e08064ee63a915e1d864cda9694400d92629",
       "size_bytes": 8703,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
@@ -1199,9 +1199,9 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": null,
-      "size_bytes": 209901,
+      "size_bytes": 174230,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Self-hash excluded; verify through GitHub tree read-back.",
       "blob_sha_status": "SELF_HASH_EXCLUDED"
     },
     {
@@ -1209,10 +1209,10 @@
       "file_id": "001.03",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "a722b7cb05d340be783f794c152ce3b416f8eec8",
-      "size_bytes": 555560,
+      "blob_sha": "fb3c801006c2a6e9ddeb9bf34b1019a94d063cf7",
+      "size_bytes": 612530,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "001_MASTER_REGISTER/001.04_CROSSWALK_OLD_TO_NEW.json",
@@ -1222,7 +1222,7 @@
       "blob_sha": "ff73bfdec4a5e68195e3620f489f1b0fa07439ff",
       "size_bytes": 42029,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "001_NUMBERING_AND_NAMING_STANDARD.md",
@@ -1232,7 +1232,7 @@
       "blob_sha": "86cfac6f3c5108fba7e663fa76d069121618fe89",
       "size_bytes": 66034,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.00_PROJECT_REGISTER.json",
@@ -1242,7 +1242,7 @@
       "blob_sha": "f254152b4ef4cb9f5f9db7cf7abd1583e43745db",
       "size_bytes": 4845,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.01_GIT_RULES.md",
@@ -1252,7 +1252,7 @@
       "blob_sha": "56fcd916b9bb8feadb4ece34bc00bc4dee25e004",
       "size_bytes": 3158,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.02_WINDOWS_EXECUTION_RULES.md",
@@ -1262,7 +1262,7 @@
       "blob_sha": "2a53741b0789a2c7e7bc5478aaee5f091315959f",
       "size_bytes": 3684,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "previous_target_file_id": "002.29"
     },
     {
@@ -1273,7 +1273,7 @@
       "blob_sha": "4ef804fa17eb3ccdc661afbd5c6ae931e4dd4ff2",
       "size_bytes": 6285,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "previous_target_file_id": "002.30"
     },
     {
@@ -1284,7 +1284,7 @@
       "blob_sha": "174adf1fbf2dba8142b8869dedbbb794248d93f2",
       "size_bytes": 3761,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "previous_target_file_id": "002.31"
     },
     {
@@ -1295,7 +1295,7 @@
       "blob_sha": "73ed1d84ef476f44f4b3bf65ddb237e2cc02ab5f",
       "size_bytes": 5471,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.06_EVIDENCE_AND_STATUS_RULES.md",
@@ -1305,7 +1305,7 @@
       "blob_sha": "d010199f07aeeecc53af919afa7ec87a02ad8fcf",
       "size_bytes": 5291,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.08_ARCHIVE_REF_SNAPSHOT.json",
@@ -1315,7 +1315,7 @@
       "blob_sha": "7215b652661e56ceef6da317a35876c3676972f8",
       "size_bytes": 19095,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.10_REPOSITORY_HISTORY_VALIDATOR.md",
@@ -1325,7 +1325,7 @@
       "blob_sha": "d45a987e47dfa407796931cdc01bb6f3c2d2005c",
       "size_bytes": 3006,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.13_STAGE_00_ARCHIVE.ps1",
@@ -1335,7 +1335,7 @@
       "blob_sha": "5ca705a00fb5fcb3f87df70f9d2358e2c39ab6e8",
       "size_bytes": 3653,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.14_STAGE_01_HISTORY_AUDIT.ps1",
@@ -1345,7 +1345,7 @@
       "blob_sha": "35919dbf5b746f00e20f09c637f5985d5bfececa",
       "size_bytes": 3673,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.15_STAGE_02_FOUNDATION.ps1",
@@ -1355,7 +1355,7 @@
       "blob_sha": "161bcffeacee4478f61ad704dcd51093916e531a",
       "size_bytes": 3676,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.16_STAGE_03_PLATFORM.ps1",
@@ -1365,7 +1365,7 @@
       "blob_sha": "1d89ebc42c41a5b34083501cd75b55bd1a62fd2a",
       "size_bytes": 3689,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.17_STAGE_04_CONTROLLED_ARTEFACTS.ps1",
@@ -1375,7 +1375,7 @@
       "blob_sha": "68edd226c0bccad9ceec1cb878f0f3a07db40a61",
       "size_bytes": 3668,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.18_STAGE_05_RUNTIME_ARC.ps1",
@@ -1385,7 +1385,7 @@
       "blob_sha": "8ef13b4ab1f67dc9e01ac60407e6229e6ab14c3d",
       "size_bytes": 3671,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.19_STAGE_06_EVIDENCE_DATA.ps1",
@@ -1395,7 +1395,7 @@
       "blob_sha": "800bff19e4b96c14e338689ae29e0e8b8f56e3ba",
       "size_bytes": 3679,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.20_STAGE_07_INTERFACES_MENU_ACTION.ps1",
@@ -1405,7 +1405,7 @@
       "blob_sha": "d2abd7cd6c39f70ad2d183969bdd87759dfbe42f",
       "size_bytes": 3685,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.21_STAGE_08_SEMANTIC_TESTER.ps1",
@@ -1415,7 +1415,7 @@
       "blob_sha": "6e9cd884f7d0359c6a1a876ab5e7c973583878c3",
       "size_bytes": 3687,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.22_STAGE_09_SOURCE_MIGRATION.ps1",
@@ -1425,7 +1425,7 @@
       "blob_sha": "736d3ede287ecfee8187c1f8f3b126067cd4d187",
       "size_bytes": 3684,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.23_STAGE_10_FINAL_VERIFY.ps1",
@@ -1435,7 +1435,7 @@
       "blob_sha": "e00cf8410c26eef186a70ee9288529ae3999749c",
       "size_bytes": 3674,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.24_MAIN_RULESET.json",
@@ -1445,7 +1445,7 @@
       "blob_sha": "d2e852b9928a0e4036ea4fd702fab0c3c739e144",
       "size_bytes": 1179,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.25_RULESET_OWNER_CONFIGURATION.md",
@@ -1455,7 +1455,7 @@
       "blob_sha": "5771207244b28a875782bf707a9228ec40740890",
       "size_bytes": 3668,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.26_REPOSITORY_HISTORY_VALIDATOR.py",
@@ -1465,7 +1465,7 @@
       "blob_sha": "549f6eb9e770fb238ec9c9894761f6c241c512d7",
       "size_bytes": 21232,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "003_MASTER_SYSTEM_SPECIFICATION/003.00_PROJECT_REGISTER.json",
@@ -1475,7 +1475,7 @@
       "blob_sha": "6b0d9906408d01246d5429cb275312a35f79a2ef",
       "size_bytes": 3073,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
@@ -1485,7 +1485,7 @@
       "blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
       "size_bytes": 201061,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "003_MASTER_SYSTEM_SPECIFICATION/003.02_MSSV_V2_1_0_CANDIDATE.md",
@@ -1495,7 +1495,7 @@
       "blob_sha": "1ac387c79accfe5cf80053ae8eb4c566956216e7",
       "size_bytes": 171745,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "003_MASTER_SYSTEM_SPECIFICATION/003.03_REQUIREMENTS_REGISTER.csv",
@@ -1505,7 +1505,7 @@
       "blob_sha": "8d8d07df725434e6bb7c7da460a27f1e5bcd2eac",
       "size_bytes": 28200,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "004_MATRIX_AND_PROVENANCE/004.05_PROJECT_REGISTER.json",
@@ -1515,7 +1515,7 @@
       "blob_sha": "2b24d80f7c0ce433f0f8485e06d14fd07b1830d0",
       "size_bytes": 1710,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "004_MATRIX_AND_PROVENANCE/004.06_MATRIX_IMAGE.png",
@@ -1525,7 +1525,7 @@
       "blob_sha": "07dca544a9f2bf2bf0bd487fc28e433c276d507a",
       "size_bytes": 191825,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "004_MATRIX_AND_PROVENANCE/004.07_IMAGE_EVIDENCE_RECORD.md",
@@ -1535,7 +1535,7 @@
       "blob_sha": "98c5699c081e4153ef44a5006ec814e78e226c2d",
       "size_bytes": 2731,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "004_MATRIX_AND_PROVENANCE/004.08_MATRIX_TRANSCRIPTION.txt",
@@ -1545,7 +1545,7 @@
       "blob_sha": "b7f2b9ed18c6d1806559a5a2900ef8cab16d96c6",
       "size_bytes": 3919,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "004_MATRIX_AND_PROVENANCE/004.09_SOURCE_IMAGE_PROVENANCE.md",
@@ -1555,7 +1555,7 @@
       "blob_sha": "b6ab7fb50513099ac34417af65abf64ac80119eb",
       "size_bytes": 2343,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "005_CHANGE_AND_REVIEW_CONTROL/005.00_PROJECT_REGISTER.json",
@@ -1565,7 +1565,7 @@
       "blob_sha": "af01e5880cf880be277bb776ed35194b51b7c3df",
       "size_bytes": 907,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
@@ -1575,7 +1575,7 @@
       "blob_sha": "ee6aa5e9be1e3daf01ac556912d7ccb44e0f3601",
       "size_bytes": 9687,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "006_CHANGE_AND_WHY_REGISTER.md",
@@ -1585,7 +1585,7 @@
       "blob_sha": "012daa563e24b3d97424043de679a27df4631cd9",
       "size_bytes": 140185,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "file_id": "006.05",
@@ -1595,7 +1595,7 @@
       "owning_item": "006",
       "owning_branch": "item/006-completion-and-capability",
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "file_id": "006.06",
@@ -1605,7 +1605,7 @@
       "owning_item": "006",
       "owning_branch": "item/006-completion-and-capability",
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "file_id": "006.07",
@@ -1615,7 +1615,7 @@
       "owning_item": "006",
       "owning_branch": "item/006-completion-and-capability",
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "file_id": "006.08",
@@ -1625,7 +1625,7 @@
       "owning_item": "006",
       "owning_branch": "item/006-completion-and-capability",
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "file_id": "006.09",
@@ -1635,7 +1635,7 @@
       "owning_item": "006",
       "owning_branch": "item/006-completion-and-capability",
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "file_id": "006.10",
@@ -1645,7 +1645,7 @@
       "owning_item": "006",
       "owning_branch": "item/006-completion-and-capability",
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "file_id": "006.11",
@@ -1655,7 +1655,7 @@
       "owning_item": "006",
       "owning_branch": "item/006-completion-and-capability",
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "file_id": "006.12",
@@ -1665,7 +1665,7 @@
       "owning_item": "006",
       "owning_branch": "item/006-completion-and-capability",
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "007_APPLICATION_CORE/007.00_PROJECT_REGISTER.json",
@@ -1675,7 +1675,7 @@
       "blob_sha": "55db2ac6abb5d80e526a724d6591674390f98652",
       "size_bytes": 1246,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "007_INDEPENDENT_AI_REVIEW_INSTRUCTIONS.md",
@@ -1685,7 +1685,7 @@
       "blob_sha": "2d37770f1c23df18afe072645712c1b2b56781af",
       "size_bytes": 13766,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "previous_target_file_id": "009.01"
     },
     {
@@ -1696,7 +1696,7 @@
       "blob_sha": "5d54125ec0da13741017d8c2c81e0f84c9f67ff4",
       "size_bytes": 22715,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "008_RECORD_MODEL/008.00_PROJECT_REGISTER.json",
@@ -1706,7 +1706,7 @@
       "blob_sha": "e8d4a7cff0ccae522945bc5953fd9d9f7a9c0b5e",
       "size_bytes": 1390,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "009_ENGINE_CONTRACTS/009.00_PROJECT_REGISTER.json",
@@ -1716,7 +1716,7 @@
       "blob_sha": "ec9d2799306692ed14ce3ea925e4c18461418d3c",
       "size_bytes": 4833,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "010_ENGINE_CONTRACT_TESTS/010.00_PROJECT_REGISTER.json",
@@ -1726,7 +1726,7 @@
       "blob_sha": "1e9b951f517d57312470d3799f3fa6873a968b75",
       "size_bytes": 4664,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "010_OTHER_PROJECTS_REVIEW.md",
@@ -1736,7 +1736,7 @@
       "blob_sha": "6bba6d68a6db748b7d3c9e758be8c9715b46042c",
       "size_bytes": 33099,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "011_ENGINES/011.00_PROJECT_REGISTER.json",
@@ -1746,7 +1746,7 @@
       "blob_sha": "3229f593d9c447406675fc78b54d46856600a8b6",
       "size_bytes": 5513,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "012_DISPATCHER/012.00_PROJECT_REGISTER.json",
@@ -1756,7 +1756,7 @@
       "blob_sha": "5e6e479090563c89bdffde801352fdca8c92c166",
       "size_bytes": 1243,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "013_DOMAIN_CLASSIFICATION/013.00_PROJECT_REGISTER.json",
@@ -1766,7 +1766,7 @@
       "blob_sha": "d4416b1b601673617e81cc896b906c7a9907b6cd",
       "size_bytes": 1146,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "014_ARC_ORCHESTRATOR/014.00_PROJECT_REGISTER.json",
@@ -1776,7 +1776,7 @@
       "blob_sha": "fdbb57caaf9d462c4624a26a25d43a8b12ef7167",
       "size_bytes": 1505,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "015_DOMAIN_ONTOLOGY/015.00_PROJECT_REGISTER.json",
@@ -1786,7 +1786,7 @@
       "blob_sha": "da1c795ecde38b4cec1c2c8f7e7e716747a59030",
       "size_bytes": 797,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "016_ACTIVATION_MATRIX/016.00_PROJECT_REGISTER.json",
@@ -1796,7 +1796,7 @@
       "blob_sha": "cf25747bbda68692fa6255021471ef94af6a1ce0",
       "size_bytes": 774,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "017_CRITICALITY_TABLE/017.00_PROJECT_REGISTER.json",
@@ -1806,7 +1806,7 @@
       "blob_sha": "b6283ae7db2c0a91cd9c50ed98cac2b4724b2a0d",
       "size_bytes": 642,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "018_ENGINE_BINDING_MANIFEST/018.00_PROJECT_REGISTER.json",
@@ -1816,7 +1816,7 @@
       "blob_sha": "7096a7c3eda50efc134fa3905aa4c98c9a16a4dd",
       "size_bytes": 704,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "019_VOCABULARIES/019.00_PROJECT_REGISTER.json",
@@ -1826,7 +1826,7 @@
       "blob_sha": "1d6248fc5842e4849fb21964693a7c153b76e1fe",
       "size_bytes": 1536,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "020_SCHEMAS/020.00_PROJECT_REGISTER.json",
@@ -1836,7 +1836,7 @@
       "blob_sha": "5d4b3451acb88268e96d7a11153a935004e29a4f",
       "size_bytes": 1211,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "021_AUTHORITY_AND_KEYS/021.00_PROJECT_REGISTER.json",
@@ -1846,7 +1846,7 @@
       "blob_sha": "c856806d9ed04a4e92cedfebbd04274e3a8a7d28",
       "size_bytes": 941,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "022_AGGREGATION_AND_MIGRATION_RULES/022.00_PROJECT_REGISTER.json",
@@ -1856,7 +1856,7 @@
       "blob_sha": "36a39572862277c328babb2ac1acddfaf0357c1f",
       "size_bytes": 814,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "022_GIT_CORRECTION_REVIEW_2026_12_20.md",
@@ -1866,7 +1866,7 @@
       "blob_sha": "e4a1a43bdbf17da4e9776dee4c28309c1179be45",
       "size_bytes": 3614,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "023_ARTEFACT_MANIFEST/023.00_PROJECT_REGISTER.json",
@@ -1876,7 +1876,7 @@
       "blob_sha": "5092710cc570fd025db0894edf0f37eb36026b68",
       "size_bytes": 830,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "023_INDEPENDENT_REVIEW_S2_MSSV1.md",
@@ -1886,7 +1886,7 @@
       "blob_sha": "c1820c1b4329e478f8f2ba5f0f19aba5017cee80",
       "size_bytes": 81108,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "024_EVIDENCE_AND_PROMOTION_GATES/024.00_PROJECT_REGISTER.json",
@@ -1896,7 +1896,7 @@
       "blob_sha": "2c92d769ca573231bcb3bf1ff0f3afd3086907ba",
       "size_bytes": 1357,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "024_INDEPENDENT_REVIEW_S4_MSSV1.md",
@@ -1906,7 +1906,7 @@
       "blob_sha": "95c3b42123a1105bcaba253b7fb24df30611b532",
       "size_bytes": 99660,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "025_SIGNING_AND_RECEIPTS/025.00_PROJECT_REGISTER.json",
@@ -1916,7 +1916,7 @@
       "blob_sha": "a377da92d83e857215e4caf9ae1fff6eb083dad4",
       "size_bytes": 1525,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "025_TWO_WAY_GIT_SYNCHRONISATION_CONTROLLER.ps1",
@@ -1926,7 +1926,7 @@
       "blob_sha": "525f763ca743b1184b8a87f3c653e78c8d30688a",
       "size_bytes": 10912,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "026_SECURITY/026.00_PROJECT_REGISTER.json",
@@ -1936,7 +1936,7 @@
       "blob_sha": "c44b7790d71706b8132f39f41b0a6d650c7a6499",
       "size_bytes": 1235,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "026_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE001.md",
@@ -1946,7 +1946,7 @@
       "blob_sha": "268392018b6ed5cf4e6c9f2a6b47bcfcc72a1020",
       "size_bytes": 8944,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "027_LEDGER_AND_STORAGE/027.00_PROJECT_REGISTER.json",
@@ -1956,7 +1956,7 @@
       "blob_sha": "9deb8c3d76147db06cd2fd99dc16878669d91a92",
       "size_bytes": 1539,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "027_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE002.md",
@@ -1966,7 +1966,7 @@
       "blob_sha": "2e1188a5f14c00c5c1d38b6027474a68c08cfc5c",
       "size_bytes": 14706,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "028_BANKS_EPISODES_AND_MEMORY/028.00_PROJECT_REGISTER.json",
@@ -1976,7 +1976,7 @@
       "blob_sha": "f7432002a0e2391c7ae65530697d2ea747bd4320",
       "size_bytes": 1382,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "029_CORRECTION_AND_KNOWLEDGE/029.00_PROJECT_REGISTER.json",
@@ -1986,7 +1986,7 @@
       "blob_sha": "8257c8f26f88eabae814a1f35f2d9986e33a185f",
       "size_bytes": 1118,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "030_MENU_ACC_AND_DAGRE/030.00_PROJECT_REGISTER.json",
@@ -1996,7 +1996,7 @@
       "blob_sha": "b7896c20b8a0465782d0b23bae822950e0377ac0",
       "size_bytes": 1573,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "030_PRIME_STEST_SUITE_BOOTSTRAP.ps1",
@@ -2006,7 +2006,7 @@
       "blob_sha": "ac78b8eeecd3f5a8cdf80e1430c2c156362749e1",
       "size_bytes": 23782,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json",
@@ -2016,7 +2016,7 @@
       "blob_sha": "122a28ee868dc6d86e964a94de31d07bf03364bd",
       "size_bytes": 1631,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "previous_target_file_id": "012.01"
     },
     {
@@ -2027,7 +2027,7 @@
       "blob_sha": "d21402b7f4add7eddff289cac14afa8412604bb3",
       "size_bytes": 109100,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "032_OBSERVABILITY_AND_AUDIT/032.00_PROJECT_REGISTER.json",
@@ -2037,7 +2037,7 @@
       "blob_sha": "43012999c58f1757519a6f7fb6526fcabefe5b7e",
       "size_bytes": 1252,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "previous_target_file_id": "012.02"
     },
     {
@@ -2048,7 +2048,7 @@
       "blob_sha": "82f91529cf3520dcd621287ceddbe6c4327c0612",
       "size_bytes": 111759,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "033_CONFORMANCE_AND_INTEGRATION_TESTS/033.00_PROJECT_REGISTER.json",
@@ -2058,7 +2058,7 @@
       "blob_sha": "7e687bbec9113a81efa70fda907c98e6b93df0da",
       "size_bytes": 1253,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "033_PRIME_STEST_RECEIPT_VERIFIER_MSSV2.py",
@@ -2068,7 +2068,7 @@
       "blob_sha": "fbc2c834e1d86a310c0766f93f33795e445d1df9",
       "size_bytes": 9346,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "034_PRIME_STEST_SUITE_README_MSSV2.md",
@@ -2078,7 +2078,7 @@
       "blob_sha": "9fc17f4780a8d457e22881fb4b66ab4e87d220d4",
       "size_bytes": 22849,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "034_STEST_SUITE/034.00_PROJECT_REGISTER.json",
@@ -2088,7 +2088,7 @@
       "blob_sha": "33a9d6177e954e61137e446412d5fc86e6347429",
       "size_bytes": 1649,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "035_PRIME_STEST_UNIT_TESTS_MSSV2.py",
@@ -2098,7 +2098,7 @@
       "blob_sha": "1d64850e83cdb67536b702c5757ff860bbbef659",
       "size_bytes": 21268,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "035_SECURITY_AND_RECOVERY_TESTS/035.00_PROJECT_REGISTER.json",
@@ -2108,7 +2108,7 @@
       "blob_sha": "632fba20c6133f84656c34cf8d31e6abc0628ca7",
       "size_bytes": 830,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "036_PRIME_STEST_FIXTURE_ADAPTERS_MSSV2.py",
@@ -2118,7 +2118,7 @@
       "blob_sha": "dd6b02ec3c0bd6a6b0a4134d9f4dede0e3c72e36",
       "size_bytes": 4916,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "036_QUALIFICATION/036.00_PROJECT_REGISTER.json",
@@ -2128,7 +2128,7 @@
       "blob_sha": "ce3f3a8ca19510e3fbc51a84dd5a69059079d067",
       "size_bytes": 1329,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "037_DEPLOYMENT_AND_PACKAGING/037.00_PROJECT_REGISTER.json",
@@ -2138,7 +2138,7 @@
       "blob_sha": "d15b3c397b69f48eca6bffb64a515007e29394fb",
       "size_bytes": 1205,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "previous_target_file_id": "012.03"
     },
     {
@@ -2149,7 +2149,7 @@
       "blob_sha": "57c58ac39d82651d255eeacbb83c908c5b46e829",
       "size_bytes": 5791,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "previous_target_file_id": "012.04"
     },
     {
@@ -2160,7 +2160,7 @@
       "blob_sha": "6f0f5f6bebf0dfeb0c7d83032249d8e2524287a3",
       "size_bytes": 1306,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "038_PRIME_V7_0_1_TEST_SUITE.py",
@@ -2170,7 +2170,7 @@
       "blob_sha": "71605f6ba12bd44658463ea1f18cd982e65522cf",
       "size_bytes": 15963,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "039_PRIME_V7_0_1_TEST_CATALOGUE.json",
@@ -2180,7 +2180,7 @@
       "blob_sha": "5a911a9784fb02dda248b49ed1c6912e1648ad4e",
       "size_bytes": 3153,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "039_SOURCE_INTEGRATION_AND_MIGRATION/039.00_PROJECT_REGISTER.json",
@@ -2190,7 +2190,7 @@
       "blob_sha": "cf829102f82e0af78029ec3f3c62a83af4cdebbc",
       "size_bytes": 1433,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "039_SOURCE_INTEGRATION_AND_MIGRATION/039.04_RECONCILIATION_REGISTER.csv",
@@ -2200,7 +2200,7 @@
       "blob_sha": "a274c3f979a2e50a95edce28c36853f1311f7069",
       "size_bytes": 14186,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "040_ACTION/040.01_PROJECT_REGISTER.json",
@@ -2210,7 +2210,7 @@
       "blob_sha": "66400a54a6956e1710ebf42a3bac8f2429f98081",
       "size_bytes": 8119,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "040_ACTION/040.02_MASTER_INDEX.md",
@@ -2220,7 +2220,7 @@
       "blob_sha": "19ca54f38c43161050946f286ef647609b575f60",
       "size_bytes": 4419,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "040_ACTION/040.03_FIELDS.md",
@@ -2230,7 +2230,7 @@
       "blob_sha": "26117c32ea214ee1b2590c9ed9cb898dd83d1693",
       "size_bytes": 899,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "040_ACTION/040.04_ENGINES.md",
@@ -2240,7 +2240,7 @@
       "blob_sha": "fca9653788cc4678bda1275aae67bb0777d66d8f",
       "size_bytes": 1952,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "040_ACTION/040.05_FIRING_ORDER.md",
@@ -2250,7 +2250,7 @@
       "blob_sha": "1eb1b26a8f0bfb8cee09994a923dac7e48c9106a",
       "size_bytes": 1362,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "040_ACTION/040.06_MAPPING.md",
@@ -2260,7 +2260,7 @@
       "blob_sha": "6337c04141defad371b1eb417787a90d5b290bf8",
       "size_bytes": 1265,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "040_ACTION/040.07_README.md",
@@ -2270,7 +2270,7 @@
       "blob_sha": "4320f13006ec3b50c6cc18221cda80b1705b0464",
       "size_bytes": 1225,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "040_PRIME_V7_0_1_RECEIPT_VERIFIER.py",
@@ -2280,7 +2280,7 @@
       "blob_sha": "ab7f7e92daf60fe0dd39bbaa3f6e1ab1bc5ef2f1",
       "size_bytes": 4866,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "041_PRIME_V7_0_1_TEST_SUITE_README.md",
@@ -2290,7 +2290,7 @@
       "blob_sha": "52b683b0a1b1f78a32c3d95cb9cf634931c3884d",
       "size_bytes": 6382,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "041_REPOSITORY_AUTOMATION/041.00_PROJECT_REGISTER.json",
@@ -2300,7 +2300,7 @@
       "blob_sha": "92a13c5df389e475e3ccf99a1d93b8c844e27c66",
       "size_bytes": 1547,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "042_EVIDENCE_RECORDS/042.00_PROJECT_REGISTER.json",
@@ -2310,7 +2310,7 @@
       "blob_sha": "14cbe401ef6326b0839c201dcac58d29baa9edd6",
       "size_bytes": 779,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "042_PRIME_V7_0_1_TERMUX_RUN_EVIDENCE.md",
@@ -2320,7 +2320,7 @@
       "blob_sha": "cf18e783b41b45923f1caf3e8ab4cd8e1adec160",
       "size_bytes": 11343,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "047.00_PROJECT_REGISTER.json",
@@ -2330,7 +2330,7 @@
       "blob_sha": "756847bc4104b55fdd0ef40bb738af1fa7386206",
       "size_bytes": 4255,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "047.01_README.md",
@@ -2340,7 +2340,7 @@
       "blob_sha": "5e2e44eff901e1c81b7f481f75ee5c959c9617ea",
       "size_bytes": 5646,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "047.02_STATUS_AND_NEXT_ACTION.md",
@@ -2350,7 +2350,7 @@
       "blob_sha": "0ad13fd2d1be0f03896f8c4a56b5e45b8c33bff8",
       "size_bytes": 4255,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md",
@@ -2360,7 +2360,7 @@
       "blob_sha": "0bacdd1f70b1fed0f04a9ce9c2d4bcf1188f6e52",
       "size_bytes": 60087,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
@@ -2370,7 +2370,7 @@
       "blob_sha": "cad52b47952eee3de7b931b66afbe076b30a84a5",
       "size_bytes": 29947,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "AGENTS.md",
@@ -2380,7 +2380,7 @@
       "blob_sha": "faa72fd78d272f2bf8de83d7630e4d23d235a96a",
       "size_bytes": 1459,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2391,38 +2391,7 @@
       "blob_sha": "3508b598ed7746dde8fd56546e5dbafddd81ce39",
       "size_bytes": 2301,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
-    },
-    {
-      "path": "README.md",
-      "file_id": "000.05",
-      "owning_item": "000",
-      "owning_branch": "item/000-project-foundation",
-      "blob_sha": "81f9c659e6aa7f5b8b645c13b41b17dcc14959fc",
-      "size_bytes": 1523,
-      "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
-      "path_exception": true
-    },
-    {
-      "path": "SOURCE_INVENTORY.md",
-      "file_id": "014.16",
-      "owning_item": "014",
-      "owning_branch": "item/014-source-integration-and-migration",
-      "blob_sha": "c03d730ee9688fdc557de5b071ce050acab2baa5",
-      "size_bytes": 2143,
-      "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
-    },
-    {
-      "path": "docs/PHASE2_FOUNDATION_0_2_0_GIT_HANDOVER.md",
-      "file_id": "014.10",
-      "owning_item": "014",
-      "owning_branch": "item/014-source-integration-and-migration",
-      "blob_sha": "a92044e5ed3a6cd24fba1da07f8a5ee3a8306b79",
-      "size_bytes": 7699,
-      "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "docs/forensic/handover/AXIOMPRIME_GIT_AND_PROJECT_HANDOVER_2026-12-20.md",
@@ -2432,7 +2401,17 @@
       "blob_sha": "5066291e0a930112d8a27a87980686912ac54bbf",
       "size_bytes": 30279,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
+    },
+    {
+      "path": "docs/PHASE2_FOUNDATION_0_2_0_GIT_HANDOVER.md",
+      "file_id": "014.10",
+      "owning_item": "014",
+      "owning_branch": "item/014-source-integration-and-migration",
+      "blob_sha": "a92044e5ed3a6cd24fba1da07f8a5ee3a8306b79",
+      "size_bytes": 7699,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "docs/phase2/OPEN_DECISION_REGISTER.csv",
@@ -2442,7 +2421,7 @@
       "blob_sha": "d65be1d200db3b672f439846e2651c8981c2abe5",
       "size_bytes": 2087,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "docs/phase2/RECONCILIATION_AND_AMENDMENT_REGISTER.md",
@@ -2452,7 +2431,7 @@
       "blob_sha": "2c6fa6c57f5b3a3b784dc4458da0b886e0c5b4c6",
       "size_bytes": 6600,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "docs/phase2/RECORD_HASH_FRAMING_DECISION.md",
@@ -2462,7 +2441,7 @@
       "blob_sha": "d5b6ea848acc5c0da4f7c0e805aaf8faa0ba4e18",
       "size_bytes": 3488,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "evidence/change_control/CHG-031-prime-stest-governance.json",
@@ -2472,7 +2451,7 @@
       "blob_sha": "5f4181bfd487b8a41d712ab1c48df9e691092194",
       "size_bytes": 6056,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2483,7 +2462,7 @@
       "blob_sha": "435b2f52577879bd8f2ef71d71a5d01e73d4d4bc",
       "size_bytes": 6048,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2494,7 +2473,7 @@
       "blob_sha": "cc720bc1ed637fdf41e2cf56d2b3a0eb473f25e2",
       "size_bytes": 14800,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2505,7 +2484,7 @@
       "blob_sha": "9fcc5d5cd2a5aef6b0ad0eaede980f1001158bf3",
       "size_bytes": 7014,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2516,7 +2495,7 @@
       "blob_sha": "3538265f6063680e15a1686e44942d8a417b14ff",
       "size_bytes": 11653,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2527,7 +2506,7 @@
       "blob_sha": "899f8204d3262a0cc551afba659baed4075a9f7f",
       "size_bytes": 8295,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2538,7 +2517,7 @@
       "blob_sha": "8940d9178df3228cc9a584e9bd5509554e7be411",
       "size_bytes": 2550,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2549,7 +2528,7 @@
       "blob_sha": "0022ca9ab01e43e4659fdfb34b2e5bbded0414c0",
       "size_bytes": 4992,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2560,7 +2539,7 @@
       "blob_sha": "5688e68354caca14048bb435eb8143a86170305e",
       "size_bytes": 6332,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2571,7 +2550,7 @@
       "blob_sha": "b1c8f0c381ccf167b00e2ecabf30d55e8ed5ecf5",
       "size_bytes": 6097,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2582,7 +2561,7 @@
       "blob_sha": "a1c623441f6e64b7c05ba4f236659fb18cf89d93",
       "size_bytes": 7389,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2593,7 +2572,7 @@
       "blob_sha": "1faa97130fecc873a4e2b5008f3c1fb21f451ff2",
       "size_bytes": 4039,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2604,7 +2583,7 @@
       "blob_sha": "e6f4747cc14b366fdddf78a64dbd1ba03b81aaa2",
       "size_bytes": 3200,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2615,7 +2594,7 @@
       "blob_sha": "a1fcf68e4bb150d33d5e2a15d2a94c1537ba01e0",
       "size_bytes": 3269,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2626,7 +2605,7 @@
       "blob_sha": "e65239e51257be5508291a3cc71a556294272fed",
       "size_bytes": 5536,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2637,7 +2616,7 @@
       "blob_sha": "fbe3b16834f392f420c766f2925b2950906f997b",
       "size_bytes": 5238,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "evidence/change_control/CHG-054-item-002-common-control-consolidation.json",
@@ -2647,7 +2626,7 @@
       "blob_sha": "352d70e9394f7b0369e41efced9792cb59d1332f",
       "size_bytes": 9758,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2658,7 +2637,7 @@
       "blob_sha": "297acbba5316c7bdf0c7699aea60605dc3864673",
       "size_bytes": 8373,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2669,7 +2648,7 @@
       "blob_sha": "8559e87a478dcd20d2df5fdd01a48114fcb5d1f4",
       "size_bytes": 6579,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2680,7 +2659,7 @@
       "blob_sha": "02cff6d5db506c1dd45c7dd2dcacb618761aab7e",
       "size_bytes": 6001,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2691,7 +2670,7 @@
       "blob_sha": "05bdd32d0d1f2928b02bedcddc9e55c42b5b39a3",
       "size_bytes": 11972,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2702,7 +2681,7 @@
       "blob_sha": "8ca3631d591a752aa3b231c8c9b43403ae8808b0",
       "size_bytes": 9862,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "evidence/change_control/CHG-062-item-001-item004-pathmap.json",
@@ -2712,7 +2691,7 @@
       "blob_sha": "a691075b58ceb783a1e5134023f359106b619f97",
       "size_bytes": 6961,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "file_id": "006.13",
@@ -2722,7 +2701,19 @@
       "owning_item": "006",
       "owning_branch": "item/006-completion-and-capability",
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
+    },
+    {
+      "file_id": "001.13",
+      "path": "evidence/change_control/CHG-065-item-001-live-register-refresh.json",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "status": "CANONICAL_REGISTERED",
+      "purpose": "Change-control manifest for live Item001.02 and Item001.03 refresh to current main and all 96 branch heads.",
+      "blob_sha": "e7e304f9a718656c4de9a60f09e008d4a42479f2",
+      "size_bytes": 9632,
+      "base_commit": "e1c31035b8af897f33ab5953052f0c086e1020a4",
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "evidence/phase1/PHASE1_PYTEST_LOG.txt",
@@ -2732,7 +2723,7 @@
       "blob_sha": "0133e4ddfbc77276730af502d7584a7785eb8920",
       "size_bytes": 438,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "evidence/prime_stest_ci/51736476632/linux.job.log",
@@ -2742,7 +2733,7 @@
       "blob_sha": "8865bd197dcd868fea135e69c27810c8e89e5b94",
       "size_bytes": 49114,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "evidence/prime_stest_ci/51736476632/macos.job.log",
@@ -2752,7 +2743,7 @@
       "blob_sha": "2fc281c821bf74173aa204d1b52ae7f5ffa7e567",
       "size_bytes": 48419,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "evidence/prime_stest_ci/51736476632/manifest.json",
@@ -2762,7 +2753,7 @@
       "blob_sha": "1ff59c77a495858cc223666f8774afb34901519e",
       "size_bytes": 5147,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "evidence/prime_stest_ci/51736476632/windows.job.log",
@@ -2772,7 +2763,7 @@
       "blob_sha": "23f5ae68aeedbaaa6de82b4d394aa8143574a1f5",
       "size_bytes": 51885,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "implementation/PHASE2_FOUNDATION_MANIFEST_0_2_0.json",
@@ -2782,7 +2773,7 @@
       "blob_sha": "25c2c837ab1ae67448abde68578b0b6b218a7c40",
       "size_bytes": 2055,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "implementation/source/Axi0mPr1me_PHASE2_SOURCE_0_2_0.tar.gz.b64.part01",
@@ -2792,7 +2783,7 @@
       "blob_sha": "7b1def5473164b6fa77d90820d37968cfc39a357",
       "size_bytes": 14000,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "implementation/source/Axi0mPr1me_PHASE2_SOURCE_0_2_0.tar.gz.b64.part02",
@@ -2802,7 +2793,7 @@
       "blob_sha": "e0c7054285508d3ab72f83eeab8e35c648b0a444",
       "size_bytes": 14000,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "implementation/source/Axi0mPr1me_PHASE2_SOURCE_0_2_0.tar.gz.b64.part03",
@@ -2812,7 +2803,7 @@
       "blob_sha": "42e14c2e30328e42a5783debdc20ec55e3c70aed",
       "size_bytes": 14000,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "implementation/source/Axi0mPr1me_PHASE2_SOURCE_0_2_0.tar.gz.b64.part04",
@@ -2822,18 +2813,7 @@
       "blob_sha": "3713a5af702b8a61926952b2fc23e540e3e97542",
       "size_bytes": 13832,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back."
-    },
-    {
-      "path": "phase2-testonly/README.md",
-      "file_id": "012.17",
-      "owning_item": "012",
-      "owning_branch": "item/012-input-reasoning-workbench",
-      "blob_sha": "f677637e04ea95a7ac2b02db9112cdbdeb104007",
-      "size_bytes": 5317,
-      "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
-      "previous_target_file_id": "012.05"
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "phase2-testonly/pyproject.toml",
@@ -2843,8 +2823,19 @@
       "blob_sha": "ca0e7ea6d5837ad89c54a44e9c1a26b796a0c0f8",
       "size_bytes": 3306,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
+    },
+    {
+      "path": "phase2-testonly/README.md",
+      "file_id": "012.17",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "blob_sha": "f677637e04ea95a7ac2b02db9112cdbdeb104007",
+      "size_bytes": 5317,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
+      "previous_target_file_id": "012.05"
     },
     {
       "path": "phase2-testonly/requirements-test.txt",
@@ -2854,7 +2845,7 @@
       "blob_sha": "0b45a699e9b771eccc49ec6e95ca376614434306",
       "size_bytes": 3619,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2865,7 +2856,7 @@
       "blob_sha": "ee654f33ac0e07def529383fd2c7067735bb2924",
       "size_bytes": 3926,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2876,7 +2867,7 @@
       "blob_sha": "cc3cddb2902823db745b6c3df1de009434a9b6f0",
       "size_bytes": 2201,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2887,7 +2878,7 @@
       "blob_sha": "dfc67b33ca6d8403734f3807d2e5d8ff847377ba",
       "size_bytes": 2212,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true,
       "previous_target_file_id": "007.04"
     },
@@ -2899,7 +2890,7 @@
       "blob_sha": "cc7bef12bb3144d0c7cd1fa190290a1383d74fb4",
       "size_bytes": 19804,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2910,7 +2901,7 @@
       "blob_sha": "8630c34d9a48d8870cd40313dba033e52787d3fa",
       "size_bytes": 9279,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true,
       "previous_target_file_id": "009.02"
     },
@@ -2922,8 +2913,29 @@
       "blob_sha": "e5748c20a413579f8238476e2decb62464478a25",
       "size_bytes": 491,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
+    },
+    {
+      "path": "README.md",
+      "file_id": "000.05",
+      "owning_item": "000",
+      "owning_branch": "item/000-project-foundation",
+      "blob_sha": "81f9c659e6aa7f5b8b645c13b41b17dcc14959fc",
+      "size_bytes": 1523,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
+      "path_exception": true
+    },
+    {
+      "path": "SOURCE_INVENTORY.md",
+      "file_id": "014.16",
+      "owning_item": "014",
+      "owning_branch": "item/014-source-integration-and-migration",
+      "blob_sha": "c03d730ee9688fdc557de5b071ce050acab2baa5",
+      "size_bytes": 2143,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "src/axiompr1me/__init__.py",
@@ -2933,7 +2945,7 @@
       "blob_sha": "259e941238cbf3bfe6ff1dc41586efc18854403f",
       "size_bytes": 862,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2944,7 +2956,7 @@
       "blob_sha": "7ca3af92c905f3d9cbdec925707ee5111f02805e",
       "size_bytes": 851,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2955,7 +2967,7 @@
       "blob_sha": "1085a1bd2f8848716f65d000ee6c2b5dd8d98729",
       "size_bytes": 3460,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2966,7 +2978,7 @@
       "blob_sha": "11c53e011eca42d45b20438bdb75e17464da522a",
       "size_bytes": 4173,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2977,7 +2989,7 @@
       "blob_sha": "0505250cc1d6645fa060cf598a8196a27b50a7bf",
       "size_bytes": 1100,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2988,7 +3000,7 @@
       "blob_sha": "59f7b18c3308da3baffe3be147f6efcd5d466859",
       "size_bytes": 1811,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2999,7 +3011,7 @@
       "blob_sha": "d092c53faef56ba8320771cc840e48ec6e3d03df",
       "size_bytes": 6062,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -3010,7 +3022,7 @@
       "blob_sha": "12fb7f32b52a6b8d07da7edffb096c732e9c1915",
       "size_bytes": 2545,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
@@ -3021,11 +3033,11 @@
       "blob_sha": "31f709f276545015eaa39f628fe6ff6cd1ef7349",
       "size_bytes": 12029,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current main path/blob SHA read back.",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     }
   ],
-  "canonical_file_count": 191,
+  "canonical_file_count": 192,
   "legacy_source_file_count": 162,
   "all_live_blobs_accounted": true,
   "validation": {
@@ -3122,13 +3134,13 @@
     "item004_pending_file_map_count": 5,
     "item004_pending_file_map_status": "PENDING_ITEM004_PR_AND_MAIN_READBACK",
     "chg062_manifest_id": "001.06",
-    "snapshot_main_sha": "e1c31035b8af897f33ab5953052f0c086e1020a4",
-    "snapshot_tree_sha": "73d7ed9fdc270817e07be51c2d8ef0a1d12a6f59",
-    "snapshot_blob_count": 191,
-    "current_file_records": 191,
+    "snapshot_main_sha": "0cb92503d19380ee721d9f316b08c7997b658ce1",
+    "snapshot_tree_sha": "7f9572ae0cb0cf6ca3276eba6aad424f7e998514",
+    "snapshot_blob_count": 192,
+    "current_file_records": 192,
     "unregistered_main_blob_count": 0,
     "stale_current_file_records": 0,
-    "stage": "PR188_MERGED; ITEM006_PATHS_MAIN_READBACK_VERIFIED; PR190_ITEM001_REGISTER_FOLLOWUP_OPEN",
+    "stage": "POST_PR190_MERGE_MAIN_READBACK; CHG-066 PENDING PR191",
     "pending_new_manifest": "CHG-065 / 001.13",
     "pending_merge_file_count": 10,
     "live_main_baseline": "f03d2d0637c4e53a77fa3a1124d4913ba29039a1",
@@ -4456,18 +4468,14 @@
   ],
   "pending_merge_files": [
     {
-      "file_id": "001.13",
-      "path": "evidence/change_control/CHG-065-item-001-live-register-refresh.json",
+      "file_id": "001.14",
+      "path": "evidence/change_control/CHG-066-item-001-post-merge-register-readback.json",
+      "blob_sha": "5175bf74018f8f3c0fa0a39c205a78cd932b42b4",
+      "size_bytes": 5501,
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "source_path": null,
-      "source_blob_sha": null,
-      "source_pr": "PR #190",
-      "status": "PENDING_PR190_MERGE_AND_MAIN_READBACK",
-      "purpose": "Change-control manifest for live Item001.02 and Item001.03 refresh to current main and all 96 branch heads.",
-      "blob_sha": "e7e304f9a718656c4de9a60f09e008d4a42479f2",
-      "size_bytes": 9632,
-      "base_commit": "e1c31035b8af897f33ab5953052f0c086e1020a4"
+      "source_pr": "PR #191",
+      "status": "PENDING_PR191_MERGE_AND_MAIN_READBACK"
     }
   ],
   "pending_source_retirements": [
@@ -4622,5 +4630,7 @@
       "disposition": "MOVED_TO_ITEM006_OWNER_FOLDER; destination blob registered as current",
       "merged_main_commit": "e1c31035b8af897f33ab5953052f0c086e1020a4"
     }
-  ]
+  ],
+  "last_change_id": "CHG-066",
+  "last_change_summary": "Reconcile CHG-065 into current main file inventory and refresh 001.02/001.03 after the main merge."
 }
