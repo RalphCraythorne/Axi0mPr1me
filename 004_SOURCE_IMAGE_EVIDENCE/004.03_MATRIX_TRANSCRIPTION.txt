@@ -1,0 +1,112 @@
+1. LEGEND — 39 COLUMNS
+
+01 INPUT
+02 INGESTION
+03 LOSSLESS_CONV
+04 DECOMPOSITION
+05 TRANSFORMATION
+06 PROVENANCE
+07 DEPENDENCY
+08 EVIDENCE
+09 INTERPRETER
+10 CONTEXT
+11 DEFINITION
+12 OPERATOR
+13 LEXICON
+14 PRIME
+15 IDENTIFICATION
+16 CLASSIFIER
+17 GROUPER
+18 INDEXER
+19 ORGANISATION
+20 SEQUENCER
+21 MATRIX
+22 GRAPH
+23 COMPARISON
+24 DIFFERENCE
+25 DEDUCER
+26 INFERER
+27 CALCULATOR
+28 PREDICTOR
+29 CAUSAL
+30 CONCLUSION
+31 TRUTH_TABLE
+32 VERIFICATION
+33 CONSISTENCY
+34 CONFLICT
+35 OBSERVATION
+36 STATE
+37 ACTION
+38 LEDGER
+39 KNOWLEDGE
+
+Column count: 39.
+
+2. GRID — 10 ROWS AND ACTIVE COLUMN NUMBERS
+
+SEQUENCE: 01, 02, 03, 04, 06, 14, 20, 22, 38
+LOCATION: 01, 02, 03, 04, 10, 14, 15, 22, 35, 36, 38
+MODE: 01, 02, 03, 04, 14, 26, 28, 31, 32, 33, 34, 38
+SOURCE: 01, 02, 03, 04, 06, 08, 09, 14, 15, 38
+RELATION: 01, 02, 03, 04, 09, 11, 12, 13, 14, 38
+TARGET: 01, 02, 03, 04, 09, 10, 14, 15, 16, 38
+QUANTITY: 01, 02, 03, 04, 05, 12, 14, 21, 27, 35, 38
+RESULT: 01, 02, 03, 04, 14, 25, 26, 27, 28, 30, 37, 38
+OBSERVATION: 01, 02, 03, 04, 08, 14, 23, 24, 32, 35, 36, 38
+CAUSE: 01, 02, 03, 04, 07, 14, 22, 25, 29, 30, 38
+
+Row count: 10.
+
+3. TABLE — ENGINES BY FIELDS
+
+| ENGINE | SEQUENCE | LOCATION | MODE | SOURCE | RELATION | TARGET | QUANTITY | RESULT | OBSERVATION | CAUSE |
+|---|---|---|---|---|---|---|---|---|---|---|
+| INPUT | X | X | X | X | X | X | X | X | X | X |
+| INGESTION | X | X | X | X | X | X | X | X | X | X |
+| LOSSLESS_CONV | X | X | X | X | X | X | X | X | X | X |
+| DECOMPOSITION | X | X | X | X | X | X | X | X | X | X |
+| TRANSFORMATION | | | | | | | X | | | |
+| PROVENANCE | X | | | X | | | | | | |
+| DEPENDENCY | | | | | | | | | | X |
+| EVIDENCE | | | | X | | | | | X | |
+| INTERPRETER | | | | X | X | X | | | | |
+| CONTEXT | | X | | | | X | | | | |
+| DEFINITION | | | | | X | | | | | |
+| OPERATOR | | | | | X | | X | | | |
+| LEXICON | | | | | X | | | | | |
+| PRIME | X | X | X | X | X | X | X | X | X | X |
+| IDENTIFICATION | | X | | X | | X | | | | |
+| CLASSIFIER | | | | | | X | | | | |
+| GROUPER | | | | | | | | | | |
+| INDEXER | | | | | | | | | | |
+| ORGANISATION | | | | | | | | | | |
+| SEQUENCER | X | | | | | | | | | |
+| MATRIX | | | | | | | X | | | |
+| GRAPH | X | X | | | | | | | | X |
+| COMPARISON | | | | | | | | | X | |
+| DIFFERENCE | | | | | | | | | X | |
+| DEDUCER | | | | | | | | X | | X |
+| INFERER | | | X | | | | | X | | |
+| CALCULATOR | | | | | | | X | X | | |
+| PREDICTOR | | | X | | | | | X | | |
+| CAUSAL | | | | | | | | | | X |
+| CONCLUSION | | | | | | | | X | | X |
+| TRUTH_TABLE | | | X | | | | | | | |
+| VERIFICATION | | | X | | | | | | X | |
+| CONSISTENCY | | | X | | | | | | | |
+| CONFLICT | | | X | | | | | | | |
+| OBSERVATION | | X | | | | | X | | X | |
+| STATE | | X | | | | | | | X | |
+| ACTION | | | | | | | | X | | |
+| LEDGER | X | X | X | X | X | X | X | X | X | X |
+| KNOWLEDGE | | | | | | | | | | |
+
+4. UNCERTAINTY
+
+- No labels or marked/unmarked cells were identified as uncertain.
+- All 39 column labels and all 10 row labels were legible in the supplied image.
+- The grid marks aligned consistently with the cells used for the transcription.
+
+5. UNCERTAIN ITEMS
+
+NONE.
