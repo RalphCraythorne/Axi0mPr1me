@@ -1234,13 +1234,14 @@
       "file_id": "001.02",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "2584e755a71cd5472f573c5e5f0624b346857e75",
+      "blob_sha": null,
       "size_bytes": 134352,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
+      "next_action": "Self-hash excluded; verify this file via GitHub tree read-back.",
       "candidate_target_file_id": "001.02",
       "candidate_target_path": "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
-      "source_old_file_id": "001.02"
+      "source_old_file_id": "001.02",
+      "blob_sha_status": "SELF_HASH_EXCLUDED"
     },
     {
       "path": "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
@@ -3624,7 +3625,11 @@
         "from": "009.02",
         "to": "009.29"
       }
-    ]
+    ],
+    "register_self_hash": "EXCLUDED_AND_VERIFIED_BY_REMOTE_TREE",
+    "target_owner_model": "17_ITEMS_000_TO_016",
+    "pending_register_updates": 4,
+    "pending_manifest_file_id": "001.05"
   },
   "fixed_path_exceptions": [
     {
@@ -4845,6 +4850,59 @@
       "new_file_id": "009.01",
       "old_owner": "033",
       "new_owner": "009"
+    }
+  ],
+  "pending_merge_updates": [
+    {
+      "file_id": "001.00",
+      "path": "001_MASTER_REGISTER/001.00_PROJECT_REGISTER.json",
+      "old_main_blob_sha": "393c86c8b8986ffde74994dba6a9ed864ef97240",
+      "candidate_blob_sha": "dad7c7832b730d09ec14eda0134b8bb23e7c5e4f",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "candidate_source_branch": "item/001-master-register-correction",
+      "status": "PENDING_PR_001_REGISTER_REFRESH_AND_MAIN_READBACK"
+    },
+    {
+      "file_id": "001.01",
+      "path": "001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md",
+      "old_main_blob_sha": "a6ed4cb735d3e6bfeaddc15d031f42f587837719",
+      "candidate_blob_sha": "0754e08064ee63a915e1d864cda9694400d92629",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "candidate_source_branch": "item/001-master-register-correction",
+      "status": "PENDING_PR_001_REGISTER_REFRESH_AND_MAIN_READBACK"
+    },
+    {
+      "file_id": "001.03",
+      "path": "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
+      "old_main_blob_sha": "26f1a4fc976f47da754838740afdd848caa5ec60",
+      "candidate_blob_sha": "d30717d2ab390d8b26733b16fd4fd679cc1da891",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "candidate_source_branch": "item/001-master-register-correction",
+      "status": "PENDING_PR_001_REGISTER_REFRESH_AND_MAIN_READBACK"
+    },
+    {
+      "file_id": "001.04",
+      "path": "001_MASTER_REGISTER/001.04_CROSSWALK_OLD_TO_NEW.json",
+      "old_main_blob_sha": "9030456f4a6b35d3e3e8ab4900f6f698f7d9d9ad",
+      "candidate_blob_sha": "ff73bfdec4a5e68195e3620f489f1b0fa07439ff",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "candidate_source_branch": "item/001-master-register-correction",
+      "status": "PENDING_PR_001_REGISTER_REFRESH_AND_MAIN_READBACK"
+    }
+  ],
+  "pending_pr_file_mappings": [
+    {
+      "file_id": "001.05",
+      "path": "evidence/change_control/CHG-049-item-001-register-refresh.json",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "source_branch": "item/001-master-register-correction",
+      "status": "PENDING_PR_001_REGISTER_REFRESH_AND_MAIN_READBACK",
+      "purpose": "Exact change-control manifest for Item001 17-item register/crosswalk refresh"
     }
   ]
 }
