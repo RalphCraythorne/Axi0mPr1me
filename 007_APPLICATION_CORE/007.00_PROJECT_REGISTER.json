@@ -1,0 +1,43 @@
+{
+  "item": "007",
+  "name": "APPLICATION_CORE",
+  "branch": "item/007-application-core",
+  "folder": "APPLICATION_CORE",
+  "ownership_rule": "This branch exclusively owns Item 007 and every registered file whose ID begins 007.",
+  "purpose": "Application package configuration, errors, profile and self-check entry points.",
+  "subfolder_policy": "Plain grouping names only; no branch is created for a subfolder.",
+  "file_identifier_rule": "007.FF; suffix is never reused.",
+  "planned_files": [
+    {
+      "file_id": "007.01",
+      "filename": "config.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "007.02",
+      "filename": "errors.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "007.03",
+      "filename": "profile.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "007.04",
+      "filename": "selfcheck.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "007.05",
+      "filename": "__init__.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    }
+  ],
+  "status": "NOT_STARTED — content migration, reconciliation and tests remain in the master TODO."
+}
