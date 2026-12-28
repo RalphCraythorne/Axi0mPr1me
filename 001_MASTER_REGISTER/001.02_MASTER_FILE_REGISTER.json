@@ -3388,6 +3388,17 @@
       "owning_branch": "item/002-project-instructions",
       "path_exception": true,
       "status": "PENDING_PR181_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "003.04",
+      "path": "evidence/change_control/CHG-058-item-003-mssv-restoration.json",
+      "blob_sha": "4bb76a4f95708b6d5d26d311d2d9b401b4192741",
+      "size_bytes": 0,
+      "owning_item": "003",
+      "owning_branch": "item/003-master-system-specification",
+      "path_exception": true,
+      "source_pr": "pending PR for Item003.01–003.03 restoration",
+      "status": "PENDING_ITEM003_PR_MERGE_AND_READBACK"
     }
   ],
   "pending_merge_files_status": "PENDING_PR180; NOT_COUNTED AS CURRENT_MAIN_BLOB; UPDATE CURRENT_TREE_FILES ONLY AFTER MAIN MERGE READBACK",
@@ -3508,7 +3519,7 @@
       "file_id": "003.00",
       "path": "003_MASTER_SYSTEM_SPECIFICATION/003.00_PROJECT_REGISTER.json",
       "old_main_blob_sha": "373a0019af93bdbaf46b86bc8827df87c0232b38",
-      "candidate_blob_sha": "c7bfcf47368156420c14f7d75c9a8b5d79d90bed",
+      "candidate_blob_sha": "6b0d9906408d01246d5429cb275312a35f79a2ef",
       "owning_item": "003",
       "owning_branch": "item/003-master-system-specification",
       "status": "PENDING_ITEM003_PR_MERGE_AND_READBACK"
