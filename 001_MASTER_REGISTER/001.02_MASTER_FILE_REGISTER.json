@@ -3051,7 +3051,7 @@
     "pr39_menu_content_target": "030.01",
     "pr39_item002_content_target": "002.03/002.05/002.06",
     "pr39_change_history_target": "005.01/005.05",
-    "reserved_file_allocation_count": 11,
+    "reserved_file_allocation_count": 25,
     "reserved_ids_unique": true,
     "pending_spec_restoration": {
       "source_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
@@ -3668,6 +3668,132 @@
       "purpose": "Run the history validator with full Git history on Windows and Ubuntu and preserve a machine-readable audit receipt",
       "change_id": "CHG-057",
       "status": "RESERVED_AWAITING_CONTENT"
+    },
+    {
+      "file_id": "002.13",
+      "path": "002_PROJECT_INSTRUCTIONS/002.13_STAGE_00_ARCHIVE.ps1",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Stage 00: create/read back current archive tags",
+      "change_id": "CHG-060",
+      "status": "RESERVED_AWAITING_IMPLEMENTATION"
+    },
+    {
+      "file_id": "002.14",
+      "path": "002_PROJECT_INSTRUCTIONS/002.14_STAGE_01_HISTORY_AUDIT.ps1",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Stage 01: validate every main commit and find earliest fault",
+      "change_id": "CHG-060",
+      "status": "RESERVED_AWAITING_IMPLEMENTATION"
+    },
+    {
+      "file_id": "002.15",
+      "path": "002_PROJECT_INSTRUCTIONS/002.15_STAGE_02_FOUNDATION.ps1",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Stage 02: verify Items000–006 and MSSV source identities",
+      "change_id": "CHG-060",
+      "status": "RESERVED_AWAITING_IMPLEMENTATION"
+    },
+    {
+      "file_id": "002.16",
+      "path": "002_PROJECT_INSTRUCTIONS/002.16_STAGE_03_PLATFORM.ps1",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Stage 03: validators, workflows, platform scripts and ruleset JSON",
+      "change_id": "CHG-060",
+      "status": "RESERVED_AWAITING_IMPLEMENTATION"
+    },
+    {
+      "file_id": "002.17",
+      "path": "002_PROJECT_INSTRUCTIONS/002.17_STAGE_04_CONTROLLED_ARTEFACTS.ps1",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Stage 04: Item013 controlled artefact validation",
+      "change_id": "CHG-060",
+      "status": "RESERVED_AWAITING_IMPLEMENTATION"
+    },
+    {
+      "file_id": "002.18",
+      "path": "002_PROJECT_INSTRUCTIONS/002.18_STAGE_05_RUNTIME_ARC.ps1",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Stage 05: Items007–008 runtime and ARC contract checks",
+      "change_id": "CHG-060",
+      "status": "RESERVED_AWAITING_IMPLEMENTATION"
+    },
+    {
+      "file_id": "002.19",
+      "path": "002_PROJECT_INSTRUCTIONS/002.19_STAGE_06_EVIDENCE_DATA.ps1",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Stage 06: Items010–011 evidence and data integrity checks",
+      "change_id": "CHG-060",
+      "status": "RESERVED_AWAITING_IMPLEMENTATION"
+    },
+    {
+      "file_id": "002.20",
+      "path": "002_PROJECT_INSTRUCTIONS/002.20_STAGE_07_INTERFACES_MENU_ACTION.ps1",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Stage 07: Items012,015–016 interface/menu/ACTION checks",
+      "change_id": "CHG-060",
+      "status": "RESERVED_AWAITING_IMPLEMENTATION"
+    },
+    {
+      "file_id": "002.21",
+      "path": "002_PROJECT_INSTRUCTIONS/002.21_STAGE_08_SEMANTIC_TESTER.ps1",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Stage 08: Item009 requirement-mapped conformance and STEST",
+      "change_id": "CHG-060",
+      "status": "RESERVED_AWAITING_IMPLEMENTATION"
+    },
+    {
+      "file_id": "002.22",
+      "path": "002_PROJECT_INSTRUCTIONS/002.22_STAGE_09_SOURCE_MIGRATION.ps1",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Stage 09: Item014 source accept/reject reconciliation",
+      "change_id": "CHG-060",
+      "status": "RESERVED_AWAITING_IMPLEMENTATION"
+    },
+    {
+      "file_id": "002.23",
+      "path": "002_PROJECT_INSTRUCTIONS/002.23_STAGE_10_FINAL_VERIFY.ps1",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Stage 10: final 18-branch, tree, register and ruleset verification",
+      "change_id": "CHG-060",
+      "status": "RESERVED_AWAITING_IMPLEMENTATION"
+    },
+    {
+      "file_id": "002.24",
+      "path": "002_PROJECT_INSTRUCTIONS/002.24_MAIN_RULESET.json",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Importable GitHub main ruleset definition for the 17-item final repository",
+      "change_id": "CHG-060",
+      "status": "RESERVED_AWAITING_IMPLEMENTATION"
+    },
+    {
+      "file_id": "002.25",
+      "path": "002_PROJECT_INSTRUCTIONS/002.25_RULESET_OWNER_CONFIGURATION.md",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Exact owner-click steps to import/read back final main ruleset",
+      "change_id": "CHG-060",
+      "status": "RESERVED_AWAITING_IMPLEMENTATION"
+    },
+    {
+      "file_id": "002.26",
+      "path": "002_PROJECT_INSTRUCTIONS/002.26_REPOSITORY_HISTORY_VALIDATOR.py",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Reusable standalone validator for every commit tree and final 17-item repository invariants",
+      "change_id": "CHG-060",
+      "status": "RESERVED_AWAITING_IMPLEMENTATION"
     },
     {
       "file_id": "003.01",
