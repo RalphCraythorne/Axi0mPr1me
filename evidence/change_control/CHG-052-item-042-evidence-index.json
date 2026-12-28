@@ -16,7 +16,9 @@
     "PR #173–#179 metadata, exact current heads and workflow runs",
     "PR review submissions for #38, #39, #175–#179",
     "ruleset 30653722 read-back",
-    "Item001 branch and legacy source inventory in PR #176"
+    "Item001 branch and legacy source inventory in PR #176",
+    "PR #178 final exact head 90e53ff0bce5f6ac5f78b60e1c548889d6bf8212 and successful check run 52252218585",
+    "PR #179 pre-manifest-refresh exact head 22548110cf3bf75028ebb815fca8f898bcb889c4 and successful check run 52252257857"
   ],
   "change_summary": "Add and refresh one Item042 evidence index covering exact PR heads and CI results, the current 84-ref repository inventory, review/author status, ruleset read-back, legacy-source inventory and unresolved limitations. Future required STEST platforms are Ubuntu and Windows only; macOS is excluded by owner direction. The new evidence index has unique file ID 042.022; existing source ID 042.001 is not reused. The evidence index's exact blob SHA is recorded in the pending Item001 mapping as 042.022.",
   "companion_record_matrix": {
@@ -104,10 +106,10 @@
       },
       "macos_job": "NOT_EMITTED_BY_CURRENT_MATRIX"
     },
-    "current_correction_prs_change_control": "SUCCESS_ON_EXACT_HEADS_PR175_TO_PR179",
+    "current_correction_prs_change_control": "SUCCESS_ON_EXACT_HEADS_PR175_TO_PR179_AS_OF_2026-12-28",
     "pr177_head": "e13c4a5753dfccb672bf392d1ee1285cce043c7f",
     "pr177_change_control": "SUCCESS",
-    "pr178_head": "c7da019bd1fd59fdcb2951a61b30f95db77bfb53",
+    "pr178_head": "90e53ff0bce5f6ac5f78b60e1c548889d6bf8212",
     "pr178_change_control": "SUCCESS",
     "pr179_pre_index_update_head": "0c1c352d0a12bdfd09ef8398c039368d213e2d0c",
     "pr179_pre_index_update_change_control": "SUCCESS",
@@ -119,7 +121,11 @@
       "blob_sha": "619dc9a2d44434e3492a5a8b7ae6932aedfa64bd",
       "status": "PENDING_REGISTER_FOLLOWUP_AND_PR_MERGE"
     },
-    "pr176_change_control_run": 52252179174
+    "pr176_change_control_run": 52252179174,
+    "pr178_change_control_run": 52252218585,
+    "pr179_pre_manifest_refresh_head": "22548110cf3bf75028ebb815fca8f898bcb889c4",
+    "pr179_pre_manifest_refresh_change_control_run": 52252257857,
+    "pr179_pre_manifest_refresh_change_control": "SUCCESS"
   },
   "side_effects": [
     "Creates one Item042 evidence index and records exact CI and review states.",
@@ -127,9 +133,11 @@
     "Records exact archive-tag target inventory and the current inability to create tags."
   ],
   "limitations": [
-    "This PR author is RalphCraythorne and requires a non-author reviewer.",
-    "No ruleset mutation, tag creation, branch deletion, merge or specification ratification is performed.",
-    "macOS is excluded from future required STEST platforms by owner direction; prior macOS results remain historical only.",
-    "Item001 master file register follow-up must record 042.022 and its exact blob SHA before PR #179 is considered fully reconciled."
+    "PR #173 remains merged despite its required check failure; that failure is not reclassified.",
+    "PRs #175–#179 are owner-authored by RalphCraythorne and require a non-author reviewer; the connected write identity cannot self-approve.",
+    "The current exact-head change-control checks on PRs #175–#179 pass. PR #175 STEST passes on Ubuntu and Windows only; macOS is not in the future required matrix.",
+    "Ruleset changes and annotated tag creation are blocked by missing write capabilities in this connection.",
+    "No PR from this correction sequence has been merged; no old branch has been deleted; no archive tag has been created.",
+    "003.01 remains DRAFT / NOT_RATIFIED."
   ]
 }
