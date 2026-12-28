@@ -1,0 +1,5 @@
+change_id,date,owner_item,working_branch,pr_url,change_summary,status
+CHG-047,2026-12-28,003,item/003-master-system-specification,https://github.com/RalphCraythorne/Axi0mPr1me/pull/173,Canonical specification merge; original change-control failure retained,FAIL_RETAINED
+CHG-048,2026-12-28,041,item/041-repository-automation,https://github.com/RalphCraythorne/Axi0mPr1me/pull/175,Workflow repair and all-PR STEST replay; exact-head CI success,OPEN_NON_AUTHOR_REVIEW_REQUIRED
+CHG-049,2026-12-28,001,item/001-master-register-correction,https://github.com/RalphCraythorne/Axi0mPr1me/pull/176,Refresh current registers and legacy crosswalk,OPEN_NON_AUTHOR_REVIEW_REQUIRED
+CHG-050,2026-12-28,005,item/005-change-and-review-control-correction,,Record owner decisions and S5 draft proposals,OPEN_CI_AND_REVIEW_PENDING

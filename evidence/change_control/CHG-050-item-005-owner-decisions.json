@@ -1,0 +1,91 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-050",
+  "project_id": "AXIOMPRIME",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "item/005-change-and-review-control-correction",
+  "base_commit": "577b72380cd016c43a5d31d457c04e371b15a6bc",
+  "declared_changed_paths": [
+    "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
+    "005_CHANGE_AND_REVIEW_CONTROL/005.04_OWNER_DECISION_REGISTER.csv",
+    "005_CHANGE_AND_REVIEW_CONTROL/005.05_CHANGE_ID_ALLOCATION.csv",
+    "evidence/change_control/CHG-050-item-005-owner-decisions.json"
+  ],
+  "files_read": [
+    "005.00_PROJECT_REGISTER.json",
+    "005.01_CHANGE_AND_WHY_REGISTER.md",
+    "003.01_MASTER_SYSTEM_SPECIFICATION.md",
+    "003.02_REQUIREMENTS_REGISTER.csv",
+    "002.05_BRANCH_AND_PR_RULES.md",
+    "002.06_EVIDENCE_AND_STATUS_RULES.md",
+    "PRs #173–#176, workflow runs, ruleset 30653722 read-back"
+  ],
+  "change_summary": "Item005 owner-only change register and decision register update, with separate Item042 change manifest.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No project-history file changed; change rationale is recorded here."
+    },
+    "001": {
+      "status": "FOLLOW_UP_PR_REQUIRED",
+      "reason": "Item001 register update is separately linked to PR #176, not bundled into Item005."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "Instruction changes will be delivered on the separate Item002 branch."
+    },
+    "005": {
+      "status": "UPDATED",
+      "reason": "Changes Item005 change register, owner decision register and CHG ID allocator."
+    },
+    "006": {
+      "status": "NOT_AFFECTED",
+      "reason": "TODO/capability updates are assigned to a separate Item006 PR."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No review-instruction files changed."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No reviewer submission is recorded."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No qualification assessment changed."
+    },
+    "042": {
+      "status": "UPDATED",
+      "reason": "CHG-050 manifest is the Item042 evidence companion."
+    }
+  },
+  "register_followups": {
+    "001": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
+      "branch": "item/001-master-register-correction",
+      "head_sha": "9fe53812fbcc0a7820d31677f718fc7152cc555b"
+    }
+  },
+  "validation": {
+    "owner_decisions": "DRAFT_RECORDED",
+    "s5_design": "NOT_RATIFIED",
+    "independent_review": "NOT_TESTED",
+    "repository_change_control": "PENDING_EXACT_HEAD_CI",
+    "owner_review": "PENDING_NON_AUTHOR_REVIEW",
+    "merge": "NOT_AUTHORIZED"
+  },
+  "side_effects": [
+    "Record PR #173 failed check as historical FAIL.",
+    "Record PR #175 exact-head CI and authorship.",
+    "Create DRAFT S5 owner decisions.",
+    "Allocate CHG-050."
+  ],
+  "limitations": [
+    "Ruleset 30653722 remains misconfigured and is read-only to this connector.",
+    "Non-author review required; PR author is RalphCraythorne.",
+    "PR #176 is a separate Item001 register follow-up and remains open.",
+    "003.01 remains DRAFT / NOT_RATIFIED."
+  ]
+}
