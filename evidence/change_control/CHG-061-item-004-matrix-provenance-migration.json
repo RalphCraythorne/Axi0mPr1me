@@ -100,7 +100,8 @@
     "001": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/186",
       "branch": "item/001-master-register",
-      "head_sha": "e42aad9b1aedc6e83faa14daee05457aacc413f2"
+      "head_sha": "e42aad9b1aedc6e83faa14daee05457aacc413f2",
+      "head_sha_semantics": "Verified Item001 PR head before this link-recording commit; this SHA remains an ancestor of the current linked branch. Read the live branch/PR head for merge gating."
     }
   },
   "validation": {
@@ -138,7 +139,6 @@
       "004_SOURCE_IMAGE_EVIDENCE/004.00_PROJECT_REGISTER.json",
       "evidence/change_control/CHG-061-item-004-matrix-provenance-migration.json"
     ],
-    "current_pr_head": "b005b4cefd9a83b5e790fae555d814e7f1db8f4c",
     "current_pr_changed_paths": [
       "004_MATRIX_AND_PROVENANCE/004.05_PROJECT_REGISTER.json",
       "004_MATRIX_AND_PROVENANCE/004.06_MATRIX_IMAGE.png",
@@ -152,10 +152,7 @@
     "current_item001_head": "e307cc8e487aa3d70916e44ffbab3de81e800c9f",
     "current_pr_base": "8b428771271db83d2f943f2cc58a55b046155463",
     "item005_change": "NOT_AFFECTED; ITEM005 CONTENT UNCHANGED",
-    "current_item001_branch_head": "e42aad9b1aedc6e83faa14daee05457aacc413f2",
-    "current_item004_branch_head": "b005b4cefd9a83b5e790fae555d814e7f1db8f4c",
-    "item001_register_followup_head": "e42aad9b1aedc6e83faa14daee05457aacc413f2",
-    "content_review": "RECORDED; exact seven-file diff matches the migration; image Git blob preserved; text metadata/path references updated; visual image and semantic transcription qualification remain NOT_TESTED; Item005 unchanged.",
+    "content_review": "RECORDED; seven changed paths exactly match the manifest. Matrix image Git blob is byte-identical; image visual verification and transcription semantic validation remain NOT_TESTED. Text path/identifier updates are intentional. Item005 remains untouched.",
     "merge_label": "owner-directed merge, review not independent"
   },
   "source_file_map": [
@@ -210,5 +207,6 @@
     "Independent visual verification and transcription alignment are NOT_TESTED.",
     "Item001 must refresh the main file/path register after this PR merges."
   ],
-  "limitation_note": "Item005 remains unchanged. The Item001 register update is a separate linked owner PR and must be verified after its head stabilises."
+  "limitation_note": "Item005 remains unchanged. The Item001 register update is a separate linked owner PR and must be verified after its head stabilises.",
+  "review_status": "owner-directed merge, review not independent"
 }
