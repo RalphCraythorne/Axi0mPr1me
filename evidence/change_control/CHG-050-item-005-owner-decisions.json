@@ -8,9 +8,11 @@
   "working_branch": "item/005-change-and-review-control-correction",
   "base_commit": "577b72380cd016c43a5d31d457c04e371b15a6bc",
   "declared_changed_paths": [
+    "005_CHANGE_AND_REVIEW_CONTROL/005.00_PROJECT_REGISTER.json",
     "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
-    "005_CHANGE_AND_REVIEW_CONTROL/005.04_OWNER_DECISION_REGISTER.csv",
     "005_CHANGE_AND_REVIEW_CONTROL/005.05_CHANGE_ID_ALLOCATION.csv",
+    "005_CHANGE_AND_REVIEW_CONTROL/005.06_OWNER_DECISION_REGISTER.csv",
+    "docs/phase2/OPEN_DECISION_REGISTER.csv",
     "evidence/change_control/CHG-050-item-005-owner-decisions.json"
   ],
   "files_read": [
@@ -20,7 +22,8 @@
     "003.02_REQUIREMENTS_REGISTER.csv",
     "002.05_BRANCH_AND_PR_RULES.md",
     "002.06_EVIDENCE_AND_STATUS_RULES.md",
-    "PRs #173–#176, workflow runs, ruleset 30653722 read-back"
+    "PRs #173–#176, workflow runs, ruleset 30653722 read-back",
+    "docs/phase2/OPEN_DECISION_REGISTER.csv (legacy source blob d65be1d200db3b672f439846e2651c8981c2abe5)"
   ],
   "change_summary": "Item005 owner-only change register and decision register update, with separate Item042 change manifest.",
   "companion_record_matrix": {
@@ -29,8 +32,8 @@
       "reason": "No project-history file changed; change rationale is recorded here."
     },
     "001": {
-      "status": "NOT_AFFECTED",
-      "reason": "Item001 register/crosswalk is not changed in this PR; the separate Item001 follow-up is PR #176 and remains linked below."
+      "status": "FOLLOW_UP_PR_REQUIRED",
+      "reason": "The source file ID 005.04 is retired only after this PR merges; new owner register 005.06 and CHG-050 manifest ID 005.07 must be recorded in Item001 file/retired-ID registers through PR176."
     },
     "002": {
       "status": "NOT_AFFECTED",
@@ -57,15 +60,15 @@
       "reason": "No qualification assessment changed."
     },
     "042": {
-      "status": "UPDATED",
-      "reason": "CHG-050 manifest is the Item042 evidence companion."
+      "status": "NOT_AFFECTED",
+      "reason": "CHG-050 is the Item005-owned fixed-path change-control manifest and is assigned file ID 005.07; no Item042 owner file is changed."
     }
   },
   "register_followups": {
     "001": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
       "branch": "item/001-master-register-correction",
-      "head_sha": "9fe53812fbcc0a7820d31677f718fc7152cc555b"
+      "head_sha": "3f447249ff33afb52fc2e15ee9ed54fb6ef49a66"
     }
   },
   "validation": {
@@ -82,18 +85,33 @@
         "head_sha": "9fe53812fbcc0a7820d31677f718fc7152cc555b",
         "status": "OPEN_PENDING_MERGE"
       }
-    }
+    },
+    "owner_decision_legacy_rows": 13,
+    "owner_decision_current_rows": 18,
+    "combined_register_data_rows": 31,
+    "legacy_ids_preserved": true,
+    "source_blob_sha": "d65be1d200db3b672f439846e2651c8981c2abe5",
+    "new_register_file_id": "005.06",
+    "legacy_file_id_retired_after_merge": "005.04",
+    "manifest_file_id": "005.07",
+    "csv_schema_validation": "NOT_TESTED_PENDING_CI",
+    "owner_decisions_created_by_migration": 0
   },
   "side_effects": [
-    "Record PR #173 failed check as historical FAIL.",
-    "Record PR #175 exact-head CI and authorship.",
-    "Create DRAFT S5 owner decisions.",
-    "Allocate CHG-050."
+    "Updates Item005.00 project register and 005.01 change register.",
+    "Preserves the CHG allocator as 005.05 and records the CHG-054 PR181 link.",
+    "Creates the consolidated owner decision register at 005.06.",
+    "Copies all thirteen legacy O-01…O-13 records into 005.06 with original IDs, status, detail and source blob preserved.",
+    "Deletes docs/phase2/OPEN_DECISION_REGISTER.csv only after its records are included in 005.06.",
+    "Assigns this CHG-050 manifest File ID 005.07 as a fixed-path owner file.",
+    "Requires PR176 to record 005.06/005.07 and retire 005.04 after merge/read-back."
   ],
   "limitations": [
     "Ruleset 30653722 remains misconfigured and is read-only to this connector.",
     "Non-author review required; PR author is RalphCraythorne.",
     "PR #176 is a separate Item001 register follow-up and remains open.",
-    "003.01 remains DRAFT / NOT_RATIFIED."
+    "003.01 remains DRAFT / NOT_RATIFIED.",
+    "The migration preserves open questions as open; it does not provide decisions for O-01…O-13.",
+    "The Item001 file/retired-ID register follow-up is linked in PR176 and must merge/read back before this PR can merge."
   ]
 }
