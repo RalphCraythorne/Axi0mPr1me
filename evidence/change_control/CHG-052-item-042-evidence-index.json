@@ -18,7 +18,7 @@
     "ruleset 30653722 read-back",
     "Item001 branch and legacy source inventory in PR #176"
   ],
-  "change_summary": "Add and refresh one Item042 evidence index covering exact PR heads and CI results, the current 84-ref repository inventory, review/author status, ruleset read-back, legacy-source inventory and unresolved limitations. Future required STEST platforms are Ubuntu and Windows only; macOS is excluded by owner direction. The new evidence index has unique file ID 042.022; existing source ID 042.001 is not reused.",
+  "change_summary": "Add and refresh one Item042 evidence index covering exact PR heads and CI results, the current 84-ref repository inventory, review/author status, ruleset read-back, legacy-source inventory and unresolved limitations. Future required STEST platforms are Ubuntu and Windows only; macOS is excluded by owner direction. The new evidence index has unique file ID 042.022; existing source ID 042.001 is not reused. The evidence index's exact blob SHA is recorded in the pending Item001 mapping as 042.022.",
   "companion_record_matrix": {
     "000": {
       "status": "NOT_AFFECTED",
@@ -61,7 +61,7 @@
     "001": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
       "branch": "item/001-master-register-correction",
-      "head_sha": "fef9d92f53fc0aa38143ae7bc6d0d2176230afa8"
+      "head_sha": "ede913f0a84b35dd5fb9065be432c837ccdc8868"
     }
   },
   "validation": {
@@ -78,7 +78,7 @@
       "001": {
         "pr_number": 176,
         "branch": "item/001-master-register-correction",
-        "head_sha": "fef9d92f53fc0aa38143ae7bc6d0d2176230afa8",
+        "head_sha": "ede913f0a84b35dd5fb9065be432c837ccdc8868",
         "status": "OPEN_PENDING_MERGE"
       }
     },
@@ -111,14 +111,15 @@
     "pr178_change_control": "SUCCESS",
     "pr179_pre_index_update_head": "0c1c352d0a12bdfd09ef8398c039368d213e2d0c",
     "pr179_pre_index_update_change_control": "SUCCESS",
-    "pr176_head": "fef9d92f53fc0aa38143ae7bc6d0d2176230afa8",
-    "pr176_change_control": "SUCCESS",
+    "pr176_head": "ede913f0a84b35dd5fb9065be432c837ccdc8868",
+    "pr176_change_control": "PENDING_EXACT_HEAD_CI",
     "new_evidence_index": {
       "file_id": "042.022",
       "path": "042_EVIDENCE_RECORDS/042.022_CHANGE_AND_CI_EVIDENCE_INDEX.json",
-      "blob_sha": "db6314ff4d47c87e46db9fcdf2fdd1f534663c71",
+      "blob_sha": "619dc9a2d44434e3492a5a8b7ae6932aedfa64bd",
       "status": "PENDING_REGISTER_FOLLOWUP_AND_PR_MERGE"
-    }
+    },
+    "pr176_change_control_run": 52252179174
   },
   "side_effects": [
     "Creates one Item042 evidence index and records exact CI and review states.",
