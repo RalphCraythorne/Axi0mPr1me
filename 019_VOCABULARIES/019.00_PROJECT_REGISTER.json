@@ -1,0 +1,55 @@
+{
+  "item": "019",
+  "name": "VOCABULARIES",
+  "branch": "item/019-vocabularies",
+  "folder": "VOCABULARIES",
+  "ownership_rule": "Only this branch owns Item 019 files.",
+  "purpose": "One closed vocabulary table for relations, quantity kinds, sentinels, skip reasons, link kinds, evidence methods and status/verdict semantics.",
+  "subfolder_policy": "Plain grouping names only; no branch per subfolder.",
+  "file_identifier_rule": "019.FF; each exact file has one permanent suffix.",
+  "planned_files": [
+    {
+      "file_id": "019.01",
+      "filename": "RELATIONS.json",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "019.02",
+      "filename": "QUANTITY_KINDS.json",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "019.03",
+      "filename": "SENTINELS.json",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "019.04",
+      "filename": "SKIP_REASONS.json",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "019.05",
+      "filename": "LINK_KINDS.json",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "019.06",
+      "filename": "EVIDENCE_METHODS.json",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "019.07",
+      "filename": "STATUS_AND_VERDICT_VOCABULARY.json",
+      "path_exception": false,
+      "status": "PLANNED"
+    }
+  ],
+  "status": "NOT_STARTED — see Item 006 master TODO."
+}
