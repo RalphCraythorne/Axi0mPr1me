@@ -1224,6 +1224,42 @@
       },
       "disposition": "REMOVE_LEGACY_ROOT_COPY_AFTER_PR180_MERGE; CONTENT_CONSOLIDATED_INTO_030.01; RETIRE_SOURCE_ID_039.58_AFTER_READBACK",
       "status": "PENDING_PR180_MERGE_AND_POST_MERGE_READBACK"
+    },
+    {
+      "source": "PHASE2-OPEN-DECISION-REGISTER",
+      "source_path": "docs/phase2/OPEN_DECISION_REGISTER.csv",
+      "source_blob_sha": "d65be1d200db3b672f439846e2651c8981c2abe5",
+      "source_file_id": "005.04",
+      "source_owner": "005",
+      "source_bytes": 2079,
+      "destination_file_id": "005.06",
+      "destination_path": "005_CHANGE_AND_REVIEW_CONTROL/005.06_OWNER_DECISION_REGISTER.csv",
+      "destination_blob_sha": "99982e616fa4d704234b52933c47ac1ee142be2f",
+      "destination_pr": 177,
+      "comparison": {
+        "source_decision_rows": 13,
+        "legacy_ids_preserved": [
+          "O-01",
+          "O-02",
+          "O-03",
+          "O-04",
+          "O-05",
+          "O-06",
+          "O-07",
+          "O-08",
+          "O-09",
+          "O-10",
+          "O-11",
+          "O-12",
+          "O-13"
+        ],
+        "target_register_rows": 31,
+        "legacy_records_added": 13,
+        "owner_decisions_invented": 0,
+        "result": "All thirteen original open questions are included in the unified owner decision register with exact source IDs, detail, phase and original owner-decision-required indicator preserved."
+      },
+      "disposition": "MERGE_13_LEGACY_OPEN_DECISIONS_INTO_005.06; DELETE_OLD_SOURCE_COPY_IN_PR177; RETIRE_FILE_ID_005.04_AFTER_MERGE_READBACK",
+      "status": "PENDING_PR177_MERGE_AND_POST_MERGE_READBACK"
     }
   ]
 }
