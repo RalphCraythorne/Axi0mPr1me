@@ -1,0 +1,88 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-052",
+  "project_id": "AXIOMPRIME",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "item/042-evidence-records-correction",
+  "base_commit": "577b72380cd016c43a5d31d457c04e371b15a6bc",
+  "declared_changed_paths": [
+    "042_EVIDENCE_RECORDS/042.00_PROJECT_REGISTER.json",
+    "042_EVIDENCE_RECORDS/042.001_CHANGE_AND_CI_EVIDENCE_INDEX.json",
+    "evidence/change_control/CHG-052-item-042-evidence-index.json"
+  ],
+  "files_read": [
+    "PR #173–#178 metadata, exact head commits and workflow runs",
+    "PR review submissions for #38, #39, #175, #176, #177 and #178",
+    "ruleset 30653722 read-back",
+    "Item001 branch and legacy source inventory in PR #176"
+  ],
+  "change_summary": "Add one Item042 evidence index that records exact PR heads, CI run IDs/results, review/author status, ruleset read-back, legacy-source inventory and unresolved limitations.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No project history or foundation files changed."
+    },
+    "001": {
+      "status": "FOLLOW_UP_PR_REQUIRED",
+      "reason": "Master register must register Item042.001 and its new blob in linked Item001 PR #176 after this branch's exact blob SHA is known."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "Project instructions are unchanged in this Item042 evidence PR."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "Decision register is maintained in separate Item005 PR #177."
+    },
+    "006": {
+      "status": "NOT_AFFECTED",
+      "reason": "TODO/capability updates are maintained in separate Item006 PR #178."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No runtime implementation changed."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No review submission changed."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No qualification record changed."
+    },
+    "042": {
+      "status": "UPDATED",
+      "reason": "Adds a unique Item042 evidence index and updates its project register."
+    }
+  },
+  "register_followups": {
+    "001": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
+      "branch": "item/001-master-register-correction",
+      "head_sha": "9fe53812fbcc0a7820d31677f718fc7152cc555b"
+    }
+  },
+  "validation": {
+    "evidence_rows": 8,
+    "exact_final_heads_recorded": true,
+    "ci_results_exact_head_only": true,
+    "all_new_pr_authors": "RalphCraythorne",
+    "non_author_reviews": 0,
+    "ruleset": "FAIL_MISCONFIGURED_WRITE_BLOCKED",
+    "branch_deletions": 0,
+    "archive_tags_created": 0,
+    "specification_ratified": false
+  },
+  "side_effects": [
+    "Creates one Item042 evidence index and records exact CI and review states.",
+    "Records PR #173 historical FAIL and PR #174 superseded close.",
+    "Records exact archive-tag target inventory and the current inability to create tags."
+  ],
+  "limitations": [
+    "Item001 master register follow-up is required to register 042.001.",
+    "This PR author is RalphCraythorne and requires a non-author reviewer.",
+    "No ruleset mutation, tag creation, branch deletion, merge or specification ratification is performed."
+  ]
+}
