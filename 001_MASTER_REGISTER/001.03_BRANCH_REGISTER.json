@@ -28,7 +28,7 @@
     {
       "item": "001",
       "name": "item/001-master-register",
-      "head_sha": "5561715ed738d3e054b64647fbbda9c6f143a4e9",
+      "head_sha": "900536d1b6f34a60d717a57b927d2e81d1204219",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
@@ -42,7 +42,7 @@
     {
       "item": "003",
       "name": "item/003-master-system-specification",
-      "head_sha": "d9cd126778d2c77d4ef350daf533d975976870fe",
+      "head_sha": "dfb50315c4436ec89a22e6a65d8e0a35e389f6ed",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
@@ -70,126 +70,126 @@
     {
       "item": "007",
       "name": "item/007-application-core",
-      "head_sha": "e7a02d96a373f39d274b68e068e1ef1eac01906f",
+      "head_sha": "d33a184fe652a38544414af9f274cb0f663c85f8",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "008",
       "name": "item/008-record-model",
-      "head_sha": "3bc2461bfeccb792b53929853c212503d4c804f2",
+      "head_sha": "ab734e799440678753a75f3849e52798b34e48a1",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "009",
       "name": "item/009-engine-contracts",
-      "head_sha": "feeb09bc31278cdc73ab9878f56cf3626e15c4c9",
+      "head_sha": "43bfc39a8834c77e36a6025ba1f460f8f9f4b4b2",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "010",
       "name": "item/010-engine-contract-tests",
-      "head_sha": "8eae0b743e69818531418b20db22ee2a5ee95a79",
+      "head_sha": "2d8416d5ec10072f7802ab341e7f680a46e8969c",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "011",
       "name": "item/011-engines",
-      "head_sha": "eaad4b09885c9d6d724d7d9b4de6976cddbe9db8",
+      "head_sha": "e865c398ed07b50a4f2cc5ee3efa2779762db4a2",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "012",
       "name": "item/012-dispatcher",
-      "head_sha": "67849eb50adc5d9d3f886f772698e2ecea1b4f48",
+      "head_sha": "53fed09499fd08c052c7a5c471c13995d3191861",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "013",
       "name": "item/013-domain-classification",
-      "head_sha": "41c0d4d649c033001b6bf51809dfda941fbd2282",
+      "head_sha": "37f97a9b0130768bb02b9d7464fe3f1853ee167a",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "014",
       "name": "item/014-arc-orchestrator",
-      "head_sha": "305ac4bcb0e9da9674a09c1ddd53fe1d06e62152",
+      "head_sha": "858382bad176121a6e617f304b2ff3d4175b05ed",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "015",
       "name": "item/015-domain-ontology",
-      "head_sha": "59ea97b681a6b1d666891e791af9afeed53ac62b",
+      "head_sha": "d8da558c19638f43f9629f33fe3c091bac921f01",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "016",
       "name": "item/016-activation-matrix",
-      "head_sha": "8711bb0da3091afd2dbed17ec7d102d3e8c5128b",
+      "head_sha": "88f6b97ca024ec2cc9266a83539eb0cb7f061617",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "017",
       "name": "item/017-criticality-table",
-      "head_sha": "20891dc194b7b267259ce41ba0ee24a8bd973285",
+      "head_sha": "15699f74b40a2b32a9c711fbacccf63fa03a0ba8",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "018",
       "name": "item/018-engine-binding-manifest",
-      "head_sha": "5eca89e17720608c5450bb990b740b4c815d528d",
+      "head_sha": "f4680085002415744450af0e9eac0284b976db1b",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "019",
       "name": "item/019-vocabularies",
-      "head_sha": "41ea11a6965c276b63a27f9b4345fbc92a8c382b",
+      "head_sha": "7416ae48825ff70ed2771f935f8356df8d3c0722",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "020",
       "name": "item/020-schemas",
-      "head_sha": "336be1fc2c9a0f9f273193dff1dd49219bd092ff",
+      "head_sha": "d968b6b20057d9cc6269e0cefd7b9c3d6bb56316",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "021",
       "name": "item/021-authority-and-keys",
-      "head_sha": "288a2bb47a7560aaf7905145b903f5a950cb6834",
+      "head_sha": "51e3d4bf8f8db33420a23d98ab28adab1bcfd375",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "022",
       "name": "item/022-aggregation-and-migration-rules",
-      "head_sha": "1ed1c77f0d12c699d32de5baf8f15b27598c81a3",
+      "head_sha": "668934a18fbf8b85117d64e18627da700bacf854",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "023",
       "name": "item/023-artefact-manifest",
-      "head_sha": "27bf7d91a3856c48c5c918243a5f37f66a5db67c",
+      "head_sha": "e390d1ff1dadcae164f8873fd9cbdaae3b930842",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "024",
       "name": "item/024-evidence-and-promotion-gates",
-      "head_sha": "106748d0099c8dbbde1e7750a9e00fa0943c05b5",
+      "head_sha": "08560dde9de1a8199d214a77032526424b4815f2",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
@@ -308,7 +308,7 @@
     {
       "item": "041",
       "name": "item/041-repository-automation",
-      "head_sha": "a00f2bf089480cdce38935af8f4c866700bb4589",
+      "head_sha": "78308f3bc2b8097449398bbe1a0bb572ce691c4f",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
@@ -590,12 +590,35 @@
   "current_snapshot": {
     "captured_on": "2026-12-28",
     "main_head_sha": "577b72380cd016c43a5d31d457c04e371b15a6bc",
-    "total_current_branches": 81,
-    "item_branch_count": 44,
+    "total_current_branches": 84,
+    "permanent_item_branch_count": 43,
+    "correction_branch_count": 4,
     "original_non_main_branch_count": 36,
-    "required_item_branches_present": true,
+    "required_permanent_item_branches_present": true,
     "missing_item_branches": [],
-    "note": "Exact refs read before updating this Item001 correction branch. The current correction branch head is its base commit and advances with this PR."
+    "correction_branches": [
+      {
+        "name": "item/001-master-register-correction",
+        "head_sha": "9fe53812fbcc0a7820d31677f718fc7152cc555b",
+        "status": "TEMPORARY_OWNER_CORRECTION_BRANCH; NOT_A_PERMANENT_ITEM_BRANCH"
+      },
+      {
+        "name": "item/005-change-and-review-control-correction",
+        "head_sha": "20290e1607eb38ce5398e03e87192a635c14ff0f",
+        "status": "TEMPORARY_OWNER_CORRECTION_BRANCH; NOT_A_PERMANENT_ITEM_BRANCH"
+      },
+      {
+        "name": "item/006-program-status-and-todo-correction",
+        "head_sha": "2ff4699f95978754e261dd5b045bc051a50af44c",
+        "status": "TEMPORARY_OWNER_CORRECTION_BRANCH; NOT_A_PERMANENT_ITEM_BRANCH"
+      },
+      {
+        "name": "item/042-evidence-records-correction",
+        "head_sha": "a524b240aacbca357a201ef0f1335483ac0c3c20",
+        "status": "TEMPORARY_OWNER_CORRECTION_BRANCH; NOT_A_PERMANENT_ITEM_BRANCH"
+      }
+    ],
+    "note": "Exact GitHub refs read for this candidate refresh. Final branch target remains 44 (main plus 43 permanent item branches); 4 correction branches are extra and must be reconciled into permanent branches before retirement."
   },
   "current_branches": [
     {
@@ -620,7 +643,7 @@
     },
     {
       "name": "item/001-master-register-correction",
-      "head_sha": "577b72380cd016c43a5d31d457c04e371b15a6bc",
+      "head_sha": "9fe53812fbcc0a7820d31677f718fc7152cc555b",
       "protected": false
     },
     {
@@ -644,98 +667,108 @@
       "protected": false
     },
     {
+      "name": "item/005-change-and-review-control-correction",
+      "head_sha": "20290e1607eb38ce5398e03e87192a635c14ff0f",
+      "protected": false
+    },
+    {
       "name": "item/006-program-status-and-todo",
       "head_sha": "a963786c05887fc85625ff333b4806ef10d750da",
       "protected": false
     },
     {
+      "name": "item/006-program-status-and-todo-correction",
+      "head_sha": "2ff4699f95978754e261dd5b045bc051a50af44c",
+      "protected": false
+    },
+    {
       "name": "item/007-application-core",
-      "head_sha": "e7a02d96a373f39d274b68e068e1ef1eac01906f",
+      "head_sha": "d33a184fe652a38544414af9f274cb0f663c85f8",
       "protected": false
     },
     {
       "name": "item/008-record-model",
-      "head_sha": "3bc2461bfeccb792b53929853c212503d4c804f2",
+      "head_sha": "ab734e799440678753a75f3849e52798b34e48a1",
       "protected": false
     },
     {
       "name": "item/009-engine-contracts",
-      "head_sha": "feeb09bc31278cdc73ab9878f56cf3626e15c4c9",
+      "head_sha": "43bfc39a8834c77e36a6025ba1f460f8f9f4b4b2",
       "protected": false
     },
     {
       "name": "item/010-engine-contract-tests",
-      "head_sha": "8eae0b743e69818531418b20db22ee2a5ee95a79",
+      "head_sha": "2d8416d5ec10072f7802ab341e7f680a46e8969c",
       "protected": false
     },
     {
       "name": "item/011-engines",
-      "head_sha": "eaad4b09885c9d6d724d7d9b4de6976cddbe9db8",
+      "head_sha": "e865c398ed07b50a4f2cc5ee3efa2779762db4a2",
       "protected": false
     },
     {
       "name": "item/012-dispatcher",
-      "head_sha": "67849eb50adc5d9d3f886f772698e2ecea1b4f48",
+      "head_sha": "53fed09499fd08c052c7a5c471c13995d3191861",
       "protected": false
     },
     {
       "name": "item/013-domain-classification",
-      "head_sha": "41c0d4d649c033001b6bf51809dfda941fbd2282",
+      "head_sha": "37f97a9b0130768bb02b9d7464fe3f1853ee167a",
       "protected": false
     },
     {
       "name": "item/014-arc-orchestrator",
-      "head_sha": "305ac4bcb0e9da9674a09c1ddd53fe1d06e62152",
+      "head_sha": "858382bad176121a6e617f304b2ff3d4175b05ed",
       "protected": false
     },
     {
       "name": "item/015-domain-ontology",
-      "head_sha": "59ea97b681a6b1d666891e791af9afeed53ac62b",
+      "head_sha": "d8da558c19638f43f9629f33fe3c091bac921f01",
       "protected": false
     },
     {
       "name": "item/016-activation-matrix",
-      "head_sha": "8711bb0da3091afd2dbed17ec7d102d3e8c5128b",
+      "head_sha": "88f6b97ca024ec2cc9266a83539eb0cb7f061617",
       "protected": false
     },
     {
       "name": "item/017-criticality-table",
-      "head_sha": "20891dc194b7b267259ce41ba0ee24a8bd973285",
+      "head_sha": "15699f74b40a2b32a9c711fbacccf63fa03a0ba8",
       "protected": false
     },
     {
       "name": "item/018-engine-binding-manifest",
-      "head_sha": "5eca89e17720608c5450bb990b740b4c815d528d",
+      "head_sha": "f4680085002415744450af0e9eac0284b976db1b",
       "protected": false
     },
     {
       "name": "item/019-vocabularies",
-      "head_sha": "41ea11a6965c276b63a27f9b4345fbc92a8c382b",
+      "head_sha": "7416ae48825ff70ed2771f935f8356df8d3c0722",
       "protected": false
     },
     {
       "name": "item/020-schemas",
-      "head_sha": "336be1fc2c9a0f9f273193dff1dd49219bd092ff",
+      "head_sha": "d968b6b20057d9cc6269e0cefd7b9c3d6bb56316",
       "protected": false
     },
     {
       "name": "item/021-authority-and-keys",
-      "head_sha": "288a2bb47a7560aaf7905145b903f5a950cb6834",
+      "head_sha": "51e3d4bf8f8db33420a23d98ab28adab1bcfd375",
       "protected": false
     },
     {
       "name": "item/022-aggregation-and-migration-rules",
-      "head_sha": "1ed1c77f0d12c699d32de5baf8f15b27598c81a3",
+      "head_sha": "668934a18fbf8b85117d64e18627da700bacf854",
       "protected": false
     },
     {
       "name": "item/023-artefact-manifest",
-      "head_sha": "27bf7d91a3856c48c5c918243a5f37f66a5db67c",
+      "head_sha": "e390d1ff1dadcae164f8873fd9cbdaae3b930842",
       "protected": false
     },
     {
       "name": "item/024-evidence-and-promotion-gates",
-      "head_sha": "106748d0099c8dbbde1e7750a9e00fa0943c05b5",
+      "head_sha": "08560dde9de1a8199d214a77032526424b4815f2",
       "protected": false
     },
     {
@@ -820,12 +853,17 @@
     },
     {
       "name": "item/041-repository-automation",
-      "head_sha": "d02fbfa4ae6aed66ec2403b04276ccf9604e41fc",
+      "head_sha": "78308f3bc2b8097449398bbe1a0bb572ce691c4f",
       "protected": false
     },
     {
       "name": "item/042-evidence-records",
       "head_sha": "09bc5e5a0f61d2c883f46d900bb87424b9501286",
+      "protected": false
+    },
+    {
+      "name": "item/042-evidence-records-correction",
+      "head_sha": "a524b240aacbca357a201ef0f1335483ac0c3c20",
       "protected": false
     },
     {
@@ -1694,13 +1732,16 @@
     "main": "required default branch",
     "permanent_item_branches": 43,
     "required_total": 44,
-    "currently_observed": 80,
+    "currently_observed": 84,
     "extra_old_branches_to_reconcile_and_retire": 36,
-    "branch_deletion": "NOT_DONE; reconcile unique files and verify archive tags before retirement",
-    "ruleset": "PRIME-MAIN-PROTECTION active; required_status_checks empty; required approving reviews 0"
+    "branch_deletion": "NOT_DONE; reconcile all files and verified archive protection before retirement",
+    "ruleset": "PRIME-MAIN-PROTECTION active; required_status_checks empty; required approvals 0",
+    "original_legacy_non_main_branches": 36,
+    "temporary_item_correction_branches": 4,
+    "total_noncanonical_branches_to_retire": 40
   },
   "tag_status": "NOT_CREATED_TOOL_BLOCKED_NO_TAG_WRITE_API_AVAILABLE",
-  "branch_work_completed": "All 43 permanent item branches exist. Exact pre-update read-back: 80 refs = main + 43 item branches + 36 additional legacy/work/project/phase refs. No additional refs deleted. Archive tags not created.",
+  "branch_work_completed": "43 permanent item branches exist. Current GitHub refs read-back: 84 total = main + 43 permanent item branches + 4 temporary owner correction branches + 36 original legacy branches. The four correction refs violate the final one-branch-per-item shape and are tracked for reconciliation. No branch deletion has been performed.",
   "branch_tree_audit": {
     "compared_to_main_commit": "577b72380cd016c43a5d31d457c04e371b15a6bc",
     "main_tree_sha": "494bef3f5ac41f64dcc14327030f22593c2b8113",
@@ -12528,5 +12569,27 @@
       "tag_readback_sha": null
     }
   ],
-  "tag_creation_blocker": "Available GitHub connector exposes no create annotated tag or create git ref action. No tag creation attempted."
+  "tag_creation_blocker": "Available GitHub connector exposes no create annotated tag or create git ref action. No tag creation attempted.",
+  "temporary_item_correction_branches": [
+    {
+      "name": "item/001-master-register-correction",
+      "head_sha": "9fe53812fbcc0a7820d31677f718fc7152cc555b",
+      "status": "EXTRA_CORRECTION_BRANCH; RECONCILE_CONTENT_INTO_PERMANENT_BRANCH; THEN_RETIRE"
+    },
+    {
+      "name": "item/005-change-and-review-control-correction",
+      "head_sha": "20290e1607eb38ce5398e03e87192a635c14ff0f",
+      "status": "EXTRA_CORRECTION_BRANCH; RECONCILE_CONTENT_INTO_PERMANENT_BRANCH; THEN_RETIRE"
+    },
+    {
+      "name": "item/006-program-status-and-todo-correction",
+      "head_sha": "2ff4699f95978754e261dd5b045bc051a50af44c",
+      "status": "EXTRA_CORRECTION_BRANCH; RECONCILE_CONTENT_INTO_PERMANENT_BRANCH; THEN_RETIRE"
+    },
+    {
+      "name": "item/042-evidence-records-correction",
+      "head_sha": "a524b240aacbca357a201ef0f1335483ac0c3c20",
+      "status": "EXTRA_CORRECTION_BRANCH; RECONCILE_CONTENT_INTO_PERMANENT_BRANCH; THEN_RETIRE"
+    }
+  ]
 }
