@@ -1,0 +1,19 @@
+{
+  "item": "035",
+  "name": "SECURITY_AND_RECOVERY_TESTS",
+  "branch": "item/035-security-and-recovery-tests",
+  "folder": "SECURITY_AND_RECOVERY_TESTS",
+  "ownership_rule": "Only this branch owns Item 035 files.",
+  "purpose": "Security, replay, corruption, concurrency, interrupted-write, revoked-key and bypass tests.",
+  "subfolder_policy": "Plain grouping names only; every file inside the subfolder still has an item-specific file ID registered in 001.02.",
+  "file_identifier_rule": "035.FF — two-digit serial while below 100 files; never reused",
+  "planned_files": [
+    {
+      "file_id": "035.01-NN",
+      "filename": "SECURITY_AND_RECOVERY_TEST_FILES/",
+      "path_exception": false,
+      "status": "ALLOCATE_UNIQUE_ID_FOR_EACH_CONCRETE_FILE"
+    }
+  ],
+  "status": "NOT_STARTED — see Item 006 master TODO."
+}
