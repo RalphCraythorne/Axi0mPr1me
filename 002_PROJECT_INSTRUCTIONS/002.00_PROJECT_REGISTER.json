@@ -87,7 +87,26 @@
       "status": "ACTIVE_PR_MANIFEST"
     }
   ],
-  "status": "ACTIVE_OPERATING_AUTHORITY; ARCHIVE TAGS VERIFIED; FIRST HISTORICAL FAULT RECORDED; REBUILD CONTROLS UNDER OWNER-DIRECTED REVIEW",
-  "last_change_id": "CHG-057",
-  "last_change_summary": "Archive 84 refs, run earliest-history audit on Windows and Ubuntu, and repair change-control follow-up handling."
+  "status": "ACTIVE_OPERATING_AUTHORITY; 11 STAGE RUNNERS, REUSABLE VALIDATOR, RULESET PACKAGE AND STATIC VALIDATION WORKFLOW ADDED; EXACT-HEAD CI PENDING",
+  "last_change_id": "CHG-060",
+  "last_change_summary": "Archive 84 refs, run earliest-history audit on Windows and Ubuntu, and repair change-control follow-up handling.",
+  "files": {
+    "002.13": "002_PROJECT_INSTRUCTIONS/002.13_STAGE_00_ARCHIVE.ps1",
+    "002.14": "002_PROJECT_INSTRUCTIONS/002.14_STAGE_01_HISTORY_AUDIT.ps1",
+    "002.15": "002_PROJECT_INSTRUCTIONS/002.15_STAGE_02_FOUNDATION.ps1",
+    "002.16": "002_PROJECT_INSTRUCTIONS/002.16_STAGE_03_PLATFORM.ps1",
+    "002.17": "002_PROJECT_INSTRUCTIONS/002.17_STAGE_04_CONTROLLED_ARTEFACTS.ps1",
+    "002.18": "002_PROJECT_INSTRUCTIONS/002.18_STAGE_05_RUNTIME_ARC.ps1",
+    "002.19": "002_PROJECT_INSTRUCTIONS/002.19_STAGE_06_EVIDENCE_DATA.ps1",
+    "002.20": "002_PROJECT_INSTRUCTIONS/002.20_STAGE_07_INTERFACES_MENU_ACTION.ps1",
+    "002.21": "002_PROJECT_INSTRUCTIONS/002.21_STAGE_08_SEMANTIC_TESTER.ps1",
+    "002.22": "002_PROJECT_INSTRUCTIONS/002.22_STAGE_09_SOURCE_MIGRATION.ps1",
+    "002.23": "002_PROJECT_INSTRUCTIONS/002.23_STAGE_10_FINAL_VERIFY.ps1",
+    "002.24": "002_PROJECT_INSTRUCTIONS/002.24_MAIN_RULESET.json",
+    "002.25": "002_PROJECT_INSTRUCTIONS/002.25_RULESET_OWNER_CONFIGURATION.md",
+    "002.26": "002_PROJECT_INSTRUCTIONS/002.26_REPOSITORY_HISTORY_VALIDATOR.py",
+    "002.27": "evidence/change_control/CHG-060-item-002-stage-runner-and-ruleset.json (fixed path manifest)",
+    "002.28": ".github/workflows/002.28_STAGE_STATIC_VALIDATION.yml (fixed GitHub Actions path)"
+  },
+  "change_summary": "Add Windows/Ubuntu stage scripts 00–10, reusable repository history validator, importable main ruleset JSON and owner configuration/read-back steps."
 }

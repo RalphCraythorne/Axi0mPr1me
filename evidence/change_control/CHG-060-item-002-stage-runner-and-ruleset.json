@@ -1,0 +1,236 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-060",
+  "project_id": "AXIOMPRIME",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "item/002-project-instructions",
+  "base_commit": "63925ab3436ff9255815f8286ea1432950d82f02",
+  "declared_changed_paths": [
+    "002_PROJECT_INSTRUCTIONS/002.00_PROJECT_REGISTER.json",
+    "002_PROJECT_INSTRUCTIONS/002.13_STAGE_00_ARCHIVE.ps1",
+    "002_PROJECT_INSTRUCTIONS/002.14_STAGE_01_HISTORY_AUDIT.ps1",
+    "002_PROJECT_INSTRUCTIONS/002.15_STAGE_02_FOUNDATION.ps1",
+    "002_PROJECT_INSTRUCTIONS/002.16_STAGE_03_PLATFORM.ps1",
+    "002_PROJECT_INSTRUCTIONS/002.17_STAGE_04_CONTROLLED_ARTEFACTS.ps1",
+    "002_PROJECT_INSTRUCTIONS/002.18_STAGE_05_RUNTIME_ARC.ps1",
+    "002_PROJECT_INSTRUCTIONS/002.19_STAGE_06_EVIDENCE_DATA.ps1",
+    "002_PROJECT_INSTRUCTIONS/002.20_STAGE_07_INTERFACES_MENU_ACTION.ps1",
+    "002_PROJECT_INSTRUCTIONS/002.21_STAGE_08_SEMANTIC_TESTER.ps1",
+    "002_PROJECT_INSTRUCTIONS/002.22_STAGE_09_SOURCE_MIGRATION.ps1",
+    "002_PROJECT_INSTRUCTIONS/002.23_STAGE_10_FINAL_VERIFY.ps1",
+    "002_PROJECT_INSTRUCTIONS/002.24_MAIN_RULESET.json",
+    "002_PROJECT_INSTRUCTIONS/002.25_RULESET_OWNER_CONFIGURATION.md",
+    "002_PROJECT_INSTRUCTIONS/002.26_REPOSITORY_HISTORY_VALIDATOR.py",
+    ".github/workflows/002.28_STAGE_STATIC_VALIDATION.yml",
+    "evidence/change_control/CHG-060-item-002-stage-runner-and-ruleset.json"
+  ],
+  "files_read": [
+    "003.01 ratified MSSV V2.0.0 (blob 8a8092832c03beede824cbdabad4cafe354cb560)",
+    "003.03 requirements register including REQ-0065, REQ-0068 and REQ-0069",
+    "002.01–002.06 current operating, Git, Windows, code and evidence rules",
+    "002.08–002.11 archive and historical audit snapshot/workflow",
+    "README and 000.02 Start Here staged execution order",
+    "Main ruleset 30653722 read-back"
+  ],
+  "change_summary": "Create executable Windows/Ubuntu stage scripts 00–10, a reusable standard-library repository/history validator, final importable main ruleset JSON and owner import/read-back instructions; add exact CI syntax and chronological-history audit on both supported operating systems.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 000-owned content changes in this Item002 execution-control PR."
+    },
+    "001": {
+      "status": "FOLLOW_UP_PR_REQUIRED",
+      "reason": "Item001 must register Item002.13–002.28 and refresh exact current branch/file blob mappings in 001.02 and 001.03."
+    },
+    "002": {
+      "status": "UPDATED",
+      "reason": "Adds the 11 ordered stage runner scripts, reusable history/tree/final validator, importable main ruleset JSON, owner configuration instructions and Windows/Ubuntu syntax/history workflow."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 003-owned content changes in this Item002 execution-control PR."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 004-owned content changes in this Item002 execution-control PR."
+    },
+    "005": {
+      "status": "FOLLOW_UP_PR_REQUIRED",
+      "reason": "Item005 allocated CHG-060 and must update 005.01/005.05 with exact paths, heads, tests and PR disposition."
+    },
+    "006": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 006-owned content changes in this Item002 execution-control PR."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 007-owned content changes in this Item002 execution-control PR."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 008-owned content changes in this Item002 execution-control PR."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 009-owned content changes in this Item002 execution-control PR."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 010-owned content changes in this Item002 execution-control PR."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 011-owned content changes in this Item002 execution-control PR."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 012-owned content changes in this Item002 execution-control PR."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 013-owned content changes in this Item002 execution-control PR."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 014-owned content changes in this Item002 execution-control PR."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 015-owned content changes in this Item002 execution-control PR."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 016-owned content changes in this Item002 execution-control PR."
+    }
+  },
+  "register_followups": {
+    "001": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
+      "branch": "item/001-master-register-correction",
+      "head_sha": "422e62d3c8c7d648b748cfcb3ebf4385853439ce"
+    },
+    "005": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/177",
+      "branch": "item/005-change-and-review-control-correction",
+      "head_sha": "fe1bd4db2731ce9b86c53286e378c83b305aabe2"
+    }
+  },
+  "mssv_traceability": {
+    "specification_path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+    "specification_ref": "refs/remotes/origin/main",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "specification_version": "2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "implementation_scope": "GOVERNANCE_ONLY",
+    "requirement_map": [
+      {
+        "requirement_id": "REQ-0065",
+        "section": "18",
+        "component": "test execution, qualification evidence and exact run receipt",
+        "tests": [
+          "002.28 static validation on Windows and Ubuntu",
+          "stage wrapper receipt capture"
+        ],
+        "files": [
+          "002_PROJECT_INSTRUCTIONS/002.13_STAGE_00_ARCHIVE.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.14_STAGE_01_HISTORY_AUDIT.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.15_STAGE_02_FOUNDATION.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.16_STAGE_03_PLATFORM.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.17_STAGE_04_CONTROLLED_ARTEFACTS.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.18_STAGE_05_RUNTIME_ARC.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.19_STAGE_06_EVIDENCE_DATA.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.20_STAGE_07_INTERFACES_MENU_ACTION.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.21_STAGE_08_SEMANTIC_TESTER.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.22_STAGE_09_SOURCE_MIGRATION.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.23_STAGE_10_FINAL_VERIFY.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.26_REPOSITORY_HISTORY_VALIDATOR.py"
+        ]
+      },
+      {
+        "requirement_id": "REQ-0068",
+        "section": "19",
+        "component": "source inventory, per-file disposition, repository/ref/path identity and migration validation",
+        "tests": [
+          "002.26 tree/history/final validator",
+          "stage 00/01/09/10 checks"
+        ],
+        "files": [
+          "002_PROJECT_INSTRUCTIONS/002.13_STAGE_00_ARCHIVE.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.14_STAGE_01_HISTORY_AUDIT.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.15_STAGE_02_FOUNDATION.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.16_STAGE_03_PLATFORM.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.17_STAGE_04_CONTROLLED_ARTEFACTS.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.18_STAGE_05_RUNTIME_ARC.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.19_STAGE_06_EVIDENCE_DATA.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.20_STAGE_07_INTERFACES_MENU_ACTION.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.21_STAGE_08_SEMANTIC_TESTER.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.22_STAGE_09_SOURCE_MIGRATION.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.23_STAGE_10_FINAL_VERIFY.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.26_REPOSITORY_HISTORY_VALIDATOR.py"
+        ]
+      },
+      {
+        "requirement_id": "REQ-0069",
+        "section": "20",
+        "component": "controlled change, exact branch/file identity and explicit owner status",
+        "tests": [
+          "002.28 exact-head static validation",
+          "stage 02/03/10 checks"
+        ],
+        "files": [
+          "002_PROJECT_INSTRUCTIONS/002.13_STAGE_00_ARCHIVE.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.14_STAGE_01_HISTORY_AUDIT.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.15_STAGE_02_FOUNDATION.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.16_STAGE_03_PLATFORM.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.17_STAGE_04_CONTROLLED_ARTEFACTS.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.18_STAGE_05_RUNTIME_ARC.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.19_STAGE_06_EVIDENCE_DATA.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.20_STAGE_07_INTERFACES_MENU_ACTION.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.21_STAGE_08_SEMANTIC_TESTER.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.22_STAGE_09_SOURCE_MIGRATION.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.23_STAGE_10_FINAL_VERIFY.ps1",
+          "002_PROJECT_INSTRUCTIONS/002.26_REPOSITORY_HISTORY_VALIDATOR.py"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "item002_branch_head_before_manifest": "39fc3a9cb9639e223d8e733846cfb2493c6b9796",
+    "stage_script_count": 11,
+    "stage_script_names": 11,
+    "static_validation_workflow": "PENDING_EXACT_HEAD_CI",
+    "required_platforms": [
+      "ubuntu-latest",
+      "windows-latest"
+    ],
+    "macos": "NOT_REQUIRED",
+    "validator_language": "Python standard library only",
+    "validator_self_compile": "PENDING_CI",
+    "powershell_parse": "PENDING_CI",
+    "ruleset_json_parse": "PENDING_CI",
+    "stage_execution": "NOT_TESTED",
+    "history_finding": "First current-main commit fails; first fault commit d367726dcbd1d6399b6894c2da0810694178aba8; clean replay baseline empty tree.",
+    "main_ruleset": "JSON PREPARED; OWNER IMPORT/READBACK NOT_TESTED",
+    "owner_review": "OWNER_DIRECTED; INDEPENDENT_REVIEW_NOT_DONE",
+    "production_qualification": "NOT_QUALIFIED",
+    "item001_candidate_branch_head": "422e62d3c8c7d648b748cfcb3ebf4385853439ce",
+    "item005_candidate_branch_head": "fe1bd4db2731ce9b86c53286e378c83b305aabe2",
+    "item002_submitted_head": "61adbf1aaf9a1d67e5a4562c95188b061379e8ce"
+  },
+  "side_effects": [
+    "Creates the 11 named stage runner scripts. Each requires PowerShell 7, records the exact environment, invokes the reusable validator and saves a receipt and raw output under the local artifacts directory.",
+    "Creates one Python validator that can inspect every main commit, one commit tree, the exact final tree/ref set or an individual stage.",
+    "Creates an importable JSON ruleset with required change-control, Ubuntu STEST and Windows STEST contexts; one non-author approval; latest-push review; resolved review conversations; no branch deletion or force-push; and no bypass actors.",
+    "Creates exact GitHub UI import/read-back instructions. The owner performs the final import after stage 10.",
+    "Adds Windows/Ubuntu CI to parse every PowerShell stage script, compile the Python validator, parse the JSON and run the historical main audit."
+  ],
+  "limitations": [
+    "The 11 stage scripts are prepared but their stage-dependent payloads remain NOT_TESTED until the owner runs them against the completed 17-item repository.",
+    "Stage 0's 84 original tags are verified; the complete current 96-ref snapshot must be refreshed and tagged again immediately before history rewrite.",
+    "The ruleset JSON has not been imported or applied.",
+    "The history validator will correctly report the present historical main failure; the rewritten history is not yet performed.",
+    "Independent review and production qualification are not claimed."
+  ]
+}
