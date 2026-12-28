@@ -1,0 +1,113 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "file_id": "001.14",
+  "change_id": "CHG-066",
+  "project_id": "AXIOMPRIME",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "item/001-master-register",
+  "base_commit": "0cb92503d19380ee721d9f316b08c7997b658ce1",
+  "declared_changed_paths": [
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+    "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
+    "evidence/change_control/CHG-066-item-001-post-merge-register-readback.json"
+  ],
+  "change_summary": "Post-merge read-back following the Item006 and Item001 register merges. Promote the CHG-065 manifest into the canonical Item001.02 current-file register, refresh the file/tree baseline to current main, refresh all 96 live branch heads in 001.03, and preserve exact Stage B archive receipt and the six branches needing new SHA-bound tags before Stage J.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 000-owned content or implementation changes in this register-only follow-up."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Refreshes the global file and branch registers and registers Item001.14 CHG-066."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 002-owned content or implementation changes in this register-only follow-up."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 003-owned content or implementation changes in this register-only follow-up."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 004-owned content or implementation changes in this register-only follow-up."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 005-owned content or implementation changes in this register-only follow-up."
+    },
+    "006": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 006-owned content or implementation changes in this register-only follow-up."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 007-owned content or implementation changes in this register-only follow-up."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 008-owned content or implementation changes in this register-only follow-up."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 009-owned content or implementation changes in this register-only follow-up."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 010-owned content or implementation changes in this register-only follow-up."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 011-owned content or implementation changes in this register-only follow-up."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 012-owned content or implementation changes in this register-only follow-up."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 013-owned content or implementation changes in this register-only follow-up."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 014-owned content or implementation changes in this register-only follow-up."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 015-owned content or implementation changes in this register-only follow-up."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 016-owned content or implementation changes in this register-only follow-up."
+    }
+  },
+  "validation": {
+    "current_main_sha": "0cb92503d19380ee721d9f316b08c7997b658ce1",
+    "item004_pr187": "MERGED; destination tree and file blobs read back",
+    "item006_pr188": "MERGED; all nine Item006 destination paths and CHG-063 manifest read back",
+    "item001_pr190": "MERGED; CHG-065 manifest and updated 001.02/001.03 read back",
+    "stage_b_receipt_json_sha256": "723657d94c4fcbef00cc15ea597292d8f97d81d1672bfc4651bd8b0a1261caf9",
+    "stage_b_receipt_zip_sha256": "11cb9c2176757e9844eb4a3b0109dd44ac984a0f4a07cf75b5e9a5d444409467",
+    "stage_b_receipt_git_blob_sha": "868b1cd74003c448f7ee1f27c8f153d377ca676b",
+    "stage_b_tag_count": 96,
+    "stage_j_legacy_snapshot_exclusion": "item/002-project-instructions; tag is correct; old 84-ref snapshot row is incorrect; no change to either object.",
+    "new_tags_for_moved_heads": "NOT_CREATED IN THIS CHANGE; six current branch heads remain pending fresh immutable SHA-suffixed tag/read-back before Stage J.",
+    "unique_work_branches": "PRESERVED; no deletion.",
+    "mssv": "003.01 V2.0.0 exact blob 8a8092832c03beede824cbdabad4cafe354cb560; unchanged.",
+    "item005": "UNCHANGED; no Item005 file changed. CHG-066 central allocator entry remains an owner action."
+  },
+  "side_effects": [
+    "Moves CHG-065 from Item001.02 pending list to current file inventory after its main merge.",
+    "Refreshes the exact main tree/blob baseline after CHG-065 merged.",
+    "Refreshes all 96 live branch-head SHAs and current Stage B tag comparisons.",
+    "Keeps the legacy Item002 snapshot/tag mismatch out of Stage J."
+  ],
+  "limitations": [
+    "The final live Item001 branch head is read from PR metadata after this PR; 001.03 self-reference is the pre-update branch SHA by design.",
+    "New tag creation and read-back for changed heads remains pending and must complete before Stage J.",
+    "The Item005 CHG allocator was not edited."
+  ]
+}
