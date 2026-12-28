@@ -16,10 +16,11 @@
     "020_ARCHITECTURE_DRAFT_ORIGINAL.md",
     "021_ARCHITECTURE_DRAFT_CORRECTED.md",
     "043_ARCHITECTURE_REQUIREMENTS_AND_EXTERNAL_AI_REVIEW_PROMPT.md",
+    "evidence/change_control/CHG-047-canonical-specification-consolidation.json",
+    "evidence/change_control/CHG-047-canonical-specification-consolidation.json",
     "specification-history/02_Axi0mPr1me_MASTER_SPECIFICATION_FINDINGS_PROMOTING_TO_V2.md",
     "specification-history/03_Axi0mPr1me_MASTER_SPECIFICATION_v2_0_0.md",
-    "specification-history/04_Axi0mPr1me_MASTER_SPECIFICATION_v2_FINDINGS.md",
-    "evidence/change_control/CHG-047-canonical-specification-consolidation.json"
+    "specification-history/04_Axi0mPr1me_MASTER_SPECIFICATION_v2_FINDINGS.md"
   ],
   "change_summary": "Consolidate the PRIME technical requirements, architecture corrections and accepted findings into exactly one current specification (003.01) and one permanent requirements register (003.02). Remove separate predecessor/candidate files and the specification-history folder from the live tree.",
   "companion_record_matrix": {
@@ -61,11 +62,12 @@
     "specification_file_count": 1,
     "requirements_register_file_count": 1,
     "separate_specification_versions_in_target_tree": 0,
-    "requirements_register_rows": 73,
+    "requirements_register_rows": 72,
     "automated_tests": "NOT_TESTED",
     "package_build": "NOT_TESTED",
     "independent_technical_review": "NOT_TESTED",
-    "owner_ratification": "PENDING_OWNER_REVIEW"
+    "owner_ratification": "PENDING_OWNER_REVIEW",
+    "requirements_register_unique_ids": true
   },
   "side_effects": [
     "Adds one canonical specification and one requirement register.",
@@ -87,6 +89,9 @@
     "specification_version": "SINGLE_CANONICAL_CONSOLIDATED",
     "specification_status": "OWNER-REVIEW-PENDING",
     "implementation_scope": "GOVERNANCE_ONLY",
-    "requirement_map": []
+    "requirement_map": [],
+    "requirement_register_blob_sha": "8d8d07df725434e6bb7c7da460a27f1e5bcd2eac",
+    "requirement_register_path": "003_MASTER_SYSTEM_SPECIFICATION/003.02_REQUIREMENTS_REGISTER.csv",
+    "requirement_register_row_count": 72
   }
 }
