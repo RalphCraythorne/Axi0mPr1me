@@ -99,7 +99,7 @@
     "001": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
       "branch": "item/001-master-register-correction",
-      "head_sha": "1162ad6164810915d895c76242df2c84b6df3767"
+      "head_sha": "8a9774278b9f4e2d1a6da0c1d08c2ed28e028356"
     },
     "005": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/177",
@@ -120,7 +120,9 @@
     "file_register": "PENDING_PR176_AND_POST_MERGE_READBACK",
     "change_register": "PENDING_PR177_AND_POST_MERGE_READBACK",
     "local_execution": "NOT_TESTED",
-    "production_qualification": "NOT_QUALIFIED"
+    "production_qualification": "NOT_QUALIFIED",
+    "item001_register_file_ids_updated": "PENDING_ITEM001_PR176_MERGE",
+    "item005_change_id_updated": "PENDING_ITEM005_PR177_MERGE"
   },
   "side_effects": [
     "Changes root README to direct operators to the numbered Item000 Start Here page.",
