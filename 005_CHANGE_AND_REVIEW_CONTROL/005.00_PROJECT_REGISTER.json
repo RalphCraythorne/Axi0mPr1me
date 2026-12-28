@@ -1,0 +1,31 @@
+{
+  "item": "005",
+  "name": "005_CHANGE_AND_REVIEW_CONTROL",
+  "branch": "item/005-change-and-review-control",
+  "folder": "005_CHANGE_AND_REVIEW_CONTROL",
+  "ownership_rule": "Only files owned by Item 005 are changed on this branch.",
+  "purpose": "Owns change reasons, review instructions, review results, owner decisions and the unique CHG allocator.",
+  "canonical_files": [
+    {
+      "file_id": "005.01",
+      "filename": "005.01_CHANGE_AND_WHY_REGISTER.md"
+    },
+    {
+      "file_id": "005.02",
+      "filename": "005.02_REVIEW_INSTRUCTIONS.md"
+    },
+    {
+      "file_id": "005.03",
+      "filename": "005.03_REVIEW_REGISTER.md"
+    },
+    {
+      "file_id": "005.04",
+      "filename": "005.04_OWNER_DECISION_REGISTER.csv"
+    },
+    {
+      "file_id": "005.05",
+      "filename": "005.05_CHANGE_ID_ALLOCATION.csv"
+    }
+  ],
+  "status": "CHANGE_BASELINE_CREATED; REVIEW_MIGRATION_PENDING"
+}
