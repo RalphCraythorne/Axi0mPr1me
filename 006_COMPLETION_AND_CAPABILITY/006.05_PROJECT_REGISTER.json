@@ -53,8 +53,15 @@
       "filename": "006.12_MISSING_CONTROLLED_INPUTS.csv",
       "path": "006_COMPLETION_AND_CAPABILITY/006.12_MISSING_CONTROLLED_INPUTS.csv",
       "status": "MOVED_TO_TARGET_OWNER_FOLDER"
+    },
+    {
+      "file_id": "006.13",
+      "filename": "CHG-063-item-006-completion-capability.json",
+      "path": "evidence/change_control/CHG-063-item-006-completion-capability.json",
+      "path_exception": true,
+      "status": "CHANGE_CONTROL_MANIFEST"
     }
   ],
-  "status": "17_ITEM_LAYOUT_OWNER_FOLDER_AND_FILES_MOVED; STATUS_CONTENT_REVIEW_AND_RECEIPT_RECONCILIATION_PENDING",
+  "status": "17_ITEM_LAYOUT_OWNER_FOLDER_AND_FILES_MOVED; CHG-063 MANIFEST FILE ID 006.13 REGISTERED; CONTENT REVIEW AND RECEIPT RECONCILIATION PENDING",
   "last_change_id": "CHG-063"
 }
