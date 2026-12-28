@@ -3132,9 +3132,10 @@
     "pending_new_manifest": "CHG-065 / 001.13",
     "pending_merge_file_count": 10,
     "live_main_baseline": "f03d2d0637c4e53a77fa3a1124d4913ba29039a1",
-    "pending_item001_manifest_blob_sha": "51e2eff7cabfe018d0ee7fed95e59f8c1d44b4ba",
-    "pending_item001_manifest_size_bytes": 9077,
-    "main_baseline": "e1c31035b8af897f33ab5953052f0c086e1020a4"
+    "pending_item001_manifest_blob_sha": "e7e304f9a718656c4de9a60f09e008d4a42479f2",
+    "pending_item001_manifest_size_bytes": 9632,
+    "main_baseline": "e1c31035b8af897f33ab5953052f0c086e1020a4",
+    "baseline_main_sha": "e1c31035b8af897f33ab5953052f0c086e1020a4"
   },
   "fixed_path_exceptions": [
     {
@@ -4464,8 +4465,8 @@
       "source_pr": "PR #190",
       "status": "PENDING_PR190_MERGE_AND_MAIN_READBACK",
       "purpose": "Change-control manifest for live Item001.02 and Item001.03 refresh to current main and all 96 branch heads.",
-      "blob_sha": "51e2eff7cabfe018d0ee7fed95e59f8c1d44b4ba",
-      "size_bytes": 9077,
+      "blob_sha": "e7e304f9a718656c4de9a60f09e008d4a42479f2",
+      "size_bytes": 9632,
       "base_commit": "e1c31035b8af897f33ab5953052f0c086e1020a4"
     }
   ],
