@@ -1162,7 +1162,7 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": "2584e755a71cd5472f573c5e5f0624b346857e75",
-      "size_bytes": 144712,
+      "size_bytes": 146689,
       "status": "CANONICAL",
       "next_action": "KEEP; self blob SHA intentionally not embedded. Verify from post-merge Git tree.",
       "candidate_target_file_id": null,
@@ -1174,8 +1174,8 @@
       "file_id": "001.03",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "35a26d1d587ad1f5747da20607489c38e1affa70",
-      "size_bytes": 518585,
+      "blob_sha": "b3991f58d2d94fa201efbabd97e725d9d37f9af0",
+      "size_bytes": 518576,
       "status": "CANONICAL",
       "next_action": "KEEP",
       "candidate_target_file_id": null,
@@ -3033,7 +3033,18 @@
           "docs/phase2/OPEN_DECISION_REGISTER.csv",
           "evidence/change_control/CHG-050-item-005-owner-decisions.json"
         ],
-        "status": "PENDING_PR177_CI_REVIEW_MERGE_AND_POST_MERGE_READBACK"
+        "status": "OLD_MAIN_VALIDATOR_FAIL_ITEM001_FOLLOW_UP_REQUIRED"
+      },
+      "pr178": {
+        "branch": "item/006-program-status-and-todo-correction",
+        "head_sha": "9e71a05cbf5d6e6f252dd239aeeeee9d1e23bb1a",
+        "updated_file_ids": [
+          "006.01",
+          "006.02",
+          "006.03",
+          "006.04"
+        ],
+        "status": "OPEN_CHANGE_CONTROL_PASS_ON_PRIOR_HEAD; LATEST CI PENDING"
       }
     }
   },
@@ -3360,6 +3371,46 @@
       "owning_branch": "item/005-change-and-review-control-correction",
       "source_pr": 177,
       "status": "PENDING_PR177_MERGE_AND_POST_MERGE_READBACK"
+    },
+    {
+      "file_id": "006.01",
+      "path": "006_PROGRAM_STATUS_AND_TODO/006.01_CAPABILITY_ASSESSMENT.md",
+      "candidate_blob_sha": "55bcbfd170f11f793689be8767df3cac18cf462d",
+      "candidate_size_bytes": 7546,
+      "owning_item": "006",
+      "owning_branch": "item/006-program-status-and-todo-correction",
+      "source_pr": 178,
+      "status": "PENDING_PR178_MERGE_AND_POST_MERGE_READBACK"
+    },
+    {
+      "file_id": "006.02",
+      "path": "006_PROGRAM_STATUS_AND_TODO/006.02_MASTER_TODO_LIST.md",
+      "candidate_blob_sha": "0e76788d8d4a75be3333c40e55aeaa4a90b45c35",
+      "candidate_size_bytes": 30056,
+      "owning_item": "006",
+      "owning_branch": "item/006-program-status-and-todo-correction",
+      "source_pr": 178,
+      "status": "PENDING_PR178_MERGE_AND_POST_MERGE_READBACK"
+    },
+    {
+      "file_id": "006.03",
+      "path": "006_PROGRAM_STATUS_AND_TODO/006.03_RELEASE_GATES.md",
+      "candidate_blob_sha": "3d6b9fbb56e3ffb366cd50278d338eabcb6207b4",
+      "candidate_size_bytes": 3776,
+      "owning_item": "006",
+      "owning_branch": "item/006-program-status-and-todo-correction",
+      "source_pr": 178,
+      "status": "PENDING_PR178_MERGE_AND_POST_MERGE_READBACK"
+    },
+    {
+      "file_id": "006.04",
+      "path": "006_PROGRAM_STATUS_AND_TODO/006.04_MISSING_INPUTS_REGISTER.csv",
+      "candidate_blob_sha": "55e7888a1dae42b978bff24b4dff0945bb618097",
+      "candidate_size_bytes": 4413,
+      "owning_item": "006",
+      "owning_branch": "item/006-program-status-and-todo-correction",
+      "source_pr": 178,
+      "status": "PENDING_PR178_MERGE_AND_POST_MERGE_READBACK"
     }
   ],
   "pending_merge_updates_status": "CANDIDATE_BLOBS_TRACKED_SEPARATELY; DO_NOT_OVERWRITE_CURRENT_MAIN_BLOB_ROWS UNTIL OWNER PR MERGES",
