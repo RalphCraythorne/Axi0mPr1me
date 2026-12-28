@@ -1,0 +1,119 @@
+{
+  "schema": "Axi0mPr1me change-control manifest",
+  "change_id": "CHG-053",
+  "project_id": "AXIOMPRIME",
+  "pr_manifest": true,
+  "working_branch": "item/030-menu-acc-and-dagre",
+  "base_branch": "main",
+  "base_commit": "577b72380cd016c43a5d31d457c04e371b15a6bc",
+  "declared_changed_paths": [
+    "030_MENU_ACC_AND_DAGRE/030.00_PROJECT_REGISTER.json",
+    "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md",
+    "evidence/change_control/CHG-053-item-030-menu-acc-dagre-reconciliation.json"
+  ],
+  "change_summary": "Consolidate the legacy PR #39 menu/ACC/DAGRE design into the already registered Item 030 permanent branch and folder. Replace obsolete Item 051 ownership/version references with the current Item 030 owner, current 003.01 system specification authority, current 000–042 ownership map and verified Axi0mPr1me CLI facts. No runtime code is added.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "Project foundation and identity are unchanged."
+    },
+    "001": {
+      "status": "FOLLOW_UP_PR_REQUIRED",
+      "reason": "New file ID 030.01 and the updated Item030 project register require exact file/path/blob registration in Item001 before merge."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "General operating rules are unchanged by this design consolidation."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "003.01 remains the single consolidated specification; Item030 does not amend normative requirements."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "No change register or owner decision is modified in this Item030 PR."
+    },
+    "006": {
+      "status": "FOLLOW_UP_PR_REQUIRED",
+      "reason": "Item006 TODO and release gates must record source consolidation, pending review and unimplemented ACC/DAGRE scope."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "Application core implementation is unchanged."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "Record model is unchanged."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "Engine contracts are unchanged."
+    },
+    "030": {
+      "status": "UPDATED",
+      "reason": "Legacy menu/ACC/DAGRE design is consolidated into the single 030.01 document in its permanent owner folder and branch."
+    },
+    "039": {
+      "status": "FOLLOW_UP_PR_REQUIRED",
+      "reason": "The legacy source blob must receive a final MERGE/DUPLICATE/DROP disposition in the Item039 source reconciliation register."
+    },
+    "042": {
+      "status": "UPDATED",
+      "reason": "CHG-053 captures exact source blob, target paths, ownership follow-ups and non-implementation limitations."
+    }
+  },
+  "register_followups": {
+    "001": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
+      "branch": "item/001-master-register-correction",
+      "head_sha": "a14cf9d0bbce4eaa543428a2d820b2d6a08fdc73"
+    },
+    "006": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/178",
+      "branch": "item/006-program-status-and-todo-correction",
+      "head_sha": "2ff4699f95978754e261dd5b045bc051a50af44c"
+    },
+    "039": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
+      "branch": "item/001-master-register-correction",
+      "head_sha": "a14cf9d0bbce4eaa543428a2d820b2d6a08fdc73"
+    }
+  },
+  "source_lineage": {
+    "source_pr": 39,
+    "source_branch": "work/axiomprime/051-acc-menu-consolidation-20261227",
+    "source_path": "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
+    "source_blob_sha": "0ea249f4308fe5d926b94edcd5977da623789a81",
+    "source_bytes": 57118,
+    "source_disposition": "CONTENT_CONSOLIDATED_INTO_030.01; DO_NOT MERGE ROOT-LEVEL ITEM 051 DOCUMENT",
+    "historical_pr39_head": "bd2e7f8b44588452014d22f5143388d83e34d2c6",
+    "historical_pr39_base": "d2e1a8eec28e50e6a65d8e0a35e389f6ed"
+  },
+  "validation": {
+    "source_content_loaded": true,
+    "source_document_lines": 867,
+    "new_document_lines": 875,
+    "new_document_bytes": 58720,
+    "single_target_file": "030.01",
+    "no_new_main_item_number": true,
+    "no_runtime_source_changed": true,
+    "specification_owner_ratification": "PENDING",
+    "independent_review": "NOT_TESTED",
+    "runtime_menu_implementation": "NOT_STARTED",
+    "DAGRE_implementation": "NOT_STARTED",
+    "ACC_security_qualification": "NOT_TESTED",
+    "automated_tests": "NOT_TESTED",
+    "publication": "PENDING_PR_AND_CHANGE_CONTROL",
+    "notes": [
+      "Current cli.py blob 1085a1bd2f8848716f65d000ee6c2b5dd8d98729 exposes version/config/init/self-check only; not the PRIME-wide router.",
+      "Item034 is the specialised STEST suite; Item030 owns PRIME-wide menu/ACC/DAGRE.",
+      "PR #39 source's root Item051 file is not made canonical and is not added to main."
+    ]
+  },
+  "limitations": [
+    "Independent technical review and owner approval are required before implementation.",
+    "Physical source-file review and MERGE/DUPLICATE/DROP disposition remain in Item039.",
+    "Main currently runs the older change-control workflow; PR #175 proposes the corrected workflow and is not merged. The current main validator may reject FOLLOW_UP_PR_REQUIRED statuses until Item041 is merged.",
+    "Non-author review is required; this PR is not approved or merged."
+  ]
+}

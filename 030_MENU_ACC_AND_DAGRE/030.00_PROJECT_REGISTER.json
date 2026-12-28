@@ -10,46 +10,53 @@
   "planned_files": [
     {
       "file_id": "030.01",
-      "filename": "MENU_ROUTING_STANDARD.md",
+      "filename": "030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md",
       "path_exception": false,
-      "status": "PLANNED"
+      "status": "DRAFT_CANONICAL_DESIGN_STANDARD; REVIEW_PENDING"
     },
     {
       "file_id": "030.02",
-      "filename": "DAGRE_GRAPH_SCHEMA.json",
+      "filename": "030.02_DAGRE_GRAPH_SCHEMA.json",
       "path_exception": false,
       "status": "PLANNED"
     },
     {
       "file_id": "030.03",
-      "filename": "OWNER_AUTHORISATION_PROTOCOL.md",
+      "filename": "030.03_OWNER_AUTHORISATION_PROTOCOL.md",
       "path_exception": false,
       "status": "PLANNED"
     },
     {
       "file_id": "030.04",
-      "filename": "ACC_ARC_BOUNDARY.md",
+      "filename": "030.04_ACC_ARC_BOUNDARY.md",
       "path_exception": false,
       "status": "PLANNED"
     },
     {
       "file_id": "030.05",
-      "filename": "menu.py",
-      "path_exception": true,
-      "status": "PLANNED"
+      "filename": "030.05_MENU_ROUTER.py",
+      "path_exception": false,
+      "status": "PLANNED_NOT_IMPLEMENTED"
     },
     {
       "file_id": "030.06",
-      "filename": "authorisation.py",
-      "path_exception": true,
-      "status": "PLANNED"
-    },
-    {
-      "file_id": "030.07",
-      "filename": "__init__.py",
-      "path_exception": true,
-      "status": "PLANNED"
+      "filename": "030.06_OWNER_AUTHORISATION.py",
+      "path_exception": false,
+      "status": "PLANNED_NOT_IMPLEMENTED"
     }
   ],
-  "status": "NOT_STARTED — see Item 006 master TODO."
+  "status": "DRAFT_DESIGN_STANDARD_ADDED_TO_OWNER_BRANCH; IMPLEMENTATION_NOT_STARTED; TESTS_NOT_RUN; INDEPENDENT_REVIEW_PENDING",
+  "current_canonical_document": {
+    "file_id": "030.01",
+    "path": "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md",
+    "source_file_id": "051 (legacy PR #39 proposal; no main-level Item 051 created)",
+    "source_blob_sha": "0ea249f4308fe5d926b94edcd5977da623789a81",
+    "disposition": "USEFUL_MENU_AND_ACC_DAGRE_DESIGN_CONTENT_CONSOLIDATED_HERE; LEGACY ROOT DOCUMENT NOT PROMOTED; ORIGINAL SOURCE BRANCH RETAINED UNTIL ITEM039 SOURCE DISPOSITION"
+  },
+  "source_authority": {
+    "current_system_specification": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MASTER_SYSTEM_SPECIFICATION.md",
+    "specification_owner_ratification": "PENDING",
+    "implementation_status": "NOT_STARTED",
+    "test_status": "NOT_TESTED"
+  }
 }
