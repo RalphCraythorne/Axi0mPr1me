@@ -1,0 +1,154 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "file_id": "002.31",
+  "change_id": "CHG-064",
+  "project_id": "AXIOMPRIME",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "item/002-project-instructions",
+  "base_commit": "8b428771271db83d2f943f2cc58a55b046155463",
+  "declared_changed_paths": [
+    "002_PROJECT_INSTRUCTIONS/002.00_PROJECT_REGISTER.json",
+    "002_PROJECT_INSTRUCTIONS/002.30_CURRENT_REF_ARCHIVE_READBACK.json",
+    "evidence/change_control/CHG-064-item-002-current-ref-archive.json"
+  ],
+  "files_read": [
+    "002_PROJECT_INSTRUCTIONS/002.08_ARCHIVE_REF_SNAPSHOT.json",
+    "002_PROJECT_INSTRUCTIONS/002.29_CURRENT_REF_ARCHIVE_SNAPSHOT.json",
+    "002_PROJECT_INSTRUCTIONS/002.30_CURRENT_REF_ARCHIVE_READBACK.json",
+    ".github/workflows/002.09_ARCHIVE_REF_TAGGER.yml",
+    "GitHub Actions run 52302482879 and current-head job 161752536875",
+    "GitHub Actions artifact 18051644716: current-ref-archive-readback.zip",
+    "Original tag archive/item/002-project-instructions and tag annotation cc8da8c6607b4dbd03413dfc89f4d14be6e4e980",
+    "Legacy snapshot-refresh commit 94c7de60199aead1ba8373f0b2fca0560a40e944"
+  ],
+  "change_summary": "Retain the exact 96-head SHA-bound annotated-tag read-back receipt; register Item002.30 and preserve complete JSON/ZIP SHA-256 values. Document the single legacy snapshot mismatch as an OWNER ACTION without changing the original 84-ref snapshot or any existing tag.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 000-owned file is changed by this Item002 evidence receipt and register update."
+    },
+    "001": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 001-owned file is changed by this Item002 evidence receipt and register update."
+    },
+    "002": {
+      "status": "UPDATED",
+      "reason": "Adds the exact 96-head annotated archive tag read-back receipt to Item002 and registers its file identity and evidence checksums. The original 84-ref snapshot and all existing tags remain unchanged."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 003-owned file is changed by this Item002 evidence receipt and register update."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 004-owned file is changed by this Item002 evidence receipt and register update."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 005-owned file is changed by this Item002 evidence receipt and register update."
+    },
+    "006": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 006-owned file is changed by this Item002 evidence receipt and register update."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 007-owned file is changed by this Item002 evidence receipt and register update."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 008-owned file is changed by this Item002 evidence receipt and register update."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 009-owned file is changed by this Item002 evidence receipt and register update."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 010-owned file is changed by this Item002 evidence receipt and register update."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 011-owned file is changed by this Item002 evidence receipt and register update."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 012-owned file is changed by this Item002 evidence receipt and register update."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 013-owned file is changed by this Item002 evidence receipt and register update."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 014-owned file is changed by this Item002 evidence receipt and register update."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 015-owned file is changed by this Item002 evidence receipt and register update."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 016-owned file is changed by this Item002 evidence receipt and register update."
+    }
+  },
+  "validation": {
+    "new_current_ref_archive_job": "PASS",
+    "current_ref_workflow_run_id": 52302482879,
+    "current_ref_job_id": 161752536875,
+    "current_ref_job_head_sha": "55de935b0548dc59c8489e1f9ef507f77dace944",
+    "current_ref_job_conclusion": "success",
+    "retained_artifact_id": 18051644716,
+    "retained_artifact_name": "current-ref-archive-readback",
+    "branch_count": 96,
+    "new_annotated_tag_count": 96,
+    "receipt_status_pass_count": 96,
+    "receipt_json_sha256": "723657d94c4fcbef00cc15ea597292d8f97d81d1672bfc4651bd8b0a1261caf9",
+    "receipt_json_bytes": 28242,
+    "receipt_git_blob_sha": "868b1cd74003c448f7ee1f27c8f153d377ca676b",
+    "receipt_zip_sha256": "11cb9c2176757e9844eb4a3b0109dd44ac984a0f4a07cf75b5e9a5d444409467",
+    "receipt_zip_bytes": 6898,
+    "original_84_ref_snapshot": "PRESERVED; NOT_EDITED_BY_THIS_CHANGE",
+    "existing_tags": "PRESERVED; NO_TAG_MOVED, DELETED, REPLACED OR RETAGGED",
+    "original_84_ref_workflow_run_id": 52260142112,
+    "legacy_84_ref_run_conclusion": "success",
+    "legacy_single_mismatch": {
+      "branch": "item/002-project-instructions",
+      "tag": "archive/item/002-project-instructions",
+      "tag_object_sha": "cc8da8c6607b4dbd03413dfc89f4d14be6e4e980",
+      "tagger": "github-actions[bot]",
+      "tag_created_at_utc": "2026-12-28T08:50:19Z",
+      "tag_target_sha": "2a3427c09fd2499a1ffc2068d4530244385a5351",
+      "snapshot_current_recorded_sha": "60dc852dfb35521f0776538a343d387e4615c65c",
+      "original_snapshot_recorded_sha": "2a3427c09fd2499a1ffc2068d4530244385a5351",
+      "original_snapshot_blob_sha": "e0852a9535242946ed3ab3b860ddf5027bede842",
+      "current_snapshot_blob_sha": "7215b652661e56ceef6da317a35876c3676972f8",
+      "snapshot_refresh_commit": "94c7de60199aead1ba8373f0b2fca0560a40e944",
+      "snapshot_refresh_commit_date_utc": "2026-12-28T08:56:56Z",
+      "classification": "CURRENT_SNAPSHOT_ROW_IS_WRONG; ORIGINAL_ARCHIVE_TAG_IS_CORRECT",
+      "tag_readback_run": "52260142112",
+      "tag_remote_readback": "PASS_TO_2a3427c09fd2499a1ffc2068d4530244385a5351",
+      "required_disposition": "NO_CHANGE; preserve the tag and snapshot; exclude item/002-project-instructions from Stage J pending written owner approval"
+    },
+    "overall_legacy_workflow_result": "FAIL because the legacy 84-ref verifier detects the single preserved snapshot/tag mismatch; the new 96-head tagging job itself is PASS",
+    "central_change_id_allocator": "OWNER ACTION: keep Item005 unchanged; CHG-064 is recorded in this Item002 manifest pending central allocator reconciliation when authorised",
+    "item002_branch_new_head": "WILL_CHANGE_ON_THIS_RECEIPT_PR; re-read/tag the final head before Stage J",
+    "mssv": "003.01 byte-identical; not included in this change",
+    "item005": "NOT_CHANGED",
+    "tests": "No executable code changed; Windows/Ubuntu test runs NOT_REQUIRED for this evidence-only change"
+  },
+  "side_effects": [
+    "Adds the full 96-entry current-ref tag read-back as Item002.30.",
+    "Registers Item002.30 and the fixed-path change-control manifest as Item002.31.",
+    "Records the artifact receipt JSON and ZIP SHA-256 digests in the manifest.",
+    "Records the sole legacy mismatch for owner review without changing either the original snapshot or its tag."
+  ],
+  "limitations": [
+    "The full workflow run is overall FAIL because the separate legacy 84-ref job correctly detects the preserved single mismatch; the new 96-head job passed.",
+    "This receipt records the branch heads at the Stage B run. Any branch head changed afterwards needs a new SHA-bound archive tag and read-back before Stage J.",
+    "No Stage J branch deletion is performed by this change.",
+    "Item005 central CHG allocation is intentionally not edited; reconciliation is an OWNER ACTION."
+  ]
+}
