@@ -93,7 +93,8 @@
     "004": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/187",
       "branch": "item/004-matrix-and-provenance",
-      "head_sha": "b005b4cefd9a83b5e790fae555d814e7f1db8f4c"
+      "head_sha": "b005b4cefd9a83b5e790fae555d814e7f1db8f4c",
+      "head_sha_semantics": "Verified Item004 PR head before this link-recording commit; this SHA remains an ancestor of the current linked branch. Read the live branch/PR head for merge gating."
     }
   },
   "validation": {
@@ -125,19 +126,15 @@
         "blob_sha": "b6ab7fb50513099ac34417af65abf64ac80119eb"
       }
     ],
-    "current_item001_branch_head": "e42aad9b1aedc6e83faa14daee05457aacc413f2",
-    "current_item004_branch_head": "b005b4cefd9a83b5e790fae555d814e7f1db8f4c",
     "all_target_blobs_present_in_item004_tree": true,
     "target_rows_current_in_main": "NO — pending Item004 merge/read-back",
     "image_git_blob_identity_preserved": true,
     "image_sha256_recomputed": "NOT_TESTED",
     "branch_count_final_18": "NOT_TESTED",
     "physical_source_reconciliation": "PARTIAL — one five-file path move prepared; semantic source review pending",
-    "item004_followup_head": "b005b4cefd9a83b5e790fae555d814e7f1db8f4c",
     "item006_followup_head": "511d624169fc1ca55c1213729f09c81737c6354f",
     "item005_followup_head": "059025fe189d4ac747fa61d02411668d59bc1d57",
     "current_pr_base": "8b428771271db83d2f943f2cc58a55b046155463",
-    "current_pr_head": "e42aad9b1aedc6e83faa14daee05457aacc413f2",
     "exact_changed_paths": [
       "004_MATRIX_AND_PROVENANCE/004.05_PROJECT_REGISTER.json",
       "004_MATRIX_AND_PROVENANCE/004.06_MATRIX_IMAGE.png",
@@ -159,7 +156,7 @@
       "evidence/change_control/CHG-062-item-001-item004-pathmap.json"
     ],
     "item005_change": "NOT_AFFECTED; ITEM005 CONTENT UNCHANGED",
-    "content_review": "RECORDED; exact declared paths match two-file diff; register entries clearly marked pending until PR187 post-merge read-back; Item005 unchanged.",
+    "content_review": "RECORDED; two changed paths exactly match the manifest. The Item001 register describes Item004 target paths as pending until PR187 post-merge read-back. Item005 remains untouched.",
     "merge_label": "owner-directed merge, review not independent"
   },
   "side_effects": [
@@ -171,5 +168,6 @@
     "This change does not accept or qualify the original matrix semantics.",
     "No source branch or tag is deleted.",
     "Independent review is NOT_TESTED."
-  ]
+  ],
+  "review_status": "owner-directed merge, review not independent"
 }
