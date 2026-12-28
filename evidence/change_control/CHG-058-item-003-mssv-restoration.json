@@ -6,12 +6,10 @@
   "repository": "RalphCraythorne/Axi0mPr1me",
   "target_branch": "main",
   "working_branch": "item/003-master-system-specification",
-  "base_commit": "577b72380cd016c43a5d31d457c04e371b15a6bc",
+  "base_commit": "0bce8e6e3f7d0223c420fbb52c9fa934827516f1",
   "declared_changed_paths": [
     "003_MASTER_SYSTEM_SPECIFICATION/003.00_PROJECT_REGISTER.json",
-    "003_MASTER_SYSTEM_SPECIFICATION/003.01_MASTER_SYSTEM_SPECIFICATION.md",
     "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
-    "003_MASTER_SYSTEM_SPECIFICATION/003.02_REQUIREMENTS_REGISTER.csv",
     "003_MASTER_SYSTEM_SPECIFICATION/003.02_MSSV_V2_1_0_CANDIDATE.md",
     "003_MASTER_SYSTEM_SPECIFICATION/003.03_REQUIREMENTS_REGISTER.csv",
     "evidence/change_control/CHG-058-item-003-mssv-restoration.json"
@@ -98,7 +96,7 @@
     "001": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
       "branch": "item/001-master-register-correction",
-      "head_sha": "540b9cd70e2f436ef4894a7fc17a4329ad9876af"
+      "head_sha": "e825289d12e9e31457ca19f68b9a0350a1df617b"
     },
     "005": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/177",
@@ -121,7 +119,11 @@
     "independent_review": "NOT_TESTED",
     "implementation_tests": "NOT_TESTED",
     "production_qualification": "NOT_QUALIFIED",
-    "owner_ratification_of_v21": "NOT_GRANTED"
+    "owner_ratification_of_v21": "NOT_GRANTED",
+    "exact_candidate_head": "865c254ea7bedcf772c40bee0ac13bcc783c7521",
+    "merge_base": "0bce8e6e3f7d0223c420fbb52c9fa934827516f1",
+    "old_consolidated_path_removed": true,
+    "old_requirements_path_removed": true
   },
   "side_effects": [
     "Restores the exact ratified source content without editing or reformatting it.",
