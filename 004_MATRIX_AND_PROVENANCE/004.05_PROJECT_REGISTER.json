@@ -1,37 +1,37 @@
 {
   "item": "004",
-  "name": "SOURCE_IMAGE_EVIDENCE",
-  "branch": "item/004-source-image-evidence",
-  "folder": "SOURCE_IMAGE_EVIDENCE",
-  "ownership_rule": "This branch exclusively owns Item 004 and every registered file whose ID begins 004.",
+  "name": "MATRIX_AND_PROVENANCE",
+  "branch": "item/004-matrix-and-provenance",
+  "folder": "004_MATRIX_AND_PROVENANCE",
+  "ownership_rule": "Item004 exclusively owns the original matrix image, its evidence record, transcription and source provenance. Controlled system matrices, ontology and criticality artefacts remain Item013-owned.",
   "purpose": "One verified source matrix image with its evidence record, transcription and provenance.",
   "subfolder_policy": "Plain grouping names only; no branch is created for a subfolder.",
-  "file_identifier_rule": "004.FF; suffix is never reused.",
+  "file_identifier_rule": "004.FF; current live IDs are 004.05–004.09 and must not be reused.",
   "planned_files": [
     {
-      "file_id": "004.01",
-      "filename": "MATRIX_IMAGE.png",
-      "path_exception": false,
-      "status": "PLANNED"
+      "file_id": "004.06",
+      "filename": "004.06_MATRIX_IMAGE.png",
+      "path": "004_MATRIX_AND_PROVENANCE/004.06_MATRIX_IMAGE.png",
+      "status": "SOURCE_IMAGE_PRESENT; SOURCE_SHA256_RECOMPUTATION_PENDING"
     },
     {
-      "file_id": "004.02",
-      "filename": "IMAGE_EVIDENCE_RECORD.md",
-      "path_exception": false,
-      "status": "PLANNED"
+      "file_id": "004.07",
+      "filename": "004.07_IMAGE_EVIDENCE_RECORD.md",
+      "path": "004_MATRIX_AND_PROVENANCE/004.07_IMAGE_EVIDENCE_RECORD.md",
+      "status": "EVIDENCE_RECORD_UPDATED"
     },
     {
-      "file_id": "004.03",
-      "filename": "MATRIX_TRANSCRIPTION.txt",
-      "path_exception": false,
-      "status": "PLANNED"
+      "file_id": "004.08",
+      "filename": "004.08_MATRIX_TRANSCRIPTION.txt",
+      "path": "004_MATRIX_AND_PROVENANCE/004.08_MATRIX_TRANSCRIPTION.txt",
+      "status": "TRANSCRIPTION_PRESENT; SOURCE_ALIGNMENT_REVIEW_PENDING"
     },
     {
-      "file_id": "004.04",
-      "filename": "SOURCE_IMAGE_PROVENANCE.md",
-      "path_exception": false,
-      "status": "PLANNED"
+      "file_id": "004.09",
+      "filename": "004.09_SOURCE_IMAGE_PROVENANCE.md",
+      "path": "004_MATRIX_AND_PROVENANCE/004.09_SOURCE_IMAGE_PROVENANCE.md",
+      "status": "PROVENANCE_UPDATED"
     }
   ],
-  "status": "NOT_STARTED — content migration, reconciliation and tests remain in the master TODO."
+  "status": "PURE_MOVE_COMPLETE; OWNER_PATH_AND_IDENTITIES_UPDATED; IMAGE_SHA256_RECOMPUTATION_AND INDEPENDENT SOURCE VERIFICATION NOT_TESTED"
 }
