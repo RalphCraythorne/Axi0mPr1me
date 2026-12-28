@@ -30,16 +30,16 @@
       "reason": "No project foundation/history file changed."
     },
     "001": {
-      "status": "FOLLOW_UP_PR_REQUIRED",
-      "reason": "Item001 register/crosswalk update is separately linked in PR #176."
+      "status": "NOT_AFFECTED",
+      "reason": "No Item001 file changes are bundled in this Item006 PR; the register/crosswalk follow-up is tracked separately in PR #176."
     },
     "002": {
       "status": "NOT_AFFECTED",
       "reason": "Process rules will be changed in the separate Item002 owner PR."
     },
     "005": {
-      "status": "FOLLOW_UP_PR_REQUIRED",
-      "reason": "Item005 process and decision register changes are separately linked in PR #177."
+      "status": "NOT_AFFECTED",
+      "reason": "No Item005 file changes are bundled in this Item006 PR; the process/decision-register follow-up is tracked separately in PR #177."
     },
     "006": {
       "status": "UPDATED",
