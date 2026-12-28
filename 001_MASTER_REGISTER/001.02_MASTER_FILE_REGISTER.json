@@ -3345,6 +3345,49 @@
       "source_branch": "item/003-master-system-specification",
       "status": "PENDING_PR_ITEM003_MERGE_AND_READBACK",
       "notes": "Requirements register moved from former 003.02 path."
+    },
+    {
+      "file_id": "002.08",
+      "path": "002_PROJECT_INSTRUCTIONS/002.08_ARCHIVE_REF_SNAPSHOT.json",
+      "blob_sha": "7215b652661e56ceef6da317a35876c3676972f8",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "status": "PENDING_PR181_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "002.09",
+      "path": ".github/workflows/002.09_ARCHIVE_REF_TAGGER.yml",
+      "blob_sha": "c40d747dbaa90c44c9c164dc6bbab0f1448679ea",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "path_exception": true,
+      "status": "PENDING_PR181_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "002.10",
+      "path": "002_PROJECT_INSTRUCTIONS/002.10_REPOSITORY_HISTORY_VALIDATOR.md",
+      "blob_sha": "f9a232ca3b93d3c7d4a1201f4e72444a555839d4",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "status": "PENDING_PR181_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "002.11",
+      "path": ".github/workflows/002.11_HISTORY_AUDIT.yml",
+      "blob_sha": "94a717a3e9cd743952e61e0519c3a3f42359ff0f",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "path_exception": true,
+      "status": "PENDING_PR181_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "002.12",
+      "path": "evidence/change_control/CHG-057-item-002-history-validator.json",
+      "blob_sha": "8a9f62a4bd0632a4d794cea3fcadcc75116b318a",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "path_exception": true,
+      "status": "PENDING_PR181_MERGE_AND_READBACK"
     }
   ],
   "pending_merge_files_status": "PENDING_PR180; NOT_COUNTED AS CURRENT_MAIN_BLOB; UPDATE CURRENT_TREE_FILES ONLY AFTER MAIN MERGE READBACK",
@@ -3359,7 +3402,9 @@
       "owner_branch": "item/002-project-instructions",
       "candidate_branch_head": "2a3427c09fd2499a1ffc2068d4530244385a5351",
       "source_pr": 181,
-      "status": "PENDING_PR181_MERGE_AND_POST_MERGE_READBACK"
+      "status": "PENDING_PR181_MERGE_AND_READBACK",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions"
     },
     {
       "file_id": "002.03",
