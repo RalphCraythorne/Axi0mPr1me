@@ -1,0 +1,37 @@
+{
+  "item": "037",
+  "name": "DEPLOYMENT_AND_PACKAGING",
+  "branch": "item/037-deployment-and-packaging",
+  "folder": "DEPLOYMENT_AND_PACKAGING",
+  "ownership_rule": "Only this branch owns Item 037 files.",
+  "purpose": "Build/package design, the single root pyproject.toml, requirements and install scripts.",
+  "subfolder_policy": "Plain grouping names only; every file inside the subfolder still has an item-specific file ID registered in 001.02.",
+  "file_identifier_rule": "037.FF — two-digit serial while below 100 files; never reused",
+  "planned_files": [
+    {
+      "file_id": "037.01",
+      "filename": "PACKAGING_DESIGN.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "037.02",
+      "filename": "pyproject.toml",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "037.03",
+      "filename": "requirements.txt",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "037.04-NN",
+      "filename": "install_scripts/",
+      "path_exception": false,
+      "status": "ALLOCATE_UNIQUE_ID_FOR_EACH_CONCRETE_FILE"
+    }
+  ],
+  "status": "NOT_STARTED — see Item 006 master TODO."
+}
