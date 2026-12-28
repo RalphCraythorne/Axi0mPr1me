@@ -3636,7 +3636,10 @@
       "file_count": 5,
       "blob_sha_preservation": true,
       "status": "PENDING_ITEM004_PR"
-    }
+    },
+    "item004_pending_file_map_count": 5,
+    "item004_pending_file_map_status": "PENDING_ITEM004_PR_AND_MAIN_READBACK",
+    "chg062_manifest_id": "001.06"
   },
   "fixed_path_exceptions": [
     {
@@ -4925,6 +4928,16 @@
   ],
   "reserved_file_allocations": [
     {
+      "file_id": "001.06",
+      "path": "evidence/change_control/CHG-062-item-001-item004-pathmap.json",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "purpose": "Exact PR manifest for Item004 path/blob promotion follow-up",
+      "change_id": "CHG-062",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_PR"
+    },
+    {
       "file_id": "004.10",
       "path": "evidence/change_control/CHG-061-item-004-matrix-provenance-migration.json",
       "owning_item": "004",
@@ -4995,6 +5008,13 @@
       "source_blob_sha": "e01f291370ff6995a4692980fcfcd417a3ddb01e",
       "source_pr": "Item004 PR",
       "status": "PENDING_ITEM004_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "001.06",
+      "path": "evidence/change_control/CHG-062-item-001-item004-pathmap.json",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "status": "PENDING_ITEM001_FOLLOWUP_PR"
     }
   ],
   "pending_source_retirements": [
