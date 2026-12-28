@@ -1199,7 +1199,7 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": null,
-      "size_bytes": 183695,
+      "size_bytes": 183705,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Self-hash excluded; candidate register blob identity is recorded by GitHub tree read-back.",
       "blob_sha_status": "SELF_HASH_EXCLUDED"
@@ -2751,8 +2751,8 @@
       "file_id": "001.16",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "7f1c1563fbf5519c8d1b50cc6f96d5f96688f2de",
-      "size_bytes": 11287,
+      "blob_sha": "d8c983059e1aa821a79c3082811b0980c7322c88",
+      "size_bytes": 11171,
       "status": "PR_A_PENDING_MERGE",
       "path_exception": true,
       "next_action": "PR A manifest; CHG-069 allocation pending Item005 decision in PR #189."
@@ -4558,7 +4558,7 @@
       "purpose": "Item001 live file and branch register refresh manifest",
       "change_id": "CHG-065",
       "path_exception": true,
-      "status": "RESERVED_FOR_THIS_PR"
+      "status": "CURRENT_MAIN_READBACK_VERIFIED"
     },
     {
       "file_id": "001.14",
