@@ -105,12 +105,12 @@
         "status": "OPEN_PENDING_MERGE"
       }
     },
-    "item041_change_control": "PENDING",
+    "item041_change_control": "SUCCESS",
     "item041_required_platforms": [
       "ubuntu-latest",
       "windows-latest"
     ],
-    "item041_macos": "NOT_REQUIRED_FROM_2026-12-28_OWNER_DIRECTION",
+    "item041_macos": "NOT_REQUIRED_FROM_2026-12-28_OWNER_DIRECTION; NO JOB EMITTED ON CURRENT HEAD",
     "item041_previous_head_three_platform_results": {
       "head_sha": "69236c7137c215c35d8d5b961d1942cd0da41601",
       "change_control_run": 52219876974,
@@ -121,7 +121,21 @@
         "windows-latest",
         "macos-latest"
       ],
-      "scope": "Historical only; does not define future required platform coverage."
+      "scope": "Historical exact-head evidence only; not the future required platform matrix."
+    },
+    "item041_change_control_job": 161582296011,
+    "item041_required_platforms_result": "SUCCESS",
+    "item041_stest_jobs": {
+      "ubuntu": {
+        "job_id": 161582296338,
+        "conclusion": "SUCCESS"
+      },
+      "windows": {
+        "job_id": 161582295953,
+        "conclusion": "SUCCESS",
+        "powershell_51_parser": "PASS",
+        "item001_register_path_check": "PASS"
+      }
     }
   },
   "side_effects": [
