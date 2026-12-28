@@ -1038,7 +1038,7 @@
       "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
     }
   ],
-  "register_state": "CANDIDATE_RECONCILED_161_BLOBS_PENDING_PR_AND_POST_MERGE_READBACK",
+  "register_state": "CANDIDATE_RECONCILED_161_BLOBS_WITH_36_BRANCH_TREE_AUDIT_PENDING_MERGE_READBACK",
   "live_main_snapshot": {
     "branch": "main",
     "commit": "577b72380cd016c43a5d31d457c04e371b15a6bc",
@@ -1163,7 +1163,7 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": null,
-      "size_bytes": 135312,
+      "size_bytes": 135338,
       "status": "CANONICAL",
       "next_action": "KEEP; self blob SHA intentionally not embedded. Verify from post-merge Git tree.",
       "candidate_target_file_id": null,
@@ -1175,8 +1175,8 @@
       "file_id": "001.03",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "a7d0a98a7b9183fbd5495c0c1c014cbc2f615847",
-      "size_bytes": 41438,
+      "blob_sha": "0881c7985a4ee94489c75b537658c6e65dadf5ee",
+      "size_bytes": 72058,
       "status": "CANONICAL",
       "next_action": "KEEP",
       "candidate_target_file_id": null,
@@ -1445,8 +1445,8 @@
       "file_id": "006.02",
       "owning_item": "006",
       "owning_branch": "item/006-program-status-and-todo",
-      "blob_sha": "665af9ebe5763273e37a116f7385c02d3a1bdabe",
-      "size_bytes": 17541,
+      "blob_sha": "5f59c24dc28770b632cf6a3d94891dac7600a283",
+      "size_bytes": 18352,
       "status": "CANONICAL",
       "next_action": "KEEP",
       "candidate_target_file_id": null,
@@ -2988,14 +2988,14 @@
       "status": "PASS_CANDIDATE_TREE",
       "base_main_commit": "577b72380cd016c43a5d31d457c04e371b15a6bc",
       "candidate_branch": "item/001-master-register",
-      "candidate_head_before_register_update": "9959ec9b10ffc8c62afc51925c2b4605c5fcb8b2",
-      "candidate_tree_sha": "926e3423f8fb213d18efd9bb28a8e65563747bc7",
+      "candidate_head_before_register_update": "4832c0932f8194feb7016fdabb905ac7a21d843b",
+      "candidate_tree_sha": "6bc1864b2428e208e56b9f087dd870fc6a4e4a03",
       "tree_entries": 225,
       "blob_entries": 161,
       "register_rows": 161,
       "unique_file_ids": 161,
       "duplicate_file_ids": [],
-      "note": "Verified from the candidate branch recursive Git tree. The master-register self blob SHA is intentionally excluded. Post-merge main read-back remains mandatory."
+      "note": "Exact current candidate tree path/blob mapping before this 001.02 update; self-blob excluded, post-merge read-back mandatory."
     }
   },
   "fixed_path_exceptions": [
@@ -3165,11 +3165,11 @@
   ],
   "candidate_branch_snapshot": {
     "branch": "item/001-master-register",
-    "candidate_head_before_register_update": "9959ec9b10ffc8c62afc51925c2b4605c5fcb8b2",
-    "tree_sha": "926e3423f8fb213d18efd9bb28a8e65563747bc7",
+    "candidate_head_before_register_update": "4832c0932f8194feb7016fdabb905ac7a21d843b",
+    "tree_sha": "6bc1864b2428e208e56b9f087dd870fc6a4e4a03",
     "recursive_tree_complete": true,
     "tree_entry_count": 225,
     "blob_count": 161,
-    "snapshot_note": "Exact Item 001 candidate tree read before updating 001.02. This register update changes its own blob, so final PR/main read-back is required."
+    "snapshot_note": "Exact current candidate branch snapshot read immediately before the refreshed 001.02 commit. The 001.02 self blob SHA is intentionally not embedded. Post-merge main read-back is mandatory."
   }
 }
