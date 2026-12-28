@@ -109,7 +109,7 @@
     "001": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
       "branch": "item/001-master-register-correction",
-      "head_sha": "44a963f2aa9dbe7211b0e908987e88431ba7868d"
+      "head_sha": "422e62d3c8c7d648b748cfcb3ebf4385853439ce"
     },
     "005": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/177",
@@ -214,7 +214,10 @@
     "history_finding": "First current-main commit fails; first fault commit d367726dcbd1d6399b6894c2da0810694178aba8; clean replay baseline empty tree.",
     "main_ruleset": "JSON PREPARED; OWNER IMPORT/READBACK NOT_TESTED",
     "owner_review": "OWNER_DIRECTED; INDEPENDENT_REVIEW_NOT_DONE",
-    "production_qualification": "NOT_QUALIFIED"
+    "production_qualification": "NOT_QUALIFIED",
+    "item001_candidate_branch_head": "422e62d3c8c7d648b748cfcb3ebf4385853439ce",
+    "item005_candidate_branch_head": "fe1bd4db2731ce9b86c53286e378c83b305aabe2",
+    "item002_submitted_head": "61adbf1aaf9a1d67e5a4562c95188b061379e8ce"
   },
   "side_effects": [
     "Creates the 11 named stage runner scripts. Each requires PowerShell 7, records the exact environment, invokes the reusable validator and saves a receipt and raw output under the local artifacts directory.",
