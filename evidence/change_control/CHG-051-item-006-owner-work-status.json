@@ -1,0 +1,107 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-051",
+  "project_id": "AXIOMPRIME",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "item/006-program-status-and-todo-correction",
+  "base_commit": "577b72380cd016c43a5d31d457c04e371b15a6bc",
+  "declared_changed_paths": [
+    "006_PROGRAM_STATUS_AND_TODO/006.01_CAPABILITY_ASSESSMENT.md",
+    "006_PROGRAM_STATUS_AND_TODO/006.02_MASTER_TODO_LIST.md",
+    "006_PROGRAM_STATUS_AND_TODO/006.03_RELEASE_GATES.md",
+    "006_PROGRAM_STATUS_AND_TODO/006.04_MISSING_INPUTS_REGISTER.csv",
+    "evidence/change_control/CHG-051-item-006-owner-work-status.json"
+  ],
+  "files_read": [
+    "006.00_PROJECT_REGISTER.json",
+    "006.01_CAPABILITY_ASSESSMENT.md",
+    "006.02_MASTER_TODO_LIST.md",
+    "006.03_RELEASE_GATES.md",
+    "006.04_MISSING_INPUTS_REGISTER.csv",
+    "PR #173 and PRs #175–#177 exact-head CI read-backs",
+    "main ruleset 30653722 read-back"
+  ],
+  "change_summary": "Refresh Item006 master TODO, capability assessment, release gates and missing-input register with current owner-directed work, exact PR-head CI evidence and blockers.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No project foundation/history file changed."
+    },
+    "001": {
+      "status": "FOLLOW_UP_PR_REQUIRED",
+      "reason": "Item001 register/crosswalk update is separately linked in PR #176."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "Process rules will be changed in the separate Item002 owner PR."
+    },
+    "005": {
+      "status": "FOLLOW_UP_PR_REQUIRED",
+      "reason": "Item005 process and decision register changes are separately linked in PR #177."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "This PR updates capability assessment, master TODO, release gates and missing-input register."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No application-core file changed."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No record-model contract changed."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No engine contract changed."
+    },
+    "042": {
+      "status": "UPDATED",
+      "reason": "CHG-051 is the change-control manifest."
+    }
+  },
+  "register_followups": {
+    "001": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
+      "branch": "item/001-master-register-correction",
+      "head_sha": "9fe53812fbcc0a7820d31677f718fc7152cc555b"
+    },
+    "005": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/177",
+      "branch": "item/005-change-and-review-control-correction",
+      "head_sha": "98acd85490a78e5dcc4416198a36bae3dc38bbb3"
+    }
+  },
+  "validation": {
+    "main_head": "577b72380cd016c43a5d31d457c04e371b15a6bc",
+    "item041_head": "69236c7137c215c35d8d5b961d1942cd0da41601",
+    "item041_change_control_run": 52219876974,
+    "item041_stest_run": 52219876968,
+    "item041_all_platforms": "SUCCESS",
+    "item001_head": "9fe53812fbcc0a7820d31677f718fc7152cc555b",
+    "item001_change_control_run": 52219740572,
+    "item001_change_control": "SUCCESS",
+    "item005_head": "98acd85490a78e5dcc4416198a36bae3dc38bbb3",
+    "item005_change_control_run": 52220255337,
+    "item005_change_control": "FAILURE",
+    "item005_failure": "Companion record requires status and reason: 001",
+    "ruleset": "FAIL_MISCONFIGURED_WRITE_BLOCKED",
+    "owner_review": "PENDING_NON_AUTHOR_REVIEW",
+    "specification_ratification": "NOT_RATIFIED",
+    "runtime_qualification": "NOT_QUALIFIED",
+    "this_pr_change_control": "PENDING_EXACT_HEAD_CI"
+  },
+  "side_effects": [
+    "Refreshes Item006 TODO and capability status using exact GitHub evidence.",
+    "Records successful Item041 exact-head CI and the old-base Item005 exact-head failure.",
+    "Adds open tasks for 0030 traceability, legacy dispositions, unified tests, owner review, ruleset configuration and archive tags."
+  ],
+  "limitations": [
+    "No main merge, tag creation, branch deletion or specification ratification is performed.",
+    "PR #177 exact-head change-control failure is due to the current main validator not accepting FOLLOW_UP_PR_REQUIRED; rerun after Item041 is approved and merged.",
+    "Ruleset write, non-author review and annotated tag write remain blocked.",
+    "PR #175 STEST is the legacy harness, not the requested unified conformance suite."
+  ]
+}
