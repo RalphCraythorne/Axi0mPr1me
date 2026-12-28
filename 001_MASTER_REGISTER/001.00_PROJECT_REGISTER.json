@@ -8,20 +8,42 @@
   "canonical_files": [
     {
       "file_id": "001.01",
-      "filename": "001.01_NUMBERING_AND_NAMING_STANDARD.md"
+      "filename": "001.01_NUMBERING_AND_NAMING_STANDARD.md",
+      "status": "ACTIVE_17_ITEM_AUTHORITY"
     },
     {
       "file_id": "001.02",
-      "filename": "001.02_MASTER_FILE_REGISTER.json"
+      "filename": "001.02_MASTER_FILE_REGISTER.json",
+      "status": "LIVE_187_BLOB_SNAPSHOT_AND_OWNER_ID_MAP"
     },
     {
       "file_id": "001.03",
-      "filename": "001.03_BRANCH_REGISTER.json"
+      "filename": "001.03_BRANCH_REGISTER.json",
+      "status": "96_REF_SNAPSHOT_AND_17_TARGET_BRANCHES"
     },
     {
       "file_id": "001.04",
-      "filename": "001.04_CROSSWALK_OLD_TO_NEW.json"
+      "filename": "001.04_CROSSWALK_OLD_TO_NEW.json",
+      "status": "BINDING_43_ITEM_AND_BRANCH_OWNER_CROSSWALK"
+    },
+    {
+      "file_id": "001.05",
+      "filename": "CHG-049-item-001-register-refresh.json",
+      "path": "evidence/change_control/CHG-049-item-001-register-refresh.json",
+      "path_exception": true,
+      "status": "PR_MANIFEST_PENDING"
     }
   ],
-  "status": "FOUNDATION_MERGED; REGISTER_REFRESH_REQUIRED"
+  "status": "17_ITEM_LAYOUT_REGISTER_REFRESHED; 187 LIVE BLOBS HAVE UNIQUE TARGET-OWNER IDS; EXACT 96-REF BRANCH SNAPSHOT RECORDED; PHYSICAL MIGRATION AND PER-FILE DISPOSITIONS PENDING",
+  "owner_authority_date": "2026-12-28",
+  "target_layout": {
+    "main_items": 17,
+    "first_item": "000",
+    "last_item": "016",
+    "permanent_item_branches": 17,
+    "total_branches_in_final_state": 18,
+    "old_interim_43_item_ids": "Retired as live owner IDs; retained in crosswalk only."
+  },
+  "last_change": "CHG-049",
+  "last_change_summary": "Replace the interim 43-item/44-branch model with the owner-binding 17-item/18-branch model; refresh exact 187-blob file register, 96-ref branch snapshot and all old owner crosswalks."
 }
