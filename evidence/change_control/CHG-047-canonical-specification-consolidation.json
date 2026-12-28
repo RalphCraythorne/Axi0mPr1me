@@ -65,7 +65,7 @@
     "independent_technical_review": "NOT_TESTED",
     "owner_ratification": "PENDING_OWNER_REVIEW",
     "requirements_register_unique_ids": true,
-    "change_control_followup": "PENDING_PR_CI_AND_READBACK",
+    "change_control_followup": "PASS_CI",
     "original_pr_173_change_control": {
       "run_id": 52199128823,
       "job_id": 161416569114,
@@ -76,6 +76,13 @@
         "Numbered file change requires Item 001 update"
       ],
       "merged_despite_failure": true
+    },
+    "corrective_pr_174": {
+      "head_sha": "5f4b4cb5a1c1923edab2b83782fd71f38f7e124d",
+      "run_id": 52215915574,
+      "conclusion": "SUCCESS",
+      "non_author_review": "NOT_PRESENT",
+      "merge_status": "OPEN_NOT_MERGED"
     }
   },
   "side_effects": [
@@ -92,7 +99,8 @@
     "003.02 requirement-to-owner/code/test/evidence traceability remains incomplete.",
     "Runtime implementation, package build, full tests and production qualification are not performed.",
     "Archive tag creation and old branch deletion remain blocked.",
-    "Register and branch-head values are a pre-merge snapshot and require post-merge GitHub read-back."
+    "Register and branch-head values are a pre-merge candidate snapshot and require post-merge GitHub read-back.",
+    "PR #174 has passing change-control but no non-author review; it remains open, not merged."
   ],
   "mssv_traceability": {
     "specification_path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MASTER_SYSTEM_SPECIFICATION.md",
@@ -124,16 +132,23 @@
   "corrective_followup": {
     "branch": "item/001-master-register",
     "base_commit": "577b72380cd016c43a5d31d457c04e371b15a6bc",
+    "pr_number": 174,
+    "pr_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/174",
+    "head_sha": "5f4b4cb5a1c1923edab2b83782fd71f38f7e124d",
     "paths": [
-      ".github/workflows/repository-change-control.yml",
       "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
       "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
       "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
       "006_PROGRAM_STATUS_AND_TODO/006.01_CAPABILITY_ASSESSMENT.md",
       "006_PROGRAM_STATUS_AND_TODO/006.02_MASTER_TODO_LIST.md",
       "006_PROGRAM_STATUS_AND_TODO/006.03_RELEASE_GATES.md",
+      ".github/workflows/repository-change-control.yml",
       "evidence/change_control/CHG-047-canonical-specification-consolidation.json"
     ],
-    "status": "PENDING_PR_CI_AND_POST_MERGE_REGISTER_READBACK"
+    "status": "PASS_CI_PENDING_NON_AUTHOR_REVIEW_AND_POST_MERGE_READBACK",
+    "latest_change_control_run_id": 52215915574,
+    "latest_change_control_conclusion": "SUCCESS",
+    "independent_review_count": 0,
+    "merge_status": "OPEN_NOT_MERGED"
   }
 }
