@@ -8,24 +8,48 @@
   "canonical_files": [
     {
       "file_id": "005.01",
-      "filename": "005.01_CHANGE_AND_WHY_REGISTER.md"
+      "filename": "005.01_CHANGE_AND_WHY_REGISTER.md",
+      "status": "CANONICAL"
     },
     {
       "file_id": "005.02",
-      "filename": "005.02_REVIEW_INSTRUCTIONS.md"
+      "filename": "005.02_REVIEW_INSTRUCTIONS.md",
+      "status": "PLANNED"
     },
     {
       "file_id": "005.03",
-      "filename": "005.03_REVIEW_REGISTER.md"
-    },
-    {
-      "file_id": "005.04",
-      "filename": "005.04_OWNER_DECISION_REGISTER.csv"
+      "filename": "005.03_REVIEW_REGISTER.md",
+      "status": "PLANNED"
     },
     {
       "file_id": "005.05",
-      "filename": "005.05_CHANGE_ID_ALLOCATION.csv"
+      "filename": "005.05_CHANGE_ID_ALLOCATION.csv",
+      "status": "CANONICAL"
+    },
+    {
+      "file_id": "005.06",
+      "filename": "005.06_OWNER_DECISION_REGISTER.csv",
+      "status": "CANONICAL_PENDING_PR_REVIEW"
+    },
+    {
+      "file_id": "005.07",
+      "filename": "CHG-050-item-005-owner-decisions.json",
+      "path": "evidence/change_control/CHG-050-item-005-owner-decisions.json",
+      "path_exception": true,
+      "status": "CHANGE_CONTROL_MANIFEST"
     }
   ],
-  "status": "CHANGE_BASELINE_CREATED; REVIEW_MIGRATION_PENDING"
+  "status": "OWNER_DECISION_REGISTER_CONSOLIDATED; SOURCE_COPY_REMOVAL_AND_POST_MERGE_REGISTER_READBACK_PENDING",
+  "legacy_source_files": [
+    {
+      "file_id": "005.04",
+      "path": "docs/phase2/OPEN_DECISION_REGISTER.csv",
+      "blob_sha": "d65be1d200db3b672f439846e2651c8981c2abe5",
+      "size_bytes": 2087,
+      "destination_file_id": "005.06",
+      "destination_path": "005_CHANGE_AND_REVIEW_CONTROL/005.06_OWNER_DECISION_REGISTER.csv",
+      "status": "CONTENT_MERGED_IN_CANDIDATE; DELETE_SOURCE_PATH_IN_THIS_PR",
+      "disposition": "MERGE_13_LEGACY_DECISIONS_WITH_SOURCE_IDS_PRESERVED; RETIRE_ID_005.04_ONLY_AFTER_POST_MERGE_READBACK"
+    }
+  ]
 }
