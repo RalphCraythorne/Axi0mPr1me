@@ -1,0 +1,422 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-049",
+  "project_id": "AXIOMPRIME",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "item/001-master-register-correction",
+  "base_commit": "577b72380cd016c43a5d31d457c04e371b15a6bc",
+  "declared_changed_paths": [
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+    "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
+    "001_MASTER_REGISTER/001.04_CROSSWALK_OLD_TO_NEW.json",
+    "evidence/change_control/CHG-049-item-001-register-snapshot-and-legacy-crosswalk.json"
+  ],
+  "files_read": [
+    "001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md",
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+    "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
+    "001_MASTER_REGISTER/001.04_CROSSWALK_OLD_TO_NEW.json",
+    "003.01 / 003.02 live specification and requirements register",
+    "36 non-item branch refs and 33 unique tree snapshots",
+    "005.04 DRAFT owner decision register source prepared for Item005 PR",
+    "PR #173 historical change-control FAIL"
+  ],
+  "change_summary": "Item001 exact main tree register refresh, complete old-branch archive tag target plan, branch inventory refresh, and crosswalk from legacy component scaffolds/prototype lineages to existing owner items with evidence-based draft dispositions.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "Project foundation is not changed."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Refresh current file inventory, branch refs, old-source crosswalk and archive-tag target plan."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "Project instructions are unchanged."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "Decision proposals remain on the Item005 owner branch PR."
+    },
+    "006": {
+      "status": "NOT_AFFECTED",
+      "reason": "Progress status is recorded in the source register; Item006 tasks remain in a separate owner PR."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No runtime application file is changed."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No record model contract is changed."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No engine contract is changed."
+    },
+    "042": {
+      "status": "UPDATED",
+      "reason": "This CHG-049 change manifest records the register snapshot and its unresolved limitations."
+    }
+  },
+  "validation": {
+    "main_recursive_tree": "PENDING_CANDIDATE_CI",
+    "main_blob_count": 161,
+    "file_register_rows": 161,
+    "unique_file_ids": 161,
+    "all_live_paths_allocated": true,
+    "all_blob_shas_refreshed_from_main": true,
+    "old_branch_refs": 36,
+    "old_branch_unique_trees": 33,
+    "deduplicated_path_blob_pairs": 305,
+    "archive_tag_target_list": 36,
+    "archive_tag_creation": "NOT_CREATED_TOOL_BLOCKED",
+    "branch_content_review": "PARTIAL_STATIC_CODE_TRIAGE_ONLY",
+    "non_code_source_review": "NOT_DONE",
+    "owner_review": "PENDING_NON_AUTHOR_REVIEW",
+    "post_merge_readback": "PENDING"
+  },
+  "side_effects": [
+    "Refreshes 001.02 from exact main tree paths, current blob SHAs and sizes; self hash is deliberately omitted.",
+    "Refreshes 001.03 from exact GitHub branch refs and records archive/<old-branch-name> annotated-tag target SHAs for all 36 additional branches.",
+    "Updates 001.04 with DRAFT crosswalk decisions for 044–049 scaffolds and 050–056 prototype lineages.",
+    "Does not create tags, delete branches, merge source code, or promote any prototype."
+  ],
+  "limitations": [
+    "Tag creation is authorized but unavailable through the installed GitHub write actions; exact tag targets are recorded, no tags created or verified.",
+    "Semantic review and dispositions for 233 non-code unique blobs remain open.",
+    "All 305 old-branch path/blob pairs still require exactly one final disposition in 039.04.",
+    "Thirty-eight legacy main source files remain pending 039.04 disposition.",
+    "PCO/DRME findings are draft evidence-backed DROP-for-purpose decisions; no code is adopted.",
+    "Owner review and post-merge read-back remain pending."
+  ],
+  "archive_tag_plan": [
+    {
+      "branch": "archive/source-corpus",
+      "recorded_head_sha": "e8d162b2b29a004c86616d4176e54c9268a7d933",
+      "tag_name": "archive/archive/source-corpus",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "integration-20261226",
+      "recorded_head_sha": "585bbd8f73e0a8cd25ea746a77a8a5e63e116f1a",
+      "tag_name": "archive/integration-20261226",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "phase/01-application-skeleton",
+      "recorded_head_sha": "c0db4d72a3d7916b6e5d93666fd826a1acfe3421",
+      "tag_name": "archive/phase/01-application-skeleton",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "phase/02-record-ledger",
+      "recorded_head_sha": "dcff4cea284f018d1bb856d5b3dffdcb5e14b845",
+      "tag_name": "archive/phase/02-record-ledger",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "project/10-prime",
+      "recorded_head_sha": "6b64592e541fd6f6a2582b4e3449ce2acc0dbdef",
+      "tag_name": "archive/project/10-prime",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "project/10-prime-39",
+      "recorded_head_sha": "801cba44c894e6916b4eec664423b4adbbf1903f",
+      "tag_name": "archive/project/10-prime-39",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "project/action",
+      "recorded_head_sha": "f2f29e8d7a481af2563e4ff540d4be98c99eaf96",
+      "tag_name": "archive/project/action",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "project/arc-orchestrator",
+      "recorded_head_sha": "7c65c8a37b7805d88f3a84bb7225d269fabeb736",
+      "tag_name": "archive/project/arc-orchestrator",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "project/cog2",
+      "recorded_head_sha": "1d8abb1b4763f655643b89e9bcf761e99410904c",
+      "tag_name": "archive/project/cog2",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "project/data-memory-provenance",
+      "recorded_head_sha": "7fbdedf6afaf40c2e74b2b68cddab1fd9c7daa7e",
+      "tag_name": "archive/project/data-memory-provenance",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "project/drme-workbench",
+      "recorded_head_sha": "ee1280117fe3a9bc1acb88324f34694dc4fa753e",
+      "tag_name": "archive/project/drme-workbench",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "project/evidence-trust-security",
+      "recorded_head_sha": "8dea04ba11635ae0bc4dd11ca256ac3bb9460f17",
+      "tag_name": "archive/project/evidence-trust-security",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "project/input-reasoning-workbench",
+      "recorded_head_sha": "96261364faaffd8606ca4801f7ece0012c299d42",
+      "tag_name": "archive/project/input-reasoning-workbench",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "project/m2m",
+      "recorded_head_sha": "aba53e7b1caef79bdd80df6c0c15ececdca266a5",
+      "tag_name": "archive/project/m2m",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "project/pco-integrity-suite",
+      "recorded_head_sha": "c1d70ad9951d08af9d2152ef5f40b4b4d4bba400",
+      "tag_name": "archive/project/pco-integrity-suite",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "project/prime-runtime-core",
+      "recorded_head_sha": "d9c5b4607749761f9a97b6816421f552c2b4288e",
+      "tag_name": "archive/project/prime-runtime-core",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "project/semantic-tester",
+      "recorded_head_sha": "c144948b94992fe1237c3314ac428d944131b957",
+      "tag_name": "archive/project/semantic-tester",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "spec/mssv-next",
+      "recorded_head_sha": "e8d162b2b29a004c86616d4176e54c9268a7d933",
+      "tag_name": "archive/spec/mssv-next",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "work/axiomprime/001-register-reorg-20261226",
+      "recorded_head_sha": "61df77b3cedc8047d70ff8c0d995021e1cd3426f",
+      "tag_name": "archive/work/axiomprime/001-register-reorg-20261226",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "work/axiomprime/020-021-publication-reconciliation-20261226",
+      "recorded_head_sha": "61557616ba7f39371c36017f4f1d2ad1c936b279",
+      "tag_name": "archive/work/axiomprime/020-021-publication-reconciliation-20261226",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "work/axiomprime/043-audit-register-reconciliation-20261227",
+      "recorded_head_sha": "ad78d5f7383bac0cd6fc2c4e403edeea486fcc35",
+      "tag_name": "archive/work/axiomprime/043-audit-register-reconciliation-20261227",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "work/axiomprime/044-folder-removal-governance-record-20261227",
+      "recorded_head_sha": "e5f15846b2e6c83dd447f50c438673563bcd5625",
+      "tag_name": "archive/work/axiomprime/044-folder-removal-governance-record-20261227",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "work/axiomprime/044-project-creation-standard-20261226",
+      "recorded_head_sha": "e9ff03ed1c501252e13073f2e164ace70dd0bd70",
+      "tag_name": "archive/work/axiomprime/044-project-creation-standard-20261226",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "work/axiomprime/044-theory-one-register-phase-only-20261226",
+      "recorded_head_sha": "7837a8b4c1c0b29ca959327df9744f8dc7b2790b",
+      "tag_name": "archive/work/axiomprime/044-theory-one-register-phase-only-20261226",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "work/axiomprime/045-stest-required-check-coverage-governance-20261227",
+      "recorded_head_sha": "781325e44b167d35b550340aecc1b5b264214db4",
+      "tag_name": "archive/work/axiomprime/045-stest-required-check-coverage-governance-20261227",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "work/axiomprime/050-lineage-scope-clarification-20261226",
+      "recorded_head_sha": "402c9b5233c13fb69ffc0fc5b502195dab879add",
+      "tag_name": "archive/work/axiomprime/050-lineage-scope-clarification-20261226",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "work/axiomprime/051-acc-menu-consolidation-20261227",
+      "recorded_head_sha": "bd2e7f8b44588452014d22f5143388d83e34d2c6",
+      "tag_name": "archive/work/axiomprime/051-acc-menu-consolidation-20261227",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "work/axiomprime/052-stest-required-check-coverage-20261227",
+      "recorded_head_sha": "a784fe02868fbfb10559f30e9382a79ac9274c5a",
+      "tag_name": "archive/work/axiomprime/052-stest-required-check-coverage-20261227",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "work/axiomprime/architecture-restructure-20261226",
+      "recorded_head_sha": "64d5ddfb986dbe5869c3d98da0e5d930b638d9e4",
+      "tag_name": "archive/work/axiomprime/architecture-restructure-20261226",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "work/axiomprime/item-043-merge-record-20261225",
+      "recorded_head_sha": "333cbe449b409265392859ba4a6a6180c63fdfae",
+      "tag_name": "archive/work/axiomprime/item-043-merge-record-20261225",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "work/axiomprime/nine-architecture-requirements-investigation-20261225",
+      "recorded_head_sha": "fd714e00351197486b73926b6ef4952f20c0d4ad",
+      "tag_name": "archive/work/axiomprime/nine-architecture-requirements-investigation-20261225",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "work/axiomprime/phase2-canonical-serialization-remediation-20261225",
+      "recorded_head_sha": "8b42b16fd8ea340c86367cf5df9d87e7017158c8",
+      "tag_name": "archive/work/axiomprime/phase2-canonical-serialization-remediation-20261225",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2",
+      "recorded_head_sha": "5267694c75195c4d0950580996af941c44b78ace",
+      "tag_name": "archive/work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "work/axiomprime/project-consolidation-item-043-20261225",
+      "recorded_head_sha": "718c66481c4dc3f90fabc5ed890ebc7302ef5d63",
+      "tag_name": "archive/work/axiomprime/project-consolidation-item-043-20261225",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "work/prime-stest-merge-record-20261225",
+      "recorded_head_sha": "5c80edbda3f2aba17c19a15b666d8fe54ceab33c",
+      "tag_name": "archive/work/prime-stest-merge-record-20261225",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    },
+    {
+      "branch": "work/prime-stest-suite-v1-20261225",
+      "recorded_head_sha": "fd714e00351197486b73926b6ef4952f20c0d4ad",
+      "tag_name": "archive/work/prime-stest-suite-v1-20261225",
+      "tag_object_type": "annotated",
+      "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
+      "tag_target_sha_verification": "NOT_TESTED",
+      "tag_readback_sha": null
+    }
+  ]
+}
