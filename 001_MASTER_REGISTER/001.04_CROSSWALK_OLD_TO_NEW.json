@@ -870,7 +870,12 @@
       ],
       "decision": "MERGE_USEFUL_DESIGN_REQUIREMENTS_AND_ROUTE_MAP_INTO_SINGLE_ITEM030.01_CANONICAL_STANDARD; DO_NOT_CREATE_ITEM051; DO_NOT_IMPORT_UNVERIFIED_RUNTIME_CODE",
       "status": "CONTENT_CONSOLIDATED_ON_ITEM030_OWNER_BRANCH_PENDING_REVIEW_AND_MERGE",
-      "notes": "The legacy 051 source is an unnumbered root document from PR #39. Its current canonical content is held in 030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md on item/030-menu-acc-and-dagre. No runtime implementation has been moved. The source branch contains other files that still require individual MERGE/DUPLICATE/DROP disposition."
+      "notes": "The legacy 051 source is an unnumbered root document from PR #39. Its current canonical content is held in 030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md on item/030-menu-acc-and-dagre. No runtime implementation has been moved. The source branch contains other files that still require individual MERGE/DUPLICATE/DROP disposition.",
+      "target_file_id": "030.01",
+      "target_path": "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md",
+      "target_blob_sha": "f9daa57f8ff3ade34ed997ffac38e269e2d25a9d",
+      "target_pr_number": 180,
+      "target_merge_status": "OPEN_NOT_MERGED"
     }
   ],
   "archive_tag_plan": [
@@ -1197,6 +1202,28 @@
       "tag_creation_status": "NOT_CREATED_TOOL_BLOCKED",
       "tag_target_sha_verification": "NOT_TESTED",
       "tag_readback_sha": null
+    }
+  ],
+  "legacy_root_source_crosswalk": [
+    {
+      "source": "MAIN-ROOT-051-MENU-STANDARD",
+      "source_path": "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
+      "source_blob_sha": "cad52b47952eee3de7b931b66afbe076b30a84a5",
+      "source_file_id": "039.58",
+      "source_owner": "039",
+      "source_bytes": 29697,
+      "destination_file_id": "030.01",
+      "destination_path": "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md",
+      "destination_blob_sha": "f9daa57f8ff3ade34ed997ffac38e269e2d25a9d",
+      "destination_pr": 180,
+      "comparison": {
+        "old_main_line_count": 496,
+        "later_source_line_count": 867,
+        "old_main_nonblank_lines_absent_from_later_source": 0,
+        "result": "All old main root document lines are present in the later PR39 source; later source contains added ACC/DAGRE material. Destination 030.01 is derived from the later source and corrects ownership references."
+      },
+      "disposition": "REMOVE_LEGACY_ROOT_COPY_AFTER_PR180_MERGE; CONTENT_CONSOLIDATED_INTO_030.01; RETIRE_SOURCE_ID_039.58_AFTER_READBACK",
+      "status": "PENDING_PR180_MERGE_AND_POST_MERGE_READBACK"
     }
   ]
 }
