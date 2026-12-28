@@ -66,12 +66,12 @@
     "001": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
       "branch": "item/001-master-register-correction",
-      "head_sha": "a14cf9d0bbce4eaa543428a2d820b2d6a08fdc73"
+      "head_sha": "ede913f0a84b35dd5fb9065be432c837ccdc8868"
     },
     "006": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/178",
       "branch": "item/006-program-status-and-todo-correction",
-      "head_sha": "2ff4699f95978754e261dd5b045bc051a50af44c"
+      "head_sha": "ac884c700a508c263fbd709f8128d2ae3d59c376"
     },
     "039": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
@@ -108,7 +108,19 @@
       "Current cli.py blob 1085a1bd2f8848716f65d000ee6c2b5dd8d98729 exposes version/config/init/self-check only; not the PRIME-wide router.",
       "Item034 is the specialised STEST suite; Item030 owns PRIME-wide menu/ACC/DAGRE.",
       "PR #39 source's root Item051 file is not made canonical and is not added to main."
-    ]
+    ],
+    "register_followup_readback": {
+      "001": {
+        "branch": "item/001-master-register-correction",
+        "head_sha": "ede913f0a84b35dd5fb9065be432c837ccdc8868",
+        "status": "OPEN_PENDING_MERGE"
+      },
+      "006": {
+        "branch": "item/006-program-status-and-todo-correction",
+        "head_sha": "ac884c700a508c263fbd709f8128d2ae3d59c376",
+        "status": "OPEN_PENDING_MERGE"
+      }
+    }
   },
   "limitations": [
     "Independent technical review and owner approval are required before implementation.",
