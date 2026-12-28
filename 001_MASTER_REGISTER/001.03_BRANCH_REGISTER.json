@@ -599,22 +599,27 @@
     "correction_branches": [
       {
         "name": "item/001-master-register-correction",
-        "head_sha": "06a38dd17647914c7959ac056ae0745280cfa8c0"
+        "head_sha": "a14cf9d0bbce4eaa543428a2d820b2d6a08fdc73",
+        "status": "TEMPORARY_OWNER_CORRECTION_BRANCH; NOT_A_PERMANENT_ITEM_BRANCH"
       },
       {
         "name": "item/005-change-and-review-control-correction",
-        "head_sha": "20290e1607eb38ce5398e03e87192a635c14ff0f"
+        "head_sha": "e13c4a5753dfccb672bf392d1ee1285cce043c7f",
+        "status": "TEMPORARY_OWNER_CORRECTION_BRANCH; NOT_A_PERMANENT_ITEM_BRANCH"
       },
       {
         "name": "item/006-program-status-and-todo-correction",
-        "head_sha": "7dbae824cd064576827ea4bcf0f8b0228ff9e931"
+        "head_sha": "c7da019bd1fd59fdcb2951a61b30f95db77bfb53",
+        "status": "TEMPORARY_OWNER_CORRECTION_BRANCH; NOT_A_PERMANENT_ITEM_BRANCH"
       },
       {
         "name": "item/042-evidence-records-correction",
-        "head_sha": "a524b240aacbca357a201ef0f1335483ac0c3c20"
+        "head_sha": "0c1c352d0a12bdfd09ef8398c039368d213e2d0c",
+        "status": "TEMPORARY_OWNER_CORRECTION_BRANCH; NOT_A_PERMANENT_ITEM_BRANCH"
       }
     ],
-    "note": "Exact GitHub refs read immediately before updating the candidate Item 001 branch register. item/001-master-register-correction itself advances after this update; this is a pre-merge snapshot."
+    "note": "Exact 84-ref GitHub snapshot captured immediately before the Item001.03 self-update below. The Item001 correction branch head advances after this commit; all other refs in current_branches are exact read-back values at capture.",
+    "required_permanent_item_branches_present": true
   },
   "current_branches": [
     {
@@ -639,7 +644,7 @@
     },
     {
       "name": "item/001-master-register-correction",
-      "head_sha": "06a38dd17647914c7959ac056ae0745280cfa8c0",
+      "head_sha": "a14cf9d0bbce4eaa543428a2d820b2d6a08fdc73",
       "protected": false
     },
     {
@@ -664,7 +669,7 @@
     },
     {
       "name": "item/005-change-and-review-control-correction",
-      "head_sha": "20290e1607eb38ce5398e03e87192a635c14ff0f",
+      "head_sha": "e13c4a5753dfccb672bf392d1ee1285cce043c7f",
       "protected": false
     },
     {
@@ -674,7 +679,7 @@
     },
     {
       "name": "item/006-program-status-and-todo-correction",
-      "head_sha": "7dbae824cd064576827ea4bcf0f8b0228ff9e931",
+      "head_sha": "c7da019bd1fd59fdcb2951a61b30f95db77bfb53",
       "protected": false
     },
     {
@@ -859,13 +864,13 @@
     },
     {
       "name": "item/042-evidence-records-correction",
-      "head_sha": "a524b240aacbca357a201ef0f1335483ac0c3c20",
+      "head_sha": "0c1c352d0a12bdfd09ef8398c039368d213e2d0c",
       "protected": false
     },
     {
       "name": "main",
       "head_sha": "577b72380cd016c43a5d31d457c04e371b15a6bc",
-      "protected": false
+      "protected": true
     },
     {
       "name": "phase/01-application-skeleton",
@@ -875,16 +880,6 @@
     {
       "name": "phase/02-record-ledger",
       "head_sha": "dcff4cea284f018d1bb856d5b3dffdcb5e14b845",
-      "protected": false
-    },
-    {
-      "name": "project/10-prime",
-      "head_sha": "6b64592e541fd6f6a2582b4e3449ce2acc0dbdef",
-      "protected": false
-    },
-    {
-      "name": "project/10-prime-39",
-      "head_sha": "801cba44c894e6916b4eec664423b4adbbf1903f",
       "protected": false
     },
     {
@@ -943,8 +938,48 @@
       "protected": false
     },
     {
+      "name": "project/10-prime",
+      "head_sha": "6b64592e541fd6f6a2582b4e3449ce2acc0dbdef",
+      "protected": false
+    },
+    {
+      "name": "project/10-prime-39",
+      "head_sha": "801cba44c894e6916b4eec664423b4adbbf1903f",
+      "protected": false
+    },
+    {
       "name": "spec/mssv-next",
       "head_sha": "e8d162b2b29a004c86616d4176e54c9268a7d933",
+      "protected": false
+    },
+    {
+      "name": "work/axiomprime/architecture-restructure-20261226",
+      "head_sha": "64d5ddfb986dbe5869c3d98da0e5d930b638d9e4",
+      "protected": false
+    },
+    {
+      "name": "work/axiomprime/item-043-merge-record-20261225",
+      "head_sha": "333cbe449b409265392859ba4a6a6180c63fdfae",
+      "protected": false
+    },
+    {
+      "name": "work/axiomprime/nine-architecture-requirements-investigation-20261225",
+      "head_sha": "fd714e00351197486b73926b6ef4952f20c0d4ad",
+      "protected": false
+    },
+    {
+      "name": "work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2",
+      "head_sha": "5267694c75195c4d0950580996af941c44b78ace",
+      "protected": false
+    },
+    {
+      "name": "work/axiomprime/phase2-canonical-serialization-remediation-20261225",
+      "head_sha": "8b42b16fd8ea340c86367cf5df9d87e7017158c8",
+      "protected": false
+    },
+    {
+      "name": "work/axiomprime/project-consolidation-item-043-20261225",
+      "head_sha": "718c66481c4dc3f90fabc5ed890ebc7302ef5d63",
       "protected": false
     },
     {
@@ -995,36 +1030,6 @@
     {
       "name": "work/axiomprime/052-stest-required-check-coverage-20261227",
       "head_sha": "a784fe02868fbfb10559f30e9382a79ac9274c5a",
-      "protected": false
-    },
-    {
-      "name": "work/axiomprime/architecture-restructure-20261226",
-      "head_sha": "64d5ddfb986dbe5869c3d98da0e5d930b638d9e4",
-      "protected": false
-    },
-    {
-      "name": "work/axiomprime/item-043-merge-record-20261225",
-      "head_sha": "333cbe449b409265392859ba4a6a6180c63fdfae",
-      "protected": false
-    },
-    {
-      "name": "work/axiomprime/nine-architecture-requirements-investigation-20261225",
-      "head_sha": "fd714e00351197486b73926b6ef4952f20c0d4ad",
-      "protected": false
-    },
-    {
-      "name": "work/axiomprime/phase2-canonical-serialization-remediation-20261225",
-      "head_sha": "8b42b16fd8ea340c86367cf5df9d87e7017158c8",
-      "protected": false
-    },
-    {
-      "name": "work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2",
-      "head_sha": "5267694c75195c4d0950580996af941c44b78ace",
-      "protected": false
-    },
-    {
-      "name": "work/axiomprime/project-consolidation-item-043-20261225",
-      "head_sha": "718c66481c4dc3f90fabc5ed890ebc7302ef5d63",
       "protected": false
     },
     {
@@ -12101,23 +12106,23 @@
   "temporary_item_correction_branches": [
     {
       "name": "item/001-master-register-correction",
-      "head_sha": "06a38dd17647914c7959ac056ae0745280cfa8c0",
-      "status": "EXTRA_CORRECTION_BRANCH; RECONCILE_CONTENT_INTO_PERMANENT_BRANCH; THEN_RETIRE"
+      "head_sha": "a14cf9d0bbce4eaa543428a2d820b2d6a08fdc73",
+      "status": "TEMPORARY_OWNER_CORRECTION_BRANCH; NOT_A_PERMANENT_ITEM_BRANCH"
     },
     {
       "name": "item/005-change-and-review-control-correction",
-      "head_sha": "20290e1607eb38ce5398e03e87192a635c14ff0f",
-      "status": "EXTRA_CORRECTION_BRANCH; RECONCILE_CONTENT_INTO_PERMANENT_BRANCH; THEN_RETIRE"
+      "head_sha": "e13c4a5753dfccb672bf392d1ee1285cce043c7f",
+      "status": "TEMPORARY_OWNER_CORRECTION_BRANCH; NOT_A_PERMANENT_ITEM_BRANCH"
     },
     {
       "name": "item/006-program-status-and-todo-correction",
-      "head_sha": "7dbae824cd064576827ea4bcf0f8b0228ff9e931",
-      "status": "EXTRA_CORRECTION_BRANCH; RECONCILE_CONTENT_INTO_PERMANENT_BRANCH; THEN_RETIRE"
+      "head_sha": "c7da019bd1fd59fdcb2951a61b30f95db77bfb53",
+      "status": "TEMPORARY_OWNER_CORRECTION_BRANCH; NOT_A_PERMANENT_ITEM_BRANCH"
     },
     {
       "name": "item/042-evidence-records-correction",
-      "head_sha": "a524b240aacbca357a201ef0f1335483ac0c3c20",
-      "status": "EXTRA_CORRECTION_BRANCH; RECONCILE_CONTENT_INTO_PERMANENT_BRANCH; THEN_RETIRE"
+      "head_sha": "0c1c352d0a12bdfd09ef8398c039368d213e2d0c",
+      "status": "TEMPORARY_OWNER_CORRECTION_BRANCH; NOT_A_PERMANENT_ITEM_BRANCH"
     }
   ]
 }
