@@ -90,9 +90,9 @@
     }
   },
   "validation": {
-    "owner_reported_windows_phase1_source": "PASS — 43 passed; owner-supplied, not independently rerun here.",
+    "owner_reported_windows_phase1_source": "PASS — 43 passed; owner-supplied, not independently rerun here; later source snapshot contains three additional profile-guard tests versus retained 40-test log.",
     "owner_reported_windows_phase1_installed": "PASS — 43 passed; owner-supplied, not independently rerun here.",
-    "owner_reported_windows_phase2_testonly": "PASS — 17 passed; owner-supplied, not independently rerun here.",
+    "owner_reported_windows_phase2_testonly": "PASS — 17 passed; owner-supplied; run used phase2-testonly/requirements-test.txt with exact pinned versions and wheel SHA-256 hashes.",
     "ubuntu": "NOT_TESTED",
     "macos": "NOT_USED",
     "qualification": "NOT_QUALIFIED",
@@ -101,7 +101,30 @@
     "implementation_changes": 0,
     "item005": "UNCHANGED",
     "committed_receipt_sha256": "AE31422DC1A0E69A9ECF5142D35016B269440866EB285EE62E4A8022B4C064B6",
-    "owner_local_receipt_sha256": "06B5FF014C37A29B82E17234B3E3E6988AFFFE565E878745DE94C58BE7CBB541"
+    "owner_local_receipt_sha256": "06B5FF014C37A29B82E17234B3E3E6988AFFFE565E878745DE94C58BE7CBB541",
+    "phase1_log_classification": {
+      "phase1_win.log": "GLOBAL_PYTHON_RUN",
+      "phase1_win_venv.log": "GLOBAL_PYTHON_RUN despite filename"
+    },
+    "phase2_failed_attempt": "phase2_win_FAILED_no_pytest.log — FAILED_ATTEMPT; pytest unavailable; excluded from passing totals.",
+    "phase2_requirements_lock": {
+      "path": "phase2-testonly/requirements-test.txt",
+      "git_blob_sha": "0b45a699e9b771eccc49ec6e95ca376614434306",
+      "pytest": "8.4.2",
+      "hash_mode": "exact package versions and wheel SHA-256 hashes"
+    },
+    "phase1_test_count_reconciliation": {
+      "retained_commit": "6c78a86",
+      "retained_log_collected": 40,
+      "tested_checkout": "a9dad2496c9d8325dda151acf134befe26523287",
+      "later_collected": 43,
+      "additional_tests": [
+        "test_profile_guard_checks_deep_descendants",
+        "test_profile_guard_fails_closed_when_descendant_cannot_be_scanned",
+        "test_profile_guard_fails_closed_when_marker_cannot_be_read"
+      ],
+      "removed_tests": 0
+    }
   },
   "side_effects": [
     "Adds the Windows Phase1/Phase2 baseline receipt.",
@@ -114,5 +137,6 @@
     "No independent reproduction or qualification is claimed.",
     "CHG-067 is the next unused identifier found in the repository change-control manifest history. The Item005 allocator is not changed in this PR; its recorded allocation remains an Item005-owned follow-up."
   ],
-  "source_item_branch": "item/009-semantic-tester"
+  "source_item_branch": "item/009-semantic-tester",
+  "limitation": "Owner-supplied test results only; no independent rerun or qualification claimed."
 }
