@@ -1,6 +1,6 @@
 {
   "schema": "axiompr1me-change/1.0",
-  "pr_manifest": true,
+  "pr_manifest": false,
   "change_id": "CHG-061",
   "project_id": "AXIOMPRIME",
   "repository": "RalphCraythorne/Axi0mPr1me",
@@ -98,7 +98,7 @@
   },
   "register_followups": {
     "001": {
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/186",
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/187",
       "branch": "item/001-master-register",
       "head_sha": "e42aad9b1aedc6e83faa14daee05457aacc413f2",
       "head_sha_semantics": "Verified Item001 PR head before this link-recording commit; this SHA remains an ancestor of the current linked branch. Read the live branch/PR head for merge gating."
