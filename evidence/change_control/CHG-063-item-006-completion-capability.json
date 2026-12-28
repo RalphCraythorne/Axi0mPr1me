@@ -117,7 +117,7 @@
     }
   },
   "validation": {
-    "main_base": "8b428771271db83d2f943f2cc58a55b046155463",
+    "main_base": "8afad7378d5d30ece80226ac843fd4577feed6d8",
     "item006_head": "24680af4076c8336d3d2de533abf9237aa977485",
     "source_file_count": 5,
     "item006_file_map": [
@@ -205,7 +205,12 @@
     ],
     "merge_main_commit": "8afad7378d5d30ece80226ac843fd4577feed6d8",
     "manifest_base_refreshed_to": "8afad7378d5d30ece80226ac843fd4577feed6d8",
-    "base_refresh_reason": "A non-force two-parent merge of current main was added to the owner branch; this commit changes no declared PR paths."
+    "base_refresh_reason": "A non-force two-parent merge of current main was added to the owner branch; this commit changes no declared PR paths.",
+    "master_todo_target_blob_sha": "4a44b12dda09acbcffbe2cb3eed8919515f981eb",
+    "master_todo_target_path": "006_COMPLETION_AND_CAPABILITY/006.07_MASTER_TODO_LIST.md",
+    "master_todo_updated_to_binding_authority": true,
+    "owner_action_count": 9,
+    "updated_branch_head_before_manifest_refresh": "613eeaa43525e18c57f285ab19e5cf9297ee72ed"
   },
   "side_effects": [
     "Moves the completion/capability records to the owner-approved Item006 folder.",
