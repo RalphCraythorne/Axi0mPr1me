@@ -3061,7 +3061,14 @@
       "requirements_register_file_id": "003.03",
       "status": "PENDING_ITEM003_PR_MERGE"
     },
-    "target_layout_file_mapping": "17_ITEM_LAYOUT_PENDING_ITEM000_PR_AND_CROSSWALK"
+    "target_layout_file_mapping": "17_ITEM_LAYOUT_PENDING_ITEM000_PR_AND_CROSSWALK",
+    "pending_item000_start_here": {
+      "start_here_file_id": "000.02",
+      "start_here_blob_sha": "70bc87db97da75776a2980c9634318650ac34880",
+      "root_readme_file_id": "000.05",
+      "root_readme_blob_sha": "81f9c659e6aa7f5b8b645c13b41b17dcc14959fc",
+      "status": "PENDING_ITEM000_PR"
+    }
   },
   "fixed_path_exceptions": [
     {
@@ -3407,6 +3414,15 @@
       "blob_sha": "70bc87db97da75776a2980c9634318650ac34880",
       "owning_item": "000",
       "owning_branch": "item/000-project-foundation",
+      "status": "PENDING_ITEM000_PR_MERGE_AND_READBACK"
+    },
+    {
+      "file_id": "000.06",
+      "path": "evidence/change_control/CHG-059-item-000-foundation-start-here.json",
+      "blob_sha": "f083861a5d18065f03942d14294ae891d5a8b679",
+      "owning_item": "000",
+      "owning_branch": "item/000-project-foundation",
+      "path_exception": true,
       "status": "PENDING_ITEM000_PR_MERGE_AND_READBACK"
     }
   ],
