@@ -11707,5 +11707,152 @@
       "candidate_main_item": "027 / 031 / 038",
       "review_scope": "REGISTER, PROVENANCE AND README PREVIEW; implementation and tests remain unreviewed."
     }
-  ]
+  ],
+  "preliminary_component_scaffold_assessments": [
+    {
+      "source_prefix": "044",
+      "source_branch": "project/prime-runtime-core",
+      "source_files": [
+        "044.00_PROJECT_REGISTER.json",
+        "044.01_README.md",
+        "044.02_STATUS_AND_NEXT_ACTION.md"
+      ],
+      "evidence_blobs": [
+        "512e527df470666dca6e0a5a458477d1dfeee961",
+        "af8110023dea9f8a6ac1b92b6ebaa9a909179445",
+        "4396e63e0b95ce9a7351c3e6451d655cd1c8eb1f"
+      ],
+      "purpose": "Canonical record model, engine registry, firing order and architecture contracts",
+      "stated_status": "SCAFFOLD_CREATED; SOURCE_RECONCILIATION_NOT_DONE; IMPLEMENTATION_NOT_STARTED; TESTS_NOT_RUN",
+      "candidate_main_items": [
+        "007",
+        "008",
+        "009",
+        "011"
+      ],
+      "disposition": "INTEGRATE_COMPATIBLE_CHARTER_CONTENT_INTO_EXISTING_ITEMS_ONLY; NO_NEW_ITEM_044",
+      "review_status": "PRELIMINARY_REGISTER_README_STATUS_REVIEW"
+    },
+    {
+      "source_prefix": "045",
+      "source_branch": "project/arc-orchestrator",
+      "source_files": [
+        "045.00_PROJECT_REGISTER.json",
+        "045.01_README.md",
+        "045.02_STATUS_AND_NEXT_ACTION.md"
+      ],
+      "evidence_blobs": [
+        "a662d2177d8bc835b4717f632599ea54b6d1b872",
+        "29e18ae04e88ec8da5abdb0ad28d3aafc5c4a669",
+        "b32b3427bb1dd64a068d043670d5d83e1991f4f6"
+      ],
+      "purpose": "Controller-owned PRIME dispatch and complete run lifecycle",
+      "stated_status": "SCAFFOLD_CREATED; SOURCE_RECONCILIATION_NOT_DONE; IMPLEMENTATION_NOT_STARTED; TESTS_NOT_RUN",
+      "candidate_main_items": [
+        "014"
+      ],
+      "disposition": "INTEGRATE_COMPATIBLE_CHARTER_CONTENT_INTO_ITEM_014_ONLY; NO_NEW_ITEM_045",
+      "review_status": "PRELIMINARY_REGISTER_README_STATUS_REVIEW"
+    },
+    {
+      "source_prefix": "046",
+      "source_branch": "project/semantic-tester",
+      "source_files": [
+        "046.00_PROJECT_REGISTER.json",
+        "046.01_README.md",
+        "046.02_STATUS_AND_NEXT_ACTION.md"
+      ],
+      "evidence_blobs": [
+        "9e0dd37bd7ee59a0ff4434612978445fd8d692ce",
+        "2635ab0a6257af516cb4037ca82910f90a198e7b",
+        "67c2d5795e98a14ac0ccf7356324cca03a0dfacb"
+      ],
+      "purpose": "Requirement-driven PRIME semantic conformance and release qualification",
+      "stated_status": "SCAFFOLD_CREATED; SOURCE_RECONCILIATION_NOT_DONE; IMPLEMENTATION_NOT_STARTED; TESTS_NOT_RUN",
+      "candidate_main_items": [
+        "010",
+        "033",
+        "034",
+        "036"
+      ],
+      "disposition": "INTEGRATE_TEST_AND_QUALIFICATION_CHARTER_CONTENT_INTO_EXISTING_TEST_ITEMS_ONLY; NO_NEW_ITEM_046",
+      "review_status": "PRELIMINARY_REGISTER_README_STATUS_REVIEW"
+    },
+    {
+      "source_prefix": "047",
+      "source_branch": "project/evidence-trust-security",
+      "source_files": [
+        "047.00_PROJECT_REGISTER.json",
+        "047.01_README.md",
+        "047.02_STATUS_AND_NEXT_ACTION.md"
+      ],
+      "evidence_blobs": [
+        "756847bc4104b55fdd0ef40bb738af1fa7386206",
+        "5e2e44eff901e1c81b7f481f75ee5c959c9617ea",
+        "0ad13fd2d1be0f03896f8c4a56b5e45b8c33bff8"
+      ],
+      "purpose": "Authority, evidence receipts, cryptographic trust and threat controls",
+      "stated_status": "SCAFFOLD_CREATED; SOURCE_RECONCILIATION_NOT_DONE; IMPLEMENTATION_NOT_STARTED; TESTS_NOT_RUN",
+      "candidate_main_items": [
+        "021",
+        "024",
+        "025",
+        "026",
+        "035"
+      ],
+      "disposition": "INTEGRATE_COMPATIBLE_GOVERNANCE_AND_THREAT_CONTENT_INTO_EXISTING_ITEMS_ONLY; NO_NEW_ITEM_047",
+      "review_status": "PRELIMINARY_REGISTER_README_STATUS_REVIEW"
+    },
+    {
+      "source_prefix": "048",
+      "source_branch": "project/data-memory-provenance",
+      "source_files": [
+        "048.00_PROJECT_REGISTER.json",
+        "048.01_README.md",
+        "048.02_STATUS_AND_NEXT_ACTION.md"
+      ],
+      "evidence_blobs": [
+        "a757f6457bdd3e4603e28a15ffc4b8be8c87e080",
+        "fd4666de38751ee93dd90a900c8feff0806e11c5",
+        "c4c7b75b3d9ea5e5584310d87925d16aedc33706"
+      ],
+      "purpose": "Record ledger, memory, knowledge, provenance, lossless conversion and recovery",
+      "stated_status": "SCAFFOLD_CREATED; SOURCE_RECONCILIATION_NOT_DONE; IMPLEMENTATION_NOT_STARTED; TESTS_NOT_RUN",
+      "candidate_main_items": [
+        "027",
+        "028",
+        "029"
+      ],
+      "disposition": "INTEGRATE_COMPATIBLE_CHARTER_CONTENT_INTO_EXISTING_ITEMS_ONLY; PHASE2 CANDIDATES REQUIRE THEIR OWN REVIEW; NO NEW ITEM_048",
+      "review_status": "PRELIMINARY_REGISTER_README_STATUS_REVIEW"
+    },
+    {
+      "source_prefix": "049",
+      "source_branch": "project/input-reasoning-workbench",
+      "source_files": [
+        "049.00_PROJECT_REGISTER.json",
+        "049.01_README.md",
+        "049.02_STATUS_AND_NEXT_ACTION.md"
+      ],
+      "evidence_blobs": [
+        "978b813dc0edbb9ae314138c9d9b74ffa6368a64",
+        "e1d390dd39f3aee5c4bf14123ee8c7d16c458ac8",
+        "4e9c0167dbd4d92b85d775f8732e2f273e0bc6f9"
+      ],
+      "purpose": "Input/perception, reasoning, calibration, planning/action and operator workbench",
+      "stated_status": "SCAFFOLD_CREATED; SOURCE_RECONCILIATION_NOT_DONE; IMPLEMENTATION_NOT_STARTED; TESTS_NOT_RUN",
+      "candidate_main_items": [
+        "015",
+        "019",
+        "030",
+        "031"
+      ],
+      "disposition": "INTEGRATE_COMPATIBLE_CHARTER_CONTENT_INTO_EXISTING_ITEMS_ONLY; NO_NEW_ITEM_049",
+      "review_status": "PRELIMINARY_REGISTER_README_STATUS_REVIEW"
+    }
+  ],
+  "component_scaffold_troubleshooting": {
+    "finding": "The 044–049 project branches are only 3-file component scaffolds (project register, README, status/next-action). Their own metadata says implementation not started, tests not run, source reconciliation not done and owner review required.",
+    "rule": "The 044–049 prefixes are legacy branch-local source labels only; do not create permanent main-level items 044–049. Migrate compatible charter/source references into the already allocated main items listed above."
+  }
 }
