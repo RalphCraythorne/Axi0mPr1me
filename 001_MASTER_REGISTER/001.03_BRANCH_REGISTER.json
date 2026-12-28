@@ -35,7 +35,7 @@
     {
       "item": "002",
       "name": "item/002-project-instructions",
-      "head_sha": "0abc50699188584919efbc93fc92ed93d1305bc0",
+      "head_sha": "2a3427c09fd2499a1ffc2068d4530244385a5351",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
@@ -614,7 +614,7 @@
         "head_sha": "741959a62f273bac50bb9c03a7c15bfde724a871"
       }
     ],
-    "note": "Exact GitHub refs read before this refresh. Candidate item/001 branch advances when this register commit is made; refresh again after merge."
+    "note": "Exact GitHub branch refs read before this register update; item/001 branch advances as its registers are refreshed."
   },
   "current_branches": [
     {
@@ -639,12 +639,12 @@
     },
     {
       "name": "item/001-master-register-correction",
-      "head_sha": "c7a35fb0672e6971166452124d251c64b4e828f5",
+      "head_sha": "782e64ad60696b923c5234b2f665ab475d9eb849",
       "protected": false
     },
     {
       "name": "item/002-project-instructions",
-      "head_sha": "0abc50699188584919efbc93fc92ed93d1305bc0",
+      "head_sha": "2a3427c09fd2499a1ffc2068d4530244385a5351",
       "protected": false
     },
     {
@@ -664,7 +664,7 @@
     },
     {
       "name": "item/005-change-and-review-control-correction",
-      "head_sha": "1bc5d289efa7d81cfae9d230851d5f5ba858c0a2",
+      "head_sha": "1509f4a7ae3e2a949e8ec39bf673a031e31f84a2",
       "protected": false
     },
     {
