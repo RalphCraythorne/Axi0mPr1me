@@ -1043,7 +1043,7 @@
       "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
     }
   ],
-  "register_state": "CURRENT_187_BLOB_MAIN_SNAPSHOT_WITH_17_ITEM_OWNER_ALLOCATION; PHYSICAL MOVES AND CONTENT DISPOSITIONS PENDING",
+  "register_state": "CURRENT_187_BLOB_MAIN_SNAPSHOT; UNIQUE OWNER IDs VERIFIED; PHYSICAL MOVES AND CONTENT DISPOSITIONS PENDING",
   "live_main_snapshot": {
     "branch": "main",
     "commit": "c06361f110359cb72d9d5b2b5f4224afea9c91f0",
@@ -1309,42 +1309,45 @@
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.02_WINDOWS_EXECUTION_RULES.md",
-      "file_id": "002.29",
+      "file_id": "002.52",
       "owning_item": "002",
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "2a53741b0789a2c7e7bc5478aaee5f091315959f",
       "size_bytes": 3684,
       "status": "SOURCE_PENDING_MIGRATION",
       "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.29",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.29_WINDOWS_EXECUTION_RULES.md",
-      "source_old_file_id": "002.02"
+      "candidate_target_file_id": "002.52",
+      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.52_WINDOWS_EXECUTION_RULES.md",
+      "source_old_file_id": "002.02",
+      "previous_target_file_id": "002.29"
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.03_AI_AND_CODE_PRODUCTION_RULES.md",
-      "file_id": "002.30",
+      "file_id": "002.53",
       "owning_item": "002",
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "4ef804fa17eb3ccdc661afbd5c6ae931e4dd4ff2",
       "size_bytes": 6285,
       "status": "SOURCE_PENDING_MIGRATION",
       "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.30",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.30_AI_AND_CODE_PRODUCTION_RULES.md",
-      "source_old_file_id": "002.03"
+      "candidate_target_file_id": "002.53",
+      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.53_AI_AND_CODE_PRODUCTION_RULES.md",
+      "source_old_file_id": "002.03",
+      "previous_target_file_id": "002.30"
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.04_FILE_HEADER_AND_COMPANION_RECORD_RULES.md",
-      "file_id": "002.31",
+      "file_id": "002.54",
       "owning_item": "002",
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "174adf1fbf2dba8142b8869dedbbb794248d93f2",
       "size_bytes": 3761,
       "status": "SOURCE_PENDING_MIGRATION",
       "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.31",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.31_FILE_HEADER_AND_COMPANION_RECORD_RULES.md",
-      "source_old_file_id": "002.04"
+      "candidate_target_file_id": "002.54",
+      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.54_FILE_HEADER_AND_COMPANION_RECORD_RULES.md",
+      "source_old_file_id": "002.04",
+      "previous_target_file_id": "002.31"
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.05_BRANCH_AND_PR_RULES.md",
@@ -1816,16 +1819,17 @@
     },
     {
       "path": "007_INDEPENDENT_AI_REVIEW_INSTRUCTIONS.md",
-      "file_id": "009.01",
+      "file_id": "009.28",
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "2d37770f1c23df18afe072645712c1b2b56781af",
       "size_bytes": 13766,
       "status": "SOURCE_PENDING_MIGRATION",
       "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.01",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.01_007_INDEPENDENT_AI_REVIEW_INSTRUCTIONS.md",
-      "source_old_file_id": "039.13"
+      "candidate_target_file_id": "009.28",
+      "candidate_target_path": "009_SEMANTIC_TESTER/009.28_007_INDEPENDENT_AI_REVIEW_INSTRUCTIONS.md",
+      "source_old_file_id": "039.13",
+      "previous_target_file_id": "009.01"
     },
     {
       "path": "008_INDEPENDENT_REVIEW_REGISTER.md",
@@ -2258,16 +2262,17 @@
     },
     {
       "path": "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json",
-      "file_id": "012.01",
+      "file_id": "012.13",
       "owning_item": "012",
       "owning_branch": "item/012-input-reasoning-workbench",
       "blob_sha": "122a28ee868dc6d86e964a94de31d07bf03364bd",
       "size_bytes": 1631,
       "status": "SOURCE_PENDING_MIGRATION",
       "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "012.01",
-      "candidate_target_path": "012_INPUT_REASONING_WORKBENCH/012.01_PROJECT_REGISTER.json",
-      "source_old_file_id": "031.00"
+      "candidate_target_file_id": "012.13",
+      "candidate_target_path": "012_INPUT_REASONING_WORKBENCH/012.13_PROJECT_REGISTER.json",
+      "source_old_file_id": "031.00",
+      "previous_target_file_id": "012.01"
     },
     {
       "path": "031_PRIME_STEST_SUITE_MSSV2.py",
@@ -2284,16 +2289,17 @@
     },
     {
       "path": "032_OBSERVABILITY_AND_AUDIT/032.00_PROJECT_REGISTER.json",
-      "file_id": "012.02",
+      "file_id": "012.14",
       "owning_item": "012",
       "owning_branch": "item/012-input-reasoning-workbench",
       "blob_sha": "43012999c58f1757519a6f7fb6526fcabefe5b7e",
       "size_bytes": 1252,
       "status": "SOURCE_PENDING_MIGRATION",
       "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "012.02",
-      "candidate_target_path": "012_INPUT_REASONING_WORKBENCH/012.02_PROJECT_REGISTER.json",
-      "source_old_file_id": "032.00"
+      "candidate_target_file_id": "012.14",
+      "candidate_target_path": "012_INPUT_REASONING_WORKBENCH/012.14_PROJECT_REGISTER.json",
+      "source_old_file_id": "032.00",
+      "previous_target_file_id": "012.02"
     },
     {
       "path": "032_PRIME_STEST_CATALOGUE_MSSV2.json",
@@ -2414,29 +2420,31 @@
     },
     {
       "path": "037_DEPLOYMENT_AND_PACKAGING/037.00_PROJECT_REGISTER.json",
-      "file_id": "012.03",
+      "file_id": "012.15",
       "owning_item": "012",
       "owning_branch": "item/012-input-reasoning-workbench",
       "blob_sha": "d15b3c397b69f48eca6bffb64a515007e29394fb",
       "size_bytes": 1205,
       "status": "SOURCE_PENDING_MIGRATION",
       "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "012.03",
-      "candidate_target_path": "012_INPUT_REASONING_WORKBENCH/012.03_PROJECT_REGISTER.json",
-      "source_old_file_id": "037.00"
+      "candidate_target_file_id": "012.15",
+      "candidate_target_path": "012_INPUT_REASONING_WORKBENCH/012.15_PROJECT_REGISTER.json",
+      "source_old_file_id": "037.00",
+      "previous_target_file_id": "012.03"
     },
     {
       "path": "037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py",
-      "file_id": "012.04",
+      "file_id": "012.16",
       "owning_item": "012",
       "owning_branch": "item/012-input-reasoning-workbench",
       "blob_sha": "57c58ac39d82651d255eeacbb83c908c5b46e829",
       "size_bytes": 5791,
       "status": "SOURCE_PENDING_MIGRATION",
       "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "012.04",
-      "candidate_target_path": "012_INPUT_REASONING_WORKBENCH/012.04_037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py",
-      "source_old_file_id": "034.08"
+      "candidate_target_file_id": "012.16",
+      "candidate_target_path": "012_INPUT_REASONING_WORKBENCH/012.16_037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py",
+      "source_old_file_id": "034.08",
+      "previous_target_file_id": "012.04"
     },
     {
       "path": "038_BACKUP_RESTORE_AND_RECOVERY/038.00_PROJECT_REGISTER.json",
@@ -3268,16 +3276,17 @@
     },
     {
       "path": "phase2-testonly/README.md",
-      "file_id": "012.05",
+      "file_id": "012.17",
       "owning_item": "012",
       "owning_branch": "item/012-input-reasoning-workbench",
       "blob_sha": "f677637e04ea95a7ac2b02db9112cdbdeb104007",
       "size_bytes": 5317,
       "status": "TEST_ONLY_SOURCE_PENDING",
       "next_action": "Keep TEST_ONLY status; review dependencies and map to 007/009/012. Do not promote by move.",
-      "candidate_target_file_id": "012.05",
-      "candidate_target_path": "012_INPUT_REASONING_WORKBENCH/012.05_README.md",
-      "source_old_file_id": "039.46"
+      "candidate_target_file_id": "012.17",
+      "candidate_target_path": "012_INPUT_REASONING_WORKBENCH/012.17_README.md",
+      "source_old_file_id": "039.46",
+      "previous_target_file_id": "012.05"
     },
     {
       "path": "phase2-testonly/requirements-test.txt",
@@ -3323,17 +3332,18 @@
     },
     {
       "path": "phase2-testonly/src/axiompr1me/__main__.py",
-      "file_id": "007.04",
+      "file_id": "007.07",
       "owning_item": "007",
       "owning_branch": "item/007-prime-runtime-core",
       "blob_sha": "dfc67b33ca6d8403734f3807d2e5d8ff847377ba",
       "size_bytes": 2212,
       "status": "TEST_ONLY_SOURCE_PENDING",
       "next_action": "Keep TEST_ONLY status; review dependencies and map to 007/009/012. Do not promote by move.",
-      "candidate_target_file_id": "007.04",
+      "candidate_target_file_id": "007.07",
       "candidate_target_path": "phase2-testonly/src/axiompr1me/__main__.py",
       "source_old_file_id": "039.51",
-      "path_exception": true
+      "path_exception": true,
+      "previous_target_file_id": "007.04"
     },
     {
       "path": "phase2-testonly/src/axiompr1me/core.py",
@@ -3351,17 +3361,18 @@
     },
     {
       "path": "phase2-testonly/tests/test_phase2.py",
-      "file_id": "009.02",
+      "file_id": "009.29",
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "8630c34d9a48d8870cd40313dba033e52787d3fa",
       "size_bytes": 9279,
       "status": "TEST_ONLY_SOURCE_PENDING",
       "next_action": "Keep TEST_ONLY status; review dependencies and map to 007/009/012. Do not promote by move.",
-      "candidate_target_file_id": "009.02",
+      "candidate_target_file_id": "009.29",
       "candidate_target_path": "phase2-testonly/tests/test_phase2.py",
       "source_old_file_id": "039.53",
-      "path_exception": true
+      "path_exception": true,
+      "previous_target_file_id": "009.02"
     },
     {
       "path": "pyproject.toml",
@@ -3545,20 +3556,8 @@
     "source_files_pending_reconciliation": 50,
     "live_snapshot_exact": true,
     "all_live_blobs_accounted": true,
-    "all_file_ids_unique": false,
-    "duplicate_file_ids": [
-      "002.29",
-      "002.30",
-      "002.31",
-      "007.04",
-      "009.02",
-      "012.01",
-      "012.02",
-      "012.03",
-      "012.04",
-      "012.05",
-      "009.01"
-    ],
+    "all_file_ids_unique": true,
+    "duplicate_file_ids": [],
     "target_item_count": 17,
     "target_permanent_branches": 17,
     "target_total_branches": 18,
@@ -3567,7 +3566,65 @@
     "source_content_reconciliation": "NOT_DONE",
     "init_py_removal": "NOT_DONE",
     "final_ref_readback": "NOT_DONE",
-    "next_action": "Merge refreshed Item001 registers/crosswalk, then perform source moves and content correction on each new owner branch."
+    "next_action": "Merge refreshed Item001 registers/crosswalk, then perform source moves and content correction on each new owner branch.",
+    "fixed_path_ids_match": true,
+    "collision_corrections": [
+      {
+        "path": "002_PROJECT_INSTRUCTIONS/002.02_WINDOWS_EXECUTION_RULES.md",
+        "from": "002.29",
+        "to": "002.52"
+      },
+      {
+        "path": "002_PROJECT_INSTRUCTIONS/002.03_AI_AND_CODE_PRODUCTION_RULES.md",
+        "from": "002.30",
+        "to": "002.53"
+      },
+      {
+        "path": "002_PROJECT_INSTRUCTIONS/002.04_FILE_HEADER_AND_COMPANION_RECORD_RULES.md",
+        "from": "002.31",
+        "to": "002.54"
+      },
+      {
+        "path": "007_INDEPENDENT_AI_REVIEW_INSTRUCTIONS.md",
+        "from": "009.01",
+        "to": "009.28"
+      },
+      {
+        "path": "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json",
+        "from": "012.01",
+        "to": "012.13"
+      },
+      {
+        "path": "032_OBSERVABILITY_AND_AUDIT/032.00_PROJECT_REGISTER.json",
+        "from": "012.02",
+        "to": "012.14"
+      },
+      {
+        "path": "037_DEPLOYMENT_AND_PACKAGING/037.00_PROJECT_REGISTER.json",
+        "from": "012.03",
+        "to": "012.15"
+      },
+      {
+        "path": "037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py",
+        "from": "012.04",
+        "to": "012.16"
+      },
+      {
+        "path": "phase2-testonly/README.md",
+        "from": "012.05",
+        "to": "012.17"
+      },
+      {
+        "path": "phase2-testonly/src/axiompr1me/__main__.py",
+        "from": "007.04",
+        "to": "007.07"
+      },
+      {
+        "path": "phase2-testonly/tests/test_phase2.py",
+        "from": "009.02",
+        "to": "009.29"
+      }
+    ]
   },
   "fixed_path_exceptions": [
     {
