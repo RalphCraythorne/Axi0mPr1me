@@ -1,0 +1,265 @@
+{
+  "schema": "axiompr1me-evidence-index/1.0",
+  "record_id": "042.022",
+  "status": "DRAFT_EVIDENCE_INDEX_NOT_OWNER_REVIEWED",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "main_snapshot": {
+    "head": "577b72380cd016c43a5d31d457c04e371b15a6bc",
+    "recursive_tree_entries": 225,
+    "blob_count": 161
+  },
+  "authorship": {
+    "github_write_identity": "RalphCraythorne",
+    "pr_author": "RalphCraythorne",
+    "commit_author": "RalphCraythorne",
+    "finding": "The connected GitHub writes are attributed to the owner's account. GitHub does not permit an author to approve their own PR. No review workaround was used."
+  },
+  "changes": [
+    {
+      "pr": 173,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/173",
+      "head_sha": "dfb50315c4436ec89a22e6a65d8e0a35e389f6ed",
+      "base_sha": "c3bdd4ab79722a3377f48c1771432160da3d6f14",
+      "merged": true,
+      "merge_sha": "577b72380cd016c43a5d31d457c04e371b15a6bc",
+      "required_check": {
+        "name": "Repository change-control",
+        "run_id": 52199128823,
+        "job_id": 161416569114,
+        "conclusion": "FAILURE"
+      },
+      "exact_failures": [
+        "Manifest paths must be a unique list",
+        "Numbered file change requires Item 001 update"
+      ],
+      "disposition": "HISTORICAL_FAIL_RETAINED"
+    },
+    {
+      "pr": 174,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/174",
+      "head_sha": "900536d1b6f34a60d717a57b927d2e81d1204219",
+      "merged": false,
+      "state": "CLOSED",
+      "disposition": "SUPERSEDED_AS_MIXED_OWNER_CHANGESET"
+    },
+    {
+      "pr": 175,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/175",
+      "owner_item": "041",
+      "head_sha": "f1d80feff001aad25f0d4fe814a942116b9b75f9",
+      "author": "RalphCraythorne",
+      "state": "OPEN",
+      "merged": false,
+      "workflows": [
+        {
+          "name": "Repository change-control",
+          "run_id": 52251088218,
+          "job_id": 161582296011,
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "PRIME STEST cross-platform checks",
+          "run_id": 52251088304,
+          "conclusion": "SUCCESS",
+          "required_platforms": [
+            "ubuntu-latest",
+            "windows-latest"
+          ],
+          "jobs": {
+            "ubuntu": {
+              "job_id": 161582296338,
+              "conclusion": "SUCCESS"
+            },
+            "windows": {
+              "job_id": 161582295953,
+              "conclusion": "SUCCESS"
+            }
+          }
+        }
+      ],
+      "exact_check_contexts": [
+        {
+          "name": "Verify declared change and companion records",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "PRIME STEST (ubuntu-latest)",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "PRIME STEST (windows-latest)",
+          "conclusion": "SUCCESS"
+        }
+      ],
+      "reviews": [],
+      "disposition": "CI_GREEN_EXACT_HEAD_UBUNTU_WINDOWS; MACOS_REMOVED_BY_OWNER_DIRECTION; NON_AUTHOR_REVIEW_AND_RULESET_REQUIRED",
+      "no_macos_job_on_current_head": true,
+      "historical_previous_head": {
+        "head_sha": "69236c7137c215c35d8d5b961d1942cd0da41601",
+        "stest_run_id": 52219876968,
+        "platforms": [
+          "ubuntu-latest",
+          "windows-latest",
+          "macos-latest"
+        ],
+        "note": "Historical only; macOS is excluded from future required CI by owner direction dated 2026-12-28."
+      }
+    },
+    {
+      "pr": 176,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
+      "owner_item": "001",
+      "head_sha": "fef9d92f53fc0aa38143ae7bc6d0d2176230afa8",
+      "author": "RalphCraythorne",
+      "state": "OPEN",
+      "merged": false,
+      "workflows": [
+        {
+          "name": "Repository change-control",
+          "run_id": 52251567217,
+          "job_id": 161583821603,
+          "conclusion": "SUCCESS"
+        }
+      ],
+      "reviews": [],
+      "disposition": "CI_GREEN_EXACT_HEAD; NON_AUTHOR_REVIEW_AND_REGISTER_READBACK_REQUIRED"
+    },
+    {
+      "pr": 177,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/177",
+      "owner_item": "005",
+      "head_sha": "e13c4a5753dfccb672bf392d1ee1285cce043c7f",
+      "author": "RalphCraythorne",
+      "state": "OPEN",
+      "merged": false,
+      "workflows": [
+        {
+          "name": "Repository change-control",
+          "run_id": 52251455549,
+          "job_id": 161583463647,
+          "conclusion": "SUCCESS"
+        }
+      ],
+      "exact_failures": [
+        "Companion record requires status and reason: 001"
+      ],
+      "cause": "The current main workflow rejects FOLLOW_UP_PR_REQUIRED because it is the pre-Item041 workflow. The fix is present in PR #175 but is not yet on main.",
+      "reviews": [],
+      "disposition": "CURRENT_CI_GREEN_EXACT_HEAD; HISTORICAL_PREVIOUS_HEAD_FAIL_RETAINED; NON_AUTHOR_REVIEW_REQUIRED",
+      "exact_failures_historical": [
+        "Companion record requires status and reason: 001"
+      ]
+    },
+    {
+      "pr": 178,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/178",
+      "owner_item": "006",
+      "head_sha": "c7da019bd1fd59fdcb2951a61b30f95db77bfb53",
+      "author": "RalphCraythorne",
+      "state": "OPEN",
+      "merged": false,
+      "workflows": [
+        {
+          "name": "Repository change-control",
+          "run_id": 52251463162,
+          "job_id": 161583487382,
+          "conclusion": "SUCCESS"
+        }
+      ],
+      "exact_failures": [
+        "Companion record requires status and reason: 001",
+        "Companion record requires status and reason: 005"
+      ],
+      "cause": "The current main workflow rejects FOLLOW_UP_PR_REQUIRED because it is the pre-Item041 workflow. The fix is present in PR #175 but is not yet on main.",
+      "reviews": [],
+      "disposition": "CURRENT_CI_GREEN_EXACT_HEAD; HISTORICAL_PREVIOUS_HEAD_FAIL_RETAINED; NON_AUTHOR_REVIEW_REQUIRED",
+      "exact_failures_historical": [
+        "Companion record requires status and reason: 001",
+        "Companion record requires status and reason: 005"
+      ]
+    },
+    {
+      "pr": 38,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/38",
+      "owner_item": "041",
+      "head_sha": "781325e44b167d35b550340aecc1b5b264214db4",
+      "state": "OPEN",
+      "author": "RalphCraythorne",
+      "disposition": "STEST_WORKFLOW_CHANGE_REPLAYED_IN_PR175; ORIGINAL_PR_STILL_OPEN"
+    },
+    {
+      "pr": 39,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/39",
+      "owner_item": "030",
+      "head_sha": "bd2e7f8b44588452014d22f5143388d83e34d2c6",
+      "state": "OPEN",
+      "author": "RalphCraythorne",
+      "disposition": "OWNER_DIRECTED_HOLD"
+    }
+  ],
+  "ruleset": {
+    "id": 30653722,
+    "name": "PRIME-MAIN-PROTECTION",
+    "enforcement": "active",
+    "required_status_checks": [],
+    "required_approving_review_count": 0,
+    "required_review_thread_resolution": false,
+    "non_fast_forward_rule": true,
+    "deletion_rule": true,
+    "write_capability": "BLOCKED — installed GitHub connection exposes read operations but no ruleset write action",
+    "exact_required_contexts_from_pr175": [
+      "Verify declared change and companion records",
+      "PRIME STEST (ubuntu-latest)",
+      "PRIME STEST (windows-latest)"
+    ],
+    "removed_context": "PRIME STEST (macos-latest) — removed from future matrix by owner direction 2026-12-28"
+  },
+  "legacy_inventory": {
+    "old_non_item_branch_refs": 36,
+    "distinct_recursive_tree_snapshots": 33,
+    "truncated_tree_responses": 0,
+    "path_blob_pairs": 305,
+    "unique_paths": 189,
+    "unique_blob_shas": 270,
+    "novel_blob_shas_not_in_main": 268,
+    "novel_bytes": 6860760,
+    "statically_triaged_code_blobs": 37,
+    "non_code_unique_blobs_pending_review": 233,
+    "archive_tag_targets_recorded": true,
+    "archive_tags_created": 0,
+    "archive_tag_readback_verified": 0,
+    "branches_deleted": 0,
+    "branch_refs_current": 84,
+    "permanent_item_branches": 43,
+    "temporary_correction_branches": 4,
+    "final_target_branch_refs": 44
+  },
+  "owner_constraints": {
+    "non_author_review_required": true,
+    "author_can_approve_own_pr": false,
+    "no_merge_until_ruleset_and_checks_and_review": true,
+    "no_branch_deletion": true,
+    "no_003_01_ratification_by_agent": true,
+    "future_required_stest_platforms": [
+      "ubuntu-latest",
+      "windows-latest"
+    ],
+    "macos_stest": "NOT_REQUIRED_FROM_2026-12-28"
+  },
+  "limitations": [
+    "PR #173 remains merged despite its required check failure; that failure is not reclassified.",
+    "PR #175–#179 are authored by RalphCraythorne and require a non-author reviewer; the write identity cannot self-approve.",
+    "The current exact-head change-control checks for PRs #175–#179 pass; PR #175 STEST passes on Ubuntu and Windows only.",
+    "Ruleset changes and annotated tag creation are blocked by missing write capabilities in this connection.",
+    "No PR from this correction sequence has been merged; no old branch has been deleted; no archive tag has been created.",
+    "003.01 remains DRAFT / NOT_RATIFIED."
+  ],
+  "branch_snapshot": {
+    "total_refs": 84,
+    "permanent_item_branches": 43,
+    "temporary_correction_branches": 4,
+    "legacy_non_item_branches": 36,
+    "main": 1,
+    "final_target_refs": 44
+  }
+}
