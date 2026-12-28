@@ -18,7 +18,8 @@
     "ruleset 30653722 read-back",
     "Item001 branch and legacy source inventory in PR #176",
     "PR #178 final exact head 90e53ff0bce5f6ac5f78b60e1c548889d6bf8212 and successful check run 52252218585",
-    "PR #179 pre-manifest-refresh exact head 22548110cf3bf75028ebb815fca8f898bcb889c4 and successful check run 52252257857"
+    "PR #179 pre-manifest-refresh exact head 22548110cf3bf75028ebb815fca8f898bcb889c4 and successful check run 52252257857",
+    "PR #178 final Item006 TODO update exact head 7a040bc9d46d6fa56d17e8916ff9b1249e6113e2; change-control run 52252479904 SUCCESS"
   ],
   "change_summary": "Add and refresh one Item042 evidence index covering exact PR heads and CI results, the current 84-ref repository inventory, review/author status, ruleset read-back, legacy-source inventory and unresolved limitations. Future required STEST platforms are Ubuntu and Windows only; macOS is excluded by owner direction. The new evidence index has unique file ID 042.022; existing source ID 042.001 is not reused. The evidence index's exact blob SHA is recorded in the pending Item001 mapping as 042.022.",
   "companion_record_matrix": {
@@ -109,7 +110,7 @@
     "current_correction_prs_change_control": "SUCCESS_ON_EXACT_HEADS_PR175_TO_PR179_AS_OF_2026-12-28",
     "pr177_head": "e13c4a5753dfccb672bf392d1ee1285cce043c7f",
     "pr177_change_control": "SUCCESS",
-    "pr178_head": "90e53ff0bce5f6ac5f78b60e1c548889d6bf8212",
+    "pr178_head": "7a040bc9d46d6fa56d17e8916ff9b1249e6113e2",
     "pr178_change_control": "SUCCESS",
     "pr179_pre_index_update_head": "0c1c352d0a12bdfd09ef8398c039368d213e2d0c",
     "pr179_pre_index_update_change_control": "SUCCESS",
@@ -122,7 +123,7 @@
       "status": "PENDING_REGISTER_FOLLOWUP_AND_PR_MERGE"
     },
     "pr176_change_control_run": 52252179174,
-    "pr178_change_control_run": 52252218585,
+    "pr178_change_control_run": 52252479904,
     "pr179_pre_manifest_refresh_head": "22548110cf3bf75028ebb815fca8f898bcb889c4",
     "pr179_pre_manifest_refresh_change_control_run": 52252257857,
     "pr179_pre_manifest_refresh_change_control": "SUCCESS"
