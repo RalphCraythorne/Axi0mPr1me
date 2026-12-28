@@ -1,0 +1,43 @@
+{
+  "item": "026",
+  "name": "SECURITY",
+  "branch": "item/026-security",
+  "folder": "SECURITY",
+  "ownership_rule": "Only this branch owns Item 026 files.",
+  "purpose": "Threat model, parser isolation, input isolation and finite resource limits.",
+  "subfolder_policy": "Plain grouping names only; every file inside the subfolder still has an item-specific file ID registered in 001.02.",
+  "file_identifier_rule": "026.FF — two-digit serial while below 100 files; never reused",
+  "planned_files": [
+    {
+      "file_id": "026.01",
+      "filename": "THREAT_MODEL.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "026.02",
+      "filename": "PARSER_ISOLATION.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "026.03",
+      "filename": "isolation.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "026.04",
+      "filename": "resource_limits.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "026.05",
+      "filename": "__init__.py",
+      "path_exception": true,
+      "status": "PLANNED"
+    }
+  ],
+  "status": "NOT_STARTED — see Item 006 master TODO."
+}
