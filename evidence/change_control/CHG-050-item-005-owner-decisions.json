@@ -6,7 +6,7 @@
   "repository": "RalphCraythorne/Axi0mPr1me",
   "target_branch": "main",
   "working_branch": "item/005-change-and-review-control",
-  "base_commit": "8b428771271db83d2f943f2cc58a55b046155463",
+  "base_commit": "8afad7378d5d30ece80226ac843fd4577feed6d8",
   "declared_changed_paths": [
     "005_CHANGE_AND_REVIEW_CONTROL/005.00_PROJECT_REGISTER.json",
     "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
@@ -164,7 +164,10 @@
     "legacy_source_removed_in_candidate": true,
     "source_identity_retirement": "PENDING_POST_MERGE_READBACK",
     "current_permanent_owner_branch": "60ed734a4d7fc1933ee05d6c345ddaeec9c8b97e",
-    "current_main_base": "8b428771271db83d2f943f2cc58a55b046155463"
+    "current_main_base": "8b428771271db83d2f943f2cc58a55b046155463",
+    "merge_main_commit": "8afad7378d5d30ece80226ac843fd4577feed6d8",
+    "manifest_base_refreshed_to": "8afad7378d5d30ece80226ac843fd4577feed6d8",
+    "base_refresh_reason": "A non-force two-parent merge of current main was added to the owner branch; this commit changes no declared PR paths."
   },
   "side_effects": [
     "Adds the Item005 change-ID allocator 005.05.",
