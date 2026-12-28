@@ -160,7 +160,7 @@
     "merge_label": "owner-directed merge, review not independent"
   },
   "side_effects": [
-    "Reserves CHG-062 manifest as Item001.06.",
+    "Reserves CHG-062 manifest as Item001.12; the earlier 001.06 reference was incorrect.",
     "Records Item004 target paths and blobs in pending_merge_files, not yet current_tree_files.",
     "Retains all old source paths and blobs in pending_source_retirements until Item004 merge/readback."
   ],
@@ -169,5 +169,8 @@
     "No source branch or tag is deleted.",
     "Independent review is NOT_TESTED."
   ],
-  "review_status": "owner-directed merge, review not independent"
+  "review_status": "owner-directed merge, review not independent",
+  "file_id": "001.12",
+  "owner_item": "001",
+  "owner_branch": "item/001-master-register"
 }
