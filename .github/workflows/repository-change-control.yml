@@ -82,10 +82,15 @@ jobs:
                   elif entry.get("status") not in ("UPDATED", "NOT_AFFECTED") or not entry.get("reason"):
                       errors.append("Companion record requires status and reason: " + item)
               numbered = any(
-                  re.match(r"^\\d{3}_", p) is not None
-                  or re.search(r"/\\d{3}\\.\\d{2,3}_", p) is not None
+                  re.match(r"^\d{3}_", p) is not None
+                  or re.search(r"/\d{3}\.\d{2,3}_", p) is not None
                   for p in changed
               )
+              if not (
+                  re.match(r"^\d{3}_", "001_SAMPLE.md")
+                  and re.search(r"/\d{3}\.\d{2,3}_", "001_MASTER_REGISTER/001.02_SAMPLE.json")
+              ):
+                  errors.append("Numbered-file path matcher self-test failed")
               if numbered and "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json" not in changed:
                   errors.append("Numbered file change requires canonical Item 001.02 file-register update")
               source_suffixes = {
