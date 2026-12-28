@@ -11,17 +11,22 @@
     "002_PROJECT_INSTRUCTIONS/002.03_AI_AND_CODE_PRODUCTION_RULES.md",
     "002_PROJECT_INSTRUCTIONS/002.05_BRANCH_AND_PR_RULES.md",
     "002_PROJECT_INSTRUCTIONS/002.06_EVIDENCE_AND_STATUS_RULES.md",
+    "002_PROJECT_INSTRUCTIONS/002.08_ARCHIVE_REF_SNAPSHOT.json",
+    "002_PROJECT_INSTRUCTIONS/002.10_REPOSITORY_HISTORY_VALIDATOR.md",
+    ".github/workflows/002.09_ARCHIVE_REF_TAGGER.yml",
+    ".github/workflows/002.11_HISTORY_AUDIT.yml",
+    ".github/workflows/repository-change-control.yml",
     "evidence/change_control/CHG-054-item-002-common-control-consolidation.json"
   ],
-  "change_summary": "Merge the useful cross-interface ACC/DAGRE control requirements from PR39 into the existing Item002 operating rules. Preserve one shared control contract across menus, CLI, API, scheduled and direct handlers; prohibit bypass; require approved requirements only, owner-bound action approval, owner-specific PRs, controlled synchronisation, independent postcondition verification and evidence binding. No runtime implementation is added.",
+  "change_summary": "Consolidate Item002 operating rules, add owner-scoped archived-ref proof and chronological main-history validator, and repair change-control to support explicit cross-owner FOLLOW_UP_PR_REQUIRED records while preserving the 17-item target and no-bypass policy.",
   "companion_record_matrix": {
     "000": {
       "status": "NOT_AFFECTED",
       "reason": "Project history is not changed by this Item002 operating-rule update."
     },
     "001": {
-      "status": "FOLLOW_UP_PR_REQUIRED",
-      "reason": "The new CHG-054 manifest has owner file ID 002.07 and requires fixed-path file/blob registration by the Item001 register owner PR176."
+      "status": "NOT_AFFECTED",
+      "reason": "No Item001-owned source path changes in this PR. File IDs for Item002's new snapshot, workflow and audit protocol are reserved in the linked Item001 register follow-up; no Item001 content is edited by this Item002-only PR."
     },
     "002": {
       "status": "UPDATED",
@@ -60,7 +65,7 @@
     "001": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
       "branch": "item/001-master-register-correction",
-      "head_sha": "782e64ad60696b923c5234b2f665ab475d9eb849"
+      "head_sha": "eec8141cd30eeac29a56d864d15697f53b1391b2"
     },
     "005": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/177",
@@ -134,7 +139,11 @@
         "head_sha": "741959a62f273bac50bb9c03a7c15bfde724a871",
         "pr_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/179"
       }
-    }
+    },
+    "repository_change_control": "PENDING_EXACT_UPDATED_HEAD",
+    "history_audit": "PENDING_WORKFLOW_RUN",
+    "non_author_review": "OWNER_DIRECTED_MERGE_AUTHORISED; NOT_INDEPENDENT",
+    "merge": "OWNER_DIRECTED_AFTER_EXACT_HEAD_CHECKS"
   },
   "limitations": [
     "003.01 owner ratification and independent review remain pending.",
