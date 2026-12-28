@@ -1163,7 +1163,7 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": null,
-      "size_bytes": 135832,
+      "size_bytes": 135934,
       "status": "CANONICAL",
       "next_action": "KEEP; self blob SHA intentionally not embedded. Verify from post-merge Git tree.",
       "candidate_target_file_id": null,
@@ -2988,14 +2988,14 @@
       "status": "PASS_CANDIDATE_TREE",
       "base_main_commit": "577b72380cd016c43a5d31d457c04e371b15a6bc",
       "candidate_branch": "item/001-master-register",
-      "candidate_head_before_register_update": "469d8544f332bc8c2440b6dca92431a3cea50201",
-      "candidate_tree_sha": "0e349927b665ae9604c7d8984b55c748091c853b",
+      "candidate_head_before_register_update": "7ed683c4ae01bc45c27f2df94302f2f41492edfe",
+      "candidate_tree_sha": "de6322607cb3a7028881c2e628c408a2ce186385",
       "tree_entries": 225,
       "blob_entries": 161,
       "register_rows": 161,
       "unique_file_ids": 161,
       "duplicate_file_ids": [],
-      "note": "Exact structural union and preliminary source-family assessment stored in 001.03; semantic code/document review and destination/DROP decisions remain pending.",
+      "note": "Candidate tree exact at stated head before self-update; full branch path/blob union recorded in 001.03; semantic review remains pending.",
       "branch_tree_snapshot_count": 33,
       "branch_ref_count": 36,
       "deduplicated_path_blob_pairs": 305,
@@ -3007,7 +3007,9 @@
       "branch_unique_paths": 189,
       "branch_unique_blobs": 270,
       "novel_branch_blob_shas": 268,
-      "novel_branch_content_bytes": 6860760
+      "novel_branch_content_bytes": 6860760,
+      "unique_branch_paths": 189,
+      "unique_branch_blob_shas": 270
     }
   },
   "fixed_path_exceptions": [
@@ -3177,11 +3179,11 @@
   ],
   "candidate_branch_snapshot": {
     "branch": "item/001-master-register",
-    "candidate_head_before_register_update": "469d8544f332bc8c2440b6dca92431a3cea50201",
-    "tree_sha": "0e349927b665ae9604c7d8984b55c748091c853b",
+    "candidate_head_before_register_update": "7ed683c4ae01bc45c27f2df94302f2f41492edfe",
+    "tree_sha": "de6322607cb3a7028881c2e628c408a2ce186385",
     "recursive_tree_complete": true,
     "tree_entry_count": 225,
     "blob_count": 161,
-    "snapshot_note": "Exact current candidate branch tree read immediately before this refreshed 001.02 commit. The 001.02 self blob SHA is intentionally not embedded. Post-merge main read-back remains mandatory."
+    "snapshot_note": "Exact current item/001 candidate branch state read from GitHub immediately before this final register self-update; this update changes 001.02, so the resulting commit head will be newer. The main branch snapshot remains the exact pre-PR base."
   }
 }
