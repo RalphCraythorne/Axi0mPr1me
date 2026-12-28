@@ -9,9 +9,10 @@
   "declared_changed_paths": [
     "030_MENU_ACC_AND_DAGRE/030.00_PROJECT_REGISTER.json",
     "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md",
+    "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
     "evidence/change_control/CHG-053-item-030-menu-acc-dagre-reconciliation.json"
   ],
-  "change_summary": "Consolidate the legacy PR #39 menu/ACC/DAGRE design into the already registered Item 030 permanent branch and folder. Replace obsolete Item 051 ownership/version references with the current Item 030 owner, current 003.01 system specification authority, current 000–042 ownership map and verified Axi0mPr1me CLI facts. No runtime code is added.",
+  "change_summary": "Consolidate the legacy PR #39 menu/ACC/DAGRE design into the already registered Item 030 permanent branch and folder. Replace obsolete Item 051 ownership/version references with the current Item 030 owner, current 003.01 system specification authority, current 000–042 ownership map and verified Axi0mPr1me CLI facts. No runtime code is added. The older 29,697-byte root-level menu standard (blob cad52b47952eee3de7b931b66afbe076b30a84a5) is also removed from the PR candidate after exact line comparison confirmed every nonblank line is present in the later 57,118-byte PR39 source; the added canonical 030.01 retains the expanded ACC/DAGRE sections and corrected ownership.",
   "companion_record_matrix": {
     "000": {
       "status": "NOT_AFFECTED",
@@ -87,7 +88,18 @@
     "source_bytes": 57118,
     "source_disposition": "CONTENT_CONSOLIDATED_INTO_030.01; DO_NOT MERGE ROOT-LEVEL ITEM 051 DOCUMENT",
     "historical_pr39_head": "bd2e7f8b44588452014d22f5143388d83e34d2c6",
-    "historical_pr39_base": "d2e1a8eec28e50e6a65d8e0a35e389f6ed"
+    "historical_pr39_base": "d2e1a8eec28e50e6a65d8e0a35e389f6ed",
+    "superseded_main_root_document": {
+      "path": "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
+      "blob_sha": "cad52b47952eee3de7b931b66afbe076b30a84a5",
+      "bytes": 29697,
+      "content_lines": 496,
+      "later_source_path": "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
+      "later_source_blob_sha": "0ea249f4308fe5d926b94edcd5977da623789a81",
+      "later_source_bytes": 57118,
+      "comparison": "All 496 old-root lines, including all nonblank text lines after whitespace normalization, were found in the later PR39 source; the later source adds 282 nonblank lines including ACC/DAGRE §§18.1–18.20.",
+      "disposition": "REMOVE_OLD_ROOT_COPY_FROM_LIVE_TREE; ITS CONTENT IS INCLUDED IN 030.01; OLD SOURCE ID IS RE-IDENTIFIED AS LEGACY SOURCE FILE 039.58 AND RETIRED ON MERGE."
+    }
   },
   "validation": {
     "source_content_loaded": true,
@@ -128,7 +140,9 @@
     "todo_and_release_gate_registration": "PENDING_PR178",
     "change_control": "PENDING_RERUN",
     "non_author_review": "NOT_PRESENT",
-    "merge_status": "OPEN_NOT_MERGED"
+    "merge_status": "OPEN_NOT_MERGED",
+    "old_root_copy_subsumed_by_new_source": true,
+    "old_root_file_delete_in_same_pr": true
   },
   "limitations": [
     "Independent technical review and owner approval are required before implementation.",
