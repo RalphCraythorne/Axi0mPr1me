@@ -4,11 +4,11 @@
   "version_state": "single canonical target register; no parallel versioned documents",
   "baseline": {
     "branch": "main",
-    "commit": "c06361f110359cb72d9d5b2b5f4224afea9c91f0",
-    "tree": "6a3a2c47ce3fd32e8b85c279acb03ae563fbfeeb",
+    "commit": "f03d2d0637c4e53a77fa3a1124d4913ba29039a1",
+    "tree": "1edfdaa3a272480d1bf6709b8666357ca7cda0ff",
     "recursive_tree_complete": true,
-    "tree_entry_count": 251,
-    "blob_count": 187
+    "tree_entry_count": 254,
+    "blob_count": 190
   },
   "numbering": {
     "main_item": "NNN (000–016)",
@@ -1047,10 +1047,13 @@
   "live_main_snapshot": {
     "branch": "main",
     "commit": "c06361f110359cb72d9d5b2b5f4224afea9c91f0",
-    "tree_sha": "6a3a2c47ce3fd32e8b85c279acb03ae563fbfeeb",
+    "tree_sha": "1edfdaa3a272480d1bf6709b8666357ca7cda0ff",
     "recursive_tree_complete": true,
-    "tree_entry_count": 251,
-    "blob_count": 187
+    "tree_entry_count": 254,
+    "blob_count": 190,
+    "main_head_sha": "f03d2d0637c4e53a77fa3a1124d4913ba29039a1",
+    "captured_at_utc": "2026-12-28T13:52:38.495Z",
+    "readback": "GITHUB_TREE_API_READBACK_COMPLETE"
   },
   "current_tree_files": [
     {
@@ -1061,10 +1064,7 @@
       "blob_sha": "c40d747dbaa90c44c9c164dc6bbab0f1448679ea",
       "size_bytes": 3956,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "002.09",
-      "candidate_target_path": ".github/workflows/002.09_ARCHIVE_REF_TAGGER.yml",
-      "source_old_file_id": null,
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -1075,10 +1075,7 @@
       "blob_sha": "a60eb1cbee086957b39a749cf3cf6a5756aacd99",
       "size_bytes": 6869,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "002.11",
-      "candidate_target_path": ".github/workflows/002.11_HISTORY_AUDIT.yml",
-      "source_old_file_id": null,
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -1089,10 +1086,7 @@
       "blob_sha": "d44f36b21bcbfc0b720dcfe6224715de376d2378",
       "size_bytes": 4634,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "002.28",
-      "candidate_target_path": ".github/workflows/002.28_STAGE_STATIC_VALIDATION.yml",
-      "source_old_file_id": null,
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -1103,10 +1097,7 @@
       "blob_sha": "16532d2874d035dc51eaf5d3d9959bb3adbd3278",
       "size_bytes": 8599,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "002.29",
-      "candidate_target_path": ".github/workflows/phase2-testonly.yml",
-      "source_old_file_id": "039.05",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -1117,10 +1108,7 @@
       "blob_sha": "5d4c5c9b38a21befa23cdcff99a6dce8cd96d849",
       "size_bytes": 3150,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "002.30",
-      "candidate_target_path": ".github/workflows/prime-stest-cross-platform.yml",
-      "source_old_file_id": "041.02",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -1131,10 +1119,7 @@
       "blob_sha": "0a541e65ba68723702c935546fe67c5115798e75",
       "size_bytes": 7902,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "002.31",
-      "candidate_target_path": ".github/workflows/repository-change-control.yml",
-      "source_old_file_id": "041.01",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -1145,10 +1130,7 @@
       "blob_sha": "189f1902780ab1d8bfeb8619ef3d6f4e3b04d236",
       "size_bytes": 142,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "000.04",
-      "candidate_target_path": ".gitignore",
-      "source_old_file_id": "000.04",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -1158,11 +1140,8 @@
       "owning_branch": "item/000-project-foundation",
       "blob_sha": "9de4959d3742ad3c37a31e7347376dd87cfd0559",
       "size_bytes": 1340,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "000.06",
-      "candidate_target_path": "000_PROJECT_FOUNDATION/000.06_PROJECT_REGISTER.json",
-      "source_old_file_id": "000.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "000_PROJECT_FOUNDATION/000.01_PROJECT_FOUNDATION.md",
@@ -1171,11 +1150,8 @@
       "owning_branch": "item/000-project-foundation",
       "blob_sha": "a38f6b12105a17006479cdfacaa0879c0b5aed2c",
       "size_bytes": 4616,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "000.07",
-      "candidate_target_path": "000_PROJECT_FOUNDATION/000.07_PROJECT_FOUNDATION.md",
-      "source_old_file_id": "000.01"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "000_PROJECT_FOUNDATION/000.02_START_HERE.md",
@@ -1185,10 +1161,7 @@
       "blob_sha": "70bc87db97da75776a2980c9634318650ac34880",
       "size_bytes": 5495,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "000.02",
-      "candidate_target_path": "000_PROJECT_FOUNDATION/000.02_START_HERE.md",
-      "source_old_file_id": null
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "000_PROJECT_HISTORY.md",
@@ -1197,37 +1170,28 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "1c55483248e637ef5c10347a41a3ba277ad64a14",
       "size_bytes": 41258,
-      "status": "MERGE_THEN_REMOVE",
-      "next_action": "Merge unique rationale/history into 005.01 then delete this separate history file.",
-      "candidate_target_file_id": "005.02",
-      "candidate_target_path": "005_CHANGE_AND_REVIEW_CONTROL/005.02_000_PROJECT_HISTORY.md",
-      "source_old_file_id": "039.06"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "001_MASTER_REGISTER/001.00_PROJECT_REGISTER.json",
       "file_id": "001.05",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "393c86c8b8986ffde74994dba6a9ed864ef97240",
-      "size_bytes": 773,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "001.05",
-      "candidate_target_path": "001_MASTER_REGISTER/001.05_PROJECT_REGISTER.json",
-      "source_old_file_id": "001.00"
+      "blob_sha": "dad7c7832b730d09ec14eda0134b8bb23e7c5e4f",
+      "size_bytes": 1911,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md",
       "file_id": "001.06",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "a6ed4cb735d3e6bfeaddc15d031f42f587837719",
-      "size_bytes": 6012,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "001.06",
-      "candidate_target_path": "001_MASTER_REGISTER/001.06_NUMBERING_AND_NAMING_STANDARD.md",
-      "source_old_file_id": "001.01"
+      "blob_sha": "0754e08064ee63a915e1d864cda9694400d92629",
+      "size_bytes": 8703,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
@@ -1235,12 +1199,9 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": null,
-      "size_bytes": 134352,
+      "size_bytes": 209901,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Self-hash excluded; verify this file via GitHub tree read-back.",
-      "candidate_target_file_id": "001.02",
-      "candidate_target_path": "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
-      "source_old_file_id": "001.02",
+      "next_action": "Self-hash excluded; verify through GitHub tree read-back.",
       "blob_sha_status": "SELF_HASH_EXCLUDED"
     },
     {
@@ -1248,26 +1209,20 @@
       "file_id": "001.03",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "34e6fdfc9ad3416015f039134dcbf36570a0fcc4",
-      "size_bytes": 41110,
+      "blob_sha": "a722b7cb05d340be783f794c152ce3b416f8eec8",
+      "size_bytes": 555560,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "001.03",
-      "candidate_target_path": "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
-      "source_old_file_id": "001.03"
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "001_MASTER_REGISTER/001.04_CROSSWALK_OLD_TO_NEW.json",
       "file_id": "001.04",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "9030456f4a6b35d3e3e8ab4900f6f698f7d9d9ad",
-      "size_bytes": 15086,
+      "blob_sha": "ff73bfdec4a5e68195e3620f489f1b0fa07439ff",
+      "size_bytes": 42029,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "001.04",
-      "candidate_target_path": "001_MASTER_REGISTER/001.04_CROSSWALK_OLD_TO_NEW.json",
-      "source_old_file_id": "001.04"
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "001_NUMBERING_AND_NAMING_STANDARD.md",
@@ -1276,11 +1231,8 @@
       "owning_branch": "item/001-master-register",
       "blob_sha": "86cfac6f3c5108fba7e663fa76d069121618fe89",
       "size_bytes": 66034,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "001.10",
-      "candidate_target_path": "001_MASTER_REGISTER/001.10_001_NUMBERING_AND_NAMING_STANDARD.md",
-      "source_old_file_id": "039.07"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.00_PROJECT_REGISTER.json",
@@ -1289,11 +1241,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "f254152b4ef4cb9f5f9db7cf7abd1583e43745db",
       "size_bytes": 4845,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.07",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.07_PROJECT_REGISTER.json",
-      "source_old_file_id": "002.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.01_GIT_RULES.md",
@@ -1302,11 +1251,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "56fcd916b9bb8feadb4ece34bc00bc4dee25e004",
       "size_bytes": 3158,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.12",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.12_GIT_RULES.md",
-      "source_old_file_id": "002.01"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.02_WINDOWS_EXECUTION_RULES.md",
@@ -1315,11 +1261,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "2a53741b0789a2c7e7bc5478aaee5f091315959f",
       "size_bytes": 3684,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.52",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.52_WINDOWS_EXECUTION_RULES.md",
-      "source_old_file_id": "002.02",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "previous_target_file_id": "002.29"
     },
     {
@@ -1329,11 +1272,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "4ef804fa17eb3ccdc661afbd5c6ae931e4dd4ff2",
       "size_bytes": 6285,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.53",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.53_AI_AND_CODE_PRODUCTION_RULES.md",
-      "source_old_file_id": "002.03",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "previous_target_file_id": "002.30"
     },
     {
@@ -1343,11 +1283,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "174adf1fbf2dba8142b8869dedbbb794248d93f2",
       "size_bytes": 3761,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.54",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.54_FILE_HEADER_AND_COMPANION_RECORD_RULES.md",
-      "source_old_file_id": "002.04",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "previous_target_file_id": "002.31"
     },
     {
@@ -1357,11 +1294,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "73ed1d84ef476f44f4b3bf65ddb237e2cc02ab5f",
       "size_bytes": 5471,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.32",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.32_BRANCH_AND_PR_RULES.md",
-      "source_old_file_id": "002.05"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.06_EVIDENCE_AND_STATUS_RULES.md",
@@ -1370,11 +1304,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "d010199f07aeeecc53af919afa7ec87a02ad8fcf",
       "size_bytes": 5291,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.33",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.33_EVIDENCE_AND_STATUS_RULES.md",
-      "source_old_file_id": "002.06"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.08_ARCHIVE_REF_SNAPSHOT.json",
@@ -1383,11 +1314,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "7215b652661e56ceef6da317a35876c3676972f8",
       "size_bytes": 19095,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.34",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.34_ARCHIVE_REF_SNAPSHOT.json",
-      "source_old_file_id": null
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.10_REPOSITORY_HISTORY_VALIDATOR.md",
@@ -1396,11 +1324,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "d45a987e47dfa407796931cdc01bb6f3c2d2005c",
       "size_bytes": 3006,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.35",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.35_REPOSITORY_HISTORY_VALIDATOR.md",
-      "source_old_file_id": null
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.13_STAGE_00_ARCHIVE.ps1",
@@ -1409,11 +1334,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "5ca705a00fb5fcb3f87df70f9d2358e2c39ab6e8",
       "size_bytes": 3653,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.36",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.36_STAGE_00_ARCHIVE.ps1",
-      "source_old_file_id": null
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.14_STAGE_01_HISTORY_AUDIT.ps1",
@@ -1422,11 +1344,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "35919dbf5b746f00e20f09c637f5985d5bfececa",
       "size_bytes": 3673,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.37",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.37_STAGE_01_HISTORY_AUDIT.ps1",
-      "source_old_file_id": null
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.15_STAGE_02_FOUNDATION.ps1",
@@ -1435,11 +1354,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "161bcffeacee4478f61ad704dcd51093916e531a",
       "size_bytes": 3676,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.38",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.38_STAGE_02_FOUNDATION.ps1",
-      "source_old_file_id": null
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.16_STAGE_03_PLATFORM.ps1",
@@ -1448,11 +1364,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "1d89ebc42c41a5b34083501cd75b55bd1a62fd2a",
       "size_bytes": 3689,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.39",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.39_STAGE_03_PLATFORM.ps1",
-      "source_old_file_id": null
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.17_STAGE_04_CONTROLLED_ARTEFACTS.ps1",
@@ -1461,11 +1374,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "68edd226c0bccad9ceec1cb878f0f3a07db40a61",
       "size_bytes": 3668,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.40",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.40_STAGE_04_CONTROLLED_ARTEFACTS.ps1",
-      "source_old_file_id": null
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.18_STAGE_05_RUNTIME_ARC.ps1",
@@ -1474,11 +1384,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "8ef13b4ab1f67dc9e01ac60407e6229e6ab14c3d",
       "size_bytes": 3671,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.41",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.41_STAGE_05_RUNTIME_ARC.ps1",
-      "source_old_file_id": null
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.19_STAGE_06_EVIDENCE_DATA.ps1",
@@ -1487,11 +1394,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "800bff19e4b96c14e338689ae29e0e8b8f56e3ba",
       "size_bytes": 3679,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.42",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.42_STAGE_06_EVIDENCE_DATA.ps1",
-      "source_old_file_id": null
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.20_STAGE_07_INTERFACES_MENU_ACTION.ps1",
@@ -1500,11 +1404,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "d2abd7cd6c39f70ad2d183969bdd87759dfbe42f",
       "size_bytes": 3685,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.43",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.43_STAGE_07_INTERFACES_MENU_ACTION.ps1",
-      "source_old_file_id": null
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.21_STAGE_08_SEMANTIC_TESTER.ps1",
@@ -1513,11 +1414,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "6e9cd884f7d0359c6a1a876ab5e7c973583878c3",
       "size_bytes": 3687,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.44",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.44_STAGE_08_SEMANTIC_TESTER.ps1",
-      "source_old_file_id": null
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.22_STAGE_09_SOURCE_MIGRATION.ps1",
@@ -1526,11 +1424,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "736d3ede287ecfee8187c1f8f3b126067cd4d187",
       "size_bytes": 3684,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.45",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.45_STAGE_09_SOURCE_MIGRATION.ps1",
-      "source_old_file_id": null
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.23_STAGE_10_FINAL_VERIFY.ps1",
@@ -1539,11 +1434,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "e00cf8410c26eef186a70ee9288529ae3999749c",
       "size_bytes": 3674,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.46",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.46_STAGE_10_FINAL_VERIFY.ps1",
-      "source_old_file_id": null
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.24_MAIN_RULESET.json",
@@ -1552,11 +1444,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "d2e852b9928a0e4036ea4fd702fab0c3c739e144",
       "size_bytes": 1179,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.47",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.47_MAIN_RULESET.json",
-      "source_old_file_id": null
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.25_RULESET_OWNER_CONFIGURATION.md",
@@ -1565,11 +1454,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "5771207244b28a875782bf707a9228ec40740890",
       "size_bytes": 3668,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.48",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.48_RULESET_OWNER_CONFIGURATION.md",
-      "source_old_file_id": null
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "002_PROJECT_INSTRUCTIONS/002.26_REPOSITORY_HISTORY_VALIDATOR.py",
@@ -1578,11 +1464,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "549f6eb9e770fb238ec9c9894761f6c241c512d7",
       "size_bytes": 21232,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.49",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.49_REPOSITORY_HISTORY_VALIDATOR.py",
-      "source_old_file_id": null
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "003_MASTER_SYSTEM_SPECIFICATION/003.00_PROJECT_REGISTER.json",
@@ -1591,11 +1474,8 @@
       "owning_branch": "item/003-master-system-specification",
       "blob_sha": "6b0d9906408d01246d5429cb275312a35f79a2ef",
       "size_bytes": 3073,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "003.04",
-      "candidate_target_path": "003_MASTER_SYSTEM_SPECIFICATION/003.04_PROJECT_REGISTER.json",
-      "source_old_file_id": "003.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
@@ -1605,10 +1485,7 @@
       "blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
       "size_bytes": 201061,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "003.01",
-      "candidate_target_path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
-      "source_old_file_id": null
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "003_MASTER_SYSTEM_SPECIFICATION/003.02_MSSV_V2_1_0_CANDIDATE.md",
@@ -1618,10 +1495,7 @@
       "blob_sha": "1ac387c79accfe5cf80053ae8eb4c566956216e7",
       "size_bytes": 171745,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "003.02",
-      "candidate_target_path": "003_MASTER_SYSTEM_SPECIFICATION/003.02_MSSV_V2_1_0_CANDIDATE.md",
-      "source_old_file_id": null
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "003_MASTER_SYSTEM_SPECIFICATION/003.03_REQUIREMENTS_REGISTER.csv",
@@ -1631,75 +1505,57 @@
       "blob_sha": "8d8d07df725434e6bb7c7da460a27f1e5bcd2eac",
       "size_bytes": 28200,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "003.03",
-      "candidate_target_path": "003_MASTER_SYSTEM_SPECIFICATION/003.03_REQUIREMENTS_REGISTER.csv",
-      "source_old_file_id": null
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
-      "path": "004_SOURCE_IMAGE_EVIDENCE/004.00_PROJECT_REGISTER.json",
+      "path": "004_MATRIX_AND_PROVENANCE/004.05_PROJECT_REGISTER.json",
       "file_id": "004.05",
       "owning_item": "004",
       "owning_branch": "item/004-matrix-and-provenance",
-      "blob_sha": "7a76d0ecf8179c87079a7001cc61c04daa4119aa",
-      "size_bytes": 1195,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "004.05",
-      "candidate_target_path": "004_MATRIX_AND_PROVENANCE/004.05_PROJECT_REGISTER.json",
-      "source_old_file_id": "004.00"
+      "blob_sha": "2b24d80f7c0ce433f0f8485e06d14fd07b1830d0",
+      "size_bytes": 1710,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
-      "path": "004_SOURCE_IMAGE_EVIDENCE/004.01_MATRIX_IMAGE.png",
+      "path": "004_MATRIX_AND_PROVENANCE/004.06_MATRIX_IMAGE.png",
       "file_id": "004.06",
       "owning_item": "004",
       "owning_branch": "item/004-matrix-and-provenance",
       "blob_sha": "07dca544a9f2bf2bf0bd487fc28e433c276d507a",
       "size_bytes": 191825,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "004.06",
-      "candidate_target_path": "004_MATRIX_AND_PROVENANCE/004.06_MATRIX_IMAGE.png",
-      "source_old_file_id": "004.01"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
-      "path": "004_SOURCE_IMAGE_EVIDENCE/004.02_IMAGE_EVIDENCE_RECORD.md",
+      "path": "004_MATRIX_AND_PROVENANCE/004.07_IMAGE_EVIDENCE_RECORD.md",
       "file_id": "004.07",
       "owning_item": "004",
       "owning_branch": "item/004-matrix-and-provenance",
-      "blob_sha": "aef095bc3495fce2d3f0a1dc65f9db3d37db2062",
-      "size_bytes": 2381,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "004.07",
-      "candidate_target_path": "004_MATRIX_AND_PROVENANCE/004.07_IMAGE_EVIDENCE_RECORD.md",
-      "source_old_file_id": "004.02"
+      "blob_sha": "98c5699c081e4153ef44a5006ec814e78e226c2d",
+      "size_bytes": 2731,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
-      "path": "004_SOURCE_IMAGE_EVIDENCE/004.03_MATRIX_TRANSCRIPTION.txt",
+      "path": "004_MATRIX_AND_PROVENANCE/004.08_MATRIX_TRANSCRIPTION.txt",
       "file_id": "004.08",
       "owning_item": "004",
       "owning_branch": "item/004-matrix-and-provenance",
-      "blob_sha": "b34f9f34afc0955a0727702614a51015acc0d15b",
-      "size_bytes": 3127,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "004.08",
-      "candidate_target_path": "004_MATRIX_AND_PROVENANCE/004.08_MATRIX_TRANSCRIPTION.txt",
-      "source_old_file_id": "004.03"
+      "blob_sha": "b7f2b9ed18c6d1806559a5a2900ef8cab16d96c6",
+      "size_bytes": 3919,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
-      "path": "004_SOURCE_IMAGE_EVIDENCE/004.04_SOURCE_IMAGE_PROVENANCE.md",
+      "path": "004_MATRIX_AND_PROVENANCE/004.09_SOURCE_IMAGE_PROVENANCE.md",
       "file_id": "004.09",
       "owning_item": "004",
       "owning_branch": "item/004-matrix-and-provenance",
-      "blob_sha": "e01f291370ff6995a4692980fcfcd417a3ddb01e",
-      "size_bytes": 2047,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "004.09",
-      "candidate_target_path": "004_MATRIX_AND_PROVENANCE/004.09_SOURCE_IMAGE_PROVENANCE.md",
-      "source_old_file_id": "004.04"
+      "blob_sha": "b6ab7fb50513099ac34417af65abf64ac80119eb",
+      "size_bytes": 2343,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "005_CHANGE_AND_REVIEW_CONTROL/005.00_PROJECT_REGISTER.json",
@@ -1708,11 +1564,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "af01e5880cf880be277bb776ed35194b51b7c3df",
       "size_bytes": 907,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "005.03",
-      "candidate_target_path": "005_CHANGE_AND_REVIEW_CONTROL/005.03_PROJECT_REGISTER.json",
-      "source_old_file_id": "005.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
@@ -1721,11 +1574,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "ee6aa5e9be1e3daf01ac556912d7ccb44e0f3601",
       "size_bytes": 9687,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "005.04",
-      "candidate_target_path": "005_CHANGE_AND_REVIEW_CONTROL/005.04_CHANGE_AND_WHY_REGISTER.md",
-      "source_old_file_id": "005.01"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "006_CHANGE_AND_WHY_REGISTER.md",
@@ -1734,11 +1584,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "012daa563e24b3d97424043de679a27df4631cd9",
       "size_bytes": 140185,
-      "status": "MERGE_THEN_REMOVE",
-      "next_action": "Merge unique rationale/history into 005.01 then delete this separate history file.",
-      "candidate_target_file_id": "005.08",
-      "candidate_target_path": "005_CHANGE_AND_REVIEW_CONTROL/005.08_006_CHANGE_AND_WHY_REGISTER.md",
-      "source_old_file_id": "039.12"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "006_PROGRAM_STATUS_AND_TODO/006.00_PROJECT_REGISTER.json",
@@ -1747,11 +1594,8 @@
       "owning_branch": "item/006-completion-and-capability",
       "blob_sha": "cada1db493d1fb3a3943b8348f1e47f9714e29ed",
       "size_bytes": 776,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "006.05",
-      "candidate_target_path": "006_COMPLETION_AND_CAPABILITY/006.05_PROJECT_REGISTER.json",
-      "source_old_file_id": "006.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "006_PROGRAM_STATUS_AND_TODO/006.01_CAPABILITY_ASSESSMENT.md",
@@ -1760,11 +1604,8 @@
       "owning_branch": "item/006-completion-and-capability",
       "blob_sha": "26e48e690c63118400551269ef3c593ad0fbfc5e",
       "size_bytes": 3172,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "006.06",
-      "candidate_target_path": "006_COMPLETION_AND_CAPABILITY/006.06_CAPABILITY_ASSESSMENT.md",
-      "source_old_file_id": "006.01"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "006_PROGRAM_STATUS_AND_TODO/006.02_MASTER_TODO_LIST.md",
@@ -1773,11 +1614,8 @@
       "owning_branch": "item/006-completion-and-capability",
       "blob_sha": "ce4f56e74e2c306d7834995b4f3ddaad613d645e",
       "size_bytes": 14555,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "006.07",
-      "candidate_target_path": "006_COMPLETION_AND_CAPABILITY/006.07_MASTER_TODO_LIST.md",
-      "source_old_file_id": "006.02"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "006_PROGRAM_STATUS_AND_TODO/006.03_RELEASE_GATES.md",
@@ -1786,11 +1624,8 @@
       "owning_branch": "item/006-completion-and-capability",
       "blob_sha": "411adb1298e0e095817823ae9fd599933b82b20a",
       "size_bytes": 1826,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "006.08",
-      "candidate_target_path": "006_COMPLETION_AND_CAPABILITY/006.08_RELEASE_GATES.md",
-      "source_old_file_id": "006.03"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "006_PROGRAM_STATUS_AND_TODO/006.04_MISSING_INPUTS_REGISTER.csv",
@@ -1799,11 +1634,8 @@
       "owning_branch": "item/006-completion-and-capability",
       "blob_sha": "62bd800f9fa47dc4dad52f336cd6fb625e9fc398",
       "size_bytes": 2008,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "006.09",
-      "candidate_target_path": "006_COMPLETION_AND_CAPABILITY/006.09_MISSING_INPUTS_REGISTER.csv",
-      "source_old_file_id": "006.04"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "007_APPLICATION_CORE/007.00_PROJECT_REGISTER.json",
@@ -1812,11 +1644,8 @@
       "owning_branch": "item/007-prime-runtime-core",
       "blob_sha": "55db2ac6abb5d80e526a724d6591674390f98652",
       "size_bytes": 1246,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "007.00",
-      "candidate_target_path": "007_PRIME_RUNTIME_CORE/007.00_PROJECT_REGISTER.json",
-      "source_old_file_id": "007.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "007_INDEPENDENT_AI_REVIEW_INSTRUCTIONS.md",
@@ -1825,11 +1654,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "2d37770f1c23df18afe072645712c1b2b56781af",
       "size_bytes": 13766,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.28",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.28_007_INDEPENDENT_AI_REVIEW_INSTRUCTIONS.md",
-      "source_old_file_id": "039.13",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "previous_target_file_id": "009.01"
     },
     {
@@ -1839,11 +1665,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "5d54125ec0da13741017d8c2c81e0f84c9f67ff4",
       "size_bytes": 22715,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.02",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.02_008_INDEPENDENT_REVIEW_REGISTER.md",
-      "source_old_file_id": "039.14"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "008_RECORD_MODEL/008.00_PROJECT_REGISTER.json",
@@ -1852,11 +1675,8 @@
       "owning_branch": "item/007-prime-runtime-core",
       "blob_sha": "e8d4a7cff0ccae522945bc5953fd9d9f7a9c0b5e",
       "size_bytes": 1390,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "007.01",
-      "candidate_target_path": "007_PRIME_RUNTIME_CORE/007.01_PROJECT_REGISTER.json",
-      "source_old_file_id": "008.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "009_ENGINE_CONTRACTS/009.00_PROJECT_REGISTER.json",
@@ -1865,11 +1685,8 @@
       "owning_branch": "item/007-prime-runtime-core",
       "blob_sha": "ec9d2799306692ed14ce3ea925e4c18461418d3c",
       "size_bytes": 4833,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "007.02",
-      "candidate_target_path": "007_PRIME_RUNTIME_CORE/007.02_PROJECT_REGISTER.json",
-      "source_old_file_id": "009.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
@@ -1878,11 +1695,8 @@
       "owning_branch": "item/006-completion-and-capability",
       "blob_sha": "bc049c60639d0fa6c1fa440ab8203002c07dbb38",
       "size_bytes": 32674,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "006.10",
-      "candidate_target_path": "006_COMPLETION_AND_CAPABILITY/006.10_009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
-      "source_old_file_id": "039.15"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "010_ENGINE_CONTRACT_TESTS/010.00_PROJECT_REGISTER.json",
@@ -1891,11 +1705,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "1e9b951f517d57312470d3799f3fa6873a968b75",
       "size_bytes": 4664,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.03",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.03_PROJECT_REGISTER.json",
-      "source_old_file_id": "010.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "010_OTHER_PROJECTS_REVIEW.md",
@@ -1904,11 +1715,8 @@
       "owning_branch": "item/014-source-integration-and-migration",
       "blob_sha": "6bba6d68a6db748b7d3c9e758be8c9715b46042c",
       "size_bytes": 33099,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "014.01",
-      "candidate_target_path": "014_SOURCE_INTEGRATION_AND_MIGRATION/014.01_010_OTHER_PROJECTS_REVIEW.md",
-      "source_old_file_id": "039.03"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "011_ENGINES/011.00_PROJECT_REGISTER.json",
@@ -1917,11 +1725,8 @@
       "owning_branch": "item/007-prime-runtime-core",
       "blob_sha": "3229f593d9c447406675fc78b54d46856600a8b6",
       "size_bytes": 5513,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "007.03",
-      "candidate_target_path": "007_PRIME_RUNTIME_CORE/007.03_PROJECT_REGISTER.json",
-      "source_old_file_id": "011.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "012_DISPATCHER/012.00_PROJECT_REGISTER.json",
@@ -1930,11 +1735,8 @@
       "owning_branch": "item/007-prime-runtime-core",
       "blob_sha": "5e6e479090563c89bdffde801352fdca8c92c166",
       "size_bytes": 1243,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "007.04",
-      "candidate_target_path": "007_PRIME_RUNTIME_CORE/007.04_PROJECT_REGISTER.json",
-      "source_old_file_id": "012.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "013_DOMAIN_CLASSIFICATION/013.00_PROJECT_REGISTER.json",
@@ -1943,11 +1745,8 @@
       "owning_branch": "item/008-arc-orchestrator",
       "blob_sha": "d4416b1b601673617e81cc896b906c7a9907b6cd",
       "size_bytes": 1146,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "008.01",
-      "candidate_target_path": "008_ARC_ORCHESTRATOR/008.01_PROJECT_REGISTER.json",
-      "source_old_file_id": "013.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "014_ARC_ORCHESTRATOR/014.00_PROJECT_REGISTER.json",
@@ -1956,11 +1755,8 @@
       "owning_branch": "item/008-arc-orchestrator",
       "blob_sha": "fdbb57caaf9d462c4624a26a25d43a8b12ef7167",
       "size_bytes": 1505,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "008.02",
-      "candidate_target_path": "008_ARC_ORCHESTRATOR/008.02_PROJECT_REGISTER.json",
-      "source_old_file_id": "014.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "015_DOMAIN_ONTOLOGY/015.00_PROJECT_REGISTER.json",
@@ -1969,11 +1765,8 @@
       "owning_branch": "item/013-controlled-artefacts",
       "blob_sha": "da1c795ecde38b4cec1c2c8f7e7e716747a59030",
       "size_bytes": 797,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "013.01",
-      "candidate_target_path": "013_CONTROLLED_ARTEFACTS/013.01_PROJECT_REGISTER.json",
-      "source_old_file_id": "015.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "016_ACTIVATION_MATRIX/016.00_PROJECT_REGISTER.json",
@@ -1982,11 +1775,8 @@
       "owning_branch": "item/013-controlled-artefacts",
       "blob_sha": "cf25747bbda68692fa6255021471ef94af6a1ce0",
       "size_bytes": 774,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "013.02",
-      "candidate_target_path": "013_CONTROLLED_ARTEFACTS/013.02_PROJECT_REGISTER.json",
-      "source_old_file_id": "016.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "017_CRITICALITY_TABLE/017.00_PROJECT_REGISTER.json",
@@ -1995,11 +1785,8 @@
       "owning_branch": "item/013-controlled-artefacts",
       "blob_sha": "b6283ae7db2c0a91cd9c50ed98cac2b4724b2a0d",
       "size_bytes": 642,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "013.03",
-      "candidate_target_path": "013_CONTROLLED_ARTEFACTS/013.03_PROJECT_REGISTER.json",
-      "source_old_file_id": "017.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "018_ENGINE_BINDING_MANIFEST/018.00_PROJECT_REGISTER.json",
@@ -2008,11 +1795,8 @@
       "owning_branch": "item/013-controlled-artefacts",
       "blob_sha": "7096a7c3eda50efc134fa3905aa4c98c9a16a4dd",
       "size_bytes": 704,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "013.04",
-      "candidate_target_path": "013_CONTROLLED_ARTEFACTS/013.04_PROJECT_REGISTER.json",
-      "source_old_file_id": "018.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "019_VOCABULARIES/019.00_PROJECT_REGISTER.json",
@@ -2021,11 +1805,8 @@
       "owning_branch": "item/013-controlled-artefacts",
       "blob_sha": "1d6248fc5842e4849fb21964693a7c153b76e1fe",
       "size_bytes": 1536,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "013.05",
-      "candidate_target_path": "013_CONTROLLED_ARTEFACTS/013.05_PROJECT_REGISTER.json",
-      "source_old_file_id": "019.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "020_SCHEMAS/020.00_PROJECT_REGISTER.json",
@@ -2034,11 +1815,8 @@
       "owning_branch": "item/013-controlled-artefacts",
       "blob_sha": "5d4b3451acb88268e96d7a11153a935004e29a4f",
       "size_bytes": 1211,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "013.06",
-      "candidate_target_path": "013_CONTROLLED_ARTEFACTS/013.06_PROJECT_REGISTER.json",
-      "source_old_file_id": "020.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "021_AUTHORITY_AND_KEYS/021.00_PROJECT_REGISTER.json",
@@ -2047,11 +1825,8 @@
       "owning_branch": "item/013-controlled-artefacts",
       "blob_sha": "c856806d9ed04a4e92cedfebbd04274e3a8a7d28",
       "size_bytes": 941,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "013.07",
-      "candidate_target_path": "013_CONTROLLED_ARTEFACTS/013.07_PROJECT_REGISTER.json",
-      "source_old_file_id": "021.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "022_AGGREGATION_AND_MIGRATION_RULES/022.00_PROJECT_REGISTER.json",
@@ -2060,11 +1835,8 @@
       "owning_branch": "item/013-controlled-artefacts",
       "blob_sha": "36a39572862277c328babb2ac1acddfaf0357c1f",
       "size_bytes": 814,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "013.08",
-      "candidate_target_path": "013_CONTROLLED_ARTEFACTS/013.08_PROJECT_REGISTER.json",
-      "source_old_file_id": "022.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "022_GIT_CORRECTION_REVIEW_2026_12_20.md",
@@ -2073,11 +1845,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "e4a1a43bdbf17da4e9776dee4c28309c1179be45",
       "size_bytes": 3614,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "005.09",
-      "candidate_target_path": "005_CHANGE_AND_REVIEW_CONTROL/005.09_022_GIT_CORRECTION_REVIEW_2026_12_20.md",
-      "source_old_file_id": "039.22"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "023_ARTEFACT_MANIFEST/023.00_PROJECT_REGISTER.json",
@@ -2086,11 +1855,8 @@
       "owning_branch": "item/013-controlled-artefacts",
       "blob_sha": "5092710cc570fd025db0894edf0f37eb36026b68",
       "size_bytes": 830,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "013.09",
-      "candidate_target_path": "013_CONTROLLED_ARTEFACTS/013.09_PROJECT_REGISTER.json",
-      "source_old_file_id": "023.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "023_INDEPENDENT_REVIEW_S2_MSSV1.md",
@@ -2099,11 +1865,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "c1820c1b4329e478f8f2ba5f0f19aba5017cee80",
       "size_bytes": 81108,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "005.10",
-      "candidate_target_path": "005_CHANGE_AND_REVIEW_CONTROL/005.10_023_INDEPENDENT_REVIEW_S2_MSSV1.md",
-      "source_old_file_id": "039.23"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "024_EVIDENCE_AND_PROMOTION_GATES/024.00_PROJECT_REGISTER.json",
@@ -2112,11 +1875,8 @@
       "owning_branch": "item/010-evidence-trust-security",
       "blob_sha": "2c92d769ca573231bcb3bf1ff0f3afd3086907ba",
       "size_bytes": 1357,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "010.01",
-      "candidate_target_path": "010_EVIDENCE_TRUST_SECURITY/010.01_PROJECT_REGISTER.json",
-      "source_old_file_id": "024.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "024_INDEPENDENT_REVIEW_S4_MSSV1.md",
@@ -2125,11 +1885,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "95c3b42123a1105bcaba253b7fb24df30611b532",
       "size_bytes": 99660,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "005.11",
-      "candidate_target_path": "005_CHANGE_AND_REVIEW_CONTROL/005.11_024_INDEPENDENT_REVIEW_S4_MSSV1.md",
-      "source_old_file_id": "039.24"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "025_SIGNING_AND_RECEIPTS/025.00_PROJECT_REGISTER.json",
@@ -2138,11 +1895,8 @@
       "owning_branch": "item/010-evidence-trust-security",
       "blob_sha": "a377da92d83e857215e4caf9ae1fff6eb083dad4",
       "size_bytes": 1525,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "010.02",
-      "candidate_target_path": "010_EVIDENCE_TRUST_SECURITY/010.02_PROJECT_REGISTER.json",
-      "source_old_file_id": "025.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "025_TWO_WAY_GIT_SYNCHRONISATION_CONTROLLER.ps1",
@@ -2151,11 +1905,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "525f763ca743b1184b8a87f3c653e78c8d30688a",
       "size_bytes": 10912,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.50",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.50_025_TWO_WAY_GIT_SYNCHRONISATION_CONTROLLER.ps1",
-      "source_old_file_id": "041.05"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "026_SECURITY/026.00_PROJECT_REGISTER.json",
@@ -2164,11 +1915,8 @@
       "owning_branch": "item/010-evidence-trust-security",
       "blob_sha": "c44b7790d71706b8132f39f41b0a6d650c7a6499",
       "size_bytes": 1235,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "010.03",
-      "candidate_target_path": "010_EVIDENCE_TRUST_SECURITY/010.03_PROJECT_REGISTER.json",
-      "source_old_file_id": "026.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "026_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE001.md",
@@ -2177,11 +1925,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "268392018b6ed5cf4e6c9f2a6b47bcfcc72a1020",
       "size_bytes": 8944,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.04",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.04_026_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE001.md",
-      "source_old_file_id": "039.25"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "027_LEDGER_AND_STORAGE/027.00_PROJECT_REGISTER.json",
@@ -2190,11 +1935,8 @@
       "owning_branch": "item/011-data-memory-provenance",
       "blob_sha": "9deb8c3d76147db06cd2fd99dc16878669d91a92",
       "size_bytes": 1539,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "011.01",
-      "candidate_target_path": "011_DATA_MEMORY_PROVENANCE/011.01_PROJECT_REGISTER.json",
-      "source_old_file_id": "027.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "027_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE002.md",
@@ -2203,11 +1945,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "2e1188a5f14c00c5c1d38b6027474a68c08cfc5c",
       "size_bytes": 14706,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.05",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.05_027_SUPPLEMENTAL_COMPONENT_TEST_EVIDENCE_SCE002.md",
-      "source_old_file_id": "039.26"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "028_BANKS_EPISODES_AND_MEMORY/028.00_PROJECT_REGISTER.json",
@@ -2216,11 +1955,8 @@
       "owning_branch": "item/011-data-memory-provenance",
       "blob_sha": "f7432002a0e2391c7ae65530697d2ea747bd4320",
       "size_bytes": 1382,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "011.02",
-      "candidate_target_path": "011_DATA_MEMORY_PROVENANCE/011.02_PROJECT_REGISTER.json",
-      "source_old_file_id": "028.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "029_CORRECTION_AND_KNOWLEDGE/029.00_PROJECT_REGISTER.json",
@@ -2229,11 +1965,8 @@
       "owning_branch": "item/011-data-memory-provenance",
       "blob_sha": "8257c8f26f88eabae814a1f35f2d9986e33a185f",
       "size_bytes": 1118,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "011.03",
-      "candidate_target_path": "011_DATA_MEMORY_PROVENANCE/011.03_PROJECT_REGISTER.json",
-      "source_old_file_id": "029.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "030_MENU_ACC_AND_DAGRE/030.00_PROJECT_REGISTER.json",
@@ -2242,11 +1975,8 @@
       "owning_branch": "item/015-prime-menu-and-control",
       "blob_sha": "b7896c20b8a0465782d0b23bae822950e0377ac0",
       "size_bytes": 1573,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "015.01",
-      "candidate_target_path": "015_PRIME_MENU_AND_CONTROL/015.01_PROJECT_REGISTER.json",
-      "source_old_file_id": "030.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "030_PRIME_STEST_SUITE_BOOTSTRAP.ps1",
@@ -2255,11 +1985,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "ac78b8eeecd3f5a8cdf80e1430c2c156362749e1",
       "size_bytes": 23782,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.06",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.06_030_PRIME_STEST_SUITE_BOOTSTRAP.ps1",
-      "source_old_file_id": "034.01"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json",
@@ -2268,11 +1995,8 @@
       "owning_branch": "item/012-input-reasoning-workbench",
       "blob_sha": "122a28ee868dc6d86e964a94de31d07bf03364bd",
       "size_bytes": 1631,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "012.13",
-      "candidate_target_path": "012_INPUT_REASONING_WORKBENCH/012.13_PROJECT_REGISTER.json",
-      "source_old_file_id": "031.00",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "previous_target_file_id": "012.01"
     },
     {
@@ -2282,11 +2006,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "d21402b7f4add7eddff289cac14afa8412604bb3",
       "size_bytes": 109100,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.07",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.07_031_PRIME_STEST_SUITE_MSSV2.py",
-      "source_old_file_id": "034.02"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "032_OBSERVABILITY_AND_AUDIT/032.00_PROJECT_REGISTER.json",
@@ -2295,11 +2016,8 @@
       "owning_branch": "item/012-input-reasoning-workbench",
       "blob_sha": "43012999c58f1757519a6f7fb6526fcabefe5b7e",
       "size_bytes": 1252,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "012.14",
-      "candidate_target_path": "012_INPUT_REASONING_WORKBENCH/012.14_PROJECT_REGISTER.json",
-      "source_old_file_id": "032.00",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "previous_target_file_id": "012.02"
     },
     {
@@ -2309,11 +2027,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "82f91529cf3520dcd621287ceddbe6c4327c0612",
       "size_bytes": 111759,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.08",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.08_032_PRIME_STEST_CATALOGUE_MSSV2.json",
-      "source_old_file_id": "034.03"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "033_CONFORMANCE_AND_INTEGRATION_TESTS/033.00_PROJECT_REGISTER.json",
@@ -2322,11 +2037,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "7e687bbec9113a81efa70fda907c98e6b93df0da",
       "size_bytes": 1253,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.09",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.09_PROJECT_REGISTER.json",
-      "source_old_file_id": "033.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "033_PRIME_STEST_RECEIPT_VERIFIER_MSSV2.py",
@@ -2335,11 +2047,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "fbc2c834e1d86a310c0766f93f33795e445d1df9",
       "size_bytes": 9346,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.10",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.10_033_PRIME_STEST_RECEIPT_VERIFIER_MSSV2.py",
-      "source_old_file_id": "034.04"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "034_PRIME_STEST_SUITE_README_MSSV2.md",
@@ -2348,11 +2057,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "9fc17f4780a8d457e22881fb4b66ab4e87d220d4",
       "size_bytes": 22849,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.11",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.11_034_PRIME_STEST_SUITE_README_MSSV2.md",
-      "source_old_file_id": "034.05"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "034_STEST_SUITE/034.00_PROJECT_REGISTER.json",
@@ -2361,11 +2067,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "33a9d6177e954e61137e446412d5fc86e6347429",
       "size_bytes": 1649,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.12",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.12_PROJECT_REGISTER.json",
-      "source_old_file_id": "034.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "035_PRIME_STEST_UNIT_TESTS_MSSV2.py",
@@ -2374,11 +2077,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "1d64850e83cdb67536b702c5757ff860bbbef659",
       "size_bytes": 21268,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.13",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.13_035_PRIME_STEST_UNIT_TESTS_MSSV2.py",
-      "source_old_file_id": "034.06"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "035_SECURITY_AND_RECOVERY_TESTS/035.00_PROJECT_REGISTER.json",
@@ -2387,11 +2087,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "632fba20c6133f84656c34cf8d31e6abc0628ca7",
       "size_bytes": 830,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.14",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.14_PROJECT_REGISTER.json",
-      "source_old_file_id": "035.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "036_PRIME_STEST_FIXTURE_ADAPTERS_MSSV2.py",
@@ -2400,11 +2097,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "dd6b02ec3c0bd6a6b0a4134d9f4dede0e3c72e36",
       "size_bytes": 4916,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.15",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.15_036_PRIME_STEST_FIXTURE_ADAPTERS_MSSV2.py",
-      "source_old_file_id": "034.07"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "036_QUALIFICATION/036.00_PROJECT_REGISTER.json",
@@ -2413,11 +2107,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "ce3f3a8ca19510e3fbc51a84dd5a69059079d067",
       "size_bytes": 1329,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.16",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.16_PROJECT_REGISTER.json",
-      "source_old_file_id": "036.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "037_DEPLOYMENT_AND_PACKAGING/037.00_PROJECT_REGISTER.json",
@@ -2426,11 +2117,8 @@
       "owning_branch": "item/012-input-reasoning-workbench",
       "blob_sha": "d15b3c397b69f48eca6bffb64a515007e29394fb",
       "size_bytes": 1205,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "012.15",
-      "candidate_target_path": "012_INPUT_REASONING_WORKBENCH/012.15_PROJECT_REGISTER.json",
-      "source_old_file_id": "037.00",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "previous_target_file_id": "012.03"
     },
     {
@@ -2440,11 +2128,8 @@
       "owning_branch": "item/012-input-reasoning-workbench",
       "blob_sha": "57c58ac39d82651d255eeacbb83c908c5b46e829",
       "size_bytes": 5791,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "012.16",
-      "candidate_target_path": "012_INPUT_REASONING_WORKBENCH/012.16_037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py",
-      "source_old_file_id": "034.08",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "previous_target_file_id": "012.04"
     },
     {
@@ -2454,11 +2139,8 @@
       "owning_branch": "item/011-data-memory-provenance",
       "blob_sha": "6f0f5f6bebf0dfeb0c7d83032249d8e2524287a3",
       "size_bytes": 1306,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "011.04",
-      "candidate_target_path": "011_DATA_MEMORY_PROVENANCE/011.04_PROJECT_REGISTER.json",
-      "source_old_file_id": "038.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "038_PRIME_V7_0_1_TEST_SUITE.py",
@@ -2467,11 +2149,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "71605f6ba12bd44658463ea1f18cd982e65522cf",
       "size_bytes": 15963,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.17",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.17_038_PRIME_V7_0_1_TEST_SUITE.py",
-      "source_old_file_id": "039.27"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "039_PRIME_V7_0_1_TEST_CATALOGUE.json",
@@ -2480,11 +2159,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "5a911a9784fb02dda248b49ed1c6912e1648ad4e",
       "size_bytes": 3153,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.18",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.18_039_PRIME_V7_0_1_TEST_CATALOGUE.json",
-      "source_old_file_id": "039.28"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "039_SOURCE_INTEGRATION_AND_MIGRATION/039.00_PROJECT_REGISTER.json",
@@ -2493,11 +2169,8 @@
       "owning_branch": "item/014-source-integration-and-migration",
       "blob_sha": "cf829102f82e0af78029ec3f3c62a83af4cdebbc",
       "size_bytes": 1433,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "014.02",
-      "candidate_target_path": "014_SOURCE_INTEGRATION_AND_MIGRATION/014.02_PROJECT_REGISTER.json",
-      "source_old_file_id": "039.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "039_SOURCE_INTEGRATION_AND_MIGRATION/039.04_RECONCILIATION_REGISTER.csv",
@@ -2506,11 +2179,8 @@
       "owning_branch": "item/014-source-integration-and-migration",
       "blob_sha": "a274c3f979a2e50a95edce28c36853f1311f7069",
       "size_bytes": 14186,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "014.03",
-      "candidate_target_path": "014_SOURCE_INTEGRATION_AND_MIGRATION/014.03_RECONCILIATION_REGISTER.csv",
-      "source_old_file_id": "039.04"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "040_ACTION/040.01_PROJECT_REGISTER.json",
@@ -2519,11 +2189,8 @@
       "owning_branch": "item/016-action",
       "blob_sha": "66400a54a6956e1710ebf42a3bac8f2429f98081",
       "size_bytes": 8119,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "016.01",
-      "candidate_target_path": "016_ACTION/016.01_PROJECT_REGISTER.json",
-      "source_old_file_id": "040.01"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "040_ACTION/040.02_MASTER_INDEX.md",
@@ -2532,11 +2199,8 @@
       "owning_branch": "item/016-action",
       "blob_sha": "19ca54f38c43161050946f286ef647609b575f60",
       "size_bytes": 4419,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "016.02",
-      "candidate_target_path": "016_ACTION/016.02_MASTER_INDEX.md",
-      "source_old_file_id": "040.02"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "040_ACTION/040.03_FIELDS.md",
@@ -2545,11 +2209,8 @@
       "owning_branch": "item/016-action",
       "blob_sha": "26117c32ea214ee1b2590c9ed9cb898dd83d1693",
       "size_bytes": 899,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "016.03",
-      "candidate_target_path": "016_ACTION/016.03_FIELDS.md",
-      "source_old_file_id": "040.03"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "040_ACTION/040.04_ENGINES.md",
@@ -2558,11 +2219,8 @@
       "owning_branch": "item/016-action",
       "blob_sha": "fca9653788cc4678bda1275aae67bb0777d66d8f",
       "size_bytes": 1952,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "016.04",
-      "candidate_target_path": "016_ACTION/016.04_ENGINES.md",
-      "source_old_file_id": "040.04"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "040_ACTION/040.05_FIRING_ORDER.md",
@@ -2571,11 +2229,8 @@
       "owning_branch": "item/016-action",
       "blob_sha": "1eb1b26a8f0bfb8cee09994a923dac7e48c9106a",
       "size_bytes": 1362,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "016.05",
-      "candidate_target_path": "016_ACTION/016.05_FIRING_ORDER.md",
-      "source_old_file_id": "040.05"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "040_ACTION/040.06_MAPPING.md",
@@ -2584,11 +2239,8 @@
       "owning_branch": "item/016-action",
       "blob_sha": "6337c04141defad371b1eb417787a90d5b290bf8",
       "size_bytes": 1265,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "016.06",
-      "candidate_target_path": "016_ACTION/016.06_MAPPING.md",
-      "source_old_file_id": "040.06"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "040_ACTION/040.07_README.md",
@@ -2597,11 +2249,8 @@
       "owning_branch": "item/016-action",
       "blob_sha": "4320f13006ec3b50c6cc18221cda80b1705b0464",
       "size_bytes": 1225,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "016.07",
-      "candidate_target_path": "016_ACTION/016.07_README.md",
-      "source_old_file_id": "040.07"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "040_PRIME_V7_0_1_RECEIPT_VERIFIER.py",
@@ -2610,11 +2259,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "ab7f7e92daf60fe0dd39bbaa3f6e1ab1bc5ef2f1",
       "size_bytes": 4866,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.19",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.19_040_PRIME_V7_0_1_RECEIPT_VERIFIER.py",
-      "source_old_file_id": "039.29"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "041_PRIME_V7_0_1_TEST_SUITE_README.md",
@@ -2623,11 +2269,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "52b683b0a1b1f78a32c3d95cb9cf634931c3884d",
       "size_bytes": 6382,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.20",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.20_041_PRIME_V7_0_1_TEST_SUITE_README.md",
-      "source_old_file_id": "039.30"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "041_REPOSITORY_AUTOMATION/041.00_PROJECT_REGISTER.json",
@@ -2636,11 +2279,8 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "92a13c5df389e475e3ccf99a1d93b8c844e27c66",
       "size_bytes": 1547,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "002.51",
-      "candidate_target_path": "002_PROJECT_INSTRUCTIONS/002.51_PROJECT_REGISTER.json",
-      "source_old_file_id": "041.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "042_EVIDENCE_RECORDS/042.00_PROJECT_REGISTER.json",
@@ -2649,11 +2289,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "14cbe401ef6326b0839c201dcac58d29baa9edd6",
       "size_bytes": 779,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.21",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.21_PROJECT_REGISTER.json",
-      "source_old_file_id": "042.00"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "042_PRIME_V7_0_1_TERMUX_RUN_EVIDENCE.md",
@@ -2662,11 +2299,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "cf18e783b41b45923f1caf3e8ab4cd8e1adec160",
       "size_bytes": 11343,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "009.22",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.22_042_PRIME_V7_0_1_TERMUX_RUN_EVIDENCE.md",
-      "source_old_file_id": "042.020"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "047.00_PROJECT_REGISTER.json",
@@ -2675,11 +2309,8 @@
       "owning_branch": "item/014-source-integration-and-migration",
       "blob_sha": "756847bc4104b55fdd0ef40bb738af1fa7386206",
       "size_bytes": 4255,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "014.04",
-      "candidate_target_path": "014_SOURCE_INTEGRATION_AND_MIGRATION/014.04_PROJECT_REGISTER.json",
-      "source_old_file_id": "039.32"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "047.01_README.md",
@@ -2688,11 +2319,8 @@
       "owning_branch": "item/014-source-integration-and-migration",
       "blob_sha": "5e2e44eff901e1c81b7f481f75ee5c959c9617ea",
       "size_bytes": 5646,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "014.05",
-      "candidate_target_path": "014_SOURCE_INTEGRATION_AND_MIGRATION/014.05_README.md",
-      "source_old_file_id": "039.33"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "047.02_STATUS_AND_NEXT_ACTION.md",
@@ -2701,11 +2329,8 @@
       "owning_branch": "item/014-source-integration-and-migration",
       "blob_sha": "0ad13fd2d1be0f03896f8c4a56b5e45b8c33bff8",
       "size_bytes": 4255,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "014.06",
-      "candidate_target_path": "014_SOURCE_INTEGRATION_AND_MIGRATION/014.06_STATUS_AND_NEXT_ACTION.md",
-      "source_old_file_id": "039.34"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md",
@@ -2714,11 +2339,8 @@
       "owning_branch": "item/014-source-integration-and-migration",
       "blob_sha": "0bacdd1f70b1fed0f04a9ce9c2d4bcf1188f6e52",
       "size_bytes": 60087,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "014.07",
-      "candidate_target_path": "014_SOURCE_INTEGRATION_AND_MIGRATION/014.07_050_AXIOMPRIME_SOURCE_INTEGRATION_AND_MIGRATION_PLAN.md",
-      "source_old_file_id": "039.01"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
@@ -2727,11 +2349,8 @@
       "owning_branch": "item/015-prime-menu-and-control",
       "blob_sha": "cad52b47952eee3de7b931b66afbe076b30a84a5",
       "size_bytes": 29947,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "015.02",
-      "candidate_target_path": "015_PRIME_MENU_AND_CONTROL/015.02_051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
-      "source_old_file_id": "030.01"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "AGENTS.md",
@@ -2741,10 +2360,7 @@
       "blob_sha": "faa72fd78d272f2bf8de83d7630e4d23d235a96a",
       "size_bytes": 1459,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "000.03",
-      "candidate_target_path": "AGENTS.md",
-      "source_old_file_id": "000.03",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2754,24 +2370,29 @@
       "owning_branch": "item/014-source-integration-and-migration",
       "blob_sha": "3508b598ed7746dde8fd56546e5dbafddd81ce39",
       "size_bytes": 2301,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "014.08",
-      "candidate_target_path": "014_SOURCE_INTEGRATION_AND_MIGRATION/014.08_CONSOLIDATION_STATUS.md",
-      "source_old_file_id": "039.35"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
-      "path": "docs/forensic/handover/AXIOMPRIME_GIT_AND_PROJECT_HANDOVER_2026-12-20.md",
-      "file_id": "014.09",
+      "path": "README.md",
+      "file_id": "000.05",
+      "owning_item": "000",
+      "owning_branch": "item/000-project-foundation",
+      "blob_sha": "81f9c659e6aa7f5b8b645c13b41b17dcc14959fc",
+      "size_bytes": 1523,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
+      "path_exception": true
+    },
+    {
+      "path": "SOURCE_INVENTORY.md",
+      "file_id": "014.16",
       "owning_item": "014",
       "owning_branch": "item/014-source-integration-and-migration",
-      "blob_sha": "5066291e0a930112d8a27a87980686912ac54bbf",
-      "size_bytes": 30279,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "014.09",
-      "candidate_target_path": "014_SOURCE_INTEGRATION_AND_MIGRATION/014.09_AXIOMPRIME_GIT_AND_PROJECT_HANDOVER_2026-12-20.md",
-      "source_old_file_id": "039.37"
+      "blob_sha": "c03d730ee9688fdc557de5b071ce050acab2baa5",
+      "size_bytes": 2143,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "docs/PHASE2_FOUNDATION_0_2_0_GIT_HANDOVER.md",
@@ -2780,11 +2401,18 @@
       "owning_branch": "item/014-source-integration-and-migration",
       "blob_sha": "a92044e5ed3a6cd24fba1da07f8a5ee3a8306b79",
       "size_bytes": 7699,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "014.10",
-      "candidate_target_path": "014_SOURCE_INTEGRATION_AND_MIGRATION/014.10_PHASE2_FOUNDATION_0_2_0_GIT_HANDOVER.md",
-      "source_old_file_id": "039.36"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
+    },
+    {
+      "path": "docs/forensic/handover/AXIOMPRIME_GIT_AND_PROJECT_HANDOVER_2026-12-20.md",
+      "file_id": "014.09",
+      "owning_item": "014",
+      "owning_branch": "item/014-source-integration-and-migration",
+      "blob_sha": "5066291e0a930112d8a27a87980686912ac54bbf",
+      "size_bytes": 30279,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "docs/phase2/IMPLEMENTATION_PHASE_PLAN.md",
@@ -2793,11 +2421,8 @@
       "owning_branch": "item/006-completion-and-capability",
       "blob_sha": "08f338cf62bba73b222eadffa10b8ba9ad5314bc",
       "size_bytes": 3759,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "006.11",
-      "candidate_target_path": "006_COMPLETION_AND_CAPABILITY/006.11_IMPLEMENTATION_PHASE_PLAN.md",
-      "source_old_file_id": "039.38"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "docs/phase2/MISSING_CONTROLLED_INPUTS.csv",
@@ -2806,11 +2431,8 @@
       "owning_branch": "item/006-completion-and-capability",
       "blob_sha": "099bab4f42c0e5fc1f3f05ce05619765505fed45",
       "size_bytes": 1446,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "006.12",
-      "candidate_target_path": "006_COMPLETION_AND_CAPABILITY/006.12_MISSING_CONTROLLED_INPUTS.csv",
-      "source_old_file_id": "039.39"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "docs/phase2/OPEN_DECISION_REGISTER.csv",
@@ -2819,11 +2441,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "d65be1d200db3b672f439846e2651c8981c2abe5",
       "size_bytes": 2087,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "005.12",
-      "candidate_target_path": "005_CHANGE_AND_REVIEW_CONTROL/005.12_OPEN_DECISION_REGISTER.csv",
-      "source_old_file_id": "005.04"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "docs/phase2/RECONCILIATION_AND_AMENDMENT_REGISTER.md",
@@ -2832,11 +2451,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "2c6fa6c57f5b3a3b784dc4458da0b886e0c5b4c6",
       "size_bytes": 6600,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "005.13",
-      "candidate_target_path": "005_CHANGE_AND_REVIEW_CONTROL/005.13_RECONCILIATION_AND_AMENDMENT_REGISTER.md",
-      "source_old_file_id": "039.40"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "docs/phase2/RECORD_HASH_FRAMING_DECISION.md",
@@ -2845,11 +2461,8 @@
       "owning_branch": "item/011-data-memory-provenance",
       "blob_sha": "d5b6ea848acc5c0da4f7c0e805aaf8faa0ba4e18",
       "size_bytes": 3488,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "011.05",
-      "candidate_target_path": "011_DATA_MEMORY_PROVENANCE/011.05_RECORD_HASH_FRAMING_DECISION.md",
-      "source_old_file_id": "027.01"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "evidence/change_control/CHG-031-prime-stest-governance.json",
@@ -2858,11 +2471,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "5f4181bfd487b8a41d712ab1c48df9e691092194",
       "size_bytes": 6056,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "005.14",
-      "candidate_target_path": "evidence/change_control/CHG-031-prime-stest-governance.json",
-      "source_old_file_id": "042.001",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2872,11 +2482,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "435b2f52577879bd8f2ef71d71a5d01e73d4d4bc",
       "size_bytes": 6048,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "005.15",
-      "candidate_target_path": "evidence/change_control/CHG-032-project-package-and-forward-learning.json",
-      "source_old_file_id": "042.002",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2886,11 +2493,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "cc720bc1ed637fdf41e2cf56d2b3a0eb473f25e2",
       "size_bytes": 14800,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "005.16",
-      "candidate_target_path": "evidence/change_control/CHG-034-architecture-requirements-consolidation.json",
-      "source_old_file_id": "042.003",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2900,11 +2504,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "9fcc5d5cd2a5aef6b0ad0eaede980f1001158bf3",
       "size_bytes": 7014,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "005.17",
-      "candidate_target_path": "evidence/change_control/CHG-035-post-merge-register-update.json",
-      "source_old_file_id": "042.004",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2914,11 +2515,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "3538265f6063680e15a1686e44942d8a417b14ff",
       "size_bytes": 11653,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "005.18",
-      "candidate_target_path": "evidence/change_control/CHG-036-axiom-component-branch-architecture.json",
-      "source_old_file_id": "042.005",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2928,11 +2526,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "899f8204d3262a0cc551afba659baed4075a9f7f",
       "size_bytes": 8295,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "005.19",
-      "candidate_target_path": "evidence/change_control/CHG-037-phase2-testonly-ci.json",
-      "source_old_file_id": "042.006",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2942,11 +2537,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "8940d9178df3228cc9a584e9bd5509554e7be411",
       "size_bytes": 2550,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "005.20",
-      "candidate_target_path": "evidence/change_control/CHG-038-axiomprime-source-integration.json",
-      "source_old_file_id": "042.007",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2956,11 +2548,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "0022ca9ab01e43e4659fdfb34b2e5bbded0414c0",
       "size_bytes": 4992,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "005.21",
-      "candidate_target_path": "evidence/change_control/CHG-038-phase1-application-skeleton.json",
-      "source_old_file_id": "042.008",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2970,11 +2559,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "5688e68354caca14048bb435eb8143a86170305e",
       "size_bytes": 6332,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "005.22",
-      "candidate_target_path": "evidence/change_control/CHG-039-publication-reconciliation-chg-020-021.json",
-      "source_old_file_id": "042.009",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2984,11 +2570,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "b1c8f0c381ccf167b00e2ecabf30d55e8ed5ecf5",
       "size_bytes": 6097,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "005.23",
-      "candidate_target_path": "evidence/change_control/CHG-040-phase1-application-skeleton.json",
-      "source_old_file_id": "042.010",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -2998,11 +2581,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "a1c623441f6e64b7c05ba4f236659fb18cf89d93",
       "size_bytes": 7389,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "005.24",
-      "candidate_target_path": "evidence/change_control/CHG-041-prime-menu-standard.json",
-      "source_old_file_id": "042.011",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -3012,11 +2592,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "1faa97130fecc873a4e2b5008f3c1fb21f451ff2",
       "size_bytes": 4039,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "005.25",
-      "candidate_target_path": "evidence/change_control/CHG-042-workflow-concurrency.json",
-      "source_old_file_id": "042.012",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -3026,11 +2603,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "e6f4747cc14b366fdddf78a64dbd1ba03b81aaa2",
       "size_bytes": 3200,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "005.26",
-      "candidate_target_path": "evidence/change_control/CHG-043-audit-register-reconciliation.json",
-      "source_old_file_id": "042.013",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -3040,11 +2614,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "a1fcf68e4bb150d33d5e2a15d2a94c1537ba01e0",
       "size_bytes": 3269,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "005.27",
-      "candidate_target_path": "evidence/change_control/CHG-044-folder-removal-governance-record.json",
-      "source_old_file_id": "042.014",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -3054,12 +2625,19 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "e65239e51257be5508291a3cc71a556294272fed",
       "size_bytes": 5536,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "005.28",
-      "candidate_target_path": "evidence/change_control/CHG-047-canonical-specification-consolidation.json",
-      "source_old_file_id": null,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
+    },
+    {
+      "path": "evidence/change_control/CHG-049-item-001-register-refresh.json",
+      "file_id": "001.11",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "blob_sha": "fbe3b16834f392f420c766f2925b2950906f997b",
+      "size_bytes": 5238,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "evidence/change_control/CHG-054-item-002-common-control-consolidation.json",
@@ -3068,11 +2646,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "352d70e9394f7b0369e41efced9792cb59d1332f",
       "size_bytes": 9758,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "005.29",
-      "candidate_target_path": "evidence/change_control/CHG-054-item-002-common-control-consolidation.json",
-      "source_old_file_id": null,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -3082,11 +2657,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "297acbba5316c7bdf0c7699aea60605dc3864673",
       "size_bytes": 8373,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "005.30",
-      "candidate_target_path": "evidence/change_control/CHG-057-item-002-history-validator.json",
-      "source_old_file_id": null,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -3096,11 +2668,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "8559e87a478dcd20d2df5fdd01a48114fcb5d1f4",
       "size_bytes": 6579,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "005.31",
-      "candidate_target_path": "evidence/change_control/CHG-058-item-003-mssv-restoration.json",
-      "source_old_file_id": null,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -3110,11 +2679,8 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "02cff6d5db506c1dd45c7dd2dcacb618761aab7e",
       "size_bytes": 6001,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "005.32",
-      "candidate_target_path": "evidence/change_control/CHG-059-item-000-foundation-start-here.json",
-      "source_old_file_id": null,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -3124,12 +2690,29 @@
       "owning_branch": "item/005-change-and-review-control",
       "blob_sha": "05bdd32d0d1f2928b02bedcddc9e55c42b5b39a3",
       "size_bytes": 11972,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "005.33",
-      "candidate_target_path": "evidence/change_control/CHG-060-item-002-stage-runner-and-ruleset.json",
-      "source_old_file_id": null,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
+    },
+    {
+      "path": "evidence/change_control/CHG-061-item-004-matrix-provenance-migration.json",
+      "file_id": "004.10",
+      "owning_item": "004",
+      "owning_branch": "item/004-matrix-and-provenance",
+      "blob_sha": "8ca3631d591a752aa3b231c8c9b43403ae8808b0",
+      "size_bytes": 9862,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
+    },
+    {
+      "path": "evidence/change_control/CHG-062-item-001-item004-pathmap.json",
+      "file_id": "001.12",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "blob_sha": "a691075b58ceb783a1e5134023f359106b619f97",
+      "size_bytes": 6961,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "evidence/phase1/PHASE1_PYTEST_LOG.txt",
@@ -3138,11 +2721,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "0133e4ddfbc77276730af502d7584a7785eb8920",
       "size_bytes": 438,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "009.23",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.23_PHASE1_PYTEST_LOG.txt",
-      "source_old_file_id": "042.015"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "evidence/prime_stest_ci/51736476632/linux.job.log",
@@ -3151,11 +2731,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "8865bd197dcd868fea135e69c27810c8e89e5b94",
       "size_bytes": 49114,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "009.24",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.24_linux.job.log",
-      "source_old_file_id": "042.016"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "evidence/prime_stest_ci/51736476632/macos.job.log",
@@ -3164,11 +2741,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "2fc281c821bf74173aa204d1b52ae7f5ffa7e567",
       "size_bytes": 48419,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "009.25",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.25_macos.job.log",
-      "source_old_file_id": "042.017"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "evidence/prime_stest_ci/51736476632/manifest.json",
@@ -3177,11 +2751,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "1ff59c77a495858cc223666f8774afb34901519e",
       "size_bytes": 5147,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "009.26",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.26_manifest.json",
-      "source_old_file_id": "042.018"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "evidence/prime_stest_ci/51736476632/windows.job.log",
@@ -3190,11 +2761,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "23f5ae68aeedbaaa6de82b4d394aa8143574a1f5",
       "size_bytes": 51885,
-      "status": "EVIDENCE_SOURCE_PENDING",
-      "next_action": "Assign file-by-file to Item005 change evidence or Item009 test evidence and verify exact claim/commit.",
-      "candidate_target_file_id": "009.27",
-      "candidate_target_path": "009_SEMANTIC_TESTER/009.27_windows.job.log",
-      "source_old_file_id": "042.019"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "implementation/PHASE2_FOUNDATION_MANIFEST_0_2_0.json",
@@ -3203,11 +2771,8 @@
       "owning_branch": "item/014-source-integration-and-migration",
       "blob_sha": "25c2c837ab1ae67448abde68578b0b6b218a7c40",
       "size_bytes": 2055,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "014.11",
-      "candidate_target_path": "014_SOURCE_INTEGRATION_AND_MIGRATION/014.11_PHASE2_FOUNDATION_MANIFEST_0_2_0.json",
-      "source_old_file_id": "039.41"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "implementation/source/Axi0mPr1me_PHASE2_SOURCE_0_2_0.tar.gz.b64.part01",
@@ -3216,11 +2781,8 @@
       "owning_branch": "item/014-source-integration-and-migration",
       "blob_sha": "7b1def5473164b6fa77d90820d37968cfc39a357",
       "size_bytes": 14000,
-      "status": "TEST_ONLY_SOURCE_PENDING",
-      "next_action": "Keep TEST_ONLY status; review dependencies and map to 007/009/012. Do not promote by move.",
-      "candidate_target_file_id": "014.12",
-      "candidate_target_path": "014_SOURCE_INTEGRATION_AND_MIGRATION/014.12_Axi0mPr1me_PHASE2_SOURCE_0_2_0.tar.gz.b64.part01",
-      "source_old_file_id": "039.42"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "implementation/source/Axi0mPr1me_PHASE2_SOURCE_0_2_0.tar.gz.b64.part02",
@@ -3229,11 +2791,8 @@
       "owning_branch": "item/014-source-integration-and-migration",
       "blob_sha": "e0c7054285508d3ab72f83eeab8e35c648b0a444",
       "size_bytes": 14000,
-      "status": "TEST_ONLY_SOURCE_PENDING",
-      "next_action": "Keep TEST_ONLY status; review dependencies and map to 007/009/012. Do not promote by move.",
-      "candidate_target_file_id": "014.13",
-      "candidate_target_path": "014_SOURCE_INTEGRATION_AND_MIGRATION/014.13_Axi0mPr1me_PHASE2_SOURCE_0_2_0.tar.gz.b64.part02",
-      "source_old_file_id": "039.43"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "implementation/source/Axi0mPr1me_PHASE2_SOURCE_0_2_0.tar.gz.b64.part03",
@@ -3242,11 +2801,8 @@
       "owning_branch": "item/014-source-integration-and-migration",
       "blob_sha": "42e14c2e30328e42a5783debdc20ec55e3c70aed",
       "size_bytes": 14000,
-      "status": "TEST_ONLY_SOURCE_PENDING",
-      "next_action": "Keep TEST_ONLY status; review dependencies and map to 007/009/012. Do not promote by move.",
-      "candidate_target_file_id": "014.14",
-      "candidate_target_path": "014_SOURCE_INTEGRATION_AND_MIGRATION/014.14_Axi0mPr1me_PHASE2_SOURCE_0_2_0.tar.gz.b64.part03",
-      "source_old_file_id": "039.44"
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "implementation/source/Axi0mPr1me_PHASE2_SOURCE_0_2_0.tar.gz.b64.part04",
@@ -3255,25 +2811,8 @@
       "owning_branch": "item/014-source-integration-and-migration",
       "blob_sha": "3713a5af702b8a61926952b2fc23e540e3e97542",
       "size_bytes": 13832,
-      "status": "TEST_ONLY_SOURCE_PENDING",
-      "next_action": "Keep TEST_ONLY status; review dependencies and map to 007/009/012. Do not promote by move.",
-      "candidate_target_file_id": "014.15",
-      "candidate_target_path": "014_SOURCE_INTEGRATION_AND_MIGRATION/014.15_Axi0mPr1me_PHASE2_SOURCE_0_2_0.tar.gz.b64.part04",
-      "source_old_file_id": "039.45"
-    },
-    {
-      "path": "phase2-testonly/pyproject.toml",
-      "file_id": "012.11",
-      "owning_item": "012",
-      "owning_branch": "item/012-input-reasoning-workbench",
-      "blob_sha": "ca0e7ea6d5837ad89c54a44e9c1a26b796a0c0f8",
-      "size_bytes": 3306,
-      "status": "TEST_ONLY_SOURCE_PENDING",
-      "next_action": "Keep TEST_ONLY status; review dependencies and map to 007/009/012. Do not promote by move.",
-      "candidate_target_file_id": "012.11",
-      "candidate_target_path": "phase2-testonly/pyproject.toml",
-      "source_old_file_id": "039.47",
-      "path_exception": true
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back."
     },
     {
       "path": "phase2-testonly/README.md",
@@ -3282,12 +2821,20 @@
       "owning_branch": "item/012-input-reasoning-workbench",
       "blob_sha": "f677637e04ea95a7ac2b02db9112cdbdeb104007",
       "size_bytes": 5317,
-      "status": "TEST_ONLY_SOURCE_PENDING",
-      "next_action": "Keep TEST_ONLY status; review dependencies and map to 007/009/012. Do not promote by move.",
-      "candidate_target_file_id": "012.17",
-      "candidate_target_path": "012_INPUT_REASONING_WORKBENCH/012.17_README.md",
-      "source_old_file_id": "039.46",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "previous_target_file_id": "012.05"
+    },
+    {
+      "path": "phase2-testonly/pyproject.toml",
+      "file_id": "012.11",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "blob_sha": "ca0e7ea6d5837ad89c54a44e9c1a26b796a0c0f8",
+      "size_bytes": 3306,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
+      "path_exception": true
     },
     {
       "path": "phase2-testonly/requirements-test.txt",
@@ -3296,11 +2843,8 @@
       "owning_branch": "item/012-input-reasoning-workbench",
       "blob_sha": "0b45a699e9b771eccc49ec6e95ca376614434306",
       "size_bytes": 3619,
-      "status": "TEST_ONLY_SOURCE_PENDING",
-      "next_action": "Keep TEST_ONLY status; review dependencies and map to 007/009/012. Do not promote by move.",
-      "candidate_target_file_id": "012.12",
-      "candidate_target_path": "phase2-testonly/requirements-test.txt",
-      "source_old_file_id": "039.48",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -3310,11 +2854,8 @@
       "owning_branch": "item/012-input-reasoning-workbench",
       "blob_sha": "ee654f33ac0e07def529383fd2c7067735bb2924",
       "size_bytes": 3926,
-      "status": "TEST_ONLY_SOURCE_PENDING",
-      "next_action": "Keep TEST_ONLY status; review dependencies and map to 007/009/012. Do not promote by move.",
-      "candidate_target_file_id": "012.10",
-      "candidate_target_path": "phase2-testonly/scripts/RUN_PHASE2_TESTONLY.ps1",
-      "source_old_file_id": "039.49",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -3324,11 +2865,8 @@
       "owning_branch": "item/007-prime-runtime-core",
       "blob_sha": "cc3cddb2902823db745b6c3df1de009434a9b6f0",
       "size_bytes": 2201,
-      "status": "TEST_ONLY_SOURCE_PENDING",
-      "next_action": "Keep TEST_ONLY status; review dependencies and map to 007/009/012. Do not promote by move.",
-      "candidate_target_file_id": "007.05",
-      "candidate_target_path": "phase2-testonly/src/axiompr1me/__init__.py",
-      "source_old_file_id": "039.50",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -3338,11 +2876,8 @@
       "owning_branch": "item/007-prime-runtime-core",
       "blob_sha": "dfc67b33ca6d8403734f3807d2e5d8ff847377ba",
       "size_bytes": 2212,
-      "status": "TEST_ONLY_SOURCE_PENDING",
-      "next_action": "Keep TEST_ONLY status; review dependencies and map to 007/009/012. Do not promote by move.",
-      "candidate_target_file_id": "007.07",
-      "candidate_target_path": "phase2-testonly/src/axiompr1me/__main__.py",
-      "source_old_file_id": "039.51",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true,
       "previous_target_file_id": "007.04"
     },
@@ -3353,11 +2888,8 @@
       "owning_branch": "item/007-prime-runtime-core",
       "blob_sha": "cc7bef12bb3144d0c7cd1fa190290a1383d74fb4",
       "size_bytes": 19804,
-      "status": "TEST_ONLY_SOURCE_PENDING",
-      "next_action": "Keep TEST_ONLY status; review dependencies and map to 007/009/012. Do not promote by move.",
-      "candidate_target_file_id": "007.06",
-      "candidate_target_path": "phase2-testonly/src/axiompr1me/core.py",
-      "source_old_file_id": "039.52",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -3367,11 +2899,8 @@
       "owning_branch": "item/009-semantic-tester",
       "blob_sha": "8630c34d9a48d8870cd40313dba033e52787d3fa",
       "size_bytes": 9279,
-      "status": "TEST_ONLY_SOURCE_PENDING",
-      "next_action": "Keep TEST_ONLY status; review dependencies and map to 007/009/012. Do not promote by move.",
-      "candidate_target_file_id": "009.29",
-      "candidate_target_path": "phase2-testonly/tests/test_phase2.py",
-      "source_old_file_id": "039.53",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true,
       "previous_target_file_id": "009.02"
     },
@@ -3383,38 +2912,8 @@
       "blob_sha": "e5748c20a413579f8238476e2decb62464478a25",
       "size_bytes": 491,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "012.01",
-      "candidate_target_path": "pyproject.toml",
-      "source_old_file_id": "037.02",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
-    },
-    {
-      "path": "README.md",
-      "file_id": "000.05",
-      "owning_item": "000",
-      "owning_branch": "item/000-project-foundation",
-      "blob_sha": "81f9c659e6aa7f5b8b645c13b41b17dcc14959fc",
-      "size_bytes": 1523,
-      "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "000.05",
-      "candidate_target_path": "README.md",
-      "source_old_file_id": "000.02",
-      "path_exception": true
-    },
-    {
-      "path": "SOURCE_INVENTORY.md",
-      "file_id": "014.16",
-      "owning_item": "014",
-      "owning_branch": "item/014-source-integration-and-migration",
-      "blob_sha": "c03d730ee9688fdc557de5b071ce050acab2baa5",
-      "size_bytes": 2143,
-      "status": "SOURCE_PENDING_MIGRATION",
-      "next_action": "Move to target owner folder and NNN.FF filename, compare content and record source disposition.",
-      "candidate_target_file_id": "014.16",
-      "candidate_target_path": "014_SOURCE_INTEGRATION_AND_MIGRATION/014.16_SOURCE_INVENTORY.md",
-      "source_old_file_id": "039.02"
     },
     {
       "path": "src/axiompr1me/__init__.py",
@@ -3423,11 +2922,8 @@
       "owning_branch": "item/012-input-reasoning-workbench",
       "blob_sha": "259e941238cbf3bfe6ff1dc41586efc18854403f",
       "size_bytes": 862,
-      "status": "REJECT_PENDING_NAMESPACE_REWRITE",
-      "next_action": "Remove after any useful package content is migrated; use PEP 420 namespace packages and prove clean imports.",
-      "candidate_target_file_id": "012.02",
-      "candidate_target_path": "src/axiompr1me/__init__.py",
-      "source_old_file_id": "007.05",
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -3438,10 +2934,7 @@
       "blob_sha": "7ca3af92c905f3d9cbdec925707ee5111f02805e",
       "size_bytes": 851,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "012.03",
-      "candidate_target_path": "src/axiompr1me/__main__.py",
-      "source_old_file_id": "031.03",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -3452,10 +2945,7 @@
       "blob_sha": "1085a1bd2f8848716f65d000ee6c2b5dd8d98729",
       "size_bytes": 3460,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "012.04",
-      "candidate_target_path": "src/axiompr1me/cli.py",
-      "source_old_file_id": "031.02",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -3466,10 +2956,7 @@
       "blob_sha": "11c53e011eca42d45b20438bdb75e17464da522a",
       "size_bytes": 4173,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "012.05",
-      "candidate_target_path": "src/axiompr1me/config.py",
-      "source_old_file_id": "007.01",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -3480,10 +2967,7 @@
       "blob_sha": "0505250cc1d6645fa060cf598a8196a27b50a7bf",
       "size_bytes": 1100,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "012.06",
-      "candidate_target_path": "src/axiompr1me/errors.py",
-      "source_old_file_id": "007.02",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -3494,10 +2978,7 @@
       "blob_sha": "59f7b18c3308da3baffe3be147f6efcd5d466859",
       "size_bytes": 1811,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "012.07",
-      "candidate_target_path": "src/axiompr1me/logging_setup.py",
-      "source_old_file_id": "032.02",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -3508,10 +2989,7 @@
       "blob_sha": "d092c53faef56ba8320771cc840e48ec6e3d03df",
       "size_bytes": 6062,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "012.08",
-      "candidate_target_path": "src/axiompr1me/profile.py",
-      "source_old_file_id": "007.03",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -3522,10 +3000,7 @@
       "blob_sha": "12fb7f32b52a6b8d07da7edffb096c732e9c1915",
       "size_bytes": 2545,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "012.09",
-      "candidate_target_path": "src/axiompr1me/selfcheck.py",
-      "source_old_file_id": "007.04",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     },
     {
@@ -3536,14 +3011,11 @@
       "blob_sha": "31f709f276545015eaa39f628fe6ff6cd1ef7349",
       "size_bytes": 12029,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Retain registered current path; run owner-specific content and platform checks.",
-      "candidate_target_file_id": "009.01",
-      "candidate_target_path": "tests/test_phase1.py",
-      "source_old_file_id": "033.03",
+      "next_action": "Exact current-main path and blob SHA read back.",
       "path_exception": true
     }
   ],
-  "canonical_file_count": 25,
+  "canonical_file_count": 190,
   "legacy_source_file_count": 162,
   "all_live_blobs_accounted": true,
   "validation": {
@@ -3639,7 +3111,14 @@
     },
     "item004_pending_file_map_count": 5,
     "item004_pending_file_map_status": "PENDING_ITEM004_PR_AND_MAIN_READBACK",
-    "chg062_manifest_id": "001.06"
+    "chg062_manifest_id": "001.06",
+    "snapshot_main_sha": "f03d2d0637c4e53a77fa3a1124d4913ba29039a1",
+    "snapshot_tree_sha": "1edfdaa3a272480d1bf6709b8666357ca7cda0ff",
+    "snapshot_blob_count": 190,
+    "current_file_records": 190,
+    "unregistered_main_blob_count": 0,
+    "stale_current_file_records": 0,
+    "stage": "PR187_MERGED; ITEM006_FILES_PENDING_PR188"
   },
   "fixed_path_exceptions": [
     {
@@ -4922,21 +4401,11 @@
       "purpose": "Item004 exact change-control manifest for matrix/provenance owner-folder migration",
       "change_id": "CHG-061",
       "path_exception": true,
-      "status": "RESERVED_PENDING_ITEM004_PR",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
       "source_pr": "Item004 PR pending"
     }
   ],
   "reserved_file_allocations": [
-    {
-      "file_id": "001.06",
-      "path": "evidence/change_control/CHG-062-item-001-item004-pathmap.json",
-      "owning_item": "001",
-      "owning_branch": "item/001-master-register",
-      "purpose": "Exact PR manifest for Item004 path/blob promotion follow-up",
-      "change_id": "CHG-062",
-      "path_exception": true,
-      "status": "RESERVED_PENDING_PR"
-    },
     {
       "file_id": "004.10",
       "path": "evidence/change_control/CHG-061-item-004-matrix-provenance-migration.json",
@@ -4946,75 +4415,136 @@
       "change_id": "CHG-061",
       "path_exception": true,
       "status": "RESERVED_PENDING_ITEM004_PR"
+    },
+    {
+      "file_id": "001.12",
+      "path": "evidence/change_control/CHG-062-item-001-item004-pathmap.json",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "purpose": "Merged Item001 change-control manifest for Item004 path/blob map",
+      "change_id": "CHG-062",
+      "path_exception": true,
+      "status": "CURRENT_MAIN_READBACK_VERIFIED"
+    },
+    {
+      "file_id": "001.13",
+      "path": "evidence/change_control/CHG-065-item-001-live-register-refresh.json",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "purpose": "Item001 live file and branch register refresh manifest",
+      "change_id": "CHG-065",
+      "path_exception": true,
+      "status": "RESERVED_FOR_PR"
     }
   ],
   "pending_merge_files": [
     {
-      "file_id": "004.05",
-      "path": "004_MATRIX_AND_PROVENANCE/004.05_PROJECT_REGISTER.json",
-      "blob_sha": "2b24d80f7c0ce433f0f8485e06d14fd07b1830d0",
-      "size_bytes": 1710,
-      "owning_item": "004",
-      "owning_branch": "item/004-matrix-and-provenance",
-      "source_path": "004_SOURCE_IMAGE_EVIDENCE/004.00_PROJECT_REGISTER.json",
-      "source_blob_sha": "7a76d0ecf8179c87079a7001cc61c04daa4119aa",
-      "source_pr": "Item004 PR",
-      "status": "PENDING_ITEM004_MERGE_AND_READBACK"
+      "file_id": "006.05",
+      "path": "006_COMPLETION_AND_CAPABILITY/006.05_PROJECT_REGISTER.json",
+      "blob_sha": "eb022839d1fc94986d3e3565c473e440512277c6",
+      "size_bytes": 2365,
+      "owning_item": "006",
+      "owning_branch": "item/006-completion-and-capability",
+      "source_path": "006_PROGRAM_STATUS_AND_TODO/006.00_PROJECT_REGISTER.json",
+      "source_blob_sha": "cada1db493d1fb3a3943b8348f1e47f9714e29ed",
+      "source_pr": "PR #188",
+      "status": "PENDING_PR_188_MERGE_AND_MAIN_READBACK"
     },
     {
-      "file_id": "004.06",
-      "path": "004_MATRIX_AND_PROVENANCE/004.06_MATRIX_IMAGE.png",
-      "blob_sha": "07dca544a9f2bf2bf0bd487fc28e433c276d507a",
-      "size_bytes": 191825,
-      "owning_item": "004",
-      "owning_branch": "item/004-matrix-and-provenance",
-      "source_path": "004_SOURCE_IMAGE_EVIDENCE/004.01_MATRIX_IMAGE.png",
-      "source_blob_sha": "07dca544a9f2bf2bf0bd487fc28e433c276d507a",
-      "source_pr": "Item004 PR",
-      "status": "PENDING_ITEM004_MERGE_AND_READBACK"
+      "file_id": "006.06",
+      "path": "006_COMPLETION_AND_CAPABILITY/006.06_CAPABILITY_ASSESSMENT.md",
+      "blob_sha": "0a7d6f3d5120fae053746ec0bae39b6f50056727",
+      "size_bytes": 7546,
+      "owning_item": "006",
+      "owning_branch": "item/006-completion-and-capability",
+      "source_path": "006_PROGRAM_STATUS_AND_TODO/006.01_CAPABILITY_ASSESSMENT.md",
+      "source_blob_sha": "26e48e690c63118400551269ef3c593ad0fbfc5e",
+      "source_pr": "PR #188",
+      "status": "PENDING_PR_188_MERGE_AND_MAIN_READBACK"
     },
     {
-      "file_id": "004.07",
-      "path": "004_MATRIX_AND_PROVENANCE/004.07_IMAGE_EVIDENCE_RECORD.md",
-      "blob_sha": "98c5699c081e4153ef44a5006ec814e78e226c2d",
-      "size_bytes": 2731,
-      "owning_item": "004",
-      "owning_branch": "item/004-matrix-and-provenance",
-      "source_path": "004_SOURCE_IMAGE_EVIDENCE/004.02_IMAGE_EVIDENCE_RECORD.md",
-      "source_blob_sha": "aef095bc3495fce2d3f0a1dc65f9db3d37db2062",
-      "source_pr": "Item004 PR",
-      "status": "PENDING_ITEM004_MERGE_AND_READBACK"
+      "file_id": "006.07",
+      "path": "006_COMPLETION_AND_CAPABILITY/006.07_MASTER_TODO_LIST.md",
+      "blob_sha": "4a44b12dda09acbcffbe2cb3eed8919515f981eb",
+      "size_bytes": 34305,
+      "owning_item": "006",
+      "owning_branch": "item/006-completion-and-capability",
+      "source_path": "006_PROGRAM_STATUS_AND_TODO/006.02_MASTER_TODO_LIST.md",
+      "source_blob_sha": "ce4f56e74e2c306d7834995b4f3ddaad613d645e",
+      "source_pr": "PR #188",
+      "status": "PENDING_PR_188_MERGE_AND_MAIN_READBACK"
     },
     {
-      "file_id": "004.08",
-      "path": "004_MATRIX_AND_PROVENANCE/004.08_MATRIX_TRANSCRIPTION.txt",
-      "blob_sha": "b7f2b9ed18c6d1806559a5a2900ef8cab16d96c6",
-      "size_bytes": 3919,
-      "owning_item": "004",
-      "owning_branch": "item/004-matrix-and-provenance",
-      "source_path": "004_SOURCE_IMAGE_EVIDENCE/004.03_MATRIX_TRANSCRIPTION.txt",
-      "source_blob_sha": "b34f9f34afc0955a0727702614a51015acc0d15b",
-      "source_pr": "Item004 PR",
-      "status": "PENDING_ITEM004_MERGE_AND_READBACK"
+      "file_id": "006.08",
+      "path": "006_COMPLETION_AND_CAPABILITY/006.08_RELEASE_GATES.md",
+      "blob_sha": "4708eb0fffa007db3edc27730f4a02a8e368a51b",
+      "size_bytes": 3776,
+      "owning_item": "006",
+      "owning_branch": "item/006-completion-and-capability",
+      "source_path": "006_PROGRAM_STATUS_AND_TODO/006.03_RELEASE_GATES.md",
+      "source_blob_sha": "411adb1298e0e095817823ae9fd599933b82b20a",
+      "source_pr": "PR #188",
+      "status": "PENDING_PR_188_MERGE_AND_MAIN_READBACK"
     },
     {
-      "file_id": "004.09",
-      "path": "004_MATRIX_AND_PROVENANCE/004.09_SOURCE_IMAGE_PROVENANCE.md",
-      "blob_sha": "b6ab7fb50513099ac34417af65abf64ac80119eb",
-      "size_bytes": 2343,
-      "owning_item": "004",
-      "owning_branch": "item/004-matrix-and-provenance",
-      "source_path": "004_SOURCE_IMAGE_EVIDENCE/004.04_SOURCE_IMAGE_PROVENANCE.md",
-      "source_blob_sha": "e01f291370ff6995a4692980fcfcd417a3ddb01e",
-      "source_pr": "Item004 PR",
-      "status": "PENDING_ITEM004_MERGE_AND_READBACK"
+      "file_id": "006.09",
+      "path": "006_COMPLETION_AND_CAPABILITY/006.09_MISSING_INPUTS_REGISTER.csv",
+      "blob_sha": "55e7888a1dae42b978bff24b4dff0945bb618097",
+      "size_bytes": 4413,
+      "owning_item": "006",
+      "owning_branch": "item/006-completion-and-capability",
+      "source_path": "006_PROGRAM_STATUS_AND_TODO/006.04_MISSING_INPUTS_REGISTER.csv",
+      "source_blob_sha": "62bd800f9fa47dc4dad52f336cd6fb625e9fc398",
+      "source_pr": "PR #188",
+      "status": "PENDING_PR_188_MERGE_AND_MAIN_READBACK"
     },
     {
-      "file_id": "001.06",
-      "path": "evidence/change_control/CHG-062-item-001-item004-pathmap.json",
-      "owning_item": "001",
-      "owning_branch": "item/001-master-register",
-      "status": "PENDING_ITEM001_FOLLOWUP_PR"
+      "file_id": "006.10",
+      "path": "006_COMPLETION_AND_CAPABILITY/006.10_009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
+      "blob_sha": "bc049c60639d0fa6c1fa440ab8203002c07dbb38",
+      "size_bytes": 32674,
+      "owning_item": "006",
+      "owning_branch": "item/006-completion-and-capability",
+      "source_path": "009_SYSTEM_COMPLETION_AND_CAPABILITY_ASSESSMENT.md",
+      "source_blob_sha": "bc049c60639d0fa6c1fa440ab8203002c07dbb38",
+      "source_pr": "PR #188",
+      "status": "PENDING_PR_188_MERGE_AND_MAIN_READBACK"
+    },
+    {
+      "file_id": "006.11",
+      "path": "006_COMPLETION_AND_CAPABILITY/006.11_IMPLEMENTATION_PHASE_PLAN.md",
+      "blob_sha": "08f338cf62bba73b222eadffa10b8ba9ad5314bc",
+      "size_bytes": 3759,
+      "owning_item": "006",
+      "owning_branch": "item/006-completion-and-capability",
+      "source_path": "docs/phase2/IMPLEMENTATION_PHASE_PLAN.md",
+      "source_blob_sha": "08f338cf62bba73b222eadffa10b8ba9ad5314bc",
+      "source_pr": "PR #188",
+      "status": "PENDING_PR_188_MERGE_AND_MAIN_READBACK"
+    },
+    {
+      "file_id": "006.12",
+      "path": "006_COMPLETION_AND_CAPABILITY/006.12_MISSING_CONTROLLED_INPUTS.csv",
+      "blob_sha": "099bab4f42c0e5fc1f3f05ce05619765505fed45",
+      "size_bytes": 1446,
+      "owning_item": "006",
+      "owning_branch": "item/006-completion-and-capability",
+      "source_path": "docs/phase2/MISSING_CONTROLLED_INPUTS.csv",
+      "source_blob_sha": "099bab4f42c0e5fc1f3f05ce05619765505fed45",
+      "source_pr": "PR #188",
+      "status": "PENDING_PR_188_MERGE_AND_MAIN_READBACK"
+    },
+    {
+      "file_id": "006.13",
+      "path": "evidence/change_control/CHG-063-item-006-completion-capability.json",
+      "blob_sha": "cdf7a9decd292f8f89e5e19ae6b69977b4182fbb",
+      "size_bytes": 11841,
+      "owning_item": "006",
+      "owning_branch": "item/006-completion-and-capability",
+      "source_path": null,
+      "source_blob_sha": null,
+      "source_pr": "PR #188",
+      "status": "PENDING_PR_188_MERGE_AND_MAIN_READBACK"
     }
   ],
   "pending_source_retirements": [
@@ -5025,8 +4555,9 @@
       "new_path": "004_MATRIX_AND_PROVENANCE/004.05_PROJECT_REGISTER.json",
       "new_blob_sha": "2b24d80f7c0ce433f0f8485e06d14fd07b1830d0",
       "owning_item": "004",
-      "status": "PENDING_ITEM004_PR_MERGE_AND_READBACK",
-      "disposition": "PURE_MOVE; BLOB SHA PRESERVED"
+      "status": "SOURCE_PATH_REMOVED_IN_PR187; MAIN_READBACK_VERIFIED",
+      "disposition": "MOVED_TO_NEW_OWNER_PATH; destination path/blob SHA registered in current_tree_files",
+      "merged_main_commit": "f03d2d0637c4e53a77fa3a1124d4913ba29039a1"
     },
     {
       "file_id": "004.06",
@@ -5035,8 +4566,9 @@
       "new_path": "004_MATRIX_AND_PROVENANCE/004.06_MATRIX_IMAGE.png",
       "new_blob_sha": "07dca544a9f2bf2bf0bd487fc28e433c276d507a",
       "owning_item": "004",
-      "status": "PENDING_ITEM004_PR_MERGE_AND_READBACK",
-      "disposition": "PURE_MOVE; BLOB SHA PRESERVED"
+      "status": "SOURCE_PATH_REMOVED_IN_PR187; MAIN_READBACK_VERIFIED",
+      "disposition": "MOVED_TO_NEW_OWNER_PATH; destination path/blob SHA registered in current_tree_files",
+      "merged_main_commit": "f03d2d0637c4e53a77fa3a1124d4913ba29039a1"
     },
     {
       "file_id": "004.07",
@@ -5045,8 +4577,9 @@
       "new_path": "004_MATRIX_AND_PROVENANCE/004.07_IMAGE_EVIDENCE_RECORD.md",
       "new_blob_sha": "98c5699c081e4153ef44a5006ec814e78e226c2d",
       "owning_item": "004",
-      "status": "PENDING_ITEM004_PR_MERGE_AND_READBACK",
-      "disposition": "PURE_MOVE; BLOB SHA PRESERVED"
+      "status": "SOURCE_PATH_REMOVED_IN_PR187; MAIN_READBACK_VERIFIED",
+      "disposition": "MOVED_TO_NEW_OWNER_PATH; destination path/blob SHA registered in current_tree_files",
+      "merged_main_commit": "f03d2d0637c4e53a77fa3a1124d4913ba29039a1"
     },
     {
       "file_id": "004.08",
@@ -5055,8 +4588,9 @@
       "new_path": "004_MATRIX_AND_PROVENANCE/004.08_MATRIX_TRANSCRIPTION.txt",
       "new_blob_sha": "b7f2b9ed18c6d1806559a5a2900ef8cab16d96c6",
       "owning_item": "004",
-      "status": "PENDING_ITEM004_PR_MERGE_AND_READBACK",
-      "disposition": "PURE_MOVE; BLOB SHA PRESERVED"
+      "status": "SOURCE_PATH_REMOVED_IN_PR187; MAIN_READBACK_VERIFIED",
+      "disposition": "MOVED_TO_NEW_OWNER_PATH; destination path/blob SHA registered in current_tree_files",
+      "merged_main_commit": "f03d2d0637c4e53a77fa3a1124d4913ba29039a1"
     },
     {
       "file_id": "004.09",
@@ -5065,8 +4599,9 @@
       "new_path": "004_MATRIX_AND_PROVENANCE/004.09_SOURCE_IMAGE_PROVENANCE.md",
       "new_blob_sha": "b6ab7fb50513099ac34417af65abf64ac80119eb",
       "owning_item": "004",
-      "status": "PENDING_ITEM004_PR_MERGE_AND_READBACK",
-      "disposition": "PURE_MOVE; BLOB SHA PRESERVED"
+      "status": "SOURCE_PATH_REMOVED_IN_PR187; MAIN_READBACK_VERIFIED",
+      "disposition": "MOVED_TO_NEW_OWNER_PATH; destination path/blob SHA registered in current_tree_files",
+      "merged_main_commit": "f03d2d0637c4e53a77fa3a1124d4913ba29039a1"
     }
   ]
 }
