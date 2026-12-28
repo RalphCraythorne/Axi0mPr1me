@@ -1,0 +1,152 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-062",
+  "project_id": "AXIOMPRIME",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "item/001-master-register",
+  "base_commit": "8b428771271db83d2f943f2cc58a55b046155463",
+  "declared_changed_paths": [
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+    "evidence/change_control/CHG-062-item-001-item004-pathmap.json"
+  ],
+  "files_read": [
+    "001.02 current 187-blob owner/file register",
+    "001.04 old-to-new ownership crosswalk",
+    "Item004 CHG-061 manifest and exact target paths/blobs",
+    "Item004 owner branch recursive tree",
+    "Item005 CHG-062 allocation in 005.05"
+  ],
+  "change_summary": "Register Item004's pure-moved matrix/provenance target files and final blob SHAs as pending until Item004 PR merge/read-back. Reserve and register the Item001.06 CHG-062 follow-up manifest.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item000 files change."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Updates the Item001.02 master file register with the Item004 target paths, exact current branch blob SHAs and 001.06 manifest identity."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item002 files change."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item003 files change."
+    },
+    "004": {
+      "status": "FOLLOW_UP_PR_REQUIRED",
+      "reason": "Item004 CHG-061 is tracked in PR #186; its target blobs become current only after that PR passes, merges and is read back on main."
+    },
+    "005": {
+      "status": "FOLLOW_UP_PR_REQUIRED",
+      "reason": "Item005 CHG-062 allocation and WHY entry are recorded in the Item005 owner PR #177."
+    },
+    "006": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item006 files change."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item007 files change."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item008 files change."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item009 files change."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item010 files change."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item011 files change."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item012 files change."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item013 files change."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item014 files change."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item015 files change."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item016 files change."
+    }
+  },
+  "register_followups": {
+    "004": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/186",
+      "branch": "item/004-matrix-and-provenance",
+      "head_sha": "af6ad3fec27833b33018b8aca497e5d2b15bf3bf"
+    },
+    "005": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/177",
+      "branch": "item/005-change-and-review-control-correction",
+      "head_sha": "7781812ec6f74938aefba0e0f8208f9e1946b193"
+    }
+  },
+  "validation": {
+    "target_file_count": 5,
+    "target_files": [
+      {
+        "file_id": "004.05",
+        "path": "004_MATRIX_AND_PROVENANCE/004.05_PROJECT_REGISTER.json",
+        "blob_sha": "2b24d80f7c0ce433f0f8485e06d14fd07b1830d0"
+      },
+      {
+        "file_id": "004.06",
+        "path": "004_MATRIX_AND_PROVENANCE/004.06_MATRIX_IMAGE.png",
+        "blob_sha": "07dca544a9f2bf2bf0bd487fc28e433c276d507a"
+      },
+      {
+        "file_id": "004.07",
+        "path": "004_MATRIX_AND_PROVENANCE/004.07_IMAGE_EVIDENCE_RECORD.md",
+        "blob_sha": "98c5699c081e4153ef44a5006ec814e78e226c2d"
+      },
+      {
+        "file_id": "004.08",
+        "path": "004_MATRIX_AND_PROVENANCE/004.08_MATRIX_TRANSCRIPTION.txt",
+        "blob_sha": "b7f2b9ed18c6d1806559a5a2900ef8cab16d96c6"
+      },
+      {
+        "file_id": "004.09",
+        "path": "004_MATRIX_AND_PROVENANCE/004.09_SOURCE_IMAGE_PROVENANCE.md",
+        "blob_sha": "b6ab7fb50513099ac34417af65abf64ac80119eb"
+      }
+    ],
+    "current_item001_branch_head": "cb7037e1981a1ac1b12c105e47feee057382fac7",
+    "current_item004_branch_head": "af6ad3fec27833b33018b8aca497e5d2b15bf3bf",
+    "all_target_blobs_present_in_item004_tree": true,
+    "target_rows_current_in_main": "NO — pending Item004 merge/read-back",
+    "image_git_blob_identity_preserved": true,
+    "image_sha256_recomputed": "NOT_TESTED",
+    "branch_count_final_18": "NOT_TESTED",
+    "physical_source_reconciliation": "PARTIAL — one five-file path move prepared; semantic source review pending"
+  },
+  "side_effects": [
+    "Reserves CHG-062 manifest as Item001.06.",
+    "Records Item004 target paths and blobs in pending_merge_files, not yet current_tree_files.",
+    "Retains all old source paths and blobs in pending_source_retirements until Item004 merge/readback."
+  ],
+  "limitations": [
+    "This change does not accept or qualify the original matrix semantics.",
+    "No source branch or tag is deleted.",
+    "Independent review is NOT_TESTED."
+  ]
+}
