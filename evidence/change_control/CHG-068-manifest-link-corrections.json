@@ -1,6 +1,6 @@
 {
   "schema": "axiompr1me-change/1.0",
-  "pr_manifest": true,
+  "pr_manifest": false,
   "change_id": "CHG-068",
   "project_id": "AXIOMPRIME",
   "repository": "RalphCraythorne/Axi0mPr1me",
@@ -106,5 +106,10 @@
   "limitations": [
     "No Item001, Item004 or Item006 owned register/source content is modified.",
     "No Item005 allocator changes."
-  ]
+  ],
+  "file_id": "001.15",
+  "owner_item": "001",
+  "owner_branch": "item/001-master-register",
+  "historical_manifest_status": "MERGED_IN_PR_192; retained as historical change-control evidence",
+  "item001_registration": "Registered by PR A as Item001.15; no Item005 file or allocator is modified."
 }

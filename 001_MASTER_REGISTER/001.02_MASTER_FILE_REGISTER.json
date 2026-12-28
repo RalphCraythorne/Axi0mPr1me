@@ -4,11 +4,11 @@
   "version_state": "single canonical target register; no parallel versioned documents",
   "baseline": {
     "branch": "main",
-    "commit": "0cb92503d19380ee721d9f316b08c7997b658ce1",
-    "tree": "7f9572ae0cb0cf6ca3276eba6aad424f7e998514",
+    "commit": "942aedb58c54f0d38fab7de98890c2d73ebfcf72",
+    "tree": "76c8f932eeee6e12504ed795ec2745abb5fa22fa",
     "recursive_tree_complete": true,
-    "tree_entry_count": 256,
-    "blob_count": 192
+    "tree_entry_count": 261,
+    "blob_count": 196
   },
   "numbering": {
     "main_item": "NNN (000–016)",
@@ -1043,17 +1043,17 @@
       "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
     }
   ],
-  "register_state": "CURRENT_187_BLOB_MAIN_SNAPSHOT; UNIQUE OWNER IDs VERIFIED; PHYSICAL MOVES AND CONTENT DISPOSITIONS PENDING",
+  "register_state": "PR_A_CANDIDATE_REGISTER_REFRESH; BASE_MAIN_196_BLOBS_AND_99_REFS; CANDIDATE_BRANCH_197_BLOBS; SOURCE_RECONCILIATION_PENDING",
   "live_main_snapshot": {
     "branch": "main",
-    "commit": "c06361f110359cb72d9d5b2b5f4224afea9c91f0",
-    "tree_sha": "7f9572ae0cb0cf6ca3276eba6aad424f7e998514",
+    "commit": "942aedb58c54f0d38fab7de98890c2d73ebfcf72",
+    "tree_sha": "76c8f932eeee6e12504ed795ec2745abb5fa22fa",
     "recursive_tree_complete": true,
-    "tree_entry_count": 256,
-    "blob_count": 192,
-    "main_head_sha": "0cb92503d19380ee721d9f316b08c7997b658ce1",
-    "captured_at_utc": "2026-12-28T16:12:10.425Z",
-    "readback": "GITHUB_TREE_API_READBACK_COMPLETE"
+    "tree_entry_count": 261,
+    "blob_count": 196,
+    "main_head_sha": "942aedb58c54f0d38fab7de98890c2d73ebfcf72",
+    "captured_at_utc": "2026-12-29T00:00:00+02:00",
+    "readback": "GITHUB_COMMIT_TREE_AND_RECURSIVE_TREE_READBACK"
   },
   "current_tree_files": [
     {
@@ -1175,17 +1175,17 @@
     },
     {
       "path": "001_MASTER_REGISTER/001.00_PROJECT_REGISTER.json",
-      "file_id": "001.05",
+      "file_id": "001.00",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "dad7c7832b730d09ec14eda0134b8bb23e7c5e4f",
-      "size_bytes": 1911,
+      "blob_sha": "c2233327c5513dca6808f8c2210cf4e1183792be",
+      "size_bytes": 4463,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "path": "001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md",
-      "file_id": "001.06",
+      "file_id": "001.01",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": "0754e08064ee63a915e1d864cda9694400d92629",
@@ -1199,9 +1199,9 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": null,
-      "size_bytes": 174230,
+      "size_bytes": 183705,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Self-hash excluded; verify through GitHub tree read-back.",
+      "next_action": "Self-hash excluded; candidate register blob identity is recorded by GitHub tree read-back.",
       "blob_sha_status": "SELF_HASH_EXCLUDED"
     },
     {
@@ -1209,8 +1209,8 @@
       "file_id": "001.03",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "fb3c801006c2a6e9ddeb9bf34b1019a94d063cf7",
-      "size_bytes": 612530,
+      "blob_sha": "738cb4138a4a381d054ee6a9d40a6f6267f61493",
+      "size_bytes": 615594,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
@@ -2307,8 +2307,8 @@
       "file_id": "009.21",
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
-      "blob_sha": "14cbe401ef6326b0839c201dcac58d29baa9edd6",
-      "size_bytes": 779,
+      "blob_sha": "0b097d6cb825f4c18b69f83b7728246379180029",
+      "size_bytes": 1424,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
@@ -2678,8 +2678,8 @@
       "file_id": "004.10",
       "owning_item": "004",
       "owning_branch": "item/004-matrix-and-provenance",
-      "blob_sha": "8ca3631d591a752aa3b231c8c9b43403ae8808b0",
-      "size_bytes": 9862,
+      "blob_sha": "94325882505d2715c0be6fdf9c3df24f2559d722",
+      "size_bytes": 9863,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
@@ -2688,16 +2688,16 @@
       "file_id": "001.12",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "a691075b58ceb783a1e5134023f359106b619f97",
-      "size_bytes": 6961,
+      "blob_sha": "94413e257e346b1247a83bf23e6bdb6a05e32a21",
+      "size_bytes": 7098,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
       "file_id": "006.13",
       "path": "evidence/change_control/CHG-063-item-006-completion-capability.json",
-      "blob_sha": "3ee001a4327585b10c669d32d32d674ea42ea44d",
-      "size_bytes": 12258,
+      "blob_sha": "0e89780c5a5c89705dbfff39ff10624b11d633db",
+      "size_bytes": 12259,
       "owning_item": "006",
       "owning_branch": "item/006-completion-and-capability",
       "status": "CANONICAL_REGISTERED",
@@ -2714,6 +2714,48 @@
       "size_bytes": 9632,
       "base_commit": "e1c31035b8af897f33ab5953052f0c086e1020a4",
       "next_action": "Exact current-main path and Git blob SHA read back."
+    },
+    {
+      "path": "evidence/change_control/CHG-066-item-001-post-merge-register-readback.json",
+      "file_id": "001.14",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "blob_sha": "5175bf74018f8f3c0fa0a39c205a78cd932b42b4",
+      "size_bytes": 5501,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Merged CHG-066 manifest; current main read-back verified."
+    },
+    {
+      "path": "evidence/change_control/CHG-067-item-009-windows-phase1-phase2-baseline.json",
+      "file_id": "009.30",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "blob_sha": "2acca5f851952da61a5b718d26cd01863c02a42a",
+      "size_bytes": 6373,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Merged CHG-067 manifest; registered from exact main tree."
+    },
+    {
+      "path": "evidence/change_control/CHG-068-manifest-link-corrections.json",
+      "file_id": "001.15",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "blob_sha": "1ba25c62f3fc5019cd58490974a10f74f0fe0259",
+      "size_bytes": 4423,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Merged CHG-068 manifest; Item001.15 allocated by owner instruction."
+    },
+    {
+      "path": "evidence/change_control/CHG-069-item-001-post-merge-register-reconciliation.json",
+      "file_id": "001.16",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "blob_sha": "d8c983059e1aa821a79c3082811b0980c7322c88",
+      "size_bytes": 11171,
+      "status": "PR_A_PENDING_MERGE",
+      "path_exception": true,
+      "next_action": "PR A manifest; CHG-069 allocation pending Item005 decision in PR #189."
     },
     {
       "path": "evidence/phase1/PHASE1_PYTEST_LOG.txt",
@@ -2764,6 +2806,16 @@
       "size_bytes": 51885,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
+    },
+    {
+      "path": "evidence/windows/009.31_WINDOWS_PHASE1_PHASE2_BASELINE_RECEIPT.md",
+      "file_id": "009.31",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "blob_sha": "8aaf2107f810b2491617d01e66deee628e61cc8b",
+      "size_bytes": 4555,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Merged Windows baseline receipt; registered from exact main tree."
     },
     {
       "path": "implementation/PHASE2_FOUNDATION_MANIFEST_0_2_0.json",
@@ -3037,7 +3089,7 @@
       "path_exception": true
     }
   ],
-  "canonical_file_count": 192,
+  "canonical_file_count": 197,
   "legacy_source_file_count": 162,
   "all_live_blobs_accounted": true,
   "validation": {
@@ -3122,8 +3174,8 @@
     ],
     "register_self_hash": "EXCLUDED_AND_VERIFIED_BY_REMOTE_TREE",
     "target_owner_model": "17_ITEMS_000_TO_016",
-    "pending_register_updates": 4,
-    "pending_manifest_file_id": "001.05",
+    "pending_register_updates": 6,
+    "pending_manifest_file_id": "001.16",
     "item004_pending_pure_move": {
       "old_folder": "004_SOURCE_IMAGE_EVIDENCE",
       "new_folder": "004_MATRIX_AND_PROVENANCE",
@@ -3133,21 +3185,29 @@
     },
     "item004_pending_file_map_count": 5,
     "item004_pending_file_map_status": "PENDING_ITEM004_PR_AND_MAIN_READBACK",
-    "chg062_manifest_id": "001.06",
-    "snapshot_main_sha": "0cb92503d19380ee721d9f316b08c7997b658ce1",
-    "snapshot_tree_sha": "7f9572ae0cb0cf6ca3276eba6aad424f7e998514",
-    "snapshot_blob_count": 192,
-    "current_file_records": 192,
+    "chg062_manifest_id": "001.12",
+    "snapshot_main_sha": "942aedb58c54f0d38fab7de98890c2d73ebfcf72",
+    "snapshot_tree_sha": "76c8f932eeee6e12504ed795ec2745abb5fa22fa",
+    "snapshot_blob_count": 196,
+    "current_file_records": 197,
     "unregistered_main_blob_count": 0,
     "stale_current_file_records": 0,
-    "stage": "POST_PR190_MERGE_MAIN_READBACK; CHG-066 PENDING PR191",
-    "pending_new_manifest": "CHG-065 / 001.13",
-    "pending_merge_file_count": 10,
-    "live_main_baseline": "f03d2d0637c4e53a77fa3a1124d4913ba29039a1",
+    "stage": "PR_A_CANDIDATE_AFTER_PR_192_AND_PR_193_MERGES",
+    "pending_new_manifest": "CHG-069 / 001.16; ITEM005_ALLOCATION_PENDING_IN_PR_189",
+    "pending_merge_file_count": 6,
+    "live_main_baseline": "942aedb58c54f0d38fab7de98890c2d73ebfcf72",
     "pending_item001_manifest_blob_sha": "e7e304f9a718656c4de9a60f09e008d4a42479f2",
     "pending_item001_manifest_size_bytes": 9632,
     "main_baseline": "e1c31035b8af897f33ab5953052f0c086e1020a4",
-    "baseline_main_sha": "e1c31035b8af897f33ab5953052f0c086e1020a4"
+    "baseline_main_sha": "e1c31035b8af897f33ab5953052f0c086e1020a4",
+    "base_main_blob_count": 196,
+    "candidate_branch_blob_count": 197,
+    "item005": "UNCHANGED",
+    "change_id_allocation": {
+      "PR_A": "CHG-069",
+      "PR_B": "CHG-070",
+      "status": "PENDING_ITEM005_ALLOCATION_IN_PR_189"
+    }
   },
   "fixed_path_exceptions": [
     {
@@ -3266,7 +3326,7 @@
     }
   ],
   "canonical_and_source_file_ids_assigned": false,
-  "unassigned_legacy_source_file_count": 0,
+  "unassigned_legacy_source_file_count": 50,
   "retired_file_ids": [
     {
       "file_id": "040.00",
@@ -3302,6 +3362,24 @@
       "old_blob_sha": "efd3b88e19fc9a4234e1a055259942ed53551a9c",
       "disposition": "Content consolidated into 002.01–002.06 in PR #171; old path removed. The old file ID is retired and never reused.",
       "retired_in_pr": 171
+    },
+    {
+      "file_id": "001.05",
+      "old_path": "001_MASTER_REGISTER/001.00_PROJECT_REGISTER.json",
+      "redirect_to": "001.00",
+      "disposition": "RETIRED_NEVER_REUSE; OWNER_WITHDREW_001.00_TO_001.05_REASSIGNMENT",
+      "reason": "The canonical project register is 001.00. CHG-049 remains 001.11. The prior 001.05 allocation is withdrawn and is not reused.",
+      "change_id": "CHG-069",
+      "status": "PENDING_PR_A_MERGE"
+    },
+    {
+      "file_id": "001.06",
+      "old_path": "001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md",
+      "redirect_to": "001.01",
+      "disposition": "RETIRED_NEVER_REUSE_WITH_REDIRECT; OWNER_WITHDREW_001.01_TO_001.06_REASSIGNMENT",
+      "reason": "The numbering standard remains 001.01 with unchanged filename and contents. Historical 001.06 references redirect to 001.01.",
+      "change_id": "CHG-069",
+      "status": "PENDING_PR_A_MERGE"
     }
   ],
   "file_id_owner_reassignments": [
@@ -3352,14 +3430,22 @@
       "old_file_id": "001.00",
       "new_file_id": "001.05",
       "old_owner": "001",
-      "new_owner": "001"
+      "new_owner": "001",
+      "status": "WITHDRAWN_BY_OWNER",
+      "redirect_to": "001.00",
+      "withdrawn_in_change_id": "CHG-069",
+      "reason": "Owner confirmed project register is .00; .05 is retired."
     },
     {
       "path": "001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md",
       "old_file_id": "001.01",
       "new_file_id": "001.06",
       "old_owner": "001",
-      "new_owner": "001"
+      "new_owner": "001",
+      "status": "WITHDRAWN_BY_OWNER",
+      "redirect_to": "001.01",
+      "withdrawn_in_change_id": "CHG-069",
+      "reason": "Owner confirmed numbering standard remains .01 unchanged; .06 is retired and redirected."
     },
     {
       "path": "001_NUMBERING_AND_NAMING_STANDARD.md",
@@ -4374,64 +4460,73 @@
     {
       "file_id": "001.00",
       "path": "001_MASTER_REGISTER/001.00_PROJECT_REGISTER.json",
-      "old_main_blob_sha": "393c86c8b8986ffde74994dba6a9ed864ef97240",
-      "candidate_blob_sha": "dad7c7832b730d09ec14eda0134b8bb23e7c5e4f",
+      "old_main_blob_sha": "dad7c7832b730d09ec14eda0134b8bb23e7c5e4f",
+      "candidate_blob_sha": "c2233327c5513dca6808f8c2210cf4e1183792be",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "candidate_source_branch": "item/001-master-register-correction",
-      "status": "PENDING_PR_001_REGISTER_REFRESH_AND_MAIN_READBACK"
+      "candidate_source_branch": "work/item-001/post-merge-register-refresh-20261229",
+      "status": "PENDING_PR_A_MERGE_AND_MAIN_READBACK"
     },
     {
-      "file_id": "001.01",
-      "path": "001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md",
-      "old_main_blob_sha": "a6ed4cb735d3e6bfeaddc15d031f42f587837719",
-      "candidate_blob_sha": "0754e08064ee63a915e1d864cda9694400d92629",
+      "file_id": "001.02",
+      "path": "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+      "old_main_blob_sha": "aa5900d095a02e2fcfed6f9eac3c9ea2e2a6410c",
+      "candidate_blob_sha": null,
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "candidate_source_branch": "item/001-master-register-correction",
-      "status": "PENDING_PR_001_REGISTER_REFRESH_AND_MAIN_READBACK"
+      "candidate_source_branch": "work/item-001/post-merge-register-refresh-20261229",
+      "status": "PENDING_PR_A_MERGE; SELF_HASH_EXCLUDED"
     },
     {
       "file_id": "001.03",
       "path": "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
-      "old_main_blob_sha": "26f1a4fc976f47da754838740afdd848caa5ec60",
-      "candidate_blob_sha": "d30717d2ab390d8b26733b16fd4fd679cc1da891",
+      "old_main_blob_sha": "b0f59adbd71bc07fd2e20f0f3124ee91ed8640d3",
+      "candidate_blob_sha": "738cb4138a4a381d054ee6a9d40a6f6267f61493",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "candidate_source_branch": "item/001-master-register-correction",
-      "status": "PENDING_PR_001_REGISTER_REFRESH_AND_MAIN_READBACK"
+      "candidate_source_branch": "work/item-001/post-merge-register-refresh-20261229",
+      "status": "PENDING_PR_A_MERGE_AND_MAIN_READBACK"
     },
     {
-      "file_id": "001.04",
-      "path": "001_MASTER_REGISTER/001.04_CROSSWALK_OLD_TO_NEW.json",
-      "old_main_blob_sha": "9030456f4a6b35d3e3e8ab4900f6f698f7d9d9ad",
-      "candidate_blob_sha": "ff73bfdec4a5e68195e3620f489f1b0fa07439ff",
+      "file_id": "001.12",
+      "path": "evidence/change_control/CHG-062-item-001-item004-pathmap.json",
+      "old_main_blob_sha": "6d32b0eeab17a2a2dba764cce8d8a752df32784d",
+      "candidate_blob_sha": "94413e257e346b1247a83bf23e6bdb6a05e32a21",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "candidate_source_branch": "item/001-master-register-correction",
-      "status": "PENDING_PR_001_REGISTER_REFRESH_AND_MAIN_READBACK"
+      "candidate_source_branch": "work/item-001/post-merge-register-refresh-20261229",
+      "status": "PENDING_PR_A_MERGE_AND_MAIN_READBACK"
+    },
+    {
+      "file_id": "001.15",
+      "path": "evidence/change_control/CHG-068-manifest-link-corrections.json",
+      "old_main_blob_sha": "23c4968fd017d2298595ebdb1d4d5f98740ad23e",
+      "candidate_blob_sha": "1ba25c62f3fc5019cd58490974a10f74f0fe0259",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "candidate_source_branch": "work/item-001/post-merge-register-refresh-20261229",
+      "status": "PENDING_PR_A_MERGE_AND_MAIN_READBACK"
+    },
+    {
+      "file_id": "001.16",
+      "path": "evidence/change_control/CHG-069-item-001-post-merge-register-reconciliation.json",
+      "old_main_blob_sha": null,
+      "candidate_blob_sha": "7f1c1563fbf5519c8d1b50cc6f96d5f96688f2de",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "candidate_source_branch": "work/item-001/post-merge-register-refresh-20261229",
+      "status": "NEW_FILE_PENDING_PR_A_MERGE_AND_ITEM005_ALLOCATION_IN_PR_189"
     }
   ],
   "pending_pr_file_mappings": [
     {
-      "file_id": "001.05",
-      "path": "evidence/change_control/CHG-049-item-001-register-refresh.json",
+      "file_id": "001.16",
+      "path": "evidence/change_control/CHG-069-item-001-post-merge-register-reconciliation.json",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "source_branch": "item/001-master-register-correction",
-      "status": "PENDING_PR_001_REGISTER_REFRESH_AND_MAIN_READBACK",
-      "purpose": "Exact change-control manifest for Item001 17-item register/crosswalk refresh"
-    },
-    {
-      "file_id": "004.10",
-      "path": "evidence/change_control/CHG-061-item-004-matrix-provenance-migration.json",
-      "owning_item": "004",
-      "owning_branch": "item/004-matrix-and-provenance",
-      "purpose": "Item004 exact change-control manifest for matrix/provenance owner-folder migration",
-      "change_id": "CHG-061",
-      "path_exception": true,
-      "status": "CURRENT_MAIN_READBACK_VERIFIED",
-      "source_pr": "Item004 PR pending"
+      "source_branch": "work/item-001/post-merge-register-refresh-20261229",
+      "status": "PENDING_PR_A_MERGE_AND_ITEM005_ALLOCATION_IN_PR_189",
+      "purpose": "Active PR A Item001 master-register reconciliation manifest; CHG-069 provisional pending #189."
     }
   ],
   "reserved_file_allocations": [
@@ -4463,19 +4558,93 @@
       "purpose": "Item001 live file and branch register refresh manifest",
       "change_id": "CHG-065",
       "path_exception": true,
-      "status": "RESERVED_FOR_THIS_PR"
+      "status": "CURRENT_MAIN_READBACK_VERIFIED"
+    },
+    {
+      "file_id": "001.14",
+      "path": "evidence/change_control/CHG-066-item-001-post-merge-register-readback.json",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "purpose": "CHG-066 manifest, merged and read back from main",
+      "change_id": "CHG-066",
+      "path_exception": true,
+      "status": "CURRENT_MAIN_READBACK_VERIFIED"
+    },
+    {
+      "file_id": "001.15",
+      "path": "evidence/change_control/CHG-068-manifest-link-corrections.json",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "purpose": "CHG-068 historical manifest, registered by owner instruction",
+      "change_id": "CHG-068",
+      "path_exception": true,
+      "status": "CURRENT_MAIN_READBACK_VERIFIED"
+    },
+    {
+      "file_id": "001.16",
+      "path": "evidence/change_control/CHG-069-item-001-post-merge-register-reconciliation.json",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "purpose": "PR A Item001 post-merge register reconciliation manifest",
+      "change_id": "CHG-069",
+      "path_exception": true,
+      "status": "PENDING_PR_A_AND_ITEM005_ALLOCATION_IN_PR_189"
     }
   ],
   "pending_merge_files": [
     {
-      "file_id": "001.14",
-      "path": "evidence/change_control/CHG-066-item-001-post-merge-register-readback.json",
-      "blob_sha": "5175bf74018f8f3c0fa0a39c205a78cd932b42b4",
-      "size_bytes": 5501,
+      "file_id": "001.00",
+      "path": "001_MASTER_REGISTER/001.00_PROJECT_REGISTER.json",
+      "blob_sha": "c2233327c5513dca6808f8c2210cf4e1183792be",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "source_pr": "PR #191",
-      "status": "PENDING_PR191_MERGE_AND_MAIN_READBACK"
+      "source_pr": "PR_A_PENDING_OPEN",
+      "status": "PENDING_PR_A_MERGE_AND_MAIN_READBACK"
+    },
+    {
+      "file_id": "001.02",
+      "path": "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+      "blob_sha": null,
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "source_pr": "PR_A_PENDING_OPEN",
+      "status": "PENDING_PR_A_MERGE; SELF_HASH_EXCLUDED"
+    },
+    {
+      "file_id": "001.03",
+      "path": "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
+      "blob_sha": "738cb4138a4a381d054ee6a9d40a6f6267f61493",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "source_pr": "PR_A_PENDING_OPEN",
+      "status": "PENDING_PR_A_MERGE_AND_MAIN_READBACK"
+    },
+    {
+      "file_id": "001.12",
+      "path": "evidence/change_control/CHG-062-item-001-item004-pathmap.json",
+      "blob_sha": "94413e257e346b1247a83bf23e6bdb6a05e32a21",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "source_pr": "PR_A_PENDING_OPEN",
+      "status": "PENDING_PR_A_MERGE_AND_MAIN_READBACK"
+    },
+    {
+      "file_id": "001.15",
+      "path": "evidence/change_control/CHG-068-manifest-link-corrections.json",
+      "blob_sha": "1ba25c62f3fc5019cd58490974a10f74f0fe0259",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "source_pr": "PR_A_PENDING_OPEN",
+      "status": "PENDING_PR_A_MERGE_AND_MAIN_READBACK"
+    },
+    {
+      "file_id": "001.16",
+      "path": "evidence/change_control/CHG-069-item-001-post-merge-register-reconciliation.json",
+      "blob_sha": "7f1c1563fbf5519c8d1b50cc6f96d5f96688f2de",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "source_pr": "PR_A_PENDING_OPEN",
+      "status": "NEW_FILE_PENDING_PR_A_MERGE_AND_ITEM005_ALLOCATION_IN_PR_189"
     }
   ],
   "pending_source_retirements": [
@@ -4631,6 +4800,6 @@
       "merged_main_commit": "e1c31035b8af897f33ab5953052f0c086e1020a4"
     }
   ],
-  "last_change_id": "CHG-066",
-  "last_change_summary": "Reconcile CHG-065 into current main file inventory and refresh 001.02/001.03 after the main merge."
+  "last_change_id": "CHG-069",
+  "last_change_summary": "PR A reconciles the exact 942aedb main baseline and 99 branch refs; project register 001.00; numbering standard 001.01 unchanged; CHG-049 .11; CHG-062 .12; retires .05 and .06 with redirects; CHG-068 .15; PR A manifest .16. CHG-069/070 allocations remain pending in PR #189."
 }

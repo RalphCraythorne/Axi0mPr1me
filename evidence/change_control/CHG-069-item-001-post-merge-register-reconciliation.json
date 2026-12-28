@@ -1,0 +1,248 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-069",
+  "file_id": "001.16",
+  "owner_item": "001",
+  "owner_branch": "item/001-master-register",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "project_id": "AXIOMPRIME",
+  "target_branch": "main",
+  "working_branch": "work/item-001/post-merge-register-refresh-20261229",
+  "base_commit": "942aedb58c54f0d38fab7de98890c2d73ebfcf72",
+  "declared_changed_paths": [
+    "001_MASTER_REGISTER/001.00_PROJECT_REGISTER.json",
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+    "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
+    "evidence/change_control/CHG-062-item-001-item004-pathmap.json",
+    "evidence/change_control/CHG-068-manifest-link-corrections.json",
+    "evidence/change_control/CHG-069-item-001-post-merge-register-reconciliation.json"
+  ],
+  "files_read": [
+    "001_MASTER_REGISTER/001.00_PROJECT_REGISTER.json",
+    "001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md (read-only; unchanged)",
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+    "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
+    "001_MASTER_REGISTER/001.04_CROSSWALK_OLD_TO_NEW.json",
+    "evidence/change_control/CHG-061-item-004-matrix-provenance-migration.json",
+    "evidence/change_control/CHG-062-item-001-item004-pathmap.json",
+    "evidence/change_control/CHG-063-item-006-completion-capability.json",
+    "evidence/change_control/CHG-065-item-001-live-register-refresh.json",
+    "evidence/change_control/CHG-066-item-001-post-merge-register-readback.json",
+    "evidence/change_control/CHG-067-item-009-windows-phase1-phase2-baseline.json",
+    "evidence/change_control/CHG-068-manifest-link-corrections.json",
+    "evidence/windows/009.31_WINDOWS_PHASE1_PHASE2_BASELINE_RECEIPT.md",
+    "main branch and all 99 branch refs; eight distinct Item001.02 register blobs; six archived Item001/main register-tag snapshots; five open PR records including PR #189"
+  ],
+  "change_summary": "Refresh Item001 project/file/branch registers against main after merges #192 and #193; restore the project register ID to 001.00; retain the numbering standard unchanged as 001.01; keep CHG-049 as 001.11 and CHG-062 as 001.12; retire 001.05 and 001.06 with redirects; register CHG-068 as 001.15; add this PR A manifest as 001.16; record CHG-069/070 allocations as pending Item005 allocation in PR #189.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed by PR A."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Item001 project register, master file register, branch register and linked Item001 manifest-ID records are reconciled."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed by PR A."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed by PR A."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed by PR A."
+    },
+    "005": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "No Item005-owned file changes; CHG-069 and proposed CHG-070 allocation remains pending in PR #189."
+    },
+    "006": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "The Item006 capability/TODO reconciliation is not authorized in this PR. PR B is not opened; its proposed CHG-070 remains pending Item005 allocation in PR #189."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed by PR A."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed by PR A."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed by PR A."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed by PR A."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed by PR A."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed by PR A."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed by PR A."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed by PR A."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed by PR A."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed by PR A."
+    }
+  },
+  "register_followups": {
+    "005": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "No Item005-owned file is changed. CHG-069 for PR A and proposed CHG-070 for PR B remain provisional pending the Item005 allocator decision in open PR #189."
+    },
+    "006": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "PR B has not been approved or opened. Proposed CHG-070 is provisional pending Item005 allocation in PR #189."
+    }
+  },
+  "validation": {
+    "base_main_sha": "942aedb58c54f0d38fab7de98890c2d73ebfcf72",
+    "base_main_tree_sha": "76c8f932eeee6e12504ed795ec2745abb5fa22fa",
+    "base_main_blob_count": 196,
+    "base_main_tree_entry_count": 261,
+    "base_main_branch_ref_count": 99,
+    "base_main_unique_branch_tip_count": 88,
+    "proposed_project_register_file_id": "001.00",
+    "numbering_standard_file_id": "001.01",
+    "numbering_standard_filename_unchanged": true,
+    "numbering_standard_contents_changed": false,
+    "chg049_manifest_file_id": "001.11",
+    "chg062_manifest_file_id": "001.12",
+    "chg066_manifest_file_id": "001.14",
+    "chg068_manifest_file_id": "001.15",
+    "pr_a_manifest_file_id": "001.16",
+    "file_id_001_05": {
+      "status": "RETIRE_NEVER_REUSE",
+      "redirect_to": "001.00"
+    },
+    "file_id_001_06": {
+      "status": "RETIRE_NEVER_REUSE_WITH_REDIRECT",
+      "redirect_to": "001.01",
+      "references_found": true,
+      "evidence": [
+        "main 001.02 current_tree_files row for 001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md",
+        "main 001.02 file_id_owner_reassignments entry 001.01 to 001.06",
+        "main 001.02 validation.chg062_manifest_id was also incorrectly 001.06",
+        "CHG-062 historical side_effects text formerly referenced Item001.06"
+      ]
+    },
+    "file_id_001_07": {
+      "status": "NOT_ALLOCATED; GAP_NOT_REUSED",
+      "repository_code_search_matches": 0,
+      "branch_register_variant_matches": 0,
+      "archived_item001_main_tag_register_matches": 0,
+      "note": "Not selected. No claim that every one of the repository's 206 tag refs was exhaustively searched for all historical text uses."
+    },
+    "file_id_001_15": {
+      "status": "ALLOCATED_TO_CHG_068",
+      "branch_refs_checked": 99,
+      "unique_branch_tips_checked": 88,
+      "distinct_master_register_blobs_checked": 8,
+      "master_register_occurrences_before_assignment": 0,
+      "archived_item001_main_tags_checked": 6,
+      "archived_register_occurrences_before_assignment": 0,
+      "repository_code_search_matches": 0
+    },
+    "change_id_allocation": {
+      "PR_A": "CHG-069",
+      "PR_B": "CHG-070",
+      "status": "PENDING_ITEM005_ALLOCATION_IN_PR_189",
+      "allocation_owner": "Item 005",
+      "allocator_pr": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/189",
+      "item005_modified": false
+    },
+    "main_register_reconciliation": {
+      "base_main_blob_count": 196,
+      "four_previously_unregistered_paths": [
+        "evidence/change_control/CHG-066-item-001-post-merge-register-readback.json",
+        "evidence/change_control/CHG-067-item-009-windows-phase1-phase2-baseline.json",
+        "evidence/change_control/CHG-068-manifest-link-corrections.json",
+        "evidence/windows/009.31_WINDOWS_PHASE1_PHASE2_BASELINE_RECEIPT.md"
+      ],
+      "five_stale_blob_rows_refreshed": [
+        "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
+        "042_EVIDENCE_RECORDS/042.00_PROJECT_REGISTER.json",
+        "evidence/change_control/CHG-061-item-004-matrix-provenance-migration.json",
+        "evidence/change_control/CHG-062-item-001-item004-pathmap.json",
+        "evidence/change_control/CHG-063-item-006-completion-capability.json"
+      ],
+      "numbering_standard_edited": false,
+      "item005_modified": false
+    },
+    "change_control": "PENDING_EXACT_PR_HEAD_WORKFLOW",
+    "merge": "NOT_AUTHORIZED; PR A ONLY; DO NOT MERGE"
+  },
+  "side_effects": [
+    "Refreshes Item001.00, Item001.02 and Item001.03 against the exact main baseline at 942aedb58c54f0d38fab7de98890c2d73ebfcf72.",
+    "Registers all four paths present on main but absent from the prior Item001.02 file list, including CHG-066, CHG-067, CHG-068 and receipt 009.31.",
+    "Refreshes five stale main blob identities in the master file register.",
+    "Restores the project register file identity to 001.00 and retains CHG-049 at 001.11.",
+    "Retires Item001.05 and Item001.06; 001.06 redirects to the unchanged canonical numbering-standard file 001.01.",
+    "Corrects the CHG-062 manifest identity from 001.06 to 001.12.",
+    "Registers CHG-068 as Item001.15 and marks its PR #192 manifest as historical.",
+    "Adds this PR A manifest as Item001.16.",
+    "Refreshes the branch register from 96 recorded refs to 99 live refs; the new PR A work branch is recorded separately to avoid a self-referential branch-head SHA.",
+    "Makes no Item005 change, no PR B change, no workflow change and no merge."
+  ],
+  "limitations": [
+    "CHG-069 and proposed CHG-070 are provisional identifiers pending the Item005-owned allocation decision in PR #189.",
+    "PR B and the workflow repair PR are not authorized and are not created.",
+    "The numbering-standard file remains byte-identical and retains filename 001.01.",
+    "Branch archive-tag reassessment is not part of this PR; historical Stage B tag evidence is retained as historical.",
+    "No branch is deleted, renamed or archived."
+  ],
+  "file_ids": {
+    "001.00": {
+      "path": "001_MASTER_REGISTER/001.00_PROJECT_REGISTER.json",
+      "status": "CANONICAL_PROJECT_REGISTER"
+    },
+    "001.01": {
+      "path": "001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md",
+      "status": "CANONICAL_UNCHANGED"
+    },
+    "001.05": {
+      "status": "RETIRED_NEVER_REUSE",
+      "redirect_to": "001.00"
+    },
+    "001.06": {
+      "status": "RETIRED_NEVER_REUSE_WITH_REDIRECT",
+      "redirect_to": "001.01"
+    },
+    "001.11": {
+      "path": "evidence/change_control/CHG-049-item-001-register-refresh.json",
+      "status": "CANONICAL"
+    },
+    "001.12": {
+      "path": "evidence/change_control/CHG-062-item-001-item004-pathmap.json",
+      "status": "CANONICAL"
+    },
+    "001.15": {
+      "path": "evidence/change_control/CHG-068-manifest-link-corrections.json",
+      "status": "CANONICAL"
+    },
+    "001.16": {
+      "path": "evidence/change_control/CHG-069-item-001-post-merge-register-reconciliation.json",
+      "status": "PR_A_PENDING_MERGE"
+    }
+  }
+}

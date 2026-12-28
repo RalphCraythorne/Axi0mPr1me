@@ -3,8 +3,8 @@
   "register_file_id": "001.03",
   "rule": "Exactly main plus the seventeen permanent item branches item/000 through item/016. All other refs are source inventory only until every unique file/blob has a final disposition. UNIQUE_WORK branches are never retired.",
   "snapshot": {
-    "captured_at": "2026-12-28",
-    "observed_branch_count": 96,
+    "captured_at": "2026-12-29",
+    "observed_branch_count": 99,
     "old_layout_permanent_branch_count": 43,
     "target_permanent_item_branch_count": 17,
     "missing_target_branches": [],
@@ -29,7 +29,7 @@
     {
       "item": "001",
       "name": "item/001-master-register",
-      "head_sha": "5dbbc65888a1bdcbbbe1a124664d4e74838f325d",
+      "head_sha": "74a2d33441f245237ef4ee7f8be6bfbeebc06f7b",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Global numbering, file/branch registers and old-to-new crosswalk",
@@ -38,7 +38,7 @@
     {
       "item": "002",
       "name": "item/002-project-instructions",
-      "head_sha": "63594576d760c736a8756bd6b31d21bc13179b00",
+      "head_sha": "3002e54c65ec344a06de2dc943d71d383b2794ee",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Operating instructions, validators, workflows, stage scripts and ruleset definition",
@@ -455,11 +455,11 @@
     "owner_written_approval_required_for_history_rewrite": true
   },
   "current_snapshot": {
-    "captured_at_utc": "2026-12-28T16:12:34.453Z",
-    "main_head_sha": "0cb92503d19380ee721d9f316b08c7997b658ce1",
-    "total_current_branches": 96,
+    "captured_at_utc": "2026-12-28T22:27:44.408Z",
+    "main_head_sha": "942aedb58c54f0d38fab7de98890c2d73ebfcf72",
+    "total_current_branches": 99,
     "target_item_branch_count": 17,
-    "non_target_branch_count": 78,
+    "non_target_branch_count": 81,
     "exact_ref_readback": true,
     "branch_names_unique": true,
     "stage_b_snapshot_branch_count": 96,
@@ -500,7 +500,10 @@
         "tag": "archive/main--0cb9250"
       }
     ],
-    "self_reference_note": "This branch-register commit advances the Item001 head; final live Item001 PR head is authoritative from GitHub PR metadata and must be tagged before Stage J."
+    "self_reference_note": "This branch-register commit advances the Item001 head; final live Item001 PR head is authoritative from GitHub PR metadata and must be tagged before Stage J.",
+    "live_unique_head_commit_count": 88,
+    "live_readback_scope": "BASE_MAIN_BEFORE_PR_A_WORK_BRANCH_CREATION",
+    "stage_b_comparison_note": "Stage B receipt and tag-comparison fields retained as historical 2026-12-28 evidence; archive-tag reassessment is not performed by this PR."
   },
   "current_branches": [
     {
@@ -562,7 +565,7 @@
     },
     {
       "name": "item/001-master-register",
-      "head_sha": "5dbbc65888a1bdcbbbe1a124664d4e74838f325d",
+      "head_sha": "74a2d33441f245237ef4ee7f8be6bfbeebc06f7b",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -577,7 +580,7 @@
       "stage_b_tag_target_sha": "e307cc8e487aa3d70916e44ffbab3de81e800c9f",
       "stage_b_tag_readback": "PASS",
       "current_head_archive_tag": "archive/item/001-master-register--5dbbc65",
-      "current_head_archive_tag_status": "PENDING_NEW_SHA_BOUND_TAG_AND_READBACK"
+      "current_head_archive_tag_status": "NOT_RECHECKED_AFTER_HEAD_CHANGE_IN_PR_A_REGISTER_REFRESH"
     },
     {
       "name": "item/001-master-register-correction",
@@ -600,7 +603,7 @@
     },
     {
       "name": "item/002-project-instructions",
-      "head_sha": "63594576d760c736a8756bd6b31d21bc13179b00",
+      "head_sha": "3002e54c65ec344a06de2dc943d71d383b2794ee",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -615,7 +618,7 @@
       "stage_b_tag_target_sha": "55de935b0548dc59c8489e1f9ef507f77dace944",
       "stage_b_tag_readback": "PASS",
       "current_head_archive_tag": "archive/item/002-project-instructions--6359457",
-      "current_head_archive_tag_status": "PENDING_NEW_SHA_BOUND_TAG_AND_READBACK"
+      "current_head_archive_tag_status": "NOT_RECHECKED_AFTER_HEAD_CHANGE_IN_PR_A_REGISTER_REFRESH"
     },
     {
       "name": "item/003-master-system-specification",
@@ -1569,7 +1572,7 @@
     },
     {
       "name": "item/039-source-integration-and-migration",
-      "head_sha": "c265c6f1ec8b6b6bbaf292229022d88039b6e6bb",
+      "head_sha": "cd62928dc42f1d993ca3df557c2b4597e3db6c25",
       "protected": false,
       "classification": "SOURCE_OR_CORRECTION_BRANCH",
       "new_owner": [
@@ -1584,7 +1587,7 @@
       "stage_b_tag_target_sha": "c265c6f1ec8b6b6bbaf292229022d88039b6e6bb",
       "stage_b_tag_readback": "PASS",
       "current_head_archive_tag": "archive/item/039-source-integration-and-migration--c265c6f",
-      "current_head_archive_tag_status": "PASS"
+      "current_head_archive_tag_status": "NOT_RECHECKED_AFTER_HEAD_CHANGE_IN_PR_A_REGISTER_REFRESH"
     },
     {
       "name": "item/040-action",
@@ -1607,7 +1610,7 @@
     },
     {
       "name": "item/041-repository-automation",
-      "head_sha": "f1d80feff001aad25f0d4fe814a942116b9b75f9",
+      "head_sha": "8603f4b7db8d1f4a43d566eed80ce475b4452d6b",
       "protected": false,
       "classification": "SOURCE_OR_CORRECTION_BRANCH",
       "new_owner": [
@@ -1622,7 +1625,7 @@
       "stage_b_tag_target_sha": "f1d80feff001aad25f0d4fe814a942116b9b75f9",
       "stage_b_tag_readback": "PASS",
       "current_head_archive_tag": "archive/item/041-repository-automation--f1d80fe",
-      "current_head_archive_tag_status": "PASS"
+      "current_head_archive_tag_status": "NOT_RECHECKED_AFTER_HEAD_CHANGE_IN_PR_A_REGISTER_REFRESH"
     },
     {
       "name": "item/042-evidence-records",
@@ -1666,7 +1669,7 @@
     },
     {
       "name": "main",
-      "head_sha": "0cb92503d19380ee721d9f316b08c7997b658ce1",
+      "head_sha": "942aedb58c54f0d38fab7de98890c2d73ebfcf72",
       "protected": true,
       "classification": "DEFAULT_BRANCH",
       "new_owner": [
@@ -1681,7 +1684,7 @@
       "stage_b_tag_target_sha": "8b428771271db83d2f943f2cc58a55b046155463",
       "stage_b_tag_readback": "PASS",
       "current_head_archive_tag": "archive/main--0cb9250",
-      "current_head_archive_tag_status": "PENDING_NEW_SHA_BOUND_TAG_AND_READBACK"
+      "current_head_archive_tag_status": "NOT_RECHECKED_AFTER_HEAD_CHANGE_IN_PR_A_REGISTER_REFRESH"
     },
     {
       "name": "phase/01-application-skeleton",
@@ -1719,6 +1722,44 @@
       "stage_b_tag_target_sha": "dcff4cea284f018d1bb856d5b3dffdcb5e14b845",
       "stage_b_tag_readback": "PASS",
       "current_head_archive_tag": "archive/phase/02-record-ledger--dcff4ce",
+      "current_head_archive_tag_status": "PASS"
+    },
+    {
+      "name": "project/10-prime",
+      "head_sha": "6b64592e541fd6f6a2582b4e3449ce2acc0dbdef",
+      "protected": false,
+      "classification": "SOURCE_OR_CORRECTION_BRANCH",
+      "new_owner": [
+        "014"
+      ],
+      "archive_tag": "archive/project/10-prime",
+      "retirement_status": "RETAIN_UNTIL_PER_FILE_DISPOSITION_AND_OWNER_CONFIRMATION",
+      "is_permanent_target_branch": false,
+      "stage_b_head_sha": "6b64592e541fd6f6a2582b4e3449ce2acc0dbdef",
+      "stage_b_archive_tag": "archive/project/10-prime--6b64592",
+      "stage_b_tag_object_sha": "f7c291caff5422eb4766bb0fbcdfb70582b85683",
+      "stage_b_tag_target_sha": "6b64592e541fd6f6a2582b4e3449ce2acc0dbdef",
+      "stage_b_tag_readback": "PASS",
+      "current_head_archive_tag": "archive/project/10-prime--6b64592",
+      "current_head_archive_tag_status": "PASS"
+    },
+    {
+      "name": "project/10-prime-39",
+      "head_sha": "801cba44c894e6916b4eec664423b4adbbf1903f",
+      "protected": false,
+      "classification": "SOURCE_OR_CORRECTION_BRANCH",
+      "new_owner": [
+        "014"
+      ],
+      "archive_tag": "archive/project/10-prime-39",
+      "retirement_status": "RETAIN_UNTIL_PER_FILE_DISPOSITION_AND_OWNER_CONFIRMATION",
+      "is_permanent_target_branch": false,
+      "stage_b_head_sha": "801cba44c894e6916b4eec664423b4adbbf1903f",
+      "stage_b_archive_tag": "archive/project/10-prime-39--801cba4",
+      "stage_b_tag_object_sha": "5b44520da8401cc14c7e0963962105c6dc7c22e6",
+      "stage_b_tag_target_sha": "801cba44c894e6916b4eec664423b4adbbf1903f",
+      "stage_b_tag_readback": "PASS",
+      "current_head_archive_tag": "archive/project/10-prime-39--801cba4",
       "current_head_archive_tag_status": "PASS"
     },
     {
@@ -1931,44 +1972,6 @@
       "current_head_archive_tag_status": "PASS"
     },
     {
-      "name": "project/10-prime",
-      "head_sha": "6b64592e541fd6f6a2582b4e3449ce2acc0dbdef",
-      "protected": false,
-      "classification": "SOURCE_OR_CORRECTION_BRANCH",
-      "new_owner": [
-        "014"
-      ],
-      "archive_tag": "archive/project/10-prime",
-      "retirement_status": "RETAIN_UNTIL_PER_FILE_DISPOSITION_AND_OWNER_CONFIRMATION",
-      "is_permanent_target_branch": false,
-      "stage_b_head_sha": "6b64592e541fd6f6a2582b4e3449ce2acc0dbdef",
-      "stage_b_archive_tag": "archive/project/10-prime--6b64592",
-      "stage_b_tag_object_sha": "f7c291caff5422eb4766bb0fbcdfb70582b85683",
-      "stage_b_tag_target_sha": "6b64592e541fd6f6a2582b4e3449ce2acc0dbdef",
-      "stage_b_tag_readback": "PASS",
-      "current_head_archive_tag": "archive/project/10-prime--6b64592",
-      "current_head_archive_tag_status": "PASS"
-    },
-    {
-      "name": "project/10-prime-39",
-      "head_sha": "801cba44c894e6916b4eec664423b4adbbf1903f",
-      "protected": false,
-      "classification": "SOURCE_OR_CORRECTION_BRANCH",
-      "new_owner": [
-        "014"
-      ],
-      "archive_tag": "archive/project/10-prime-39",
-      "retirement_status": "RETAIN_UNTIL_PER_FILE_DISPOSITION_AND_OWNER_CONFIRMATION",
-      "is_permanent_target_branch": false,
-      "stage_b_head_sha": "801cba44c894e6916b4eec664423b4adbbf1903f",
-      "stage_b_archive_tag": "archive/project/10-prime-39--801cba4",
-      "stage_b_tag_object_sha": "5b44520da8401cc14c7e0963962105c6dc7c22e6",
-      "stage_b_tag_target_sha": "801cba44c894e6916b4eec664423b4adbbf1903f",
-      "stage_b_tag_readback": "PASS",
-      "current_head_archive_tag": "archive/project/10-prime-39--801cba4",
-      "current_head_archive_tag_status": "PASS"
-    },
-    {
       "name": "spec/mssv-next",
       "head_sha": "e8d162b2b29a004c86616d4176e54c9268a7d933",
       "protected": false,
@@ -1985,120 +1988,6 @@
       "stage_b_tag_target_sha": "e8d162b2b29a004c86616d4176e54c9268a7d933",
       "stage_b_tag_readback": "PASS",
       "current_head_archive_tag": "archive/spec/mssv-next--e8d162b",
-      "current_head_archive_tag_status": "PASS"
-    },
-    {
-      "name": "work/axiomprime/architecture-restructure-20261226",
-      "head_sha": "64d5ddfb986dbe5869c3d98da0e5d930b638d9e4",
-      "protected": false,
-      "classification": "SOURCE_OR_CORRECTION_BRANCH",
-      "new_owner": [
-        "003"
-      ],
-      "archive_tag": "archive/work/axiomprime/architecture-restructure-20261226",
-      "retirement_status": "RETAIN_UNTIL_PER_FILE_DISPOSITION_AND_OWNER_CONFIRMATION",
-      "is_permanent_target_branch": false,
-      "stage_b_head_sha": "64d5ddfb986dbe5869c3d98da0e5d930b638d9e4",
-      "stage_b_archive_tag": "archive/work/axiomprime/architecture-restructure-20261226--64d5ddf",
-      "stage_b_tag_object_sha": "70e4ec7bff3f2d214f45c8a57b4569876cd81847",
-      "stage_b_tag_target_sha": "64d5ddfb986dbe5869c3d98da0e5d930b638d9e4",
-      "stage_b_tag_readback": "PASS",
-      "current_head_archive_tag": "archive/work/axiomprime/architecture-restructure-20261226--64d5ddf",
-      "current_head_archive_tag_status": "PASS"
-    },
-    {
-      "name": "work/axiomprime/item-043-merge-record-20261225",
-      "head_sha": "333cbe449b409265392859ba4a6a6180c63fdfae",
-      "protected": false,
-      "classification": "SOURCE_OR_CORRECTION_BRANCH",
-      "new_owner": [
-        "005"
-      ],
-      "archive_tag": "archive/work/axiomprime/item-043-merge-record-20261225",
-      "retirement_status": "RETAIN_UNTIL_PER_FILE_DISPOSITION_AND_OWNER_CONFIRMATION",
-      "is_permanent_target_branch": false,
-      "stage_b_head_sha": "333cbe449b409265392859ba4a6a6180c63fdfae",
-      "stage_b_archive_tag": "archive/work/axiomprime/item-043-merge-record-20261225--333cbe4",
-      "stage_b_tag_object_sha": "9a782c69306835ddac3010cf15cd672f13411823",
-      "stage_b_tag_target_sha": "333cbe449b409265392859ba4a6a6180c63fdfae",
-      "stage_b_tag_readback": "PASS",
-      "current_head_archive_tag": "archive/work/axiomprime/item-043-merge-record-20261225--333cbe4",
-      "current_head_archive_tag_status": "PASS"
-    },
-    {
-      "name": "work/axiomprime/nine-architecture-requirements-investigation-20261225",
-      "head_sha": "fd714e00351197486b73926b6ef4952f20c0d4ad",
-      "protected": false,
-      "classification": "SOURCE_OR_CORRECTION_BRANCH",
-      "new_owner": [
-        "003"
-      ],
-      "archive_tag": "archive/work/axiomprime/nine-architecture-requirements-investigation-20261225",
-      "retirement_status": "RETAIN_UNTIL_PER_FILE_DISPOSITION_AND_OWNER_CONFIRMATION",
-      "is_permanent_target_branch": false,
-      "stage_b_head_sha": "fd714e00351197486b73926b6ef4952f20c0d4ad",
-      "stage_b_archive_tag": "archive/work/axiomprime/nine-architecture-requirements-investigation-20261225--fd714e0",
-      "stage_b_tag_object_sha": "e95ec8d3da42bfea2ca20fbc129786323a066964",
-      "stage_b_tag_target_sha": "fd714e00351197486b73926b6ef4952f20c0d4ad",
-      "stage_b_tag_readback": "PASS",
-      "current_head_archive_tag": "archive/work/axiomprime/nine-architecture-requirements-investigation-20261225--fd714e0",
-      "current_head_archive_tag_status": "PASS"
-    },
-    {
-      "name": "work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2",
-      "head_sha": "5267694c75195c4d0950580996af941c44b78ace",
-      "protected": false,
-      "classification": "SOURCE_OR_CORRECTION_BRANCH",
-      "new_owner": [
-        "011"
-      ],
-      "archive_tag": "archive/work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2",
-      "retirement_status": "RETAIN_UNTIL_PER_FILE_DISPOSITION_AND_OWNER_CONFIRMATION",
-      "is_permanent_target_branch": false,
-      "stage_b_head_sha": "5267694c75195c4d0950580996af941c44b78ace",
-      "stage_b_archive_tag": "archive/work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2--5267694",
-      "stage_b_tag_object_sha": "93c5374e197a5e500339c9280056e9f81d66e82b",
-      "stage_b_tag_target_sha": "5267694c75195c4d0950580996af941c44b78ace",
-      "stage_b_tag_readback": "PASS",
-      "current_head_archive_tag": "archive/work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2--5267694",
-      "current_head_archive_tag_status": "PASS"
-    },
-    {
-      "name": "work/axiomprime/phase2-canonical-serialization-remediation-20261225",
-      "head_sha": "8b42b16fd8ea340c86367cf5df9d87e7017158c8",
-      "protected": false,
-      "classification": "SOURCE_OR_CORRECTION_BRANCH",
-      "new_owner": [
-        "011"
-      ],
-      "archive_tag": "archive/work/axiomprime/phase2-canonical-serialization-remediation-20261225",
-      "retirement_status": "RETAIN_UNTIL_PER_FILE_DISPOSITION_AND_OWNER_CONFIRMATION",
-      "is_permanent_target_branch": false,
-      "stage_b_head_sha": "8b42b16fd8ea340c86367cf5df9d87e7017158c8",
-      "stage_b_archive_tag": "archive/work/axiomprime/phase2-canonical-serialization-remediation-20261225--8b42b16",
-      "stage_b_tag_object_sha": "30aeab3c354b4cea5047bda33eb13b3908ee7304",
-      "stage_b_tag_target_sha": "8b42b16fd8ea340c86367cf5df9d87e7017158c8",
-      "stage_b_tag_readback": "PASS",
-      "current_head_archive_tag": "archive/work/axiomprime/phase2-canonical-serialization-remediation-20261225--8b42b16",
-      "current_head_archive_tag_status": "PASS"
-    },
-    {
-      "name": "work/axiomprime/project-consolidation-item-043-20261225",
-      "head_sha": "718c66481c4dc3f90fabc5ed890ebc7302ef5d63",
-      "protected": false,
-      "classification": "SOURCE_OR_CORRECTION_BRANCH",
-      "new_owner": [
-        "005"
-      ],
-      "archive_tag": "archive/work/axiomprime/project-consolidation-item-043-20261225",
-      "retirement_status": "RETAIN_UNTIL_PER_FILE_DISPOSITION_AND_OWNER_CONFIRMATION",
-      "is_permanent_target_branch": false,
-      "stage_b_head_sha": "718c66481c4dc3f90fabc5ed890ebc7302ef5d63",
-      "stage_b_archive_tag": "archive/work/axiomprime/project-consolidation-item-043-20261225--718c664",
-      "stage_b_tag_object_sha": "70fc3924d467fde8e9768ca327eeb8d419cee8a9",
-      "stage_b_tag_target_sha": "718c66481c4dc3f90fabc5ed890ebc7302ef5d63",
-      "stage_b_tag_readback": "PASS",
-      "current_head_archive_tag": "archive/work/axiomprime/project-consolidation-item-043-20261225--718c664",
       "current_head_archive_tag_status": "PASS"
     },
     {
@@ -2290,6 +2179,176 @@
       "stage_b_tag_readback": "PASS",
       "current_head_archive_tag": "archive/work/axiomprime/052-stest-required-check-coverage-20261227--a784fe0",
       "current_head_archive_tag_status": "PASS"
+    },
+    {
+      "name": "work/axiomprime/architecture-restructure-20261226",
+      "head_sha": "64d5ddfb986dbe5869c3d98da0e5d930b638d9e4",
+      "protected": false,
+      "classification": "SOURCE_OR_CORRECTION_BRANCH",
+      "new_owner": [
+        "003"
+      ],
+      "archive_tag": "archive/work/axiomprime/architecture-restructure-20261226",
+      "retirement_status": "RETAIN_UNTIL_PER_FILE_DISPOSITION_AND_OWNER_CONFIRMATION",
+      "is_permanent_target_branch": false,
+      "stage_b_head_sha": "64d5ddfb986dbe5869c3d98da0e5d930b638d9e4",
+      "stage_b_archive_tag": "archive/work/axiomprime/architecture-restructure-20261226--64d5ddf",
+      "stage_b_tag_object_sha": "70e4ec7bff3f2d214f45c8a57b4569876cd81847",
+      "stage_b_tag_target_sha": "64d5ddfb986dbe5869c3d98da0e5d930b638d9e4",
+      "stage_b_tag_readback": "PASS",
+      "current_head_archive_tag": "archive/work/axiomprime/architecture-restructure-20261226--64d5ddf",
+      "current_head_archive_tag_status": "PASS"
+    },
+    {
+      "name": "work/axiomprime/chg-manifest-link-corrections-20261228",
+      "head_sha": "28be8c1b452ae6ab15232ed24b12db9127c622ac",
+      "protected": false,
+      "classification": "SOURCE_OR_CORRECTION_BRANCH",
+      "new_owner": [
+        "001",
+        "004",
+        "006"
+      ],
+      "archive_tag": "NOT_FOUND_IN_LIVE_TAG_REF_READBACK",
+      "retirement_status": "RETAIN_UNTIL_PER_FILE_DISPOSITION_AND_OWNER_CONFIRMATION",
+      "is_permanent_target_branch": false,
+      "stage_b_head_sha": null,
+      "stage_b_archive_tag": null,
+      "stage_b_tag_object_sha": null,
+      "stage_b_tag_target_sha": null,
+      "stage_b_tag_readback": "NOT_IN_2026-12-28_STAGE_B_SNAPSHOT",
+      "current_head_archive_tag_status": "NOT_FOUND_IN_LIVE_TAG_REF_READBACK"
+    },
+    {
+      "name": "work/axiomprime/item-043-merge-record-20261225",
+      "head_sha": "333cbe449b409265392859ba4a6a6180c63fdfae",
+      "protected": false,
+      "classification": "SOURCE_OR_CORRECTION_BRANCH",
+      "new_owner": [
+        "005"
+      ],
+      "archive_tag": "archive/work/axiomprime/item-043-merge-record-20261225",
+      "retirement_status": "RETAIN_UNTIL_PER_FILE_DISPOSITION_AND_OWNER_CONFIRMATION",
+      "is_permanent_target_branch": false,
+      "stage_b_head_sha": "333cbe449b409265392859ba4a6a6180c63fdfae",
+      "stage_b_archive_tag": "archive/work/axiomprime/item-043-merge-record-20261225--333cbe4",
+      "stage_b_tag_object_sha": "9a782c69306835ddac3010cf15cd672f13411823",
+      "stage_b_tag_target_sha": "333cbe449b409265392859ba4a6a6180c63fdfae",
+      "stage_b_tag_readback": "PASS",
+      "current_head_archive_tag": "archive/work/axiomprime/item-043-merge-record-20261225--333cbe4",
+      "current_head_archive_tag_status": "PASS"
+    },
+    {
+      "name": "work/axiomprime/nine-architecture-requirements-investigation-20261225",
+      "head_sha": "fd714e00351197486b73926b6ef4952f20c0d4ad",
+      "protected": false,
+      "classification": "SOURCE_OR_CORRECTION_BRANCH",
+      "new_owner": [
+        "003"
+      ],
+      "archive_tag": "archive/work/axiomprime/nine-architecture-requirements-investigation-20261225",
+      "retirement_status": "RETAIN_UNTIL_PER_FILE_DISPOSITION_AND_OWNER_CONFIRMATION",
+      "is_permanent_target_branch": false,
+      "stage_b_head_sha": "fd714e00351197486b73926b6ef4952f20c0d4ad",
+      "stage_b_archive_tag": "archive/work/axiomprime/nine-architecture-requirements-investigation-20261225--fd714e0",
+      "stage_b_tag_object_sha": "e95ec8d3da42bfea2ca20fbc129786323a066964",
+      "stage_b_tag_target_sha": "fd714e00351197486b73926b6ef4952f20c0d4ad",
+      "stage_b_tag_readback": "PASS",
+      "current_head_archive_tag": "archive/work/axiomprime/nine-architecture-requirements-investigation-20261225--fd714e0",
+      "current_head_archive_tag_status": "PASS"
+    },
+    {
+      "name": "work/axiomprime/phase2-canonical-serialization-remediation-20261225",
+      "head_sha": "8b42b16fd8ea340c86367cf5df9d87e7017158c8",
+      "protected": false,
+      "classification": "SOURCE_OR_CORRECTION_BRANCH",
+      "new_owner": [
+        "011"
+      ],
+      "archive_tag": "archive/work/axiomprime/phase2-canonical-serialization-remediation-20261225",
+      "retirement_status": "RETAIN_UNTIL_PER_FILE_DISPOSITION_AND_OWNER_CONFIRMATION",
+      "is_permanent_target_branch": false,
+      "stage_b_head_sha": "8b42b16fd8ea340c86367cf5df9d87e7017158c8",
+      "stage_b_archive_tag": "archive/work/axiomprime/phase2-canonical-serialization-remediation-20261225--8b42b16",
+      "stage_b_tag_object_sha": "30aeab3c354b4cea5047bda33eb13b3908ee7304",
+      "stage_b_tag_target_sha": "8b42b16fd8ea340c86367cf5df9d87e7017158c8",
+      "stage_b_tag_readback": "PASS",
+      "current_head_archive_tag": "archive/work/axiomprime/phase2-canonical-serialization-remediation-20261225--8b42b16",
+      "current_head_archive_tag_status": "PASS"
+    },
+    {
+      "name": "work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2",
+      "head_sha": "5267694c75195c4d0950580996af941c44b78ace",
+      "protected": false,
+      "classification": "SOURCE_OR_CORRECTION_BRANCH",
+      "new_owner": [
+        "011"
+      ],
+      "archive_tag": "archive/work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2",
+      "retirement_status": "RETAIN_UNTIL_PER_FILE_DISPOSITION_AND_OWNER_CONFIRMATION",
+      "is_permanent_target_branch": false,
+      "stage_b_head_sha": "5267694c75195c4d0950580996af941c44b78ace",
+      "stage_b_archive_tag": "archive/work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2--5267694",
+      "stage_b_tag_object_sha": "93c5374e197a5e500339c9280056e9f81d66e82b",
+      "stage_b_tag_target_sha": "5267694c75195c4d0950580996af941c44b78ace",
+      "stage_b_tag_readback": "PASS",
+      "current_head_archive_tag": "archive/work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2--5267694",
+      "current_head_archive_tag_status": "PASS"
+    },
+    {
+      "name": "work/axiomprime/project-consolidation-item-043-20261225",
+      "head_sha": "718c66481c4dc3f90fabc5ed890ebc7302ef5d63",
+      "protected": false,
+      "classification": "SOURCE_OR_CORRECTION_BRANCH",
+      "new_owner": [
+        "005"
+      ],
+      "archive_tag": "archive/work/axiomprime/project-consolidation-item-043-20261225",
+      "retirement_status": "RETAIN_UNTIL_PER_FILE_DISPOSITION_AND_OWNER_CONFIRMATION",
+      "is_permanent_target_branch": false,
+      "stage_b_head_sha": "718c66481c4dc3f90fabc5ed890ebc7302ef5d63",
+      "stage_b_archive_tag": "archive/work/axiomprime/project-consolidation-item-043-20261225--718c664",
+      "stage_b_tag_object_sha": "70fc3924d467fde8e9768ca327eeb8d419cee8a9",
+      "stage_b_tag_target_sha": "718c66481c4dc3f90fabc5ed890ebc7302ef5d63",
+      "stage_b_tag_readback": "PASS",
+      "current_head_archive_tag": "archive/work/axiomprime/project-consolidation-item-043-20261225--718c664",
+      "current_head_archive_tag_status": "PASS"
+    },
+    {
+      "name": "work/item-009/windows-phase1-phase2-evidence-20261228",
+      "head_sha": "9317044716e97a0025ea5d413d12dee1ba6c398a",
+      "protected": false,
+      "classification": "UNIQUE_WORK_BRANCH",
+      "new_owner": [
+        "009"
+      ],
+      "archive_tag": "NOT_FOUND_IN_LIVE_TAG_REF_READBACK",
+      "retirement_status": "OWNER_PROTECTED_RETAIN_NO_DELETE",
+      "is_permanent_target_branch": false,
+      "stage_b_head_sha": null,
+      "stage_b_archive_tag": null,
+      "stage_b_tag_object_sha": null,
+      "stage_b_tag_target_sha": null,
+      "stage_b_tag_readback": "NOT_IN_2026-12-28_STAGE_B_SNAPSHOT",
+      "current_head_archive_tag_status": "NOT_FOUND_IN_LIVE_TAG_REF_READBACK"
+    },
+    {
+      "name": "work/item-009/windows-phase1-phase2-evidence-20261228-mainbase",
+      "head_sha": "7d2f9a6e5fe59283c30cd348cea5c5866994bbe2",
+      "protected": false,
+      "classification": "SOURCE_OR_CORRECTION_BRANCH",
+      "new_owner": [
+        "009"
+      ],
+      "archive_tag": "NOT_FOUND_IN_LIVE_TAG_REF_READBACK",
+      "retirement_status": "RETAIN_UNTIL_PER_FILE_DISPOSITION_AND_OWNER_CONFIRMATION",
+      "is_permanent_target_branch": false,
+      "stage_b_head_sha": null,
+      "stage_b_archive_tag": null,
+      "stage_b_tag_object_sha": null,
+      "stage_b_tag_target_sha": null,
+      "stage_b_tag_readback": "NOT_IN_2026-12-28_STAGE_B_SNAPSHOT",
+      "current_head_archive_tag_status": "NOT_FOUND_IN_LIVE_TAG_REF_READBACK"
     },
     {
       "name": "work/prime-stest-merge-record-20261225",
@@ -3190,6 +3249,44 @@
       ],
       "archive_tag": "archive/work/prime-stest-suite-v1-20261225",
       "retirement_status": "RETAIN_UNTIL_PER_FILE_DISPOSITION_AND_OWNER_CONFIRMATION"
+    },
+    {
+      "name": "work/axiomprime/chg-manifest-link-corrections-20261228",
+      "head_sha": "28be8c1b452ae6ab15232ed24b12db9127c622ac",
+      "protected": false,
+      "classification": "SOURCE_OR_CORRECTION_BRANCH",
+      "new_owner": [
+        "001",
+        "004",
+        "006"
+      ],
+      "archive_tag": "NOT_FOUND_IN_LIVE_TAG_REF_READBACK",
+      "retirement_status": "RETAIN_UNTIL_PER_FILE_DISPOSITION_AND_OWNER_CONFIRMATION",
+      "is_permanent_target_branch": false
+    },
+    {
+      "name": "work/item-009/windows-phase1-phase2-evidence-20261228",
+      "head_sha": "9317044716e97a0025ea5d413d12dee1ba6c398a",
+      "protected": false,
+      "classification": "UNIQUE_WORK_BRANCH",
+      "new_owner": [
+        "009"
+      ],
+      "archive_tag": "NOT_FOUND_IN_LIVE_TAG_REF_READBACK",
+      "retirement_status": "OWNER_PROTECTED_RETAIN_NO_DELETE",
+      "is_permanent_target_branch": false
+    },
+    {
+      "name": "work/item-009/windows-phase1-phase2-evidence-20261228-mainbase",
+      "head_sha": "7d2f9a6e5fe59283c30cd348cea5c5866994bbe2",
+      "protected": false,
+      "classification": "SOURCE_OR_CORRECTION_BRANCH",
+      "new_owner": [
+        "009"
+      ],
+      "archive_tag": "NOT_FOUND_IN_LIVE_TAG_REF_READBACK",
+      "retirement_status": "RETAIN_UNTIL_PER_FILE_DISPOSITION_AND_OWNER_CONFIRMATION",
+      "is_permanent_target_branch": false
     }
   ],
   "final_policy": {
@@ -13817,6 +13914,17 @@
         "009"
       ],
       "status": "PENDING_RECONCILIATION_INTO_PERMANENT_OWNER_BRANCH"
+    },
+    {
+      "name": "work/item-001/post-merge-register-refresh-20261229",
+      "head_sha": "942aedb58c54f0d38fab7de98890c2d73ebfcf72",
+      "new_owner": [
+        "001"
+      ],
+      "status": "ACTIVE_PR_A_WORK_BRANCH; BASE_MAIN_942AED; FINAL_HEAD_SHA_AUTHORITATIVE_FROM_PR_METADATA",
+      "base_branch": "main",
+      "base_sha": "942aedb58c54f0d38fab7de98890c2d73ebfcf72",
+      "head_sha_semantics": "Initial branch pointer before PR A commits; final branch head is authoritative from GitHub PR metadata."
     }
   ],
   "legacy_root_source_file_reconciliation": {
@@ -13872,20 +13980,25 @@
     "item/015-prime-menu-and-control",
     "item/016-action"
   ],
-  "source_inventory_branch_count": 78,
+  "source_inventory_branch_count": 99,
   "last_live_register_refresh": {
-    "main_sha": "0cb92503d19380ee721d9f316b08c7997b658ce1",
-    "branch_count": 96,
+    "main_sha": "942aedb58c54f0d38fab7de98890c2d73ebfcf72",
+    "branch_count": 99,
     "permanent_item_branch_count": 17,
-    "non_target_branch_count": 78,
-    "changed_branch_head_count_since_stage_b": 6,
+    "non_target_branch_count": 81,
+    "changed_branch_head_count_since_previous_register": 8,
     "changed_branch_names": [
       "item/001-master-register",
       "item/002-project-instructions",
-      "item/004-matrix-and-provenance",
-      "item/005-change-and-review-control",
-      "item/006-completion-and-capability",
-      "main"
-    ]
-  }
+      "item/039-source-integration-and-migration",
+      "item/041-repository-automation",
+      "main",
+      "work/axiomprime/chg-manifest-link-corrections-20261228",
+      "work/item-009/windows-phase1-phase2-evidence-20261228",
+      "work/item-009/windows-phase1-phase2-evidence-20261228-mainbase"
+    ],
+    "captured_at_utc": "2026-12-28T22:27:44.408Z",
+    "stage_b_tag_reassessment": "NOT_PERFORMED; prior Stage B tag evidence retained as historical"
+  },
+  "pr_a_branch_readback_note": "The 99-ref current snapshot is the base-main readback before creating this PR A work branch. The new PR A branch is listed separately under temporary_item_correction_branches to avoid a self-referential branch-head SHA."
 }
