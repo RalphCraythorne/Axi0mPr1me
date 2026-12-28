@@ -1,0 +1,153 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-057",
+  "project_id": "AXIOMPRIME",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "item/002-project-instructions",
+  "base_commit": "577b72380cd016c43a5d31d457c04e371b15a6bc",
+  "declared_changed_paths": [
+    "002_PROJECT_INSTRUCTIONS/002.00_PROJECT_REGISTER.json",
+    "002_PROJECT_INSTRUCTIONS/002.03_AI_AND_CODE_PRODUCTION_RULES.md",
+    "002_PROJECT_INSTRUCTIONS/002.05_BRANCH_AND_PR_RULES.md",
+    "002_PROJECT_INSTRUCTIONS/002.06_EVIDENCE_AND_STATUS_RULES.md",
+    "002_PROJECT_INSTRUCTIONS/002.08_ARCHIVE_REF_SNAPSHOT.json",
+    "002_PROJECT_INSTRUCTIONS/002.10_REPOSITORY_HISTORY_VALIDATOR.md",
+    ".github/workflows/002.09_ARCHIVE_REF_TAGGER.yml",
+    ".github/workflows/002.11_HISTORY_AUDIT.yml",
+    ".github/workflows/repository-change-control.yml",
+    "evidence/change_control/CHG-054-item-002-common-control-consolidation.json",
+    "evidence/change_control/CHG-057-item-002-history-validator.json"
+  ],
+  "files_read": [
+    "002.01 through 002.06 operating instructions",
+    "002.08 exact archive ref snapshot",
+    "002.09 archive tagger workflow and successful run 52260142112",
+    "002.10 repository history validator protocol",
+    "002.11 historical audit workflow and exact Windows/Ubuntu receipts from run 52261855631",
+    "003.01/003.02/003.03 target specification identities and Item001 linked register follow-up",
+    "GitHub PR #181 exact changed-path set"
+  ],
+  "change_summary": "Implement the Item002 repository-control layer for the 17-item rebuild: archive all 84 current branch refs, verify archive tag targets, identify the earliest historical main-tree fault on Windows and Ubuntu, repair the validator to accept linked owner-specific follow-ups, and define the Item002 operating and no-bypass controls.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 000 owner-owned content changes in this Item002-only PR; any required owner-specific updates are separately registered."
+    },
+    "001": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 001 owner-owned content changes in this Item002-only PR; any required owner-specific updates are separately registered."
+    },
+    "002": {
+      "status": "UPDATED",
+      "reason": "Item002 operating controls, archive tagging, historical invariant validator and cross-owner change-control validator are updated in this permanent owner branch."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 003 owner-owned content changes in this Item002-only PR; any required owner-specific updates are separately registered."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 004 owner-owned content changes in this Item002-only PR; any required owner-specific updates are separately registered."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 005 owner-owned content changes in this Item002-only PR; any required owner-specific updates are separately registered."
+    },
+    "006": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 006 owner-owned content changes in this Item002-only PR; any required owner-specific updates are separately registered."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 007 owner-owned content changes in this Item002-only PR; any required owner-specific updates are separately registered."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 008 owner-owned content changes in this Item002-only PR; any required owner-specific updates are separately registered."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 009 owner-owned content changes in this Item002-only PR; any required owner-specific updates are separately registered."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 010 owner-owned content changes in this Item002-only PR; any required owner-specific updates are separately registered."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 011 owner-owned content changes in this Item002-only PR; any required owner-specific updates are separately registered."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 012 owner-owned content changes in this Item002-only PR; any required owner-specific updates are separately registered."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 013 owner-owned content changes in this Item002-only PR; any required owner-specific updates are separately registered."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 014 owner-owned content changes in this Item002-only PR; any required owner-specific updates are separately registered."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 015 owner-owned content changes in this Item002-only PR; any required owner-specific updates are separately registered."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 016 owner-owned content changes in this Item002-only PR; any required owner-specific updates are separately registered."
+    }
+  },
+  "register_followups": {
+    "001": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
+      "branch": "item/001-master-register-correction",
+      "head_sha": "87d85c7bd81a8de9ed906bcf388ffc9eb1673acd"
+    }
+  },
+  "validation": {
+    "archive_ref_snapshot_count": 84,
+    "archive_tagging": "PASS",
+    "archive_tag_remote_readback": "PASS — all 84 exact target SHAs matched",
+    "archive_workflow_run_id": 52260142112,
+    "first_fault_audit": {
+      "workflow_run_id": 52261855631,
+      "windows": "PASS — audit completed; invariant result FAIL",
+      "ubuntu": "PASS — audit completed; invariant result FAIL",
+      "earliest_fault_commit": "d367726dcbd1d6399b6894c2da0810694178aba8",
+      "earliest_fault_tree": "b462d5bfab6d39a34e501ae152e81fba18c4ed80",
+      "commits_examined": 1,
+      "violations": [
+        "FILENAME_MISSING_ITEM_FILE_ID:Axi0mPr1me_NEW_MASTER_Part0-1_Architecture_DRAFT.md",
+        "FILENAME_MISSING_ITEM_FILE_ID:S2_assistant_v1.0.1_original_draft_80883B.md",
+        "FILENAME_MISSING_ITEM_FILE_ID:S4_assistant_v1.0.1_revised_99435B.md",
+        "RATIFIED_MSSV_003_01_MISSING",
+        "REQUIREMENTS_REGISTER_003_03_MISSING",
+        "UNRATIFIED_CANDIDATE_003_02_MISSING"
+      ],
+      "historical_invariant_result": "FAIL",
+      "clean_replay_baseline": "EMPTY_TREE"
+    },
+    "change_control_validator": "UPDATED_ON_ITEM002_BRANCH; PUSH AND PR RUNS PENDING",
+    "ruleset": "IMPORTABLE SETTINGS AND OWNER CONFIGURATION STEPS TO FOLLOW",
+    "owner_authority": "2026-12-28 owner-directed merge permitted after exact-head checks; review not independent",
+    "runtime_implementation": "NOT_CHANGED",
+    "security_qualification": "NOT_TESTED",
+    "production_qualification": "NOT_QUALIFIED"
+  },
+  "side_effects": [
+    "Adds a complete immutable snapshot and annotated archive tags for all 84 branch refs at their exact pre-rebuild commit SHAs.",
+    "Adds a full-history validator protocol and Windows/Ubuntu workflow that records the earliest failure rather than treating the audit workflow status as an invariant PASS.",
+    "Corrects the repository change-control validator to support valid FOLLOW_UP_PR_REQUIRED owner-specific companion records and the 17-item register.",
+    "Does not rewrite history, delete branches, change the MSSV, implement engines or mark production capability qualified."
+  ],
+  "limitations": [
+    "Historical source refs are archived; no old ref has been deleted or rewritten.",
+    "The first main commit fails the new final-layout invariant set; replay must begin from the empty tree.",
+    "Main history has not yet been rewritten; the 17-item replay and 18-ref end state are pending.",
+    "Ruleset export/import JSON and owner configuration instructions remain to be added.",
+    "No runtime implementation, final Windows/Ubuntu build or qualification is claimed."
+  ]
+}
