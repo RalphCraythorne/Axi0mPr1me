@@ -97,13 +97,13 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
-          ref: \${{ github.sha }}
+          ref: ${{ github.sha }}
       - name: Validate all live heads and create new annotated tags
         shell: bash
         env:
-          GH_TOKEN: \${{ github.token }}
-          EVENT_SHA: \${{ github.sha }}
-          EVENT_REF: \${{ github.ref }}
+          GH_TOKEN: ${{ github.token }}
+          EVENT_SHA: ${{ github.sha }}
+          EVENT_REF: ${{ github.ref }}
         run: |
           set -euo pipefail
           git config user.name 'github-actions[bot]'
@@ -260,7 +260,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: current-ref-archive-readback
-          path: \${{ runner.temp }}/current-ref-archive-readback.json
+          path: ${{ runner.temp }}/current-ref-archive-readback.json
           if-no-files-found: warn
           retention-days: 90
 
