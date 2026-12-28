@@ -106,10 +106,11 @@
   },
   "register_followups": {
     "001": {
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/186",
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/190",
       "branch": "item/001-master-register",
-      "head_sha": "84c73c66277b435b7074bd16afd52c5eb26d1195",
-      "note": "PR #186 merged; Item001 001.02 needs a subsequent linked update to register the final Item006 destination paths/blob SHAs after this PR merges."
+      "head_sha": "d99b4a4533fa8c8ce6213d66f18edfab7e0a6727",
+      "status": "OPEN_PENDING_MAIN_REGISTER_READBACK",
+      "purpose": "Item001 live file/branch register refresh; PR #190 is open and must merge/read back before Item006 paths become current in 001.02."
     },
     "005": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/177",
@@ -239,7 +240,10 @@
       "review_scope": "Eight Item006 target files and CHG-063 manifest; historical workflow evidence links all exist and each run head was read back."
     },
     "file_id": "006.13",
-    "file_id_registered_in_project_register": true
+    "file_id_registered_in_project_register": true,
+    "item001_register_followup_pr": 190,
+    "item001_register_followup_head": "d99b4a4533fa8c8ce6213d66f18edfab7e0a6727",
+    "item001_register_followup_status": "OPEN_PENDING_MAIN_READBACK"
   },
   "side_effects": [
     "Moves the completion/capability records to the owner-approved Item006 folder.",
