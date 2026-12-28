@@ -1,0 +1,254 @@
+{
+  "item": "011",
+  "name": "ENGINES",
+  "branch": "item/011-engines",
+  "folder": "ENGINES",
+  "ownership_rule": "This branch exclusively owns Item 011 and every registered file whose ID begins 011.",
+  "purpose": "One engine implementation file per canonical firing position plus eight firing-block initialisation modules.",
+  "subfolder_policy": "Plain grouping names only; no branch is created for a subfolder.",
+  "file_identifier_rule": "011.FF; suffix is never reused.",
+  "planned_files": [
+    {
+      "file_id": "011.01",
+      "filename": "01_receive.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.02",
+      "filename": "02_register.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.03",
+      "filename": "03_convert.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.04",
+      "filename": "04_split.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.05",
+      "filename": "05_read.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.06",
+      "filename": "06_word.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.07",
+      "filename": "07_define.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.08",
+      "filename": "08_name.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.09",
+      "filename": "09_place.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.10",
+      "filename": "10_pack.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.11",
+      "filename": "11_order.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.12",
+      "filename": "12_map.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.13",
+      "filename": "13_grid.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.14",
+      "filename": "14_see.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.15",
+      "filename": "15_state.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.16",
+      "filename": "16_act.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.17",
+      "filename": "17_trace.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.18",
+      "filename": "18_link.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.19",
+      "filename": "19_change.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.20",
+      "filename": "20_sort.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.21",
+      "filename": "21_compare.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.22",
+      "filename": "22_differ.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.23",
+      "filename": "23_operate.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.24",
+      "filename": "24_calculate.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.25",
+      "filename": "25_deduce.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.26",
+      "filename": "26_infer.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.27",
+      "filename": "27_predict.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.28",
+      "filename": "28_why.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.29",
+      "filename": "29_conclude.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.30",
+      "filename": "30_prove.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.31",
+      "filename": "31_rule.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.32",
+      "filename": "32_check.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.33",
+      "filename": "33_agree.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.34",
+      "filename": "34_clash.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.35",
+      "filename": "35_log.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.36",
+      "filename": "36_group.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.37",
+      "filename": "37_index.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.38",
+      "filename": "38_arrange.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.39",
+      "filename": "39_know.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.40",
+      "filename": "block_A_initializer.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.41",
+      "filename": "block_B_initializer.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.42",
+      "filename": "block_C_initializer.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.43",
+      "filename": "block_D_initializer.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.44",
+      "filename": "block_E_initializer.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.45",
+      "filename": "block_F_initializer.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.46",
+      "filename": "block_G_initializer.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.47",
+      "filename": "block_H_initializer.py",
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "011.48",
+      "filename": "__init__.py",
+      "path_exception": true,
+      "status": "PLANNED_IF_REQUIRED_BY_PACKAGE_BUILD"
+    }
+  ],
+  "status": "NOT_STARTED — content migration, reconciliation and tests remain in the master TODO."
+}
