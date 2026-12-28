@@ -611,7 +611,8 @@
       "branch": "work/axiomprime/051-acc-menu-consolidation-20261227",
       "new_owner": [
         "030"
-      ]
+      ],
+      "disposition": "SOURCE_DESIGN_CONTENT_CONSOLIDATED_INTO_030.01_ON_PERMANENT_ITEM030_BRANCH; DO_NOT_MERGE_ROOT_ITEM051_FILE; KEEP_SOURCE_BRANCH_UNTIL_ALL_BRANCH_CONTENT_HAS_FINAL_DISPOSITION"
     },
     {
       "branch": "spec/mssv-next",
@@ -855,6 +856,21 @@
       "decision": "DROP_FOR_PURPOSE_CANONICAL_LEDGER_AND_EXTERNAL_CHECKPOINT; UI_CLI_IDEAS_ONLY",
       "status": "DRAFT_DROP_FOR_PURPOSE",
       "notes": "Reconstruction; hash-linked JSONL is not a Merkle tree and has no independent external anchor."
+    },
+    {
+      "source": "PR39-MENU-ACC-DAGRE-DESIGN",
+      "branch": "work/axiomprime/051-acc-menu-consolidation-20261227",
+      "source_file": {
+        "path": "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
+        "blob_sha": "0ea249f4308fe5d926b94edcd5977da623789a81",
+        "bytes": 57118
+      },
+      "targets": [
+        "030.01"
+      ],
+      "decision": "MERGE_USEFUL_DESIGN_REQUIREMENTS_AND_ROUTE_MAP_INTO_SINGLE_ITEM030.01_CANONICAL_STANDARD; DO_NOT_CREATE_ITEM051; DO_NOT_IMPORT_UNVERIFIED_RUNTIME_CODE",
+      "status": "CONTENT_CONSOLIDATED_ON_ITEM030_OWNER_BRANCH_PENDING_REVIEW_AND_MERGE",
+      "notes": "The legacy 051 source is an unnumbered root document from PR #39. Its current canonical content is held in 030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md on item/030-menu-acc-and-dagre. No runtime implementation has been moved. The source branch contains other files that still require individual MERGE/DUPLICATE/DROP disposition."
     }
   ],
   "archive_tag_plan": [
