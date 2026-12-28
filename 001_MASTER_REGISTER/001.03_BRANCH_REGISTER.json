@@ -26,14 +26,14 @@
     {
       "item": "001",
       "name": "item/001-master-register",
-      "head_sha": "0ee91b31cdf21f2ca6e2e400773f1296616becc5",
+      "head_sha": "5561715ed738d3e054b64647fbbda9c6f143a4e9",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
     {
       "item": "002",
       "name": "item/002-project-instructions",
-      "head_sha": "998d6f8439cf22f6f2706fcb5e82f26b895fab12",
+      "head_sha": "5777400a3b5b278711b2ca9383b33faa495bf9c3",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
@@ -587,13 +587,13 @@
   },
   "current_snapshot": {
     "captured_on": "2026-12-28",
-    "main_head_sha": "447a3d7e6fd88388f05bb56d7b23eb0e5f19c4cf",
+    "main_head_sha": "cebe024f66c7cf51fea3ff603c828ec6106578f9",
     "total_current_branches": 80,
     "item_branch_count": 43,
     "original_non_main_branch_count": 36,
     "required_item_branches_present": true,
     "missing_item_branches": [],
-    "note": "Snapshot reflects pre-PR-170 live branch heads; Item 001 branch update will advance its head."
+    "note": "Current snapshot at main before the next register refresh PR."
   },
   "current_branches": [
     {
@@ -613,12 +613,12 @@
     },
     {
       "name": "item/001-master-register",
-      "head_sha": "0ee91b31cdf21f2ca6e2e400773f1296616becc5",
+      "head_sha": "5561715ed738d3e054b64647fbbda9c6f143a4e9",
       "protected": false
     },
     {
       "name": "item/002-project-instructions",
-      "head_sha": "998d6f8439cf22f6f2706fcb5e82f26b895fab12",
+      "head_sha": "5777400a3b5b278711b2ca9383b33faa495bf9c3",
       "protected": false
     },
     {
@@ -823,7 +823,7 @@
     },
     {
       "name": "main",
-      "head_sha": "447a3d7e6fd88388f05bb56d7b23eb0e5f19c4cf",
+      "head_sha": "cebe024f66c7cf51fea3ff603c828ec6106578f9",
       "protected": true
     },
     {
@@ -1221,7 +1221,7 @@
     "required_total": 44,
     "currently_observed": 80,
     "extra_old_branches_to_reconcile_and_retire": 36,
-    "branch_deletion": "Not done. Source reconciliation and archive-tag verification still required."
+    "branch_deletion": "NOT DONE; reconcile every unique file and verify archive tags before retirement"
   },
   "tag_status": "NOT CREATED — create-tag action is not exposed by the connected GitHub tools",
   "branch_work_completed": "All 43 item branches exist. Each numbered item folder and its .00 register is merged to main. Implementation and source migration remain incomplete."
