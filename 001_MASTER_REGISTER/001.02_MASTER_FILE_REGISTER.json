@@ -27,7 +27,7 @@
     "fail_on_invalid_owner": true,
     "fail_on_file_path_mismatch": true
   },
-  "source_inventory_status": "112 original main blobs snapshotted; 149 legacy files still present in current main require reconciliation.",
+  "source_inventory_status": "112 original baseline blobs snapshotted; current main has 149 legacy source files pending file-by-file reconciliation.",
   "source_inventory": [
     {
       "source_path": ".github/workflows/phase2-testonly.yml",
@@ -1041,7 +1041,7 @@
   "register_state": "LIVE_MAIN_TREE_REFRESH",
   "live_main_snapshot": {
     "branch": "main",
-    "commit": "FETCHED_FROM_LIVE_MAIN",
+    "commit": "main tree inspected immediately after PR #85",
     "tree_sha": "cbecb78abd47da60005dc238f4c5b5f58485582d",
     "recursive_tree_complete": true,
     "tree_entry_count": 233,
@@ -1094,7 +1094,7 @@
     },
     {
       "path": "000_PROJECT_FOUNDATION/000.00_PROJECT_REGISTER.json",
-      "file_id": "000.000",
+      "file_id": "000.00",
       "owning_item": "000",
       "branch": "item/000-project-foundation",
       "blob_sha": "2c9dda544edf7c23e570b6c3c3c6bb7263da0a0d",
@@ -1105,7 +1105,7 @@
     },
     {
       "path": "000_PROJECT_FOUNDATION/000.01_PROJECT_FOUNDATION.md",
-      "file_id": "000.000",
+      "file_id": "000.01",
       "owning_item": "000",
       "branch": "item/000-project-foundation",
       "blob_sha": "45cdbea265bcbb5e3ce1393c7405b0773ae858e8",
@@ -1127,7 +1127,7 @@
     },
     {
       "path": "001_MASTER_REGISTER/001.00_PROJECT_REGISTER.json",
-      "file_id": "001.001",
+      "file_id": "001.00",
       "owning_item": "001",
       "branch": "item/001-master-register",
       "blob_sha": "393c86c8b8986ffde74994dba6a9ed864ef97240",
@@ -1138,7 +1138,7 @@
     },
     {
       "path": "001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md",
-      "file_id": "001.001",
+      "file_id": "001.01",
       "owning_item": "001",
       "branch": "item/001-master-register",
       "blob_sha": "a6ed4cb735d3e6bfeaddc15d031f42f587837719",
@@ -1149,7 +1149,7 @@
     },
     {
       "path": "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
-      "file_id": "001.001",
+      "file_id": "001.02",
       "owning_item": "001",
       "branch": "item/001-master-register",
       "blob_sha": "253ee3a6b51b81e635ad95336d590707729f32b3",
@@ -1160,7 +1160,7 @@
     },
     {
       "path": "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
-      "file_id": "001.001",
+      "file_id": "001.03",
       "owning_item": "001",
       "branch": "item/001-master-register",
       "blob_sha": "785ff24bcb2fd138e4810d29f90f9026708c5f76",
@@ -1171,7 +1171,7 @@
     },
     {
       "path": "001_MASTER_REGISTER/001.04_CROSSWALK_OLD_TO_NEW.json",
-      "file_id": "001.001",
+      "file_id": "001.04",
       "owning_item": "001",
       "branch": "item/001-master-register",
       "blob_sha": "9030456f4a6b35d3e3e8ab4900f6f698f7d9d9ad",
@@ -1226,7 +1226,7 @@
     },
     {
       "path": "005_CHANGE_AND_REVIEW_CONTROL/005.00_PROJECT_REGISTER.json",
-      "file_id": "005.005",
+      "file_id": "005.00",
       "owning_item": "005",
       "branch": "item/005-change-and-review-control",
       "blob_sha": "af01e5880cf880be277bb776ed35194b51b7c3df",
@@ -1237,7 +1237,7 @@
     },
     {
       "path": "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
-      "file_id": "005.005",
+      "file_id": "005.01",
       "owning_item": "005",
       "branch": "item/005-change-and-review-control",
       "blob_sha": "c86d79046815e6887c5b412661e2dc648522648c",
@@ -1270,7 +1270,7 @@
     },
     {
       "path": "006_PROGRAM_STATUS_AND_TODO/006.00_PROJECT_REGISTER.json",
-      "file_id": "006.006",
+      "file_id": "006.00",
       "owning_item": "006",
       "branch": "item/006-program-status-and-todo",
       "blob_sha": "cada1db493d1fb3a3943b8348f1e47f9714e29ed",
@@ -1281,7 +1281,7 @@
     },
     {
       "path": "006_PROGRAM_STATUS_AND_TODO/006.01_CAPABILITY_ASSESSMENT.md",
-      "file_id": "006.006",
+      "file_id": "006.01",
       "owning_item": "006",
       "branch": "item/006-program-status-and-todo",
       "blob_sha": "9b46e14a8146cf9a8cb06f8e80d5bedfcfb370bc",
@@ -1292,7 +1292,7 @@
     },
     {
       "path": "006_PROGRAM_STATUS_AND_TODO/006.02_MASTER_TODO_LIST.md",
-      "file_id": "006.006",
+      "file_id": "006.02",
       "owning_item": "006",
       "branch": "item/006-program-status-and-todo",
       "blob_sha": "3c2239523f08224d274640e60950191d8116e195",
@@ -1303,7 +1303,7 @@
     },
     {
       "path": "006_PROGRAM_STATUS_AND_TODO/006.03_RELEASE_GATES.md",
-      "file_id": "006.006",
+      "file_id": "006.03",
       "owning_item": "006",
       "branch": "item/006-program-status-and-todo",
       "blob_sha": "411adb1298e0e095817823ae9fd599933b82b20a",
@@ -1314,7 +1314,7 @@
     },
     {
       "path": "006_PROGRAM_STATUS_AND_TODO/006.04_MISSING_INPUTS_REGISTER.csv",
-      "file_id": "006.006",
+      "file_id": "006.04",
       "owning_item": "006",
       "branch": "item/006-program-status-and-todo",
       "blob_sha": "62bd800f9fa47dc4dad52f336cd6fb625e9fc398",
@@ -2879,13 +2879,8 @@
   "legacy_source_file_count": 149,
   "all_live_blobs_accounted": true,
   "validation": {
-    "unique_canonical_file_ids": false,
-    "duplicate_canonical_file_ids": [
-      "000.000",
-      "001.001",
-      "005.005",
-      "006.006"
-    ],
+    "unique_canonical_file_ids": true,
+    "duplicate_canonical_file_ids": [],
     "all_files_have_identity_or_legacy_state": true,
     "legacy_reconciliation_complete": false
   },
@@ -2923,7 +2918,7 @@
     {
       "file_id": null,
       "path": "Python import modules and __init__.py/__main__.py",
-      "reason": "import path/name must be registered in 001.02; ID is stored in module header where compatible"
+      "reason": "path registration is required; file IDs will be assigned before migration and headers will record IDs where supported"
     }
   ]
 }
