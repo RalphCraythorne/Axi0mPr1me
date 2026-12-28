@@ -1,0 +1,131 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-049",
+  "project_id": "AXIOMPRIME",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "item/001-master-register",
+  "base_commit": "c06361f110359cb72d9d5b2b5f4224afea9c91f0",
+  "declared_changed_paths": [
+    "001_MASTER_REGISTER/001.00_PROJECT_REGISTER.json",
+    "001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md",
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+    "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
+    "001_MASTER_REGISTER/001.04_CROSSWALK_OLD_TO_NEW.json",
+    "evidence/change_control/CHG-049-item-001-register-refresh.json"
+  ],
+  "files_read": [
+    "Owner binding authority dated 2026-12-28",
+    "001.01 through 001.04 prior and target register content",
+    "Exact main branch and all 96 current GitHub refs",
+    "003.01 ratified MSSV V2.0.0, 003.02 unratified V2.1.0 and 003.03 requirements register",
+    "Item000, Item002 and Item003 merged PR outcomes"
+  ],
+  "change_summary": "Apply the binding 17-item/18-branch model in Item001. Refresh the exact main snapshot (187 blobs), assign one unique destination-owner file ID to every live blob, record all 96 current branch refs and map all interim items and old branches to their new owner(s). No source blobs or refs are deleted.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 000-owned files are changed in this Item001-only PR."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Updates Item001 owner authority, exact 187-blob file register, exact 96-ref branch register and the old-item/old-branch crosswalk for the 17-item target."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 002-owned files are changed in this Item001-only PR."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 003-owned files are changed in this Item001-only PR."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 004-owned files are changed in this Item001-only PR."
+    },
+    "005": {
+      "status": "FOLLOW_UP_PR_REQUIRED",
+      "reason": "Item005 must record CHG-049 and the exact Item001 PR outcome in 005.01 and 005.05."
+    },
+    "006": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 006-owned files are changed in this Item001-only PR."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 007-owned files are changed in this Item001-only PR."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 008-owned files are changed in this Item001-only PR."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 009-owned files are changed in this Item001-only PR."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 010-owned files are changed in this Item001-only PR."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 011-owned files are changed in this Item001-only PR."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 012-owned files are changed in this Item001-only PR."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 013-owned files are changed in this Item001-only PR."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 014-owned files are changed in this Item001-only PR."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 015-owned files are changed in this Item001-only PR."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 016-owned files are changed in this Item001-only PR."
+    }
+  },
+  "register_followups": {
+    "005": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/177",
+      "branch": "item/005-change-and-review-control-correction",
+      "head_sha": "fe1bd4db2731ce9b86c53286e378c83b305aabe2"
+    }
+  },
+  "validation": {
+    "target_main_items": 17,
+    "target_permanent_item_branches": 17,
+    "final_total_branches": 18,
+    "source_main_snapshot": "c06361f110359cb72d9d5b2b5f4224afea9c91f0",
+    "source_blob_count": 187,
+    "all_unique_owner_file_ids": true,
+    "current_ref_count": 96,
+    "target_branches_present": 17,
+    "non_target_refs_retained": 78,
+    "old_item_mapping_records": 43,
+    "old_branch_mapping_records": 78,
+    "per_file_source_accept_reject": "NOT_DONE",
+    "physical_moves": "NOT_DONE",
+    "current_96_ref_archive_tags": "NOT_TESTED",
+    "history_rewrite": "NOT_STARTED",
+    "final_18_ref_state": "NOT_TESTED"
+  },
+  "side_effects": [
+    "Installs the owner-approved 17-item numbering and branch policy.",
+    "Refreshes current file, branch and old-to-new crosswalk registers.",
+    "Retains all source refs and files pending individual content reconciliation."
+  ],
+  "limitations": [
+    "This PR updates registers only; no physical migration or per-file semantic acceptance is claimed.",
+    "All 78 non-target refs remain pending reconciliation and owner-confirmed retirement.",
+    "The latest current branch heads must be archived under archive/current/<name> before history rewrite."
+  ]
+}
