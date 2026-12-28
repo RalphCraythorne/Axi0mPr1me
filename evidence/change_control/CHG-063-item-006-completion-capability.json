@@ -237,7 +237,9 @@
       "relative_markdown_links": "NONE_FOUND",
       "broken_links": "NONE_FOUND",
       "review_scope": "Eight Item006 target files and CHG-063 manifest; historical workflow evidence links all exist and each run head was read back."
-    }
+    },
+    "file_id": "006.13",
+    "file_id_registered_in_project_register": true
   },
   "side_effects": [
     "Moves the completion/capability records to the owner-approved Item006 folder.",
@@ -248,5 +250,8 @@
     "Independent review and owner-stage execution remain NOT_TESTED.",
     "Item001 file register follow-up is required after merge/read-back.",
     "No test result or qualification state is promoted by this move."
-  ]
+  ],
+  "file_id": "006.13",
+  "owner_item": "006",
+  "owner_branch": "item/006-completion-and-capability"
 }
