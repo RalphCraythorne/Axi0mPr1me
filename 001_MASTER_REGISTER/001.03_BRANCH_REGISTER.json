@@ -1987,8 +1987,8 @@
     "source_branch_reference_count": 36,
     "unique_path_blob_pairs": 305,
     "unique_paths": 189,
-    "new_paths_not_present_in_main": 159,
-    "alternate_blob_variants_on_paths_present_in_main": 146,
+    "new_paths_not_present_in_main": 149,
+    "alternate_blob_variants_on_paths_present_in_main": 40,
     "pairs_shared_by_multiple_source_trees": 152,
     "deduplication_key": "repository_path + Git blob SHA",
     "meaning": "Each row is a distinct exact path/blob combination found in at least one old branch tree that is absent or differs from the same path on main. source_branches/source_trees enumerate where the exact bytes occur. This is structural deduplication, not semantic review.",
@@ -11580,7 +11580,9 @@
     "blob_shas_already_present_anywhere_in_main": 2,
     "novel_blob_shas_not_present_anywhere_in_main": 268,
     "novel_content_bytes": 6860760,
-    "family_triage_status": "PRELIMINARY_REGISTER_AND_README_REVIEW_ONLY"
+    "family_triage_status": "PRELIMINARY_REGISTER_AND_README_REVIEW_ONLY",
+    "path_blob_pairs_on_paths_absent_from_main": 159,
+    "path_blob_pairs_on_paths_present_in_main": 146
   },
   "preliminary_source_family_assessments": [
     {
