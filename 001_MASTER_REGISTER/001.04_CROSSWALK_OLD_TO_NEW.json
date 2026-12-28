@@ -1,0 +1,696 @@
+{
+  "schema": "Axi0mPr1me old-to-new crosswalk",
+  "register_file_id": "001.04",
+  "owner_authorisation_date": "2026-12-28",
+  "migration_principle": "one canonical current file per subject; source material is reconciled into that file or marked dropped with a reason; no legacy project folders or alternate version files remain in the completed target tree",
+  "old_main_item_crosswalk": [
+    {
+      "old": "000",
+      "new": [
+        "000.01",
+        "005.01"
+      ],
+      "disposition": "foundation facts retained only where current; dated change history consolidated into change register; no duplicate historical folder"
+    },
+    {
+      "old": "001",
+      "new": [
+        "001.01",
+        "001.02",
+        "001.03",
+        "001.04"
+      ],
+      "disposition": "rebuild global register for 43 main items, file IDs and branches"
+    },
+    {
+      "old": "002",
+      "new": [
+        "002.01",
+        "002.02",
+        "002.03",
+        "002.04",
+        "002.05",
+        "002.06"
+      ],
+      "disposition": "split existing rules by topic; remove conflicts with owner-authorised remake"
+    },
+    {
+      "old": "003",
+      "new": [
+        "003.01",
+        "003.02"
+      ],
+      "disposition": "merge MSSV1 useful requirements into the one consolidated specification and requirements register"
+    },
+    {
+      "old": "004",
+      "new": [
+        "003.01",
+        "003.02",
+        "005.01"
+      ],
+      "disposition": "merge findings and rationale into the canonical specification and change record"
+    },
+    {
+      "old": "005",
+      "new": [
+        "003.01",
+        "003.02"
+      ],
+      "disposition": "merge all useful system specification content into one 003.01; no V2.0/V2.1 parallel files"
+    },
+    {
+      "old": "006",
+      "new": [
+        "005.01",
+        "005.04",
+        "005.05"
+      ],
+      "disposition": "change rationale and decision records consolidated"
+    },
+    {
+      "old": "007",
+      "new": [
+        "005.02"
+      ],
+      "disposition": "review instructions consolidated"
+    },
+    {
+      "old": "008",
+      "new": [
+        "005.03"
+      ],
+      "disposition": "review register and accepted findings consolidated"
+    },
+    {
+      "old": "009",
+      "new": [
+        "006.01",
+        "006.02",
+        "006.03",
+        "006.04"
+      ],
+      "disposition": "capability status, TODO, release gates and missing inputs split"
+    },
+    {
+      "old": "010",
+      "new": [
+        "039.03"
+      ],
+      "disposition": "other-project review converted into a source-disposition register"
+    },
+    {
+      "old": "011",
+      "new": [],
+      "disposition": "retired identity; not recreated"
+    },
+    {
+      "old": "012",
+      "new": [
+        "004.01",
+        "004.02",
+        "004.03"
+      ],
+      "disposition": "matrix image, evidence record and transcription become Item 004 files"
+    },
+    {
+      "old": "013",
+      "new": [
+        "004.04"
+      ],
+      "disposition": "source image provenance consolidated"
+    },
+    {
+      "old": "014",
+      "new": [
+        "002.01",
+        "002.04",
+        "002.05"
+      ],
+      "disposition": "execution and Git procedure merged into project instructions"
+    },
+    {
+      "old": "015",
+      "new": [],
+      "disposition": "retired identity; not recreated"
+    },
+    {
+      "old": "016",
+      "new": [
+        "002.03",
+        "037.01"
+      ],
+      "disposition": "tools guide content merged into AI/code rules and packaging/operations"
+    },
+    {
+      "old": "017",
+      "new": [],
+      "disposition": "retired identity; not recreated"
+    },
+    {
+      "old": "018",
+      "new": [
+        "003.01",
+        "003.02"
+      ],
+      "disposition": "MSSV0 requirements reconciled into the one specification"
+    },
+    {
+      "old": "019",
+      "new": [
+        "003.01",
+        "003.02"
+      ],
+      "disposition": "predecessor MSSV1 requirements reconciled into the one specification"
+    },
+    {
+      "old": "020",
+      "new": [
+        "003.01"
+      ],
+      "disposition": "original architecture draft merged"
+    },
+    {
+      "old": "021",
+      "new": [
+        "003.01"
+      ],
+      "disposition": "corrected architecture draft merged"
+    },
+    {
+      "old": "022",
+      "new": [
+        "005.02",
+        "005.03"
+      ],
+      "disposition": "Git correction findings merged into review method/register"
+    },
+    {
+      "old": "023",
+      "new": [
+        "005.03"
+      ],
+      "disposition": "independent review content merged into one review register"
+    },
+    {
+      "old": "024",
+      "new": [
+        "005.03"
+      ],
+      "disposition": "independent review content merged into one review register"
+    },
+    {
+      "old": "025",
+      "new": [
+        "041.05"
+      ],
+      "disposition": "Git synchronization script retained under repository automation after review"
+    },
+    {
+      "old": "026",
+      "new": [
+        "042.001"
+      ],
+      "disposition": "supplemental component test evidence reconciled into evidence records"
+    },
+    {
+      "old": "027",
+      "new": [
+        "042.002"
+      ],
+      "disposition": "supplemental component test evidence reconciled into evidence records"
+    },
+    {
+      "old": "028",
+      "new": [],
+      "disposition": "reserved/not created; no dependency or folder recreated; owner resolves former procedural dependency in new Item 002"
+    },
+    {
+      "old": "029",
+      "new": [],
+      "disposition": "provisional/not created; identity not reused"
+    },
+    {
+      "old": "030",
+      "new": [
+        "034.01"
+      ],
+      "disposition": "STEST bootstrap reconciled into single suite"
+    },
+    {
+      "old": "031",
+      "new": [
+        "034.02"
+      ],
+      "disposition": "MSSV STEST suite merged into single STEST suite"
+    },
+    {
+      "old": "032",
+      "new": [
+        "034.03"
+      ],
+      "disposition": "catalogue reconciled into single suite"
+    },
+    {
+      "old": "033",
+      "new": [
+        "034.04"
+      ],
+      "disposition": "receipt verifier reconciled into single suite"
+    },
+    {
+      "old": "034",
+      "new": [
+        "034.05"
+      ],
+      "disposition": "suite readme merged into one STEST overview"
+    },
+    {
+      "old": "035",
+      "new": [
+        "034.06"
+      ],
+      "disposition": "unit tests merged and deduplicated"
+    },
+    {
+      "old": "036",
+      "new": [
+        "034.07"
+      ],
+      "disposition": "fixture adapters reconciled"
+    },
+    {
+      "old": "037",
+      "new": [
+        "034.08"
+      ],
+      "disposition": "HTTP adapter template reviewed; retained only if needed and safe"
+    },
+    {
+      "old": "038",
+      "new": [
+        "034.02",
+        "042.003"
+      ],
+      "disposition": "V7.0.1 tests merged into one STEST suite; execution evidence retained"
+    },
+    {
+      "old": "039",
+      "new": [
+        "034.03"
+      ],
+      "disposition": "V7.0.1 catalogue merged into one catalogue"
+    },
+    {
+      "old": "040",
+      "new": [
+        "034.04"
+      ],
+      "disposition": "V7.0.1 receipt verifier merged into one verifier"
+    },
+    {
+      "old": "041",
+      "new": [
+        "034.05"
+      ],
+      "disposition": "V7.0.1 README merged into one suite overview"
+    },
+    {
+      "old": "042",
+      "new": [
+        "042.003"
+      ],
+      "disposition": "Termux evidence retained as evidence, not as a second test suite"
+    },
+    {
+      "old": "043",
+      "new": [
+        "003.01",
+        "003.02"
+      ],
+      "disposition": "architecture requirements merged into the only system specification and requirements register"
+    },
+    {
+      "old": "044",
+      "new": [
+        "007",
+        "008",
+        "009",
+        "010",
+        "011",
+        "012",
+        "013",
+        "014"
+      ],
+      "disposition": "runtime-core branch work split by verified file ownership"
+    },
+    {
+      "old": "045",
+      "new": [
+        "014"
+      ],
+      "disposition": "ARC orchestrator work"
+    },
+    {
+      "old": "046",
+      "new": [
+        "009",
+        "010",
+        "033",
+        "034",
+        "036"
+      ],
+      "disposition": "semantic tester work split across contracts, tests, conformance, STEST and qualification"
+    },
+    {
+      "old": "047",
+      "new": [
+        "024",
+        "025",
+        "026"
+      ],
+      "disposition": "evidence, trust and security work split by function"
+    },
+    {
+      "old": "048",
+      "new": [
+        "027",
+        "028",
+        "029",
+        "038"
+      ],
+      "disposition": "data, memory, provenance, knowledge and recovery work split by function"
+    },
+    {
+      "old": "049",
+      "new": [
+        "031",
+        "032"
+      ],
+      "disposition": "input/reasoning workbench content split into API/adapters and observability; runtime pieces assigned to their actual owners"
+    },
+    {
+      "old": "050",
+      "new": [
+        "039.01",
+        "039.02",
+        "039.04"
+      ],
+      "disposition": "source integration plan, inventory and reconciliation register"
+    },
+    {
+      "old": "051",
+      "new": [
+        "030.01",
+        "030.02",
+        "030.03",
+        "030.04"
+      ],
+      "disposition": "menu, ACC, DAGRE and owner authorisation consolidated under Item 030"
+    },
+    {
+      "old": "052",
+      "new": [
+        "040.01",
+        "040.02",
+        "040.03",
+        "040.04",
+        "040.05",
+        "040.06",
+        "040.07",
+        "040.08"
+      ],
+      "disposition": "ACTION is the only legacy project retained, under one canonical Item 040"
+    }
+  ],
+  "old_branch_crosswalk": [
+    {
+      "branch": "project/prime-runtime-core",
+      "new_owner": [
+        "007",
+        "008",
+        "009",
+        "011",
+        "012",
+        "013",
+        "014"
+      ]
+    },
+    {
+      "branch": "phase/01-application-skeleton",
+      "new_owner": [
+        "007",
+        "031",
+        "032",
+        "033",
+        "037"
+      ]
+    },
+    {
+      "branch": "phase/02-record-ledger",
+      "new_owner": [
+        "008",
+        "027",
+        "028",
+        "033"
+      ]
+    },
+    {
+      "branch": "project/arc-orchestrator",
+      "new_owner": [
+        "014"
+      ]
+    },
+    {
+      "branch": "project/semantic-tester",
+      "new_owner": [
+        "009",
+        "010",
+        "033",
+        "034",
+        "036"
+      ]
+    },
+    {
+      "branch": "work/axiomprime/045-stest-required-check-coverage-governance-20261227",
+      "new_owner": [
+        "034",
+        "041"
+      ]
+    },
+    {
+      "branch": "work/axiomprime/052-stest-required-check-coverage-20261227",
+      "new_owner": [
+        "034",
+        "041"
+      ]
+    },
+    {
+      "branch": "work/prime-stest-suite-v1-20261225",
+      "new_owner": [
+        "034",
+        "042"
+      ]
+    },
+    {
+      "branch": "work/axiomprime/nine-architecture-requirements-investigation-20261225",
+      "new_owner": [
+        "003",
+        "005",
+        "034",
+        "039"
+      ]
+    },
+    {
+      "branch": "work/prime-stest-merge-record-20261225",
+      "new_owner": [
+        "005",
+        "034",
+        "042"
+      ]
+    },
+    {
+      "branch": "project/evidence-trust-security",
+      "new_owner": [
+        "024",
+        "025",
+        "026"
+      ]
+    },
+    {
+      "branch": "project/data-memory-provenance",
+      "new_owner": [
+        "027",
+        "028",
+        "029",
+        "038"
+      ]
+    },
+    {
+      "branch": "work/axiomprime/phase2-canonical-serialization-remediation-20261225",
+      "new_owner": [
+        "008",
+        "027",
+        "033",
+        "037"
+      ]
+    },
+    {
+      "branch": "work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2",
+      "new_owner": [
+        "008",
+        "027",
+        "033",
+        "037"
+      ]
+    },
+    {
+      "branch": "project/input-reasoning-workbench",
+      "new_owner": [
+        "031",
+        "032"
+      ]
+    },
+    {
+      "branch": "project/10-prime",
+      "new_owner": [
+        "039"
+      ]
+    },
+    {
+      "branch": "project/10-prime-39",
+      "new_owner": [
+        "039"
+      ]
+    },
+    {
+      "branch": "project/m2m",
+      "new_owner": [
+        "039"
+      ]
+    },
+    {
+      "branch": "project/pco-integrity-suite",
+      "new_owner": [
+        "039",
+        "033",
+        "036"
+      ]
+    },
+    {
+      "branch": "project/cog2",
+      "new_owner": [
+        "039"
+      ]
+    },
+    {
+      "branch": "project/drme-workbench",
+      "new_owner": [
+        "039"
+      ]
+    },
+    {
+      "branch": "work/axiomprime/050-lineage-scope-clarification-20261226",
+      "new_owner": [
+        "039"
+      ]
+    },
+    {
+      "branch": "archive/source-corpus",
+      "new_owner": [
+        "039"
+      ]
+    },
+    {
+      "branch": "project/action",
+      "new_owner": [
+        "040"
+      ]
+    },
+    {
+      "branch": "work/axiomprime/051-acc-menu-consolidation-20261227",
+      "new_owner": [
+        "030"
+      ]
+    },
+    {
+      "branch": "spec/mssv-next",
+      "new_owner": [
+        "003"
+      ],
+      "disposition": "merge all useful content into one consolidated spec; no parallel candidate file"
+    },
+    {
+      "branch": "work/axiomprime/architecture-restructure-20261226",
+      "new_owner": [
+        "003",
+        "005"
+      ]
+    },
+    {
+      "branch": "work/axiomprime/044-theory-one-register-phase-only-20261226",
+      "new_owner": [
+        "003",
+        "005"
+      ]
+    },
+    {
+      "branch": "work/axiomprime/044-project-creation-standard-20261226",
+      "new_owner": [
+        "002"
+      ]
+    },
+    {
+      "branch": "work/axiomprime/001-register-reorg-20261226",
+      "new_owner": [
+        "001"
+      ]
+    },
+    {
+      "branch": "integration-20261226",
+      "new_owner": [
+        "001",
+        "005",
+        "039"
+      ]
+    },
+    {
+      "branch": "work/axiomprime/020-021-publication-reconciliation-20261226",
+      "new_owner": [
+        "005"
+      ]
+    },
+    {
+      "branch": "work/axiomprime/043-audit-register-reconciliation-20261227",
+      "new_owner": [
+        "001",
+        "005"
+      ]
+    },
+    {
+      "branch": "work/axiomprime/044-folder-removal-governance-record-20261227",
+      "new_owner": [
+        "005"
+      ]
+    },
+    {
+      "branch": "work/axiomprime/item-043-merge-record-20261225",
+      "new_owner": [
+        "005"
+      ]
+    },
+    {
+      "branch": "work/axiomprime/project-consolidation-item-043-20261225",
+      "new_owner": [
+        "005"
+      ]
+    }
+  ],
+  "disposition_rules": {
+    "source_project_folders": "do not recreate; accept only individually reviewed source files",
+    "phase2_test_only": "never promote code to production by movement; reconcile tests and requirements; qualification required",
+    "mssv": "merge all useful specification content into one 003.01 file; no separate previous or candidate versions",
+    "action": "only legacy project retained, rewritten under Item 040",
+    "branch_deletion": "blocked until every unique blob across all old branch trees has a disposition"
+  }
+}
