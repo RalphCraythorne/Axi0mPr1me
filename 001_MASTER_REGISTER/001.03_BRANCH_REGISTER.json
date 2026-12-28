@@ -1992,7 +1992,7 @@
     "pairs_shared_by_multiple_source_trees": 152,
     "deduplication_key": "repository_path + Git blob SHA",
     "meaning": "Each row is a distinct exact path/blob combination found in at least one old branch tree that is absent or differs from the same path on main. source_branches/source_trees enumerate where the exact bytes occur. This is structural deduplication, not semantic review.",
-    "content_review": "NOT_DONE",
+    "content_review": "PARTIAL_STATIC_CODE_TRIAGE",
     "destination_or_drop_disposition": "NOT_DONE",
     "records": [
       {
@@ -3727,10 +3727,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "COG2 cognitive prototypes"
       },
       {
         "path": "_C_O_G_2_/COG_ITEMS/cog2_1.py",
@@ -3790,10 +3791,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "COG2 cognitive prototypes"
       },
       {
         "path": "_C_O_G_2_/COG_ITEMS/cog2_ext.py",
@@ -3853,10 +3855,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "COG2 cognitive prototypes"
       },
       {
         "path": "_C_O_G_2_/COG_ITEMS/cog2.py",
@@ -3916,10 +3919,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "COG2 cognitive prototypes"
       },
       {
         "path": "_C_O_G_2_/MIGRATION_STATUS.md",
@@ -4294,10 +4298,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "DRME reconstruction/workbench"
       },
       {
         "path": "_D_R_M_E__W_O_R_K_B_E_N_C_H_/CURN_UNIFIED_WORKBENCH_V1_3_RECONSTRUCTION/workbench/cli.py",
@@ -4357,10 +4362,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "DRME reconstruction/workbench"
       },
       {
         "path": "_D_R_M_E__W_O_R_K_B_E_N_C_H_/CURN_UNIFIED_WORKBENCH_V1_3_RECONSTRUCTION/workbench/core.py",
@@ -4420,10 +4426,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "DRME reconstruction/workbench"
       },
       {
         "path": "_D_R_M_E__W_O_R_K_B_E_N_C_H_/MIGRATION_STATUS.md",
@@ -5428,10 +5435,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "M2M / corpus-grounded truth prototypes"
       },
       {
         "path": "_M_2_M_/MIGRATION_STATUS.md",
@@ -5680,10 +5688,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "M2M / corpus-grounded truth prototypes"
       },
       {
         "path": "_P_C_O__I_N_T_E_G_R_I_T_Y__S_U_I_T_E_/MIGRATION_STATUS.md",
@@ -5806,10 +5815,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "PCO execution-restriction prototype"
       },
       {
         "path": "_P_C_O__I_N_T_E_G_R_I_T_Y__S_U_I_T_E_/pco_benchmark.py",
@@ -5869,10 +5879,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "PCO execution-restriction prototype"
       },
       {
         "path": "_P_C_O__I_N_T_E_G_R_I_T_Y__S_U_I_T_E_/pco_execution_gate.py",
@@ -5932,10 +5943,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "PCO execution-restriction prototype"
       },
       {
         "path": "_P_C_O__I_N_T_E_G_R_I_T_Y__S_U_I_T_E_/pco_integrity_suite.py",
@@ -5995,10 +6007,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "PCO execution-restriction prototype"
       },
       {
         "path": "_P_C_O__I_N_T_E_G_R_I_T_Y__S_U_I_T_E_/README.md",
@@ -8168,10 +8181,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "PRIME STEST MSSV2 harness"
       },
       {
         "path": "030_PRIME_STEST_SUITE_BOOTSTRAP.ps1",
@@ -8189,10 +8203,11 @@
           "877117f1daf42bc64b5314c4e453f03739768744"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "PRIME STEST MSSV2 harness"
       },
       {
         "path": "031_PRIME_STEST_SUITE_MSSV2.py",
@@ -8209,10 +8224,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "PRIME STEST MSSV2 harness"
       },
       {
         "path": "031_PRIME_STEST_SUITE_MSSV2.py",
@@ -8230,10 +8246,11 @@
           "877117f1daf42bc64b5314c4e453f03739768744"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "PRIME STEST MSSV2 harness"
       },
       {
         "path": "032_PRIME_STEST_CATALOGUE_MSSV2.json",
@@ -8282,10 +8299,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "PRIME STEST MSSV2 harness"
       },
       {
         "path": "034_PRIME_STEST_SUITE_README_MSSV2.md",
@@ -8407,10 +8425,11 @@
           "877117f1daf42bc64b5314c4e453f03739768744"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "PRIME STEST MSSV2 harness"
       },
       {
         "path": "035_PRIME_STEST_UNIT_TESTS_MSSV2.py",
@@ -8427,10 +8446,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "PRIME STEST MSSV2 harness"
       },
       {
         "path": "036_PRIME_STEST_FIXTURE_ADAPTERS_MSSV2.py",
@@ -8453,10 +8473,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "PRIME STEST MSSV2 harness"
       },
       {
         "path": "037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py",
@@ -8479,10 +8500,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "PRIME STEST MSSV2 harness"
       },
       {
         "path": "038_PRIME_V7_0_1_TEST_SUITE.py",
@@ -8499,10 +8521,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "PRIME v7.0.1 TEST_ONLY suite"
       },
       {
         "path": "038_PRIME_V7_0_1_TEST_SUITE.py",
@@ -8516,10 +8539,11 @@
           "5203af9cce1de69cd3231ad6470af1c951887f70"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "PRIME v7.0.1 TEST_ONLY suite"
       },
       {
         "path": "039_PRIME_V7_0_1_TEST_CATALOGUE.json",
@@ -8570,10 +8594,11 @@
           "5203af9cce1de69cd3231ad6470af1c951887f70"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "PRIME v7.0.1 TEST_ONLY suite"
       },
       {
         "path": "040_PRIME_V7_0_1_RECEIPT_VERIFIER.py",
@@ -8590,10 +8615,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "PRIME v7.0.1 TEST_ONLY suite"
       },
       {
         "path": "041_PRIME_V7_0_1_TEST_SUITE_README.md",
@@ -9508,10 +9534,11 @@
           "81ce01b88bc49c71ca89652bbc4bf8644a32048c"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "M2M / corpus-grounded truth prototypes"
       },
       {
         "path": "053.04_PROVENANCE_MANIFEST.json",
@@ -9542,10 +9569,11 @@
           "81ce01b88bc49c71ca89652bbc4bf8644a32048c"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "M2M / corpus-grounded truth prototypes"
       },
       {
         "path": "054.00_PROJECT_REGISTER.json",
@@ -9593,10 +9621,11 @@
           "3e875602c529433cbc1b6bd1f0fadcb36e58b29a"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "PCO execution-restriction prototype"
       },
       {
         "path": "054.03_BENCHMARK.py",
@@ -9610,10 +9639,11 @@
           "3e875602c529433cbc1b6bd1f0fadcb36e58b29a"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "PCO execution-restriction prototype"
       },
       {
         "path": "054.04_EXECUTION_GATE.py",
@@ -9627,10 +9657,11 @@
           "3e875602c529433cbc1b6bd1f0fadcb36e58b29a"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "PCO execution-restriction prototype"
       },
       {
         "path": "054.05_INTEGRITY_SUITE.py",
@@ -9644,10 +9675,11 @@
           "3e875602c529433cbc1b6bd1f0fadcb36e58b29a"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "PCO execution-restriction prototype"
       },
       {
         "path": "055.00_PROJECT_REGISTER.json",
@@ -9678,10 +9710,11 @@
           "935bbc073a0c21db89fd61be88171f94bf2bcbdd"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "COG2 cognitive prototypes"
       },
       {
         "path": "055.02_COG2_1.py",
@@ -9695,10 +9728,11 @@
           "935bbc073a0c21db89fd61be88171f94bf2bcbdd"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "COG2 cognitive prototypes"
       },
       {
         "path": "055.03_COG2_EXT.py",
@@ -9712,10 +9746,11 @@
           "935bbc073a0c21db89fd61be88171f94bf2bcbdd"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "COG2 cognitive prototypes"
       },
       {
         "path": "055.04_COG_PROJECT.py",
@@ -9729,10 +9764,11 @@
           "935bbc073a0c21db89fd61be88171f94bf2bcbdd"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "COG2 cognitive prototypes"
       },
       {
         "path": "056.00_PROJECT_REGISTER.json",
@@ -9831,10 +9867,11 @@
           "519c87e18c771425a70ebcedb6a24ee845560848"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "DRME reconstruction/workbench"
       },
       {
         "path": "056.06_WORKBENCH_CLI.py",
@@ -9848,10 +9885,11 @@
           "519c87e18c771425a70ebcedb6a24ee845560848"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "DRME reconstruction/workbench"
       },
       {
         "path": "056.07_WORKBENCH_CORE.py",
@@ -9865,10 +9903,11 @@
           "519c87e18c771425a70ebcedb6a24ee845560848"
         ],
         "main_path_exists": false,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "DRME reconstruction/workbench"
       },
       {
         "path": "AGENTS.md",
@@ -10930,10 +10969,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "Phase 2 record/SQLite TEST_ONLY candidate"
       },
       {
         "path": "phase2-testonly/scripts/RUN_PHASE2_TESTONLY.ps1",
@@ -10947,10 +10987,11 @@
           "29a0aaf947fe5873aed9385c236919ce760d73f1"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "Phase 2 record/SQLite TEST_ONLY candidate"
       },
       {
         "path": "phase2-testonly/src/axiompr1me/__init__.py",
@@ -10964,10 +11005,11 @@
           "29a0aaf947fe5873aed9385c236919ce760d73f1"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "Phase 2 record/SQLite TEST_ONLY candidate"
       },
       {
         "path": "phase2-testonly/src/axiompr1me/__init__.py",
@@ -10984,10 +11026,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "Phase 2 record/SQLite TEST_ONLY candidate"
       },
       {
         "path": "phase2-testonly/src/axiompr1me/__main__.py",
@@ -11001,10 +11044,11 @@
           "29a0aaf947fe5873aed9385c236919ce760d73f1"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "Phase 2 record/SQLite TEST_ONLY candidate"
       },
       {
         "path": "phase2-testonly/src/axiompr1me/__main__.py",
@@ -11021,10 +11065,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "Phase 2 record/SQLite TEST_ONLY candidate"
       },
       {
         "path": "phase2-testonly/src/axiompr1me/core.py",
@@ -11041,10 +11086,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "Phase 2 record/SQLite TEST_ONLY candidate"
       },
       {
         "path": "phase2-testonly/src/axiompr1me/core.py",
@@ -11058,10 +11104,11 @@
           "29a0aaf947fe5873aed9385c236919ce760d73f1"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "Phase 2 record/SQLite TEST_ONLY candidate"
       },
       {
         "path": "phase2-testonly/tests/test_phase2.py",
@@ -11075,10 +11122,11 @@
           "29a0aaf947fe5873aed9385c236919ce760d73f1"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "Phase 2 record/SQLite TEST_ONLY candidate"
       },
       {
         "path": "phase2-testonly/tests/test_phase2.py",
@@ -11095,10 +11143,11 @@
           "feb05b8b349aa2cdf23ae9ee2761422cebc01692"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "Phase 2 record/SQLite TEST_ONLY candidate"
       },
       {
         "path": "phase2-testonly/tests/test_phase2.py",
@@ -11139,10 +11188,11 @@
           "e662a1ab1bb96879e471074d318db530ad948ac7"
         ],
         "main_path_exists": true,
-        "content_review_status": "NOT_REVIEWED",
+        "content_review_status": "STATIC_TRIAGE_COMPLETE_NOT_EXECUTED",
         "destination_file_id": null,
         "destination_path": null,
-        "drop_reason": null
+        "drop_reason": null,
+        "code_review_family": "Phase 2 record/SQLite TEST_ONLY candidate"
       },
       {
         "path": "projects/PRIME-STEST/PROJECT_REGISTER.json",
@@ -11582,7 +11632,10 @@
     "novel_content_bytes": 6860760,
     "family_triage_status": "PRELIMINARY_REGISTER_AND_README_REVIEW_ONLY",
     "path_blob_pairs_on_paths_absent_from_main": 159,
-    "path_blob_pairs_on_paths_present_in_main": 146
+    "path_blob_pairs_on_paths_present_in_main": 146,
+    "static_code_blob_count": 37,
+    "non_code_unique_blob_count": 233,
+    "non_code_content_review": "NOT_DONE"
   },
   "preliminary_source_family_assessments": [
     {
