@@ -23,7 +23,7 @@
     "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
     "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json"
   ],
-  "change_summary": "Item 041-owned CI workflow correction: fix dynamic companion-record validation indentation; point code changes at the current Item 005 register; validate changed item ownership; replay PR #38's removal of STEST pull_request path filters so all three platform jobs are emitted for every PR to main. The validator supports one-owner-item PRs by accepting explicit linked Item 001 / Item 000 / Item 005 follow-up PRs rather than forcing cross-owner files into the same PR. The Windows PowerShell 5.1 check now reads the active nested Item 001.01/001.02/001.03 files, verifies all eight registered STEST file IDs and their exact paths, and verifies the permanent Item 034 branch. It no longer relies on the obsolete root Item 001 numbering file or a retired dynamic next-number field.",
+  "change_summary": "Item 041-owned CI workflow correction: repair the change-control validator, target current canonical Item 005 register, validate changed-item ownership, run STEST on every PR to main, and use Ubuntu + Windows as the required STEST matrix. macOS is removed from future CI by owner direction dated 2026-12-28. Windows continues to parse the PowerShell 5.1 bootstrap and validate current Item 001 mappings.",
   "companion_record_matrix": {
     "000": {
       "status": "NOT_AFFECTED",
@@ -71,7 +71,7 @@
     "yaml_syntax": "PASS_ON_PRIOR_HEAD; RECHECK_AFTER_CURRENT_CHANGE",
     "repository_change_control": "PENDING_EXACT_NEW_HEAD",
     "prime_stest_ubuntu": "PENDING_EXACT_NEW_HEAD",
-    "prime_stest_macos": "PENDING_EXACT_NEW_HEAD",
+    "prime_stest_macos": "NOT_REQUIRED_FROM_2026-12-28_OWNER_DIRECTION",
     "prime_stest_windows": "PENDING_EXACT_NEW_HEAD",
     "check_names": "PENDING_EXACT_FINAL_HEAD_READBACK",
     "ruleset": "NOT_CONFIGURED",
@@ -110,20 +110,28 @@
     },
     "windows_current_item001_register_check": "UPDATED; PENDING_EXACT_NEW_HEAD",
     "runtime_adapter_execution": "NOT_TESTED",
-    "runtime_qualification": "NOT_QUALIFIED"
+    "runtime_qualification": "NOT_QUALIFIED",
+    "required_future_platforms": [
+      "ubuntu-latest",
+      "windows-latest"
+    ],
+    "macOS_policy": "NOT_REQUIRED_FROM_2026-12-28_OWNER_DIRECTION",
+    "historical_previous_run_note": "The earlier candidate head 69236c7137c215c35d8d5b961d1942cd0da41601 was tested on Ubuntu, macOS and Windows. Those results remain historical evidence for that exact head only; macOS is not part of future required CI."
   },
   "side_effects": [
     "Corrects indentation of the dynamic changed-item companion-record validator.",
     "Detects root NNN_ and nested NNN.FF items, maps workflow files to 041 and change manifests to 042.",
     "Requires the current 005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md path for implementation-source changes.",
     "Removes the STEST pull_request path filters while retaining the main target and workflow_dispatch.",
-    "Allows mandatory cross-owner register/history/change-record updates to be tracked as linked owner-specific follow-up PRs, preserving the one-owner-item PR rule."
+    "Allows mandatory cross-owner register/history/change-record updates to be tracked as linked owner-specific follow-up PRs, preserving the one-owner-item PR rule.",
+    "Removes macos-latest from the active STEST matrix; future STEST checks run only on ubuntu-latest and windows-latest."
   ],
   "limitations": [
     "Only PR #38's STEST workflow file is replayed; its obsolete Item 001/006 document edits and manifest are not copied.",
     "Main ruleset 30653722 still has no required status checks and zero required approvals; this PR does not change it.",
     "The pull_request change-control run executes the base-branch workflow. The changed workflow source itself must be syntax-checked separately.",
     "No merge, deletion, tag creation, runtime implementation or production qualification is included.",
-    "A numbered/code PR that relies on a follow-up entry remains pending until the linked owner PR is merged and its registers are read back; the change-control check does not claim that a not-yet-merged follow-up is complete."
+    "A numbered/code PR that relies on a follow-up entry remains pending until the linked owner PR is merged and its registers are read back; the change-control check does not claim that a not-yet-merged follow-up is complete.",
+    "macOS is outside the required platform matrix from 2026-12-28 by owner direction; no future macOS STEST job is expected."
   ]
 }
