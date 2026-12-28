@@ -61,8 +61,8 @@
       "reason": "No Item005-owned file changes; CHG-069 and proposed CHG-070 allocation remains pending in PR #189."
     },
     "006": {
-      "status": "FOLLOW_UP_PR_REQUIRED",
-      "reason": "The Item006 capability/TODO update is reserved for a separate, not-yet-authorized PR B; proposed CHG-070 remains pending in PR #189."
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "The Item006 capability/TODO reconciliation is not authorized in this PR. PR B is not opened; its proposed CHG-070 remains pending Item005 allocation in PR #189."
     },
     "007": {
       "status": "NOT_AFFECTED",
@@ -111,10 +111,8 @@
       "reason": "No Item005-owned file is changed. CHG-069 for PR A and proposed CHG-070 for PR B remain provisional pending the Item005 allocator decision in open PR #189."
     },
     "006": {
-      "status": "FOLLOW_UP_PR_REQUIRED",
-      "reason": "The separately planned Item006 capability/TODO reconciliation is not authorized in this PR. PR B remains unapproved and will not be opened.",
-      "follow_up_change_id": "CHG-070",
-      "change_id_status": "PROPOSED_PENDING_ITEM005_ALLOCATION_IN_PR_189"
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "PR B has not been approved or opened. Proposed CHG-070 is provisional pending Item005 allocation in PR #189."
     }
   },
   "validation": {
