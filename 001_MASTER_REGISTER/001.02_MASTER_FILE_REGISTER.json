@@ -2993,7 +2993,9 @@
       "unique_file_ids": 161,
       "duplicate_file_ids": [],
       "note": "The register row set is regenerated from the exact main recursive Git tree; 001.02 self blob SHA is intentionally excluded from its own payload."
-    }
+    },
+    "pending_pr_file_mapping_count": 1,
+    "pending_pr_file_mapping_ids_unique": true
   },
   "fixed_path_exceptions": [
     {
@@ -3169,5 +3171,18 @@
     "blob_count": 161,
     "snapshot_note": "Exact current item/001 candidate branch state read from GitHub immediately before this final register self-update; this update changes 001.02, so the resulting commit head will be newer. The main branch snapshot remains the exact pre-PR base."
   },
-  "all_blob_ids_unique": true
+  "all_blob_ids_unique": true,
+  "pending_pr_file_mappings": [
+    {
+      "file_id": "042.022",
+      "path": "042_EVIDENCE_RECORDS/042.022_CHANGE_AND_CI_EVIDENCE_INDEX.json",
+      "blob_sha": "db6314ff4d47c87e46db9fcdf2fdd1f534663c71",
+      "owning_item": "042",
+      "owning_branch": "item/042-evidence-records",
+      "source_branch": "item/042-evidence-records-correction",
+      "pull_request_number": 179,
+      "status": "PENDING_PR_MERGE_NOT_PART_OF_MAIN_SNAPSHOT",
+      "next_action": "After PR #179 is approved and merged, read back this exact path and blob from main, then promote the row into current_tree_files without reusing the ID."
+    }
+  ]
 }
