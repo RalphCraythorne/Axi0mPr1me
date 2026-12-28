@@ -1,0 +1,97 @@
+{
+  "change_id": "CHG-047",
+  "project_id": "AXIOMPRIME",
+  "pr_manifest": true,
+  "working_branch": "item/003-master-system-specification",
+  "base_branch": "main",
+  "base_commit": "c3bdd4ab79722a3377f48c1771432160da3d6f14",
+  "declared_changed_paths": [
+    "003_MASTER_SYSTEM_SPECIFICATION/003.01_MASTER_SYSTEM_SPECIFICATION.md",
+    "003_MASTER_SYSTEM_SPECIFICATION/003.02_REQUIREMENTS_REGISTER.csv",
+    "003_MASTER_SYSTEM_SPECIFICATION_MSSV1.md",
+    "004_FINDINGS_PROMPTING_MSSV2.md",
+    "005_MASTER_SYSTEM_SPECIFICATION_MSSV2.md",
+    "018_MASTER_SYSTEM_SPECIFICATION_MSSV0.md",
+    "019_MASTER_SYSTEM_SPECIFICATION_PREDECESSOR_MSSV1.md",
+    "020_ARCHITECTURE_DRAFT_ORIGINAL.md",
+    "021_ARCHITECTURE_DRAFT_CORRECTED.md",
+    "043_ARCHITECTURE_REQUIREMENTS_AND_EXTERNAL_AI_REVIEW_PROMPT.md",
+    "evidence/change_control/CHG-047-canonical-specification-consolidation.json",
+    "evidence/change_control/CHG-047-canonical-specification-consolidation.json",
+    "specification-history/02_Axi0mPr1me_MASTER_SPECIFICATION_FINDINGS_PROMOTING_TO_V2.md",
+    "specification-history/03_Axi0mPr1me_MASTER_SPECIFICATION_v2_0_0.md",
+    "specification-history/04_Axi0mPr1me_MASTER_SPECIFICATION_v2_FINDINGS.md"
+  ],
+  "change_summary": "Consolidate the PRIME technical requirements, architecture corrections and accepted findings into exactly one current specification (003.01) and one permanent requirements register (003.02). Remove separate predecessor/candidate files and the specification-history folder from the live tree.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "Project foundation and root navigation do not change."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Register update is linked follow-up on item/001-master-register: add 003.01/003.02, retire source-file IDs and refresh exact blob/path/branch records."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "Current operating rules from PR #171 already establish single specification and owner branch model."
+    },
+    "005": {
+      "status": "UPDATED",
+      "reason": "CHG-047 allocation and rationale are recorded in linked Item 005 change-register update."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "The replacement TODO records spec consolidation complete while validation, tests and qualification remain outstanding."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No reviewer instructions or review submissions are modified by this PR."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No independent-review register file is changed in this PR; accepted design findings are integrated into the spec."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No engine contracts, tests or implementation files change in this PR; specification-to-test traceability is in 003.02 and remains pending."
+    }
+  },
+  "validation": {
+    "static_source_review": "The prior technical specification body and appendices A-D were consolidated with accepted architecture and review constraints. Contradictory run/slot/claim status semantics, candidate SEQUENCE lifecycle, mandatory matrix cells, ACT preauthorisation, exact ARC close digest checks, resource limits, evidence independence, JCS/Ed25519, episodes, bank identity and migration/qualification limits were made explicit.",
+    "specification_file_count": 1,
+    "requirements_register_file_count": 1,
+    "separate_specification_versions_in_target_tree": 0,
+    "requirements_register_rows": 72,
+    "automated_tests": "NOT_TESTED",
+    "package_build": "NOT_TESTED",
+    "independent_technical_review": "NOT_TESTED",
+    "owner_ratification": "PENDING_OWNER_REVIEW",
+    "requirements_register_unique_ids": true
+  },
+  "side_effects": [
+    "Adds one canonical specification and one requirement register.",
+    "Removes predecessor/candidate spec files and the old specification-history folder from the live tree.",
+    "Git commit history retains the original source commits; no separate live history folder is retained.",
+    "Does not modify runtime source, tests, controlled artefact bytes, signing keys or production data."
+  ],
+  "limitations": [
+    "This is a consolidation and design correction, not implementation or qualification.",
+    "Numeric domain-classification thresholds, resource profile values, legal/jurisdiction determinations and other owner-controlled inputs remain unresolved and are recorded in Item 006.",
+    "The generated requirement register requires review for ID completeness, component ownership and test/evidence traceability.",
+    "No test has been executed against implementation code as part of this PR.",
+    "The specification does not become ratified solely because this PR is merged; owner approval remains pending."
+  ],
+  "mssv_traceability": {
+    "specification_path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MASTER_SYSTEM_SPECIFICATION.md",
+    "specification_ref": "item/003-master-system-specification",
+    "specification_blob_sha": "aa3f5f7dd26883877f521835bc63f028d9191256",
+    "specification_version": "SINGLE_CANONICAL_CONSOLIDATED",
+    "specification_status": "OWNER-REVIEW-PENDING",
+    "implementation_scope": "GOVERNANCE_ONLY",
+    "requirement_map": [],
+    "requirement_register_blob_sha": "8d8d07df725434e6bb7c7da460a27f1e5bcd2eac",
+    "requirement_register_path": "003_MASTER_SYSTEM_SPECIFICATION/003.02_REQUIREMENTS_REGISTER.csv",
+    "requirement_register_row_count": 72
+  }
+}

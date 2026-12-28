@@ -1,0 +1,25 @@
+{
+  "item": "003",
+  "name": "MASTER_SYSTEM_SPECIFICATION",
+  "branch": "item/003-master-system-specification",
+  "folder": "MASTER_SYSTEM_SPECIFICATION",
+  "ownership_rule": "This branch exclusively owns Item 003 and every registered file whose ID begins 003.",
+  "purpose": "The only consolidated current system specification and its permanent requirement register.",
+  "subfolder_policy": "Plain grouping names only; no branch is created for a subfolder.",
+  "file_identifier_rule": "003.FF; suffix is never reused.",
+  "planned_files": [
+    {
+      "file_id": "003.01",
+      "filename": "MASTER_SYSTEM_SPECIFICATION.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "003.02",
+      "filename": "REQUIREMENTS_REGISTER.csv",
+      "path_exception": false,
+      "status": "PLANNED"
+    }
+  ],
+  "status": "NOT_STARTED — content migration, reconciliation and tests remain in the master TODO."
+}
