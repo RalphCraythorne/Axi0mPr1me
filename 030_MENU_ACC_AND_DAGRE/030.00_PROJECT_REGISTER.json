@@ -2,7 +2,7 @@
   "item": "030",
   "name": "MENU_ACC_AND_DAGRE",
   "branch": "item/030-menu-acc-and-dagre",
-  "folder": "MENU_ACC_AND_DAGRE",
+  "folder": "030_MENU_ACC_AND_DAGRE",
   "ownership_rule": "Only this branch owns Item 030 files.",
   "purpose": "One menu standard, DAGRE graph schema, owner authorisation and explicit ACC/ARC boundary.",
   "subfolder_policy": "Plain grouping names only; every file inside the subfolder still has an item-specific file ID registered in 001.02.",
@@ -49,7 +49,7 @@
   "current_canonical_document": {
     "file_id": "030.01",
     "path": "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md",
-    "source_file_id": "051 (legacy PR #39 proposal; no main-level Item 051 created)",
+    "source_file_id": "LEGACY_ROOT_SOURCE_UNNUMBERED",
     "source_blob_sha": "0ea249f4308fe5d926b94edcd5977da623789a81",
     "disposition": "USEFUL_MENU_AND_ACC_DAGRE_DESIGN_CONTENT_CONSOLIDATED_HERE; LEGACY ROOT DOCUMENT NOT PROMOTED; ORIGINAL SOURCE BRANCH RETAINED UNTIL ITEM039 SOURCE DISPOSITION"
   },
