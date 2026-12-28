@@ -1,0 +1,43 @@
+{
+  "item": "036",
+  "name": "QUALIFICATION",
+  "branch": "item/036-qualification",
+  "folder": "QUALIFICATION",
+  "ownership_rule": "Only this branch owns Item 036 files.",
+  "purpose": "Qualification plan, platform profiles, acceptance oracles, capability measures and standards register.",
+  "subfolder_policy": "Plain grouping names only; every file inside the subfolder still has an item-specific file ID registered in 001.02.",
+  "file_identifier_rule": "036.FF — two-digit serial while below 100 files; never reused",
+  "planned_files": [
+    {
+      "file_id": "036.01",
+      "filename": "QUALIFICATION_PLAN.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "036.02",
+      "filename": "PLATFORM_PROFILES.json",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "036.03",
+      "filename": "ACCEPTANCE_ORACLES.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "036.04",
+      "filename": "CAPABILITY_MEASURES.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "036.05",
+      "filename": "STANDARDS_AND_JURISDICTION_REGISTER.md",
+      "path_exception": false,
+      "status": "PLANNED"
+    }
+  ],
+  "status": "NOT_STARTED — see Item 006 master TODO."
+}

@@ -1,0 +1,43 @@
+{
+  "item": "020",
+  "name": "SCHEMAS",
+  "branch": "item/020-schemas",
+  "folder": "SCHEMAS",
+  "ownership_rule": "Only this branch owns Item 020 files.",
+  "purpose": "Machine-readable schemas for records, ARC events, receipts, checkpoints and registry envelopes.",
+  "subfolder_policy": "Plain grouping names only; no branch per subfolder.",
+  "file_identifier_rule": "020.FF; each exact file has one permanent suffix.",
+  "planned_files": [
+    {
+      "file_id": "020.01",
+      "filename": "RECORD_SCHEMA.json",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "020.02",
+      "filename": "ARC_EVENT_SCHEMA.json",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "020.03",
+      "filename": "RECEIPT_SCHEMA.json",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "020.04",
+      "filename": "CHECKPOINT_SCHEMA.json",
+      "path_exception": false,
+      "status": "PLANNED"
+    },
+    {
+      "file_id": "020.05",
+      "filename": "REGISTRY_ENVELOPE_SCHEMA.json",
+      "path_exception": false,
+      "status": "PLANNED"
+    }
+  ],
+  "status": "NOT_STARTED — see Item 006 master TODO."
+}
