@@ -13,12 +13,12 @@
     "evidence/change_control/CHG-052-item-042-evidence-index.json"
   ],
   "files_read": [
-    "PR #173–#178 metadata, exact head commits and workflow runs",
-    "PR review submissions for #38, #39, #175, #176, #177 and #178",
+    "PR #173–#179 metadata, exact current heads and workflow runs",
+    "PR review submissions for #38, #39, #175–#179",
     "ruleset 30653722 read-back",
     "Item001 branch and legacy source inventory in PR #176"
   ],
-  "change_summary": "Add one Item042 evidence index that records exact PR heads, CI run IDs/results, review/author status, ruleset read-back, legacy-source inventory and unresolved limitations.",
+  "change_summary": "Add and refresh one Item042 evidence index covering exact PR heads and CI results, the current 84-ref repository inventory, review/author status, ruleset read-back, legacy-source inventory and unresolved limitations. Future required STEST platforms are Ubuntu and Windows only; macOS is excluded by owner direction.",
   "companion_record_matrix": {
     "000": {
       "status": "NOT_AFFECTED",
@@ -61,7 +61,7 @@
     "001": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
       "branch": "item/001-master-register-correction",
-      "head_sha": "9fe53812fbcc0a7820d31677f718fc7152cc555b"
+      "head_sha": "fef9d92f53fc0aa38143ae7bc6d0d2176230afa8"
     }
   },
   "validation": {
@@ -78,10 +78,41 @@
       "001": {
         "pr_number": 176,
         "branch": "item/001-master-register-correction",
-        "head_sha": "9fe53812fbcc0a7820d31677f718fc7152cc555b",
+        "head_sha": "fef9d92f53fc0aa38143ae7bc6d0d2176230afa8",
         "status": "OPEN_PENDING_MERGE"
       }
-    }
+    },
+    "branch_refs": 84,
+    "permanent_item_branches": 43,
+    "temporary_correction_branches": 4,
+    "future_required_stest_platforms": [
+      "ubuntu-latest",
+      "windows-latest"
+    ],
+    "macos_stest": "NOT_REQUIRED_FROM_2026-12-28_OWNER_DIRECTION",
+    "pr175_exact_head": "f1d80feff001aad25f0d4fe814a942116b9b75f9",
+    "pr175_change_control": "SUCCESS",
+    "pr175_stest": {
+      "run_id": 52251088304,
+      "ubuntu_job": {
+        "job_id": 161582296338,
+        "conclusion": "SUCCESS"
+      },
+      "windows_job": {
+        "job_id": 161582295953,
+        "conclusion": "SUCCESS"
+      },
+      "macos_job": "NOT_EMITTED_BY_CURRENT_MATRIX"
+    },
+    "current_correction_prs_change_control": "SUCCESS_ON_EXACT_HEADS_PR175_TO_PR179",
+    "pr177_head": "e13c4a5753dfccb672bf392d1ee1285cce043c7f",
+    "pr177_change_control": "SUCCESS",
+    "pr178_head": "c7da019bd1fd59fdcb2951a61b30f95db77bfb53",
+    "pr178_change_control": "SUCCESS",
+    "pr179_pre_index_update_head": "0c1c352d0a12bdfd09ef8398c039368d213e2d0c",
+    "pr179_pre_index_update_change_control": "SUCCESS",
+    "pr176_head": "fef9d92f53fc0aa38143ae7bc6d0d2176230afa8",
+    "pr176_change_control": "SUCCESS"
   },
   "side_effects": [
     "Creates one Item042 evidence index and records exact CI and review states.",
@@ -89,8 +120,9 @@
     "Records exact archive-tag target inventory and the current inability to create tags."
   ],
   "limitations": [
-    "Item001 master register follow-up is required to register 042.001.",
+    "Item001 master register follow-up is required to register 042.001 after this PR's final blob SHA is known.",
     "This PR author is RalphCraythorne and requires a non-author reviewer.",
-    "No ruleset mutation, tag creation, branch deletion, merge or specification ratification is performed."
+    "No ruleset mutation, tag creation, branch deletion, merge or specification ratification is performed.",
+    "macOS is excluded from future required STEST platforms by owner direction; prior macOS results remain historical only."
   ]
 }
