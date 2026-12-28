@@ -7,7 +7,7 @@
   "repository": "RalphCraythorne/Axi0mPr1me",
   "target_branch": "main",
   "working_branch": "item/001-master-register",
-  "base_commit": "f03d2d0637c4e53a77fa3a1124d4913ba29039a1",
+  "base_commit": "e1c31035b8af897f33ab5953052f0c086e1020a4",
   "declared_changed_paths": [
     "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
     "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
@@ -104,13 +104,13 @@
     }
   },
   "validation": {
-    "main_head_sha": "f03d2d0637c4e53a77fa3a1124d4913ba29039a1",
-    "main_tree_sha": "1edfdaa3a272480d1bf6709b8666357ca7cda0ff",
-    "main_tree_entry_count": 254,
-    "main_blob_count": 190,
-    "item00102_current_file_record_count": 190,
-    "item00102_unique_path_count": 190,
-    "item00102_unique_file_id_count": 190,
+    "main_head_sha": "e1c31035b8af897f33ab5953052f0c086e1020a4",
+    "main_tree_sha": "73d7ed9fdc270817e07be51c2d8ef0a1d12a6f59",
+    "main_tree_entry_count": 255,
+    "main_blob_count": 191,
+    "item00102_current_file_record_count": 191,
+    "item00102_unique_path_count": 191,
+    "item00102_unique_file_id_count": 191,
     "unregistered_main_blob_paths": 0,
     "stale_current_file_paths": 0,
     "duplicate_file_ids": 0,
@@ -126,7 +126,7 @@
     },
     "item004_old_source_folder": "ABSENT_FROM_MAIN_AFTER_PR187",
     "item006_pr188": "OPEN; exact head 8b447453edcd7649e5d7c67699bb730f910e62e0; all CHG-063 changed paths registered as pending main read-back.",
-    "item006_pending_file_count": 9,
+    "item006_pending_file_count": 0,
     "live_branch_count": 96,
     "unique_live_branch_names": 96,
     "permanent_item_branch_count": 17,
@@ -151,7 +151,13 @@
     "unique_work_branches": "PRESERVED; never retired by this change.",
     "windows_tests": "NOT_REQUIRED; register-only JSON update.",
     "ubuntu_tests": "NOT_REQUIRED; register-only JSON update.",
-    "macos": "NOT_USED"
+    "macos": "NOT_USED",
+    "item006_pr188_status": "MERGED; owner-directed merge, review not independent",
+    "item006_main_destination_paths": 9,
+    "item006_main_readback": "PASS; all 9 destination paths and exact blobs present in main; 8 old source paths absent.",
+    "item006_merge_commit": "e1c31035b8af897f33ab5953052f0c086e1020a4",
+    "item006_project_register_blob": "0a420789e4e0de5f1d3847388f7fa4434867cae7",
+    "item001_register_followup_pr190": "OPEN; not approved for merge by the current merge list; exact-head checks required."
   },
   "side_effects": [
     "Refreshes the main file register and all live branch-head records.",
