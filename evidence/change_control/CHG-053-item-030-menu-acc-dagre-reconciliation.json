@@ -18,8 +18,8 @@
       "reason": "Project foundation and identity are unchanged."
     },
     "001": {
-      "status": "FOLLOW_UP_PR_REQUIRED",
-      "reason": "New file ID 030.01 and the updated Item030 project register require exact file/path/blob registration in Item001 before merge."
+      "status": "NOT_AFFECTED",
+      "reason": "This PR changes only Item030 design/ownership files and the Item042 manifest. The master file-ID/blob registration is handled separately by PR176; no Item001 file is modified in this PR."
     },
     "002": {
       "status": "NOT_AFFECTED",
@@ -34,8 +34,8 @@
       "reason": "No change register or owner decision is modified in this Item030 PR."
     },
     "006": {
-      "status": "FOLLOW_UP_PR_REQUIRED",
-      "reason": "Item006 TODO and release gates must record source consolidation, pending review and unimplemented ACC/DAGRE scope."
+      "status": "NOT_AFFECTED",
+      "reason": "This PR changes only Item030 design/ownership files and the Item042 manifest. Item006 TODO/gate updates are handled separately by PR178; no Item006 file is modified in this PR."
     },
     "007": {
       "status": "NOT_AFFECTED",
@@ -71,12 +71,12 @@
     "006": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/178",
       "branch": "item/006-program-status-and-todo-correction",
-      "head_sha": "ac884c700a508c263fbd709f8128d2ae3d59c376"
+      "head_sha": "90e53ff0bce5f6ac5f78b60e1c548889d6bf8212"
     },
     "039": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
       "branch": "item/001-master-register-correction",
-      "head_sha": "a14cf9d0bbce4eaa543428a2d820b2d6a08fdc73"
+      "head_sha": "ede913f0a84b35dd5fb9065be432c837ccdc8868"
     }
   },
   "source_lineage": {
@@ -120,12 +120,32 @@
         "head_sha": "ac884c700a508c263fbd709f8128d2ae3d59c376",
         "status": "OPEN_PENDING_MERGE"
       }
-    }
+    },
+    "companion_record_validation": "READY_FOR_CURRENT_MAIN_VALIDATOR",
+    "source_document": "INSPECTED",
+    "content_consolidation": "COMPLETED_ON_ITEM030_CANDIDATE_BRANCH",
+    "file_id_registration": "PENDING_PR176",
+    "todo_and_release_gate_registration": "PENDING_PR178",
+    "change_control": "PENDING_RERUN",
+    "non_author_review": "NOT_PRESENT",
+    "merge_status": "OPEN_NOT_MERGED"
   },
   "limitations": [
     "Independent technical review and owner approval are required before implementation.",
     "Physical source-file review and MERGE/DUPLICATE/DROP disposition remain in Item039.",
     "Main currently runs the older change-control workflow; PR #175 proposes the corrected workflow and is not merged. The current main validator may reject FOLLOW_UP_PR_REQUIRED statuses until Item041 is merged.",
-    "Non-author review is required; this PR is not approved or merged."
+    "Non-author review is required; this PR is not approved or merged.",
+    "003.01 owner ratification and independent technical review remain pending.",
+    "File ID 030.01 must be added to the master file register by the linked Item001 follow-up before merge.",
+    "Item006 TODO and release gates must record this consolidation through the linked Item006 follow-up.",
+    "Runtime PRIME router, ACC, DAGRE and authorisation implementation remain NOT_STARTED; security qualification and runtime tests remain NOT_TESTED.",
+    "PR #39 source branch remains retained until Item039 gives its exact branch files final MERGE/DUPLICATE/DROP dispositions."
+  ],
+  "side_effects": [
+    "Adds the single canonical Item030.01 PRIME menu / ACC / DAGRE design standard to the existing permanent Item030 folder.",
+    "Updates the Item030 project register with planned NNN.FF file identities and truthful implementation/review status.",
+    "Adds CHG-053 source lineage and exact source blob identity.",
+    "Does not change runtime code, engine code, ARC ORC, STEST code, Item003.01, Item001 registers or Item006 records.",
+    "Does not create main-level Item051, a new permanent branch, a duplicate menu implementation or a new canonical system specification."
   ]
 }
