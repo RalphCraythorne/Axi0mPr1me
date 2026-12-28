@@ -1,0 +1,14 @@
+{
+  "item": "000",
+  "name": "PROJECT_FOUNDATION",
+  "branch": "item/000-project-foundation",
+  "folder": "000_PROJECT_FOUNDATION",
+  "purpose": "State project purpose, identity and top-level navigation; not a second history or change register.",
+  "files": {
+    "000.01": "000.01_PROJECT_FOUNDATION.md",
+    "000.02": "README.md (fixed root path)",
+    "000.03": "AGENTS.md (fixed root path)",
+    "000.04": ".gitignore (fixed root path)"
+  },
+  "status": "FOUNDATION_DRAFTED; project migration in progress"
+}
