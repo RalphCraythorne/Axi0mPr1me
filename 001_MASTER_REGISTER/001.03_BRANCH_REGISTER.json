@@ -26,7 +26,7 @@
     {
       "item": "001",
       "name": "item/001-master-register",
-      "head_sha": "0b3c7224882dcc7866f328b3f0730bf07514608c",
+      "head_sha": "9618d04252e8ad673ea12b8bccf12ba85c47bb10",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
@@ -292,7 +292,7 @@
     {
       "item": "039",
       "name": "item/039-source-integration-and-migration",
-      "head_sha": "1e76f791b23d3399fd821e1b1513892fc1a094d7",
+      "head_sha": "712ef660fc62c073b0698cb9ffddf9ad3d48a9ed",
       "protected": false,
       "status": "PERMANENT_ITEM_BRANCH"
     },
@@ -587,13 +587,13 @@
   },
   "current_snapshot": {
     "captured_on": "2026-12-28",
-    "main_head_sha": "d3d2fc5b3f639be2826ae22d583a94c0ed7492f7",
+    "main_head_sha": "267f0393c578993f8de6f93c1e65c1d51e9b8b87",
     "total_current_branches": 80,
     "item_branch_count": 43,
-    "original_branch_count": 37,
+    "original_non_main_branch_count": 36,
     "required_item_branches_present": true,
     "missing_item_branches": [],
-    "current_main_tree_reconciled_through_pr": 160
+    "branch_register_commit_pending": "this update"
   },
   "current_branches": [
     {
@@ -613,7 +613,7 @@
     },
     {
       "name": "item/001-master-register",
-      "head_sha": "0b3c7224882dcc7866f328b3f0730bf07514608c",
+      "head_sha": "9618d04252e8ad673ea12b8bccf12ba85c47bb10",
       "protected": false
     },
     {
@@ -803,7 +803,7 @@
     },
     {
       "name": "item/039-source-integration-and-migration",
-      "head_sha": "1e76f791b23d3399fd821e1b1513892fc1a094d7",
+      "head_sha": "712ef660fc62c073b0698cb9ffddf9ad3d48a9ed",
       "protected": false
     },
     {
@@ -823,7 +823,7 @@
     },
     {
       "name": "main",
-      "head_sha": "d3d2fc5b3f639be2826ae22d583a94c0ed7492f7",
+      "head_sha": "267f0393c578993f8de6f93c1e65c1d51e9b8b87",
       "protected": true
     },
     {
@@ -1221,8 +1221,8 @@
     "required_total": 44,
     "currently_observed": 80,
     "extra_old_branches_to_reconcile_and_retire": 36,
-    "branch_deletion": "NOT_AUTHORISED_UNTIL_SOURCE_RECONCILIATION_AND_TAG_VERIFICATION"
+    "branch_deletion": "NOT DONE; reconcile unique files and create/verify archive tags before deletion"
   },
-  "tag_status": "NOT_CREATED — tag creation not exposed by connected GitHub actions",
-  "branch_work_completed": "43 item branches created; each folder/branch register merged; unprefixed folder corrections merged; implementation migration not complete."
+  "tag_status": "NOT CREATED — create-tag action is not exposed by the connected GitHub tools",
+  "branch_work_completed": "All 43 item branches exist. Each numbered item folder and its .00 register is merged to main. Implementation and source migration remain incomplete."
 }
