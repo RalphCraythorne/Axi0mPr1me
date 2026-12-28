@@ -27,5 +27,5 @@
       "status": "ADDED_IN_THIS_PR"
     }
   ],
-  "status": "UPDATED — CHG-066 Windows-only TEST_ONLY baseline receipt recorded; Ubuntu NOT_TESTED; qualification NOT_QUALIFIED."
+  "status": "UPDATED — CHG-067 Windows-only TEST_ONLY baseline receipt recorded; Phase 1 43-test lineage and Phase 2 hash-locked requirements evidence recorded; Ubuntu NOT_TESTED; qualification NOT_QUALIFIED."
 }
