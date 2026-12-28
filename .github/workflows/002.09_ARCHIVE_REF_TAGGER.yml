@@ -10,6 +10,7 @@ on:
       - item/002-project-instructions
     paths:
       - "002_PROJECT_INSTRUCTIONS/002.08_ARCHIVE_REF_SNAPSHOT.json"
+      - "002_PROJECT_INSTRUCTIONS/002.29_CURRENT_REF_ARCHIVE_SNAPSHOT.json"
       - ".github/workflows/002.09_ARCHIVE_REF_TAGGER.yml"
   workflow_dispatch:
 
@@ -87,3 +88,179 @@ jobs:
             echo "ARCHIVE_TAG_REMOTE_READBACK_PASS=$tag TARGET_SHA=$remote_target"
           done < "$RUNNER_TEMP/archive-tags.tsv"
           echo "ARCHIVE_TAG_TOTAL=$count"
+
+  archive-current-heads:
+    name: Archive all current branch heads with SHA-bound tags
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: \${{ github.sha }}
+      - name: Validate all live heads and create new annotated tags
+        shell: bash
+        env:
+          GH_TOKEN: \${{ github.token }}
+          EVENT_SHA: \${{ github.sha }}
+          EVENT_REF: \${{ github.ref }}
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git fetch --no-tags origin 'refs/heads/*:refs/remotes/origin/*'
+          python - <<'PY' > "$RUNNER_TEMP/current-ref-tags.tsv"
+          import json, os, re, subprocess
+          from pathlib import Path
+
+          snapshot = json.loads(Path("002_PROJECT_INSTRUCTIONS/002.29_CURRENT_REF_ARCHIVE_SNAPSHOT.json").read_text(encoding="utf-8"))
+          refs = snapshot.get("refs")
+          if snapshot.get("branch_count") != 96 or not isinstance(refs, list) or len(refs) != 96:
+              raise SystemExit("CURRENT_REF_SNAPSHOT_INVALID: expected exactly 96 refs")
+
+          self_rule = snapshot.get("self_ref_execution_rule") or {}
+          self_branch = self_rule.get("branch")
+          event_ref = os.environ.get("EVENT_REF", "")
+          event_sha = os.environ.get("EVENT_SHA", "").lower()
+          if event_ref != self_rule.get("expected_event_ref"):
+              raise SystemExit(f"CURRENT_REF_EVENT_REF_MISMATCH: {event_ref}")
+          if not re.fullmatch(r"[0-9a-f]{40}", event_sha):
+              raise SystemExit("CURRENT_REF_EVENT_SHA_INVALID")
+
+          names = [x.get("name") for x in refs]
+          if len(set(names)) != len(names):
+              raise SystemExit("CURRENT_REF_SNAPSHOT_INVALID: duplicate branch names")
+
+          rows = []
+          for row in refs:
+              branch = row.get("name")
+              recorded_sha = row.get("commit_sha", "").lower()
+              if not isinstance(branch, str) or not branch:
+                  raise SystemExit("CURRENT_REF_SNAPSHOT_INVALID: branch name missing")
+              if not re.fullmatch(r"[0-9a-f]{40}", recorded_sha):
+                  raise SystemExit(f"CURRENT_REF_SNAPSHOT_INVALID: SHA malformed for {branch}")
+
+              if branch == self_branch:
+                  actual_sha = subprocess.check_output(
+                      ["git", "rev-parse", f"refs/remotes/origin/{branch}^{{commit}}"],
+                      text=True
+                  ).strip().lower()
+                  if actual_sha != event_sha:
+                      raise SystemExit(
+                          f"SELF_REF_HEAD_MISMATCH: event={event_sha} remote={actual_sha}"
+                      )
+                  target_sha = event_sha
+                  tag = f"archive/{branch}--{target_sha[:7]}"
+                  print(f"SELF_REF_EVENT_HEAD={branch}\t{target_sha}", file=os.sys.stderr)
+              else:
+                  target_sha = recorded_sha
+                  actual_sha = subprocess.check_output(
+                      ["git", "rev-parse", f"refs/remotes/origin/{branch}^{{commit}}"],
+                      text=True
+                  ).strip().lower()
+                  if actual_sha != target_sha:
+                      raise SystemExit(
+                          f"CURRENT_REF_HEAD_CHANGED: {branch} expected={target_sha} actual={actual_sha}"
+                      )
+                  tag = row.get("archive_tag")
+                  expected_tag = f"archive/{branch}--{target_sha[:7]}"
+                  if tag != expected_tag:
+                      raise SystemExit(f"CURRENT_REF_TAG_NAME_INVALID: {branch}: {tag}")
+
+              subprocess.run(["git", "check-ref-format", f"refs/tags/{tag}"], check=True)
+              subprocess.run(["git", "cat-file", "-e", f"{target_sha}^{{commit}}"], check=True)
+              rows.append((branch, tag, target_sha))
+
+          if len({x[1] for x in rows}) != 96:
+              raise SystemExit("CURRENT_REF_SNAPSHOT_INVALID: duplicate archive tag names")
+          for branch, tag, sha in rows:
+              print(f"{branch}\t{tag}\t{sha}")
+          PY
+
+          git ls-remote --tags origin > "$RUNNER_TEMP/remote-tags-before.txt"
+          python - <<'PY' > "$RUNNER_TEMP/current-ref-actions.tsv"
+          import os
+          from pathlib import Path
+
+          temp = Path(os.environ["RUNNER_TEMP"])
+          lines = (temp / "current-ref-tags.tsv").read_text(encoding="utf-8").splitlines()
+          raw = (temp / "remote-tags-before.txt").read_text(encoding="utf-8").splitlines()
+          remote = {}
+          for line in raw:
+              parts = line.split()
+              if len(parts) == 2:
+                  remote[parts[1]] = parts[0]
+          for line in lines:
+              branch, tag, sha = line.split("\t")
+              tag_obj = remote.get(f"refs/tags/{tag}")
+              peeled = remote.get(f"refs/tags/{tag}^{{}}")
+              if tag_obj:
+                  if not peeled:
+                      raise SystemExit(f"CURRENT_REF_TAG_EXISTS_BUT_NOT_ANNOTATED: {tag}")
+                  if peeled != sha:
+                      raise SystemExit(f"CURRENT_REF_TAG_CONFLICT: {tag} expected={sha} actual={peeled}")
+                  print(f"{branch}\t{tag}\t{sha}\tEXISTS")
+              else:
+                  print(f"{branch}\t{tag}\t{sha}\tCREATE")
+          PY
+
+          created=0
+          while IFS=$'\t' read -r branch tag sha action; do
+            test -n "$branch" && test -n "$tag" && test -n "$sha" && test -n "$action"
+            if [[ "$action" == "CREATE" ]]; then
+              git tag -a "$tag" "$sha" -m "Axi0mPr1me live branch archive: $branch at $sha"
+              git push origin "refs/tags/$tag"
+              created=$((created + 1))
+              echo "CURRENT_REF_TAG_CREATED=$tag TARGET_SHA=$sha"
+            else
+              echo "CURRENT_REF_TAG_ALREADY_PRESENT=$tag TARGET_SHA=$sha"
+            fi
+          done < "$RUNNER_TEMP/current-ref-actions.tsv"
+
+          git ls-remote --tags origin > "$RUNNER_TEMP/remote-tags-after.txt"
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+
+          temp = Path(os.environ["RUNNER_TEMP"])
+          rows = []
+          remote = {}
+          for line in (temp / "remote-tags-after.txt").read_text(encoding="utf-8").splitlines():
+              parts = line.split()
+              if len(parts) == 2:
+                  remote[parts[1]] = parts[0]
+
+          for line in (temp / "current-ref-tags.tsv").read_text(encoding="utf-8").splitlines():
+              branch, tag, sha = line.split("\t")
+              tag_obj = remote.get(f"refs/tags/{tag}")
+              peeled = remote.get(f"refs/tags/{tag}^{{}}")
+              if not tag_obj or not peeled or peeled != sha:
+                  raise SystemExit(f"CURRENT_REF_TAG_REMOTE_READBACK_FAIL: {tag} expected={sha} object={tag_obj} peeled={peeled}")
+              row = {
+                  "branch": branch,
+                  "tag": tag,
+                  "tag_object_sha": tag_obj,
+                  "target_commit_sha": peeled,
+                  "status": "PASS"
+              }
+              rows.append(row)
+              print(f"CURRENT_REF_TAG_REMOTE_READBACK_PASS={tag} TAG_OBJECT_SHA={tag_obj} TARGET_SHA={peeled}")
+
+          if len(rows) != 96:
+              raise SystemExit(f"CURRENT_REF_TAG_READBACK_COUNT_FAIL: {len(rows)}")
+          (temp / "current-ref-archive-readback.json").write_text(
+              json.dumps({"count": len(rows), "tags": rows}, indent=2) + "\n",
+              encoding="utf-8"
+          )
+          print(f"CURRENT_REF_TAGS_VERIFIED={len(rows)}")
+          PY
+          echo "CURRENT_REF_TAGS_CREATED=$created"
+      - name: Retain current-ref tag read-back receipt
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: current-ref-archive-readback
+          path: \${{ runner.temp }}/current-ref-archive-readback.json
+          if-no-files-found: warn
+          retention-days: 90
+
