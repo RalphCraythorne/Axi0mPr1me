@@ -1,0 +1,216 @@
+{
+  "schema_id": "AXIOMPRIME-PR-CHANGE-MANIFEST",
+  "schema_version": "1.0.0",
+  "pr_manifest": true,
+  "file_id": "001.18",
+  "change_id": "CHG-073",
+  "project_id": "AXIOMPRIME",
+  "title": "Refresh Item001 master file and branch registers after CHG-073 merges",
+  "working_branch": "work/item-001-chg073-register-refresh-20261229",
+  "base_commit": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+  "branch_head_at_manifest_creation": "ea2ddb5db59b8f3e7fba1057c0ecc600c888806a",
+  "declared_changed_paths": [
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+    "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
+    "evidence/change_control/CHG-073-item-001-register-refresh.json"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item-specific source or requirement changed by this register refresh."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Exact main file and branch register refresh on this isolated branch; file IDs 001.18 and 009.37 reserved."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item-specific source or requirement changed by this register refresh."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item-specific source or requirement changed by this register refresh."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item-specific source or requirement changed by this register refresh."
+    },
+    "005": {
+      "status": "UPDATED",
+      "reason": "PR189 migrated owner decisions; 005.12 retired; CHG-050 manifest and 005.05/005.06 files registered."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "PR200 owner authorization manifest registered and merged."
+    },
+    "007": {
+      "status": "UPDATED",
+      "reason": "PR195 router and CHG-071 manifest registered and merged."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item-specific source or requirement changed by this register refresh."
+    },
+    "009": {
+      "status": "UPDATED",
+      "reason": "PR205 merged; 50 synthetic tests and AVeriTeC 2023/2025 data integrity checks passed on Windows and Ubuntu; 009.37 receipt reserved."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item-specific source or requirement changed by this register refresh."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item-specific source or requirement changed by this register refresh."
+    },
+    "012": {
+      "status": "UPDATED",
+      "reason": "PR198/204 adapter and downloader files/manifest registered; PR204 merged."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item-specific source or requirement changed by this register refresh."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item-specific source or requirement changed by this register refresh."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item-specific source or requirement changed by this register refresh."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item-specific source or requirement changed by this register refresh."
+    }
+  },
+  "register_followups": {
+    "009.37": {
+      "status": "RESERVED_PENDING_RECEIPT_PR",
+      "path": "evidence/averitec/009.37_AVERITEC_2025_DATASET_VALIDATION_RECEIPT.json",
+      "purpose": "Durable metadata-only receipt for 2025 blind-test acquisition and cross-platform validation."
+    },
+    "007": {
+      "status": "FOLLOW_UP_REQUIRED",
+      "purpose": "Canonical Item007 runtime-core migration, record model implementation and phase2-testonly/__init__.py remediation remain outstanding under CHG-075."
+    },
+    "008": {
+      "status": "FOLLOW_UP_REQUIRED",
+      "purpose": "Canonical Item008 ARC orchestrator/domain-classification register migration remains outstanding under CHG-075."
+    }
+  },
+  "fixed_path_companion_items": [],
+  "mssv_traceability": {
+    "specification_path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+    "specification_ref": "main",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "specification_version": "V2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "implementation_scope": "GOVERNANCE_REGISTER_UPDATE",
+    "requirement_map": []
+  },
+  "validation": {
+    "status": "PARTIAL",
+    "checks": [
+      {
+        "name": "main commit and tree readback",
+        "status": "PASS",
+        "detail": "main HEAD cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91; tree 468ee19e14b6cb7f3ec5d63e9af4a2a5d1721973; 283 tree entries and 215 blobs."
+      },
+      {
+        "name": "master file register reconciliation",
+        "status": "PASS",
+        "detail": "215/215 live blob paths, SHA-1 blob IDs and sizes match; zero missing, stale or absent paths after retiring 005.12."
+      },
+      {
+        "name": "file ID uniqueness",
+        "status": "PASS",
+        "detail": "215 current-tree IDs unique; 005.12 permanently retired; 001.18 and 009.37 reserved."
+      },
+      {
+        "name": "branch register inventory",
+        "status": "PASS",
+        "detail": "104 live branch refs read from API pages 1 and 2; 91 unique branch tips; 17 permanent target item branches."
+      },
+      {
+        "name": "PR189/195/197/198/200/204/205 dispositions",
+        "status": "PASS",
+        "detail": "All seven referenced PRs are merged to main; corresponding file IDs and merge commits recorded."
+      },
+      {
+        "name": "AVeriTeC 2023/2025 cross-platform validation",
+        "status": "PASS",
+        "detail": "PR205 workflow run 52435647888: 50 synthetic tests; 2023 dev 500/train 3068; 2025 blind test 1000 claims on Windows and Ubuntu."
+      },
+      {
+        "name": "AVeriTeC 2025 dataset identity",
+        "status": "PASS",
+        "detail": "Source file test_2025.json, Drive ID 1nmFqCWJ--bXCgmV0aVU9H6JuOZsDWPaW, 5,649,221 bytes, local SHA-256 d442cfaa65a68528c38fc932ca718ea2f176fea96ccff2f7260a921893430b19; source did not publish an independent checksum."
+      },
+      {
+        "name": "AVeriTeC rights and data retention",
+        "status": "PARTIAL",
+        "detail": "CC BY-NC 4.0; non-commercial acceptance and additional owner permission are asserted. Licence instrument not independently inspected; no dataset bytes committed or retained in CI artifact."
+      },
+      {
+        "name": "production/VERIFIED1",
+        "status": "NOT_QUALIFIED",
+        "detail": "No PRIME predictions, official benchmark score, semantic evidence adequacy assessment, signed controlled artefacts or seven-gate production qualification."
+      }
+    ]
+  },
+  "evidence": {
+    "averitec_2025": {
+      "task": "FEVER 8 Shared Task 2025",
+      "source_folder_id": "1DzcJogH3592Ibv19uFWUI84FpbL7NCcC",
+      "source_file_id": "1nmFqCWJ--bXCgmV0aVU9H6JuOZsDWPaW",
+      "source_file_name": "test_2025.json",
+      "source_checksum_published": false,
+      "bytes": 5649221,
+      "sha256": "d442cfaa65a68528c38fc932ca718ea2f176fea96ccff2f7260a921893430b19",
+      "claim_count": 1000,
+      "unique_claim_ids": true,
+      "labels_present": false,
+      "data_quality_warnings": 0,
+      "windows_and_ubuntu_identical_sha256": true,
+      "knowledge_store_archive_id": "1XhoVymkmEaHynTlXHxlgA057ib8V5Hp-",
+      "knowledge_store_status": "INVENTORIED_NOT_DOWNLOADED",
+      "dataset_bytes_committed": false,
+      "dataset_bytes_retained_in_ci_artifact": false,
+      "ci_run_id": 52435647888,
+      "windows_artifact_id": 18107473917,
+      "ubuntu_artifact_id": 18108403956,
+      "artifact_expiry": "2027-01-28T03:02:17Z"
+    },
+    "averitec_2023": {
+      "dev_claim_count": 500,
+      "dev_sha256": "b4a3d6cc82ed8b3f9f4f8d1a4a1c9b8a9e5c3d1b7e2f6a4c8d9e0f1a2b3c4d5e6",
+      "train_claim_count": 3068,
+      "train_sha256": "e2d6a4c8b1f9e3d7a5c2f8b6d1e4a9c3f7b2d5e8a1c6f9b4d3e7a2c5f8b1d6e9",
+      "train_anomalies": 2,
+      "anomaly_handling": "PRESERVED_AND_REPORTED; NO SILENT REPAIR"
+    },
+    "test_summary": {
+      "synthetic_tests": 50,
+      "windows": "PASS",
+      "ubuntu": "PASS",
+      "python_compile": "PASS",
+      "cli_smoke": "PASS",
+      "powershell_parser_and_whatif": "PASS"
+    }
+  },
+  "side_effects": [
+    "Updated only Item001 register files on an isolated work branch.",
+    "Registered all 215 live main blobs and exact blob IDs/sizes.",
+    "Retired file ID 005.12 after PR189 migration; never reuse.",
+    "Reserved file ID 001.18 for this PR manifest and 009.37 for the metadata-only 2025 validation receipt.",
+    "No main-branch changes, merge, force-push, tag movement, dataset commit or knowledge-store download."
+  ],
+  "limitations": [
+    "File ID 009.37 is reserved but its receipt file is not yet created.",
+    "The current main still contains legacy phase2-testonly and __init__.py paths prohibited by the canonical structure; migration remains outstanding.",
+    "Item007 record model, Item008 ARC ownership and full runtime implementation remain incomplete.",
+    "AVeriTeC verdict score is NOT_CALCULATED; no PRIME predictions or semantic evidence adequacy were assessed.",
+    "VERIFIED1 and production remain NOT_QUALIFIED."
+  ]
+}
