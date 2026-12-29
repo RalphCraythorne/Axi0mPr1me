@@ -347,7 +347,7 @@ Record discovery separately from execution. A passing unit or synthetic test doe
 | SRC-011 | GPRE and workbench script side effects | NOT_EXECUTED | Read-only review, path/command inventory, side-effect declarations, rollback and dry-run tests. |
 | SRC-012 | Dataset/model ownership, licence and prior art | NOT_CLEARED | Owner/legal review before redistribution, benchmark release or commercial packaging. |
 | SRC-013 | Production domain matrix, signing keys and real evidence | NOT_AVAILABLE / BLOCKED | Acquire owner-approved controlled artefacts and external trust anchors under Item005. |
-| SRC-014 | Full cross-platform runtime compatibility | NOT_TESTED | Actual Windows, macOS, Linux and Android/Termux test evidence; one platform does not qualify another. |
+| SRC-014 | Full cross-platform runtime compatibility | NOT_TESTED | Actual Windows, macOS and Android/Termux test evidence; Ubuntu: NOT_SUPPORTED by owner decision, not tested. One platform does not qualify another. |
 
 Stop implementation of the affected area when a required source is missing, contradictory or unratified; a code dependency or owner decision is undefined; source identity/licence is unresolved; tests cannot be specified; or an integration would violate an Item005 invariant. Continue only unrelated safe read-only investigation.
 
