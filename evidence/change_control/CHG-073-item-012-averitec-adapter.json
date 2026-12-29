@@ -14,7 +14,8 @@
     "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json",
     "evidence/change_control/CHG-073-item-012-averitec-adapter.json",
     "src/axiompr1me/averitec.py",
-    "src/axiompr1me/averitec_cli.py"
+    "src/axiompr1me/averitec_cli.py",
+    "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1"
   ],
   "companion_record_matrix": {
     "000": {
@@ -119,7 +120,8 @@
           "src/axiompr1me/averitec.py",
           "src/axiompr1me/averitec_cli.py",
           "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1",
-          "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1"
+          "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1",
+          "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1"
         ],
         "mapping_status": "SHA256_AND_GIT_BLOB_RECEIPT_BINDING; SOURCE_COMMIT_PINNED_BUT_SIGNATURE_NOT_VERIFIED; RECORD_SIGNATURES_NOT_VERIFIED"
       },
@@ -129,7 +131,8 @@
           "src/axiompr1me/averitec.py",
           "src/axiompr1me/averitec_cli.py",
           "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1",
-          "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1"
+          "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1",
+          "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1"
         ],
         "mapping_status": "EXTERNAL_DATA_AND_OUTPUT_ISOLATION; TEST_EVALUATION_ONLY; NO_CANONICAL_LEDGER_WRITE_OR_MODE1_PROMOTION"
       },
@@ -156,7 +159,8 @@
           "src/axiompr1me/averitec.py",
           "src/axiompr1me/averitec_cli.py",
           "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1",
-          "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1"
+          "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1",
+          "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1"
         ],
         "mapping_status": "TRACEABILITY_AND_FAIL_CLOSED_LIMITATION_REPORTING; NOT_RELEASE_QUALIFICATION"
       }
@@ -284,6 +288,11 @@
         "name": "official FEVER 2025 Ev2R score",
         "status": "NOT_CALCULATED",
         "detail": "No official 2025 blind-test execution."
+      },
+      {
+        "name": "FEVER 2025 blind test dataset download",
+        "status": "NOT_TESTED",
+        "detail": "Item012.24 added; first pinned Hugging Face revision discovery, file integrity verification, strict JSONL validation and knowledge-store inventory are pending cross-platform CI."
       }
     ],
     "follow_up": "Header-only source revision is included in this commit and will be tested on its exact resulting source commit before changing the overall adapter status to PASS.",
@@ -306,7 +315,8 @@
     "No network retrieval, package installation, LLM invocation, production ledger write or PRIME verdict generation occurs.",
     "No main-branch changes, merge, branch deletion, force-push or tag movement.",
     "Owner has now expressly authorized Stage H execution; no production PRIME ledger mutation or VERIFIED1 promotion is performed by the adapter.",
-    "Added structural-only ten-field PRIME record bundle validation and FEVER 2025 JSONL submission-format support; MODE 1 remains blocked."
+    "Added structural-only ten-field PRIME record bundle validation and FEVER 2025 JSONL submission-format support; MODE 1 remains blocked.",
+    "Added Item012.24 PowerShell 7 downloader for the FEVER 2025 blind test JSONL; it writes the data and receipt outside the repository and does not download/extract knowledge-store shards."
   ],
   "limitations": [
     "This adapter validates datasets and externally supplied predictions; it does not generate PRIME predictions or determine claim truth.",
@@ -316,7 +326,8 @@
     "The official AVeriTeC 2023 score and FEVER 2025 Ev2R score are NOT_CALCULATED.",
     "The published CC BY-NC 4.0 licence remains the default; the owner separately asserts additional permission, but the permission instrument has not been independently inspected.",
     "Commercial use is NOT_CLEARED by this receipt.",
-    "The optional ten-field validator does not generate PRIME records or produce predictions; record generation and runtime integration remain NOT_IMPLEMENTED/NOT_TESTED."
+    "The optional ten-field validator does not generate PRIME records or produce predictions; record generation and runtime integration remain NOT_IMPLEMENTED/NOT_TESTED.",
+    "The FEVER 2025 blind test and its knowledge-store shards have not yet been downloaded; the new downloader inventories the knowledge-store directory but intentionally does not download or extract it until size and runtime requirements are established."
   ],
   "rights_authority": {
     "owner_statement": "Owner explicitly authorized execution, download, testing and use on 2026-12-29, and stated that separate licence permissions have been granted.",
@@ -392,5 +403,5 @@
     "legacy_traxiom_ollama_verifier": "NOT_REUSED; external LLM stance generation conflicts with PRIME truth-authority boundary"
   },
   "tested_source_blob_sha": "b55a9a06bdaf84881ff250a458680b4efe05287a",
-  "last_change_summary": "Expanded Item012 manifest traceability for FEVER 2025 JSONL and structural PRIME record-bundle validation; retained all signature, registry, semantic, runtime and production limitations."
+  "last_change_summary": "Added Item012.24 FEVER 2025 blind test downloader and expanded the Item012 manifest to record the new external-data acquisition boundary."
 }
