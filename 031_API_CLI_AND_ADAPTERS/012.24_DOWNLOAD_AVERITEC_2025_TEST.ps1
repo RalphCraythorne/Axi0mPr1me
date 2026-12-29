@@ -10,8 +10,8 @@
 # MSSV_SOURCE_REF: main
 # MSSV_SOURCE_BLOB: 8a8092832c03beede824cbdabad4cafe354cb560
 # MSSV_REQUIREMENTS: REQ-0035; REQ-0045; REQ-0069
-# COMPONENT_ID_AND_RESPONSIBILITY: PRIME-AVERITEC-EVALUATION-ADAPTER — Item012; external blind-test data acquisition only; no claim-verdict authority
-# IMPLEMENTATION_SCOPE: EVALUATION_ONLY; pinned download and provenance receipt; no inference, production ledger writes or VERIFIED1 promotion
+# COMPONENT_ID_AND_RESPONSIBILITY: PRIME-AVERITEC-2025-DATASET-DOWNLOADER — Item012; external blind-test data acquisition only; no claim-verdict authority
+# IMPLEMENTATION_SCOPE: DATA_ACQUISITION_ONLY; pinned download and provenance receipt; no inference, knowledge-store download, production ledger writes or VERIFIED1 promotion
 # INPUTS/OUTPUTS: Hugging Face dataset revision and destination outside repository; blind test JSON and sidecar receipt.
 # SECURITY: No remote scripts, package installation, credential use, archive extraction or repository writes.
 # RIGHTS: CC BY-NC 4.0; explicit non-commercial acceptance required. Additional owner-asserted permission instrument is not present in this repository.
@@ -41,7 +41,7 @@ if (-not $AcceptNonCommercialLicense) {
 }
 
 $sourceRepo = 'chenxwh/AVeriTeC'
-$sourceUrl = 'https://huggingface.co/datasets/chenxwh/AVeriTeC'
+$sourceUrl = 'https://huggingface.co/chenxwh/AVeriTeC'
 $sourcePath = 'data/test_2025.json'
 $license = 'CC-BY-NC-4.0'
 $userAgent = 'Axi0mPr1me-AVeriTeC-2025-Downloader/1.0'
@@ -76,9 +76,14 @@ $publishedData = $false
 $publishedManifest = $false
 
 try {
+    $repoInfo = Invoke-RestMethod -Uri "https://huggingface.co/api/models/$sourceRepo" -TimeoutSec 45 -Headers @{ 'User-Agent' = $userAgent }
+    $publishedLicense = [string]$repoInfo.cardData.license
+    if ($publishedLicense.ToLowerInvariant() -ne 'cc-by-nc-4.0') {
+        throw "Published Hugging Face license metadata must be cc-by-nc-4.0; received '$publishedLicense'."
+    }
+
     $revisionMode = 'EXPLICIT_PIN'
     if (-not $Revision) {
-        $repoInfo = Invoke-RestMethod -Uri "https://huggingface.co/api/datasets/$sourceRepo" -TimeoutSec 45 -Headers @{ 'User-Agent' = $userAgent }
         $Revision = [string]$repoInfo.sha
         $revisionMode = 'LATEST_DISCOVERED_AND_PINNED_WITHIN_THIS_RUN'
     }
@@ -86,7 +91,7 @@ try {
         throw "Hugging Face did not return a full 40-character repository revision: $Revision"
     }
 
-    $treeUri = "https://huggingface.co/api/datasets/$sourceRepo/tree/$Revision/data?recursive=true&expand=true"
+    $treeUri = "https://huggingface.co/api/models/$sourceRepo/tree/$Revision/data?recursive=true&expand=true"
     $tree = @(Invoke-RestMethod -Uri $treeUri -TimeoutSec 90 -Headers @{ 'User-Agent' = $userAgent })
     $entry = $tree | Where-Object {
         $_.type -eq 'file' -and ($_.path -eq $sourcePath -or $_.path -eq 'test_2025.json')
@@ -150,7 +155,7 @@ try {
     $knowledgeStoreTotalBytes = 0L
     $knowledgeStoreWarning = $null
     try {
-        $storeUri = "https://huggingface.co/api/datasets/$sourceRepo/tree/$Revision/data_store/knowledge_store/test_2025?recursive=false&expand=true"
+        $storeUri = "https://huggingface.co/api/models/$sourceRepo/tree/$Revision/data_store/knowledge_store/test_2025?recursive=false&expand=true"
         $storeEntries = @(Invoke-RestMethod -Uri $storeUri -TimeoutSec 90 -Headers @{ 'User-Agent' = $userAgent })
         $knowledgeStoreFiles = @($storeEntries | Where-Object { $_.type -eq 'file' } | ForEach-Object {
             $size = [long]$_.size
@@ -189,6 +194,8 @@ try {
         claim_count = $null
         claim_count_validation = 'NOT_TESTED_BY_DOWNLOADER; RUN_STRICT_JSONL_ADAPTER_VALIDATION'
         license = $license
+        published_license = $publishedLicense
+        published_license_match = $true
         noncommercial_acceptance = $true
         owner_separately_granted_permission = 'ASSERTED_BY_OWNER; INSTRUMENT_NOT_INDEPENDENTLY_INSPECTED'
         commercial_use = 'NOT_CLEARED_BY_THIS_RECEIPT'
@@ -199,14 +206,14 @@ try {
         knowledge_store_files = $knowledgeStoreFiles
         knowledge_store_warning = $knowledgeStoreWarning
         knowledge_store_download_status = 'NOT_DOWNLOADED'
-        source_citation = 'FEVER 8 Shared Task 2025 AVeriTeC test data mirror; official task instructions and baseline download_data.sh.'
+        source_citation = 'https://fever.ai/2025/task.html; https://github.com/Raldir/FEVER-8-Shared-Task/blob/main/download_data.sh'
     }
     $manifestJson = $manifest | ConvertTo-Json -Depth 12
     [System.IO.File]::WriteAllText($tempManifest, $manifestJson + [Environment]::NewLine, [System.Text.UTF8Encoding]::new($false))
 
-    Move-Item -LiteralPath $tempData -Destination $targetFull
+    [System.IO.File]::Move($tempData, $targetFull)
     $publishedData = $true
-    Move-Item -LiteralPath $tempManifest -Destination $manifestPath
+    [System.IO.File]::Move($tempManifest, $manifestPath)
     $publishedManifest = $true
 
     [pscustomobject]@{
