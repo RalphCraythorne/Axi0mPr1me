@@ -15,7 +15,7 @@ Before a repository change:
 Rules:
 - Final layout: 17 main items, 000–016, and 18 branches including main.
 - Preserve every source branch until each file has an accepted/rejected disposition and the final owner-confirmed retirement report exists.
-- Do not create `__init__.py`; use namespace packages and prove clean imports on Windows and Ubuntu.
+- Do not create `__init__.py`; use namespace packages and prove clean imports on Windows. Ubuntu: NOT_SUPPORTED by owner decision, not tested.
 - Phase 2 source remains TEST_ONLY. Moving it does not promote it.
 - Do not create parallel specifications, a separate project-history file or obsolete project folders.
 - `005.01` is the only current WHY/history/change explanation record.
