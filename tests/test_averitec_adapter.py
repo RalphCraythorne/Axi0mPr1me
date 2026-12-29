@@ -467,5 +467,41 @@ class AVeriTeCAdapterTests(unittest.TestCase):
 
 
 
+
+    def test_official_blank_question_is_preserved_as_quality_warning(self):
+        self.dataset_path.write_text(json.dumps([{
+            "claim": "A source claim with a malformed question.",
+            "label": "Not Enough Evidence",
+            "questions": [{
+                "question": "",
+                "answers": [{
+                    "answer": "A valid answer remains available.",
+                    "source_url": "https://example.org/source",
+                }],
+            }],
+        }]), encoding="utf-8")
+        dataset = load_dataset(self.dataset_path)
+        self.assertEqual(
+            dataset.data_quality_warnings,
+            ("BLANK_QUESTION_TEXT:claim_index=0:question_index=0",),
+        )
+        manifest = create_manifest(
+            dataset,
+            split="train",
+            dataset_release="synthetic-source-quality-fixture",
+            source_commit=SOURCE_COMMIT,
+        )
+        self.assertEqual(manifest["data_quality_warning_count"], 1)
+        self.assertEqual(
+            manifest["data_quality_warnings"],
+            ["BLANK_QUESTION_TEXT:claim_index=0:question_index=0"],
+        )
+        manifest_path = self.root / "quality.manifest.json"
+        manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+        checked = validate_manifest(dataset, manifest_path, accept_noncommercial=True)
+        self.assertEqual(checked["data_quality_warning_count"], 1)
+
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
