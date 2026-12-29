@@ -16,9 +16,13 @@
   "base_commit": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
   "file_id": "012.25",
   "declared_changed_paths": [
-    "src/axiompr1me/averitec.py",
+    "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
+    "006_COMPLETION_AND_CAPABILITY/006.07_MASTER_TODO_LIST.md",
+    "026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py",
     "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json",
-    "evidence/change_control/CHG-073-item-012.25-stage1-adapter-hardening.json"
+    "evidence/change_control/CHG-073-item-012.25-stage1-adapter-hardening.json",
+    "src/axiompr1me/averitec.py",
+    "tests/test_averitec_adapter.py"
   ],
   "companion_record_matrix": {
     "000": {
@@ -42,12 +46,12 @@
       "reason": "No Item004 files changed."
     },
     "005": {
-      "status": "NOT_AFFECTED",
-      "reason": "No Item005 files changed."
+      "status": "UPDATED",
+      "reason": "Item005 WHY entry accompanies the assertion wording-only follow-up under the owner exception granted 2026-12-29."
     },
     "006": {
-      "status": "NOT_AFFECTED",
-      "reason": "No Item006 files changed."
+      "status": "UPDATED",
+      "reason": "Item006 TODO entry accompanies the assertion wording-only follow-up under the owner exception granted 2026-12-29."
     },
     "007": {
       "status": "NOT_AFFECTED",
@@ -58,12 +62,12 @@
       "reason": "No Item008 files changed."
     },
     "009": {
-      "status": "NOT_AFFECTED",
-      "reason": "Existing Item009 adapter tests are consumed but not modified."
+      "status": "UPDATED",
+      "reason": "The existing Item009 adapter assertion is updated to expect the current fail-closed error wording; refusal behaviour is unchanged."
     },
     "010": {
-      "status": "OWNER_DECISION_PENDING",
-      "reason": "Item010 Stage I harness must rerun against this exact Item012 source commit after plan PR #213 is merged."
+      "status": "UPDATED",
+      "reason": "The Item010 Stage I STG1-012 assertion is updated to expect the current fail-closed error wording; harness isolation is unchanged."
     },
     "011": {
       "status": "NOT_AFFECTED",
@@ -140,11 +144,35 @@
           "src/axiompr1me/averitec.py"
         ],
         "mapping_status": "Keep qualification blocked until adversarial retest and independent verification."
+      },
+      {
+        "requirement_id": "REQ-0045",
+        "files": [
+          "tests/test_averitec_adapter.py",
+          "026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py"
+        ],
+        "mapping_status": "Assertions verify that blind/test splits remain unscoreable; no implementation/refusal behaviour change."
+      },
+      {
+        "requirement_id": "REQ-0065",
+        "files": [
+          "tests/test_averitec_adapter.py",
+          "026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py"
+        ],
+        "mapping_status": "Adversarial regression assertions remain aligned with the exact fail-closed refusal message."
+      },
+      {
+        "requirement_id": "REQ-0066",
+        "files": [
+          "tests/test_averitec_adapter.py",
+          "026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py"
+        ],
+        "mapping_status": "Regression assertions confirm split-based scoring refusal for labelled test/blind data."
       }
     ]
   },
   "validation": {
-    "status": "CANDIDATE_NOT_TESTED; BASELINE_ONLY_CI_PASS",
+    "status": "ASSERTION_WORDING_FIXES_PENDING_EXACT_HEAD_WINDOWS_AND_STAGE_I_VERIFICATION",
     "checks": [
       {
         "name": "Stage I baseline evidence",
@@ -183,6 +211,11 @@
         "status": "FAIL",
         "run_id": 52540776682,
         "detail": "Current main adapter blob 435a6ae295d0c2ed539e0881db90d4309c4499d5; 64 tests, 60 passed, 3 failed, 1 skipped."
+      },
+      {
+        "name": "Assertion wording alignment",
+        "status": "PENDING_EXACT_HEAD",
+        "detail": "Only expected error text changed in the STG1-012 and existing adapter assertions; scoring refusal implementation unchanged."
       }
     ],
     "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE",
@@ -220,5 +253,5 @@
     "candidate_source_blob_sha": "bb8f99b360f393877c3515cf85b28a5a9cf7bfb0",
     "exact_head_test_status": "PENDING"
   },
-  "last_change_summary": "Merged current main into the Item012 candidate branch with a normal non-force merge. Stage I remediation source remains the exact candidate blob; exact-head retesting is pending."
+  "last_change_summary": "Assertion wording-only follow-up on PR #215: STG1-012 and existing adapter test now expect the current blind/test split refusal message. Scoring refusal implementation and Linux Docker --network none isolation are unchanged. Owner exception 2026-12-29 applies only to WHY/TODO companions."
 }
