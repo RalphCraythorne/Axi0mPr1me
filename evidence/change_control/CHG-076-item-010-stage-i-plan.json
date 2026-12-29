@@ -148,7 +148,7 @@
     ]
   },
   "validation": {
-    "status": "STAGE_I_EXECUTED_FAIL_PARTIAL",
+    "status": "STAGE_I_BASELINE_FAIL_RECORDED; BASE_HARNESS_FALLBACK_ADDED",
     "checks": [
       {
         "name": "Threat model",
@@ -182,7 +182,7 @@
       }
     ],
     "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE",
-    "note": "Previous run reached the Docker container but could not write to /out because the container ran as root with all capabilities dropped. The workflow now runs as the host runner UID/GID and uses a writable tmpfs mode; no test assertions ran and no receipt was produced in the failed attempt."
+    "note": "The workflow can now test code-only PRs by loading the Stage I harness from the PR base when it is absent from the PR head. This allows the later Item012 remediation PR to be tested without copying Item010 files into an Item012 branch."
   },
   "side_effects": [
     "No test was executed by this plan commit.",
@@ -229,6 +229,6 @@
       "skipped": 1
     }
   },
-  "candidate_workflow_blob_sha": "13980952dfba4ecc9c6852a532de4fccd33bf95a",
+  "candidate_workflow_blob_sha": "53b9a4241792dcd6030b82e52a5a29ca6d0d4859",
   "candidate_test_blob_sha": "a48f90f0db9f7588d7126463672a07d74095a16f"
 }
