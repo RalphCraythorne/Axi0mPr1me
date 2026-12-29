@@ -83,6 +83,7 @@ $tempManifest = "$tempData.manifest.tmp"
 $publishedData = $false
 $publishedManifest = $false
 $priorLfsSmudge = $env:GIT_LFS_SKIP_SMUDGE
+$priorGitPrompt = $env:GIT_TERMINAL_PROMPT
 
 function Invoke-GitChecked {
     param([string[]]$Arguments)
@@ -136,6 +137,7 @@ function Get-LfsPointerMetadata {
 try {
     New-Item -ItemType Directory -Path $tempRepo -Force | Out-Null
     $env:GIT_LFS_SKIP_SMUDGE = '1'
+    $env:GIT_TERMINAL_PROMPT = '0'
     Invoke-GitChecked -Arguments @('-C', $tempRepo, 'init', '--quiet') | Out-Null
     Invoke-GitChecked -Arguments @('-C', $tempRepo, 'remote', 'add', 'origin', $repoUrl) | Out-Null
 
@@ -234,6 +236,7 @@ try {
         source_url = $sourceUrl
         source_revision = $resolvedRevision
         source_revision_mode = $revisionMode
+        source_commit_verification = 'GIT_COMMIT_RESOLVED; FILE_GIT_BLOB_OR_LFS_SHA256_VERIFIED; COMMIT_SIGNATURE_NOT_VERIFIED'
         source_path = $sourcePath
         split = 'test_2025'
         source_git_blob_sha1 = $dataGitBlobSha1
@@ -291,6 +294,12 @@ catch {
     throw
 }
 finally {
+    if ($priorGitPrompt) {
+        $env:GIT_TERMINAL_PROMPT = $priorGitPrompt
+    }
+    else {
+        Remove-Item Env:GIT_TERMINAL_PROMPT -ErrorAction SilentlyContinue
+    }
     if ($priorLfsSmudge) {
         $env:GIT_LFS_SKIP_SMUDGE = $priorLfsSmudge
     }
