@@ -346,3 +346,30 @@ print("INSTALLED_MENU_IMPORTS=PASS")
 @pytest.mark.parametrize("status", tuple(Status), ids=lambda value: value.value)
 def test_menu_status_vocabulary_is_preserved(status):
     assert format_menu_status(status) == status.value
+
+
+import pytest
+from axiompr1me.menus import program_menu as _program_menu_module
+
+
+@pytest.mark.parametrize(
+    ("overall", "expected"),
+    [("PASS", Status.PASS), ("FAIL", Status.FAIL), ("NOT_TESTED", Status.NOT_TESTED)],
+)
+def test_self_check_status_follows_inner_verdict(monkeypatch, overall, expected):
+    monkeypatch.setattr(
+        _program_menu_module,
+        "run_self_check",
+        lambda _config: {"overall": overall, "checks": []},
+    )
+    router = build_menu_router(env={})
+    result = router.dispatch(RUN_SELF_CHECK, target="Axi0mPr1me", revision=__version__)
+    assert result.status is expected
+
+
+@pytest.mark.parametrize("bad_report", [{}, {"overall": "WEIRD"}, {"overall": None}])
+def test_self_check_unknown_inner_verdict_is_never_pass(monkeypatch, bad_report):
+    monkeypatch.setattr(_program_menu_module, "run_self_check", lambda _config: bad_report)
+    router = build_menu_router(env={})
+    result = router.dispatch(RUN_SELF_CHECK, target="Axi0mPr1me", revision=__version__)
+    assert result.status is not Status.PASS
