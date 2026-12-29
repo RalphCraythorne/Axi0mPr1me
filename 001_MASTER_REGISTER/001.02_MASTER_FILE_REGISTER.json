@@ -4597,6 +4597,88 @@
       "source_branch": "work/item-007/prime-menu-router-20261229",
       "status": "PENDING_PR1_MERGE; CHG_ALLOCATION_PENDING_IN_PR189",
       "purpose": "PR1 active change-control manifest."
+    },
+    {
+      "file_id": "012.13",
+      "path": "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "source_branch_commit": "779f16c4df907e0c297a1fe7d83e169cdc353a8a",
+      "old_main_blob_sha": "122a28ee868dc6d86e964a94de31d07bf03364bd",
+      "candidate_blob_sha": "9dce3aa29b43eba3974db8a7e7fb81f792f5b6ce",
+      "size_bytes": 6826,
+      "status": "PENDING_PR_012_AVERITEC_ADAPTER"
+    },
+    {
+      "file_id": "012.18",
+      "path": "src/axiompr1me/averitec.py",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "source_branch_commit": "779f16c4df907e0c297a1fe7d83e169cdc353a8a",
+      "blob_sha": "623290b72ff5873d941f3e7b95d05255fe34db3f",
+      "size_bytes": 20587,
+      "candidate_blob_sha": "623290b72ff5873d941f3e7b95d05255fe34db3f",
+      "old_main_blob_sha": null,
+      "status": "PENDING_PR_012_AVERITEC_ADAPTER"
+    },
+    {
+      "file_id": "012.19",
+      "path": "src/axiompr1me/averitec_cli.py",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "source_branch_commit": "779f16c4df907e0c297a1fe7d83e169cdc353a8a",
+      "blob_sha": "08a9dce0712d1ead83e7e84eb3e3b49fdcd623a4",
+      "size_bytes": 6084,
+      "candidate_blob_sha": "08a9dce0712d1ead83e7e84eb3e3b49fdcd623a4",
+      "old_main_blob_sha": null,
+      "status": "PENDING_PR_012_AVERITEC_ADAPTER"
+    },
+    {
+      "file_id": "012.20",
+      "path": "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "source_branch_commit": "779f16c4df907e0c297a1fe7d83e169cdc353a8a",
+      "blob_sha": "e3da516925f9f905bece13a9e4fc7779ccb5b8d4",
+      "size_bytes": 5826,
+      "candidate_blob_sha": "e3da516925f9f905bece13a9e4fc7779ccb5b8d4",
+      "old_main_blob_sha": null,
+      "status": "PENDING_PR_012_AVERITEC_ADAPTER"
+    },
+    {
+      "file_id": "012.21",
+      "path": "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "source_branch_commit": "779f16c4df907e0c297a1fe7d83e169cdc353a8a",
+      "blob_sha": "b528c6e4c65e3c8bf65a2489a4aa9fa0799fd898",
+      "size_bytes": 5641,
+      "candidate_blob_sha": "b528c6e4c65e3c8bf65a2489a4aa9fa0799fd898",
+      "old_main_blob_sha": null,
+      "status": "PENDING_PR_012_AVERITEC_ADAPTER"
+    },
+    {
+      "file_id": "009.09",
+      "path": "033_CONFORMANCE_AND_INTEGRATION_TESTS/033.00_PROJECT_REGISTER.json",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "source_branch_commit": "b73e959eed7b4ebb6874198d64e144ead8b4d3e3",
+      "old_main_blob_sha": "7e687bbec9113a81efa70fda907c98e6b93df0da",
+      "candidate_blob_sha": "c9c06d4741116a2e84cf756e2fcc04fb62339c79",
+      "size_bytes": 2578,
+      "status": "PENDING_PR_009_AVERITEC_TESTS"
+    },
+    {
+      "file_id": "009.33",
+      "path": "tests/test_averitec_adapter.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "source_branch_commit": "b73e959eed7b4ebb6874198d64e144ead8b4d3e3",
+      "blob_sha": "6b02e169dee9659079125aa477f9086e6a634291",
+      "size_bytes": 12043,
+      "candidate_blob_sha": "6b02e169dee9659079125aa477f9086e6a634291",
+      "old_main_blob_sha": null,
+      "status": "PENDING_PR_009_AVERITEC_TESTS"
     }
   ],
   "reserved_file_allocations": [
@@ -4696,7 +4778,10 @@
       "purpose": "Offline AVeriTeC dataset, rights-manifest, prediction and evaluation library.",
       "path_exception": true,
       "change_id": "CHG-073",
-      "status": "RESERVED_PENDING_OWNER_PR"
+      "status": "CREATED_PENDING_OWNER_PR",
+      "source_branch_commit": "779f16c4df907e0c297a1fe7d83e169cdc353a8a",
+      "blob_sha": "623290b72ff5873d941f3e7b95d05255fe34db3f",
+      "size_bytes": 20587
     },
     {
       "file_id": "012.19",
@@ -4706,7 +4791,10 @@
       "purpose": "CLI for AVeriTeC manifest creation, validation and evaluation.",
       "path_exception": true,
       "change_id": "CHG-073",
-      "status": "RESERVED_PENDING_OWNER_PR"
+      "status": "CREATED_PENDING_OWNER_PR",
+      "source_branch_commit": "779f16c4df907e0c297a1fe7d83e169cdc353a8a",
+      "blob_sha": "08a9dce0712d1ead83e7e84eb3e3b49fdcd623a4",
+      "size_bytes": 6084
     },
     {
       "file_id": "012.20",
@@ -4716,7 +4804,10 @@
       "purpose": "PowerShell 7 fail-closed offline AVeriTeC evaluation runner.",
       "path_exception": false,
       "change_id": "CHG-073",
-      "status": "RESERVED_PENDING_OWNER_PR"
+      "status": "CREATED_PENDING_OWNER_PR",
+      "source_branch_commit": "779f16c4df907e0c297a1fe7d83e169cdc353a8a",
+      "blob_sha": "e3da516925f9f905bece13a9e4fc7779ccb5b8d4",
+      "size_bytes": 5826
     },
     {
       "file_id": "012.21",
@@ -4726,7 +4817,10 @@
       "purpose": "Operator instructions, dataset rights and evaluation boundary for AVeriTeC adapter.",
       "path_exception": false,
       "change_id": "CHG-073",
-      "status": "RESERVED_PENDING_OWNER_PR"
+      "status": "CREATED_PENDING_OWNER_PR",
+      "source_branch_commit": "779f16c4df907e0c297a1fe7d83e169cdc353a8a",
+      "blob_sha": "b528c6e4c65e3c8bf65a2489a4aa9fa0799fd898",
+      "size_bytes": 5641
     },
     {
       "file_id": "009.33",
@@ -4736,7 +4830,10 @@
       "purpose": "Synthetic unit and negative tests for Item012 AVeriTeC evaluation adapter.",
       "path_exception": true,
       "change_id": "CHG-073",
-      "status": "RESERVED_PENDING_OWNER_PR"
+      "status": "CREATED_PENDING_OWNER_PR",
+      "source_branch_commit": "b73e959eed7b4ebb6874198d64e144ead8b4d3e3",
+      "blob_sha": "6b02e169dee9659079125aa477f9086e6a634291",
+      "size_bytes": 12043
     }
   ],
   "pending_merge_files": [
@@ -4929,5 +5026,5 @@
     }
   ],
   "last_change_id": "CHG-073",
-  "last_change_summary": "Reserve Item012 AVeriTeC adapter/runner/documentation IDs and Item009 synthetic test ID before publication; implementation remains candidate pending owner PRs."
+  "last_change_summary": "Register exact candidate blobs and owner-branch commits for the AVeriTeC Item012 adapter and Item009 synthetic test suite; all remain pending their owner PRs."
 }
