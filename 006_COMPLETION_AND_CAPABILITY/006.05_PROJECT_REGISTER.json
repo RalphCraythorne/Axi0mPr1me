@@ -60,8 +60,15 @@
       "path": "evidence/change_control/CHG-063-item-006-completion-capability.json",
       "path_exception": true,
       "status": "CHANGE_CONTROL_MANIFEST"
+    },
+    {
+      "file_id": "006.14",
+      "filename": "CHG-073-item-006-owner-authorization.json",
+      "path": "evidence/change_control/CHG-073-item-006-owner-authorization.json",
+      "path_exception": true,
+      "status": "CHANGE_CONTROL_MANIFEST"
     }
   ],
-  "status": "17_ITEM_LAYOUT_OWNER_FOLDER_AND_FILES_MOVED; CHG-063 MANIFEST FILE ID 006.13 REGISTERED; CONTENT REVIEW AND RECEIPT RECONCILIATION PENDING",
-  "last_change_id": "CHG-063"
+  "status": "OWNER_AUTHORIZATION_FOR_STAGE_H_RECORDED; PR AND MASTER REGISTER READBACK PENDING",
+  "last_change_id": "CHG-073"
 }
