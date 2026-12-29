@@ -535,7 +535,7 @@ class AVeriTeCAdapterTests(unittest.TestCase):
             }],
         }]), encoding="utf-8")
         predictions, predictions_hash = load_predictions(prediction_path, dataset)
-        with self.assertRaisesRegex(AVeriTeCError, "blank claim"):
+        with self.assertRaisesRegex(AVeriTeCError, "blank reference claim"):
             write_fever2025_submission(
                 dataset, predictions, self.root / "blank-claim-submission.csv"
             )
