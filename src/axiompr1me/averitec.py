@@ -251,7 +251,7 @@ def create_manifest(
         "source_url": SOURCE_URL,
         "source_commit": source_commit,
         "source_commit_verification": "OWNER_DECLARED_NOT_INDEPENDENTLY_VERIFIED",
-        "source_path": f"data/{split}.json",
+        "source_path": f"data/{split}{dataset.path.suffix or '.json'}",
         "license": LICENSE_ID,
         "use_restriction": USE_RESTRICTION,
         "dataset_filename": dataset.path.name,
@@ -292,7 +292,7 @@ def validate_manifest(
             raise AVeriTeCError(f"manifest field {key!r} must equal {expected!r}")
     if manifest.get("split") not in {"train", "dev", "test"}:
         raise AVeriTeCError("manifest split must be train, dev, or test")
-    if manifest.get("source_path") != f"data/{manifest['split']}.json":
+    if manifest.get("source_path") != f"data/{manifest['split']}{dataset.path.suffix or '.json'}":
         raise AVeriTeCError("manifest source_path does not match the declared split")
     if (
         not isinstance(manifest.get("dataset_release"), str)
@@ -772,9 +772,8 @@ def evidence_structure_status(prediction: dict[str, Any]) -> tuple[bool, str]:
                     return False, f"QUESTION_{question_index}_ANSWER_{answer_index}_INVALID"
                 if not isinstance(answer_text, str) or not answer_text.strip():
                     return False, f"QUESTION_{question_index}_ANSWER_{answer_index}_TEXT_MISSING"
-                if answer_url is not None or cached_url is not None:
-                    if not (_valid_http_url(answer_url) or _valid_http_url(cached_url)):
-                        return False, f"QUESTION_{question_index}_ANSWER_{answer_index}_URL_INVALID"
+                if not (_valid_http_url(answer_url) or _valid_http_url(cached_url)):
+                    return False, f"QUESTION_{question_index}_ANSWER_{answer_index}_URL_MISSING_OR_INVALID"
                 evidence_count += 1
         if evidence_count == 0:
             return False, "NO_QUESTION_ANSWER_EVIDENCE"
