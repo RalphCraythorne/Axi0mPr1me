@@ -1,6 +1,6 @@
 # FILE ID: NOT_NUMBERED — TEST_ONLY automation
 # CANONICAL FILENAME: phase2-testonly.yml
-# TITLE: Phase 2 isolated Windows/Linux test workflow
+# TITLE: Phase 2 isolated Windows-only test workflow
 # PURPOSE: Execute the existing Phase 2 TEST_ONLY package on clean hosted runners.
 # FILE TYPE / FORMAT: GitHub Actions YAML
 # VERSION: 1.1.0
@@ -22,7 +22,7 @@
 # GIT RELATIVE PATH: .github/workflows/phase2-testonly.yml
 # GIT COMMIT: Publication SHA recorded in Item 006 §2.30.
 # GIT PUBLICATION STATUS: Published and read-back verified on phase/02-record-ledger; commit history recorded in Item 006 §2.30.
-# DEPENDENCIES: GitHub-hosted Windows Server 2022 and Ubuntu 24.04; Python 3.11.9
+# DEPENDENCIES: GitHub-hosted Windows Server 2022; Python 3.11.9. Ubuntu: NOT_SUPPORTED by owner decision, not tested.
 # WHAT THIS FILE DOES: Runs hash-locked pytest, TEST_ONLY self-check and temporary SQLite demo.
 # WHAT EACH PART DOES: Uses immutable action commit pins; disables checkout token persistence; copies source to runner temp, builds venv, installs hash-locked wheels, runs separate checks and uploads reports.
 # FILES CREATED OR MODIFIED: .github/workflows/phase2-testonly.yml; phase2-testonly/requirements-test.txt; phase2-testonly/pyproject.toml
@@ -73,8 +73,7 @@ jobs:
       matrix:
         os:
           - windows-2022
-          - ubuntu-24.04
-
+        
     defaults:
       run:
         shell: pwsh

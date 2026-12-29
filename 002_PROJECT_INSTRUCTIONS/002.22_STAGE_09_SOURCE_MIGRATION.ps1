@@ -10,7 +10,7 @@
 # File identity: 002.22_STAGE_09_SOURCE_MIGRATION.ps1
 # Owner: Item 002 — item/002-project-instructions
 # Purpose: Validate Item014 source acceptance/rejection dispositions
-# Target: PowerShell 7; Windows and Ubuntu only.
+# Target: PowerShell 7; Windows only. Ubuntu: NOT_SUPPORTED by owner decision, not tested.
 
 [CmdletBinding()]
 param(

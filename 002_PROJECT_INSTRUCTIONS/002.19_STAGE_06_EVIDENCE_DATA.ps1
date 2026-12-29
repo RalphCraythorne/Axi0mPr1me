@@ -10,7 +10,7 @@
 # File identity: 002.19_STAGE_06_EVIDENCE_DATA.ps1
 # Owner: Item 002 — item/002-project-instructions
 # Purpose: Validate Items010–011 gate, ledger and data contracts
-# Target: PowerShell 7; Windows and Ubuntu only.
+# Target: PowerShell 7; Windows only. Ubuntu: NOT_SUPPORTED by owner decision, not tested.
 
 [CmdletBinding()]
 param(

@@ -10,7 +10,7 @@
 # File identity: 002.15_STAGE_02_FOUNDATION.ps1
 # Owner: Item 002 — item/002-project-instructions
 # Purpose: Verify Items000–006 and MSSV specification identities
-# Target: PowerShell 7; Windows and Ubuntu only.
+# Target: PowerShell 7; Windows only. Ubuntu: NOT_SUPPORTED by owner decision, not tested.
 
 [CmdletBinding()]
 param(

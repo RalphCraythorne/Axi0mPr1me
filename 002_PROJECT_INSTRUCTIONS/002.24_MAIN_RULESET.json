@@ -40,9 +40,6 @@
             "context": "Verify declared change and companion records"
           },
           {
-            "context": "PRIME STEST (ubuntu-latest)"
-          },
-          {
             "context": "PRIME STEST (windows-latest)"
           }
         ]

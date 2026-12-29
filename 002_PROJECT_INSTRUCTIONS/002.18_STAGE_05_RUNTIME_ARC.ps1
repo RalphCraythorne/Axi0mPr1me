@@ -10,7 +10,7 @@
 # File identity: 002.18_STAGE_05_RUNTIME_ARC.ps1
 # Owner: Item 002 — item/002-project-instructions
 # Purpose: Validate Items007–008 runtime and ARC contracts
-# Target: PowerShell 7; Windows and Ubuntu only.
+# Target: PowerShell 7; Windows only. Ubuntu: NOT_SUPPORTED by owner decision, not tested.
 
 [CmdletBinding()]
 param(

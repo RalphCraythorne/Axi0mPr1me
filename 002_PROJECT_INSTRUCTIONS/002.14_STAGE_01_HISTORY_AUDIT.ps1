@@ -10,7 +10,7 @@
 # File identity: 002.14_STAGE_01_HISTORY_AUDIT.ps1
 # Owner: Item 002 — item/002-project-instructions
 # Purpose: Find earliest invariant failure in main history
-# Target: PowerShell 7; Windows and Ubuntu only.
+# Target: PowerShell 7; Windows only. Ubuntu: NOT_SUPPORTED by owner decision, not tested.
 
 [CmdletBinding()]
 param(

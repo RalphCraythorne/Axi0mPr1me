@@ -10,7 +10,7 @@
 # File identity: 002.17_STAGE_04_CONTROLLED_ARTEFACTS.ps1
 # Owner: Item 002 — item/002-project-instructions
 # Purpose: Validate Item013 controlled artefacts
-# Target: PowerShell 7; Windows and Ubuntu only.
+# Target: PowerShell 7; Windows only. Ubuntu: NOT_SUPPORTED by owner decision, not tested.
 
 [CmdletBinding()]
 param(

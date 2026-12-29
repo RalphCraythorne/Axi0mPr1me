@@ -10,7 +10,7 @@
 # File identity: 002.21_STAGE_08_SEMANTIC_TESTER.ps1
 # Owner: Item 002 — item/002-project-instructions
 # Purpose: Validate Item009 semantic tester and requirement traceability
-# Target: PowerShell 7; Windows and Ubuntu only.
+# Target: PowerShell 7; Windows only. Ubuntu: NOT_SUPPORTED by owner decision, not tested.
 
 [CmdletBinding()]
 param(

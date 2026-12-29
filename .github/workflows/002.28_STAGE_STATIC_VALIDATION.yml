@@ -1,6 +1,6 @@
 # File identity: 002.28
 # Owner: Item 002 — item/002-project-instructions
-# Purpose: syntax/CLI checks and chronological history audit on Ubuntu and Windows.
+# Purpose: syntax/CLI checks and chronological history audit on Windows only. Ubuntu: NOT_SUPPORTED by owner decision, not tested.
 name: Item 002 stage static validation
 
 on:
@@ -53,7 +53,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest]
+        os: [windows-latest]
     runs-on: ${{ matrix.os }}
     steps:
       - name: Checkout complete history

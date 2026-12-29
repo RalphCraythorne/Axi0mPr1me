@@ -10,7 +10,7 @@
 # File identity: 002.20_STAGE_07_INTERFACES_MENU_ACTION.ps1
 # Owner: Item 002 — item/002-project-instructions
 # Purpose: Validate Items012,015 and 016 interfaces/menu/ACTION
-# Target: PowerShell 7; Windows and Ubuntu only.
+# Target: PowerShell 7; Windows only. Ubuntu: NOT_SUPPORTED by owner decision, not tested.
 
 [CmdletBinding()]
 param(
