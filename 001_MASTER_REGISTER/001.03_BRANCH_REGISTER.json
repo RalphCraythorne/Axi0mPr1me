@@ -29,7 +29,7 @@
     {
       "item": "001",
       "name": "item/001-master-register",
-      "head_sha": "357f2b356bb8acf1f38f57cdaab5bcd22108ce98",
+      "head_sha": "e4630ad23593355e23f4c1b3c204cabdd9442d17",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Global numbering, file/branch registers and old-to-new crosswalk",
@@ -101,7 +101,7 @@
     {
       "item": "009",
       "name": "item/009-semantic-tester",
-      "head_sha": "b73e959eed7b4ebb6874198d64e144ead8b4d3e3",
+      "head_sha": "0c2420992a1c8ad9a0aee5a4ff2dce205eb505ec",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Contracts, conformance, integration, STEST, security/recovery tests, traceability and qualification",
@@ -128,7 +128,7 @@
     {
       "item": "012",
       "name": "item/012-input-reasoning-workbench",
-      "head_sha": "779f16c4df907e0c297a1fe7d83e169cdc353a8a",
+      "head_sha": "5457566ed27815fe6d5b4b65f72514e23855ba86",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "API, CLI, adapters, observability, packaging and deployment",
@@ -455,7 +455,7 @@
     "owner_written_approval_required_for_history_rewrite": true
   },
   "current_snapshot": {
-    "captured_at_utc": "2026-12-29T01:43:16.096Z",
+    "captured_at_utc": "2026-12-29T01:46:39.813Z",
     "main_head_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
     "total_current_branches": 102,
     "target_item_branch_count": 17,
@@ -500,9 +500,9 @@
         "tag": "archive/main--0cb9250"
       }
     ],
-    "self_reference_note": "Item001 branch head in this snapshot is the parent of this 001.03 refresh commit; the final Item001 head is read back from GitHub after the commit.",
+    "self_reference_note": "Item001 branch head recorded here is the parent commit of this 001.03 refresh; final Item001 branch head is read back from GitHub after this commit.",
     "live_unique_head_commit_count": 88,
-    "live_readback_scope": "FULL_BRANCH_LIST_API_PAGES_1_AND_2; ALL_102_BRANCH_HEADS_READ_BACK",
+    "live_readback_scope": "FULL_BRANCH_LIST_API_PAGES_1_AND_2; ALL_CURRENT_BRANCH_HEADS_READ_BACK",
     "stage_b_comparison_note": "Stage B receipt and tag-comparison fields retained as historical 2026-12-28 evidence; archive-tag reassessment is not performed by this PR."
   },
   "current_branches": [
@@ -565,7 +565,7 @@
     },
     {
       "name": "item/001-master-register",
-      "head_sha": "357f2b356bb8acf1f38f57cdaab5bcd22108ce98",
+      "head_sha": "e4630ad23593355e23f4c1b3c204cabdd9442d17",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -869,7 +869,7 @@
     },
     {
       "name": "item/009-semantic-tester",
-      "head_sha": "b73e959eed7b4ebb6874198d64e144ead8b4d3e3",
+      "head_sha": "0c2420992a1c8ad9a0aee5a4ff2dce205eb505ec",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -983,7 +983,7 @@
     },
     {
       "name": "item/012-input-reasoning-workbench",
-      "head_sha": "779f16c4df907e0c297a1fe7d83e169cdc353a8a",
+      "head_sha": "5457566ed27815fe6d5b4b65f72514e23855ba86",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -14025,13 +14025,11 @@
     "branch_count": 102,
     "permanent_item_branch_count": 17,
     "non_target_branch_count": 84,
-    "changed_branch_head_count": 5,
+    "changed_branch_head_count": 3,
     "changed_branch_names": [
       "item/001-master-register",
-      "item/006-completion-and-capability",
       "item/009-semantic-tester",
-      "item/012-input-reasoning-workbench",
-      "main"
+      "item/012-input-reasoning-workbench"
     ],
     "added_branch_count": 3,
     "added_branch_names": [
@@ -14040,7 +14038,7 @@
       "work/item-015/project-program-menus-20261229"
     ],
     "removed_branch_count": 0,
-    "captured_at_utc": "2026-12-29T01:43:16.097Z",
+    "captured_at_utc": "2026-12-29T01:46:39.813Z",
     "exact_live_api_readback": true,
     "stage_b_tag_reassessment": "NOT_PERFORMED; prior Stage B tag evidence retained as historical"
   },
