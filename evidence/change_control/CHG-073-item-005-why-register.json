@@ -111,7 +111,7 @@
     "semantic_evidence_adequacy": "NOT_ASSESSED",
     "verified1": "NOT_QUALIFIED",
     "production": "NOT_QUALIFIED",
-    "repository_change_control": "PENDING_POST_MERGE_EXACT_HEAD_CI",
+    "repository_change_control": "PASS_EXACT_HEAD_RUN_52433976788",
     "independent_review": "NOT_RECORDED",
     "merge": "NOT_MERGED",
     "base_alignment": {
@@ -126,7 +126,9 @@
       "status": "FAIL",
       "cause": "The branch had diverged from current main after PR #189 merged; push workflow used merge-base 5e1594 while the manifest still declared the older PR base f03d2.",
       "correction": "Merge current main into the Item005 branch, then pin base_commit to current main and declare the exact six-path post-merge diff."
-    }
+    },
+    "follow_up_pr": "203_OPEN_DRAFT_PENDING_INDEPENDENT_REVIEW",
+    "pr189": "MERGED_2026-12-29T02:26:48Z"
   },
   "side_effects": [
     "Adds CHG-073 to the central Item005 change-ID allocator.",
@@ -135,7 +137,8 @@
     "Reconciles the Item005 local project register to the Item001 global file-ID assignments.",
     "Retains CHG-050 as a historical record and makes this CHG-073 manifest the sole active PR manifest for this branch.",
     "Keeps the licensed dataset outside Git and records receipt-only workflow artifacts.",
-    "Merges current main into the permanent Item005 branch with a non-force two-parent commit; no main-branch mutation is performed."
+    "Merges current main into the permanent Item005 branch with a non-force two-parent commit; no main-branch mutation is performed.",
+    "Post-merge Item005 follow-up is published as draft PR #203; PR #189 remains merged and closed."
   ],
   "limitations": [
     "The owner states separate dataset permission has been granted; the rights-holder instrument and scope are not present in the repository and have not been independently inspected. CI use was non-commercial under the published CC BY-NC 4.0 terms.",
@@ -144,7 +147,7 @@
     "Official benchmark scores are NOT_CALCULATED; semantic evidence adequacy is NOT_ASSESSED.",
     "VERIFIED1 and production qualification remain NOT_QUALIFIED.",
     "Linked PRs #197, #198, #199 and #200 remain open; independent review and post-merge read-back remain outstanding.",
-    "PR #189 is already merged and remains closed; this post-merge CHG-073 register/log correction requires a new follow-up PR after branch-base alignment."
+    "Item005 follow-up PR #203 is open draft; independent review and merge are outstanding."
   ],
   "file_ids": {
     "005.04": {
@@ -178,5 +181,15 @@
   },
   "file_id": "005.34",
   "owner_item": "005",
-  "owner_branch": "item/005-change-and-review-control"
+  "owner_branch": "item/005-change-and-review-control",
+  "pull_request": {
+    "number": 203,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/203",
+    "state": "OPEN",
+    "draft": true,
+    "base": "main",
+    "base_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+    "branch": "item/005-change-and-review-control",
+    "head_before_manifest_update": "0ceabaea440e1917f95d3bd4538124fbb2a2497d"
+  }
 }
