@@ -59,6 +59,13 @@
       "path": "evidence/change_control/CHG-076-item-005-allocator-update.json",
       "path_exception": true,
       "status": "ACTIVE_PR_CHANGE_CONTROL_MANIFEST; CHG-076"
+    },
+    {
+      "file_id": "005.36",
+      "filename": "CHG-077-item-005-ubuntu-linux-test-disposition.json",
+      "path": "evidence/change_control/CHG-077-item-005-ubuntu-linux-test-disposition.json",
+      "path_exception": true,
+      "status": "OPEN_DRAFT_PR_217"
     }
   ],
   "status": "CHG-076_ALLOCATOR_PR214_MERGED; CHG-076_PLAN_PR213_MERGED; CHG-064_PR211_MERGED; CHG-075_PR207_MERGED; CHG-073_PR206_AND_PR215_OPEN_SUBPRS; STAGEI_PARTIAL_FAILURES_RECORDED",
