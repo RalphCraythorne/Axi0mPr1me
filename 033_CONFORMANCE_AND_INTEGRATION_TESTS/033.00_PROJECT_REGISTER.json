@@ -1,37 +1,61 @@
 {
-  "item": "033",
-  "name": "CONFORMANCE_AND_INTEGRATION_TESTS",
-  "branch": "item/033-conformance-and-integration-tests",
-  "folder": "CONFORMANCE_AND_INTEGRATION_TESTS",
-  "ownership_rule": "Only this branch owns Item 033 files.",
-  "purpose": "One traceable conformance and integration test suite with test type labels.",
-  "subfolder_policy": "Plain grouping names only; every file inside the subfolder still has an item-specific file ID registered in 001.02.",
-  "file_identifier_rule": "033.FF — two-digit serial while below 100 files; never reused",
-  "planned_files": [
+  "schema_id": "AXIOMPRIME-ITEM-009-CONFORMANCE-TEST-REGISTER",
+  "schema_version": "1.0.0",
+  "file_id": "009.09",
+  "canonical_path": "033_CONFORMANCE_AND_INTEGRATION_TESTS/033.00_PROJECT_REGISTER.json",
+  "item": "009",
+  "name": "SEMANTIC_TESTER",
+  "subregister_name": "CONFORMANCE_AND_INTEGRATION_TESTS",
+  "branch": "item/009-semantic-tester",
+  "folder": "033_CONFORMANCE_AND_INTEGRATION_TESTS",
+  "folder_status": "LEGACY_GROUPING_PATH_PENDING_ITEM009_FOLDER_RECONCILIATION",
+  "ownership_rule": "Item009 owns semantic, unit, conformance and integration tests. Tests for Item012 implementation remain on this branch; implementation source remains on Item012 branch.",
+  "purpose": "Traceable tests and negative conformance cases for PRIME and supported adapters.",
+  "subfolder_policy": "Plain grouping names only; each concrete file has one Item009 file ID registered in 001.02.",
+  "file_identifier_rule": "009.FF — two-digit serial while below 100; never reused.",
+  "registered_files": [
     {
-      "file_id": "033.01",
-      "filename": "TEST_STRATEGY.md",
-      "path_exception": false,
-      "status": "PLANNED"
+      "file_id": "009.01",
+      "path": "tests/test_phase1.py",
+      "purpose": "Phase 1 package tests",
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true
     },
     {
-      "file_id": "033.02",
-      "filename": "REQUIREMENT_TRACEABILITY.csv",
-      "path_exception": false,
-      "status": "PLANNED"
-    },
-    {
-      "file_id": "033.03",
-      "filename": "test_phase1.py",
-      "path_exception": true,
-      "status": "PLANNED"
-    },
-    {
-      "file_id": "033.04-NN",
-      "filename": "TEST_MODULE_AND_REQUIREMENT_GROUP_FILES/",
-      "path_exception": false,
-      "status": "ALLOCATE_UNIQUE_ID_FOR_EACH_CONCRETE_FILE"
+      "file_id": "009.33",
+      "path": "tests/test_averitec_adapter.py",
+      "purpose": "Synthetic unit and negative tests for Item012 AVeriTeC evaluation adapter",
+      "status": "IMPLEMENTATION_CANDIDATE_PENDING_PR",
+      "path_exception": true
     }
   ],
-  "status": "NOT_STARTED — see Item 006 master TODO."
+  "related_registered_files": [
+    {
+      "file_id": "009.10",
+      "path": "033_PRIME_STEST_RECEIPT_VERIFIER_MSSV2.py",
+      "status": "CANONICAL_REGISTERED"
+    },
+    {
+      "file_id": "009.11",
+      "path": "034_PRIME_STEST_SUITE_README_MSSV2.md",
+      "status": "CANONICAL_REGISTERED"
+    },
+    {
+      "file_id": "009.13",
+      "path": "035_PRIME_STEST_UNIT_TESTS_MSSV2.py",
+      "status": "CANONICAL_REGISTERED"
+    },
+    {
+      "file_id": "009.15",
+      "path": "036_PRIME_STEST_FIXTURE_ADAPTERS_MSSV2.py",
+      "status": "CANONICAL_REGISTERED"
+    }
+  ],
+  "test_policy": [
+    "Use synthetic fixtures for adapter unit tests; do not bundle the licensed AVeriTeC dataset.",
+    "Dataset execution and benchmark runs require the separately recorded OWNER-0004 approval and rights manifest.",
+    "Evidence semantic adequacy is not inferred from structural field presence.",
+    "Anything not executed remains NOT_TESTED."
+  ],
+  "status": "PARTIAL — existing test artefacts are registered; AVeriTeC adapter tests are candidate pending PR, independent review and cross-platform execution."
 }
