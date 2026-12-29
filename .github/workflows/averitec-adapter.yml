@@ -1,6 +1,7 @@
 # FILE ID: 009.34 — workflow path allocation pending Item001 register.
 # OWNER: Item 009 — item/009-semantic-tester
-# PURPOSE: Reproducible synthetic tests and PowerShell parser check for the AVeriTeC adapter.
+# PURPOSE: Reproducible synthetic tests, PowerShell checks and pinned 2023 dataset validation.
+# CHG-073: Final rerun after preserving source blank-claim and blank-question anomalies.
 # SECURITY: Downloads only the pinned official 2023 train/dev JSON splits; no credentials, model calls or package installation. Dataset copies are ephemeral and receipts only are retained.
 name: AVeriTeC adapter conformance
 
