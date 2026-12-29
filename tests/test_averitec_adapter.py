@@ -16,7 +16,7 @@
 # INPUTS/OUTPUTS: Synthetic temporary JSON fixtures; no real dataset or network access.
 # DEPENDENCIES: Python 3.11+ standard library unittest.
 # CREATED: 2026-12-29; Africa/Johannesburg.
-# TESTS: 23/23 PASS locally; Windows/Ubuntu CI NOT_TESTED.
+# TESTS: 33 synthetic tests planned; exact-head Windows/Ubuntu CI NOT_TESTED for this revision.
 # -----------------------------------------------------------------------------
 from __future__ import annotations
 
@@ -69,6 +69,12 @@ class AVeriTeCAdapterTests(unittest.TestCase):
         )
         self.assertEqual(checked["split"], "dev")
         self.assertEqual(len(self.dataset.claims), 2)
+
+    def test_manifest_records_pinned_blob_without_claiming_commit_signature(self):
+        self.assertEqual(
+            self.manifest["source_commit_verification"],
+            "SOURCE_COMMIT_PINNED; FILE_GIT_BLOB_SHA1_VERIFIED; COMMIT_SIGNATURE_NOT_VERIFIED",
+        )
 
     def test_rights_acceptance_is_mandatory(self):
         with self.assertRaisesRegex(AVeriTeCError, "explicit acceptance"):
