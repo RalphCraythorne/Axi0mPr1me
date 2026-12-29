@@ -304,6 +304,16 @@
         "name": "FEVER 2025 blind-test download and JSONL validation",
         "status": "NOT_TESTED",
         "detail": "No 2025 dataset bytes downloaded; workflow must list first, select exactly one candidate or require explicit FileId, validate schema/hash, and remove temporary bytes."
+      },
+      {
+        "name": "FEVER 2025 Drive folder discovery",
+        "status": "PASS",
+        "detail": "Windows and Ubuntu both listed official folder; exactly one JSON candidate test_2025.json with Drive ID 1nmFqCWJ--bXCgmV0aVU9H6JuOZsDWPaW and one knowledge-store archive candidate; no archive downloaded."
+      },
+      {
+        "name": "FEVER 2025 dataset download",
+        "status": "PARTIAL",
+        "detail": "Windows passed; Ubuntu failed because gdown was given a bare file ID and returned without creating the temp file. Downloader corrected to use https://drive.google.com/uc?id=<exact-file-id>; rerun pending."
       }
     ],
     "follow_up": "Header-only source revision is included in this commit and will be tested on its exact resulting source commit before changing the overall adapter status to PASS.",
@@ -405,7 +415,7 @@
     "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md": "830e12cccb7ae1fa271a39e4dfb46c9c0ec8ffc1",
     "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1": "ed1cc24b10e4993b2bce199086a66d10a2d05f3a",
     "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json": "5efea66a01b6f8af2d20efb6c6409db9a5ee38eb",
-    "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1": "9a95669bdeb5fdc37c614e610885a835b59e1afd"
+    "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1": "d438b832a965e0a600ecee85e3d532804bcc02cb"
   },
   "manifest_self_reference_note": "candidate_branch_head identifies the exact source code commit before metadata-only README/register/manifest refreshes. The Drive downloader is not yet executed on this exact source; final branch head is read back after commit.",
   "tested_source_commit": "NOT_TESTED_ON_EXACT_CURRENT_HEAD",
@@ -418,7 +428,7 @@
     "legacy_traxiom_ollama_verifier": "NOT_REUSED; external LLM stance generation conflicts with PRIME truth-authority boundary"
   },
   "tested_source_blob_sha": "NOT_TESTED",
-  "last_change_summary": "Align CHG-073 security finding with official task-linked Google Drive acquisition; no HF credential path is used.",
+  "last_change_summary": "Remediate Ubuntu gdown download by passing an explicit Google Drive uc?id URL; exact cross-platform rerun pending.",
   "dataset_2025_download": {
     "script_file_id": "012.24",
     "script_path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
@@ -428,12 +438,18 @@
     "authentication": "PUBLIC_LINK; NO_CREDENTIALS",
     "gdown_version": "7.0.1",
     "selection_policy": "LIST_ONLY_FIRST; DOWNLOAD_ONLY_EXACTLY_ONE_JSON_OR_JSONL_CANDIDATE; OTHERWISE REQUIRE_EXPLICIT_FILE_ID",
-    "status": "NOT_TESTED",
+    "status": "PARTIAL_WINDOWS_PASS_UBUNTU_FAIL_REMEDIATION_COMMITTED",
     "knowledge_store": "INVENTORY_METADATA_ONLY; NO_ARCHIVE_DOWNLOAD_OR_EXTRACTION",
     "dataset_bytes_downloaded": false,
     "noncommercial_license_acceptance_required": true,
     "commercial_use": "NOT_CLEARED",
-    "owner_separate_permission": "ASSERTED; INSTRUMENT_NOT_INDEPENDENTLY_INSPECTED"
+    "owner_separate_permission": "ASSERTED; INSTRUMENT_NOT_INDEPENDENTLY_INSPECTED",
+    "selected_file_id": "1nmFqCWJ--bXCgmV0aVU9H6JuOZsDWPaW",
+    "selected_file_name": "test_2025.json",
+    "knowledge_store_candidate_id": "1XhoVymkmEaHynTlXHxlgA057ib8V5Hp-",
+    "knowledge_store_download_status": "NOT_DOWNLOADED",
+    "source_checksum_status": "NOT_PUBLISHED_IN_FOLDER_LISTING",
+    "downloaded_bytes_retained": false
   },
   "follow_up": "Item009 PR #199 must pin the exact merged Item012 commit, install gdown==7.0.1, run -ListOnly against the official Drive folder on Windows and Ubuntu, download only when exactly one test JSON/JSONL candidate exists (otherwise require an explicit FileId), validate SHA-256/size/claim IDs/unlabelled status, retain metadata-only receipts and remove dataset bytes. The knowledge store remains inventory-only.",
   "external_data_sources": [
