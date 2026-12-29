@@ -39,5 +39,14 @@
       "status": "ALLOCATE_UNIQUE_ID_FOR_EACH_CONCRETE_FILE"
     }
   ],
-  "status": "NOT_STARTED — see Item 006 master TODO."
+  "status": "NOT_STARTED — see Item 006 master TODO.",
+  "canonical_files": [
+    {
+      "file_id": "014.08",
+      "filename": "CHG-084-item-014-platform-test-plan.json",
+      "path": "evidence/change_control/CHG-084-item-014-platform-test-plan.json",
+      "path_exception": true,
+      "status": "CHANGE_CONTROL_MANIFEST"
+    }
+  ]
 }
