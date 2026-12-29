@@ -144,5 +144,5 @@
     }
   ],
   "last_change_id": "CHG-079",
-  "last_change_summary": "Windows-only AVeriTeC and STEST test scope; historical Ubuntu/Windows run results remain unchanged; Ubuntu: NOT_SUPPORTED by owner decision, not tested."
+  "last_change_summary": "Windows-only AVeriTeC and STEST test scope. Legacy Ubuntu menu runner retained as a removal candidate pending owner approval; historical Ubuntu/Windows results unchanged."
 }

@@ -17,7 +17,8 @@
     "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
     "006_COMPLETION_AND_CAPABILITY/006.07_MASTER_TODO_LIST.md",
     ".github/workflows/averitec-adapter.yml",
-    "evidence/change_control/CHG-079-item-009-platform-test-disposition.json"
+    "evidence/change_control/CHG-079-item-009-platform-test-disposition.json",
+    "menu_router_tests/menu/009.42_RUN_MENU_TESTS.sh"
   ],
   "companion_record_matrix": {
     "000": {
@@ -149,6 +150,13 @@
           "tests/test_averitec_adapter.py"
         ],
         "mapping_status": "The adapter test remains Windows-only for exact-head CI; Ubuntu is explicitly unsupported for testing."
+      },
+      {
+        "requirement_id": "REQ-0063",
+        "files": [
+          "menu_router_tests/menu/009.42_RUN_MENU_TESTS.sh"
+        ],
+        "mapping_status": "Legacy Ubuntu runner is retained as a removal candidate only; no Ubuntu test execution is required or claimed."
       }
     ]
   },
@@ -170,7 +178,8 @@
     "The #206 Ubuntu downloader defect remains KNOWN_ISSUE and unfixed.",
     "Stage I Linux Docker --network none sandbox and Ubuntu runner remain unchanged.",
     "Linux host detection remains a runtime display capability; no Linux test is claimed.",
-    "No files deleted."
+    "No files deleted.",
+    "Legacy Ubuntu menu runner 009.42 is retained as a removal candidate; no deletion or behavior change is made."
   ],
   "limitations": [
     "No Ubuntu/Linux test evidence is produced or required.",
