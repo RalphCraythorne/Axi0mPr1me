@@ -54,7 +54,7 @@
       "status": "ACTIVE_PR_CHANGE_CONTROL_MANIFEST"
     }
   ],
-  "status": "CHG-073_POST_MERGE_WHY_AND_APPEND_ONLY_LOG_RECONCILED; PR203_OPEN_DRAFT; REPOSITORY_CHANGE_CONTROL_PASS_ON_PRECEDING_HEAD; POST_MERGE_READBACK_PENDING",
+  "status": "CHG-073_POST_MERGE_WHY_AND_APPEND_ONLY_LOG_RECONCILED; PR206_OPEN_DRAFT; PR203_CLOSED_UNMERGED_STALE_BASE; REPOSITORY_CHANGE_CONTROL_PENDING_NEW_PR",
   "legacy_source_files": [
     {
       "file_id": "005.12",
@@ -90,14 +90,27 @@
     "verified1": "NOT_QUALIFIED"
   },
   "active_change_control_pr": {
-    "number": 203,
-    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/203",
-    "state": "OPEN_DRAFT",
+    "number": 206,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/206",
+    "state": "OPEN_DRAFT_PENDING_BASE_REFRESH_VERIFICATION",
     "base": "main",
     "base_sha": "858b70f250e1da731d749a8a1cbddb606412c673",
     "branch": "item/005-change-and-review-control",
     "change_id": "CHG-073",
+    "replaced_pr": 203,
     "independent_review": "PENDING",
     "merge": "NOT_MERGED"
-  }
+  },
+  "previous_change_control_prs": [
+    {
+      "number": 189,
+      "status": "MERGED",
+      "merged_at": "2026-12-29T02:26:48Z"
+    },
+    {
+      "number": 203,
+      "status": "CLOSED_UNMERGED",
+      "reason": "PR event used stale base SHA 2b4359 after main had advanced to 858b70; push event passed at the aligned merge base. Replaced by PR206 with a fresh base snapshot."
+    }
+  ]
 }
