@@ -572,8 +572,10 @@ def load_dataset(path: str | Path) -> Dataset:
     data_quality_warnings: list[str] = []
     for index, item in enumerate(raw_claims):
         claim_text = item.get("claim")
-        if not isinstance(claim_text, str) or not claim_text.strip():
-            raise AVeriTeCError(f"claim at index {index} has no non-empty 'claim' text")
+        if not isinstance(claim_text, str):
+            raise AVeriTeCError(f"claim at index {index}: claim text must be a string")
+        if not claim_text.strip():
+            data_quality_warnings.append(f"BLANK_CLAIM_TEXT:claim_index={index}")
         if label_presence[index]:
             canonical_label(item.get("label"))
 
@@ -810,6 +812,10 @@ def write_fever2025_submission(
                 claim_id = prediction.get("claim_id", dataset.claim_ids[index])
                 if str(claim_id) != dataset.claim_ids[index]:
                     raise AVeriTeCError(f"submission claim_id mismatch at index {index}")
+                if not isinstance(reference.get("claim"), str) or not reference["claim"].strip():
+                    raise AVeriTeCError(
+                        f"cannot export claim {dataset.claim_ids[index]} with blank reference claim text"
+                    )
                 claim_text = prediction.get("claim", reference["claim"])
                 if claim_text != reference["claim"]:
                     raise AVeriTeCError(f"submission claim text mismatch at index {index}")
@@ -917,6 +923,10 @@ def evaluate(
     ):
         raise AVeriTeCError(
             "reference dataset is unlabelled; use export-2025 to create a submission, not evaluate to calculate accuracy"
+        )
+    if any(warning.startswith("BLANK_CLAIM_TEXT:") for warning in dataset.data_quality_warnings):
+        raise AVeriTeCError(
+            "reference dataset contains a blank claim; evaluation is blocked until the official source record is corrected or excluded by an organiser-approved rule"
         )
     report, rows = _evaluate_labelled_reference_dataset(
         dataset, predictions, predictions_hash, manifest
