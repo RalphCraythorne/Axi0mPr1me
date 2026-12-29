@@ -1,0 +1,84 @@
+# FILE ID: 009.34 — workflow path allocation pending Item001 register.
+# OWNER: Item 009 — item/009-semantic-tester
+# PURPOSE: Reproducible synthetic tests and PowerShell parser check for the AVeriTeC adapter.
+# SECURITY: No external dataset, credentials, network calls or package installation.
+name: AVeriTeC adapter conformance
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "src/axiompr1me/averitec.py"
+      - "src/axiompr1me/averitec_cli.py"
+      - "tests/test_averitec_adapter.py"
+      - "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1"
+      - ".github/workflows/averitec-adapter.yml"
+  push:
+    branches: [main]
+    paths:
+      - "src/axiompr1me/averitec.py"
+      - "src/axiompr1me/averitec_cli.py"
+      - "tests/test_averitec_adapter.py"
+      - "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1"
+      - ".github/workflows/averitec-adapter.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: averitec-adapter-\${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  synthetic-tests:
+    name: Synthetic tests (\${{ matrix.os }})
+    runs-on: \${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Compile Python source and tests
+        run: python -B -m compileall -q src tests
+
+      - name: Run isolated synthetic unit tests
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE 'src')
+          $env:PYTHONDONTWRITEBYTECODE = '1'
+          $env:PYTHONNOUSERSITE = '1'
+          python -B -m unittest discover -s tests -p test_averitec_adapter.py -v
+          if ($LASTEXITCODE -ne 0) { throw "AVeriTeC synthetic unit suite failed: $LASTEXITCODE" }
+
+      - name: Validate CLI entry point
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE 'src')
+          python -B -m axiompr1me.averitec_cli --help
+          if ($LASTEXITCODE -ne 0) { throw "AVeriTeC CLI help failed: $LASTEXITCODE" }
+
+      - name: Parse PowerShell 7 runner
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $script = Join-Path $env:GITHUB_WORKSPACE '031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1'
+          $tokens = $null
+          $errors = $null
+          [System.Management.Automation.Language.Parser]::ParseFile($script, [ref]$tokens, [ref]$errors) | Out-Null
+          if ($errors.Count -gt 0) {
+            $errors | ForEach-Object { Write-Error $_.Message }
+            throw 'PowerShell parser rejected the AVeriTeC runner.'
+          }
+          Write-Output 'AVERITEC_POWERSHELL_PARSE=PASS'
