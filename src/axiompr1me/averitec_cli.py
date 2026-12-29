@@ -36,6 +36,7 @@ from .averitec import (
     load_predictions,
     validate_manifest,
     write_evaluation,
+    write_fever2025_submission,
 )
 
 EXIT_OK = 0
@@ -69,6 +70,13 @@ def _parser() -> argparse.ArgumentParser:
     run.add_argument("--predictions", required=True)
     run.add_argument("--output-dir", required=True)
     run.add_argument("--accept-noncommercial-license", action="store_true")
+
+    export_2025 = sub.add_parser("export-2025", allow_abbrev=False)
+    export_2025.add_argument("--dataset", required=True)
+    export_2025.add_argument("--manifest", required=True)
+    export_2025.add_argument("--predictions", required=True)
+    export_2025.add_argument("--output", required=True)
+    export_2025.add_argument("--accept-noncommercial-license", action="store_true")
     return parser
 
 
@@ -81,9 +89,12 @@ def main(argv: list[str] | None = None) -> int:
             ensure_external_to_repository(args.output, repository_root)
         else:
             ensure_external_to_repository(args.manifest, repository_root)
-        if args.command == "evaluate":
+        if args.command in {"evaluate", "export-2025"}:
             ensure_external_to_repository(args.predictions, repository_root)
+        if args.command == "evaluate":
             ensure_external_to_repository(args.output_dir, repository_root)
+        if args.command == "export-2025":
+            ensure_external_to_repository(args.output, repository_root)
         if args.command == "create-manifest" and not args.accept_noncommercial_license:
             raise AVeriTeCError(
                 "BLOCKED: explicit acceptance of the CC BY-NC 4.0 non-commercial restriction is required"
@@ -131,6 +142,18 @@ def main(argv: list[str] | None = None) -> int:
             return EXIT_OK
 
         predictions, predictions_hash = load_predictions(args.predictions, dataset)
+        if args.command == "export-2025":
+            output = write_fever2025_submission(dataset, predictions, args.output)
+            print(json.dumps({
+                "status": "FEVER_2025_SUBMISSION_CSV_CREATED",
+                "output": str(output),
+                "dataset_sha256": dataset.sha256,
+                "predictions_sha256": predictions_hash,
+                "rows": len(predictions),
+                "columns": ["id", "claim", "evi", "label"],
+                "official_ev2r_score": "NOT_CALCULATED",
+            }, sort_keys=True))
+            return EXIT_OK
         report, rows = evaluate(dataset, predictions, predictions_hash, manifest)
         report_path, review_path = write_evaluation(args.output_dir, report, rows)
         print(json.dumps({
