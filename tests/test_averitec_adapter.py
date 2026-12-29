@@ -376,7 +376,7 @@ class AVeriTeCAdapterTests(unittest.TestCase):
         self.assertEqual(rows[0]["label"], "Not Enough Evidence")
         self.assertEqual(
             rows[0]["evi"],
-            "What is known?\\t\\t\\nNo sufficient evidence.",
+            "What is known?\t\t\nNo sufficient evidence.",
         )
         with self.assertRaisesRegex(AVeriTeCError, "refusing to overwrite"):
             write_fever2025_submission(dataset, predictions, submission_path)
