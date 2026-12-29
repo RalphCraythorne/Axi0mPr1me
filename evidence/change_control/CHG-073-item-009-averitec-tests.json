@@ -237,9 +237,9 @@
       }
     ],
     "latest_run": {
-      "id": 52436407624,
-      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52436407624",
-      "head_sha": "b6bb9d2360a49175baa9b3e212c9dc8b7a4b5591",
+      "id": 52436636447,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52436636447",
+      "head_sha": "d4413f4cd63d11b6ad15ce7faa230b8f54649c3a",
       "tests": 50,
       "platforms": {
         "ubuntu": "PASS",
@@ -249,11 +249,11 @@
       "source_dependency_merge_commit": "543a2a25e37063274e8d38c7220f8763f87ba474"
     },
     "repository_change_control": {
-      "status": "FAIL_PREVIOUS_METADATA_HEAD",
-      "run_id": 52436407611,
-      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52436407611",
-      "tested_head": "b6bb9d2360a49175baa9b3e212c9dc8b7a4b5591",
-      "detail": "Failed only because the manifest used unsupported companion status UPDATED_PENDING_PR_MERGE for Item009. This correction changes it to the supported status UPDATED; the new exact-head run must pass."
+      "status": "PASS",
+      "run_id": 52436636451,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52436636451",
+      "tested_head": "d4413f4cd63d11b6ad15ce7faa230b8f54649c3a",
+      "detail": "Exact-head PR change-control passed after Item009 companion status was corrected to the supported value UPDATED."
     },
     "base_alignment": {
       "main_head_merged": "543a2a25e37063274e8d38c7220f8763f87ba474",
@@ -263,16 +263,16 @@
       "purpose": "Align Item009 change-control manifest to current main after Item012 follow-up PR #204 merged."
     },
     "previous_successful_run": {
-      "id": 52435647888,
+      "id": 52436407624,
       "result": "PASS",
       "tests": 50,
       "platforms": {
         "ubuntu": "PASS",
         "windows": "PASS"
       },
-      "tested_pr_head": "f552e7add16ada0f862d69372e00ae6cbaf3c106",
+      "tested_pr_head": "b6bb9d2360a49175baa9b3e212c9dc8b7a4b5591",
       "item012_source_commit": "ddffce0ad00c321d88ae9f982ec90e98a09c2b2c",
-      "note": "Earlier exact-head pass; superseded by latest exact-head run 52436407624."
+      "note": "Earlier exact-head run; latest is 52436636447."
     }
   },
   "side_effects": [
@@ -302,13 +302,13 @@
   },
   "test_method_count": 50,
   "item012_source_dependency_commit": "ddffce0ad00c321d88ae9f982ec90e98a09c2b2c",
-  "manifest_parent_commit": "b6bb9d2360a49175baa9b3e212c9dc8b7a4b5591",
-  "manifest_self_reference_note": "The code/test/workflow and data-validation evidence are unchanged. This metadata-only commit corrects the Item009 companion status and records the preceding change-control failure accurately; the new exact head must pass change-control before merge.",
-  "candidate_branch_head": "b6bb9d2360a49175baa9b3e212c9dc8b7a4b5591",
+  "manifest_parent_commit": "d4413f4cd63d11b6ad15ce7faa230b8f54649c3a",
+  "manifest_self_reference_note": "The exact Item009 code/test/workflow head d4413f passed the 50-test and 2023/2025 data-conformance workflow in run 52436636447 and repository change-control in run 52436636451. This final manifest-only commit updates verification metadata; code/test/workflow/receipt/project-register blobs remain unchanged and the new commit will receive its own change-control check.",
+  "candidate_branch_head": "d4413f4cd63d11b6ad15ce7faa230b8f54649c3a",
   "ci_evidence": {
-    "run_id": 52436407624,
-    "run_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52436407624",
-    "tested_pr_head": "b6bb9d2360a49175baa9b3e212c9dc8b7a4b5591",
+    "run_id": 52436636447,
+    "run_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52436636447",
+    "tested_pr_head": "d4413f4cd63d11b6ad15ce7faa230b8f54649c3a",
     "workflow_blob_sha": "a72c4283d8b589c9a06895b87d55c984388e7629",
     "test_file_blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
     "item012_source_commit": "ddffce0ad00c321d88ae9f982ec90e98a09c2b2c",
@@ -329,14 +329,14 @@
     "knowledge_store_download": "NOT_DOWNLOADED",
     "artifacts": [
       {
-        "id": 18109203012,
+        "id": 18109901232,
         "name": "averitec-2023-2025-data-verification-receipts-windows-latest",
-        "sha256": "4ecc8ceaf1559b71d8035e31a69ce4b769f2cee286ede9c9c4769da9f3d4436d"
+        "sha256": "f3ca0b6c2274dda7ba71728661bfd37396633ea6a43e84474dfa56c6b84f38bb"
       },
       {
-        "id": 18107689626,
+        "id": 18109082187,
         "name": "averitec-2023-2025-data-verification-receipts-ubuntu-latest",
-        "sha256": "aeb7c96368a5f7e64e066ace0782229bde95f8091ad090f4a1b1abef85e951ce"
+        "sha256": "61c3a45c776d3405d6d79f4d241b947d2472899f9001b0e3cb65b765103a8909"
       }
     ]
   },
@@ -352,7 +352,7 @@
     "branch": "item/009-semantic-tester",
     "head_before_manifest_update": "f552e7add16ada0f862d69372e00ae6cbaf3c106"
   },
-  "last_change_summary": "Corrected unsupported Item009 companion status in CHG-073 manifest and recorded the prior exact-head change-control failure accurately; rerun pending.",
+  "last_change_summary": "Recorded exact-head conformance PASS (run 52436636447) and exact-head change-control PASS (run 52436636451) after correcting the Item009 companion status.",
   "dataset_2025_download": {
     "source_folder_id": "1DzcJogH3592Ibv19uFWUI84FpbL7NCcC",
     "source_file_id": "1nmFqCWJ--bXCgmV0aVU9H6JuOZsDWPaW",
@@ -373,5 +373,5 @@
     "commercial_use": "NOT_CLEARED",
     "owner_separate_permission": "ASSERTED; INSTRUMENT_NOT_INDEPENDENTLY_INSPECTED"
   },
-  "tested_pr_head": "b6bb9d2360a49175baa9b3e212c9dc8b7a4b5591"
+  "tested_pr_head": "d4413f4cd63d11b6ad15ce7faa230b8f54649c3a"
 }
