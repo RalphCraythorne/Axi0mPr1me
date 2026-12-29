@@ -30,7 +30,7 @@ jobs:
           python-version: "3.11"
       - name: Validate exact manifest, owner scope, and requirement traceability
         env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha || '' }}
+          BASE_SHA: ''
           HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
           HEAD_REF: ${{ github.head_ref || github.ref_name }}
         run: |
@@ -41,7 +41,10 @@ jobs:
           def git(*args):
               return subprocess.check_output(["git", *args], text=True).strip()
 
-          base = os.environ.get("BASE_SHA") or git("merge-base", "refs/remotes/origin/main", os.environ["HEAD_SHA"])
+          live_main = git("rev-parse", "refs/remotes/origin/main")
+          base = git("merge-base", live_main, os.environ["HEAD_SHA"])
+          print("LIVE_MAIN_SHA=" + live_main)
+          print("LIVE_PR_MERGE_BASE_SHA=" + base)
           head = os.environ["HEAD_SHA"]
           branch = os.environ["HEAD_REF"]
           changed = set(git("diff", "--name-only", f"{base}...{head}").splitlines())
