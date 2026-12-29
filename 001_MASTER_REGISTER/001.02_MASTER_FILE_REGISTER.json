@@ -4607,10 +4607,12 @@
       "old_main_blob_sha": "122a28ee868dc6d86e964a94de31d07bf03364bd",
       "candidate_blob_sha": "1e65be9c25830237e5c5538fdf3ea2a12067af82",
       "size_bytes": 7420,
-      "status": "PR_OPEN_DRAFT",
+      "status": "MERGED_MAIN",
       "pull_request_number": 198,
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
-      "blob_sha": "1e65be9c25830237e5c5538fdf3ea2a12067af82"
+      "blob_sha": "1e65be9c25830237e5c5538fdf3ea2a12067af82",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:31:45.821Z"
     },
     {
       "file_id": "012.18",
@@ -4622,9 +4624,11 @@
       "size_bytes": 56389,
       "candidate_blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
       "old_main_blob_sha": null,
-      "status": "PR_OPEN_DRAFT",
+      "status": "MERGED_MAIN",
       "pull_request_number": 198,
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:31:45.821Z"
     },
     {
       "file_id": "012.19",
@@ -4636,9 +4640,11 @@
       "size_bytes": 9020,
       "candidate_blob_sha": "e36a12a0aa9f3e17a98ce36f22c5c9fd192557b6",
       "old_main_blob_sha": null,
-      "status": "PR_OPEN_DRAFT",
+      "status": "MERGED_MAIN",
       "pull_request_number": 198,
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:31:45.821Z"
     },
     {
       "file_id": "012.20",
@@ -4650,9 +4656,11 @@
       "size_bytes": 6432,
       "candidate_blob_sha": "cb37b6600b398e192f66d092f8de803423d89b17",
       "old_main_blob_sha": null,
-      "status": "PR_OPEN_DRAFT",
+      "status": "MERGED_MAIN",
       "pull_request_number": 198,
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:31:45.821Z"
     },
     {
       "file_id": "012.21",
@@ -4664,9 +4672,11 @@
       "size_bytes": 17243,
       "candidate_blob_sha": "19968b5855c33f45f70c19d5aa91ce7b4cfd6bf7",
       "old_main_blob_sha": null,
-      "status": "PR_OPEN_DRAFT",
+      "status": "MERGED_MAIN",
       "pull_request_number": 198,
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:31:45.821Z"
     },
     {
       "file_id": "009.09",
@@ -4718,9 +4728,11 @@
       "candidate_blob_sha": "bdf03288c1c21924e4bea989217a16e628ad9306",
       "blob_sha": "2b9cde5afdb6270316fed19a2c0bbd3f3837ef02",
       "size_bytes": 21331,
-      "status": "PR_OPEN_DRAFT",
+      "status": "MERGED_MAIN",
       "pull_request_number": 198,
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:31:45.821Z"
     },
     {
       "file_id": "009.35",
@@ -4757,9 +4769,11 @@
       "candidate_blob_sha": "e1728711ecce47a5f219086ef324ef11d040288d",
       "blob_sha": "ed1cc24b10e4993b2bce199086a66d10a2d05f3a",
       "size_bytes": 7241,
-      "status": "PR_OPEN_DRAFT",
+      "status": "MERGED_MAIN",
       "pull_request_number": 198,
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:31:45.821Z"
     },
     {
       "file_id": "006.14",
@@ -4770,9 +4784,11 @@
       "candidate_blob_sha": "4ec6bb02290a4b77b678c0631a34187a3ef1107a",
       "size_bytes": 9022,
       "old_main_blob_sha": null,
-      "status": "PR_OPEN_DRAFT",
+      "status": "MERGED_MAIN",
       "pull_request_number": 200,
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/200"
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/200",
+      "merge_commit_sha": "b741d2a0814ad4f27b70da37e26ef33cffc49612",
+      "merged_at_utc": "2026-12-29T02:31:45.821Z"
     },
     {
       "file_id": "009.36",
@@ -4835,9 +4851,11 @@
       "source_branch_commit": "1388d71f221052934b512c766ff833f7feadd590",
       "candidate_blob_sha": "0cf4a60f0d154b4c1812d9617331179f73891e85",
       "size_bytes": 11409,
-      "status": "PR_OPEN_DRAFT",
+      "status": "MERGED_MAIN",
       "pull_request_number": 198,
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:31:45.821Z"
     }
   ],
   "reserved_file_allocations": [
@@ -4937,12 +4955,14 @@
       "purpose": "Offline AVeriTeC dataset/manifest/prediction validation, original 2023 JSON, 2025 JSONL, FEVER 2025 CSV export and data-quality warning preservation.",
       "path_exception": false,
       "change_id": "CHG-073",
-      "status": "PR_OPEN_DRAFT",
+      "status": "MERGED_MAIN",
       "source_branch_commit": "1388d71f221052934b512c766ff833f7feadd590",
       "blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
       "size_bytes": 56389,
       "pull_request_number": 198,
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:31:45.821Z"
     },
     {
       "file_id": "012.19",
@@ -4952,12 +4972,14 @@
       "purpose": "CLI for rights/integrity preflight, evaluation and FEVER 2025 submission CSV export.",
       "path_exception": false,
       "change_id": "CHG-073",
-      "status": "PR_OPEN_DRAFT",
+      "status": "MERGED_MAIN",
       "source_branch_commit": "1388d71f221052934b512c766ff833f7feadd590",
       "blob_sha": "e36a12a0aa9f3e17a98ce36f22c5c9fd192557b6",
       "size_bytes": 9020,
       "pull_request_number": 198,
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:31:45.821Z"
     },
     {
       "file_id": "012.20",
@@ -4967,12 +4989,14 @@
       "purpose": "PowerShell 7 fail-closed offline AVeriTeC evaluation runner.",
       "path_exception": false,
       "change_id": "CHG-073",
-      "status": "PR_OPEN_DRAFT",
+      "status": "MERGED_MAIN",
       "source_branch_commit": "1388d71f221052934b512c766ff833f7feadd590",
       "blob_sha": "cb37b6600b398e192f66d092f8de803423d89b17",
       "size_bytes": 6432,
       "pull_request_number": 198,
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:31:45.821Z"
     },
     {
       "file_id": "012.21",
@@ -4982,12 +5006,14 @@
       "purpose": "Operator, format, rights, official scoring, evaluator-security, source anomaly and PRIME runtime status instructions.",
       "path_exception": false,
       "change_id": "CHG-073",
-      "status": "PR_OPEN_DRAFT",
+      "status": "MERGED_MAIN",
       "source_branch_commit": "1388d71f221052934b512c766ff833f7feadd590",
       "blob_sha": "19968b5855c33f45f70c19d5aa91ce7b4cfd6bf7",
       "size_bytes": 17243,
       "pull_request_number": 198,
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:31:45.821Z"
     },
     {
       "file_id": "009.33",
@@ -5027,12 +5053,14 @@
       "purpose": "Item012 CHG-073 implementation change-control manifest.",
       "path_exception": true,
       "change_id": "CHG-073",
-      "status": "PR_OPEN_DRAFT",
+      "status": "MERGED_MAIN",
       "source_branch_commit": "1388d71f221052934b512c766ff833f7feadd590",
       "blob_sha": "bdf03288c1c21924e4bea989217a16e628ad9306",
       "size_bytes": 21331,
       "pull_request_number": 198,
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:31:45.821Z"
     },
     {
       "file_id": "009.35",
@@ -5072,12 +5100,14 @@
       "purpose": "Pinned PowerShell 7 downloader for official AVeriTeC 2023 dev/train JSON; verifies Git blob SHA-1 and writes SHA-256 receipt outside repository.",
       "path_exception": false,
       "change_id": "CHG-073",
-      "status": "PR_OPEN_DRAFT",
+      "status": "MERGED_MAIN",
       "source_branch_commit": "1388d71f221052934b512c766ff833f7feadd590",
       "blob_sha": "e1728711ecce47a5f219086ef324ef11d040288d",
       "size_bytes": 7241,
       "pull_request_number": 198,
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:31:45.821Z"
     },
     {
       "file_id": "012.13",
@@ -5087,12 +5117,14 @@
       "purpose": "Item012 project register including AVeriTeC adapter and downloader file IDs.",
       "path_exception": false,
       "change_id": "CHG-073",
-      "status": "PR_OPEN_DRAFT",
+      "status": "MERGED_MAIN",
       "source_branch_commit": "f44c88fe0e3d06ae7176e3b49a16f3326b14500d",
       "blob_sha": "1e65be9c25830237e5c5538fdf3ea2a12067af82",
       "size_bytes": 7420,
       "pull_request_number": 198,
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:31:45.821Z"
     },
     {
       "file_id": "006.14",
@@ -5102,12 +5134,14 @@
       "purpose": "CHG-073 record of owner authorization for Stage H AVeriTeC execution and rights/qualification boundary.",
       "path_exception": true,
       "change_id": "CHG-073",
-      "status": "PR_OPEN_DRAFT",
+      "status": "MERGED_MAIN",
       "source_branch_commit": "0ec3f3fdb9b3205957e32de4fd9ef40486864334",
       "blob_sha": "4ec6bb02290a4b77b678c0631a34187a3ef1107a",
       "size_bytes": 9022,
       "pull_request_number": 200,
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/200"
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/200",
+      "merge_commit_sha": "b741d2a0814ad4f27b70da37e26ef33cffc49612",
+      "merged_at_utc": "2026-12-29T02:31:45.821Z"
     },
     {
       "file_id": "009.36",
@@ -5132,12 +5166,14 @@
       "purpose": "Pinned Hugging Face AVeriTeC 2025 blind test JSONL downloader with revision/file integrity receipts and non-commercial rights gate.",
       "path_exception": false,
       "change_id": "CHG-073",
-      "status": "PR_OPEN_DRAFT",
+      "status": "MERGED_MAIN",
       "source_branch_commit": "1388d71f221052934b512c766ff833f7feadd590",
       "blob_sha": "0cf4a60f0d154b4c1812d9617331179f73891e85",
       "size_bytes": 11409,
       "pull_request_number": 198,
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:31:45.821Z"
     },
     {
       "file_id": "003.05",
@@ -5188,7 +5224,7 @@
       "source_pr": "PR1_PENDING_OPEN",
       "source_branch": "work/item-007/prime-menu-router-20261229",
       "change_id": "CHG-071",
-      "status": "NEW_FILE_PENDING_PR1_MERGE; CHG_ALLOCATION_PENDING_IN_PR189"
+      "status": "NEW_FILE_PENDING_PR1_MERGE; CHG_ALLOCATION_RECORDED_PR189_MERGED"
     }
   ],
   "pending_source_retirements": [
@@ -5345,5 +5381,5 @@
     }
   ],
   "last_change_id": "CHG-073",
-  "last_change_summary": "Refresh exact AVeriTeC Item012 and Item009 candidate blobs, including new Item012.24 FEVER 2025 downloader, and link them to PRs #198/#199."
+  "last_change_summary": "Refreshed all 102 live branch refs; registered 012.24; reconciled Item005 PR #189, Item006 PR #200 and Item012 PR #198 as merged on main. Item009 PR #199 remains open pending its final cross-platform workflow."
 }
