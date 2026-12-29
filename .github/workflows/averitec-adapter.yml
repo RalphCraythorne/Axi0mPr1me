@@ -17,7 +17,7 @@ on:
       - "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1"
       - ".github/workflows/averitec-adapter.yml"
   push:
-    branches: [main]
+    branches: [item/009-semantic-tester]
     paths:
       - "src/axiompr1me/averitec.py"
       - "src/axiompr1me/averitec_cli.py"
@@ -51,7 +51,7 @@ jobs:
       - name: Checkout exact Item012 implementation dependency
         uses: actions/checkout@v4
         with:
-          ref: 2b4359d13ac64f39e4ad36d1cbe711374e88f30b
+          ref: d08ebed7077c5b9185871b21fcb90bcb414c600a
           path: .averitec-item012
           persist-credentials: false
 
