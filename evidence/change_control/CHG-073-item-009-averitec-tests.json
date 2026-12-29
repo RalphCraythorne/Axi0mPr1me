@@ -148,7 +148,7 @@
     ]
   },
   "validation": {
-    "status": "PASS_FOR_50_TESTS_DATASET_INTEGRITY_AND_BUNDLE_STRUCTURE",
+    "status": "PASS_FOR_50_SYNTHETIC_TESTS_AND_REAL_2023_TRAIN_DEV_DATA_INTEGRITY",
     "checks": [
       {
         "name": "Python compile",
@@ -250,14 +250,12 @@
       "id": 52432977002,
       "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432977002",
       "head_sha": "5a5f35d295a889e16177c83f103840fba24ad510",
-      "item012_dependency_commit": "5c5013b51122362a2ca7a6bed2f3954fa68ff3e2",
-      "test_file_blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
-      "workflow_blob_sha": "b3ce05ec552d18adce2d109fe7731909c43ac150",
       "tests": 50,
       "platforms": {
         "ubuntu": "PASS",
         "windows": "PASS"
-      }
+      },
+      "source_commit": "5c5013b51122362a2ca7a6bed2f3954fa68ff3e2"
     }
   },
   "side_effects": [
@@ -284,11 +282,11 @@
     "033_CONFORMANCE_AND_INTEGRATION_TESTS/033.00_PROJECT_REGISTER.json": "8f30fbcc103c5f7dbb33d89ff7f26fbb0f97e01c",
     "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json": "d6880eecfd9f518dc7c63db3fca5a80301b46ee7"
   },
-  "test_method_count": 31,
+  "test_method_count": 50,
   "item012_source_dependency_commit": "fd5d56a1005ed869a87aebebb93b800d7d460ae7",
-  "manifest_parent_commit": "18a3d05d9914844ca357a4ed04827249806fc661",
-  "manifest_self_reference_note": "manifest_parent_commit is the Item009 branch commit before this metadata update; the source-under-test commit is pinned separately and is not inferred from this manifest commit.",
-  "candidate_branch_head": "615c67a469655066c8b0fcab14755b4c992f0179",
+  "manifest_parent_commit": "d9e47731a847abdae36dbe3481bdc08ea0777596",
+  "manifest_self_reference_note": "The exact tested Item009 head is 5a5f35d295a889e16177c83f103840fba24ad510. Subsequent commits update only receipt/register/manifest metadata; test and workflow blobs are recorded in source_blob_readback.",
+  "candidate_branch_head": "5a5f35d295a889e16177c83f103840fba24ad510",
   "ci_evidence": {
     "run_id": 52431863560,
     "run_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52431863560",
