@@ -147,7 +147,7 @@
     ]
   },
   "validation": {
-    "status": "WORKFLOW_SOURCE_BLOB_BINDING_FIXED; RERUN_PENDING",
+    "status": "OUTPUT_MOUNT_PERMISSION_FIX_PENDING_RERUN",
     "checks": [
       {
         "name": "Threat model",
@@ -176,7 +176,7 @@
       }
     ],
     "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE",
-    "note": "Previous run failed before test execution because PowerShell parsed $sourceCommit:path as a drive-qualified variable. The workflow now builds Git object specs by concatenation; no test results were produced by the failed run."
+    "note": "Previous run reached the Docker container but could not write to /out because the container ran as root with all capabilities dropped. The workflow now runs as the host runner UID/GID and uses a writable tmpfs mode; no test assertions ran and no receipt was produced in the failed attempt."
   },
   "side_effects": [
     "No test was executed by this plan commit.",
@@ -208,6 +208,6 @@
     "real_dataset_files": "PROHIBITED",
     "production": "PROHIBITED"
   },
-  "candidate_workflow_blob_sha": "72706443536a919bd2289efbb1402e6ad9bebb62",
+  "candidate_workflow_blob_sha": "13980952dfba4ecc9c6852a532de4fccd33bf95a",
   "candidate_test_blob_sha": "a48f90f0db9f7588d7126463672a07d74095a16f"
 }

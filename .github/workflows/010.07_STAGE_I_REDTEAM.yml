@@ -59,7 +59,10 @@ jobs:
           New-Item -ItemType Directory -Path $out -Force | Out-Null
           $workspaceMount = $env:GITHUB_WORKSPACE + ':/work:ro'
           $outMount = $out + ':/out:rw'
-          docker run --rm --network none --read-only --tmpfs /tmp:rw,nosuid,nodev,size=256m --memory=1g --cpus=2 --pids-limit=128 --security-opt no-new-privileges --cap-drop ALL -v $workspaceMount -v $outMount -w /work -e "PYTHONPATH=/work/src:/work/tests" -e "PYTHONDONTWRITEBYTECODE=1" -e "SOURCE_COMMIT=$sourceCommit" -e "ADAPTER_BLOB_SHA=$adapterBlob" -e "EXISTING_TEST_BLOB_SHA=$existingTestBlob" -e "STAGE1_TEST_BLOB_SHA=$stage1TestBlob" -e "RUN_ID=$env:RUN_ID" -e "IMAGE_DIGEST=$env:IMAGE_REF" $env:IMAGE_REF python /work/026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py --output /out
+          $uid = (& id -u).Trim()
+          $gid = (& id -g).Trim()
+          $userSpec = $uid + ':' + $gid
+          docker run --rm --network none --read-only --tmpfs /tmp:rw,nosuid,nodev,size=256m,mode=1777 --memory=1g --cpus=2 --pids-limit=128 --security-opt no-new-privileges --cap-drop ALL --user $userSpec -v $workspaceMount -v $outMount -w /work -e "PYTHONPATH=/work/src:/work/tests" -e "PYTHONDONTWRITEBYTECODE=1" -e "SOURCE_COMMIT=$sourceCommit" -e "ADAPTER_BLOB_SHA=$adapterBlob" -e "EXISTING_TEST_BLOB_SHA=$existingTestBlob" -e "STAGE1_TEST_BLOB_SHA=$stage1TestBlob" -e "RUN_ID=$env:RUN_ID" -e "IMAGE_DIGEST=$env:IMAGE_REF" $env:IMAGE_REF python /work/026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py --output /out
           if ($LASTEXITCODE -ne 0) { throw "Stage I synthetic red-team suite returned $LASTEXITCODE; see uploaded receipt/log." }
       - name: Retain Stage I raw log and receipt
         if: always()
