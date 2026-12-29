@@ -141,7 +141,7 @@
     ]
   },
   "validation": {
-    "status": "EXECUTION_HARNESS_ADDED; CI_NOT_YET_RUN",
+    "status": "WAITING_FOR_OWNER_MERGE_BEFORE_EXECUTION",
     "checks": [
       {
         "name": "Threat model",
@@ -169,7 +169,8 @@
         "detail": "Tests run inside Docker --network none with read-only source mount and bounded resources; receipt must prove only loopback interface and no default route."
       }
     ],
-    "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE"
+    "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE",
+    "note": "The new workflow file is not yet on main, so it cannot run on this plan PR until the owner merges PR #213. After merge, the main push event checks out the exact merge commit and runs the synthetic-only suite in a Docker network-none container."
   },
   "side_effects": [
     "No test was executed by this plan commit.",
@@ -195,11 +196,11 @@
     "change_id": "CHG-076"
   },
   "test_execution": {
-    "status": "PENDING_CI",
+    "status": "BLOCKED_PENDING_OWNER_MERGE_OF_PLAN_PR",
     "network": "DOCKER_NETWORK_NONE_REQUIRED_AND_PROVED_IN_RECEIPT",
     "fixtures": "SYNTHETIC_ONLY",
     "real_dataset_files": "PROHIBITED",
     "production": "PROHIBITED"
   },
-  "candidate_workflow_blob_sha": "f113ca845322c74564be0e084c4d5329166f9fe1"
+  "candidate_workflow_blob_sha": "48f07d056b82eb368feecd593ebeab2015575728"
 }

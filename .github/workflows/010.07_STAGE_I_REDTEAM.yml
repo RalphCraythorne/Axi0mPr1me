@@ -1,5 +1,10 @@
 name: Stage I synthetic red-team
 on:
+  push:
+    branches: [main]
+    paths:
+      - '026_SECURITY/**'
+      - '.github/workflows/010.07_STAGE_I_REDTEAM.yml'
   pull_request:
     branches: [main]
     paths:
@@ -18,7 +23,7 @@ jobs:
       - name: Checkout exact plan PR head
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
           fetch-depth: 0
           persist-credentials: false
       - name: Pull bounded Python test image before isolated execution
@@ -33,7 +38,7 @@ jobs:
       - name: Run synthetic tests in network-disabled container
         shell: pwsh
         env:
-          SOURCE_COMMIT: ${{ github.event.pull_request.head.sha }}
+          SOURCE_COMMIT: ${{ github.event.pull_request.head.sha || github.sha }}
           RUN_ID: ${{ github.run_id }}
           IMAGE_REF: ${{ steps.pull.outputs.image }}
         run: |
