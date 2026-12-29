@@ -47,7 +47,7 @@
     {
       "item": "003",
       "name": "item/003-master-system-specification",
-      "head_sha": "ce1b5f718b509ec356bd1d0727bfa59a90fbf451",
+      "head_sha": "ecb81905b77d8b48154331201a37e04bcec724d4",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Ratified MSSV V2.0.0, V2.1.0 candidate and requirements register",
@@ -455,7 +455,7 @@
     "owner_written_approval_required_for_history_rewrite": true
   },
   "current_snapshot": {
-    "captured_at_utc": "2026-12-29T02:26:15.747Z",
+    "captured_at_utc": "2026-12-29T02:28:26.935Z",
     "main_head_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
     "total_current_branches": 102,
     "target_item_branch_count": 17,
@@ -502,7 +502,7 @@
     ],
     "self_reference_note": "Item001 head recorded is the parent of this refresh; final Item001 head is read back after commit.",
     "live_unique_head_commit_count": 88,
-    "live_readback_scope": "Item006 exact branch head refreshed after CHG-073 TODO and manifest updates; full branch census not repeated.",
+    "live_readback_scope": "Item003 branch head refreshed after CHG-074 requirements-owner reconciliation; full branch census not repeated.",
     "stage_b_comparison_note": "Stage B receipt and tag-comparison fields retained as historical 2026-12-28 evidence; archive-tag reassessment is not performed by this PR."
   },
   "current_branches": [
@@ -622,7 +622,7 @@
     },
     {
       "name": "item/003-master-system-specification",
-      "head_sha": "ce1b5f718b509ec356bd1d0727bfa59a90fbf451",
+      "head_sha": "ecb81905b77d8b48154331201a37e04bcec724d4",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -637,7 +637,7 @@
       "stage_b_tag_target_sha": "ce1b5f718b509ec356bd1d0727bfa59a90fbf451",
       "stage_b_tag_readback": "PASS",
       "current_head_archive_tag": "archive/item/003-master-system-specification--ce1b5f7",
-      "current_head_archive_tag_status": "PASS"
+      "current_head_archive_tag_status": "NOT_RECHECKED_AFTER_HEAD_CHANGE"
     },
     {
       "name": "item/004-matrix-and-provenance",
@@ -14054,7 +14054,10 @@
     "exact_owner_branch_readback": true,
     "item001_parent_head_sha": "06de252ab7e73a991c09b84c6227465131576641",
     "self_register_refresh_utc": "2026-12-29T02:20:23.196Z",
-    "exact_parent_head_readback": true
+    "exact_parent_head_readback": true,
+    "item003_head_sha": "ecb81905b77d8b48154331201a37e04bcec724d4",
+    "item003_refreshed_at_utc": "2026-12-29T02:28:26.935Z",
+    "exact_item003_branch_readback": true
   },
   "pr_a_branch_readback_note": "The 99-ref current snapshot is the base-main readback before creating this PR A work branch. The new PR A branch is listed separately under temporary_item_correction_branches to avoid a self-referential branch-head SHA."
 }
