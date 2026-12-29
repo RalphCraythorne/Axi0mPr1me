@@ -6,7 +6,7 @@
   "project_id": "AXIOMPRIME",
   "title": "Add synthetic AVeriTeC adapter tests",
   "working_branch": "item/009-semantic-tester",
-  "base_commit": "2e07ef97afaff63ce16815c047791e742b01d752",
+  "base_commit": "858b70f250e1da731d749a8a1cbddb606412c673",
   "declared_changed_paths": [
     ".github/workflows/averitec-adapter.yml",
     "033_CONFORMANCE_AND_INTEGRATION_TESTS/033.00_PROJECT_REGISTER.json",
@@ -148,7 +148,7 @@
     ]
   },
   "validation": {
-    "status": "PARTIAL",
+    "status": "PENDING_EXACT_HEAD_CI",
     "checks": [
       {
         "name": "Python compile",
@@ -289,6 +289,16 @@
         "name": "official AVeriTeC score / PRIME predictions",
         "status": "NOT_TESTED",
         "detail": "No PRIME predictions supplied; official score not calculated; semantic evidence adequacy not assessed."
+      },
+      {
+        "name": "FEVER 2025 dataset first download attempt",
+        "status": "PARTIAL",
+        "detail": "Windows downloaded and validated 1000 unlabelled claims, SHA-256 d442cfaa65a68528c38fc932ca718ea2f176fea96ccff2f7260a921893430b19. Ubuntu failed because gdown received a bare file ID and did not create the temporary file."
+      },
+      {
+        "name": "FEVER 2025 cross-platform remediation",
+        "status": "PENDING",
+        "detail": "Item012.24 now passes an explicit https://drive.google.com/uc?id=<file-id> URL. This PR pins the exact updated Item012 branch commit ddffce0ad00c321d88ae9f982ec90e98a09c2b2c; exact-head Windows/Ubuntu rerun pending."
       }
     ],
     "latest_run": {
@@ -344,7 +354,7 @@
   "owner_branch": "item/009-semantic-tester",
   "source_blob_readback": {
     "tests/test_averitec_adapter.py": "8557193622a4400d405e72173c5cfb7149bf2fee",
-    ".github/workflows/averitec-adapter.yml": "a5b9e5d0af50a3602734c167549579dcaca3c6da",
+    ".github/workflows/averitec-adapter.yml": "a72c4283d8b589c9a06895b87d55c984388e7629",
     "033_CONFORMANCE_AND_INTEGRATION_TESTS/033.00_PROJECT_REGISTER.json": "8f30fbcc103c5f7dbb33d89ff7f26fbb0f97e01c",
     "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json": "42224e833f89a21895d520e7dcb1bf312d00c887"
   },
@@ -352,7 +362,7 @@
   "item012_source_dependency_commit": "fd5d56a1005ed869a87aebebb93b800d7d460ae7",
   "manifest_parent_commit": "d9e47731a847abdae36dbe3481bdc08ea0777596",
   "manifest_self_reference_note": "The exact tested Item009 head is 5a5f35d295a889e16177c83f103840fba24ad510. Subsequent commits update only receipt/register/manifest metadata; test and workflow blobs are recorded in source_blob_readback.",
-  "candidate_branch_head": "767780f1ff242181c5cec4cb0e03117a45d037a4",
+  "candidate_branch_head": "dcc4f010190c3485fc93a0852a4c8fdc45621928",
   "ci_evidence": {
     "run_id": 52431863560,
     "run_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52431863560",
@@ -375,5 +385,5 @@
     "branch": "item/009-semantic-tester",
     "head_before_manifest_update": "e9bfb1e064deaea1e5cfaa59d3153a65ab5efc95"
   },
-  "last_change_summary": "Record official Drive folder discovery, 50/50 synthetic tests, 2023 data validation, and the Windows-only first FEVER 2025 test-data validation while the cross-platform rerun is pending."
+  "last_change_summary": "Align Item009 manifest base with PR205 current main and record the explicit Google Drive URL remediation."
 }
