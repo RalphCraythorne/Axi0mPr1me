@@ -48,7 +48,7 @@ jobs:
       - name: Checkout exact Item012 implementation dependency
         uses: actions/checkout@v4
         with:
-          ref: fd5d56a1005ed869a87aebebb93b800d7d460ae7
+          ref: 9553c73f498e1f29c833eeddf00fc813867056c8
           path: .averitec-item012
           persist-credentials: false
 
@@ -148,11 +148,21 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw "Real train dataset validation failed: $LASTEXITCODE" }
           $trainValidation = $trainValidationOutput | ConvertFrom-Json
           if ($trainValidation.claim_count -ne 3068) { throw "Expected 3068 train claims; received $($trainValidation.claim_count)." }
-          if ($trainValidation.data_quality_warning_count -ne 1) { throw "Expected one documented blank-question data-quality warning; received $($trainValidation.data_quality_warning_count)." }
+          if ($trainValidation.data_quality_warning_count -ne 2) { throw "Expected two documented source data-quality warnings; received $($trainValidation.data_quality_warning_count)." }
+          $expectedWarnings = @(
+            'BLANK_CLAIM_TEXT:claim_index=1948',
+            'BLANK_QUESTION_TEXT:claim_index=438:question_index=2'
+          )
+          foreach ($warning in $expectedWarnings) {
+            if (@($trainValidation.data_quality_warnings) -notcontains $warning) {
+              throw "Expected official source data-quality warning missing: $warning"
+            }
+          }
           if ($trainValidation.status -ne 'PASS_DATASET_INTEGRITY_AND_RIGHTS_METADATA') { throw 'Train dataset validation did not return the expected PASS status.' }
           Write-Output "AVERITEC_2023_TRAIN_CLAIMS=$($trainValidation.claim_count)"
           Write-Output "AVERITEC_2023_TRAIN_SHA256=$trainSha256"
           Write-Output "AVERITEC_2023_TRAIN_QUALITY_WARNINGS=$($trainValidation.data_quality_warning_count)"
+          Write-Output "AVERITEC_2023_TRAIN_QUALITY_WARNING_DETAILS=$($expectedWarnings -join ';')"
           Write-Output 'AVERITEC_2023_TRAIN_DATASET_VALIDATION=PASS'
 
       - name: Preserve dataset verification receipts only
