@@ -175,6 +175,12 @@
       "path": "evidence/change_control/CHG-073-item-012-averitec-adapter.json",
       "purpose": "CHG-073 Item012 change-control manifest for the AVeriTeC evaluation adapter.",
       "status": "CHANGE_CONTROL_MANIFEST_PENDING_PR"
+    },
+    {
+      "file_id": "012.23",
+      "path": "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1",
+      "purpose": "PowerShell 7 downloader for pinned official AVeriTeC 2023 train/dev JSON; verifies Git blob SHA-1 and writes SHA-256 rights/provenance receipt outside the repository.",
+      "status": "IMPLEMENTATION_CANDIDATE_PENDING_PR"
     }
   ],
   "cross_item_tests": [
@@ -193,5 +199,5 @@
     "AVeriTeC dataset use is CC BY-NC 4.0 non-commercial only unless separate permission is obtained.",
     "Dataset, manifest, predictions and receipts must remain outside the Git working tree."
   ],
-  "status": "PARTIAL — application foundation and TEST_ONLY artefacts are registered; AVeriTeC adapter is a candidate pending owner PRs, independent review and cross-platform verification. Production qualification is NOT_ESTABLISHED."
+  "status": "PARTIAL — Item012.18–012.23 adapter, CLI, evaluation runner, pinned data downloader and operator guide are candidates pending exact-head CI, rights review and independent acceptance."
 }
