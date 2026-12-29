@@ -14,7 +14,7 @@
   "purpose": "Input reasoning workbench: application CLI, adapters, API boundaries, observability, audit and deployment packaging.",
   "subfolder_policy": "Plain grouping names only; every file is assigned one Item012 file ID and registered in 001.02.",
   "file_identifier_rule": "012.FF — two-digit serial while below 100; never reused.",
-  "next_file_serial": 25,
+  "next_file_serial": 26,
   "authority": [
     "003.01 MSSV V2.0.0",
     "002.02",
@@ -146,8 +146,9 @@
       "file_id": "012.18",
       "path": "src/axiompr1me/averitec.py",
       "purpose": "Offline AVeriTeC 2023 JSON and FEVER 2025 JSONL loading, rights/integrity manifests, prediction validation, structural PRIME ten-field bundle validation and evaluation/export.",
-      "status": "CI_VERIFIED_PENDING_PR_MERGE",
-      "path_exception": true
+      "status": "STAGE_I_REMEDIATION_CANDIDATE_PENDING_EXACT_HEAD_RETEST",
+      "path_exception": true,
+      "blob_sha": "bb8f99b360f393877c3515cf85b28a5a9cf7bfb0"
     },
     {
       "file_id": "012.19",
@@ -189,6 +190,13 @@
       "status": "IMPLEMENTATION_CANDIDATE_CROSS_PLATFORM_VERIFIED",
       "path_exception": false,
       "blob_sha": "d438b832a965e0a600ecee85e3d532804bcc02cb"
+    },
+    {
+      "file_id": "012.25",
+      "path": "evidence/change_control/CHG-073-item-012.25-stage1-adapter-hardening.json",
+      "purpose": "CHG-073 sub-PR manifest for Stage I AVeriTeC adapter security remediations.",
+      "status": "CHANGE_CONTROL_MANIFEST_PENDING_PR",
+      "path_exception": true
     }
   ],
   "cross_item_tests": [
@@ -209,7 +217,7 @@
   ],
   "status": "PARTIAL — AVeriTeC 2023 train/dev and FEVER 2025 blind-test data integrity, plus 50 synthetic tests, pass on Ubuntu and Windows. PRIME-generated prediction integration, official benchmark scoring and production qualification remain NOT_DONE.",
   "last_change_id": "CHG-073",
-  "last_change_summary": "Cross-platform conformance run 52435523173 passed on Ubuntu and Windows: 50 tests, 2023 train/dev integrity, official FEVER 2025 Drive download/schema validation, PowerShell 7 parser/WhatIf; knowledge-store ZIP not downloaded.",
+  "last_change_summary": "Stage I baseline run 52537999352 identified three adapter control gaps: loopback URL accepted, labelled test split accepted by evaluate, and two-file output publication not atomic. Candidate remediations are prepared in a separate Item012 sub-PR; exact-head retest pending.",
   "integration_capabilities": {
     "dataset_adapter": "PASS",
     "prediction_input": "PASS",
@@ -255,5 +263,17 @@
     "fever_2025_data_quality_warnings": 0,
     "knowledge_store_download": "NOT_DOWNLOADED",
     "production_qualification": "NOT_QUALIFIED"
+  },
+  "stage_i_remediation": {
+    "baseline_run_id": 52537999352,
+    "baseline_source_commit": "a1e68fbe1d2cfe53dcad5c13398b7bd84a28053d",
+    "baseline_adapter_blob": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
+    "baseline_result": "FAIL_3; 60_PASS; 1_SKIP; 64_TOTAL",
+    "remediation_status": "CANDIDATE_NOT_TESTED",
+    "planned_controls": [
+      "HTTPS only; reject loopback/private/reserved IPs and local-only hostnames.",
+      "Reject scoring when manifest split is test/blind, regardless of label presence.",
+      "Stage receipt and review CSV in a temporary sibling directory and publish with one directory rename."
+    ]
   }
 }

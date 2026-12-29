@@ -2,7 +2,7 @@
 # CANONICAL PATH: src/axiompr1me/averitec.py
 # OWNER: Item 012 — item/012-input-reasoning-workbench
 # PURPOSE: Strict offline AVeriTeC dataset, rights-manifest, prediction and evaluation adapter.
-# STATUS: IMPLEMENTATION CANDIDATE; adapter/data CI evidence is recorded in Item009.36; independent review and PRIME runtime integration remain pending.
+# STATUS: STAGE I REMEDIATION CANDIDATE; baseline run 52537999352 found three defects; exact-head retest pending.
 # AUTHORITY: Item 003.01 MSSV V2.0.0; Items 002.02–002.04; Item 006.07 Stage H.
 # SPECIFICATION AUTHORITY: Item003.01 MSSV V2.0.0
 # MSSV_DOCUMENT: 003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md
@@ -10,13 +10,13 @@
 # MSSV_STATUS: OWNER-RATIFIED
 # MSSV_SOURCE_REF: main
 # MSSV_SOURCE_BLOB: 8a8092832c03beede824cbdabad4cafe354cb560
-# MSSV_REQUIREMENTS: REQ-0003; REQ-0014; REQ-0035; REQ-0045; REQ-0069
+# MSSV_REQUIREMENTS: REQ-0003; REQ-0014; REQ-0035; REQ-0045; REQ-0065; REQ-0066; REQ-0069
 # COMPONENT_ID_AND_RESPONSIBILITY: PRIME-AVERITEC-EVALUATION-ADAPTER — Item012; offline evaluation only; no claim-verdict authority
 # IMPLEMENTATION_SCOPE: EVALUATION_ONLY; no production runtime writes, VERIFIED1 promotion, network retrieval or external model calls
 # INPUTS/OUTPUTS: External JSON dataset, manifest and predictions; evaluation receipt and human-review CSV.
 # DEPENDENCIES: Python 3.11+ standard library only. No network or model calls.
 # CREATED: 2026-12-29; Africa/Johannesburg.
-# TESTS: tests/test_averitec_adapter.py; exact cross-platform results are recorded in Item009.36; PRIME runtime NOT_TESTED.
+# TESTS: tests/test_averitec_adapter.py and Item010.06 Stage I harness; baseline run 52537999352 FAIL; remediation retest pending; PRIME runtime NOT_TESTED.
 # -----------------------------------------------------------------------------
 """Bounded, offline AVeriTeC dataset and prediction validation.
 
@@ -29,9 +29,12 @@ from __future__ import annotations
 
 import csv
 import hashlib
+import ipaddress
 import json
 import os
 import re
+import shutil
+import tempfile
 from dataclasses import dataclass
 from decimal import Decimal
 from datetime import datetime, timezone, timedelta
@@ -282,15 +285,42 @@ def validate_manifest(
 
 
 def _valid_http_url(value: Any) -> bool:
+    """Accept syntactically valid HTTPS URLs with public host addresses only.
+
+    This is structural validation: it does not resolve DNS or fetch links.
+    """
     if not isinstance(value, str) or not value.strip():
         return False
     try:
         parsed = urlsplit(value.strip())
-        if parsed.scheme not in {"http", "https"} or not parsed.hostname:
+        if parsed.scheme != "https" or not parsed.hostname:
             return False
         if parsed.username is not None or parsed.password is not None:
             return False
         _ = parsed.port
+        host = parsed.hostname.rstrip(".").casefold()
+        if not host or host == "localhost" or host.endswith(
+            (".localhost", ".local", ".internal", ".test")
+        ):
+            return False
+        try:
+            address = ipaddress.ip_address(host)
+        except ValueError:
+            try:
+                ascii_host = host.encode("idna").decode("ascii")
+            except UnicodeError:
+                return False
+            if "." not in ascii_host:
+                return False
+            labels = ascii_host.split(".")
+            label_pattern = re.compile(r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?")
+            if any(not label_pattern.fullmatch(label) for label in labels):
+                return False
+            if labels[-1].isdecimal():
+                return False
+        else:
+            if not address.is_global:
+                return False
         return True
     except ValueError:
         return False
@@ -441,51 +471,70 @@ def write_evaluation(
     report: dict[str, Any],
     rows: Iterable[dict[str, Any]],
 ) -> tuple[Path, Path]:
+    """Publish receipt and review CSV together through one directory rename."""
     target = Path(output_dir)
-    if target.exists():
+    if os.path.lexists(target):
         raise AVeriTeCError(
             f"refusing to write into an existing output directory: {target}"
         )
-    target.mkdir(parents=True, exist_ok=False)
-    report_path = target / "averitec_evaluation_receipt.json"
-    review_path = target / "averitec_human_evidence_review.csv"
-    report_tmp = report_path.with_suffix(".json.tmp")
-    review_tmp = review_path.with_suffix(".csv.tmp")
-    if any(
-        path.exists()
-        for path in (report_path, review_path, report_tmp, review_tmp)
-    ):
+    parent = target.parent
+    parent.mkdir(parents=True, exist_ok=True)
+    lock_path = parent / f".{target.name}.publish.lock"
+    try:
+        lock_fd = os.open(lock_path, os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o600)
+    except FileExistsError as exc:
         raise AVeriTeCError(
-            "refusing to overwrite an existing evaluation output or temporary file"
-        )
-    report_tmp.write_text(
-        json.dumps(
-            report, ensure_ascii=False, sort_keys=True, indent=2, allow_nan=False
-        ) + "\n",
-        encoding="utf-8",
-        newline="\n",
+            f"evaluation output publication is already locked: {lock_path}"
+        ) from exc
+
+    stage: Path | None = None
+    try:
+        if os.path.lexists(target):
+            raise AVeriTeCError(
+                f"refusing to write into an existing output directory: {target}"
+            )
+        stage = Path(tempfile.mkdtemp(prefix=f".{target.name}.stage-", dir=str(parent)))
+        staged_report = stage / "averitec_evaluation_receipt.json"
+        staged_review = stage / "averitec_human_evidence_review.csv"
+        with staged_report.open("w", encoding="utf-8", newline="\n") as handle:
+            json.dump(
+                report, handle, ensure_ascii=False, sort_keys=True, indent=2,
+                allow_nan=False
+            )
+            handle.write("\n")
+            handle.flush()
+            os.fsync(handle.fileno())
+        with staged_review.open("w", encoding="utf-8", newline="") as stream:
+            writer = csv.DictWriter(
+                stream,
+                fieldnames=[
+                    "claim_index", "claim_id", "claim", "reference_label",
+                    "predicted_label", "label_correct", "evidence_structure",
+                    "evidence_urls", "evidence_json",
+                ],
+                extrasaction="raise",
+            )
+            writer.writeheader()
+            writer.writerows(rows)
+            stream.flush()
+            os.fsync(stream.fileno())
+        if os.path.lexists(target):
+            raise AVeriTeCError(
+                f"refusing to write into an existing output directory: {target}"
+            )
+        os.rename(stage, target)
+        stage = None
+    except Exception:
+        if stage is not None:
+            shutil.rmtree(stage, ignore_errors=True)
+        raise
+    finally:
+        os.close(lock_fd)
+        lock_path.unlink(missing_ok=True)
+    return (
+        target / "averitec_evaluation_receipt.json",
+        target / "averitec_human_evidence_review.csv",
     )
-    with review_tmp.open("w", encoding="utf-8", newline="") as stream:
-        writer = csv.DictWriter(
-            stream,
-            fieldnames=[
-                "claim_index",
-                "claim_id",
-                "claim",
-                "reference_label",
-                "predicted_label",
-                "label_correct",
-                "evidence_structure",
-                "evidence_urls",
-                "evidence_json",
-            ],
-            extrasaction="raise",
-        )
-        writer.writeheader()
-        writer.writerows(rows)
-    os.replace(report_tmp, report_path)
-    os.replace(review_tmp, review_path)
-    return report_path, review_path
 
 
 # ---------------------------------------------------------------------------
@@ -921,6 +970,12 @@ def evaluate(
     predictions_hash: str,
     manifest: dict[str, Any],
 ) -> tuple[dict[str, Any], list[dict[str, Any]]]:
+    split = str(manifest.get("split", "")).strip().casefold()
+    split = split.replace("_", "-").replace(" ", "-")
+    if split in {"test", "blind", "blind-test", "blindtest"}:
+        raise AVeriTeCError(
+            "blind/test split is not scoreable; use export-2025 to create a submission, not evaluate to calculate accuracy"
+        )
     if not all(
         "label" in claim and claim.get("label") not in (None, "")
         for claim in dataset.claims

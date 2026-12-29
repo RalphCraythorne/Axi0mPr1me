@@ -1,0 +1,191 @@
+{
+  "schema_id": "AXIOMPRIME-PR-CHANGE-MANIFEST",
+  "schema_version": "1.0.0",
+  "pr_manifest": true,
+  "change_id": "CHG-073",
+  "project_id": "AXIOMPRIME",
+  "title": "Stage I AVeriTeC adapter security remediations",
+  "parent_pr": 198,
+  "sub_pr_of": 198,
+  "related_sub_prs": [
+    206
+  ],
+  "owner_item": "012",
+  "owner_branch": "item/012-input-reasoning-workbench",
+  "working_branch": "work/averitec-stage1-adapter-hardening-20261229",
+  "base_commit": "4e37e07c16fee970c2f38fee3ad6ae847ee63156",
+  "file_id": "012.25",
+  "declared_changed_paths": [
+    "src/axiompr1me/averitec.py",
+    "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json",
+    "evidence/change_control/CHG-073-item-012.25-stage1-adapter-hardening.json"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item000 files changed."
+    },
+    "001": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Item001 master file register must reconcile the updated Item012 source blob, local register blob and new file ID 012.25."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item002 files changed."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "Ratified Item003 MSSV V2.0.0 is cited but not modified."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item004 files changed."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item005 files changed."
+    },
+    "006": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item006 files changed."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item007 files changed."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item008 files changed."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "Existing Item009 adapter tests are consumed but not modified."
+    },
+    "010": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Item010 Stage I harness must rerun against this exact Item012 source commit after plan PR #213 is merged."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item011 files changed."
+    },
+    "012": {
+      "status": "UPDATED",
+      "reason": "Three adapter control defects identified by Stage I are addressed in this candidate source change."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item013 files changed."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item014 files changed."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item015 files changed."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item016 files changed."
+    }
+  },
+  "fixed_path_companion_items": [],
+  "mssv_traceability": {
+    "specification_path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+    "specification_ref": "main",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "specification_version": "V2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "implementation_scope": "IMPLEMENTATION",
+    "requirement_map": [
+      {
+        "requirement_id": "REQ-0014",
+        "files": [
+          "src/axiompr1me/averitec.py"
+        ],
+        "mapping_status": "Validate external evidence URL structure and reject unsafe local/private targets; no network retrieval."
+      },
+      {
+        "requirement_id": "REQ-0035",
+        "files": [
+          "src/axiompr1me/averitec.py"
+        ],
+        "mapping_status": "Publish evaluation receipt and review output as one staged directory."
+      },
+      {
+        "requirement_id": "REQ-0045",
+        "files": [
+          "src/axiompr1me/averitec.py"
+        ],
+        "mapping_status": "Maintain evaluation-only and fail-closed behaviour."
+      },
+      {
+        "requirement_id": "REQ-0065",
+        "files": [
+          "src/axiompr1me/averitec.py"
+        ],
+        "mapping_status": "Support adversarial test requirements for URL, blind split and partial publication."
+      },
+      {
+        "requirement_id": "REQ-0066",
+        "files": [
+          "src/axiompr1me/averitec.py"
+        ],
+        "mapping_status": "Preserve test/evaluation manifest split constraints."
+      },
+      {
+        "requirement_id": "REQ-0069",
+        "files": [
+          "src/axiompr1me/averitec.py"
+        ],
+        "mapping_status": "Keep qualification blocked until adversarial retest and independent verification."
+      }
+    ]
+  },
+  "validation": {
+    "status": "NOT_TESTED_PENDING_EXACT_HEAD_STAGE_I_RERUN",
+    "checks": [
+      {
+        "name": "Stage I baseline evidence",
+        "status": "FAIL",
+        "detail": "Run 52537999352: STG1-007, STG1-012, STG1-013 failed; STG1-014 NOT_TESTED."
+      },
+      {
+        "name": "Candidate URL restrictions",
+        "status": "NOT_TESTED",
+        "detail": "HTTPS-only and public-host structural checks."
+      },
+      {
+        "name": "Blind/test split scoring guard",
+        "status": "NOT_TESTED",
+        "detail": "evaluate rejects test/blind splits even if labels are present."
+      },
+      {
+        "name": "Atomic output publication",
+        "status": "NOT_TESTED",
+        "detail": "Stage both files in a sibling temp directory and publish with one rename."
+      }
+    ],
+    "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE"
+  },
+  "side_effects": [
+    "No network or dataset access is added.",
+    "No real dataset files are used by Stage I.",
+    "No production writes, VERIFIED1 promotion or official benchmark score."
+  ],
+  "limitations": [
+    "DNS resolution and redirects are not performed; URL validation is structural only.",
+    "Semantic evidence adequacy and source authenticity remain NOT_TESTED.",
+    "Stateful retry/recovery idempotency STG1-014 remains NOT_TESTED.",
+    "Exact-head tests have not yet run on this candidate."
+  ],
+  "pull_request": {
+    "number": null,
+    "state": "DRAFT_PENDING_OPEN",
+    "base": "main",
+    "base_sha": "4e37e07c16fee970c2f38fee3ad6ae847ee63156",
+    "branch": "work/averitec-stage1-adapter-hardening-20261229",
+    "change_id": "CHG-073"
+  }
+}
