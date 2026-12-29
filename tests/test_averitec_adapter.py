@@ -332,6 +332,19 @@ class AVeriTeCAdapterTests(unittest.TestCase):
         dataset = load_dataset(self.dataset_path)
         self.assertEqual(dataset.claim_ids, ("c-1",))
         self.assertEqual(dataset.claims[0]["label"], "Not Enough Info")
+        manifest = create_manifest(
+            dataset,
+            split="dev",
+            dataset_release="synthetic-jsonl-fixture",
+            source_commit=SOURCE_COMMIT,
+        )
+        self.assertEqual(manifest["source_path"], "data/dev.jsonl")
+        manifest_path = self.root / "jsonl-manifest.json"
+        manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+        self.assertEqual(
+            validate_manifest(dataset, manifest_path, accept_noncommercial=True)["split"],
+            "dev",
+        )
         prediction_path = self.root / "2025-predictions.jsonl"
         prediction_path.write_text(
             json.dumps({
