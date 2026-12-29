@@ -122,6 +122,8 @@ def main(argv: list[str] | None = None) -> int:
                 "status": "MANIFEST_CREATED",
                 "manifest": str(output),
                 "dataset_sha256": dataset.sha256,
+                "data_quality_warning_count": len(dataset.data_quality_warnings),
+                "data_quality_warnings": list(dataset.data_quality_warnings),
             }, sort_keys=True))
             return EXIT_OK
 
@@ -135,6 +137,8 @@ def main(argv: list[str] | None = None) -> int:
                 "status": "PASS_DATASET_INTEGRITY_AND_RIGHTS_METADATA",
                 "dataset_sha256": dataset.sha256,
                 "claim_count": len(dataset.claims),
+                "data_quality_warning_count": len(dataset.data_quality_warnings),
+                "data_quality_warnings": list(dataset.data_quality_warnings),
                 "split": manifest["split"],
                 "license": manifest["license"],
                 "evidence_semantics": "NOT_ASSESSED",
