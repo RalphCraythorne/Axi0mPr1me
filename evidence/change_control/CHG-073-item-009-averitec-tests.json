@@ -10,6 +10,7 @@
   "declared_changed_paths": [
     ".github/workflows/averitec-adapter.yml",
     "033_CONFORMANCE_AND_INTEGRATION_TESTS/033.00_PROJECT_REGISTER.json",
+    "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json",
     "evidence/change_control/CHG-073-item-009-averitec-tests.json",
     "tests/test_averitec_adapter.py"
   ],
@@ -188,6 +189,11 @@
         "name": "VERIFIED1 / production qualification",
         "status": "NOT_QUALIFIED",
         "detail": "Test adapter only; cannot promote MODE 0 records or qualify PRIME production."
+      },
+      {
+        "name": "receipt path included in exact PR diff",
+        "status": "CORRECTED_PENDING_RERUN",
+        "detail": "The durable 32-test and train/dev integrity receipt was added as file 009.36 but omitted from declared_changed_paths; this manifest now declares the exact path."
       }
     ]
   },
