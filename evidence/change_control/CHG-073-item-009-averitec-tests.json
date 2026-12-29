@@ -52,8 +52,8 @@
       "reason": "No file or normative requirement owned by this item is changed in this PR."
     },
     "009": {
-      "status": "UPDATED_PENDING_PR_MERGE",
-      "reason": "Item009 PR #205 contains the exact-head cross-platform tests, workflow, project register, receipt and CHG-073 manifest; PR remains open."
+      "status": "UPDATED",
+      "reason": "Item009 PR #205 contains the exact-head cross-platform tests, workflow, project register, receipt and CHG-073 manifest; this PR remains open pending review and merge."
     },
     "010": {
       "status": "NOT_AFFECTED",
