@@ -10,6 +10,7 @@
   "declared_changed_paths": [
     "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1",
     "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md",
+    "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1",
     "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json",
     "evidence/change_control/CHG-073-item-012-averitec-adapter.json",
     "src/axiompr1me/averitec.py",
@@ -178,6 +179,11 @@
         "name": "FEVER 2025 official Ev2R",
         "status": "NOT_CALCULATED",
         "detail": "No official scorer run; inspected scorer contains embedded credential and is not safe to execute as-is."
+      },
+      {
+        "name": "pinned dataset downloader",
+        "status": "NOT_TESTED",
+        "detail": "PowerShell 7 script added; exact source download, Git blob verification and sidecar receipt not yet executed."
       }
     ]
   },
@@ -192,7 +198,8 @@
     "Evidence checks are structural only; semantic adequacy, authenticity, relevance, sufficiency and temporal validity are NOT_ASSESSED.",
     "The official 2023 score is NOT_CALCULATED; the official FEVER 2025 Ev2R score is NOT_CALCULATED.",
     "No external model, web retrieval or official grader is invoked.",
-    "The rights-holder permission instrument is not in the repository; published CC BY-NC 4.0 restrictions remain the default."
+    "The rights-holder permission instrument is not in the repository; published CC BY-NC 4.0 restrictions remain the default.",
+    "Dataset downloader has not been executed; no dataset file is present locally or in Git."
   ],
   "rights_authority": {
     "owner_statement": "Owner stated on 2026-12-29 that separate licence permissions had been granted.",
@@ -208,5 +215,25 @@
   "security_finding": "The FEVER 2025 evaluator source inspected at revision ac9e2ed21e3c9abfe6b04de553ac4157f094f25c contains a hard-coded API credential; it was not copied or executed.",
   "file_id": "012.22",
   "owner_item": "012",
-  "owner_branch": "item/012-input-reasoning-workbench"
+  "owner_branch": "item/012-input-reasoning-workbench",
+  "dataset_download": {
+    "script_file_id": "012.23",
+    "script_path": "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1",
+    "source_repository": "MichSchli/AVeriTeC",
+    "source_commit": "7c62d1ec8df3fb560d6efe2b85fa191135636f81",
+    "dev": {
+      "path": "data/dev.json",
+      "git_blob_sha1": "40974243267f395dc583d805d10f043812419249",
+      "size_bytes": 1785475
+    },
+    "train": {
+      "path": "data/train.json",
+      "git_blob_sha1": "0f190e115cf2ee23416e8a539c8d6ac043d7cc83",
+      "size_bytes": 10184813
+    },
+    "license": "CC-BY-NC-4.0",
+    "download_execution": "NOT_TESTED",
+    "no_dataset_file_in_git": true,
+    "receipt": "Downloader computes Git blob SHA-1 and SHA-256, then writes sidecar receipt outside repository."
+  }
 }
