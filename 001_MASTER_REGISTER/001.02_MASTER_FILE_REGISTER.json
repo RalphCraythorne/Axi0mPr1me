@@ -4603,82 +4603,96 @@
       "path": "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json",
       "owning_item": "012",
       "owning_branch": "item/012-input-reasoning-workbench",
-      "source_branch_commit": "779f16c4df907e0c297a1fe7d83e169cdc353a8a",
+      "source_branch_commit": "5457566ed27815fe6d5b4b65f72514e23855ba86",
       "old_main_blob_sha": "122a28ee868dc6d86e964a94de31d07bf03364bd",
       "candidate_blob_sha": "9dce3aa29b43eba3974db8a7e7fb81f792f5b6ce",
       "size_bytes": 6826,
-      "status": "PENDING_PR_012_AVERITEC_ADAPTER"
+      "status": "PR_OPEN_DRAFT",
+      "pull_request_number": 198,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
     },
     {
       "file_id": "012.18",
       "path": "src/axiompr1me/averitec.py",
       "owning_item": "012",
       "owning_branch": "item/012-input-reasoning-workbench",
-      "source_branch_commit": "779f16c4df907e0c297a1fe7d83e169cdc353a8a",
+      "source_branch_commit": "5457566ed27815fe6d5b4b65f72514e23855ba86",
       "blob_sha": "623290b72ff5873d941f3e7b95d05255fe34db3f",
-      "size_bytes": 20587,
-      "candidate_blob_sha": "623290b72ff5873d941f3e7b95d05255fe34db3f",
+      "size_bytes": 21193,
+      "candidate_blob_sha": "2338cde0c362e7d9cc1ce73f5cd3c0592ecb41f0",
       "old_main_blob_sha": null,
-      "status": "PENDING_PR_012_AVERITEC_ADAPTER"
+      "status": "PR_OPEN_DRAFT",
+      "pull_request_number": 198,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
     },
     {
       "file_id": "012.19",
       "path": "src/axiompr1me/averitec_cli.py",
       "owning_item": "012",
       "owning_branch": "item/012-input-reasoning-workbench",
-      "source_branch_commit": "779f16c4df907e0c297a1fe7d83e169cdc353a8a",
+      "source_branch_commit": "5457566ed27815fe6d5b4b65f72514e23855ba86",
       "blob_sha": "08a9dce0712d1ead83e7e84eb3e3b49fdcd623a4",
-      "size_bytes": 6084,
-      "candidate_blob_sha": "08a9dce0712d1ead83e7e84eb3e3b49fdcd623a4",
+      "size_bytes": 6690,
+      "candidate_blob_sha": "6933490ce822eac8244c8c42520f7c638614b721",
       "old_main_blob_sha": null,
-      "status": "PENDING_PR_012_AVERITEC_ADAPTER"
+      "status": "PR_OPEN_DRAFT",
+      "pull_request_number": 198,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
     },
     {
       "file_id": "012.20",
       "path": "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1",
       "owning_item": "012",
       "owning_branch": "item/012-input-reasoning-workbench",
-      "source_branch_commit": "779f16c4df907e0c297a1fe7d83e169cdc353a8a",
+      "source_branch_commit": "5457566ed27815fe6d5b4b65f72514e23855ba86",
       "blob_sha": "e3da516925f9f905bece13a9e4fc7779ccb5b8d4",
-      "size_bytes": 5826,
-      "candidate_blob_sha": "e3da516925f9f905bece13a9e4fc7779ccb5b8d4",
+      "size_bytes": 6432,
+      "candidate_blob_sha": "cb37b6600b398e192f66d092f8de803423d89b17",
       "old_main_blob_sha": null,
-      "status": "PENDING_PR_012_AVERITEC_ADAPTER"
+      "status": "PR_OPEN_DRAFT",
+      "pull_request_number": 198,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
     },
     {
       "file_id": "012.21",
       "path": "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md",
       "owning_item": "012",
       "owning_branch": "item/012-input-reasoning-workbench",
-      "source_branch_commit": "779f16c4df907e0c297a1fe7d83e169cdc353a8a",
+      "source_branch_commit": "5457566ed27815fe6d5b4b65f72514e23855ba86",
       "blob_sha": "b528c6e4c65e3c8bf65a2489a4aa9fa0799fd898",
       "size_bytes": 5641,
       "candidate_blob_sha": "b528c6e4c65e3c8bf65a2489a4aa9fa0799fd898",
       "old_main_blob_sha": null,
-      "status": "PENDING_PR_012_AVERITEC_ADAPTER"
+      "status": "PR_OPEN_DRAFT",
+      "pull_request_number": 198,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
     },
     {
       "file_id": "009.09",
       "path": "033_CONFORMANCE_AND_INTEGRATION_TESTS/033.00_PROJECT_REGISTER.json",
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
-      "source_branch_commit": "b73e959eed7b4ebb6874198d64e144ead8b4d3e3",
+      "source_branch_commit": "0c2420992a1c8ad9a0aee5a4ff2dce205eb505ec",
       "old_main_blob_sha": "7e687bbec9113a81efa70fda907c98e6b93df0da",
       "candidate_blob_sha": "c9c06d4741116a2e84cf756e2fcc04fb62339c79",
       "size_bytes": 2578,
-      "status": "PENDING_PR_009_AVERITEC_TESTS"
+      "status": "PR_OPEN_DRAFT",
+      "pull_request_number": 199,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/199"
     },
     {
       "file_id": "009.33",
       "path": "tests/test_averitec_adapter.py",
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
-      "source_branch_commit": "b73e959eed7b4ebb6874198d64e144ead8b4d3e3",
+      "source_branch_commit": "0c2420992a1c8ad9a0aee5a4ff2dce205eb505ec",
       "blob_sha": "6b02e169dee9659079125aa477f9086e6a634291",
-      "size_bytes": 12043,
-      "candidate_blob_sha": "6b02e169dee9659079125aa477f9086e6a634291",
+      "size_bytes": 12669,
+      "candidate_blob_sha": "958e90d16b70984114fae908b64fc3c75f1dbc73",
       "old_main_blob_sha": null,
-      "status": "PENDING_PR_009_AVERITEC_TESTS"
+      "status": "PR_OPEN_DRAFT",
+      "pull_request_number": 199,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/199"
     }
   ],
   "reserved_file_allocations": [
@@ -4778,10 +4792,12 @@
       "purpose": "Offline AVeriTeC dataset, rights-manifest, prediction and evaluation library.",
       "path_exception": true,
       "change_id": "CHG-073",
-      "status": "CREATED_PENDING_OWNER_PR",
-      "source_branch_commit": "779f16c4df907e0c297a1fe7d83e169cdc353a8a",
-      "blob_sha": "623290b72ff5873d941f3e7b95d05255fe34db3f",
-      "size_bytes": 20587
+      "status": "PR_OPEN_DRAFT",
+      "source_branch_commit": "5457566ed27815fe6d5b4b65f72514e23855ba86",
+      "blob_sha": "2338cde0c362e7d9cc1ce73f5cd3c0592ecb41f0",
+      "size_bytes": 21193,
+      "pull_request_number": 198,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
     },
     {
       "file_id": "012.19",
@@ -4791,10 +4807,12 @@
       "purpose": "CLI for AVeriTeC manifest creation, validation and evaluation.",
       "path_exception": true,
       "change_id": "CHG-073",
-      "status": "CREATED_PENDING_OWNER_PR",
-      "source_branch_commit": "779f16c4df907e0c297a1fe7d83e169cdc353a8a",
-      "blob_sha": "08a9dce0712d1ead83e7e84eb3e3b49fdcd623a4",
-      "size_bytes": 6084
+      "status": "PR_OPEN_DRAFT",
+      "source_branch_commit": "5457566ed27815fe6d5b4b65f72514e23855ba86",
+      "blob_sha": "6933490ce822eac8244c8c42520f7c638614b721",
+      "size_bytes": 6690,
+      "pull_request_number": 198,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
     },
     {
       "file_id": "012.20",
@@ -4804,10 +4822,12 @@
       "purpose": "PowerShell 7 fail-closed offline AVeriTeC evaluation runner.",
       "path_exception": false,
       "change_id": "CHG-073",
-      "status": "CREATED_PENDING_OWNER_PR",
-      "source_branch_commit": "779f16c4df907e0c297a1fe7d83e169cdc353a8a",
-      "blob_sha": "e3da516925f9f905bece13a9e4fc7779ccb5b8d4",
-      "size_bytes": 5826
+      "status": "PR_OPEN_DRAFT",
+      "source_branch_commit": "5457566ed27815fe6d5b4b65f72514e23855ba86",
+      "blob_sha": "cb37b6600b398e192f66d092f8de803423d89b17",
+      "size_bytes": 6432,
+      "pull_request_number": 198,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
     },
     {
       "file_id": "012.21",
@@ -4817,10 +4837,12 @@
       "purpose": "Operator instructions, dataset rights and evaluation boundary for AVeriTeC adapter.",
       "path_exception": false,
       "change_id": "CHG-073",
-      "status": "CREATED_PENDING_OWNER_PR",
-      "source_branch_commit": "779f16c4df907e0c297a1fe7d83e169cdc353a8a",
+      "status": "PR_OPEN_DRAFT",
+      "source_branch_commit": "5457566ed27815fe6d5b4b65f72514e23855ba86",
       "blob_sha": "b528c6e4c65e3c8bf65a2489a4aa9fa0799fd898",
-      "size_bytes": 5641
+      "size_bytes": 5641,
+      "pull_request_number": 198,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
     },
     {
       "file_id": "009.33",
@@ -4830,10 +4852,12 @@
       "purpose": "Synthetic unit and negative tests for Item012 AVeriTeC evaluation adapter.",
       "path_exception": true,
       "change_id": "CHG-073",
-      "status": "CREATED_PENDING_OWNER_PR",
-      "source_branch_commit": "b73e959eed7b4ebb6874198d64e144ead8b4d3e3",
-      "blob_sha": "6b02e169dee9659079125aa477f9086e6a634291",
-      "size_bytes": 12043
+      "status": "PR_OPEN_DRAFT",
+      "source_branch_commit": "0c2420992a1c8ad9a0aee5a4ff2dce205eb505ec",
+      "blob_sha": "958e90d16b70984114fae908b64fc3c75f1dbc73",
+      "size_bytes": 12669,
+      "pull_request_number": 199,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/199"
     }
   ],
   "pending_merge_files": [
@@ -5026,5 +5050,5 @@
     }
   ],
   "last_change_id": "CHG-073",
-  "last_change_summary": "Register exact candidate blobs and owner-branch commits for the AVeriTeC Item012 adapter and Item009 synthetic test suite; all remain pending their owner PRs."
+  "last_change_summary": "Read back final owner-branch blobs and link reserved file IDs and project-register updates to draft PRs #198 and #199; no candidate files merged."
 }
