@@ -177,6 +177,7 @@ class Dataset:
     size_bytes: int
     claims: tuple[dict[str, Any], ...]
     claim_ids: tuple[str, ...]
+    data_quality_warnings: tuple[str, ...] = ()
 
 
 def load_dataset(path: str | Path) -> Dataset:
@@ -192,6 +193,7 @@ def load_dataset(path: str | Path) -> Dataset:
         )
     claims: list[dict[str, Any]] = []
     claim_ids: list[str] = []
+    data_quality_warnings: list[str] = []
     for index, item in enumerate(raw_claims):
         claim_text = item.get("claim")
         if not isinstance(claim_text, str) or not claim_text.strip():
@@ -223,7 +225,14 @@ def load_dataset(path: str | Path) -> Dataset:
             raise AVeriTeCError(f"duplicate claim_id: {claim_id!r}")
         claim_ids.append(claim_id)
         claims.append(item)
-    return Dataset(source, content_hash, content_size, tuple(claims), tuple(claim_ids))
+    return Dataset(
+        source,
+        content_hash,
+        content_size,
+        tuple(claims),
+        tuple(claim_ids),
+        tuple(data_quality_warnings),
+    )
 
 
 def create_manifest(
@@ -258,6 +267,8 @@ def create_manifest(
         "dataset_size_bytes": dataset.size_bytes,
         "dataset_file_sha256": dataset.sha256,
         "claim_count": len(dataset.claims),
+        "data_quality_warning_count": len(dataset.data_quality_warnings),
+        "data_quality_warnings": list(dataset.data_quality_warnings),
         "created_at_utc": _utc_now(),
         "dataset_storage": "EXTERNAL_TO_GIT",
     }
@@ -315,6 +326,10 @@ def validate_manifest(
         raise AVeriTeCError("dataset byte size does not match the manifest")
     if manifest.get("claim_count") != len(dataset.claims):
         raise AVeriTeCError("dataset claim count does not match the manifest")
+    if manifest.get("data_quality_warning_count") != len(dataset.data_quality_warnings):
+        raise AVeriTeCError("dataset data-quality warning count does not match the manifest")
+    if manifest.get("data_quality_warnings") != list(dataset.data_quality_warnings):
+        raise AVeriTeCError("dataset data-quality warnings do not match the manifest")
     if manifest.get("dataset_filename") != dataset.path.name:
         raise AVeriTeCError("dataset filename does not match the manifest")
     return manifest
@@ -628,9 +643,14 @@ def load_dataset(path: str | Path) -> Dataset:
                 raise AVeriTeCError(
                     f"claim at index {index}: question {question_index} must be an object"
                 )
-            if not isinstance(question.get("question"), str) or not question["question"].strip():
+            question_text = question.get("question")
+            if not isinstance(question_text, str):
                 raise AVeriTeCError(
-                    f"claim at index {index}: question {question_index} has no question text"
+                    f"claim at index {index}: question {question_index} text must be a string"
+                )
+            if not question_text.strip():
+                data_quality_warnings.append(
+                    f"BLANK_QUESTION_TEXT:claim_index={index}:question_index={question_index}"
                 )
             answers = question.get("answers", [])
             if answers is None:
@@ -945,6 +965,9 @@ def evaluate(
         raise AVeriTeCError(
             "reference dataset is unlabelled; use export-2025 to create a submission, not evaluate to calculate accuracy"
         )
-    return _evaluate_labelled_reference_dataset(
+    report, rows = _evaluate_labelled_reference_dataset(
         dataset, predictions, predictions_hash, manifest
     )
+    report["dataset_quality_warning_count"] = len(dataset.data_quality_warnings)
+    report["dataset_quality_warnings"] = list(dataset.data_quality_warnings)
+    return report, rows
