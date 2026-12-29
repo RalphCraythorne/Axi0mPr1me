@@ -1216,3 +1216,15 @@ This addendum corrects the active PR cross-reference. It does not change the 50-
 **Linked PR:** #207  
 
 This record corrects the earlier draft attribution of the Item005 follow-up. CHG-072 is allocated to Item015/PR #196 (merged commit `e44576d3159736eb286b806119ea71b6e657bc31`; historical change-control FAIL remains owner-waived; Ubuntu and Phase 2 remain NOT_TESTED). CHG-073 remains allocated to Item012/PR #198 (merged commit `2b4359d13ac64f39e4ad36d1cbe711374e88f30b`, merged `2026-12-29T02:29:44Z`); Item012 PR #206 is an open-draft sub-PR of that set. CHG-074 is allocated to Item003/PR #202 (open draft). CHG-075 is allocated to this Item005/PR #207 (open draft). The Item005 change records retain the adapter's 50-test evidence as cross-item evidence only; PRIME runtime prediction generation remains NOT_TESTED, official scores NOT_CALCULATED, semantic evidence adequacy NOT_ASSESSED, and VERIFIED1/production NOT_QUALIFIED.
+
+
+## CHG-075 post-merge read-back correction
+
+**Date:** 2026-12-29  
+**Owner:** Item005  
+**Original PR:** #207  
+**Merge:** `2991b2da6749e9cf8bbac728f358f254d65ed411`  
+**Merged at:** `2026-12-29T12:56:18Z`  
+**Exact-head change-control:** PASS, workflow run `52525084488`, head `ee4c63b6fc2f5dfb004129c8c5c4a06fcac36538`.
+
+This append-only correction updates the CHG-075 allocator and project/manifest state to match GitHub's merged state. CHG-075 remains allocated to Item005 / PR #207. CHG-073 remains allocated to Item012 / PR #198, with #206 as a sub-PR. No test, production, VERIFIED1 or benchmark status is promoted by this metadata read-back.
