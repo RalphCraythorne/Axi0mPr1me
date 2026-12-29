@@ -81,6 +81,32 @@ def _evidence_verifier(operation_id: str):
     return verify
 
 
+_SELF_CHECK_VERDICTS = {
+    "PASS": Status.PASS,
+    "FAIL": Status.FAIL,
+    "NOT_TESTED": Status.NOT_TESTED,
+}
+
+
+def _self_check_verifier(operation_id: str):
+    def verify(value, _inputs, _context, target: str, revision: str):
+        report = value.get("report") if isinstance(value, dict) else None
+        verdict = report.get("overall") if isinstance(report, dict) else None
+        status = _SELF_CHECK_VERDICTS.get(verdict) if isinstance(verdict, str) else None
+        if status is None:
+            return None
+        return Evidence(
+            evidence_id=f"MENU-RESULT:{operation_id}:{revision}",
+            requirement_id=operation_id,
+            operation_id=operation_id,
+            target=target,
+            revision=revision,
+            status=status,
+            reason=f"The self-check reported overall {verdict}.",
+        )
+    return verify
+
+
 def build_menu_router(
     *,
     cli: Mapping[str, Any] | None = None,
@@ -135,7 +161,7 @@ def build_menu_router(
             owner_item="012",
             operation_type=OperationType.READ_ONLY,
             handler=self_check,
-            verifier=_evidence_verifier(RUN_SELF_CHECK),
+            verifier=_self_check_verifier(RUN_SELF_CHECK),
         ),
     ):
         router.register(route)
