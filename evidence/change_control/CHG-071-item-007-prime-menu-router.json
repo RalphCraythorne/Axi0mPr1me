@@ -1,0 +1,215 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-071",
+  "file_id": "007.09",
+  "owner_item": "007",
+  "owner_branch": "item/007-prime-runtime-core",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "project_id": "AXIOMPRIME",
+  "target_branch": "main",
+  "working_branch": "work/item-007/prime-menu-router-20261229",
+  "base_commit": "715765dcf4237d66e6916d69ba91266f1724f589",
+  "declared_changed_paths": [
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+    "evidence/change_control/CHG-071-item-007-prime-menu-router.json",
+    "menu_router_tests/router/test_router.py",
+    "src/axiompr1me/router.py"
+  ],
+  "files_read": [
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+    "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json (read-only)",
+    "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+    "003_MASTER_SYSTEM_SPECIFICATION/003.03_REQUIREMENTS_REGISTER.csv",
+    "007_APPLICATION_CORE/007.00_PROJECT_REGISTER.json (read-only; stale register deliberately not changed)",
+    "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md on open PR #180 (design reference only; not merged)",
+    "GitHub main branch and 100 live branch refs; 89 distinct branch-tip commits",
+    "Root pyproject.toml and tests/test_phase1.py (read-only; no test execution)"
+  ],
+  "change_summary": "Add the shared PRIME operation router under Item 007 and its 16-test unit suite under Item 009. Refresh only the Item001 master file register to the exact post-PR194 main baseline and register the two code/test paths plus this manifest as pending PR1 files. This router routes registered project operations only; it does not replace the canonical engine dispatcher or ARC ORC. Menus, CLI hooks and installed-package test helpers are deliberately reserved for a later owner-authorized PR. Security remediation: prerequisite evidence supplied by a dispatch caller is no longer trusted from its type/status/scope alone. A separately configured application-level prerequisite verifier must authenticate each receipt against an authoritative evidence store or controlled signature-verification mechanism; absent or rejected verification blocks before handler invocation.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item000-owned file changes."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Refreshes 001.02 to exact post-PR194 main tree and records three PR1 file allocations plus the pending 001.02 register update."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No operating instruction, Git rule or workflow file changes."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "The owner-ratified specification and requirements register are read-only references."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No matrix or provenance artefact changes."
+    },
+    "005": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "No Item005 file is changed. CHG-071 is provisional and its allocator disposition remains pending in open PR #189."
+    },
+    "006": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item006 file changes in PR1."
+    },
+    "007": {
+      "status": "UPDATED",
+      "reason": "Adds the shared operation router as fixed-path file 007.08 and this PR manifest as 007.09; source is on the Item007 work branch for review."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No ARC ORC implementation or lifecycle file changes; ARC ORC remains the canonical run controller."
+    },
+    "009": {
+      "status": "UPDATED",
+      "reason": "Adds the dedicated router unit suite as fixed-path file 009.32, outside root tests/ discovery."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No evidence-trust or security implementation changes."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No data, storage or memory implementation changes."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "No dispatcher, CLI, startup or input-reasoning file changes."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No controlled artefact or domain ontology file changes."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No source integration or migration file changes."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "The Item030 design source is referenced read-only; no menu implementation is included in PR1."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No action-engine implementation changes."
+    }
+  },
+  "fixed_path_companion_items": [
+    "001",
+    "009"
+  ],
+  "mssv_traceability": {
+    "specification_path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+    "specification_ref": "715765dcf4237d66e6916d69ba91266f1724f589",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "specification_version": "2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "implementation_scope": "IMPLEMENTATION",
+    "requirement_map": [
+      {
+        "requirement_ids": [
+          "REQ-0043",
+          "REQ-0063"
+        ],
+        "files": [
+          "src/axiompr1me/router.py"
+        ],
+        "scope": "The operation router preserves the ARC ORC boundary by not opening, controlling, verifying or closing canonical ARC runs. Its operation/evidence statuses remain distinct, and NOT_TESTED or NOT_PROVED is never promoted to PASS."
+      },
+      {
+        "requirement_ids": [
+          "REQ-0063",
+          "REQ-0065"
+        ],
+        "files": [
+          "menu_router_tests/router/test_router.py"
+        ],
+        "scope": "Sixteen TEST_ONLY unit tests exercise truthful status handling, exact operation/target/revision evidence binding, and rejection of caller-forged PASS prerequisite evidence. These tests do not claim live evidence-service, runtime, engine-dispatcher or ARC persistence qualification."
+      }
+    ]
+  },
+  "design_reference": {
+    "path": "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md",
+    "branch": "item/030-menu-acc-and-dagre",
+    "blob_sha": "f9daa57f8ff3ade34ed997ffac38e269e2d25a9d",
+    "source_state": "OPEN_PR_180_NOT_MERGED",
+    "scope": "Operation routing, declared side-effect classes, prerequisite gates, preview/approval requirements and evidence-bound outcomes. PR1 does not implement either menu."
+  },
+  "file_records": {
+    "007.08": {
+      "path": "src/axiompr1me/router.py",
+      "blob_sha": "e7741a6c279987f95bde76f42b5ed47c0e0778e1",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "path_exception": true
+    },
+    "009.32": {
+      "path": "menu_router_tests/router/test_router.py",
+      "blob_sha": "4d3a25b0af7377f7cebc8f0999a8e32af876a99e",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "path_exception": true
+    },
+    "007.09": {
+      "path": "evidence/change_control/CHG-071-item-007-prime-menu-router.json",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "path_exception": true
+    }
+  },
+  "validation": {
+    "base_main_sha": "715765dcf4237d66e6916d69ba91266f1724f589",
+    "base_main_tree_sha": "dee3e3a4046cf131d1d85f8e68c4511fb141a6e0",
+    "base_main_tree_entry_count": 262,
+    "base_main_blob_count": 197,
+    "base_main_branch_ref_count": 100,
+    "base_main_unique_branch_tip_count": 89,
+    "router_blob_sha": "e7741a6c279987f95bde76f42b5ed47c0e0778e1",
+    "router_test_blob_sha": "4d3a25b0af7377f7cebc8f0999a8e32af876a99e",
+    "router_unit_test_functions": 16,
+    "python_tests": "PASS — 16 dedicated router tests passed in the local remediation working copy. Command: PYTHONPATH=src python -m pytest -q menu_router_tests/router; Python 3.13.5; Linux x86_64; exit 0; 16 passed; raw log SHA-256 d59ea015e97fa5ffa8fde75cb594575f375e976e534c73fda8837bf48ab264d3. Scope limitation: local working-copy Git blob IDs were router 6ccab30f71bc401893cd8f69732f5c6aac8efc86 and tests f085b8ade3748013f7b25032052cf6bbdc4ec606; these do NOT match the pushed exact-head blobs listed below.",
+    "root_pytest": "NOT_TESTED by this remediation run. Owner-reported 43 passed on the previous head used root pytest discovery (pyproject.toml testpaths=tests) and did not collect menu_router_tests/router; do not count it as router evidence.",
+    "windows_test_command": "py -3.11 -m pytest -q menu_router_tests/router",
+    "ubuntu_test_command": "python3.11 -m pytest -q menu_router_tests/router",
+    "change_control": "PENDING_EXACT_PR_HEAD_WORKFLOW",
+    "change_id_allocation": "CHG-071 provisional; Item005 allocator disposition remains pending in PR #189.",
+    "merge": "NOT_AUTHORIZED — separate owner instruction required.",
+    "prerequisite_evidence_verification": "FAIL_CLOSED: caller-supplied Evidence is authenticated by the separately configured trusted prerequisite_verifier before any status is accepted; no configured verifier or rejected/raising verification blocks the operation before handler invocation. Production evidence-store/key implementation remains an application integration dependency.",
+    "prerequisite_forgery_tests": [
+      "test_fake_pass_prerequisite_evidence_cannot_unlock_gated_operation",
+      "test_trusted_evidence_verifier_rejects_forged_pass_with_unknown_receipt_id"
+    ],
+    "exact_head_python_tests": "NOT_TESTED — byte-identical exact-head execution has not been performed. Pushed blobs are router e7741a6c279987f95bde76f42b5ed47c0e0778e1 and tests 4d3a25b0af7377f7cebc8f0999a8e32af876a99e. Owner Windows and Ubuntu runs must use this exact PR head and explicit menu_router_tests/router path.",
+    "owner_windows_pre_fix": "NOT_VALID_FOR_SECURITY_FIX — owner-reported 43 passed was on previous head 41693eea0bba473610bf390916b05260764b6687 and root pytest collection (pyproject testpaths=tests), not the dedicated router suite.",
+    "router_working_copy_test_blobs": {
+      "router": "6ccab30f71bc401893cd8f69732f5c6aac8efc86",
+      "tests": "f085b8ade3748013f7b25032052cf6bbdc4ec606"
+    },
+    "router_exact_head_blobs": {
+      "router": "e7741a6c279987f95bde76f42b5ed47c0e0778e1",
+      "tests": "4d3a25b0af7377f7cebc8f0999a8e32af876a99e"
+    },
+    "router_test_log_sha256": "d59ea015e97fa5ffa8fde75cb594575f375e976e534c73fda8837bf48ab264d3"
+  },
+  "side_effects": [
+    "Creates the authorized work branch from exact main 715765dcf4237d66e6916d69ba91266f1724f589.",
+    "Adds src/axiompr1me/router.py as Item007 file 007.08.",
+    "Adds menu_router_tests/router/test_router.py as Item009 file 009.32, containing 16 test functions.",
+    "Refreshes only 001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json to the exact post-PR194 main tree; the existing 197 rows match 197 tracked blobs by path, blob SHA and size.",
+    "Adds three pending PR1 file allocations and a pending register-update entry; new files are not falsely counted as current main files.",
+    "Does not modify Item005, PRs #177/#189, 012_DISPATCHER, the stale Item007 project register, CLI, __main__.py or any menu file."
+  ],
+  "limitations": [
+    "Python tests were not run and remain NOT_TESTED until owner-supplied Windows and Ubuntu logs are read back.",
+    "PR1 is only the shared operation router and its tests; Project Menu and Program Menu implementation is not included.",
+    "The Item030.01 design reference remains in open PR #180 and has not been merged.",
+    "This operation router is not the canonical 39-position dispatcher and does not replace ARC ORC.",
+    "No production qualification or live-runtime claim is made.",
+    "CHG-071 is provisional and remains subject to Item005's pending allocator decision in PR #189.",
+    "No PR is merged and no branch is deleted.",
+    "The trusted prerequisite verifier is an explicit application integration dependency. The router fails closed when it is absent; this PR does not implement evidence-service storage, key custody, signature issuance or signature revocation."
+  ]
+}
