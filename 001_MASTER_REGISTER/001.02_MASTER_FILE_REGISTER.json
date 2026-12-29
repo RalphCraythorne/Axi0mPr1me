@@ -4793,9 +4793,35 @@
       "path": "evidence/change_control/CHG-074-item-003-requirement-owner-crosswalk.json",
       "owning_item": "003",
       "owning_branch": "item/003-master-system-specification",
-      "source_branch_commit": "ecb81905b77d8b48154331201a37e04bcec724d4",
+      "source_branch_commit": "4753f972d28bcb4d29df5367fc716758d132e5bd",
       "candidate_blob_sha": "cb70bd3391508e7cd873c721c753f4c45dfc8cd9",
       "size_bytes": 7460,
+      "old_main_blob_sha": null,
+      "status": "PR_OPEN_DRAFT",
+      "pull_request_number": 201,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/201"
+    },
+    {
+      "file_id": "003.00",
+      "path": "003_MASTER_SYSTEM_SPECIFICATION/003.00_PROJECT_REGISTER.json",
+      "owning_item": "003",
+      "owning_branch": "item/003-master-system-specification",
+      "source_branch_commit": "4753f972d28bcb4d29df5367fc716758d132e5bd",
+      "candidate_blob_sha": "8cc6f123da5a752a964b17aaf07363d2dba3b2db",
+      "size_bytes": 3836,
+      "old_main_blob_sha": null,
+      "status": "PR_OPEN_DRAFT",
+      "pull_request_number": 201,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/201"
+    },
+    {
+      "file_id": "003.03",
+      "path": "003_MASTER_SYSTEM_SPECIFICATION/003.03_REQUIREMENTS_REGISTER.csv",
+      "owning_item": "003",
+      "owning_branch": "item/003-master-system-specification",
+      "source_branch_commit": "4753f972d28bcb4d29df5367fc716758d132e5bd",
+      "candidate_blob_sha": "cc5bb8d5bf4c8973b9b98170df171fb09e6c0d21",
+      "size_bytes": 28143,
       "old_main_blob_sha": null,
       "status": "PR_OPEN_DRAFT",
       "pull_request_number": 201,
@@ -5105,7 +5131,7 @@
       "path_exception": true,
       "change_id": "CHG-074",
       "status": "PR_OPEN_DRAFT",
-      "source_branch_commit": "ecb81905b77d8b48154331201a37e04bcec724d4",
+      "source_branch_commit": "4753f972d28bcb4d29df5367fc716758d132e5bd",
       "blob_sha": "cb70bd3391508e7cd873c721c753f4c45dfc8cd9",
       "size_bytes": 7460,
       "pull_request_number": 201,
@@ -5302,5 +5328,5 @@
     }
   ],
   "last_change_id": "CHG-074",
-  "last_change_summary": "Record the updated 003.03 owner-crosswalk blob and reserve the CHG-074 Item003 manifest."
+  "last_change_summary": "Refresh exact Item003.00, 003.03 and 003.05 blob identities after CHG-074 owner crosswalk update."
 }
