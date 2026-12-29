@@ -624,6 +624,7 @@ def load_dataset(path: str | Path) -> Dataset:
 
     claims: list[dict[str, Any]] = []
     claim_ids: list[str] = []
+    data_quality_warnings: list[str] = []
     for index, item in enumerate(raw_claims):
         claim_text = item.get("claim")
         if not isinstance(claim_text, str) or not claim_text.strip():
