@@ -6,7 +6,7 @@
   "project_id": "AXIOMPRIME",
   "title": "Align requirements-register owners to current 17-item crosswalk",
   "working_branch": "item/003-master-system-specification",
-  "base_commit": "2e07ef97afaff63ce16815c047791e742b01d752",
+  "base_commit": "b741d2a0814ad4f27b70da37e26ef33cffc49612",
   "declared_changed_paths": [
     "003_MASTER_SYSTEM_SPECIFICATION/003.00_PROJECT_REGISTER.json",
     "003_MASTER_SYSTEM_SPECIFICATION/003.03_REQUIREMENTS_REGISTER.csv",
@@ -187,5 +187,6 @@
     "Item007 and Item008 project-register and implementation migrations remain outstanding.",
     "The 17-item owner mapping is applied only to the 003.03 owner column; no implementation status is upgraded.",
     "The mapping was mechanically checked in the authoring session; a separate independent reviewer has not yet reviewed the PR."
-  ]
+  ],
+  "last_change_summary": "Correct manifest base SHA to the exact base commit recorded by PR #202 change-control event."
 }
