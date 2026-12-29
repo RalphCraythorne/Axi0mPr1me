@@ -4766,9 +4766,9 @@
       "path": "evidence/change_control/CHG-073-item-006-owner-authorization.json",
       "owning_item": "006",
       "owning_branch": "item/006-completion-and-capability",
-      "source_branch_commit": "bf8c1170c79769c24c5472e196795ffe1b521b4b",
-      "candidate_blob_sha": "fec982e14921fd9c68675ace7fe39275057426aa",
-      "size_bytes": 8511,
+      "source_branch_commit": "0ec3f3fdb9b3205957e32de4fd9ef40486864334",
+      "candidate_blob_sha": "4ec6bb02290a4b77b678c0631a34187a3ef1107a",
+      "size_bytes": 9022,
       "old_main_blob_sha": null,
       "status": "PR_OPEN_DRAFT",
       "pull_request_number": 200,
@@ -5052,9 +5052,9 @@
       "path_exception": true,
       "change_id": "CHG-073",
       "status": "PR_OPEN_DRAFT",
-      "source_branch_commit": "bf8c1170c79769c24c5472e196795ffe1b521b4b",
-      "blob_sha": "fec982e14921fd9c68675ace7fe39275057426aa",
-      "size_bytes": 8511,
+      "source_branch_commit": "0ec3f3fdb9b3205957e32de4fd9ef40486864334",
+      "blob_sha": "4ec6bb02290a4b77b678c0631a34187a3ef1107a",
+      "size_bytes": 9022,
       "pull_request_number": 200,
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/200"
     },
@@ -5264,5 +5264,5 @@
     }
   ],
   "last_change_id": "CHG-073",
-  "last_change_summary": "Refresh exact source branch heads and final candidate blob identities for all CHG-073 Item006, Item009 and Item012 files."
+  "last_change_summary": "Refresh Item006.14 manifest blob and source branch head after owner authorization and TODO ownership-crosswalk updates."
 }
