@@ -77,6 +77,10 @@ jobs:
           $ErrorActionPreference = 'Stop'
           $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/src')
           python -B -m axiompr1me.averitec_cli --help
+          $evaluateHelp = python -B -m axiompr1me.averitec_cli evaluate --help
+          if ($LASTEXITCODE -ne 0 -or ($evaluateHelp -join "`n") -notmatch '--prime-record-bundle') { throw 'Evaluate CLI help is missing --prime-record-bundle.' }
+          $exportHelp = python -B -m axiompr1me.averitec_cli export-2025 --help
+          if ($LASTEXITCODE -ne 0 -or ($exportHelp -join "`n") -notmatch '--prime-record-bundle') { throw 'Export CLI help is missing --prime-record-bundle.' }
           if ($LASTEXITCODE -ne 0) { throw "AVeriTeC CLI help failed: $LASTEXITCODE" }
 
       - name: Parse PowerShell 7 runner
