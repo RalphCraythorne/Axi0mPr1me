@@ -180,61 +180,6 @@ class Dataset:
     data_quality_warnings: tuple[str, ...] = ()
 
 
-def load_dataset(path: str | Path) -> Dataset:
-    source = Path(path)
-    document, content_hash, content_size = _read_json_artifact(
-        source, max_bytes=MAX_DATASET_BYTES
-    )
-    raw_claims = _extract_claims(document)
-    id_presence = ["claim_id" in item for item in raw_claims]
-    if any(id_presence) and not all(id_presence):
-        raise AVeriTeCError(
-            "dataset must either provide claim_id for every claim or omit it for every claim"
-        )
-    claims: list[dict[str, Any]] = []
-    claim_ids: list[str] = []
-    data_quality_warnings: list[str] = []
-    for index, item in enumerate(raw_claims):
-        claim_text = item.get("claim")
-        if not isinstance(claim_text, str) or not claim_text.strip():
-            raise AVeriTeCError(
-                f"claim at index {index} has no non-empty 'claim' text"
-            )
-        canonical_label(item.get("label"))
-        questions = item.get("questions", [])
-        if questions is not None and not isinstance(questions, list):
-            raise AVeriTeCError(
-                f"claim at index {index}: questions must be an array when present"
-            )
-        if isinstance(questions, list) and len(questions) > MAX_QUESTIONS_PER_CLAIM:
-            raise AVeriTeCError(f"claim at index {index}: too many questions")
-        if "claim_id" in item:
-            claim_id = item["claim_id"]
-            if (
-                not isinstance(claim_id, (str, int))
-                or isinstance(claim_id, bool)
-                or not str(claim_id).strip()
-            ):
-                raise AVeriTeCError(
-                    f"claim at index {index}: claim_id must be a non-empty string or integer"
-                )
-        else:
-            claim_id = str(index)
-        claim_id = str(claim_id)
-        if claim_id in claim_ids:
-            raise AVeriTeCError(f"duplicate claim_id: {claim_id!r}")
-        claim_ids.append(claim_id)
-        claims.append(item)
-    return Dataset(
-        source,
-        content_hash,
-        content_size,
-        tuple(claims),
-        tuple(claim_ids),
-        tuple(data_quality_warnings),
-    )
-
-
 def create_manifest(
     dataset: Dataset,
     *,
