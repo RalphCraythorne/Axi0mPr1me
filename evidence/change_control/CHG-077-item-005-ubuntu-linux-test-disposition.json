@@ -87,7 +87,9 @@
       "reason": "No file owned by this item changed in this PR."
     }
   },
-  "fixed_path_companion_items": [],
+  "fixed_path_companion_items": [
+    "006"
+  ],
   "validation": {
     "status": "NOT_RUN_PENDING_EXACT_HEAD_CHANGE_CONTROL",
     "checks": [
