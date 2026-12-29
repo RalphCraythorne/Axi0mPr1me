@@ -786,3 +786,135 @@ def evidence_structure_status(prediction: dict[str, Any]) -> tuple[bool, str]:
         return False, "STRING_EVIDENCE_INVALID"
 
     return False, "MISSING_EVIDENCE"
+
+
+def write_fever2025_submission(
+    dataset: Dataset,
+    predictions: list[dict[str, Any]],
+    output_path: str | Path,
+) -> Path:
+    """Write the FEVER 2025 competition CSV projection.
+
+    The competition's public submission contract is exactly id,claim,evi,label.
+    The evi field uses question<TAB><TAB><LF>answer pairs, separated by
+    <TAB><TAB><LF><LF>, as consumed by the published competition metric.
+    Full URL/scraped_text evidence remains in the source prediction artifact;
+    this CSV projection is not a replacement for that provenance record.
+    """
+    target = Path(output_path)
+    if target.exists():
+        raise AVeriTeCError(f"refusing to overwrite existing submission file: {target}")
+    if len(predictions) != len(dataset.claims):
+        raise AVeriTeCError("submission prediction count does not match dataset count")
+    target.parent.mkdir(parents=True, exist_ok=True)
+    temporary = target.with_name(target.name + ".tmp")
+    if temporary.exists():
+        raise AVeriTeCError(f"refusing to overwrite temporary submission file: {temporary}")
+
+    try:
+        with temporary.open("x", encoding="utf-8", newline="") as stream:
+            writer = csv.DictWriter(
+                stream,
+                fieldnames=["id", "claim", "evi", "label"],
+                extrasaction="raise",
+                lineterminator="\n",
+            )
+            writer.writeheader()
+            for index, (reference, prediction) in enumerate(
+                zip(dataset.claims, predictions, strict=True)
+            ):
+                if not isinstance(prediction, dict):
+                    raise AVeriTeCError(f"prediction at index {index} must be an object")
+                claim_id = prediction.get("claim_id", dataset.claim_ids[index])
+                if str(claim_id) != dataset.claim_ids[index]:
+                    raise AVeriTeCError(f"submission claim_id mismatch at index {index}")
+                claim_text = prediction.get("claim", reference["claim"])
+                if claim_text != reference["claim"]:
+                    raise AVeriTeCError(f"submission claim text mismatch at index {index}")
+                label = canonical_label(
+                    prediction.get("pred_label", prediction.get("label"))
+                )
+
+                pairs: list[str] = []
+                evidence = prediction.get("evidence")
+                if isinstance(evidence, list):
+                    for evidence_index, item in enumerate(evidence):
+                        if not isinstance(item, dict):
+                            raise AVeriTeCError(
+                                f"prediction {index} evidence {evidence_index} must be an object"
+                            )
+                        question = item.get("question")
+                        answer = item.get("answer")
+                        if not isinstance(question, str) or not question.strip():
+                            raise AVeriTeCError(
+                                f"prediction {index} evidence {evidence_index} has no question"
+                            )
+                        if not isinstance(answer, str) or not answer.strip():
+                            raise AVeriTeCError(
+                                f"prediction {index} evidence {evidence_index} has no answer"
+                            )
+                        if not _valid_http_url(item.get("url")):
+                            raise AVeriTeCError(
+                                f"prediction {index} evidence {evidence_index} has no valid URL"
+                            )
+                        if (
+                            not isinstance(item.get("scraped_text"), str)
+                            or not item["scraped_text"].strip()
+                        ):
+                            raise AVeriTeCError(
+                                f"prediction {index} evidence {evidence_index} has no scraped_text"
+                            )
+                        pairs.append(question.strip() + "\t\t\n" + answer.strip())
+                else:
+                    questions = prediction.get("questions")
+                    if not isinstance(questions, list) or not questions:
+                        raise AVeriTeCError(
+                            f"prediction at index {index} requires evidence or questions"
+                        )
+                    for question_index, question in enumerate(questions):
+                        if not isinstance(question, dict):
+                            raise AVeriTeCError(
+                                f"prediction {index} question {question_index} must be an object"
+                            )
+                        question_text = question.get("question")
+                        if not isinstance(question_text, str) or not question_text.strip():
+                            raise AVeriTeCError(
+                                f"prediction {index} question {question_index} has no text"
+                            )
+                        answers = question.get("answers", [])
+                        if isinstance(answers, dict):
+                            answers = [answers]
+                        if not isinstance(answers, list) or not answers:
+                            raise AVeriTeCError(
+                                f"prediction {index} question {question_index} has no answers"
+                            )
+                        for answer in answers:
+                            if not isinstance(answer, dict):
+                                raise AVeriTeCError(
+                                    f"prediction {index} question {question_index} answer must be an object"
+                                )
+                            answer_text = answer.get("answer")
+                            if not isinstance(answer_text, str) or not answer_text.strip():
+                                raise AVeriTeCError(
+                                    f"prediction {index} question {question_index} has an empty answer"
+                                )
+                            pairs.append(
+                                question_text.strip() + "\t\t\n" + answer_text.strip()
+                            )
+
+                if not pairs:
+                    raise AVeriTeCError(f"prediction at index {index} contains no QA evidence")
+                writer.writerow({
+                    "id": claim_id,
+                    "claim": reference["claim"],
+                    "evi": "\t\t\n\n".join(pairs),
+                    "label": label,
+                })
+        os.replace(temporary, target)
+    except Exception:
+        try:
+            temporary.unlink(missing_ok=True)
+        except OSError:
+            pass
+        raise
+    return target
