@@ -307,15 +307,15 @@
       "windows": "1d250082e7e25e695da90bfcdfd2342c018e2295f0fcd8ff6908e29a7c81f174"
     }
   },
-  "candidate_branch_head": "bbcceee60fb089f87742a9adca84c0f7785071fc",
+  "candidate_branch_head": "5f1df6dac872c6fba1825bc75091ef14719c89e9",
   "source_blob_readback": {
     "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1": "4b921f45c352a8d3a068b7e6bd7687e18b40ccd2",
     "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md": "830e12cccb7ae1fa271a39e4dfb46c9c0ec8ffc1",
     "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json": "e79be4c5879faf358fd8857a8e9c1758e84a00ed",
     "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json": "9b521b730347b3d62419cb3964134032079245ee",
-    "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json": "b143240e7348c77d8a835d0bcd4076c0ffef583d"
+    "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json": "6b6e6546d894b91a852a15544e83cf89e4337fbb"
   },
-  "manifest_self_reference_note": "candidate_branch_head identifies the work branch parent commit immediately before this manifest refresh; the final work branch head is read back after commit.",
+  "manifest_self_reference_note": "candidate_branch_head and source_blob_readback identify the exact work-branch parent immediately before this manifest refresh; final branch head is read back after the manifest commit.",
   "tested_source_commit": "ee00cc6a8737eac1a19b3cbd8c9fe326105a171b",
   "runtime_integration_status": {
     "canonical_prime_entrypoint": "NOT_FOUND_IN_CURRENT_MAIN_TREE",
@@ -355,5 +355,5 @@
       "source_checksum_status": "NOT_PUBLISHED_IN_FOLDER_LISTING; LOCAL_SHA256_TO_BE_RECORDED"
     }
   ],
-  "manifest_parent_commit": "bbcceee60fb089f87742a9adca84c0f7785071fc"
+  "manifest_parent_commit": "5f1df6dac872c6fba1825bc75091ef14719c89e9"
 }
