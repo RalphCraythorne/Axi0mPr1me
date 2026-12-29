@@ -111,7 +111,7 @@
     "semantic_evidence_adequacy": "NOT_ASSESSED",
     "verified1": "NOT_QUALIFIED",
     "production": "NOT_QUALIFIED",
-    "repository_change_control": "PENDING_POST_REFRESH_EXACT_HEAD_CI",
+    "repository_change_control": "PENDING_PR206_EXACT_HEAD_CI",
     "independent_review": "NOT_RECORDED",
     "merge": "NOT_MERGED",
     "base_alignment": {
@@ -128,7 +128,17 @@
       "correction": "Merge current main into the Item005 branch, then pin base_commit to current main and declare the exact six-path post-merge diff."
     },
     "follow_up_pr": "203_OPEN_DRAFT_PENDING_INDEPENDENT_REVIEW",
-    "pr189": "MERGED_2026-12-29T02:26:48Z"
+    "pr189": "MERGED_2026-12-29T02:26:48Z",
+    "previous_pr203_failure": {
+      "run_id": 52434368237,
+      "result": "FAIL",
+      "base_sha_used": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "actual_merge_base": "858b70f250e1da731d749a8a1cbddb606412c673",
+      "cause": "The closed PR203 retained the older base snapshot; the PR event diff included merged CHG-073 manifests from main and therefore found two active manifests.",
+      "resolution": "PR203 closed unmerged; replacement PR206 created against refreshed main base 858b70f250e1da731d749a8a1cbddb606412c673."
+    },
+    "pr203": "CLOSED_UNMERGED",
+    "pr206": "OPEN_DRAFT"
   },
   "side_effects": [
     "Adds CHG-073 to the central Item005 change-ID allocator.",
@@ -139,7 +149,8 @@
     "Keeps the licensed dataset outside Git and records receipt-only workflow artifacts.",
     "Merges current main into the permanent Item005 branch with a non-force two-parent commit; no main-branch mutation is performed.",
     "Post-merge Item005 follow-up is published as draft PR #203; PR #189 remains merged and closed.",
-    "Refreshes the Item005 branch to current main after PR #197 merge; no main-branch mutation and no force-push."
+    "Refreshes the Item005 branch to current main after PR #197 merge; no main-branch mutation and no force-push.",
+    "PR203 closed unmerged after stale-base pull-request validation; replacement draft PR206 is the active Item005 follow-up."
   ],
   "limitations": [
     "The owner states separate dataset permission has been granted; the rights-holder instrument and scope are not present in the repository and have not been independently inspected. CI use was non-commercial under the published CC BY-NC 4.0 terms.",
@@ -148,7 +159,7 @@
     "Official benchmark scores are NOT_CALCULATED; semantic evidence adequacy is NOT_ASSESSED.",
     "VERIFIED1 and production qualification remain NOT_QUALIFIED.",
     "Linked PRs #197, #198, #199 and #200 remain open; independent review and post-merge read-back remain outstanding.",
-    "Item005 follow-up PR #203 is open draft; independent review and merge are outstanding."
+    "Item005 follow-up PR #206 is open draft; exact-head change-control and independent review are pending."
   ],
   "file_ids": {
     "005.04": {
@@ -184,13 +195,14 @@
   "owner_item": "005",
   "owner_branch": "item/005-change-and-review-control",
   "pull_request": {
-    "number": 203,
-    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/203",
+    "number": 206,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/206",
     "state": "OPEN",
     "draft": true,
     "base": "main",
     "base_sha": "858b70f250e1da731d749a8a1cbddb606412c673",
     "branch": "item/005-change-and-review-control",
-    "head_before_manifest_update": "7e997ae06176a4226f88159a7e0ba92445355224"
+    "head_before_manifest_update": "cf0f1c7bcdc9cf2aa714693d66672a5493ea3c5a",
+    "replaces_pr": 203
   }
 }
