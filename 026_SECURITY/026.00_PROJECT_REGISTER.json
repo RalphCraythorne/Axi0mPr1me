@@ -22,9 +22,23 @@
       "path": "evidence/change_control/CHG-076-item-010-stage-i-plan.json",
       "path_exception": true,
       "status": "PR_CHANGE_CONTROL_MANIFEST"
+    },
+    {
+      "file_id": "010.06",
+      "filename": "010.06_STAGE_I_REDTEAM_TESTS.py",
+      "path": "026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py",
+      "path_exception": false,
+      "status": "SYNTHETIC_TEST_HARNESS; TEST_ONLY"
+    },
+    {
+      "file_id": "010.07",
+      "filename": "010.07_STAGE_I_REDTEAM.yml",
+      "path": ".github/workflows/010.07_STAGE_I_REDTEAM.yml",
+      "path_exception": true,
+      "status": "NETWORK_DISABLED_CONTAINER_WORKFLOW"
     }
   ],
-  "status": "STAGE_I_PLAN_PROPOSED; EXECUTION_NOT_STARTED",
+  "status": "STAGE_I_PLAN_OPEN; SYNTHETIC_TEST_HARNESS_ADDED; EXECUTION_PENDING",
   "last_change_id": "CHG-076",
-  "last_change_summary": "Add the owner-approved AVeriTeC Stage I threat model and requirement-mapped synthetic-only test matrix. No tests executed in this plan change."
+  "last_change_summary": "After opening the CHG-076 plan PR, add a synthetic-only red-team harness and network-disabled execution workflow. Test outcomes remain NOT_TESTED until workflow receipts exist."
 }

@@ -10,7 +10,9 @@
   "declared_changed_paths": [
     "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md",
     "026_SECURITY/026.00_PROJECT_REGISTER.json",
-    "evidence/change_control/CHG-076-item-010-stage-i-plan.json"
+    "evidence/change_control/CHG-076-item-010-stage-i-plan.json",
+    "026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py",
+    ".github/workflows/010.07_STAGE_I_REDTEAM.yml"
   ],
   "companion_record_matrix": {
     "000": {
@@ -19,7 +21,7 @@
     },
     "001": {
       "status": "OWNER_DECISION_PENDING",
-      "reason": "No files owned by this item are changed in this plan PR; Item001 registration and Item005 allocator follow-ups are tracked separately."
+      "reason": "Item001 master file register must register updated 010.03 and new 010.04–010.07 file identities/blobs."
     },
     "002": {
       "status": "NOT_AFFECTED",
@@ -139,7 +141,7 @@
     ]
   },
   "validation": {
-    "status": "PLAN_ONLY_NOT_EXECUTED",
+    "status": "EXECUTION_HARNESS_ADDED; CI_NOT_YET_RUN",
     "checks": [
       {
         "name": "Threat model",
@@ -155,6 +157,16 @@
         "name": "Stage I execution",
         "status": "NOT_TESTED",
         "detail": "Execution begins only after this plan PR exists and network isolation is proven."
+      },
+      {
+        "name": "Synthetic Stage I harness",
+        "status": "NOT_TESTED",
+        "detail": "Fourteen test probes plus existing adapter suite; exact source/blob identities and PRIME ten-field test receipts are emitted by the runner."
+      },
+      {
+        "name": "Network isolation",
+        "status": "NOT_TESTED",
+        "detail": "Tests run inside Docker --network none with read-only source mount and bounded resources; receipt must prove only loopback interface and no default route."
       }
     ],
     "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE"
@@ -162,12 +174,14 @@
   "side_effects": [
     "No test was executed by this plan commit.",
     "No network access, real dataset files, production credentials, production ledger writes or production promotions are permitted by the plan.",
-    "No ratified Item005/MSSV text is changed."
+    "No ratified Item005/MSSV text is changed.",
+    "Adds a network-disabled Docker test runner; Docker image is pulled before test execution, then the test container runs with --network none."
   ],
   "limitations": [
     "Item001 master file register update is required for 010.03, 010.04 and 010.05 read-back.",
     "Item005 allocator row update for CHG-076 is required.",
-    "No Stage I test result, authenticity claim, semantic adequacy claim, benchmark score or production qualification is asserted."
+    "No Stage I test result, authenticity claim, semantic adequacy claim, benchmark score or production qualification is asserted.",
+    "Harness targets the AVeriTeC adapter source on this plan PR head; PR #206 candidate downloader remains separately NOT_TESTED."
   ],
   "file_id": "010.05",
   "owner_item": "010",
@@ -181,8 +195,8 @@
     "change_id": "CHG-076"
   },
   "test_execution": {
-    "status": "NOT_STARTED",
-    "network": "MUST_BE_DISABLED_AND_PROVED",
+    "status": "PENDING_CI",
+    "network": "DOCKER_NETWORK_NONE_REQUIRED_AND_PROVED_IN_RECEIPT",
     "fixtures": "SYNTHETIC_ONLY",
     "real_dataset_files": "PROHIBITED",
     "production": "PROHIBITED"
