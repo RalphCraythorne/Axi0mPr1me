@@ -169,6 +169,12 @@
       "purpose": "AVeriTeC adapter operator and rights instructions",
       "status": "IMPLEMENTATION_CANDIDATE_PENDING_PR",
       "path_exception": false
+    },
+    {
+      "file_id": "012.22",
+      "path": "evidence/change_control/CHG-073-item-012-averitec-adapter.json",
+      "purpose": "CHG-073 Item012 change-control manifest for the AVeriTeC evaluation adapter.",
+      "status": "CHANGE_CONTROL_MANIFEST_PENDING_PR"
     }
   ],
   "cross_item_tests": [
