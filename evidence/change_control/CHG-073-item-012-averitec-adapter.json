@@ -355,7 +355,7 @@
     "FEVER 2025 leaderboard CSV projection with exact id,claim,evi,label columns.",
     "Unlabelled blind test split is accepted for submission export; scoring is blocked when gold labels are absent."
   ],
-  "security_finding": "FEVER 2025 official metric.py contains an embedded API credential and is not used. The dataset download requires a read-only Hugging Face token stored only as a protected environment/Actions secret; no credential is committed or included in receipts.",
+  "security_finding": "The published FEVER 2025 metric.py contains an embedded API credential and is not copied, exposed or executed. The dataset downloader uses the official task-linked public Google Drive folder and does not require or store credentials.",
   "file_id": "012.22",
   "owner_item": "012",
   "owner_branch": "item/012-input-reasoning-workbench",
@@ -418,11 +418,11 @@
     "legacy_traxiom_ollama_verifier": "NOT_REUSED; external LLM stance generation conflicts with PRIME truth-authority boundary"
   },
   "tested_source_blob_sha": "NOT_TESTED",
-  "last_change_summary": "Switch FEVER 2025 acquisition to official task-linked Google Drive folder, pin gdown 7.0.1, require list-only and explicit file selection, and record all real download checks as NOT_TESTED pending cross-platform CI.",
+  "last_change_summary": "Align CHG-073 security finding with official task-linked Google Drive acquisition; no HF credential path is used.",
   "dataset_2025_download": {
     "script_file_id": "012.24",
     "script_path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
-    "source": "FEVER 8 Shared Task 2025 official AVeriTeC test-data Google Drive folder",
+    "source": "FEVER 8 Shared Task 2025 official task-page Google Drive folder",
     "source_folder_id": "1DzcJogH3592Ibv19uFWUI84FpbL7NCcC",
     "source_folder_url": "https://drive.google.com/drive/folders/1DzcJogH3592Ibv19uFWUI84FpbL7NCcC",
     "authentication": "PUBLIC_LINK; NO_CREDENTIALS",
