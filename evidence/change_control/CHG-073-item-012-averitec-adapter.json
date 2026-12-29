@@ -360,7 +360,7 @@
       "windows": "1d250082e7e25e695da90bfcdfd2342c018e2295f0fcd8ff6908e29a7c81f174"
     }
   },
-  "candidate_branch_head": "121f9466eb0935e2970d9fbdae7101db86e9dd33",
+  "candidate_branch_head": "ccfafaeba7235b50b21cde962f954803660735fa",
   "source_blob_readback": {
     "src/axiompr1me/averitec.py": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
     "src/axiompr1me/averitec_cli.py": "e36a12a0aa9f3e17a98ce36f22c5c9fd192557b6",
@@ -401,14 +401,15 @@
     "source_checksum_status": "NOT_PUBLISHED_IN_FOLDER_LISTING; LOCAL_SHA256_RECORDED",
     "knowledge_store_candidate_file_id": "1XhoVymkmEaHynTlXHxlgA057ib8V5Hp-",
     "knowledge_store_download_status": "NOT_DOWNLOADED",
-    "license": "CC-BY-NC-4.0",
+    "license": "NOT_VERIFIED",
     "noncommercial_acceptance": true,
     "commercial_use": "NOT_CLEARED",
     "owner_separate_permission": "ASSERTED; INSTRUMENT_NOT_INDEPENDENTLY_INSPECTED",
     "dataset_terms_verification": "NOT_VERIFIED",
     "owner_approval": "OWNER_NONCOMMERCIAL_APPROVAL",
     "redistribution": "PROHIBITED",
-    "dataset_copies_committed": false
+    "dataset_copies_committed": false,
+    "reported_license_terms": "CC-BY-NC-4.0_REPORTED_NOT_VERIFIED"
   },
   "follow_up": "Merge Item012 and Item009 changes, then separately integrate the adapter with actual PRIME-generated predictions and the canonical PRIME record path without changing PRIME reasoning or verdict authority. Calculate official scores only through an approved official scorer route. No VERIFIED1 promotion or production qualification is claimed.",
   "external_data_sources": [
@@ -463,8 +464,8 @@
     "state": "OPEN_DRAFT",
     "draft": true,
     "branch": "work/averitec-2025-drive-downloader-fix-20261229",
-    "source_head_sha": "121f9466eb0935e2970d9fbdae7101db86e9dd33",
-    "candidate_blob_sha": "ba0e334883bf6a6957dbea2ada02ffe60db6312c",
+    "source_head_sha": "ccfafaeba7235b50b21cde962f954803660735fa",
+    "candidate_blob_sha": "28869bfc961ae27c90d1e930932471bae63564d6",
     "baseline_verified_blob_sha": "d438b832a965e0a600ecee85e3d532804bcc02cb",
     "status": "NOT_TESTED",
     "baseline_status": "PASS_PREVIOUS_RUN_52435523173; DOES_NOT_QUALIFY_THIS_CANDIDATE"
