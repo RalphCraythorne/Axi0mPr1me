@@ -132,5 +132,8 @@
     "This PR records candidate file allocations and live refs; it does not merge or qualify implementation.",
     "Item005 central change-register PR #189 remains open.",
     "Item012 implementation PR #198 and Item009 tests/CI PR #199 remain separate and open."
-  ]
+  ],
+  "file_id": "001.17",
+  "owner_item": "001",
+  "owner_branch": "item/001-master-register"
 }
