@@ -79,7 +79,7 @@ The checks in 031 prove static agreement with these encoded specification values
 
 This launch menu is specific to the MSSV2 / PRIME STEST harness. It does not implement the PRIME-wide menu or project-menu routing defined by Item 051.
 
-The Python harness in Item 031 is the primary entry point. It uses the Python standard library and is intended to run on Windows, macOS, Linux and Android / Termux. No PowerShell installation is required to run Item 031. Item 030 is an optional Windows PowerShell 5.1 bootstrap and evidence wrapper; it is not the cross-platform program.
+The Python harness in Item 031 is the primary entry point. It uses the Python standard library and is intended to run on Windows, macOS and Android / Termux. Ubuntu: NOT_SUPPORTED by owner decision, not tested. Linux host detection is a display capability only and is not a Linux test claim. No PowerShell installation is required to run Item 031. Item 030 is an optional Windows PowerShell 5.1 bootstrap and evidence wrapper; it is not the cross-platform program.
 
 ### 5.1 Get the repository source
 
@@ -92,7 +92,7 @@ Set-Location .\Axi0mPr1me
 py -3.11 --version
 ```
 
-**macOS / Linux / Android Termux**
+**macOS / Android Termux**
 ```bash
 git clone --single-branch --branch main https://github.com/RalphCraythorne/Axi0mPr1me.git
 cd Axi0mPr1me
@@ -123,11 +123,9 @@ python .\031_PRIME_STEST_SUITE_MSSV2.py
 python3 ./031_PRIME_STEST_SUITE_MSSV2.py
 ~~~
 
-**Linux**
+**Ubuntu**
 
-~~~bash
-python3 ./031_PRIME_STEST_SUITE_MSSV2.py
-~~~
+Ubuntu: NOT_SUPPORTED by owner decision, not tested.
 
 **Android / Termux**
 
@@ -173,7 +171,7 @@ python -B 035_PRIME_STEST_UNIT_TESTS_MSSV2.py
 python -B 031_PRIME_STEST_SUITE_MSSV2.py self-test --out-root /path/to/new/self-test-output
 ~~~
 
-On Windows, use py -3.11 or the verified python.exe path instead of python. On macOS and Linux, use the verified python3 executable. On Termux, use the verified python executable. Choose output directories that do not already exist; the harness refuses to overwrite prior run evidence.
+On Windows, use py -3.11 or the verified python.exe path instead of python. On macOS, use the verified python3 executable. Ubuntu: NOT_SUPPORTED by owner decision, not tested. On Termux, use the verified python executable. Choose output directories that do not already exist; the harness refuses to overwrite prior run evidence.
 
 For the optional Windows preflight, isolated virtual environment and ZIP evidence wrapper only:
 
