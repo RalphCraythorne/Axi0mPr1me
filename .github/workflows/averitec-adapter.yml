@@ -48,7 +48,7 @@ jobs:
       - name: Checkout exact Item012 implementation dependency
         uses: actions/checkout@v4
         with:
-          ref: f842b43903eff57e6271c65c90d4a07748822f19
+          ref: ba2d029417dc557ec114c61be1ee73d5c9bc4930
           path: .averitec-item012
           persist-credentials: false
 
@@ -105,7 +105,7 @@ jobs:
           }
           Write-Output 'AVERITEC_DOWNLOADER_WHATIF=PASS'
 
-      - name: Download and validate pinned official AVeriTeC 2023 dev split
+      - name: Download and validate pinned official AVeriTeC 2023 train/dev splits
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
@@ -132,6 +132,29 @@ jobs:
           Write-Output "AVERITEC_2023_DEV_SHA256=$actualSha256"
           Write-Output 'AVERITEC_2023_DEV_DATASET_VALIDATION=PASS'
 
+          $trainPath = Join-Path $env:RUNNER_TEMP 'averitec-train.json'
+          $trainReceipt = "$trainPath.manifest.json"
+          $trainAdapterManifest = Join-Path $env:RUNNER_TEMP 'averitec-train.adapter-manifest.json'
+          & $downloadScript -Split train -Destination $trainPath -AcceptNonCommercialLicense
+          if (-not (Test-Path -LiteralPath $trainPath -PathType Leaf)) { throw 'Pinned AVeriTeC train dataset was not downloaded.' }
+          $trainDownload = Get-Content -LiteralPath $trainReceipt -Raw | ConvertFrom-Json
+          $trainSha256 = (Get-FileHash -LiteralPath $trainPath -Algorithm SHA256).Hash.ToLowerInvariant()
+          if ($trainDownload.source_git_blob_sha1 -ne '0f190e115cf2ee23416e8a539c8d6ac043d7cc83') { throw 'Train Git blob SHA-1 mismatch.' }
+          if ($trainDownload.sha256 -ne $trainSha256) { throw 'Train receipt SHA-256 mismatch.' }
+          if ($trainDownload.size_bytes -ne 10184813) { throw 'Train receipt size mismatch.' }
+          python -B -m axiompr1me.averitec_cli create-manifest --dataset $trainPath --output $trainAdapterManifest --split train --dataset-release 'AVeriTeC-2023@7c62d1ec8df3fb560d6efe2b85fa191135636f81' --source-commit '7c62d1ec8df3fb560d6efe2b85fa191135636f81' --accept-noncommercial-license
+          if ($LASTEXITCODE -ne 0) { throw "Train manifest creation failed: $LASTEXITCODE" }
+          $trainValidationOutput = python -B -m axiompr1me.averitec_cli validate --dataset $trainPath --manifest $trainAdapterManifest --accept-noncommercial-license
+          if ($LASTEXITCODE -ne 0) { throw "Real train dataset validation failed: $LASTEXITCODE" }
+          $trainValidation = $trainValidationOutput | ConvertFrom-Json
+          if ($trainValidation.claim_count -ne 3068) { throw "Expected 3068 train claims; received $($trainValidation.claim_count)." }
+          if ($trainValidation.data_quality_warning_count -ne 1) { throw "Expected one documented blank-question data-quality warning; received $($trainValidation.data_quality_warning_count)." }
+          if ($trainValidation.status -ne 'PASS_DATASET_INTEGRITY_AND_RIGHTS_METADATA') { throw 'Train dataset validation did not return the expected PASS status.' }
+          Write-Output "AVERITEC_2023_TRAIN_CLAIMS=$($trainValidation.claim_count)"
+          Write-Output "AVERITEC_2023_TRAIN_SHA256=$trainSha256"
+          Write-Output "AVERITEC_2023_TRAIN_QUALITY_WARNINGS=$($trainValidation.data_quality_warning_count)"
+          Write-Output 'AVERITEC_2023_TRAIN_DATASET_VALIDATION=PASS'
+
       - name: Preserve dataset verification receipts only
         if: always()
         uses: actions/upload-artifact@v4
@@ -140,6 +163,8 @@ jobs:
           path: |
             ${{ runner.temp }}/averitec-dev.json.manifest.json
             ${{ runner.temp }}/averitec-dev.adapter-manifest.json
+            ${{ runner.temp }}/averitec-train.json.manifest.json
+            ${{ runner.temp }}/averitec-train.adapter-manifest.json
           if-no-files-found: warn
           retention-days: 30
 
@@ -147,7 +172,9 @@ jobs:
         if: always()
         shell: pwsh
         run: |
-          $datasetPath = Join-Path $env:RUNNER_TEMP 'averitec-dev.json'
-          if (Test-Path -LiteralPath $datasetPath) {
-            Remove-Item -LiteralPath $datasetPath -Force
+          foreach ($name in @('averitec-dev.json', 'averitec-train.json')) {
+            $datasetPath = Join-Path $env:RUNNER_TEMP $name
+            if (Test-Path -LiteralPath $datasetPath) {
+              Remove-Item -LiteralPath $datasetPath -Force
+            }
           }
