@@ -110,6 +110,7 @@ try {
         retrieved_at_utc = [DateTime]::UtcNow.ToString('o')
         source_repository = $sourceRepo
         source_commit = $sourceCommit
+        source_commit_verification = 'SOURCE_COMMIT_PINNED; FILE_GIT_BLOB_SHA1_VERIFIED; COMMIT_SIGNATURE_NOT_VERIFIED'
         source_path = $expected.Path
         split = $Split
         source_git_blob_sha1 = $actualGitBlob
@@ -119,7 +120,7 @@ try {
         noncommercial_acceptance = $true
         owner_separately_granted_permission = 'ASSERTED_BY_OWNER; INSTRUMENT_NOT_INDEPENDENTLY_INSPECTED'
         commercial_use = 'NOT_CLEARED_BY_THIS_RECEIPT'
-        execution = 'DATA_DOWNLOAD_ONLY; NO_SOURCE_CODE_EXECUTED'
+        execution = 'DATA_DOWNLOAD_ONLY; NO_PRIME_CLAIM_INFERENCE_OR_PREDICTION'
         source_citation = 'Schlichtkrull et al., AVeriTeC: A Dataset for Real-world Claim Verification with Evidence from the Web, NeurIPS 2023.'
     }
     $manifestJson = $manifest | ConvertTo-Json -Depth 8
