@@ -1,43 +1,30 @@
 {
-  "item": "026",
-  "name": "SECURITY",
-  "branch": "item/026-security",
-  "folder": "SECURITY",
-  "ownership_rule": "Only this branch owns Item 026 files.",
-  "purpose": "Threat model, parser isolation, input isolation and finite resource limits.",
-  "subfolder_policy": "Plain grouping names only; every file inside the subfolder still has an item-specific file ID registered in 001.02.",
-  "file_identifier_rule": "026.FF — two-digit serial while below 100 files; never reused",
+  "item": "010",
+  "name": "EVIDENCE_TRUST_SECURITY",
+  "branch": "item/010-evidence-trust-security",
+  "folder": "026_SECURITY",
+  "legacy_folder_mapping": "Legacy Item 026 maps to Item 010 under 001.04; retain the physical folder path until the governed folder migration.",
+  "ownership_rule": "Only Item 010 owns evidence trust, receipts, seven-gate promotion, security and threat-model files.",
+  "purpose": "Evidence trust, immutable receipts/provenance, security threat model, parser/input isolation, finite resource limits and seven-gate promotion controls.",
+  "subfolder_policy": "Plain grouping names only; every file inside has an Item010 file ID registered in 001.02.",
+  "file_identifier_rule": "010.FF — two-digit serial while below 100 files; never reused.",
   "planned_files": [
     {
-      "file_id": "026.01",
-      "filename": "THREAT_MODEL.md",
+      "file_id": "010.04",
+      "filename": "010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md",
+      "path": "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md",
       "path_exception": false,
-      "status": "PLANNED"
+      "status": "PLAN_PROPOSED; TEST_EXECUTION_NOT_STARTED"
     },
     {
-      "file_id": "026.02",
-      "filename": "PARSER_ISOLATION.md",
-      "path_exception": false,
-      "status": "PLANNED"
-    },
-    {
-      "file_id": "026.03",
-      "filename": "isolation.py",
+      "file_id": "010.05",
+      "filename": "CHG-076-item-010-stage-i-plan.json",
+      "path": "evidence/change_control/CHG-076-item-010-stage-i-plan.json",
       "path_exception": true,
-      "status": "PLANNED"
-    },
-    {
-      "file_id": "026.04",
-      "filename": "resource_limits.py",
-      "path_exception": true,
-      "status": "PLANNED"
-    },
-    {
-      "file_id": "026.05",
-      "filename": "__init__.py",
-      "path_exception": true,
-      "status": "PLANNED"
+      "status": "PR_CHANGE_CONTROL_MANIFEST"
     }
   ],
-  "status": "NOT_STARTED — see Item 006 master TODO."
+  "status": "STAGE_I_PLAN_PROPOSED; EXECUTION_NOT_STARTED",
+  "last_change_id": "CHG-076",
+  "last_change_summary": "Add the owner-approved AVeriTeC Stage I threat model and requirement-mapped synthetic-only test matrix. No tests executed in this plan change."
 }

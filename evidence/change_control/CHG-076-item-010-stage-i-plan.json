@@ -1,0 +1,190 @@
+{
+  "schema_id": "AXIOMPRIME-PR-CHANGE-MANIFEST",
+  "schema_version": "1.0.0",
+  "pr_manifest": true,
+  "change_id": "CHG-076",
+  "project_id": "AXIOMPRIME",
+  "title": "AVeriTeC Stage I red-team threat model and requirement-mapped test matrix",
+  "working_branch": "item/010-evidence-trust-security",
+  "base_commit": "4e37e07c16fee970c2f38fee3ad6ae847ee63156",
+  "declared_changed_paths": [
+    "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md",
+    "026_SECURITY/026.00_PROJECT_REGISTER.json",
+    "evidence/change_control/CHG-076-item-010-stage-i-plan.json"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed in this plan PR; Item001 registration and Item005 allocator follow-ups are tracked separately."
+    },
+    "001": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "No files owned by this item are changed in this plan PR; Item001 registration and Item005 allocator follow-ups are tracked separately."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed in this plan PR; Item001 registration and Item005 allocator follow-ups are tracked separately."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed in this plan PR; Item001 registration and Item005 allocator follow-ups are tracked separately."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed in this plan PR; Item001 registration and Item005 allocator follow-ups are tracked separately."
+    },
+    "005": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "No files owned by this item are changed in this plan PR; Item001 registration and Item005 allocator follow-ups are tracked separately."
+    },
+    "006": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed in this plan PR; Item001 registration and Item005 allocator follow-ups are tracked separately."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed in this plan PR; Item001 registration and Item005 allocator follow-ups are tracked separately."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed in this plan PR; Item001 registration and Item005 allocator follow-ups are tracked separately."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed in this plan PR; Item001 registration and Item005 allocator follow-ups are tracked separately."
+    },
+    "010": {
+      "status": "UPDATED",
+      "reason": "Adds the Stage I threat model and requirement-mapped synthetic-only red-team test matrix under Item010."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed in this plan PR; Item001 registration and Item005 allocator follow-ups are tracked separately."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed in this plan PR; Item001 registration and Item005 allocator follow-ups are tracked separately."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed in this plan PR; Item001 registration and Item005 allocator follow-ups are tracked separately."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed in this plan PR; Item001 registration and Item005 allocator follow-ups are tracked separately."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed in this plan PR; Item001 registration and Item005 allocator follow-ups are tracked separately."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No files owned by this item are changed in this plan PR; Item001 registration and Item005 allocator follow-ups are tracked separately."
+    }
+  },
+  "register_followups": {},
+  "fixed_path_companion_items": [
+    "026"
+  ],
+  "mssv_traceability": {
+    "specification_path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+    "specification_ref": "main",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "specification_version": "V2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "implementation_scope": "TEST_PLAN_ONLY; SYNTHETIC_TESTS_ONLY; NO_PRODUCTION_RUNTIME_CHANGE",
+    "requirement_map": [
+      {
+        "requirement_id": "REQ-0014",
+        "files": [
+          "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md"
+        ],
+        "mapping_status": "THREAT_MODEL_AND_TEST_CASES_FOR_IMMUTABLE_EVIDENCE_PROVENANCE_LINKS"
+      },
+      {
+        "requirement_id": "REQ-0035",
+        "files": [
+          "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md"
+        ],
+        "mapping_status": "RECEIPT_BINDING_HASH_SIGNATURE_AND_PROVENANCE_TAMPER_TEST_PLAN"
+      },
+      {
+        "requirement_id": "REQ-0045",
+        "files": [
+          "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md"
+        ],
+        "mapping_status": "TEST_ONLY_SYNTHETIC_FIXTURE_ISOLATION_NO_PRODUCTION_LEDGER_NO_MODE1_NO_VERIFIED1"
+      },
+      {
+        "requirement_id": "REQ-0065",
+        "files": [
+          "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md"
+        ],
+        "mapping_status": "REQUIREMENT_MAPPED_TEST_IDS_ENVIRONMENT_INPUT_EXPECTED_ACTUAL_HASH_RUN_AND_SOURCE_COMMIT_EVIDENCE"
+      },
+      {
+        "requirement_id": "REQ-0066",
+        "files": [
+          "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md"
+        ],
+        "mapping_status": "ONE_EXACT_SOURCE_COMMIT_PER_MACHINE_READABLE_TEST_MANIFEST"
+      },
+      {
+        "requirement_id": "REQ-0069",
+        "files": [
+          "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md"
+        ],
+        "mapping_status": "SECURITY_RECOVERY_EVIDENCE_INDEPENDENT_VERIFICATION_AND_RELEASE_GATE_BOUNDARY"
+      }
+    ]
+  },
+  "validation": {
+    "status": "PLAN_ONLY_NOT_EXECUTED",
+    "checks": [
+      {
+        "name": "Threat model",
+        "status": "PROPOSED",
+        "detail": "Seven attack classes and trust boundaries documented."
+      },
+      {
+        "name": "Requirement-mapped test matrix",
+        "status": "PROPOSED",
+        "detail": "Fourteen synthetic-only tests map to ratified Item003 requirements."
+      },
+      {
+        "name": "Stage I execution",
+        "status": "NOT_TESTED",
+        "detail": "Execution begins only after this plan PR exists and network isolation is proven."
+      }
+    ],
+    "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE"
+  },
+  "side_effects": [
+    "No test was executed by this plan commit.",
+    "No network access, real dataset files, production credentials, production ledger writes or production promotions are permitted by the plan.",
+    "No ratified Item005/MSSV text is changed."
+  ],
+  "limitations": [
+    "Item001 master file register update is required for 010.03, 010.04 and 010.05 read-back.",
+    "Item005 allocator row update for CHG-076 is required.",
+    "No Stage I test result, authenticity claim, semantic adequacy claim, benchmark score or production qualification is asserted."
+  ],
+  "file_id": "010.05",
+  "owner_item": "010",
+  "owner_branch": "item/010-evidence-trust-security",
+  "pull_request": {
+    "number": null,
+    "state": "DRAFT_PENDING_OPEN",
+    "base": "main",
+    "base_sha": "4e37e07c16fee970c2f38fee3ad6ae847ee63156",
+    "branch": "item/010-evidence-trust-security",
+    "change_id": "CHG-076"
+  },
+  "test_execution": {
+    "status": "NOT_STARTED",
+    "network": "MUST_BE_DISABLED_AND_PROVED",
+    "fixtures": "SYNTHETIC_ONLY",
+    "real_dataset_files": "PROHIBITED",
+    "production": "PROHIBITED"
+  }
+}
