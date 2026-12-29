@@ -179,7 +179,8 @@ jobs:
           Write-Output "AVERITEC_2023_TRAIN_SHA256=$trainSha256"
           Write-Output "AVERITEC_2023_TRAIN_WARNINGS=$($trainValidation.data_quality_warning_count)"
 
-      - name: Download and validate official FEVER 2025 blind test JSON (non-commercial)
+      - name: Download and validate official FEVER 2025 blind test JSON (owner non-commercial approval)
+        if: github.event_name == 'pull_request' && github.event.pull_request.number == 206
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
