@@ -36,8 +36,8 @@
       "reason": "No project-history authority or project identity file is changed by this Item005 register reconciliation."
     },
     "001": {
-      "status": "OWNER_DECISION_PENDING",
-      "reason": "Item001 file/branch register crosswalk and pending PR mappings are in linked PR #197; post-merge read-back remains required."
+      "status": "UPDATED",
+      "reason": "Item001 PR #197 merged; master file and branch register are in main."
     },
     "002": {
       "status": "NOT_AFFECTED",
@@ -56,8 +56,8 @@
       "reason": "Updates Item005 project register, WHY register, CHG allocator, append-only log and active CHG-073 manifest; CHG-050 remains historical."
     },
     "006": {
-      "status": "OWNER_DECISION_PENDING",
-      "reason": "Stage H owner authorization and execution evidence are recorded in linked PR #200; that PR remains open."
+      "status": "UPDATED",
+      "reason": "Item006 PR #200 merged; OWNER-0004 and Stage H owner authorization are recorded in main."
     },
     "007": {
       "status": "NOT_AFFECTED",
@@ -69,7 +69,7 @@
     },
     "009": {
       "status": "OWNER_DECISION_PENDING",
-      "reason": "50-test synthetic suite and dataset integrity receipts are recorded in linked PR #199; that PR remains open."
+      "reason": "Current Item009 conformance PR #205 remains open draft; earlier PR #199 is closed unmerged."
     },
     "010": {
       "status": "NOT_AFFECTED",
@@ -81,7 +81,7 @@
     },
     "012": {
       "status": "OWNER_DECISION_PENDING",
-      "reason": "AVeriTeC adapter, downloader, CLI and optional PRIME bundle validator are in linked PR #198; that PR remains open."
+      "reason": "Item012 2025 Drive downloader PR #206 remains open draft; earlier PRs #198 merged and #204 closed unmerged."
     },
     "013": {
       "status": "NOT_AFFECTED",
@@ -111,7 +111,7 @@
     "semantic_evidence_adequacy": "NOT_ASSESSED",
     "verified1": "NOT_QUALIFIED",
     "production": "NOT_QUALIFIED",
-    "repository_change_control": "PENDING_PR206_EXACT_HEAD_CI",
+    "repository_change_control": "PENDING_PR207_EXACT_HEAD_CI",
     "independent_review": "NOT_RECORDED",
     "merge": "NOT_MERGED",
     "base_alignment": {
@@ -137,8 +137,11 @@
       "cause": "The closed PR203 retained the older base snapshot; the PR event diff included merged CHG-073 manifests from main and therefore found two active manifests.",
       "resolution": "PR203 closed unmerged; replacement PR206 created against refreshed main base 858b70f250e1da731d749a8a1cbddb606412c673."
     },
-    "pr203": "CLOSED_UNMERGED",
-    "pr206": "OPEN_DRAFT"
+    "pr203": "CLOSED_UNMERGED_STALE_BASE",
+    "pr206": "OPEN_DRAFT_ITEM012_2025_DRIVE_SOURCE",
+    "pr204": "CLOSED_UNMERGED_REPLACED_BY_PR206",
+    "pr205": "OPEN_DRAFT_ITEM009_CONFORMANCE",
+    "pr207": "OPEN_DRAFT_ITEM005_WHY_LOG"
   },
   "side_effects": [
     "Adds CHG-073 to the central Item005 change-ID allocator.",
@@ -150,7 +153,8 @@
     "Merges current main into the permanent Item005 branch with a non-force two-parent commit; no main-branch mutation is performed.",
     "Post-merge Item005 follow-up is published as draft PR #203; PR #189 remains merged and closed.",
     "Refreshes the Item005 branch to current main after PR #197 merge; no main-branch mutation and no force-push.",
-    "PR203 closed unmerged after stale-base pull-request validation; replacement draft PR206 is the active Item005 follow-up."
+    "PR203 closed unmerged after stale-base pull-request validation; replacement draft PR206 is the active Item005 follow-up.",
+    "Current active follow-up PRs are #205 (Item009), #206 (Item012) and #207 (Item005); earlier #199, #203 and #204 are closed unmerged."
   ],
   "limitations": [
     "The owner states separate dataset permission has been granted; the rights-holder instrument and scope are not present in the repository and have not been independently inspected. CI use was non-commercial under the published CC BY-NC 4.0 terms.",
@@ -159,7 +163,8 @@
     "Official benchmark scores are NOT_CALCULATED; semantic evidence adequacy is NOT_ASSESSED.",
     "VERIFIED1 and production qualification remain NOT_QUALIFIED.",
     "Linked PRs #197, #198, #199 and #200 remain open; independent review and post-merge read-back remain outstanding.",
-    "Item005 follow-up PR #206 is open draft; exact-head change-control and independent review are pending."
+    "Item005 follow-up PR #206 is open draft; exact-head change-control and independent review are pending.",
+    "Item009 PR #205 and Item012 PR #206 remain open draft; the Item005 follow-up is PR #207. Exact-head CI and independent review remain pending."
   ],
   "file_ids": {
     "005.04": {
@@ -195,14 +200,13 @@
   "owner_item": "005",
   "owner_branch": "item/005-change-and-review-control",
   "pull_request": {
-    "number": 206,
-    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/206",
+    "number": 207,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/207",
     "state": "OPEN",
     "draft": true,
     "base": "main",
     "base_sha": "858b70f250e1da731d749a8a1cbddb606412c673",
     "branch": "item/005-change-and-review-control",
-    "head_before_manifest_update": "cf0f1c7bcdc9cf2aa714693d66672a5493ea3c5a",
     "replaces_pr": 203
   }
 }
