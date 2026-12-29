@@ -6,7 +6,7 @@
   "project_id": "AXIOMPRIME",
   "title": "Add synthetic AVeriTeC adapter tests",
   "working_branch": "item/009-semantic-tester",
-  "base_commit": "858b70f250e1da731d749a8a1cbddb606412c673",
+  "base_commit": "2e07ef97afaff63ce16815c047791e742b01d752",
   "declared_changed_paths": [
     ".github/workflows/averitec-adapter.yml",
     "033_CONFORMANCE_AND_INTEGRATION_TESTS/033.00_PROJECT_REGISTER.json",
@@ -148,7 +148,7 @@
     ]
   },
   "validation": {
-    "status": "PENDING_EXACT_HEAD_CI; 50-TEST_AND_2023_DATASET_EVIDENCE_RETAINED",
+    "status": "PARTIAL",
     "checks": [
       {
         "name": "Python compile",
@@ -259,6 +259,36 @@
         "name": "current workflow exact-head CI",
         "status": "NOT_TESTED",
         "detail": "The workflow now pins Item012 commit 6a15dd01c39e23390b30210b03533adc6d0e58c1 and must pass after this PR is reopened against current main."
+      },
+      {
+        "name": "synthetic adapter unit suite",
+        "status": "PASS",
+        "detail": "50/50 tests passed on Windows and Ubuntu against the pinned Item012 source commit."
+      },
+      {
+        "name": "AVeriTeC 2023 train/dev data integrity",
+        "status": "PASS",
+        "detail": "Pinned train/dev files and manifests validated on Windows and Ubuntu; exact hashes and claim counts retained in CI artifacts."
+      },
+      {
+        "name": "official FEVER 2025 Drive folder discovery",
+        "status": "PASS",
+        "detail": "Official folder listing succeeded on Windows and Ubuntu; exact test JSON and knowledge-store archive IDs recorded."
+      },
+      {
+        "name": "FEVER 2025 blind test data download and strict schema",
+        "status": "PARTIAL",
+        "detail": "Windows downloaded and validated 1,000 unique, unlabelled claims. Ubuntu exposed a cross-platform file metadata failure; Item012 downloader now uses System.IO.FileInfo and a follow-up two-platform run is pending."
+      },
+      {
+        "name": "FEVER 2025 knowledge-store archive",
+        "status": "NOT_TESTED",
+        "detail": "Archive identified in the official Drive folder; not downloaded. Size and storage requirements must be checked first."
+      },
+      {
+        "name": "official AVeriTeC score / PRIME predictions",
+        "status": "NOT_TESTED",
+        "detail": "No PRIME predictions supplied; official score not calculated; semantic evidence adequacy not assessed."
       }
     ],
     "latest_run": {
@@ -345,5 +375,5 @@
     "branch": "item/009-semantic-tester",
     "head_before_manifest_update": "e9bfb1e064deaea1e5cfaa59d3153a65ab5efc95"
   },
-  "last_change_summary": "Rebase the Item009 conformance PR scope to current main and include protected FEVER 2025 access gate."
+  "last_change_summary": "Record official Drive folder discovery, 50/50 synthetic tests, 2023 data validation, and the Windows-only first FEVER 2025 test-data validation while the cross-platform rerun is pending."
 }
