@@ -94,54 +94,60 @@
     "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
     "specification_version": "V2.0.0",
     "specification_status": "OWNER-RATIFIED",
-    "implementation_scope": "TEST_PLAN_ONLY; SYNTHETIC_TESTS_ONLY; NO_PRODUCTION_RUNTIME_CHANGE",
+    "implementation_scope": "TEST_ONLY_TEST_HARNESS; NO_PRODUCTION_RUNTIME_CHANGE",
     "requirement_map": [
       {
         "requirement_id": "REQ-0014",
         "files": [
-          "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md"
+          "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md",
+          "026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py"
         ],
         "mapping_status": "THREAT_MODEL_AND_TEST_CASES_FOR_IMMUTABLE_EVIDENCE_PROVENANCE_LINKS"
       },
       {
         "requirement_id": "REQ-0035",
         "files": [
-          "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md"
+          "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md",
+          "026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py"
         ],
         "mapping_status": "RECEIPT_BINDING_HASH_SIGNATURE_AND_PROVENANCE_TAMPER_TEST_PLAN"
       },
       {
         "requirement_id": "REQ-0045",
         "files": [
-          "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md"
+          "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md",
+          "026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py"
         ],
         "mapping_status": "TEST_ONLY_SYNTHETIC_FIXTURE_ISOLATION_NO_PRODUCTION_LEDGER_NO_MODE1_NO_VERIFIED1"
       },
       {
         "requirement_id": "REQ-0065",
         "files": [
-          "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md"
+          "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md",
+          "026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py"
         ],
         "mapping_status": "REQUIREMENT_MAPPED_TEST_IDS_ENVIRONMENT_INPUT_EXPECTED_ACTUAL_HASH_RUN_AND_SOURCE_COMMIT_EVIDENCE"
       },
       {
         "requirement_id": "REQ-0066",
         "files": [
-          "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md"
+          "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md",
+          "026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py"
         ],
         "mapping_status": "ONE_EXACT_SOURCE_COMMIT_PER_MACHINE_READABLE_TEST_MANIFEST"
       },
       {
         "requirement_id": "REQ-0069",
         "files": [
-          "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md"
+          "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md",
+          "026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py"
         ],
         "mapping_status": "SECURITY_RECOVERY_EVIDENCE_INDEPENDENT_VERIFICATION_AND_RELEASE_GATE_BOUNDARY"
       }
     ]
   },
   "validation": {
-    "status": "WAITING_FOR_OWNER_MERGE_BEFORE_EXECUTION",
+    "status": "HARNESS_AND_TRACEABILITY_CORRECTED; CI_RERUN_PENDING",
     "checks": [
       {
         "name": "Threat model",
@@ -202,5 +208,6 @@
     "real_dataset_files": "PROHIBITED",
     "production": "PROHIBITED"
   },
-  "candidate_workflow_blob_sha": "48f07d056b82eb368feecd593ebeab2015575728"
+  "candidate_workflow_blob_sha": "4d011d006c0099e6295589bb6f865116a0209f15",
+  "candidate_test_blob_sha": "f1c7772e57df4c32841ce28678af567afd56c1c3"
 }

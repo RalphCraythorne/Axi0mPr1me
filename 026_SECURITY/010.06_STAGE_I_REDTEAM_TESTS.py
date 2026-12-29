@@ -1,3 +1,13 @@
+# SPECIFICATION AUTHORITY: Item 003 MSSV V2.0.0 owner-ratified
+# MSSV_DOCUMENT: 003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md
+# MSSV_VERSION: V2.0.0
+# MSSV_STATUS: OWNER-RATIFIED
+# MSSV_SOURCE_REF: main
+# MSSV_SOURCE_BLOB: 8a8092832c03beede824cbdabad4cafe354cb560
+# MSSV_REQUIREMENTS: REQ-0014, REQ-0035, REQ-0045, REQ-0065, REQ-0066, REQ-0069
+# COMPONENT_ID_AND_RESPONSIBILITY: Item 010 Stage I red-team harness; synthetic TEST_ONLY verification only.
+# IMPLEMENTATION_SCOPE: TEST_ONLY; synthetic fixtures; isolated no-network execution; no real dataset files or production writes.
+
 from __future__ import annotations
 import argparse, hashlib, io, json, os, platform, sys, tempfile, unittest
 from pathlib import Path
