@@ -149,49 +149,49 @@
     "status": "PARTIAL",
     "checks": [
       {
-        "name": "previous synthetic unit version",
-        "status": "PASS_HISTORICAL_ONLY",
-        "detail": "23/23 passed on the earlier candidate before native-format and CSV-export changes; not evidence for current exact head."
+        "name": "prior exact-head synthetic suite",
+        "status": "FAIL",
+        "detail": "Windows and Ubuntu CI at Item012 dependency ba2d029417dc557ec114c61be1ee73d5c9bc4930: 30/31 passed; one NameError caused by missing data_quality_warnings initialization."
       },
       {
-        "name": "Python compilation and CLI export",
-        "status": "NOT_TESTED",
-        "detail": "Current exact branch head not yet compiled/executed in an owner environment."
+        "name": "source remediation",
+        "status": "IMPLEMENTED_UNVERIFIED",
+        "detail": "Removed the shadowed duplicate load_dataset definition; retained the JSONL-aware implementation with explicit data_quality_warnings initialization. Exact source commit fd5d56a1005ed869a87aebebb93b800d7d460ae7."
       },
       {
-        "name": "PowerShell 7 parser/runtime",
-        "status": "NOT_TESTED",
-        "detail": "PowerShell 7 runner not executed on Windows."
+        "name": "repository change-control",
+        "status": "PASS",
+        "detail": "Item012 exact-head change-control workflow passed at prior commit 40849d1eda4909a4088407e3f012a08331c1c0b4; latest manifest update is awaiting its own exact-head check."
       },
       {
-        "name": "Windows/Ubuntu CI",
+        "name": "current synthetic suite",
         "status": "NOT_TESTED",
-        "detail": "Cross-platform workflow is included in PR #199; it becomes active after workflow merge."
+        "detail": "31 test methods; workflow now pins exact Item012 source commit fd5d56a1005ed869a87aebebb93b800d7d460ae7 and will rerun on the updated PR."
       },
       {
-        "name": "real AVeriTeC 2023 data",
+        "name": "PowerShell 7 parser and downloader WhatIf",
         "status": "NOT_TESTED",
-        "detail": "Official 2023 dev source inspected and schema-counted; dataset not executed through the adapter."
+        "detail": "Will run in the updated cross-platform workflow."
+      },
+      {
+        "name": "official 2023 train/dev data",
+        "status": "NOT_TESTED",
+        "detail": "Workflow is configured to download pinned official train/dev JSON to ephemeral runner storage, verify Git blob SHA-1 and SHA-256, validate claim counts, retain receipts only, and remove dataset copies."
       },
       {
         "name": "FEVER 2025 official Ev2R",
         "status": "NOT_CALCULATED",
-        "detail": "No official scorer run; inspected scorer contains embedded credential and is not safe to execute as-is."
+        "detail": "No official evaluator run; inspected evaluator revision contains embedded credential and was not copied or executed."
       },
       {
-        "name": "pinned dataset downloader",
-        "status": "PARTIAL",
-        "detail": "Source is pinned and CI now exercises download/hash verification. Latest change-control identified missing MSSV header and requirement mapping; corrected in ba845590dfc91c1096118adc7db19fb081e99581; rerun pending."
+        "name": "semantic evidence adequacy",
+        "status": "NOT_ASSESSED",
+        "detail": "Adapter structural checks cannot establish semantic adequacy, authenticity, independence or temporal validity."
       },
       {
-        "name": "current 30-test suite",
-        "status": "NOT_TESTED",
-        "detail": "A new unlabelled blind-test export/scoring-guard test was added; the exact current branch head is awaiting cross-platform CI."
-      },
-      {
-        "name": "dataset downloader PowerShell WhatIf",
-        "status": "NOT_TESTED",
-        "detail": "CI workflow now includes parser and no-network WhatIf smoke; it has not completed on the latest head."
+        "name": "VERIFIED1 / production",
+        "status": "NOT_QUALIFIED",
+        "detail": "AVeriTeC adapter is evaluation-only; seven production promotion gates and independent runtime qualification remain unfulfilled."
       }
     ]
   },
@@ -199,7 +199,8 @@
     "Added source and operator files only to item/012-input-reasoning-workbench.",
     "No dataset, prediction data or evaluation output was added to Git.",
     "No network retrieval, package installation, LLM invocation, production ledger write or PRIME verdict generation occurs.",
-    "No main-branch changes, merge, branch deletion, force-push or tag movement."
+    "No main-branch changes, merge, branch deletion, force-push or tag movement.",
+    "Owner has now expressly authorized Stage H execution; no production PRIME ledger mutation or VERIFIED1 promotion is performed by the adapter."
   ],
   "limitations": [
     "The adapter does not run PRIME or decide claim truth; it validates externally produced predictions.",
@@ -211,10 +212,10 @@
     "Unlabelled blind test splits can be exported but cannot be scored locally; gold labels are required for accuracy."
   ],
   "rights_authority": {
-    "owner_statement": "Owner stated on 2026-12-29 that separate licence permissions had been granted.",
-    "permission_instrument": "NOT_SUPPLIED_OR_INDEPENDENTLY_INSPECTED",
+    "owner_statement": "Owner explicitly authorized execution, download, testing and use on 2026-12-29, and stated that separate licence permissions have been granted.",
+    "permission_instrument": "NOT_SUPPLIED_OR_INDEPENDENTLY_INSPECTED_IN_THIS_REPOSITORY",
     "published_license": "CC-BY-NC-4.0",
-    "runtime_policy": "Keep explicit non-commercial acceptance; do not claim commercial clearance until rights-holder permission document and scope are verified."
+    "runtime_policy": "Proceed with the dataset under its published non-commercial permission; record the separate permission as owner-asserted. Do not claim commercial clearance until the grant instrument, grantor, scope and term are inspected."
   },
   "format_support": [
     "Original AVeriTeC 2023 JSON with nested questions/answers.",
@@ -246,13 +247,14 @@
     "no_dataset_file_in_git": true,
     "receipt": "Downloader computes Git blob SHA-1 and SHA-256, then writes sidecar receipt outside repository."
   },
-  "candidate_branch_head": "ba845590dfc91c1096118adc7db19fb081e99581",
+  "candidate_branch_head": "fd5d56a1005ed869a87aebebb93b800d7d460ae7",
   "source_blob_readback": {
-    "src/axiompr1me/averitec.py": "85e359418048e0a1e7ec7f54233ffcd23ad7908c",
-    "src/axiompr1me/averitec_cli.py": "bdd9fbfbd4a4b88026fd8ad81a0097309d2a4a74",
+    "src/axiompr1me/averitec.py": "ba503836ee8b3c8a455f4d1a8d6e6cc085d5396e",
+    "src/axiompr1me/averitec_cli.py": "871257d97c576971c20372e96a7a3b3630df89b4",
     "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1": "cb37b6600b398e192f66d092f8de803423d89b17",
     "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md": "369178eecc0dce63d4040082e5d57959857f2633",
     "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1": "ed1cc24b10e4993b2bce199086a66d10a2d05f3a",
     "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json": "1e65be9c25830237e5c5538fdf3ea2a12067af82"
-  }
+  },
+  "manifest_self_reference_note": "candidate_branch_head is the exact Item012 source commit used for validation; this manifest update is a later metadata-only commit and is not substituted for the source-under-test commit."
 }
