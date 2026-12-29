@@ -122,7 +122,7 @@ try {
             url = $itemUrl
             file_id = $itemId
             extension = [System.IO.Path]::GetExtension($itemPath).ToLowerInvariant()
-            classification = if ([System.IO.Path]::GetExtension($itemPath).ToLowerInvariant() -in @('.jsonl', '.json')) { 'JSON_CANDIDATE' } elseif ($itemPath -match '(?i)knowledge|document|corpus|store|zip|tar') { 'KNOWLEDGE_STORE_OR_ARCHIVE_CANDIDATE' } else { 'OTHER' }
+            classification = if ($itemPath -match '(?i)knowledge|document|corpus|store|zip|tar') { 'KNOWLEDGE_STORE_OR_ARCHIVE_CANDIDATE' } elseif ([System.IO.Path]::GetExtension($itemPath).ToLowerInvariant() -in @('.jsonl', '.json')) { 'JSON_CANDIDATE' } else { 'OTHER' }
         }
     })
 
@@ -137,8 +137,8 @@ try {
             if (-not $selected) {
                 throw "Requested Drive file ID was not present in the official folder listing: $FileId"
             }
-            if ($selected.extension -notin @('.jsonl', '.json')) {
-                throw "Refusing to download non-JSON test data: $($selected.path)"
+            if ($selected.classification -ne 'JSON_CANDIDATE' -or $selected.extension -notin @('.jsonl', '.json') -or $selected.path -notmatch '(?i)test|claim|averitec') {
+                throw "Refusing to download a file not classified as the test JSON/JSONL candidate: $($selected.path)"
             }
         }
         else {
@@ -151,25 +151,27 @@ try {
         if (-not $selected.file_id) {
             throw "Selected Drive item has no extractable file ID: $($selected.path)"
         }
+        $selectedUri = $null
+        if (-not [uri]::TryCreate([string]$selected.url, [System.UriKind]::Absolute, [ref]$selectedUri)) {
+            throw "Selected Drive item URL is not an absolute URI: $($selected.path)"
+        }
+        if ($selectedUri.Scheme -ne 'https' -or $selectedUri.Host -notin @('drive.google.com', 'docs.google.com')) {
+            throw "Refusing non-Google-Drive or non-HTTPS source URL: $($selected.url)"
+        }
 
-        $downloadUrl = "https://drive.google.com/uc?id=$($selected.file_id)"
-        $downloadOutput = & $gdown.Source $downloadUrl -O $tempData --no-cookies --retries 3 2>&1
-        $downloadExitCode = $LASTEXITCODE
-        if ($downloadExitCode -ne 0) {
-            $diagnostic = ($downloadOutput | Select-Object -Last 20) -join [Environment]::NewLine
-            throw "gdown file download failed with exit code $downloadExitCode. $diagnostic"
+        & $gdown.Source $selected.url -O $tempData --quiet --retries 3
+        if ($LASTEXITCODE -ne 0) {
+            throw "gdown file download failed with exit code $LASTEXITCODE."
         }
-        $downloadFile = [System.IO.FileInfo]::new($tempData)
-        if (-not $downloadFile.Exists) {
-            $diagnostic = ($downloadOutput | Select-Object -Last 20) -join [Environment]::NewLine
-            throw "gdown returned exit code 0 but did not create the temporary dataset file. $diagnostic"
+        if (-not (Test-Path -LiteralPath $tempData -PathType Leaf)) {
+            throw 'gdown reported success but did not create the temporary dataset file.'
         }
-        $downloadSize = $downloadFile.Length
+        $downloadSize = (Get-Item -LiteralPath $tempData).Length
         if ($downloadSize -le 0 -or $downloadSize -gt $MaximumBytes) {
             throw "Downloaded test file size is outside the permitted range: $downloadSize bytes."
         }
         $sha256 = (Get-FileHash -LiteralPath $tempData -Algorithm SHA256).Hash.ToLowerInvariant()
-        Move-Item -LiteralPath $tempData -Destination $targetFull
+        [System.IO.File]::Move($tempData, $targetFull)
         $publishedData = $true
         $dataStatus = 'DOWNLOADED_SHA256_RECORDED_SOURCE_CHECKSUM_NOT_AVAILABLE'
     }
@@ -221,9 +223,9 @@ try {
     $manifestJson = $manifest | ConvertTo-Json -Depth 12
     [System.IO.File]::WriteAllText($tempManifest, $manifestJson + [Environment]::NewLine, [System.Text.UTF8Encoding]::new($false))
 
-    Move-Item -LiteralPath $tempListing -Destination $listingPath
+    [System.IO.File]::Move($tempListing, $listingPath)
     $publishedListing = $true
-    Move-Item -LiteralPath $tempManifest -Destination $manifestPath
+    [System.IO.File]::Move($tempManifest, $manifestPath)
     $publishedManifest = $true
 
     [pscustomobject]@{

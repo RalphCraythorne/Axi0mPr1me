@@ -6,8 +6,10 @@
   "project_id": "AXIOMPRIME",
   "title": "Add isolated AVeriTeC evaluation adapter and PowerShell runner",
   "working_branch": "item/012-input-reasoning-workbench",
-  "base_commit": "858b70f250e1da731d749a8a1cbddb606412c673",
+  "base_commit": "4e37e07c16fee970c2f38fee3ad6ae847ee63156",
   "declared_changed_paths": [
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+    "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
     "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md",
     "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
     "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json",
@@ -20,7 +22,7 @@
     },
     "001": {
       "status": "UPDATED",
-      "reason": "Item001 PR #197 is merged on main as 858b70f250e1da731d749a8a1cbddb606412c673; file ID 012.24 is allocated."
+      "reason": "Item001.02/.03 refreshed against main 4e37e07c16fee970c2f38fee3ad6ae847ee63156: 224 blobs, 105 refs; Item015 file ID 015.02 is authoritative and 039.58 is alias; legacy 030 folder kept."
     },
     "002": {
       "status": "NOT_AFFECTED",
@@ -64,7 +66,7 @@
     },
     "012": {
       "status": "UPDATED",
-      "reason": "Adds the isolated evaluation-only adapter, CLI, PowerShell runner, operator documentation and Item012 register correction."
+      "reason": "PR #206 remains an open draft sub-PR of CHG-073. Its hardened downloader candidate is distinct and NOT_TESTED; merged PR204 baseline evidence remains PASS."
     },
     "013": {
       "status": "NOT_AFFECTED",
@@ -163,7 +165,7 @@
     ]
   },
   "validation": {
-    "status": "PASS_DATA_ACQUISITION_AND_CROSS_PLATFORM_CONFORMANCE; PRIME_RUNTIME_INTEGRATION_PENDING",
+    "status": "PASS_DATA_ACQUISITION_AND_CROSS_PLATFORM_CONFORMANCE; PR206_CANDIDATE_NOT_TESTED; PRIME_RUNTIME_INTEGRATION_PENDING",
     "checks": [
       {
         "name": "Python compile",
@@ -251,7 +253,7 @@
         "detail": "Dataset integrity and synthetic tests do not satisfy PRIME's seven promotion gates."
       }
     ],
-    "follow_up": "Header-only source revision is included in this commit and will be tested on its exact resulting source commit before changing the overall adapter status to PASS.",
+    "follow_up": "PR #206 remains an open draft sub-PR under CHG-073. Run exact-head tests on this candidate before any status promotion.",
     "latest_run": {
       "id": 52432977002,
       "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432977002",
@@ -263,6 +265,16 @@
         "windows": "PASS"
       },
       "bundle_validator": "PASS_STRUCTURAL_ONLY"
+    },
+    "pr206_candidate": {
+      "status": "NOT_TESTED",
+      "pull_request": 206,
+      "branch": "work/averitec-2025-drive-downloader-fix-20261229",
+      "source_head_sha": "65ae86b851771ed0ce8135e31fa6640a604753b2",
+      "baseline_script_blob_sha": "d438b832a965e0a600ecee85e3d532804bcc02cb",
+      "candidate_script_blob_sha": "ab614ba21cc6b9978b9cc764d44845b6aecc5057",
+      "exact_head_tests": "NOT_TESTED",
+      "note": "Prior PR204 workflow 52435523173 does not qualify this candidate."
     }
   },
   "side_effects": [
@@ -342,7 +354,7 @@
       "windows": "1d250082e7e25e695da90bfcdfd2342c018e2295f0fcd8ff6908e29a7c81f174"
     }
   },
-  "candidate_branch_head": "ddffce0ad00c321d88ae9f982ec90e98a09c2b2c",
+  "candidate_branch_head": "65ae86b851771ed0ce8135e31fa6640a604753b2",
   "source_blob_readback": {
     "src/axiompr1me/averitec.py": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
     "src/axiompr1me/averitec_cli.py": "e36a12a0aa9f3e17a98ce36f22c5c9fd192557b6",
@@ -363,7 +375,7 @@
     "legacy_traxiom_ollama_verifier": "NOT_REUSED; external LLM stance generation conflicts with PRIME truth-authority boundary"
   },
   "tested_source_blob_sha": "d438b832a965e0a600ecee85e3d532804bcc02cb",
-  "last_change_summary": "Recorded exact cross-platform pass for 50 tests, AVeriTeC 2023 train/dev integrity, official FEVER 2025 Drive download/schema validation and receipt-only artifact retention; knowledge-store ZIP was not downloaded.",
+  "last_change_summary": "PR206 candidate is NOT_TESTED; merged PR204 baseline PASS retained; Item001 registers refreshed from 4e37e07c16fee970c2f38fee3ad6ae847ee63156.",
   "dataset_2025_download": {
     "script_file_id": "012.24",
     "script_path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
@@ -429,5 +441,16 @@
       }
     ]
   },
-  "manifest_parent_commit": "6d9506502dceb74d7c2fe338296954ab8d110801"
+  "manifest_parent_commit": "4e37e07c16fee970c2f38fee3ad6ae847ee63156",
+  "pr206_candidate": {
+    "pull_request_number": 206,
+    "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/206",
+    "state": "OPEN_DRAFT",
+    "draft": true,
+    "branch": "work/averitec-2025-drive-downloader-fix-20261229",
+    "source_head_sha": "65ae86b851771ed0ce8135e31fa6640a604753b2",
+    "candidate_blob_sha": "ab614ba21cc6b9978b9cc764d44845b6aecc5057",
+    "baseline_verified_blob_sha": "d438b832a965e0a600ecee85e3d532804bcc02cb",
+    "status": "NOT_TESTED"
+  }
 }
