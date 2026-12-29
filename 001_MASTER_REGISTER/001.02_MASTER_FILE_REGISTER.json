@@ -1203,7 +1203,7 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": null,
-      "size_bytes": 195485,
+      "size_bytes": 195761,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Self-hash excluded; candidate register blob identity is recorded by GitHub tree read-back.",
       "blob_sha_status": "SELF_HASH_EXCLUDED"
@@ -3491,6 +3491,12 @@
       "path": "menu_router_tests/menu/009.35_RUN_MENU_TESTS.sh",
       "owning_item": "009",
       "reason": "Ubuntu runner is placed beside the dedicated menu suite, outside root tests/."
+    },
+    {
+      "file_id": "015.05",
+      "path": "evidence/change_control/CHG-072-item-015-project-program-menus.json",
+      "owning_item": "015",
+      "reason": "PR2 fixed-path evidence manifest; CHG-072 provisional pending Item005 allocator reconciliation in PR189."
     }
   ],
   "canonical_and_source_file_ids_assigned": false,
