@@ -15,7 +15,7 @@
     "raw_log_sha256": "5ccaa72624b14dae45e20ba67bd34cff2ec39708ee03e68baff83303efca7ef2",
     "tested_source_commit": "a1e68fbe1d2cfe53dcad5c13398b7bd84a28053d",
     "adapter_blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
-    "existing_adapter_test_blob_sha": "855719a4f1f1d3b8e3f9d6c5a7c9e1d1a5e7c1b2",
+    "existing_adapter_test_blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
     "stage1_test_harness_blob_sha": "a48f90f0db9f7588d7126463672a07d74095a16f"
   },
   "environment": {
