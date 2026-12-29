@@ -143,7 +143,8 @@ def main():
         matrix.append({"test_id":tid,"requirements":reqs,"status":status,"test_method":method,"target":target,"cause":cause,"observation":observation})
         source="commit="+env["SOURCE_COMMIT"]+";adapter_blob="+env["ADAPTER_BLOB_SHA"]+";test_blob="+env["STAGE1_TEST_BLOB_SHA"]+";fixture_sha256="+seed_hash
         common={"SEQUENCE":seq,"LOCATION":"TEST_ONLY:"+str(fixture_root),"SOURCE":source,"RELATION":";".join(reqs),"TARGET":target,"QUANTITY":"NOT_APPLICABLE"}
-        prime.append({"test_id":tid,"MODE_0":{**common,"MODE":0,"RESULT":"EXPECTED_CONTROL","OBSERVATION":"UNOBSERVED","CAUSE":"THREAT_HYPOTHESIS"},"MODE_1":{**common,"MODE":1,"RESULT":status,"OBSERVATION":observation,"CAUSE":cause}})
+        mode1=None if status=="NOT_TESTED" else {**common,"MODE":1,"RESULT":status,"OBSERVATION":observation,"CAUSE":cause}
+        prime.append({"test_id":tid,"MODE_0":{**common,"MODE":0,"RESULT":"EXPECTED_CONTROL","OBSERVATION":"UNOBSERVED","CAUSE":"THREAT_HYPOTHESIS"},"MODE_1":mode1})
     failed=len(result.failures)+len(result.errors)
     overall="FAIL" if failed else ("PARTIAL" if result.skipped or any(x["status"]!="PASS" for x in matrix) else "PASS")
     receipt={"schema_id":"AXIOMPRIME-STAGE-I-REDTEAM-RECEIPT","schema_version":"1.0.0","scope":"TEST_ONLY_NOT_PRODUCTION_RECORD",
