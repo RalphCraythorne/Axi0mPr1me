@@ -1,37 +1,116 @@
 {
-  "item": "033",
-  "name": "CONFORMANCE_AND_INTEGRATION_TESTS",
-  "branch": "item/033-conformance-and-integration-tests",
-  "folder": "CONFORMANCE_AND_INTEGRATION_TESTS",
-  "ownership_rule": "Only this branch owns Item 033 files.",
-  "purpose": "One traceable conformance and integration test suite with test type labels.",
-  "subfolder_policy": "Plain grouping names only; every file inside the subfolder still has an item-specific file ID registered in 001.02.",
-  "file_identifier_rule": "033.FF — two-digit serial while below 100 files; never reused",
-  "planned_files": [
+  "schema_id": "AXIOMPRIME-ITEM-009-CONFORMANCE-TEST-REGISTER",
+  "schema_version": "1.0.0",
+  "file_id": "009.09",
+  "canonical_path": "033_CONFORMANCE_AND_INTEGRATION_TESTS/033.00_PROJECT_REGISTER.json",
+  "item": "009",
+  "name": "SEMANTIC_TESTER",
+  "subregister_name": "CONFORMANCE_AND_INTEGRATION_TESTS",
+  "branch": "item/009-semantic-tester",
+  "folder": "033_CONFORMANCE_AND_INTEGRATION_TESTS",
+  "folder_status": "LEGACY_GROUPING_PATH_PENDING_ITEM009_FOLDER_RECONCILIATION",
+  "ownership_rule": "Item009 owns semantic, unit, conformance and integration tests. Tests for Item012 implementation remain on this branch; implementation source remains on Item012 branch.",
+  "purpose": "Traceable tests and negative conformance cases for PRIME and supported adapters.",
+  "subfolder_policy": "Plain grouping names only; each concrete file has one Item009 file ID registered in 001.02.",
+  "file_identifier_rule": "009.FF — two-digit serial while below 100; never reused.",
+  "registered_files": [
     {
-      "file_id": "033.01",
-      "filename": "TEST_STRATEGY.md",
-      "path_exception": false,
-      "status": "PLANNED"
+      "file_id": "009.01",
+      "path": "tests/test_phase1.py",
+      "purpose": "Phase 1 package tests",
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true
     },
     {
-      "file_id": "033.02",
-      "filename": "REQUIREMENT_TRACEABILITY.csv",
-      "path_exception": false,
-      "status": "PLANNED"
+      "file_id": "009.33",
+      "path": "tests/test_averitec_adapter.py",
+      "purpose": "50 synthetic tests including AVeriTeC 2023/2025 formats, data-quality anomalies, strict PRIME ten-field bundle validation, negative cases and CLI evaluate/export bundle integration.",
+      "status": "CI_VERIFIED_PENDING_PR_MERGE",
+      "path_exception": true
     },
     {
-      "file_id": "033.03",
-      "filename": "test_phase1.py",
-      "path_exception": true,
-      "status": "PLANNED"
+      "file_id": "009.34",
+      "path": ".github/workflows/averitec-adapter.yml",
+      "purpose": "Cross-platform 50-test synthetic suite, CLI flag/integration smoke, PowerShell 7 parser/WhatIf and pinned official train/dev dataset integrity workflow.",
+      "status": "CI_VERIFIED_PENDING_PR_MERGE",
+      "path_exception": true
     },
     {
-      "file_id": "033.04-NN",
-      "filename": "TEST_MODULE_AND_REQUIREMENT_GROUP_FILES/",
-      "path_exception": false,
-      "status": "ALLOCATE_UNIQUE_ID_FOR_EACH_CONCRETE_FILE"
+      "file_id": "009.35",
+      "path": "evidence/change_control/CHG-073-item-009-averitec-tests.json",
+      "purpose": "CHG-073 Item009 change-control manifest for AVeriTeC synthetic tests and CI workflow.",
+      "status": "CHANGE_CONTROL_MANIFEST_PENDING_PR"
+    },
+    {
+      "file_id": "009.36",
+      "path": "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json",
+      "purpose": "Durable receipt for 50-test Windows/Ubuntu pass, PRIME record bundle structural tests and pinned official 2023 train/dev integrity validation; metadata and hashes only, no dataset content.",
+      "status": "EVIDENCE_RECORDED"
     }
   ],
-  "status": "NOT_STARTED — see Item 006 master TODO."
+  "related_registered_files": [
+    {
+      "file_id": "009.10",
+      "path": "033_PRIME_STEST_RECEIPT_VERIFIER_MSSV2.py",
+      "status": "CANONICAL_REGISTERED"
+    },
+    {
+      "file_id": "009.11",
+      "path": "034_PRIME_STEST_SUITE_README_MSSV2.md",
+      "status": "CANONICAL_REGISTERED"
+    },
+    {
+      "file_id": "009.13",
+      "path": "035_PRIME_STEST_UNIT_TESTS_MSSV2.py",
+      "status": "CANONICAL_REGISTERED"
+    },
+    {
+      "file_id": "009.15",
+      "path": "036_PRIME_STEST_FIXTURE_ADAPTERS_MSSV2.py",
+      "status": "CANONICAL_REGISTERED"
+    }
+  ],
+  "test_policy": [
+    "Use synthetic fixtures for adapter unit tests; do not bundle the licensed AVeriTeC dataset.",
+    "Dataset execution requires OWNER-0004 approval and a rights manifest; owner separately states that additional licence permissions have been granted, but the written permission instrument has not yet been independently inspected.",
+    "Evidence semantic adequacy is not inferred from structural field presence.",
+    "Anything not executed remains NOT_TESTED.",
+    "The FEVER 2025 official leaderboard requires CSV columns id,claim,evi,label; the source JSONL remains the full provenance record.",
+    "The official Ev2R metric is not reproduced locally; do not run a published scorer containing embedded credentials."
+  ],
+  "status": "PASS — 50 synthetic tests, optional PRIME ten-field bundle structural validation, CLI bundle integration, and official AVeriTeC 2023 train/dev integrity validation passed on Windows and Ubuntu. PRIME runtime and official scoring remain open. PR #198 and #200 are merged; PR #197 is merged; PR #203 remains open draft.",
+  "latest_verification": {
+    "workflow_run": 52432977002,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432977002",
+    "result": "PASS",
+    "platforms": [
+      "ubuntu-latest",
+      "windows-latest"
+    ],
+    "synthetic_tests": "50/50 each; zero failures; zero skips",
+    "dataset_validation": "PASS; 500 dev and 3,068 train claims; two preserved train source anomalies",
+    "prime_bundle": "PASS_STRUCTURAL_ONLY; no hash recomputation, signature verification, registry resolution, independent source readback, record generation or MODE1 promotion"
+  },
+  "linked_prs": {
+    "item001": {
+      "number": 197,
+      "status": "MERGED"
+    },
+    "item005": {
+      "number": 203,
+      "status": "OPEN_DRAFT"
+    },
+    "item006": {
+      "number": 200,
+      "status": "MERGED"
+    },
+    "item012": {
+      "number": 198,
+      "status": "MERGED"
+    },
+    "item009": {
+      "number": 199,
+      "status": "OPEN_DRAFT"
+    }
+  }
 }

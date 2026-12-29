@@ -1,0 +1,333 @@
+{
+  "schema_id": "AXIOMPRIME-PR-CHANGE-MANIFEST",
+  "schema_version": "1.0.0",
+  "pr_manifest": true,
+  "change_id": "CHG-073",
+  "project_id": "AXIOMPRIME",
+  "title": "Add synthetic AVeriTeC adapter tests",
+  "working_branch": "item/009-semantic-tester",
+  "base_commit": "858b70f250e1da731d749a8a1cbddb606412c673",
+  "declared_changed_paths": [
+    ".github/workflows/averitec-adapter.yml",
+    "033_CONFORMANCE_AND_INTEGRATION_TESTS/033.00_PROJECT_REGISTER.json",
+    "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json",
+    "evidence/change_control/CHG-073-item-009-averitec-tests.json",
+    "tests/test_averitec_adapter.py"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Item001 PR #197 merged; file/branch register is in main."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "005": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Item005 follow-up PR #203 records the post-merge CHG-073 WHY/log reconciliation and remains open draft."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Item006 PR #200 merged; owner authorization and Stage H execution evidence are recorded in main."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "009": {
+      "status": "UPDATED",
+      "reason": "Adds synthetic unit and negative tests for the Item012 AVeriTeC evaluation adapter and corrects the Item009 conformance register."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "012": {
+      "status": "UPDATED",
+      "reason": "Item012 PR #198 merged; adapter, CLI, downloader, documentation and optional bundle validator are in main."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    }
+  },
+  "register_followups": {},
+  "fixed_path_companion_items": [
+    "033"
+  ],
+  "mssv_traceability": {
+    "specification_path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+    "specification_ref": "main",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "specification_version": "V2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "implementation_scope": "TEST_ONLY",
+    "requirement_map": [
+      {
+        "requirement_id": "REQ-0003",
+        "files": [
+          "tests/test_averitec_adapter.py"
+        ],
+        "mapping_status": "NEGATIVE_TESTS_ENSURE_SUPPORT_ADAPTER_DOES_NOT_CREATE_CANONICAL_ENGINE_OR_VERDICT_AUTHORITY"
+      },
+      {
+        "requirement_id": "REQ-0014",
+        "files": [
+          "tests/test_averitec_adapter.py"
+        ],
+        "mapping_status": "TESTS_STRUCTURAL_EVIDENCE_OBJECT_VALIDATION_ONLY"
+      },
+      {
+        "requirement_id": "REQ-0035",
+        "files": [
+          "tests/test_averitec_adapter.py"
+        ],
+        "mapping_status": "TESTS_HASH_MANIFEST_BINDING_AND_NO_OVERWRITE_RECEIPT_BEHAVIOUR; NO_SIGNATURE_CLAIM"
+      },
+      {
+        "requirement_id": "REQ-0045",
+        "files": [
+          "tests/test_averitec_adapter.py"
+        ],
+        "mapping_status": "TESTS_SYNTHETIC_EXTERNAL_DATA_ISOLATION_AND_TEST_ONLY_BOUNDARY"
+      },
+      {
+        "requirement_id": "REQ-0065",
+        "files": [
+          "tests/test_averitec_adapter.py"
+        ],
+        "mapping_status": "SYNTHETIC_UNIT_AND_NEGATIVE_TESTS_ONLY; NOT_FULL_RUNTIME_ACCEPTANCE"
+      },
+      {
+        "requirement_id": "REQ-0066",
+        "files": [
+          "tests/test_averitec_adapter.py"
+        ],
+        "mapping_status": "TEST_FILE_IS_A_TEST_ASSET; EXACT_COMMIT_TEST_MANIFEST_AND_RUN_RECEIPT_STILL_REQUIRED"
+      },
+      {
+        "requirement_id": "REQ-0069",
+        "files": [
+          "tests/test_averitec_adapter.py"
+        ],
+        "mapping_status": "TESTS_FAIL_CLOSED_STATUS_AND_LIMITATION_REPORTING"
+      }
+    ]
+  },
+  "validation": {
+    "status": "PASS_FOR_50_SYNTHETIC_TESTS_AND_REAL_2023_TRAIN_DEV_DATA_INTEGRITY",
+    "checks": [
+      {
+        "name": "Python compile",
+        "status": "PASS",
+        "detail": "Exact Item012 source compiled on Ubuntu and Windows."
+      },
+      {
+        "name": "CLI help smoke",
+        "status": "PASS",
+        "detail": "Passed on Ubuntu and Windows."
+      },
+      {
+        "name": "PowerShell 7 parser",
+        "status": "PASS",
+        "detail": "Both Item012 PowerShell scripts parsed on Ubuntu and Windows."
+      },
+      {
+        "name": "Downloader WhatIf",
+        "status": "PASS",
+        "detail": "Passed on Ubuntu and Windows."
+      },
+      {
+        "name": "AVeriTeC 2023 dev split",
+        "status": "PASS",
+        "detail": "500 claims; SHA-256 499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300; zero data-quality warnings; identical across OS."
+      },
+      {
+        "name": "AVeriTeC 2023 train split",
+        "status": "PASS_WITH_TWO_PRESERVED_SOURCE_WARNINGS",
+        "detail": "3,068 claims; SHA-256 ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c; blank question at claim 438/question 2 and blank claim at 1948; preserved, not silently dropped."
+      },
+      {
+        "name": "receipt-only artifacts",
+        "status": "PASS",
+        "detail": "Ubuntu artifact 18108220436 and Windows artifact 18108045260; dataset files removed from ephemeral runners."
+      },
+      {
+        "name": "official benchmark score",
+        "status": "NOT_CALCULATED",
+        "detail": "No PRIME predictions or official scorer execution."
+      },
+      {
+        "name": "50 synthetic tests",
+        "status": "PASS",
+        "detail": "50/50 passed on Ubuntu and Windows in workflow run 52432977002; tested PR head 5a5f35d295a889e16177c83f103840fba24ad510; zero failures and zero skips."
+      },
+      {
+        "name": "CLI PRIME record bundle integration",
+        "status": "PASS",
+        "detail": "Evaluate and export-2025 accept --prime-record-bundle; CLI integration tests confirm PASS_STRUCTURAL_ONLY output and VERIFIED1 remains NOT_QUALIFIED."
+      },
+      {
+        "name": "PRIME ten-field record bundle",
+        "status": "PASS_STRUCTURAL_ONLY",
+        "detail": "Strict schema, ten-field order, sequence, MODE0-only, earlier CAUSE, claim/prediction coverage, unique SHA-256 record hashes, evidence receipt/hash binding, registry metadata and UTC timestamps are tested. Record generation, hash recomputation, signatures, registry resolution and independent source readback remain NOT_TESTED."
+      },
+      {
+        "name": "Python compile and CLI help",
+        "status": "PASS",
+        "detail": "Python 3.11 compile, top-level CLI help, evaluate help and export-2025 help passed on Ubuntu and Windows."
+      },
+      {
+        "name": "PowerShell 7 parser and downloader WhatIf",
+        "status": "PASS",
+        "detail": "Both Item012 PowerShell scripts parsed and the downloader no-network WhatIf smoke passed on both operating systems."
+      },
+      {
+        "name": "AVeriTeC 2023 dev split",
+        "status": "PASS",
+        "detail": "500 claims; SHA-256 499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300; zero data-quality warnings; identical across OS."
+      },
+      {
+        "name": "AVeriTeC 2023 train split",
+        "status": "PASS_WITH_TWO_PRESERVED_SOURCE_WARNINGS",
+        "detail": "3,068 claims; SHA-256 ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c; blank question at claim 438/question 2 and blank claim at 1948; both preserved and reported."
+      },
+      {
+        "name": "receipt-only artifacts",
+        "status": "PASS",
+        "detail": "Ubuntu artifact 18107591693, ZIP SHA-256 9644c3a6dc642dbb3e4c73b20b8c01c4a5fb1873287009d0286308fd11bde54e; Windows artifact 18107578405, ZIP SHA-256 ddee3966d196870b337774504b1b83224db0a467a3c582b533b80807c8da4a5a. Each contains receipt/manifest JSON only; dataset files removed from runners."
+      },
+      {
+        "name": "PRIME runtime prediction generation",
+        "status": "NOT_TESTED",
+        "detail": "Current main has no PRIME.py or implemented 39-engine runtime; adapter consumes caller-supplied predictions."
+      },
+      {
+        "name": "official AVeriTeC 2023 score",
+        "status": "NOT_CALCULATED",
+        "detail": "No PRIME predictions or official evaluator result."
+      },
+      {
+        "name": "official FEVER 2025 Ev2R",
+        "status": "NOT_CALCULATED",
+        "detail": "No 2025 benchmark execution; official evaluator was not run."
+      }
+    ],
+    "latest_run": {
+      "id": 52432977002,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432977002",
+      "head_sha": "5a5f35d295a889e16177c83f103840fba24ad510",
+      "tests": 50,
+      "platforms": {
+        "ubuntu": "PASS",
+        "windows": "PASS"
+      },
+      "source_commit": "5c5013b51122362a2ca7a6bed2f3954fa68ff3e2"
+    },
+    "repository_change_control": "PENDING_POST_MERGEBASE_EXACT_HEAD_CI",
+    "base_alignment": {
+      "main_head_merged": "858b70f250e1da731d749a8a1cbddb606412c673",
+      "previous_merge_base": "2e07ef97afaff63ce16815c047791e742b01d752",
+      "merge_method": "NON_FORCE_TWO_PARENT_MERGE_COMMIT",
+      "expected_post_merge_base": "858b70f250e1da731d749a8a1cbddb606412c673",
+      "purpose": "Align Item009 push and pull_request change-control base after Item001/Item006/Item012 and Item005 migration PRs merged."
+    },
+    "previous_successful_run": {
+      "id": 52432977002,
+      "result": "PASS",
+      "tests": 50,
+      "platforms": {
+        "ubuntu": "PASS",
+        "windows": "PASS"
+      },
+      "tested_pre_alignment_head": "5a5f35d295a889e16177c83f103840fba24ad510",
+      "item012_source_commit": "5c5013b51122362a2ca7a6bed2f3954fa68ff3e2",
+      "note": "The five changed paths retain the same executable test/workflow/receipt blobs; exact post-alignment CI will rerun."
+    }
+  },
+  "side_effects": [
+    "Added 29 synthetic unit and negative test methods for the Item012 adapter.",
+    "Added cross-platform GitHub Actions workflow for synthetic tests, CLI smoke and PowerShell parser.",
+    "Corrected Item009 conformance project register.",
+    "No licensed dataset, prediction data or generated output added to Git."
+  ],
+  "limitations": [
+    "The tests and data integrity validation do not establish PRIME runtime correctness or official AVeriTeC score.",
+    "The current main tree contains no PRIME.py entry point or implemented 39-engine runtime; Phase2 remains TEST_ONLY.",
+    "Evidence semantic adequacy is NOT_ASSESSED.",
+    "Official AVeriTeC 2023 score and FEVER 2025 Ev2R score remain NOT_CALCULATED.",
+    "VERIFIED1 and production qualification remain NOT_QUALIFIED.",
+    "The optional PRIME ten-field record-bundle validator is structural only. It does not generate records, recompute canonical record hashes, verify signatures, resolve registries, independently read source artifacts, or authorize MODE 1/VERIFIED1.",
+    "The current main tree contains no PRIME.py entry point or implemented 39-engine runtime; PRIME prediction generation remains NOT_TESTED.",
+    "Item005 follow-up PR #203 remains open draft; the central WHY/log record is not yet merged."
+  ],
+  "file_id": "009.35",
+  "owner_item": "009",
+  "owner_branch": "item/009-semantic-tester",
+  "source_blob_readback": {
+    "tests/test_averitec_adapter.py": "97dd4ee3858da8ec7e7aff7e0b6baeb57c473629",
+    ".github/workflows/averitec-adapter.yml": "381ee09b120917f73938651dd61a421a1440ee68",
+    "033_CONFORMANCE_AND_INTEGRATION_TESTS/033.00_PROJECT_REGISTER.json": "8f30fbcc103c5f7dbb33d89ff7f26fbb0f97e01c",
+    "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json": "d6880eecfd9f518dc7c63db3fca5a80301b46ee7"
+  },
+  "test_method_count": 50,
+  "item012_source_dependency_commit": "fd5d56a1005ed869a87aebebb93b800d7d460ae7",
+  "manifest_parent_commit": "d9e47731a847abdae36dbe3481bdc08ea0777596",
+  "manifest_self_reference_note": "The exact tested Item009 head is 5a5f35d295a889e16177c83f103840fba24ad510. Subsequent commits update only receipt/register/manifest metadata; test and workflow blobs are recorded in source_blob_readback.",
+  "candidate_branch_head": "5a5f35d295a889e16177c83f103840fba24ad510",
+  "ci_evidence": {
+    "run_id": 52431863560,
+    "run_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52431863560",
+    "tested_pr_head": "641d0312005e9a597a749203fcb0e67accbe0820",
+    "current_source_dependency_commit": "ee00cc6a8737eac1a19b3cbd8c9fe326105a171b",
+    "tested_source_dependency_commit": "4724dca9841863e748fa856aa6b1942ef4e2a738",
+    "current_and_tested_source_blobs_identical": true,
+    "test_count": 32,
+    "result": "SUCCESS"
+  },
+  "dataset_receipt_file_id": "009.36",
+  "dataset_receipt_path": "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json",
+  "pull_request": {
+    "number": 199,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/199",
+    "state": "OPEN",
+    "draft": true,
+    "base": "main",
+    "base_sha": "858b70f250e1da731d749a8a1cbddb606412c673",
+    "branch": "item/009-semantic-tester",
+    "head_before_manifest_update": "e9bfb1e064deaea1e5cfaa59d3153a65ab5efc95"
+  }
+}

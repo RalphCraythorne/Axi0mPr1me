@@ -1,0 +1,263 @@
+{
+  "schema_id": "AXIOMPRIME-AVERITEC-TRAIN-DEV-CI-RECEIPT",
+  "schema_version": "1.0.0",
+  "file_id": "009.36",
+  "change_id": "CHG-073",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "pull_request": 199,
+  "workflow": {
+    "name": "AVeriTeC adapter conformance",
+    "run_id": 52433233956,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52433233956",
+    "conclusion": "success",
+    "event": "pull_request",
+    "tested_pr_head": "6318448f82007b4b980d5e3064dfe4ca20e11bde",
+    "workflow_blob_sha": "b3ce05ec552d18adce2d109fe7731909c43ac150",
+    "item012_source_commit": "5c5013b51122362a2ca7a6bed2f3954fa68ff3e2",
+    "item012_source_blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
+    "test_file_blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
+    "item012_cli_blob_sha": "e36a12a0aa9f3e17a98ce36f22c5c9fd192557b6"
+  },
+  "verification": {
+    "operating_systems": {
+      "ubuntu_latest": {
+        "status": "PASS",
+        "job_id": 162197845462
+      },
+      "windows_latest": {
+        "status": "PASS",
+        "job_id": 162197845787
+      }
+    },
+    "synthetic_tests": {
+      "count": 50,
+      "ubuntu": "PASS",
+      "windows": "PASS",
+      "failures": 0,
+      "skipped": 0
+    },
+    "python_compile": {
+      "ubuntu": "PASS",
+      "windows": "PASS"
+    },
+    "cli_help_smoke": {
+      "base": "PASS",
+      "evaluate_prime_record_bundle_flag": "PASS",
+      "export_2025_prime_record_bundle_flag": "PASS",
+      "ubuntu": "PASS",
+      "windows": "PASS"
+    },
+    "powershell7_parser": {
+      "evaluation_runner": {
+        "ubuntu": "PASS",
+        "windows": "PASS"
+      },
+      "dataset_downloader": {
+        "ubuntu": "PASS",
+        "windows": "PASS"
+      }
+    },
+    "downloader_whatif": {
+      "ubuntu": "PASS",
+      "windows": "PASS"
+    },
+    "real_dataset_download_and_validation": {
+      "dev": {
+        "status": "PASS",
+        "claims": 500,
+        "source_commit": "7c62d1ec8df3fb560d6efe2b85fa191135636f81",
+        "source_git_blob_sha1": "40974243267f395dc583d805d10f043812419249",
+        "size_bytes": 1785475,
+        "sha256": "499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300",
+        "data_quality_warning_count": 0
+      },
+      "train": {
+        "status": "PASS",
+        "claims": 3068,
+        "source_commit": "7c62d1ec8df3fb560d6efe2b85fa191135636f81",
+        "source_git_blob_sha1": "0f190e115cf2ee23416e8a539c8d6ac043d7cc83",
+        "size_bytes": 10184813,
+        "sha256": "ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c",
+        "data_quality_warning_count": 2,
+        "data_quality_warnings": [
+          "BLANK_QUESTION_TEXT:claim_index=438:question_index=2",
+          "BLANK_CLAIM_TEXT:claim_index=1948"
+        ]
+      },
+      "cross_platform_sha256_match": true,
+      "dataset_files_removed_from_runners": true,
+      "dataset_files_committed_to_git": false,
+      "receipts_only_artifacts": true
+    },
+    "prime_record_bundle_validator": {
+      "status": "PASS_STRUCTURAL_ONLY_ON_SYNTHETIC_FIXTURES",
+      "test_methods": 15,
+      "cli_evaluate": "PASS",
+      "cli_export_2025": "PASS",
+      "mode1_promotion": "BLOCKED",
+      "record_hash_recomputation": "NOT_TESTED",
+      "signature_verification": "NOT_TESTED",
+      "registry_resolution": "NOT_TESTED",
+      "source_artifact_independent_readback": "NOT_TESTED",
+      "production_qualification": "NOT_QUALIFIED"
+    }
+  },
+  "artifacts": [
+    {
+      "id": 18108585198,
+      "name": "averitec-2023-train-dev-verification-receipts-ubuntu-latest",
+      "size_bytes": 3062,
+      "retention_days": 30,
+      "contents": "Dev/train downloader receipts and adapter manifests only; no dataset file."
+    },
+    {
+      "id": 18106928120,
+      "name": "averitec-2023-train-dev-verification-receipts-windows-latest",
+      "size_bytes": 3069,
+      "retention_days": 30,
+      "contents": "Dev/train downloader receipts and adapter manifests only; no dataset file."
+    }
+  ],
+  "rights": {
+    "published_license": "CC-BY-NC-4.0",
+    "noncommercial_acceptance": "EXPLICITLY_PASSED_TO_DOWNLOADER_AND_VALIDATOR",
+    "owner_separately_granted_permission": "OWNER_ASSERTED_IN_CONVERSATION; PERMISSION_INSTRUMENT_NOT_INDEPENDENTLY_INSPECTED",
+    "commercial_use": "NOT_CLEARED_BY_THIS_RECEIPT"
+  },
+  "limits": {
+    "prime_runtime_predictions": "NOT_TESTED; canonical PRIME.py/runtime reasoner is absent from current main tree.",
+    "ten_field_prime_record_bundle": "STRUCTURAL_VALIDATOR_IMPLEMENTED_AND_TESTED_SYNTHETICALLY; NO_REAL_PRIME_BUNDLE_SUPPLIED",
+    "official_averitec_2023_score": "NOT_CALCULATED",
+    "official_fever_2025_ev2r_score": "NOT_CALCULATED",
+    "semantic_evidence_adequacy": "NOT_ASSESSED",
+    "verified1": "NOT_QUALIFIED",
+    "production": "NOT_QUALIFIED"
+  },
+  "latest_successful_rerun": {
+    "workflow": {
+      "name": "AVeriTeC adapter conformance",
+      "run_id": 52432977002,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432977002",
+      "conclusion": "success",
+      "event": "pull_request",
+      "tested_pr_head": "5a5f35d295a889e16177c83f103840fba24ad510",
+      "workflow_blob_sha": "b3ce05ec552d18adce2d109fe7731909c43ac150",
+      "item012_dependency_commit": "5c5013b51122362a2ca7a6bed2f3954fa68ff3e2",
+      "item012_source_blobs": {
+        "src/axiompr1me/averitec.py": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
+        "src/axiompr1me/averitec_cli.py": "e36a12a0aa9f3e17a98ce36f22c5c9fd192557b6",
+        "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1": "cb37b6600b398e192f66d092f8de803423d89b17",
+        "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1": "ed1cc24b10e4993b2bce199086a66d10a2d05f3a"
+      },
+      "test_file_blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee"
+    },
+    "verification": {
+      "operating_systems": {
+        "ubuntu_latest": {
+          "status": "PASS",
+          "job_id": 162196894370
+        },
+        "windows_latest": {
+          "status": "PASS",
+          "job_id": 162196894115
+        }
+      },
+      "synthetic_tests": {
+        "count": 50,
+        "ubuntu": "PASS",
+        "windows": "PASS",
+        "failures": 0,
+        "skipped": 0
+      },
+      "test_coverage": [
+        "dataset/manifest validation",
+        "source quality anomaly preservation",
+        "prediction and evidence binding",
+        "FEVER 2025 export",
+        "optional PRIME ten-field bundle structural validation",
+        "MODE 1 rejection",
+        "CAUSE order",
+        "record hash syntax/uniqueness",
+        "evidence receipt/hash binding",
+        "UTC timestamp validation",
+        "CLI evaluate bundle path",
+        "CLI export-2025 bundle path"
+      ],
+      "python_compile": {
+        "ubuntu": "PASS",
+        "windows": "PASS"
+      },
+      "cli_help_smoke": {
+        "ubuntu": "PASS",
+        "windows": "PASS"
+      },
+      "cli_bundle_flags": {
+        "evaluate": "PASS",
+        "export_2025": "PASS"
+      },
+      "powershell7_parser": {
+        "evaluation_runner": {
+          "ubuntu": "PASS",
+          "windows": "PASS"
+        },
+        "dataset_downloader": {
+          "ubuntu": "PASS",
+          "windows": "PASS"
+        }
+      },
+      "downloader_whatif": {
+        "ubuntu": "PASS",
+        "windows": "PASS"
+      },
+      "real_dataset_download_and_validation": {
+        "dev": {
+          "status": "PASS",
+          "claims": 500,
+          "sha256": "499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300"
+        },
+        "train": {
+          "status": "PASS_WITH_SOURCE_WARNINGS",
+          "claims": 3068,
+          "sha256": "ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c",
+          "data_quality_warning_count": 2,
+          "data_quality_warnings": [
+            "BLANK_QUESTION_TEXT:claim_index=438:question_index=2",
+            "BLANK_CLAIM_TEXT:claim_index=1948"
+          ]
+        },
+        "cross_platform_sha256_match": true,
+        "dataset_files_removed_from_runners": true,
+        "dataset_files_committed_to_git": false,
+        "receipts_only_artifacts": true
+      },
+      "prime_record_bundle": {
+        "status": "PASS_STRUCTURAL_ONLY",
+        "record_generation": "NOT_IMPLEMENTED",
+        "canonical_hash_recomputation": "NOT_TESTED",
+        "signature_verification": "NOT_TESTED",
+        "registry_resolution": "NOT_TESTED",
+        "source_artifact_independent_readback": "NOT_TESTED",
+        "mode1_promotion": "BLOCKED",
+        "verified1": "NOT_QUALIFIED"
+      }
+    },
+    "artifacts": [
+      {
+        "id": 18107591693,
+        "name": "averitec-2023-train-dev-verification-receipts-ubuntu-latest",
+        "size_bytes": 3061,
+        "zip_sha256": "9644c3a6dc642dbb3e4c73b20b8c01c4a5fb1873287009d0286308fd11bde54e",
+        "retention_days": 30,
+        "contents": "Receipt and adapter manifest JSON only; no dataset bytes."
+      },
+      {
+        "id": 18107578405,
+        "name": "averitec-2023-train-dev-verification-receipts-windows-latest",
+        "size_bytes": 3071,
+        "zip_sha256": "ddee3966d196870b337774504b1b83224db0a467a3c582b533b80807c8da4a5a",
+        "retention_days": 30,
+        "contents": "Receipt and adapter manifest JSON only; no dataset bytes."
+      }
+    ]
+  }
+}
