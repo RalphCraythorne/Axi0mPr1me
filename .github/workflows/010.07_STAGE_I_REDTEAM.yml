@@ -8,7 +8,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: stage-i-redteam-\${{ github.event.pull_request.number || github.ref }}
+  group: stage-i-redteam-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: false
 jobs:
   redteam:
@@ -18,23 +18,24 @@ jobs:
       - name: Checkout exact plan PR head
         uses: actions/checkout@v4
         with:
-          ref: \${{ github.event.pull_request.head.sha }}
+          ref: ${{ github.event.pull_request.head.sha }}
           fetch-depth: 0
           persist-credentials: false
       - name: Pull bounded Python test image before isolated execution
+        id: pull
         shell: pwsh
         run: |
           docker pull python:3.11-slim
           if ($LASTEXITCODE -ne 0) { throw "Python test image pull failed: $LASTEXITCODE" }
           $imageRef = (docker image inspect --format '{{index .RepoDigests 0}}' python:3.11-slim).Trim()
           if ($LASTEXITCODE -ne 0 -or $imageRef -notmatch '^python@sha256:[0-9a-f]{64}$') { throw "Unable to bind exact Python image digest: $imageRef" }
-          "STAGE1_IMAGE_REF=$imageRef" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          "image=$imageRef" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
       - name: Run synthetic tests in network-disabled container
         shell: pwsh
         env:
-          SOURCE_COMMIT: \${{ github.event.pull_request.head.sha }}
-          RUN_ID: \${{ github.run_id }}
-          IMAGE_REF: \${{ env.STAGE1_IMAGE_REF }}
+          SOURCE_COMMIT: ${{ github.event.pull_request.head.sha }}
+          RUN_ID: ${{ github.run_id }}
+          IMAGE_REF: ${{ steps.pull.outputs.image }}
         run: |
           $ErrorActionPreference = 'Stop'
           $sourceCommit = $env:SOURCE_COMMIT
@@ -54,7 +55,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: stage1-redteam-\${{ github.run_id }}
-          path: \${{ runner.temp }}/stage1-out
+          name: stage1-redteam-${{ github.run_id }}
+          path: ${{ runner.temp }}/stage1-out
           if-no-files-found: warn
           retention-days: 90
