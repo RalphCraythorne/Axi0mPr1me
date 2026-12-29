@@ -28,8 +28,8 @@
       "file_id": "003.03",
       "filename": "003.03_REQUIREMENTS_REGISTER.csv",
       "path": "003_MASTER_SYSTEM_SPECIFICATION/003.03_REQUIREMENTS_REGISTER.csv",
-      "blob_sha": "8d8d07df725434e6bb7c7da460a27f1e5bcd2eac",
-      "status": "CURRENT_REGISTER_CANDIDATE_RECONCILIATION_PENDING"
+      "blob_sha": "cc5bb8d5bf4c8973b9b98170df171fb09e6c0d21",
+      "status": "CURRENT_REGISTER_OWNER_IDS_ALIGNED_TO_17_ITEM_MODEL"
     },
     {
       "file_id": "003.04",
@@ -37,9 +37,18 @@
       "path": "evidence/change_control/CHG-058-item-003-mssv-restoration.json",
       "path_exception": true,
       "status": "ITEM003_CHANGE_CONTROL_MANIFEST"
+    },
+    {
+      "file_id": "003.05",
+      "filename": "CHG-074-item-003-requirement-owner-crosswalk.json",
+      "path": "evidence/change_control/CHG-074-item-003-requirement-owner-crosswalk.json",
+      "path_exception": true,
+      "status": "CHANGE_CONTROL_MANIFEST",
+      "blob_sha": "cb70bd3391508e7cd873c721c753f4c45dfc8cd9",
+      "size_bytes": 7460
     }
   ],
-  "status": "003.01 V2.0.0 RESTORED BYTE-EXACT; 003.02 V2.1.0 UNRATIFIED; 003.03 REQUIREMENTS REGISTER; CHG-058 MANIFEST REGISTERED.",
+  "status": "003.01 V2.0.0 BYTE-EXACT; 003.02 V2.1.0 UNRATIFIED; 003.03 OWNER TOKENS ALIGNED TO 17-ITEM MODEL; CHG-074 MANIFEST PRESENT.",
   "canonical_files": [
     {
       "file_id": "003.01",
@@ -61,8 +70,8 @@
       "file_id": "003.03",
       "filename": "003.03_REQUIREMENTS_REGISTER.csv",
       "path": "003_MASTER_SYSTEM_SPECIFICATION/003.03_REQUIREMENTS_REGISTER.csv",
-      "blob_sha": "8d8d07df725434e6bb7c7da460a27f1e5bcd2eac",
-      "status": "CURRENT_REGISTER_CANDIDATE_RECONCILIATION_PENDING"
+      "blob_sha": "cc5bb8d5bf4c8973b9b98170df171fb09e6c0d21",
+      "status": "CURRENT_REGISTER_OWNER_IDS_ALIGNED_TO_17_ITEM_MODEL"
     },
     {
       "file_id": "003.04",
@@ -70,6 +79,16 @@
       "path": "evidence/change_control/CHG-058-item-003-mssv-restoration.json",
       "path_exception": true,
       "status": "ITEM003_CHANGE_CONTROL_MANIFEST"
+    },
+    {
+      "file_id": "003.05",
+      "filename": "CHG-074-item-003-requirement-owner-crosswalk.json",
+      "path": "evidence/change_control/CHG-074-item-003-requirement-owner-crosswalk.json",
+      "path_exception": true,
+      "status": "CHANGE_CONTROL_MANIFEST",
+      "blob_sha": "cb70bd3391508e7cd873c721c753f4c45dfc8cd9",
+      "size_bytes": 7460
     }
-  ]
+  ],
+  "last_change_id": "CHG-074"
 }

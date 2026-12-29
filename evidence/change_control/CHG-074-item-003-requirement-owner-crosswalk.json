@@ -1,0 +1,192 @@
+{
+  "schema_id": "AXIOMPRIME-PR-CHANGE-MANIFEST",
+  "schema_version": "1.0.0",
+  "pr_manifest": true,
+  "change_id": "CHG-074",
+  "project_id": "AXIOMPRIME",
+  "title": "Align requirements-register owners to current 17-item crosswalk",
+  "working_branch": "item/003-master-system-specification",
+  "base_commit": "b741d2a0814ad4f27b70da37e26ef33cffc49612",
+  "declared_changed_paths": [
+    "003_MASTER_SYSTEM_SPECIFICATION/003.00_PROJECT_REGISTER.json",
+    "003_MASTER_SYSTEM_SPECIFICATION/003.03_REQUIREMENTS_REGISTER.csv",
+    "evidence/change_control/CHG-074-item-003-requirement-owner-crosswalk.json"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by the 003.03 owner-column reconciliation."
+    },
+    "001": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Item001.02 allocation and Item001.03 branch-head refresh are in PR #197."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by the 003.03 owner-column reconciliation."
+    },
+    "003": {
+      "status": "UPDATED",
+      "reason": "Updated only the 003.03 requirements-register owner column using the 001.01 17-item crosswalk; 72 requirement IDs and all non-owner columns are unchanged."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by the 003.03 owner-column reconciliation."
+    },
+    "005": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "CHG-074 allocation and rationale are recorded on the Item005 branch and await PR #189 disposition."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Item006 TODO ownership references were corrected to Item001.01 in PR #200."
+    },
+    "007": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Item007 runtime-core project-register migration and record-model implementation remain separate."
+    },
+    "008": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Item008 ARC-orchestrator project-register migration remains separate."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by the 003.03 owner-column reconciliation."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by the 003.03 owner-column reconciliation."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by the 003.03 owner-column reconciliation."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by the 003.03 owner-column reconciliation."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by the 003.03 owner-column reconciliation."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by the 003.03 owner-column reconciliation."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by the 003.03 owner-column reconciliation."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by the 003.03 owner-column reconciliation."
+    }
+  },
+  "register_followups": {},
+  "fixed_path_companion_items": [],
+  "mssv_traceability": {
+    "specification_path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+    "specification_ref": "main",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "specification_version": "V2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "implementation_scope": "REQUIREMENTS_REGISTER_OWNER_CROSSWALK_ONLY",
+    "requirement_map": [
+      {
+        "requirement_id": "REQ-0007–REQ-0015",
+        "files": [
+          "003_MASTER_SYSTEM_SPECIFICATION/003.03_REQUIREMENTS_REGISTER.csv"
+        ],
+        "mapping_status": "LEGACY_OWNER_008_TO_CURRENT_OWNER_007"
+      },
+      {
+        "requirement_id": "REQ-0016",
+        "files": [
+          "003_MASTER_SYSTEM_SPECIFICATION/003.03_REQUIREMENTS_REGISTER.csv"
+        ],
+        "mapping_status": "LEGACY_008/020_TO_CURRENT_007/013"
+      },
+      {
+        "requirement_id": "REQ-0017–REQ-0021",
+        "files": [
+          "003_MASTER_SYSTEM_SPECIFICATION/003.03_REQUIREMENTS_REGISTER.csv"
+        ],
+        "mapping_status": "LEGACY_009/010/011_TO_CURRENT_007/009; LEGACY_014_TO_CURRENT_008"
+      }
+    ]
+  },
+  "owner_crosswalk": {
+    "authority_file": "001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md",
+    "authority_blob_sha": "0754e08064ee63a915e1d864cda9694400d92629",
+    "mapping": {
+      "001/005": "001/005",
+      "003": "003",
+      "008": "007",
+      "008/020": "007/013",
+      "009/010/011": "007/009",
+      "010/033": "009",
+      "014": "008",
+      "015": "013",
+      "018": "013",
+      "019": "013",
+      "024/025": "010",
+      "027": "011",
+      "028/029": "011",
+      "033/034/035": "009",
+      "039": "014",
+      "041": "002"
+    }
+  },
+  "validation": {
+    "status": "PASS_FOR_OWNER_COLUMN_RECONCILIATION",
+    "checks": [
+      {
+        "name": "requirement row count",
+        "status": "PASS",
+        "detail": "72 rows before and after."
+      },
+      {
+        "name": "unique requirement IDs",
+        "status": "PASS",
+        "detail": "72 unique REQ IDs before and after."
+      },
+      {
+        "name": "owner token mapping",
+        "status": "PASS",
+        "detail": "All 16 original owner-token combinations mapped to the current 17-item model; 12 distinct mapped combinations remain."
+      },
+      {
+        "name": "non-owner columns",
+        "status": "PASS",
+        "detail": "Section, source line, requirement ID and full requirement text are byte-identical row-by-row after excluding the owner column."
+      },
+      {
+        "name": "ratified MSSV",
+        "status": "PASS",
+        "detail": "003.01 remains blob 8a8092832c03beede824cbdabad4cafe354cb560; not modified."
+      },
+      {
+        "name": "runtime/ARC implementation",
+        "status": "NOT_TESTED",
+        "detail": "No runtime or ARC code changed in this PR."
+      },
+      {
+        "name": "VERIFIED1/production",
+        "status": "NOT_QUALIFIED",
+        "detail": "This register-only correction provides no runtime or production evidence."
+      }
+    ]
+  },
+  "side_effects": [
+    "Updated only 003.03 owner tokens and the Item003 project register on item/003-master-system-specification.",
+    "No requirement IDs, normative text, section references, source line references or requirement semantics changed.",
+    "003.01 V2.0.0 was not modified.",
+    "No code was executed, no runtime state changed, and no branch was merged."
+  ],
+  "limitations": [
+    "Item007 and Item008 project-register and implementation migrations remain outstanding.",
+    "The 17-item owner mapping is applied only to the 003.03 owner column; no implementation status is upgraded.",
+    "The mapping was mechanically checked in the authoring session; a separate independent reviewer has not yet reviewed the PR."
+  ],
+  "last_change_summary": "Correct manifest base SHA to the exact base commit recorded by PR #202 change-control event."
+}
