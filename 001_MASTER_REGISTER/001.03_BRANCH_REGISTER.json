@@ -65,7 +65,7 @@
     {
       "item": "005",
       "name": "item/005-change-and-review-control",
-      "head_sha": "28a3ff8598fcc65877927829add7097d1ebe5ab5",
+      "head_sha": "aa7f192e5c6320e927fb100475edd9ee04ed3cc4",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "WHY/change register, decisions, review and change evidence",
@@ -101,7 +101,7 @@
     {
       "item": "009",
       "name": "item/009-semantic-tester",
-      "head_sha": "59443798fc2b8ccae881e687e56a72ca6894c113",
+      "head_sha": "615c67a469655066c8b0fcab14755b4c992f0179",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Contracts, conformance, integration, STEST, security/recovery tests, traceability and qualification",
@@ -128,7 +128,7 @@
     {
       "item": "012",
       "name": "item/012-input-reasoning-workbench",
-      "head_sha": "4724dca9841863e748fa856aa6b1942ef4e2a738",
+      "head_sha": "33fc5d44f861eeaff58ebc2b54a5a512fd166a0b",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "API, CLI, adapters, observability, packaging and deployment",
@@ -455,7 +455,7 @@
     "owner_written_approval_required_for_history_rewrite": true
   },
   "current_snapshot": {
-    "captured_at_utc": "2026-12-29T02:17:05.997Z",
+    "captured_at_utc": "2026-12-29T02:20:09.227Z",
     "main_head_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
     "total_current_branches": 102,
     "target_item_branch_count": 17,
@@ -500,9 +500,9 @@
         "tag": "archive/main--0cb9250"
       }
     ],
-    "self_reference_note": "Item001 branch head is parent of this register update; final Item001 head is read back after commit.",
+    "self_reference_note": "Item001 branch head is parent of this refresh; final Item001 head must be read back after commit.",
     "live_unique_head_commit_count": 88,
-    "live_readback_scope": "Exact current head SHAs read back for Item006, Item009 and Item012 owner branches; full branch census not repeated.",
+    "live_readback_scope": "Exact current Item005/006/009/012 owner branch heads read back from GitHub API; full branch census not repeated.",
     "stage_b_comparison_note": "Stage B receipt and tag-comparison fields retained as historical 2026-12-28 evidence; archive-tag reassessment is not performed by this PR."
   },
   "current_branches": [
@@ -679,7 +679,7 @@
     },
     {
       "name": "item/005-change-and-review-control",
-      "head_sha": "28a3ff8598fcc65877927829add7097d1ebe5ab5",
+      "head_sha": "aa7f192e5c6320e927fb100475edd9ee04ed3cc4",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -869,7 +869,7 @@
     },
     {
       "name": "item/009-semantic-tester",
-      "head_sha": "59443798fc2b8ccae881e687e56a72ca6894c113",
+      "head_sha": "615c67a469655066c8b0fcab14755b4c992f0179",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -983,7 +983,7 @@
     },
     {
       "name": "item/012-input-reasoning-workbench",
-      "head_sha": "4724dca9841863e748fa856aa6b1942ef4e2a738",
+      "head_sha": "33fc5d44f861eeaff58ebc2b54a5a512fd166a0b",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -14039,16 +14039,17 @@
       "work/item-015/project-program-menus-20261229"
     ],
     "removed_branch_count": 0,
-    "captured_at_utc": "2026-12-29T02:17:05.997Z",
+    "captured_at_utc": "2026-12-29T02:20:09.227Z",
     "exact_live_api_readback": true,
-    "stage_b_tag_reassessment": "NOT_PERFORMED; previous tag evidence retained as historical",
+    "stage_b_tag_reassessment": "NOT_PERFORMED; previous tag evidence remains historical",
     "item006_head_sha": "3355f8bd78199a41dd16541d32ea1c0012af7043",
     "item006_refreshed_at_utc": "2026-12-29T02:16:15.361Z",
     "exact_item006_branch_readback": true,
     "refreshed_owner_heads": {
+      "item/005-change-and-review-control": "aa7f192e5c6320e927fb100475edd9ee04ed3cc4",
       "item/006-completion-and-capability": "3355f8bd78199a41dd16541d32ea1c0012af7043",
-      "item/009-semantic-tester": "59443798fc2b8ccae881e687e56a72ca6894c113",
-      "item/012-input-reasoning-workbench": "4724dca9841863e748fa856aa6b1942ef4e2a738"
+      "item/009-semantic-tester": "615c67a469655066c8b0fcab14755b4c992f0179",
+      "item/012-input-reasoning-workbench": "33fc5d44f861eeaff58ebc2b54a5a512fd166a0b"
     },
     "exact_owner_branch_readback": true
   },
