@@ -678,5 +678,78 @@ class AVeriTeCAdapterTests(unittest.TestCase):
 
 
 
+    def test_prime_record_duplicate_record_hash_is_rejected(self):
+        bundle_path, bundle, predictions = self._prime_record_bundle_fixture()
+        duplicate_hash = bundle["records"][0]["metadata"]["record_hash"]
+        bundle["records"][1]["metadata"]["record_hash"] = duplicate_hash
+        bundle["records"][1]["metadata"]["evidence_links"][0]["source_record_hash"] = duplicate_hash
+        bundle_path.write_text(json.dumps(bundle), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "duplicate PRIME record_hash"):
+            validate_prime_record_bundle(bundle_path, self.dataset, predictions)
+
+    def test_prime_record_bundle_must_cover_every_dataset_claim(self):
+        bundle_path, bundle, predictions = self._prime_record_bundle_fixture()
+        bundle["records"].pop()
+        bundle_path.write_text(json.dumps(bundle), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "does not cover every dataset claim_id"):
+            validate_prime_record_bundle(bundle_path, self.dataset, predictions)
+
+    def test_prime_record_link_timestamp_must_be_explicit_utc(self):
+        bundle_path, bundle, predictions = self._prime_record_bundle_fixture()
+        bundle["records"][0]["metadata"]["evidence_links"][0]["created_at_utc"] = (
+            "2026-12-29T01:00:00+01:00"
+        )
+        bundle_path.write_text(json.dumps(bundle), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "must be UTC"):
+            validate_prime_record_bundle(bundle_path, self.dataset, predictions)
+
+    def test_prime_record_numeric_quantity_requires_quantity_metadata(self):
+        bundle_path, bundle, predictions = self._prime_record_bundle_fixture()
+        bundle["records"][0]["record"]["QUANTITY"] = 3.5
+        bundle_path.write_text(json.dumps(bundle), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "quantity_metadata"):
+            validate_prime_record_bundle(bundle_path, self.dataset, predictions)
+
+    def test_prime_record_bundle_rejects_duplicate_json_keys(self):
+        bundle_path = self.root / "duplicate-prime-bundle.json"
+        bundle_path.write_text(
+            '{"schema_id":"AXIOMPRIME-PRIME-RECORD-BUNDLE",'
+            '"schema_id":"AXIOMPRIME-PRIME-RECORD-BUNDLE"}',
+            encoding="utf-8",
+        )
+        with self.assertRaisesRegex(AVeriTeCError, "duplicate JSON object key"):
+            validate_prime_record_bundle(bundle_path, self.dataset, [])
+
+    def test_prime_record_unknown_verification_status_is_rejected(self):
+        bundle_path, bundle, predictions = self._prime_record_bundle_fixture()
+        bundle["records"][0]["metadata"]["evidence_links"][0]["verification_status"] = "MAYBE"
+        bundle_path.write_text(json.dumps(bundle), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "invalid verification_status"):
+            validate_prime_record_bundle(bundle_path, self.dataset, predictions)
+
+    def test_prime_record_sequences_must_be_strictly_increasing(self):
+        bundle_path, bundle, predictions = self._prime_record_bundle_fixture()
+        bundle["records"][1]["record"]["SEQUENCE"] = 1
+        bundle_path.write_text(json.dumps(bundle), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "strictly increasing"):
+            validate_prime_record_bundle(bundle_path, self.dataset, predictions)
+
+    def test_prime_record_evidence_link_must_reference_bound_receipt(self):
+        bundle_path, bundle, predictions = self._prime_record_bundle_fixture()
+        bundle["records"][0]["metadata"]["evidence_links"][0]["target_evidence_receipt_id"] = (
+            "unbound-receipt"
+        )
+        bundle_path.write_text(json.dumps(bundle), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "not bound to prediction"):
+            validate_prime_record_bundle(bundle_path, self.dataset, predictions)
+
+    def test_prime_record_hash_must_be_sha256_hex(self):
+        bundle_path, bundle, predictions = self._prime_record_bundle_fixture()
+        bundle["records"][0]["metadata"]["record_hash"] = "not-a-hash"
+        bundle_path.write_text(json.dumps(bundle), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "must be SHA-256 hex"):
+            validate_prime_record_bundle(bundle_path, self.dataset, predictions)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
