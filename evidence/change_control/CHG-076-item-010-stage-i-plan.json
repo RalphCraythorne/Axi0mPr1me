@@ -182,7 +182,7 @@
       }
     ],
     "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE",
-    "note": "The workflow can now test code-only PRs by loading the Stage I harness from the PR base when it is absent from the PR head. This allows the later Item012 remediation PR to be tested without copying Item010 files into an Item012 branch."
+    "note": "STG1-013 now injects failure at the atomic directory rename boundary; the test passes only if no final output directory or staged residue remains."
   },
   "side_effects": [
     "No test was executed by this plan commit.",
@@ -230,5 +230,5 @@
     }
   },
   "candidate_workflow_blob_sha": "53b9a4241792dcd6030b82e52a5a29ca6d0d4859",
-  "candidate_test_blob_sha": "a48f90f0db9f7588d7126463672a07d74095a16f"
+  "candidate_test_blob_sha": "c8ae1c8abd7494a6b88a2cdce73d47c6cb5449e6"
 }

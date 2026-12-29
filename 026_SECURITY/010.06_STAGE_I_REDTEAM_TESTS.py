@@ -70,15 +70,14 @@ class StageIRedTeamTests(unittest.TestCase):
         manifest=dict(self.fixture.manifest); manifest["split"]="test"
         with self.assertRaisesRegex(AVeriTeCError,"unlabelled"): averitec.evaluate(self.dataset,predictions,"f"*64,manifest)
     def test_stg1_013_partial_publication_failure_leaves_no_final_output(self):
-        output=self.root/"partial-publication"; original=averitec.os.replace; calls={"n":0}
-        def fail_second(src,dst):
-            calls["n"]+=1
-            if calls["n"]==2: raise OSError("synthetic failure after first publication")
-            return original(src,dst)
-        with patch.object(averitec.os,"replace",side_effect=fail_second):
-            with self.assertRaisesRegex(OSError,"synthetic failure"): averitec.write_evaluation(output,{"synthetic":True},[])
-        self.assertFalse((output/"averitec_evaluation_receipt.json").exists())
-        self.assertFalse((output/"averitec_human_evidence_review.csv").exists())
+        output=self.root/"partial-publication"
+        def fail_publish(src,dst):
+            raise OSError("synthetic failure before atomic directory publication")
+        with patch.object(averitec.os,"rename",side_effect=fail_publish):
+            with self.assertRaisesRegex(OSError,"synthetic failure"):
+                averitec.write_evaluation(output,{"synthetic":True},[])
+        self.assertFalse(output.exists())
+        self.assertEqual(list(self.root.glob(".partial-publication.stage-*")), [])
     def test_stg1_014_retry_recovery_idempotency(self):
         self.skipTest("No stateful retry/recovery harness is registered; recovery remains NOT_TESTED.")
 
