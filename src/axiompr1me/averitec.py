@@ -357,6 +357,9 @@ def evaluate(
     for index, (reference, prediction) in enumerate(
         zip(dataset.claims, predictions, strict=True)
     ):
+        claim_text = reference.get("claim")
+        if not isinstance(claim_text, str) or not claim_text.strip():
+            raise AVeriTeCError(f"cannot score blank claim {dataset.claim_ids[index]}")
         gold = canonical_label(reference["label"])
         predicted = canonical_label(prediction["pred_label"])
         label_ok = gold == predicted
@@ -814,7 +817,7 @@ def write_fever2025_submission(
                     raise AVeriTeCError(f"submission claim_id mismatch at index {index}")
                 if not isinstance(reference.get("claim"), str) or not reference["claim"].strip():
                     raise AVeriTeCError(
-                        f"cannot export claim {dataset.claim_ids[index]} with blank reference claim text"
+                        f"cannot export blank claim {dataset.claim_ids[index]}"
                     )
                 claim_text = prediction.get("claim", reference["claim"])
                 if claim_text != reference["claim"]:
