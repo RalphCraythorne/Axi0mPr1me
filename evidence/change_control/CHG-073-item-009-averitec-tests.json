@@ -1,0 +1,183 @@
+{
+  "schema_id": "AXIOMPRIME-PR-CHANGE-MANIFEST",
+  "schema_version": "1.0.0",
+  "pr_manifest": true,
+  "change_id": "CHG-073",
+  "project_id": "AXIOMPRIME",
+  "title": "Add synthetic AVeriTeC adapter tests",
+  "working_branch": "item/009-semantic-tester",
+  "base_commit": "2e07ef97afaff63ce16815c047791e742b01d752",
+  "declared_changed_paths": [
+    "033_CONFORMANCE_AND_INTEGRATION_TESTS/033.00_PROJECT_REGISTER.json",
+    "evidence/change_control/CHG-073-item-009-averitec-tests.json",
+    "tests/test_averitec_adapter.py"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "001": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Item001 file-ID allocation and register PR #197 must merge before this test PR."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "005": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Central Item005 CHG-073 record and owner-branch reconciliation remain pending; do not merge until recorded."
+    },
+    "006": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Update the master TODO after the owner implementation/test PRs are dispositioned."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "009": {
+      "status": "UPDATED",
+      "reason": "Adds synthetic unit and negative tests for the Item012 AVeriTeC evaluation adapter and corrects the Item009 conformance register."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "012": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Item012 implementation PR #198 must merge before these tests are merged or run against main."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    }
+  },
+  "register_followups": {},
+  "fixed_path_companion_items": [
+    "033"
+  ],
+  "mssv_traceability": {
+    "specification_path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+    "specification_ref": "main",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "specification_version": "V2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "implementation_scope": "TEST_ONLY",
+    "requirement_map": [
+      {
+        "requirement_id": "REQ-0003",
+        "files": [
+          "tests/test_averitec_adapter.py"
+        ],
+        "mapping_status": "NEGATIVE_TESTS_ENSURE_SUPPORT_ADAPTER_DOES_NOT_CREATE_CANONICAL_ENGINE_OR_VERDICT_AUTHORITY"
+      },
+      {
+        "requirement_id": "REQ-0014",
+        "files": [
+          "tests/test_averitec_adapter.py"
+        ],
+        "mapping_status": "TESTS_STRUCTURAL_EVIDENCE_OBJECT_VALIDATION_ONLY"
+      },
+      {
+        "requirement_id": "REQ-0035",
+        "files": [
+          "tests/test_averitec_adapter.py"
+        ],
+        "mapping_status": "TESTS_HASH_MANIFEST_BINDING_AND_NO_OVERWRITE_RECEIPT_BEHAVIOUR; NO_SIGNATURE_CLAIM"
+      },
+      {
+        "requirement_id": "REQ-0045",
+        "files": [
+          "tests/test_averitec_adapter.py"
+        ],
+        "mapping_status": "TESTS_SYNTHETIC_EXTERNAL_DATA_ISOLATION_AND_TEST_ONLY_BOUNDARY"
+      },
+      {
+        "requirement_id": "REQ-0065",
+        "files": [
+          "tests/test_averitec_adapter.py"
+        ],
+        "mapping_status": "SYNTHETIC_UNIT_AND_NEGATIVE_TESTS_ONLY; NOT_FULL_RUNTIME_ACCEPTANCE"
+      },
+      {
+        "requirement_id": "REQ-0066",
+        "files": [
+          "tests/test_averitec_adapter.py"
+        ],
+        "mapping_status": "TEST_FILE_IS_A_TEST_ASSET; EXACT_COMMIT_TEST_MANIFEST_AND_RUN_RECEIPT_STILL_REQUIRED"
+      },
+      {
+        "requirement_id": "REQ-0069",
+        "files": [
+          "tests/test_averitec_adapter.py"
+        ],
+        "mapping_status": "TESTS_FAIL_CLOSED_STATUS_AND_LIMITATION_REPORTING"
+      }
+    ]
+  },
+  "validation": {
+    "status": "PARTIAL",
+    "checks": [
+      {
+        "name": "local synthetic unit suite",
+        "status": "PASS",
+        "detail": "23/23 tests passed against local candidate source copy; exact GitHub branch test rerun NOT_TESTED."
+      },
+      {
+        "name": "Item012 exact source dependency",
+        "status": "NOT_TESTED",
+        "detail": "Item012 implementation PR #198 is separate and not merged."
+      },
+      {
+        "name": "Windows/Ubuntu CI",
+        "status": "NOT_TESTED",
+        "detail": "No completed cross-platform run for this exact PR head."
+      },
+      {
+        "name": "real AVeriTeC dataset",
+        "status": "NOT_TESTED",
+        "detail": "No dataset downloaded or evaluated; OWNER-0004 remains open."
+      }
+    ]
+  },
+  "side_effects": [
+    "Added synthetic test code and corrected Item009 project register only on item/009-semantic-tester.",
+    "Tests create temporary synthetic JSON fixtures and do not access the network or licensed dataset.",
+    "No main-branch changes, merge, branch deletion, force-push or tag movement."
+  ],
+  "limitations": [
+    "These tests do not establish PRIME runtime correctness or official AVeriTeC score.",
+    "They require Item012 implementation PR #198 to be merged before running from main.",
+    "Exact GitHub read-back source execution and Windows/Ubuntu CI remain NOT_TESTED."
+  ]
+}
