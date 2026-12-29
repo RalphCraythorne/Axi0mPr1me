@@ -1,0 +1,120 @@
+{
+  "schema_id": "AXIOMPRIME-AVERITEC-TRAIN-DEV-CI-RECEIPT",
+  "schema_version": "1.0.0",
+  "file_id": "009.36",
+  "change_id": "CHG-073",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "pull_request": 199,
+  "workflow": {
+    "name": "AVeriTeC adapter conformance",
+    "run_id": 52431863560,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52431863560",
+    "conclusion": "success",
+    "event": "pull_request",
+    "tested_pr_head": "641d0312005e9a597a749203fcb0e67accbe0820",
+    "workflow_blob_sha": "828f1a4020edfd49c02303ad16dd9a50a25a925b",
+    "item012_source_commit": "4724dca9841863e748fa856aa6b1942ef4e2a738",
+    "item012_source_blob_sha": "b55a9a06bdaf84881ff250a458680b4efe05287a",
+    "test_file_blob_sha": "97dd4ee3858da8ec7e7aff7e0b6baeb57c473629"
+  },
+  "verification": {
+    "operating_systems": {
+      "ubuntu_latest": {
+        "status": "PASS",
+        "job_id": 162193180943
+      },
+      "windows_latest": {
+        "status": "PASS",
+        "job_id": 162193180420
+      }
+    },
+    "synthetic_tests": {
+      "count": 32,
+      "ubuntu": "PASS",
+      "windows": "PASS",
+      "failures": 0,
+      "skipped": 0
+    },
+    "python_compile": {
+      "ubuntu": "PASS",
+      "windows": "PASS"
+    },
+    "cli_help_smoke": {
+      "ubuntu": "PASS",
+      "windows": "PASS"
+    },
+    "powershell7_parser": {
+      "evaluation_runner": {
+        "ubuntu": "PASS",
+        "windows": "PASS"
+      },
+      "dataset_downloader": {
+        "ubuntu": "PASS",
+        "windows": "PASS"
+      }
+    },
+    "downloader_whatif": {
+      "ubuntu": "PASS",
+      "windows": "PASS"
+    },
+    "real_dataset_download_and_validation": {
+      "dev": {
+        "status": "PASS",
+        "claims": 500,
+        "source_commit": "7c62d1ec8df3fb560d6efe2b85fa191135636f81",
+        "source_git_blob_sha1": "40974243267f395dc583d805d10f043812419249",
+        "size_bytes": 1785475,
+        "sha256": "499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300",
+        "data_quality_warning_count": 0
+      },
+      "train": {
+        "status": "PASS",
+        "claims": 3068,
+        "source_commit": "7c62d1ec8df3fb560d6efe2b85fa191135636f81",
+        "source_git_blob_sha1": "0f190e115cf2ee23416e8a539c8d6ac043d7cc83",
+        "size_bytes": 10184813,
+        "sha256": "ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c",
+        "data_quality_warning_count": 2,
+        "data_quality_warnings": [
+          "BLANK_QUESTION_TEXT:claim_index=438:question_index=2",
+          "BLANK_CLAIM_TEXT:claim_index=1948"
+        ]
+      },
+      "cross_platform_sha256_match": true,
+      "dataset_files_removed_from_runners": true,
+      "dataset_files_committed_to_git": false,
+      "receipts_only_artifacts": true
+    }
+  },
+  "artifacts": [
+    {
+      "id": 18108220436,
+      "name": "averitec-2023-train-dev-verification-receipts-ubuntu-latest",
+      "size_bytes": 2878,
+      "retention_days": 30,
+      "contents": "Downloader sidecar receipts and adapter manifests only; no dataset file."
+    },
+    {
+      "id": 18108045260,
+      "name": "averitec-2023-train-dev-verification-receipts-windows-latest",
+      "size_bytes": 2889,
+      "retention_days": 30,
+      "contents": "Downloader sidecar receipts and adapter manifests only; no dataset file."
+    }
+  ],
+  "rights": {
+    "published_license": "CC-BY-NC-4.0",
+    "noncommercial_acceptance": "EXPLICITLY_PASSED_TO_DOWNLOADER_AND_VALIDATOR",
+    "owner_separately_granted_permission": "OWNER_ASSERTED_IN_CONVERSATION; PERMISSION_INSTRUMENT_NOT_INDEPENDENTLY_INSPECTED",
+    "commercial_use": "NOT_CLEARED_BY_THIS_RECEIPT"
+  },
+  "limits": {
+    "prime_runtime_predictions": "NOT_TESTED; canonical PRIME.py/runtime reasoner is absent from current main tree.",
+    "ten_field_prime_record_bundle": "NOT_IMPLEMENTED_OR_SUPPLIED; integration remains OPEN.",
+    "official_averitec_2023_score": "NOT_CALCULATED",
+    "official_fever_2025_ev2r_score": "NOT_CALCULATED",
+    "semantic_evidence_adequacy": "NOT_ASSESSED",
+    "verified1": "NOT_QUALIFIED",
+    "production": "NOT_QUALIFIED"
+  }
+}
