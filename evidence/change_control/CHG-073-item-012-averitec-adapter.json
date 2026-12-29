@@ -205,5 +205,8 @@
     "FEVER 2025 JSONL records with claim IDs and structured evidence.",
     "FEVER 2025 leaderboard CSV projection with exact id,claim,evi,label columns."
   ],
-  "security_finding": "The FEVER 2025 evaluator source inspected at revision ac9e2ed21e3c9abfe6b04de553ac4157f094f25c contains a hard-coded API credential; it was not copied or executed."
+  "security_finding": "The FEVER 2025 evaluator source inspected at revision ac9e2ed21e3c9abfe6b04de553ac4157f094f25c contains a hard-coded API credential; it was not copied or executed.",
+  "file_id": "012.22",
+  "owner_item": "012",
+  "owner_branch": "item/012-input-reasoning-workbench"
 }
