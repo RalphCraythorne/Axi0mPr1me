@@ -48,7 +48,7 @@ jobs:
       - name: Checkout exact Item012 implementation dependency
         uses: actions/checkout@v4
         with:
-          ref: ac6ad0279377fff516279249e30b9f32624b9fac
+          ref: f842b43903eff57e6271c65c90d4a07748822f19
           path: .averitec-item012
           persist-credentials: false
 
