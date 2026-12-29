@@ -116,5 +116,103 @@
     "semantic_evidence_adequacy": "NOT_ASSESSED",
     "verified1": "NOT_QUALIFIED",
     "production": "NOT_QUALIFIED"
+  },
+  "latest_successful_rerun": {
+    "workflow": {
+      "name": "AVeriTeC adapter conformance",
+      "run_id": 52432101448,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432101448",
+      "conclusion": "success",
+      "event": "pull_request",
+      "tested_pr_head": "565f699951d7b60b51d3efbcd6f98e2f3f66078d",
+      "workflow_blob_sha": "381ee09b120917f73938651dd61a421a1440ee68",
+      "item012_dependency_commit": "ee00cc6a8737eac1a19b3cbd8c9fe326105a171b",
+      "item012_current_equivalent_commit": "cba3a1bf40fc3065d24d6beb348bb6d6e02ffc0f",
+      "executable_dependency_blobs": {
+        "src/axiompr1me/averitec.py": "b55a9a06bdaf84881ff250a458680b4efe05287a",
+        "src/axiompr1me/averitec_cli.py": "871257d97c576971c20372e96a7a3b3630df89b4",
+        "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1": "cb37b6600b398e192f66d092f8de803423d89b17",
+        "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1": "ed1cc24b10e4993b2bce199086a66d10a2d05f3a"
+      },
+      "test_file_blob_sha": "97dd4ee3858da8ec7e7aff7e0b6baeb57c473629"
+    },
+    "verification": {
+      "operating_systems": {
+        "ubuntu_latest": {
+          "status": "PASS",
+          "job_id": 162193957771
+        },
+        "windows_latest": {
+          "status": "PASS",
+          "job_id": 162193957449
+        }
+      },
+      "synthetic_tests": {
+        "count": 32,
+        "ubuntu": "PASS",
+        "windows": "PASS",
+        "failures": 0,
+        "skipped": 0
+      },
+      "python_compile": {
+        "ubuntu": "PASS",
+        "windows": "PASS"
+      },
+      "cli_help_smoke": {
+        "ubuntu": "PASS",
+        "windows": "PASS"
+      },
+      "powershell7_parser": {
+        "evaluation_runner": {
+          "ubuntu": "PASS",
+          "windows": "PASS"
+        },
+        "dataset_downloader": {
+          "ubuntu": "PASS",
+          "windows": "PASS"
+        }
+      },
+      "downloader_whatif": {
+        "ubuntu": "PASS",
+        "windows": "PASS"
+      },
+      "real_dataset_download_and_validation": {
+        "dev": {
+          "status": "PASS",
+          "claims": 500,
+          "sha256": "499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300"
+        },
+        "train": {
+          "status": "PASS_WITH_SOURCE_WARNINGS",
+          "claims": 3068,
+          "sha256": "ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c",
+          "data_quality_warning_count": 2,
+          "data_quality_warnings": [
+            "BLANK_QUESTION_TEXT:claim_index=438:question_index=2",
+            "BLANK_CLAIM_TEXT:claim_index=1948"
+          ]
+        },
+        "cross_platform_sha256_match": true,
+        "dataset_files_removed_from_runners": true,
+        "dataset_files_committed_to_git": false,
+        "receipts_only_artifacts": true
+      }
+    },
+    "artifacts": [
+      {
+        "id": 18106328992,
+        "name": "averitec-2023-train-dev-verification-receipts-ubuntu-latest",
+        "size_bytes": 2880,
+        "retention_days": 30,
+        "contents": "Downloader sidecar receipts and adapter manifests only; no dataset file."
+      },
+      {
+        "id": 18106543213,
+        "name": "averitec-2023-train-dev-verification-receipts-windows-latest",
+        "size_bytes": 2888,
+        "retention_days": 30,
+        "contents": "Downloader sidecar receipts and adapter manifests only; no dataset file."
+      }
+    ]
   }
 }
