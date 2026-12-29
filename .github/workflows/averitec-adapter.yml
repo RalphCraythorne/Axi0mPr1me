@@ -159,7 +159,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: averitec-dev-verification-receipts-${{ matrix.os }}
+          name: averitec-2023-train-dev-verification-receipts-${{ matrix.os }}
           path: |
             ${{ runner.temp }}/averitec-dev.json.manifest.json
             ${{ runner.temp }}/averitec-dev.adapter-manifest.json
