@@ -187,5 +187,8 @@
     "The workflow is not active on main until PR #199 is merged; no CI result is claimed.",
     "These tests do not establish PRIME runtime correctness, semantic evidence adequacy or official AVeriTeC score.",
     "Real benchmark and VERIFIED1/production qualification remain NOT_TESTED/NOT_QUALIFIED."
-  ]
+  ],
+  "file_id": "009.35",
+  "owner_item": "009",
+  "owner_branch": "item/009-semantic-tester"
 }
