@@ -34,7 +34,7 @@ import os
 import re
 from dataclasses import dataclass
 from decimal import Decimal
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from typing import Any, Iterable
 from urllib.parse import urlsplit
@@ -1168,7 +1168,8 @@ def validate_prime_record_bundle(
             if not isinstance(link_id, str) or not link_id.strip() or link_id in seen_link_ids:
                 raise AVeriTeCError(f"PRIME record {sequence} evidence link has invalid/duplicate link_id")
             seen_link_ids.add(link_id)
-            if link["source_record_sequence"] != sequence:
+            source_sequence = link["source_record_sequence"]
+            if isinstance(source_sequence, bool) or not isinstance(source_sequence, int) or source_sequence != sequence:
                 raise AVeriTeCError(f"PRIME evidence link {link_id} source sequence mismatch")
             if link["source_record_hash"] != record_hash:
                 raise AVeriTeCError(f"PRIME evidence link {link_id} source record hash mismatch")
@@ -1193,8 +1194,12 @@ def validate_prime_record_bundle(
             ):
                 if not isinstance(link[key], str) or not link[key].strip():
                     raise AVeriTeCError(f"PRIME evidence link {link_id} requires non-empty {key}")
-            if link["verification_status"] not in _PRIME_VERIFICATION_STATES:
+            if not isinstance(link["verification_status"], str) or link["verification_status"] not in _PRIME_VERIFICATION_STATES:
                 raise AVeriTeCError(f"PRIME evidence link {link_id} has invalid verification_status")
+            if link["schema_version"] != metadata["schema_version"]:
+                raise AVeriTeCError(f"PRIME evidence link {link_id} schema_version mismatch")
+            if link["registry_version"] != registry_versions["link_kind"]:
+                raise AVeriTeCError(f"PRIME evidence link {link_id} registry_version mismatch")
             verification_evidence = link["verification_evidence"]
             if not (
                 isinstance(verification_evidence, str) and verification_evidence.strip()
@@ -1209,9 +1214,9 @@ def validate_prime_record_bundle(
                 raise AVeriTeCError(
                     f"PRIME evidence link {link_id} created_at_utc is not ISO-8601"
                 ) from exc
-            if created_at.tzinfo is None:
+            if created_at.tzinfo is None or created_at.utcoffset() != timedelta(0):
                 raise AVeriTeCError(
-                    f"PRIME evidence link {link_id} created_at_utc must include a timezone"
+                    f"PRIME evidence link {link_id} created_at_utc must be UTC with an explicit timezone"
                 )
 
         seen_sequences.add(sequence)
