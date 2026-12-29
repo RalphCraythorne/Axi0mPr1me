@@ -151,11 +151,6 @@
         "detail": "23/23 passed on the earlier candidate before native-format and CSV-export changes; not evidence for current exact head."
       },
       {
-        "name": "current exact-head synthetic suite",
-        "status": "NOT_TESTED",
-        "detail": "Current Item009 suite has 29 tests; exact current branch source execution remains pending CI."
-      },
-      {
         "name": "Python compilation and CLI export",
         "status": "NOT_TESTED",
         "detail": "Current exact branch head not yet compiled/executed in an owner environment."
@@ -184,6 +179,16 @@
         "name": "pinned dataset downloader",
         "status": "NOT_TESTED",
         "detail": "PowerShell 7 script added; exact source download, Git blob verification and sidecar receipt not yet executed."
+      },
+      {
+        "name": "current 30-test suite",
+        "status": "NOT_TESTED",
+        "detail": "A new unlabelled blind-test export/scoring-guard test was added; the exact current branch head is awaiting cross-platform CI."
+      },
+      {
+        "name": "dataset downloader PowerShell WhatIf",
+        "status": "NOT_TESTED",
+        "detail": "CI workflow now includes parser and no-network WhatIf smoke; it has not completed on the latest head."
       }
     ]
   },
@@ -199,7 +204,8 @@
     "The official 2023 score is NOT_CALCULATED; the official FEVER 2025 Ev2R score is NOT_CALCULATED.",
     "No external model, web retrieval or official grader is invoked.",
     "The rights-holder permission instrument is not in the repository; published CC BY-NC 4.0 restrictions remain the default.",
-    "Dataset downloader has not been executed; no dataset file is present locally or in Git."
+    "Dataset downloader has not been executed; no dataset file is present locally or in Git.",
+    "Unlabelled blind test splits can be exported but cannot be scored locally; gold labels are required for accuracy."
   ],
   "rights_authority": {
     "owner_statement": "Owner stated on 2026-12-29 that separate licence permissions had been granted.",
@@ -210,7 +216,8 @@
   "format_support": [
     "Original AVeriTeC 2023 JSON with nested questions/answers.",
     "FEVER 2025 JSONL records with claim IDs and structured evidence.",
-    "FEVER 2025 leaderboard CSV projection with exact id,claim,evi,label columns."
+    "FEVER 2025 leaderboard CSV projection with exact id,claim,evi,label columns.",
+    "Unlabelled blind test split is accepted for submission export; scoring is blocked when gold labels are absent."
   ],
   "security_finding": "The FEVER 2025 evaluator source inspected at revision ac9e2ed21e3c9abfe6b04de553ac4157f094f25c contains a hard-coded API credential; it was not copied or executed.",
   "file_id": "012.22",
@@ -235,5 +242,14 @@
     "download_execution": "NOT_TESTED",
     "no_dataset_file_in_git": true,
     "receipt": "Downloader computes Git blob SHA-1 and SHA-256, then writes sidecar receipt outside repository."
+  },
+  "candidate_branch_head": "a3eec221d75cd68557fc3d9396cbe46832406f91",
+  "source_blob_readback": {
+    "src/axiompr1me/averitec.py": "85e359418048e0a1e7ec7f54233ffcd23ad7908c",
+    "src/axiompr1me/averitec_cli.py": "bdd9fbfbd4a4b88026fd8ad81a0097309d2a4a74",
+    "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1": "cb37b6600b398e192f66d092f8de803423d89b17",
+    "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md": "369178eecc0dce63d4040082e5d57959857f2633",
+    "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1": "49a7501bfb02967bd5325d2640b673b941fd4192",
+    "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json": "1e65be9c25830237e5c5538fdf3ea2a12067af82"
   }
 }
