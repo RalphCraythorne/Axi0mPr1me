@@ -263,12 +263,12 @@
       "windows": "1d250082e7e25e695da90bfcdfd2342c018e2295f0fcd8ff6908e29a7c81f174"
     }
   },
-  "candidate_branch_head": "d14a8665db99359cb922d287e7065d49fc07b6fe",
+  "candidate_branch_head": "ee4e82192e26cf4d38bc8f4aed80e86e4a5abc98",
   "source_blob_readback": {
     "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1": "ab614ba21cc6b9978b9cc764d44845b6aecc5057",
     "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md": "830e12cccb7ae1fa271a39e4dfb46c9c0ec8ffc1",
-    "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json": "022326a67d1e8b8ab565c4e8149df3c00e97ea65",
-    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json": "81657d73353836ac85359c2241f7c5a07cdf5930",
+    "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json": "29042b54e3f44ece4e0cf17ca57f0cccf15d9bab",
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json": "9096d78a3037a84a89035fa3cac2fa1f5f2695c9",
     "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json": "dcc7aeea376a79d7aab264dce0c0350793d1a750"
   },
   "manifest_self_reference_note": "candidate_branch_head and source_blob_readback identify the exact work-branch parent immediately before this manifest refresh; final branch head is read back after the manifest commit.",
@@ -311,5 +311,7 @@
       "source_checksum_status": "NOT_PUBLISHED_IN_FOLDER_LISTING; LOCAL_SHA256_TO_BE_RECORDED"
     }
   ],
-  "manifest_parent_commit": "d14a8665db99359cb922d287e7065d49fc07b6fe"
+  "manifest_parent_commit": "ee4e82192e26cf4d38bc8f4aed80e86e4a5abc98",
+  "pull_request_number": 206,
+  "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/206"
 }
