@@ -455,7 +455,7 @@
     "owner_written_approval_required_for_history_rewrite": true
   },
   "current_snapshot": {
-    "captured_at_utc": "2026-12-29T02:42:46.014Z",
+    "captured_at_utc": "2026-12-29T02:43:23.954Z",
     "main_head_sha": "858b70f250e1da731d749a8a1cbddb606412c673",
     "total_current_branches": 103,
     "target_item_branch_count": 17,
@@ -500,7 +500,7 @@
         "tag": "archive/main--0cb9250"
       }
     ],
-    "self_reference_note": "The work branch head recorded for this snapshot is the parent commit of this 001.03 refresh; final work-branch head is read back after the commit.",
+    "self_reference_note": "The work branch head recorded for this snapshot is the parent commit of the following CHG-073 manifest refresh; final work branch head is read back after the manifest commit.",
     "live_unique_head_commit_count": 88,
     "live_readback_scope": "FULL_BRANCH_LIST_API_PAGES_1_AND_2; ALL_103_BRANCH_HEADS_READ_BACK",
     "stage_b_comparison_note": "Stage B receipt and tag-comparison fields retained as historical 2026-12-28 evidence; archive-tag reassessment is not performed by this PR.",
@@ -1998,7 +1998,7 @@
     },
     {
       "name": "work/averitec-2025-drive-downloader-fix-20261229",
-      "head_sha": "2701ecb258f94a43eecbb6008b6b13084b5bb924",
+      "head_sha": "42185aeea92e06aa87b2ac4b4d46cf085c594a6b",
       "protected": false,
       "classification": "TEMPORARY_OWNER_WORK_BRANCH",
       "new_owner": [
@@ -14043,20 +14043,14 @@
     "branch_count": 103,
     "permanent_item_branch_count": 17,
     "non_target_branch_count": 85,
-    "changed_branch_head_count": 5,
+    "changed_branch_head_count": 1,
     "changed_branch_names": [
-      "item/001-master-register",
-      "item/005-change-and-review-control",
-      "item/009-semantic-tester",
-      "item/012-input-reasoning-workbench",
-      "main"
-    ],
-    "added_branch_count": 1,
-    "added_branch_names": [
       "work/averitec-2025-drive-downloader-fix-20261229"
     ],
+    "added_branch_count": 0,
+    "added_branch_names": [],
     "removed_branch_count": 0,
-    "captured_at_utc": "2026-12-29T02:42:46.014Z",
+    "captured_at_utc": "2026-12-29T02:43:23.954Z",
     "exact_live_api_readback": true,
     "stage_b_tag_reassessment": "NOT_PERFORMED; prior Stage B tag evidence retained as historical"
   },
