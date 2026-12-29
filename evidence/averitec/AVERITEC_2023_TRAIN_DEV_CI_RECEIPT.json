@@ -7,29 +7,30 @@
   "pull_request": 199,
   "workflow": {
     "name": "AVeriTeC adapter conformance",
-    "run_id": 52431863560,
-    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52431863560",
+    "run_id": 52432862181,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432862181",
     "conclusion": "success",
     "event": "pull_request",
-    "tested_pr_head": "641d0312005e9a597a749203fcb0e67accbe0820",
-    "workflow_blob_sha": "828f1a4020edfd49c02303ad16dd9a50a25a925b",
-    "item012_source_commit": "4724dca9841863e748fa856aa6b1942ef4e2a738",
-    "item012_source_blob_sha": "b55a9a06bdaf84881ff250a458680b4efe05287a",
-    "test_file_blob_sha": "97dd4ee3858da8ec7e7aff7e0b6baeb57c473629"
+    "tested_pr_head": "d4c4066c48cf5565cc2a60d274415a1d7db6b814",
+    "workflow_blob_sha": "b3ce05ec552d18adce2d109fe7731909c43ac150",
+    "item012_source_commit": "5c5013b51122362a2ca7a6bed2f3954fa68ff3e2",
+    "item012_source_blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
+    "test_file_blob_sha": "36143bf3b9f8fdba5a72da0bd189c632215c6ec5",
+    "item012_cli_blob_sha": "e36a12a0aa9f3e17a98ce36f22c5c9fd192557b6"
   },
   "verification": {
     "operating_systems": {
       "ubuntu_latest": {
         "status": "PASS",
-        "job_id": 162193180943
+        "job_id": 162196560866
       },
       "windows_latest": {
         "status": "PASS",
-        "job_id": 162193180420
+        "job_id": 162196560765
       }
     },
     "synthetic_tests": {
-      "count": 32,
+      "count": 48,
       "ubuntu": "PASS",
       "windows": "PASS",
       "failures": 0,
@@ -40,6 +41,9 @@
       "windows": "PASS"
     },
     "cli_help_smoke": {
+      "base": "PASS",
+      "evaluate_prime_record_bundle_flag": "PASS",
+      "export_2025_prime_record_bundle_flag": "PASS",
       "ubuntu": "PASS",
       "windows": "PASS"
     },
@@ -84,22 +88,32 @@
       "dataset_files_removed_from_runners": true,
       "dataset_files_committed_to_git": false,
       "receipts_only_artifacts": true
+    },
+    "prime_record_bundle_validator": {
+      "status": "PASS_STRUCTURAL_ONLY_ON_SYNTHETIC_FIXTURES",
+      "tests": 10,
+      "mode1_promotion": "BLOCKED",
+      "record_hash_recomputation": "NOT_TESTED",
+      "signature_verification": "NOT_TESTED",
+      "registry_resolution": "NOT_TESTED",
+      "source_artifact_independent_readback": "NOT_TESTED",
+      "production_qualification": "NOT_QUALIFIED"
     }
   },
   "artifacts": [
     {
-      "id": 18108220436,
+      "id": 18106833575,
       "name": "averitec-2023-train-dev-verification-receipts-ubuntu-latest",
-      "size_bytes": 2878,
+      "size_bytes": 3061,
       "retention_days": 30,
-      "contents": "Downloader sidecar receipts and adapter manifests only; no dataset file."
+      "contents": "Dev/train downloader receipts and adapter manifests only; no dataset file."
     },
     {
-      "id": 18108045260,
+      "id": 18106444036,
       "name": "averitec-2023-train-dev-verification-receipts-windows-latest",
-      "size_bytes": 2889,
+      "size_bytes": 3069,
       "retention_days": 30,
-      "contents": "Downloader sidecar receipts and adapter manifests only; no dataset file."
+      "contents": "Dev/train downloader receipts and adapter manifests only; no dataset file."
     }
   ],
   "rights": {
@@ -110,7 +124,7 @@
   },
   "limits": {
     "prime_runtime_predictions": "NOT_TESTED; canonical PRIME.py/runtime reasoner is absent from current main tree.",
-    "ten_field_prime_record_bundle": "NOT_IMPLEMENTED_OR_SUPPLIED; integration remains OPEN.",
+    "ten_field_prime_record_bundle": "STRUCTURAL_VALIDATOR_IMPLEMENTED_AND_TESTED_SYNTHETICALLY; NO_REAL_PRIME_BUNDLE_SUPPLIED",
     "official_averitec_2023_score": "NOT_CALCULATED",
     "official_fever_2025_ev2r_score": "NOT_CALCULATED",
     "semantic_evidence_adequacy": "NOT_ASSESSED",
