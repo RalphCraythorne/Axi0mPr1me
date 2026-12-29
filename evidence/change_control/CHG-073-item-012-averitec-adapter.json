@@ -6,7 +6,7 @@
   "project_id": "AXIOMPRIME",
   "title": "Add isolated AVeriTeC evaluation adapter and PowerShell runner",
   "working_branch": "item/012-input-reasoning-workbench",
-  "base_commit": "2e07ef97afaff63ce16815c047791e742b01d752",
+  "base_commit": "858b70f250e1da731d749a8a1cbddb606412c673",
   "declared_changed_paths": [
     "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1",
     "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md",
@@ -393,7 +393,7 @@
       "windows": "1d250082e7e25e695da90bfcdfd2342c018e2295f0fcd8ff6908e29a7c81f174"
     }
   },
-  "candidate_branch_head": "a598042260b302b2a66992737e9d0920c3de48db",
+  "candidate_branch_head": "2ccabb75d6d50c72b9582a232cc5aa63e86bfa45",
   "source_blob_readback": {
     "src/axiompr1me/averitec.py": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
     "src/axiompr1me/averitec_cli.py": "e36a12a0aa9f3e17a98ce36f22c5c9fd192557b6",
@@ -414,7 +414,7 @@
     "legacy_traxiom_ollama_verifier": "NOT_REUSED; external LLM stance generation conflicts with PRIME truth-authority boundary"
   },
   "tested_source_blob_sha": "b55a9a06bdaf84881ff250a458680b4efe05287a",
-  "last_change_summary": "Add protected HF_TOKEN authentication for gated FEVER 2025 data acquisition; do not store or log credential.",
+  "last_change_summary": "Record current main base and candidate branch head for protected FEVER 2025 authentication PR.",
   "dataset_2025_download": {
     "script_file_id": "012.24",
     "script_path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
