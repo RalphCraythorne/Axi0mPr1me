@@ -61,7 +61,7 @@
       "status": "ACTIVE_PR_CHANGE_CONTROL_MANIFEST; CHG-076"
     }
   ],
-  "status": "CHG-076_ALLOCATOR_UPDATE_OPEN_DRAFT; CHG-064_PR211_LINKED; CHG-075_PR207_MERGED_POST_MERGE_READBACK_PENDING",
+  "status": "CHG-076_ALLOCATOR_UPDATE_OPEN_DRAFT; CHG-064_PR211_LINKED; CHG-073_PR215_SUBPR_RECORDED; CHG-075_PR207_MERGED_POST_MERGE_READBACK_PENDING; STAGEI_FAIL_3; PR215_REMEDIATION_PENDING",
   "legacy_source_files": [
     {
       "file_id": "005.12",
@@ -159,5 +159,6 @@
     "branch": "item/005-change-and-review-control",
     "change_id": "CHG-076",
     "purpose": "CHG-064 allocator link and CHG-076 Stage I allocation"
-  }
+  },
+  "last_change_summary": "Allocator/control reconciliation: CHG-064 linked to PR211; CHG-073 remains Item012/PR198 with PR206 and PR215 sub-PRs; CHG-075 PR207 verified and merged; CHG-076 allocated to Item010/PR213, Stage I executed with 3 failures, remediation PR215 candidate not tested."
 }

@@ -84,7 +84,7 @@
   },
   "fixed_path_companion_items": [],
   "validation": {
-    "status": "NOT_TESTED_ON_THIS_COMMIT",
+    "status": "STAGEI_EXECUTED_FAIL_PARTIAL; PR215_REMEDIATION_OPEN_DRAFT",
     "checks": [
       {
         "name": "Allocator uniqueness",
@@ -100,20 +100,40 @@
         "name": "Ratified MSSV preservation",
         "status": "NOT_TESTED",
         "detail": "No Item005 specification text is changed."
+      },
+      {
+        "name": "Stage I execution",
+        "status": "FAIL",
+        "detail": "Run 52540345309: 64 tests, 60 PASS, 3 FAIL, 1 NOT_TESTED; STG1-007, STG1-012, STG1-013 failed; STG1-014 NOT_TESTED."
+      },
+      {
+        "name": "Remediation PR #215 control checks",
+        "status": "PASS_CHANGE_CONTROL_ONLY",
+        "detail": "Run 52540518166 passed repository change-control on exact PR215 head. Adapter conformance run 52540518178 passed but checked out pinned baseline ddffce0, not the PR215 candidate; candidate remains NOT_TESTED."
+      },
+      {
+        "name": "Qualification",
+        "status": "NOT_QUALIFIED",
+        "detail": "VERIFIED1 and production remain NOT_QUALIFIED; no official benchmark score."
       }
     ],
-    "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE"
+    "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE",
+    "stage_i_run": 52540345309,
+    "stage_i_result": "FAIL_3; 60_PASS; 1_SKIP; 64_TOTAL",
+    "remediation_pr": 215
   },
   "side_effects": [
     "CHG-064 allocator row gains PR #211 link; owner Item002 remains unchanged.",
     "CHG-076 allocated to Item010 Stage I plan PR #213.",
     "No ratified Item005 MSSV specification text is modified.",
-    "CHG-073 allocator row records PR #215 as an additional Item012 sub-PR; owner and parent allocation remain unchanged."
+    "CHG-073 allocator row records PR #215 as an additional Item012 sub-PR; owner and parent allocation remain unchanged.",
+    "Records the completed Stage I fail/partial result and the open Item012 remediation sub-PR #215; no status is promoted."
   ],
   "limitations": [
     "Item001 master file register update remains required.",
     "PR #211 and PR #213 remain owner-merge decisions.",
-    "No Stage I tests have been executed."
+    "No Stage I tests have been executed.",
+    "Stage I failures remain open until exact-head Item012 remediation tests pass; the PR215 candidate is NOT_TESTED."
   ],
   "file_id": "005.35",
   "owner_item": "005",
