@@ -97,3 +97,10 @@ jobs:
             }
             Write-Output "AVERITEC_POWERSHELL_PARSE_PASS=$relative"
           }
+          $downloadScript = Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1'
+          $whatIfTarget = Join-Path $env:RUNNER_TEMP 'averitec-whatif-dev.json'
+          & $downloadScript -Split dev -Destination $whatIfTarget -AcceptNonCommercialLicense -WhatIf
+          if (Test-Path -LiteralPath $whatIfTarget) {
+            throw 'Downloader WhatIf unexpectedly created a dataset file.'
+          }
+          Write-Output 'AVERITEC_DOWNLOADER_WHATIF=PASS'
