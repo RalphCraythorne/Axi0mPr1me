@@ -7,8 +7,8 @@
   "project_id": "AXIOMPRIME",
   "title": "Refresh Item001 registers to main fa0dbd2",
   "working_branch": "item/001-master-register",
-  "base_commit": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
-  "branch_head_at_manifest_creation": "72491af100e852e8b507f23532000ea15c21794b",
+  "base_commit": "1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0",
+  "branch_head_at_manifest_creation": "592788c1d6f3c8dad7111f04f5393fa47fd4b87b",
   "declared_changed_paths": [
     "001_MASTER_REGISTER/001.00_PROJECT_REGISTER.json",
     "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
@@ -97,12 +97,12 @@
     "requirement_map": []
   },
   "validation": {
-    "status": "PASS_WITH_OPEN_FOLLOWUPS",
+    "status": "PARTIAL_MAIN_MOVED_AFTER_REGISTER_SNAPSHOT",
     "checks": [
       {
         "name": "main tree",
-        "status": "PASS",
-        "detail": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1; tree af38349ed0e6c8cf2baa84867b981d757bc50969; 304 entries; 234 blobs."
+        "status": "PARTIAL",
+        "detail": "Historical snapshot fa0dbd25131459b09900f4fa41e2bf349cedbfb1 remains recorded; current main is 1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0 and the register tree refresh is still pending."
       },
       {
         "name": "branch census",
@@ -217,6 +217,6 @@
     "Item002 workflow header and Item015 filename/header corrections remain owner follow-ups.",
     "No archive-tag reassessment; no PRIME or VERIFIED1 qualification."
   ],
-  "last_change_summary": "Item001 snapshot against fa0dbd25131459b09900f4fa41e2bf349cedbfb1; 234 blobs; 106 branches; register owner review pending. Final branch census includes the completed Item005 allocator update head d285a530d3527e2048156e8af8d69805e7a4ce28; Item001 self-head remains an explicit parent-head exception.",
+  "last_change_summary": "Register snapshot at fa0dbd remains historical; main moved to 1a2ea8f. Branch synchronized normally, but exact current-main file/branch register refresh remains pending.",
   "status": "ITEM001_REGISTER_REFRESHED_ON_OWNER_BRANCH; OWNER_REVIEW_PENDING"
 }

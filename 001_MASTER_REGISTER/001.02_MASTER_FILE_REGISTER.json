@@ -6148,6 +6148,86 @@
       "status": "CURRENT_MAIN_READBACK_VERIFIED",
       "blob_sha": "4a6f65a71252861691fdda3a99ef46f3a5a68448",
       "size_bytes": 2413
+    },
+    {
+      "file_id": "005.36",
+      "path": "evidence/change_control/CHG-077-item-005-ubuntu-linux-test-disposition.json",
+      "owning_item": "005",
+      "owning_branch": "item/005-change-and-review-control",
+      "purpose": "Owner-specific change manifest for CHG-077.",
+      "change_id": "CHG-077",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_OWNER_PR"
+    },
+    {
+      "file_id": "001.19",
+      "path": "evidence/change_control/CHG-078-item-001-platform-test-disposition.json",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "purpose": "Owner-specific change manifest for CHG-078.",
+      "change_id": "CHG-078",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_OWNER_PR"
+    },
+    {
+      "file_id": "009.38",
+      "path": "evidence/change_control/CHG-079-item-009-platform-test-disposition.json",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Owner-specific change manifest for CHG-079.",
+      "change_id": "CHG-079",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_OWNER_PR"
+    },
+    {
+      "file_id": "012.26",
+      "path": "evidence/change_control/CHG-080-item-012-downloader-platform-disposition.json",
+      "owning_item": "012",
+      "owning_branch": "work/averitec-2025-drive-downloader-fix-20261229",
+      "purpose": "Owner-specific change manifest for CHG-080.",
+      "change_id": "CHG-080",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_OWNER_PR"
+    },
+    {
+      "file_id": "002.57",
+      "path": "evidence/change_control/CHG-081-item-002-windows-only-test-runners.json",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Owner-specific change manifest for CHG-081.",
+      "change_id": "CHG-081",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_OWNER_PR"
+    },
+    {
+      "file_id": "000.07",
+      "path": "evidence/change_control/CHG-082-item-000-platform-test-disposition.json",
+      "owning_item": "000",
+      "owning_branch": "item/000-project-foundation",
+      "purpose": "Owner-specific change manifest for CHG-082.",
+      "change_id": "CHG-082",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_OWNER_PR"
+    },
+    {
+      "file_id": "006.15",
+      "path": "evidence/change_control/CHG-083-item-006-ubuntu-linux-test-policy.json",
+      "owning_item": "006",
+      "owning_branch": "item/006-completion-and-capability",
+      "purpose": "Owner-specific change manifest for CHG-083.",
+      "change_id": "CHG-083",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_OWNER_PR"
+    },
+    {
+      "file_id": "014.08",
+      "path": "evidence/change_control/CHG-084-item-014-platform-test-plan.json",
+      "owning_item": "014",
+      "owning_branch": "item/014-source-integration-and-migration",
+      "purpose": "Owner-specific change manifest for CHG-084.",
+      "change_id": "CHG-084",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_OWNER_PR"
     }
   ],
   "pending_merge_files": [
@@ -6351,6 +6431,6 @@
       "merged_main_commit": "79387d2f3d11d2b7719cd8093f9a8f5bdd881a7c"
     }
   ],
-  "last_change_id": "CHG-073",
-  "last_change_summary": "Refreshed to fa0dbd25131459b09900f4fa41e2bf349cedbfb1: 234 blobs, 106 refs, 97 unique branch tips. 50 legacy source files and physical migration remain pending."
+  "last_change_id": "CHG-078",
+  "last_change_summary": "Reserve unique manifest file IDs for the owner-specific 2026-12-29 Ubuntu/Linux test disposition PRs. Main snapshot remains fa0dbd and is explicitly stale against current main 1a2ea8f; current-main register refresh is pending."
 }

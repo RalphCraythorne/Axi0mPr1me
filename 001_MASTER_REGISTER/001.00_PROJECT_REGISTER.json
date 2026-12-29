@@ -81,6 +81,13 @@
       "path": "evidence/change_control/CHG-073-item-001-register-refresh.json",
       "path_exception": true,
       "status": "CANONICAL_REGISTERED; THIS_PR"
+    },
+    {
+      "file_id": "001.19",
+      "filename": "CHG-078-item-001-platform-test-disposition.json",
+      "path": "evidence/change_control/CHG-078-item-001-platform-test-disposition.json",
+      "path_exception": true,
+      "status": "CANONICAL_REGISTERED; THIS_PR"
     }
   ],
   "status": "17_ITEM_LAYOUT; MAIN fa0dbd25131459b09900f4fa41e2bf349cedbfb1; 234 LIVE BLOBS; 106 BRANCH REFS; 50 LEGACY FILES PENDING",
@@ -94,7 +101,7 @@
     "old_interim_43_item_ids": "Retired as live owner IDs; retained in crosswalk only."
   },
   "last_change": "CHG-073",
-  "last_change_summary": "Refresh Item001.00/.02/.03 to exact main fa0dbd25131459b09900f4fa41e2bf349cedbfb1; 234 blobs and 106 refs registered. No source-code or qualification claim.",
+  "last_change_summary": "Add Item001 owner-decision platform-test disposition and reserve owner-specific manifest IDs; Item001 register snapshot at fa0dbd remains historical and requires refresh to current main 1a2ea8f.",
   "file_id": "001.00",
   "current_main_baseline": {
     "commit": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
