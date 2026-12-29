@@ -16,14 +16,18 @@
 # INPUTS/OUTPUTS: Synthetic temporary JSON fixtures; no real dataset or network access.
 # DEPENDENCIES: Python 3.11+ standard library unittest.
 # CREATED: 2026-12-29; Africa/Johannesburg.
-# TESTS: 39 synthetic tests; exact-head Windows/Ubuntu CI NOT_TESTED for current source pin.
+# TESTS: 50 synthetic tests; exact-head Windows/Ubuntu CI pending for current source pin.
 # -----------------------------------------------------------------------------
 from __future__ import annotations
 
+import contextlib
+import io
 import json
 import tempfile
 import unittest
 from pathlib import Path
+
+from axiompr1me.averitec_cli import main as averitec_cli_main
 
 from axiompr1me.averitec import (
     AVeriTeCError,
@@ -749,6 +753,49 @@ class AVeriTeCAdapterTests(unittest.TestCase):
         bundle_path.write_text(json.dumps(bundle), encoding="utf-8")
         with self.assertRaisesRegex(AVeriTeCError, "must be SHA-256 hex"):
             validate_prime_record_bundle(bundle_path, self.dataset, predictions)
+
+
+
+    def test_evaluate_cli_validates_and_reports_prime_record_bundle(self):
+        bundle_path, _, _ = self._prime_record_bundle_fixture()
+        predictions_path = self.root / "prime-record-predictions.json"
+        output = io.StringIO()
+        with contextlib.redirect_stdout(output):
+            exit_code = averitec_cli_main([
+                "evaluate",
+                "--dataset", str(self.dataset_path),
+                "--manifest", str(self.manifest_path),
+                "--predictions", str(predictions_path),
+                "--output-dir", str(self.root / "cli-evaluation"),
+                "--prime-record-bundle", str(bundle_path),
+                "--accept-noncommercial-license",
+            ])
+        self.assertEqual(exit_code, 0)
+        result = json.loads(output.getvalue())
+        self.assertEqual(result["prime_record_bundle_status"], "PASS_STRUCTURAL_ONLY")
+        self.assertEqual(result["verified1"], "NOT_QUALIFIED")
+        self.assertTrue(Path(result["receipt"]).is_file())
+
+    def test_export_2025_cli_validates_and_reports_prime_record_bundle(self):
+        bundle_path, _, _ = self._prime_record_bundle_fixture()
+        predictions_path = self.root / "prime-record-predictions.json"
+        submission_path = self.root / "cli-submission.csv"
+        output = io.StringIO()
+        with contextlib.redirect_stdout(output):
+            exit_code = averitec_cli_main([
+                "export-2025",
+                "--dataset", str(self.dataset_path),
+                "--manifest", str(self.manifest_path),
+                "--predictions", str(predictions_path),
+                "--output", str(submission_path),
+                "--prime-record-bundle", str(bundle_path),
+                "--accept-noncommercial-license",
+            ])
+        self.assertEqual(exit_code, 0)
+        result = json.loads(output.getvalue())
+        self.assertEqual(result["prime_record_bundle"]["status"], "PASS_STRUCTURAL_ONLY")
+        self.assertEqual(result["official_ev2r_score"], "NOT_CALCULATED")
+        self.assertTrue(submission_path.is_file())
 
 
 if __name__ == "__main__":
