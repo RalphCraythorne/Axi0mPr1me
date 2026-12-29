@@ -1195,3 +1195,15 @@ The latest Item009 conformance evidence remains run 52432977002: 50/50 synthetic
 **Replacement PR:** #206 — draft, opened against the refreshed main base; exact active-manifest and changed-path validation pending.  
 **Reason:** Preserve the single-active-manifest rule and ensure the push and pull-request workflows evaluate the same base commit. No force-push or main-branch write was performed.
 
+
+ 
+### CHG-073 active PR set correction
+
+**Date:** 2026-12-29  
+**Item005:** PR #207 — draft; replacement for closed-unmerged PR #203.  
+**Item012:** PR #206 — draft; replacement for closed-unmerged PR #204.  
+**Item009:** PR #205 — draft; replacement for closed-unmerged PR #199.  
+**Merged:** PRs #189, #197, #198 and #200.  
+**Closed unmerged:** PRs #199, #203 and #204; their replacements are recorded above.
+
+This addendum corrects the active PR cross-reference. It does not change the 50-test result or the separate 2025 Drive dataset validation state. The 2025 test dataset passed on Windows; the latest Ubuntu rerun remains pending. No active follow-up PR is claimed merged.
