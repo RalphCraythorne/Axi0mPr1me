@@ -6,7 +6,7 @@
   "project_id": "AXIOMPRIME",
   "title": "Update CHG-064 PR link and allocate CHG-076 to Stage I plan",
   "working_branch": "item/005-change-and-review-control",
-  "base_commit": "4e37e07c16fee970c2f38fee3ad6ae847ee63156",
+  "base_commit": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
   "declared_changed_paths": [
     "005_CHANGE_AND_REVIEW_CONTROL/005.05_CHANGE_ID_ALLOCATION.csv",
     "005_CHANGE_AND_REVIEW_CONTROL/005.00_PROJECT_REGISTER.json",
@@ -84,37 +84,47 @@
   },
   "fixed_path_companion_items": [],
   "validation": {
-    "status": "STAGEI_EXECUTED_FAIL_PARTIAL; PR215_REMEDIATION_OPEN_DRAFT",
+    "status": "ALLOCATOR_PR214_MERGED; STAGEI_PLAN_PR213_MERGED; PR215_EXACT_HEAD_PARTIAL_FAIL",
     "checks": [
       {
-        "name": "Allocator uniqueness",
-        "status": "NOT_TESTED",
-        "detail": "CHG-076 was confirmed unused in main allocator before insertion."
+        "name": "Allocator identity and ownership",
+        "status": "PASS",
+        "detail": "CHG-064 remains owned by Item002 / branch item/002-project-instructions / PR #211; CHG-075 remains Item005 / PR #207; CHG-076 remains Item010 / PR #213. PR #214 merged as allocator-update PR."
       },
       {
-        "name": "CHG-064 ownership preservation",
-        "status": "NOT_TESTED",
-        "detail": "Owner Item002 and branch item/002-project-instructions are unchanged."
+        "name": "CHG-064 linked PR state",
+        "status": "PASS",
+        "detail": "PR #211 merged at 0f7334c2fe7c6158db5fe30559384ecb1367e0db; live-base change-control check passed on later exact heads."
       },
       {
-        "name": "Ratified MSSV preservation",
-        "status": "NOT_TESTED",
-        "detail": "No Item005 specification text is changed."
+        "name": "CHG-075 PR state",
+        "status": "PASS",
+        "detail": "PR #207 merged at 2991b2da6749e9cf8bbac728f358f254d65ed411; exact-head repository change-control run 52525084488 PASS."
       },
       {
-        "name": "Stage I execution",
+        "name": "CHG-076 plan PR state",
+        "status": "PASS",
+        "detail": "PR #213 merged at fa0dbd25131459b09900f4fa41e2bf349cedbfb1. Owner comment 8189804939 accepted STG1-007/012/013 as findings; STG1-014 is NOT_TESTED."
+      },
+      {
+        "name": "Stage I remediation on exact PR215 head",
+        "status": "FAIL_PARTIAL",
+        "detail": "Head c41d364746fd15f05e37ba5ee1c746f53ebc5918, source blob bb8f99b360f393877c3515cf85b28a5a9cf7bfb0. Run #52549773312 on Ubuntu only: 64 total, 61 pass, 2 fail, 1 skipped. STG1-007 PASS; STG1-012 FAIL (assertion expects old unlabelled error wording; candidate refuses blind/test split); STG1-013 PASS; STG1-014 NOT_TESTED. Artifact #18157081075 SHA-256 677d5daff2a2bc78ea9c923950a0d71356cb4764be18d2ad02a00edec4696143; Stage I Windows NOT_TESTED."
+      },
+      {
+        "name": "PR215 adapter-conformance suite",
         "status": "FAIL",
-        "detail": "Run 52540345309: 64 tests, 60 PASS, 3 FAIL, 1 NOT_TESTED; STG1-007, STG1-012, STG1-013 failed; STG1-014 NOT_TESTED."
+        "detail": "Run #52549772991 on exact head c41d364; Windows and Ubuntu each 49/50 pass, one failure because existing test expects obsolete unlabelled error text; candidate rejects blind/test scoring."
       },
       {
-        "name": "Remediation PR #215 control checks",
-        "status": "PASS_CHANGE_CONTROL_ONLY",
-        "detail": "Run 52540518166 passed repository change-control on exact PR215 head. Adapter conformance run 52540518178 passed but checked out pinned baseline ddffce0, not the PR215 candidate; candidate remains NOT_TESTED."
+        "name": "Item001 register refresh",
+        "status": "OPEN_DRAFT",
+        "detail": "PR #216 opened against main fa0dbd25131459b09900f4fa41e2bf349cedbfb1."
       },
       {
-        "name": "Qualification",
-        "status": "NOT_QUALIFIED",
-        "detail": "VERIFIED1 and production remain NOT_QUALIFIED; no official benchmark score."
+        "name": "Ratified MSSV and qualification",
+        "status": "PRESERVED_NOT_QUALIFIED",
+        "detail": "No ratified MSSV text changed; no VERIFIED1, PRIME runtime or production qualification is implied."
       }
     ],
     "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE",
@@ -123,17 +133,20 @@
     "remediation_pr": 215
   },
   "side_effects": [
-    "CHG-064 allocator row gains PR #211 link; owner Item002 remains unchanged.",
-    "CHG-076 allocated to Item010 Stage I plan PR #213.",
-    "No ratified Item005 MSSV specification text is modified.",
-    "CHG-073 allocator row records PR #215 as an additional Item012 sub-PR; owner and parent allocation remain unchanged.",
-    "Records the completed Stage I fail/partial result and the open Item012 remediation sub-PR #215; no status is promoted."
+    "CHG-064 allocator link points to owner-merged Item002 PR #211; owner Item002 and branch unchanged.",
+    "CHG-075 remains allocated to Item005 / PR #207; owner merge and merge commit confirmed.",
+    "CHG-076 remains allocated to Item010 / Stage I plan PR #213; owner merge confirmed, accepted finding IDs recorded.",
+    "PR #214 allocator update merged at 8d48f2f61c6c8d63bf2dd5e38f2f7952abf496c1.",
+    "CHG-073 remains Item012 / parent PR #198; PR #206 and #215 remain separate open sub-PRs.",
+    "Item001 register refresh is open as draft PR #216.",
+    "No ratified MSSV text or Item005 WHY/history normative content was modified."
   ],
   "limitations": [
-    "Item001 master file register update remains required.",
-    "PR #211 and PR #213 remain owner-merge decisions.",
-    "No Stage I tests have been executed.",
-    "Stage I failures remain open until exact-head Item012 remediation tests pass; the PR215 candidate is NOT_TESTED."
+    "STG1-012 assertion mismatch remains a failing test; exact failure not waived by owner acceptance of original Stage I findings.",
+    "STG1-014 remains NOT_TESTED; Stage I Windows remains NOT_TESTED because the workflow is Ubuntu-only.",
+    "PR #215 remains open; remediation is not qualified or merged.",
+    "PR #206 candidate has Windows PASS but Ubuntu explicit-file-download FAIL; Ubuntu strict validation NOT_TESTED.",
+    "VERIFIED1, PRIME runtime reasoning, official FEVER scoring and production qualification remain NOT_TESTED / NOT_QUALIFIED."
   ],
   "file_id": "005.35",
   "owner_item": "005",
@@ -141,10 +154,79 @@
   "pull_request": {
     "number": 214,
     "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/214",
-    "state": "OPEN_DRAFT",
+    "state": "MERGED",
     "base": "main",
     "base_sha": "4e37e07c16fee970c2f38fee3ad6ae847ee63156",
     "branch": "item/005-change-and-review-control",
-    "change_id": "CHG-076"
-  }
+    "change_id": "CHG-076",
+    "merge_commit_sha": "8d48f2f61c6c8d63bf2dd5e38f2f7952abf496c1"
+  },
+  "linked_pr_213": {
+    "number": 213,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/213",
+    "state": "MERGED",
+    "merge_commit_sha": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
+    "owner_acceptance_comment_id": 8189804939,
+    "owner_acceptance_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/213#issuecomment-8189804939",
+    "accepted_findings": [
+      "STG1-007",
+      "STG1-012",
+      "STG1-013"
+    ],
+    "stg1_014": "NOT_TESTED"
+  },
+  "linked_pr_211": {
+    "number": 211,
+    "state": "MERGED",
+    "merge_commit_sha": "0f7334c2fe7c6158db5fe30559384ecb1367e0db",
+    "purpose": "Item002 live-base repository change-control validator; CHG-064 allocator link points to this PR."
+  },
+  "linked_pr_207": {
+    "number": 207,
+    "state": "MERGED",
+    "merge_commit_sha": "2991b2da6749e9cf8bbac728f358f254d65ed411",
+    "change_id": "CHG-075"
+  },
+  "linked_pr_216": {
+    "number": 216,
+    "state": "OPEN_DRAFT",
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/216",
+    "purpose": "Item001 master file/branch register refresh against main fa0dbd2."
+  },
+  "execution_evidence": {
+    "owner_approved_initial_stage_i": {
+      "run_id": 52542219570,
+      "result": "64 tests; 60 PASS; 3 FAIL; 1 NOT_TESTED; defects accepted by owner comment 8189804939"
+    },
+    "candidate_pr215_stage_i": {
+      "head": "c41d364746fd15f05e37ba5ee1c746f53ebc5918",
+      "source_blob": "bb8f99b360f393877c3515cf85b28a5a9cf7bfb0",
+      "harness_blob": "c8ae1c8abd7494a6b88a2cdce73d47c6cb5449e6",
+      "run_id": 52549773312,
+      "platform": "ubuntu-latest only",
+      "total": 64,
+      "passed": 61,
+      "failed": 2,
+      "skipped": 1,
+      "per_test": {
+        "STG1-007": "PASS",
+        "STG1-012": "FAIL_ASSERTION_TEXT_MISMATCH; CANDIDATE_REFUSES_TEST_BLIND_SPLIT",
+        "STG1-013": "PASS",
+        "STG1-014": "NOT_TESTED"
+      },
+      "raw_log_sha256": "afda68e27e0284b81a563faf6143d2e1c7a6c5be758c1de702ec978d66b9dc1b",
+      "receipt_sha256": "ebe13be52761fab9566120c4513540e5076a3ca6f63f6d9a471b570c80f6519e",
+      "artifact_id": 18157081075,
+      "artifact_sha256": "677d5daff2a2bc78ea9c923950a0d71356cb4764be18d2ad02a00edec4696143"
+    },
+    "candidate_pr215_adapter_conformance": {
+      "head": "c41d364746fd15f05e37ba5ee1c746f53ebc5918",
+      "run_id": 52549772991,
+      "windows": "49/50 PASS; one stale expected-error-text assertion fails",
+      "ubuntu": "49/50 PASS; one stale expected-error-text assertion fails",
+      "result": "FAIL"
+    },
+    "windows_stage_i": "NOT_TESTED; workflow defines only ubuntu-latest"
+  },
+  "last_change_summary": "Post-merge allocator/record update: CHG-064/PR211, CHG-075/PR207, CHG-076/PR213 and allocator PR214 merge identities verified; exact PR215 result persisted without status promotion."
 }

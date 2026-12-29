@@ -61,7 +61,7 @@
       "status": "ACTIVE_PR_CHANGE_CONTROL_MANIFEST; CHG-076"
     }
   ],
-  "status": "CHG-076_ALLOCATOR_UPDATE_OPEN_DRAFT; CHG-064_PR211_LINKED; CHG-073_PR215_SUBPR_RECORDED; CHG-075_PR207_MERGED_POST_MERGE_READBACK_PENDING; STAGEI_FAIL_3; PR215_REMEDIATION_PENDING",
+  "status": "CHG-076_ALLOCATOR_PR214_MERGED; CHG-076_PLAN_PR213_MERGED; CHG-064_PR211_MERGED; CHG-075_PR207_MERGED; CHG-073_PR206_AND_PR215_OPEN_SUBPRS; STAGEI_PARTIAL_FAILURES_RECORDED",
   "legacy_source_files": [
     {
       "file_id": "005.12",
@@ -83,7 +83,7 @@
     "legacy_decision_source_path": "docs/phase2/OPEN_DECISION_REGISTER.csv",
     "legacy_decision_source_file_id": "005.12",
     "chg050_manifest_file_id": "005.07",
-    "note": "The historical filename 005.01_CHANGE_AND_WHY_REGISTER.md is retained; the current global file ID is 005.04. The Item001 master register is authoritative for IDs. CHG-075 is the Item005 follow-up; CHG-073 remains allocated to Item012/PR #198, with PR #206 as a sub-PR. Original PR #207 merged 2026-12-29T12:56:18Z as 2991b2da6749e9cf8bbac728f358f254d65ed411; post-merge state correction is being recorded under the same CHG-075. CHG-064 remains owned by Item002 and is linked to PR #211; CHG-076 is allocated to Item010 Stage I plan PR #213. Item005 changes only allocator/control records; ratified MSSV text is unchanged.",
+    "note": "The historical filename 005.01_CHANGE_AND_WHY_REGISTER.md is retained; the current global file ID is 005.04. Item001.02 is authoritative for live IDs. CHG-075 remains allocated to Item005 / PR #207, merged 2026-12-29T12:56:18Z at 2991b2da6749e9cf8bbac728f358f254d65ed411; its exact-head change-control run 52525084488 passed. CHG-073 remains allocated to Item012 / parent PR #198, with PR #206 (FEVER 2025 downloader) and PR #215 (Stage I adapter remediation) as open sub-PRs. CHG-064 remains Item002 and is linked to PR #211, merged at 0f7334c2fe7c6158db5fe30559384ecb1367e0db. CHG-076 is allocated to Item010 Stage I plan PR #213, merged at fa0dbd25131459b09900f4fa41e2bf349cedbfb1; owner accepted STG1-007/012/013 findings and STG1-014 remains NOT_TESTED. Item005 allocator PR #214 merged at 8d48f2f61c6c8d63bf2dd5e38f2f7952abf496c1. Item001 register refresh is submitted as PR #216. Item005 changes in this follow-up are allocator/control-record updates only; ratified MSSV and normative Item005 WHY text are unchanged.",
     "chg075_manifest_file_id": "005.34"
   },
   "execution_evidence": {
@@ -99,16 +99,18 @@
   "active_change_control_pr": {
     "number": 207,
     "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/207",
-    "state": "OPEN_DRAFT",
+    "state": "MERGED",
     "base": "main",
     "base_sha": "858b70f250e1da731d749a8a1cbddb606412c673",
     "branch": "item/005-change-and-review-control",
-    "change_id": "CHG-073",
+    "change_id": "CHG-075",
     "replaced_prs": [
       203
     ],
     "independent_review": "PENDING",
-    "merge": "NOT_MERGED"
+    "merge": "MERGED_OWNER_ONLY",
+    "merge_commit_sha": "2991b2da6749e9cf8bbac728f358f254d65ed411",
+    "merged_at": "2026-12-29T12:56:18Z"
   },
   "previous_change_control_prs": [
     {
@@ -129,7 +131,8 @@
     },
     "item005": {
       "number": 207,
-      "status": "OPEN_DRAFT"
+      "status": "MERGED",
+      "merge_commit_sha": "2991b2da6749e9cf8bbac728f358f254d65ed411"
     },
     "item006": {
       "number": 200,
@@ -147,18 +150,51 @@
     "item012_2025_source": {
       "number": 206,
       "status": "OPEN_DRAFT",
-      "supersedes": 204
+      "supersedes": 204,
+      "head_sha": "1c0171d6d1b534bde499d2ece1422c376588c84d"
     }
   },
   "pending_change_control_pr": {
     "number": 214,
     "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/214",
-    "state": "OPEN_DRAFT",
+    "state": "MERGED",
     "base": "main",
     "base_sha": "4e37e07c16fee970c2f38fee3ad6ae847ee63156",
     "branch": "item/005-change-and-review-control",
     "change_id": "CHG-076",
-    "purpose": "CHG-064 allocator link and CHG-076 Stage I allocation"
+    "purpose": "CHG-064 allocator link and CHG-076 Stage I allocation; PR #214 merged by owner.",
+    "merge_commit_sha": "8d48f2f61c6c8d63bf2dd5e38f2f7952abf496c1"
   },
-  "last_change_summary": "Allocator/control reconciliation: CHG-064 linked to PR211; CHG-073 remains Item012/PR198 with PR206 and PR215 sub-PRs; CHG-075 PR207 verified and merged; CHG-076 allocated to Item010/PR213, Stage I executed with 3 failures, remediation PR215 candidate not tested."
+  "last_change_summary": "Post-merge control-state reconciliation: CHG-064/PR211 merged; CHG-075/PR207 merged; CHG-076 allocator PR214 and Stage I plan PR213 merged; exact-head PR215 remediation result is partial/failing and remains open; no qualification promotion.",
+  "latest_verified_allocator_state": {
+    "chg064": {
+      "owner_item": "002",
+      "branch": "item/002-project-instructions",
+      "pr": 211,
+      "status": "MERGED",
+      "merge_commit_sha": "0f7334c2fe7c6158db5fe30559384ecb1367e0db"
+    },
+    "chg075": {
+      "owner_item": "005",
+      "pr": 207,
+      "status": "MERGED",
+      "merge_commit_sha": "2991b2da6749e9cf8bbac728f358f254d65ed411",
+      "exact_head_change_control_run": 52525084488
+    },
+    "chg076": {
+      "owner_item": "010",
+      "pr": 213,
+      "status": "MERGED",
+      "merge_commit_sha": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
+      "owner_acceptance_comment": 8189804939,
+      "accepted_findings": [
+        "STG1-007",
+        "STG1-012",
+        "STG1-013"
+      ],
+      "stg1_014": "NOT_TESTED",
+      "allocator_pr": 214,
+      "allocator_pr_merge_commit": "8d48f2f61c6c8d63bf2dd5e38f2f7952abf496c1"
+    }
+  }
 }
