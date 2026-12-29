@@ -500,7 +500,7 @@
         "tag": "archive/main--0cb9250"
       }
     ],
-    "self_reference_note": "The work branch head recorded for this snapshot is the parent commit of the following CHG-073 manifest refresh; final work branch head is read back after the manifest commit.",
+    "self_reference_note": "The work-branch head recorded in this snapshot is the exact parent of the 001.03 branch-register refresh commit. Subsequent manifest metadata commits are not represented; the final branch head is read back from GitHub after PR creation.",
     "live_unique_head_commit_count": 88,
     "live_readback_scope": "FULL_BRANCH_LIST_API_PAGES_1_AND_2; ALL_103_BRANCH_HEADS_READ_BACK",
     "stage_b_comparison_note": "Stage B receipt and tag-comparison fields retained as historical 2026-12-28 evidence; archive-tag reassessment is not performed by this PR.",
