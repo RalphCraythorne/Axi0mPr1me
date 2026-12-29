@@ -250,15 +250,15 @@
     },
     "009.41": {
       "path": "menu_router_tests/menu/009.41_RUN_MENU_TESTS.ps1",
-      "blob_sha": "c03cb19749f990a6e55945b0204544f92efb49ee",
-      "size_bytes": 18431,
+      "blob_sha": "9e126a2d3f4c35c573c9c70f3b4b1a11c0508204",
+      "size_bytes": 18421,
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester"
     },
     "009.42": {
       "path": "menu_router_tests/menu/009.42_RUN_MENU_TESTS.sh",
-      "blob_sha": "0e530aacf33d8d4012f60882a01418c5d5380bc6",
-      "size_bytes": 13810,
+      "blob_sha": "fe0dcd30fbabae6abc2b43ff722f746ac0e9c256",
+      "size_bytes": 13800,
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester"
     },
@@ -292,8 +292,8 @@
     "menu_parametrised_status_cases": 13,
     "menu_expected_collected_cases": 37,
     "menu_actual_collected_cases": "37 on tested head 649acf0846ffe35c48667f28fd764b4f7004f8ac",
-    "windows_runner_source_sha256": "578de858ec503fadd0cae65fd46b64129a1ee58f53bc42c734ec3c4e6b9e4a03",
-    "ubuntu_runner_source_sha256": "17821cc05125e6dabcf03d0ffaeffa4ef517b8283f60eab8a3b1ea362696a4f6",
+    "windows_runner_source_sha256": "91253047f383c4c9a2e2f2c6478e8ff83c6ebfd97e62c37641455d2f0bef266c",
+    "ubuntu_runner_source_sha256": "7fe25cedff4264c8353a040460de766597009ce6d53e85cfc84e2448ca17a4e3",
     "windows_exact_head_command": "$pythonExe = '<ABSOLUTE_PATH_TO_PYTHON_EXE>'; pwsh -NoProfile -File .\\menu_router_tests\\menu\\009.41_RUN_MENU_TESTS.ps1 -ExpectedCommit '<PR2_HEAD_SHA>' -PythonExe $pythonExe -RepoRoot (Get-Location).Path -LogDirectory 'Z:\\_AUDIT_OUT\\runs'",
     "ubuntu_exact_head_command": "bash menu_router_tests/menu/009.42_RUN_MENU_TESTS.sh --expected-commit '<PR2_HEAD_SHA>' --python \"$(readlink -f \"$(command -v python3)\")\" --repo-root \"$PWD\" --log-dir \"$HOME/_AUDIT_OUT/runs\"",
     "change_control": "PENDING_EXACT_PR2_HEAD_WORKFLOW",
