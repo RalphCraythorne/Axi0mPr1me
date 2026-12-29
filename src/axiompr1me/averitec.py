@@ -1,0 +1,515 @@
+# FILE ID: 012.18
+# CANONICAL PATH: src/axiompr1me/averitec.py
+# OWNER: Item 012 — item/012-input-reasoning-workbench
+# PURPOSE: Strict offline AVeriTeC dataset, rights-manifest, prediction and evaluation adapter.
+# STATUS: IMPLEMENTATION CANDIDATE; independent review and repository CI pending.
+# AUTHORITY: Item 003.01 MSSV V2.0.0; Items 002.02–002.04; Item 006.07 Stage H.
+# INPUTS/OUTPUTS: External JSON dataset, manifest and predictions; evaluation receipt and human-review CSV.
+# DEPENDENCIES: Python 3.11+ standard library only. No network or model calls.
+# CREATED: 2026-12-29; Africa/Johannesburg.
+# TESTS: tests/test_averitec_adapter.py; local synthetic suite 23/23 PASS; cross-platform NOT_TESTED.
+# -----------------------------------------------------------------------------
+"""Bounded, offline AVeriTeC dataset and prediction validation.
+
+This module does not retrieve evidence, infer claim truth, or invoke an LLM.
+It validates externally produced predictions and creates transparent evaluation
+receipts. Evidence checks are structural only; semantic adequacy remains a
+human/official-evaluator decision.
+"""
+from __future__ import annotations
+
+import csv
+import hashlib
+import json
+import os
+import re
+from dataclasses import dataclass
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Iterable
+from urllib.parse import urlsplit
+
+DATASET_ID = "AVeriTeC"
+SOURCE_REPOSITORY = "MichSchli/AVeriTeC"
+SOURCE_URL = "https://github.com/MichSchli/AVeriTeC"
+LICENSE_ID = "CC-BY-NC-4.0"
+USE_RESTRICTION = "NON_COMMERCIAL_ONLY"
+MAX_DATASET_BYTES = 512 * 1024 * 1024
+MAX_PREDICTIONS_BYTES = 128 * 1024 * 1024
+MAX_QUESTIONS_PER_CLAIM = 100
+MAX_EVIDENCE_ITEMS = 10
+LABELS = (
+    "Supported",
+    "Refuted",
+    "Not Enough Evidence",
+    "Conflicting Evidence/Cherrypicking",
+)
+_LABEL_LOOKUP = {label.casefold(): label for label in LABELS}
+_LABEL_LOOKUP.update({
+    "conflicting evidence/cherry-picking": LABELS[3],
+    "conflicting evidence/cherry picking": LABELS[3],
+    "conflicting evidence/cherrypicking": LABELS[3],
+})
+_SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
+_GIT_SHA_RE = re.compile(r"^[0-9a-f]{40}$")
+
+
+class AVeriTeCError(ValueError):
+    """Input or contract violation; callers should fail closed."""
+
+
+def _reject_constant(value: str) -> None:
+    raise AVeriTeCError(f"non-standard JSON numeric constant is forbidden: {value}")
+
+
+def _unique_object(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
+    result: dict[str, Any] = {}
+    for key, value in pairs:
+        if key in result:
+            raise AVeriTeCError(f"duplicate JSON object key: {key!r}")
+        result[key] = value
+    return result
+
+
+def _read_json_artifact(path: str | Path, *, max_bytes: int) -> tuple[Any, str, int]:
+    file_path = Path(path)
+    try:
+        before = file_path.stat().st_size
+        if before <= 0:
+            raise AVeriTeCError(f"input file is empty: {file_path}")
+        if before > max_bytes:
+            raise AVeriTeCError(f"input exceeds size limit ({before} > {max_bytes} bytes)")
+        raw = file_path.read_bytes()
+        after = file_path.stat().st_size
+    except AVeriTeCError:
+        raise
+    except OSError as exc:
+        raise AVeriTeCError(f"cannot read input file: {file_path}") from exc
+    if len(raw) != before or after != len(raw):
+        raise AVeriTeCError(f"input changed while being read: {file_path}")
+    if not raw or len(raw) > max_bytes:
+        raise AVeriTeCError(f"input size is invalid: {file_path}")
+    try:
+        text = raw.decode("utf-8", errors="strict")
+        document = json.loads(
+            text,
+            object_pairs_hook=_unique_object,
+            parse_constant=_reject_constant,
+        )
+    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+        raise AVeriTeCError(f"cannot parse strict UTF-8 JSON: {file_path}: {exc}") from exc
+    return document, hashlib.sha256(raw).hexdigest(), len(raw)
+
+
+def strict_json_load(path: str | Path, *, max_bytes: int) -> Any:
+    return _read_json_artifact(path, max_bytes=max_bytes)[0]
+
+
+def _utc_now() -> str:
+    return datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+
+
+def discover_repository_root() -> Path:
+    candidates = (Path.cwd().resolve(), Path(__file__).resolve())
+    for candidate in candidates:
+        for parent in (candidate, *candidate.parents):
+            if (parent / ".git").exists():
+                return parent
+    return Path(__file__).resolve().parents[2]
+
+
+def ensure_external_to_repository(path: str | Path, repository_root: str | Path) -> Path:
+    candidate = Path(path).resolve(strict=False)
+    root = Path(repository_root).resolve(strict=True)
+    try:
+        candidate.relative_to(root)
+    except ValueError:
+        return candidate
+    raise AVeriTeCError(
+        f"BLOCKED: dataset, predictions, manifests and receipts must remain outside "
+        f"the Git repository: {candidate}"
+    )
+
+
+def canonical_label(value: Any) -> str:
+    if not isinstance(value, str):
+        raise AVeriTeCError("verdict label must be a string")
+    label = _LABEL_LOOKUP.get(value.strip().casefold())
+    if label is None:
+        raise AVeriTeCError(f"unsupported AVeriTeC verdict label: {value!r}")
+    return label
+
+
+def _extract_claims(document: Any) -> list[dict[str, Any]]:
+    if isinstance(document, list):
+        claims = document
+    elif isinstance(document, dict):
+        candidates = [document.get(key) for key in ("data", "claims", "examples")]
+        claims = next((value for value in candidates if isinstance(value, list)), None)
+        if claims is None:
+            raise AVeriTeCError(
+                "dataset object must contain a list under data, claims, or examples"
+            )
+    else:
+        raise AVeriTeCError(
+            "dataset root must be a JSON array or an object containing a claims array"
+        )
+    if not claims:
+        raise AVeriTeCError("dataset contains no claims")
+    if not all(isinstance(claim, dict) for claim in claims):
+        raise AVeriTeCError("every dataset claim must be a JSON object")
+    return claims
+
+
+@dataclass(frozen=True)
+class Dataset:
+    path: Path
+    sha256: str
+    size_bytes: int
+    claims: tuple[dict[str, Any], ...]
+    claim_ids: tuple[str, ...]
+
+
+def load_dataset(path: str | Path) -> Dataset:
+    source = Path(path)
+    document, content_hash, content_size = _read_json_artifact(
+        source, max_bytes=MAX_DATASET_BYTES
+    )
+    raw_claims = _extract_claims(document)
+    id_presence = ["claim_id" in item for item in raw_claims]
+    if any(id_presence) and not all(id_presence):
+        raise AVeriTeCError(
+            "dataset must either provide claim_id for every claim or omit it for every claim"
+        )
+    claims: list[dict[str, Any]] = []
+    claim_ids: list[str] = []
+    for index, item in enumerate(raw_claims):
+        claim_text = item.get("claim")
+        if not isinstance(claim_text, str) or not claim_text.strip():
+            raise AVeriTeCError(
+                f"claim at index {index} has no non-empty 'claim' text"
+            )
+        canonical_label(item.get("label"))
+        questions = item.get("questions", [])
+        if questions is not None and not isinstance(questions, list):
+            raise AVeriTeCError(
+                f"claim at index {index}: questions must be an array when present"
+            )
+        if isinstance(questions, list) and len(questions) > MAX_QUESTIONS_PER_CLAIM:
+            raise AVeriTeCError(f"claim at index {index}: too many questions")
+        if "claim_id" in item:
+            claim_id = item["claim_id"]
+            if (
+                not isinstance(claim_id, (str, int))
+                or isinstance(claim_id, bool)
+                or not str(claim_id).strip()
+            ):
+                raise AVeriTeCError(
+                    f"claim at index {index}: claim_id must be a non-empty string or integer"
+                )
+        else:
+            claim_id = str(index)
+        claim_id = str(claim_id)
+        if claim_id in claim_ids:
+            raise AVeriTeCError(f"duplicate claim_id: {claim_id!r}")
+        claim_ids.append(claim_id)
+        claims.append(item)
+    return Dataset(source, content_hash, content_size, tuple(claims), tuple(claim_ids))
+
+
+def create_manifest(
+    dataset: Dataset,
+    *,
+    split: str,
+    dataset_release: str,
+    source_commit: str,
+) -> dict[str, Any]:
+    if split not in {"train", "dev", "test"}:
+        raise AVeriTeCError("split must be one of: train, dev, test")
+    if not isinstance(dataset_release, str) or not dataset_release.strip():
+        raise AVeriTeCError("dataset_release must be a non-empty explicit identifier")
+    if not isinstance(source_commit, str) or not _GIT_SHA_RE.fullmatch(source_commit):
+        raise AVeriTeCError(
+            "source_commit must be a full 40-character lowercase Git commit SHA"
+        )
+    return {
+        "schema_id": "AXIOMPRIME-AVERITEC-DATASET-MANIFEST",
+        "schema_version": "1.0.0",
+        "dataset_id": DATASET_ID,
+        "dataset_release": dataset_release.strip(),
+        "split": split,
+        "source_repository": SOURCE_REPOSITORY,
+        "source_url": SOURCE_URL,
+        "source_commit": source_commit,
+        "source_commit_verification": "OWNER_DECLARED_NOT_INDEPENDENTLY_VERIFIED",
+        "source_path": f"data/{split}.json",
+        "license": LICENSE_ID,
+        "use_restriction": USE_RESTRICTION,
+        "dataset_filename": dataset.path.name,
+        "dataset_size_bytes": dataset.size_bytes,
+        "dataset_file_sha256": dataset.sha256,
+        "claim_count": len(dataset.claims),
+        "created_at_utc": _utc_now(),
+        "dataset_storage": "EXTERNAL_TO_GIT",
+    }
+
+
+def validate_manifest(
+    dataset: Dataset,
+    manifest_path: str | Path,
+    *,
+    accept_noncommercial: bool,
+) -> dict[str, Any]:
+    if not accept_noncommercial:
+        raise AVeriTeCError(
+            "BLOCKED: explicit acceptance of the CC BY-NC 4.0 non-commercial restriction is required"
+        )
+    manifest = strict_json_load(manifest_path, max_bytes=1024 * 1024)
+    if not isinstance(manifest, dict):
+        raise AVeriTeCError("dataset manifest root must be an object")
+    required = {
+        "schema_id": "AXIOMPRIME-AVERITEC-DATASET-MANIFEST",
+        "schema_version": "1.0.0",
+        "dataset_id": DATASET_ID,
+        "source_repository": SOURCE_REPOSITORY,
+        "source_url": SOURCE_URL,
+        "source_commit_verification": "OWNER_DECLARED_NOT_INDEPENDENTLY_VERIFIED",
+        "license": LICENSE_ID,
+        "use_restriction": USE_RESTRICTION,
+        "dataset_storage": "EXTERNAL_TO_GIT",
+    }
+    for key, expected in required.items():
+        if manifest.get(key) != expected:
+            raise AVeriTeCError(f"manifest field {key!r} must equal {expected!r}")
+    if manifest.get("split") not in {"train", "dev", "test"}:
+        raise AVeriTeCError("manifest split must be train, dev, or test")
+    if manifest.get("source_path") != f"data/{manifest['split']}.json":
+        raise AVeriTeCError("manifest source_path does not match the declared split")
+    if (
+        not isinstance(manifest.get("dataset_release"), str)
+        or not manifest["dataset_release"].strip()
+    ):
+        raise AVeriTeCError("manifest dataset_release is missing")
+    if (
+        not isinstance(manifest.get("source_commit"), str)
+        or not _GIT_SHA_RE.fullmatch(manifest["source_commit"])
+    ):
+        raise AVeriTeCError("manifest source_commit must be a full Git commit SHA")
+    expected_hash = manifest.get("dataset_file_sha256")
+    if not isinstance(expected_hash, str) or not _SHA256_RE.fullmatch(expected_hash):
+        raise AVeriTeCError(
+            "manifest dataset_file_sha256 must be a lowercase SHA-256 digest"
+        )
+    if expected_hash != dataset.sha256:
+        raise AVeriTeCError("dataset SHA-256 does not match the manifest")
+    if manifest.get("dataset_size_bytes") != dataset.size_bytes:
+        raise AVeriTeCError("dataset byte size does not match the manifest")
+    if manifest.get("claim_count") != len(dataset.claims):
+        raise AVeriTeCError("dataset claim count does not match the manifest")
+    if manifest.get("dataset_filename") != dataset.path.name:
+        raise AVeriTeCError("dataset filename does not match the manifest")
+    return manifest
+
+
+def _valid_http_url(value: Any) -> bool:
+    if not isinstance(value, str) or not value.strip():
+        return False
+    try:
+        parsed = urlsplit(value.strip())
+        if parsed.scheme not in {"http", "https"} or not parsed.hostname:
+            return False
+        if parsed.username is not None or parsed.password is not None:
+            return False
+        _ = parsed.port
+        return True
+    except ValueError:
+        return False
+
+
+def evidence_structure_status(prediction: dict[str, Any]) -> tuple[bool, str]:
+    evidence = prediction.get("evidence")
+    if not isinstance(evidence, list) or not evidence:
+        return False, "MISSING_EVIDENCE"
+    if len(evidence) > MAX_EVIDENCE_ITEMS:
+        return False, "TOO_MANY_EVIDENCE_ITEMS"
+    for index, item in enumerate(evidence):
+        if not isinstance(item, dict):
+            return False, f"EVIDENCE_ITEM_{index}_NOT_OBJECT"
+        if not isinstance(item.get("question"), str) or not item["question"].strip():
+            return False, f"EVIDENCE_ITEM_{index}_QUESTION_MISSING"
+        if not isinstance(item.get("answer"), str) or not item["answer"].strip():
+            return False, f"EVIDENCE_ITEM_{index}_ANSWER_MISSING"
+        if not _valid_http_url(item.get("url")):
+            return False, f"EVIDENCE_ITEM_{index}_URL_INVALID"
+    return True, "STRUCTURALLY_COMPLETE_NOT_SEMANTICALLY_ASSESSED"
+
+
+def load_predictions(
+    path: str | Path, dataset: Dataset
+) -> tuple[list[dict[str, Any]], str]:
+    source = Path(path)
+    document, prediction_hash, _ = _read_json_artifact(
+        source, max_bytes=MAX_PREDICTIONS_BYTES
+    )
+    if not isinstance(document, list) or not document:
+        raise AVeriTeCError("predictions must be a non-empty JSON array")
+    if len(document) != len(dataset.claims):
+        raise AVeriTeCError(
+            f"prediction count {len(document)} does not match reference count {len(dataset.claims)}"
+        )
+    normalized: list[dict[str, Any]] = []
+    for index, item in enumerate(document):
+        if not isinstance(item, dict):
+            raise AVeriTeCError(f"prediction at index {index} must be an object")
+        reference_has_id = "claim_id" in dataset.claims[index]
+        prediction_id = item.get("claim_id")
+        if reference_has_id and prediction_id is None:
+            raise AVeriTeCError(
+                f"prediction at index {index} is missing required claim_id"
+            )
+        if prediction_id is not None and str(prediction_id) != dataset.claim_ids[index]:
+            raise AVeriTeCError(f"prediction claim_id mismatch at index {index}")
+        label_value = item.get("pred_label", item.get("label"))
+        normalized.append({**item, "pred_label": canonical_label(label_value)})
+    return normalized, prediction_hash
+
+
+def evaluate(
+    dataset: Dataset,
+    predictions: list[dict[str, Any]],
+    predictions_sha256: str,
+    manifest: dict[str, Any],
+) -> tuple[dict[str, Any], list[dict[str, Any]]]:
+    confusion = {gold: {pred: 0 for pred in LABELS} for gold in LABELS}
+    correct = 0
+    evidence_structural = 0
+    joint = 0
+    rows: list[dict[str, Any]] = []
+    for index, (reference, prediction) in enumerate(
+        zip(dataset.claims, predictions, strict=True)
+    ):
+        gold = canonical_label(reference["label"])
+        predicted = canonical_label(prediction["pred_label"])
+        label_ok = gold == predicted
+        evidence_ok, evidence_status = evidence_structure_status(prediction)
+        correct += int(label_ok)
+        evidence_structural += int(evidence_ok)
+        joint += int(label_ok and evidence_ok)
+        confusion[gold][predicted] += 1
+        evidence = (
+            prediction.get("evidence")
+            if isinstance(prediction.get("evidence"), list)
+            else []
+        )
+        evidence_urls = [
+            item.get("url", "") for item in evidence if isinstance(item, dict)
+        ]
+        rows.append({
+            "claim_index": index,
+            "claim_id": dataset.claim_ids[index],
+            "claim": reference["claim"],
+            "reference_label": gold,
+            "predicted_label": predicted,
+            "label_correct": label_ok,
+            "evidence_structure": evidence_status,
+            "evidence_urls": " | ".join(str(url) for url in evidence_urls),
+            "evidence_json": json.dumps(
+                evidence, ensure_ascii=False, sort_keys=True, separators=(",", ":")
+            ),
+        })
+    total = len(dataset.claims)
+    report = {
+        "schema_id": "AXIOMPRIME-AVERITEC-EVALUATION-RECEIPT",
+        "schema_version": "1.0.0",
+        "status": "EVALUATION_COMPLETE_STRUCTURAL_EVIDENCE_ONLY",
+        "created_at_utc": _utc_now(),
+        "dataset": {
+            "dataset_id": DATASET_ID,
+            "dataset_release": manifest["dataset_release"],
+            "split": manifest["split"],
+            "source_repository": manifest["source_repository"],
+            "source_commit": manifest["source_commit"],
+            "source_commit_verification": manifest["source_commit_verification"],
+            "license": manifest["license"],
+            "use_restriction": manifest["use_restriction"],
+            "sha256": dataset.sha256,
+            "size_bytes": dataset.size_bytes,
+            "claim_count": total,
+        },
+        "alignment": (
+            "CLAIM_ID"
+            if all("claim_id" in claim for claim in dataset.claims)
+            else "POSITIONAL_ORDER"
+        ),
+        "predictions": {"sha256": predictions_sha256, "count": len(predictions)},
+        "metrics": {
+            "label_correct": correct,
+            "label_accuracy": correct / total,
+            "evidence_structurally_complete": evidence_structural,
+            "evidence_structural_coverage": evidence_structural / total,
+            "joint_label_correct_and_evidence_structurally_complete": joint,
+            "joint_structural_rate": joint / total,
+            "confusion_matrix_reference_rows_prediction_columns": confusion,
+        },
+        "evidence_semantic_adequacy": "NOT_ASSESSED",
+        "official_averitec_score": "NOT_CALCULATED",
+        "limits": [
+            "Structural evidence checks do not establish relevance, authenticity, temporal validity, sufficiency, or semantic adequacy.",
+            "The joint_structural_rate is an internal diagnostic, not the official AVeriTeC score.",
+            "No claim-verdict reasoning is performed by this adapter.",
+            "No external model or network retrieval is invoked.",
+        ],
+    }
+    return report, rows
+
+
+def write_evaluation(
+    output_dir: str | Path,
+    report: dict[str, Any],
+    rows: Iterable[dict[str, Any]],
+) -> tuple[Path, Path]:
+    target = Path(output_dir)
+    if target.exists():
+        raise AVeriTeCError(
+            f"refusing to write into an existing output directory: {target}"
+        )
+    target.mkdir(parents=True, exist_ok=False)
+    report_path = target / "averitec_evaluation_receipt.json"
+    review_path = target / "averitec_human_evidence_review.csv"
+    report_tmp = report_path.with_suffix(".json.tmp")
+    review_tmp = review_path.with_suffix(".csv.tmp")
+    if any(
+        path.exists()
+        for path in (report_path, review_path, report_tmp, review_tmp)
+    ):
+        raise AVeriTeCError(
+            "refusing to overwrite an existing evaluation output or temporary file"
+        )
+    report_tmp.write_text(
+        json.dumps(
+            report, ensure_ascii=False, sort_keys=True, indent=2, allow_nan=False
+        ) + "\n",
+        encoding="utf-8",
+        newline="\n",
+    )
+    with review_tmp.open("w", encoding="utf-8", newline="") as stream:
+        writer = csv.DictWriter(
+            stream,
+            fieldnames=[
+                "claim_index",
+                "claim_id",
+                "claim",
+                "reference_label",
+                "predicted_label",
+                "label_correct",
+                "evidence_structure",
+                "evidence_urls",
+                "evidence_json",
+            ],
+            extrasaction="raise",
+        )
+        writer.writeheader()
+        writer.writerows(rows)
+    os.replace(report_tmp, report_path)
+    os.replace(review_tmp, review_path)
+    return report_path, review_path
