@@ -146,28 +146,28 @@
       "file_id": "012.18",
       "path": "src/axiompr1me/averitec.py",
       "purpose": "Offline AVeriTeC data, rights manifest, prediction and evaluation library",
-      "status": "IMPLEMENTATION_CANDIDATE_PENDING_PR",
+      "status": "CI_VERIFIED_PENDING_PR_MERGE",
       "path_exception": true
     },
     {
       "file_id": "012.19",
       "path": "src/axiompr1me/averitec_cli.py",
       "purpose": "Offline AVeriTeC manifest, validation and evaluation CLI",
-      "status": "IMPLEMENTATION_CANDIDATE_PENDING_PR",
+      "status": "CI_VERIFIED_PENDING_PR_MERGE",
       "path_exception": true
     },
     {
       "file_id": "012.20",
       "path": "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1",
       "purpose": "Fail-closed PowerShell 7 AVeriTeC runner",
-      "status": "IMPLEMENTATION_CANDIDATE_PENDING_PR",
+      "status": "CI_VERIFIED_PENDING_PR_MERGE",
       "path_exception": false
     },
     {
       "file_id": "012.21",
       "path": "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md",
       "purpose": "AVeriTeC adapter operator and rights instructions",
-      "status": "IMPLEMENTATION_CANDIDATE_PENDING_PR",
+      "status": "DOC_UPDATED_PENDING_PR_MERGE",
       "path_exception": false
     },
     {
@@ -180,7 +180,7 @@
       "file_id": "012.23",
       "path": "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1",
       "purpose": "PowerShell 7 downloader for pinned official AVeriTeC 2023 train/dev JSON; verifies Git blob SHA-1 and writes SHA-256 rights/provenance receipt outside the repository.",
-      "status": "IMPLEMENTATION_CANDIDATE_PENDING_PR"
+      "status": "CI_VERIFIED_PENDING_PR_MERGE"
     }
   ],
   "cross_item_tests": [
@@ -199,5 +199,7 @@
     "AVeriTeC dataset use is CC BY-NC 4.0 non-commercial only unless separate permission is obtained.",
     "Dataset, manifest, predictions and receipts must remain outside the Git working tree."
   ],
-  "status": "PARTIAL — Item012.18–012.23 adapter, CLI, evaluation runner, pinned data downloader and operator guide are candidates pending exact-head CI, rights review and independent acceptance."
+  "status": "PARTIAL — AVeriTeC adapter, CLI, PowerShell runner, pinned dataset downloader and operator guide have passing 32-test Windows/Ubuntu CI and pinned official train/dev integrity receipts. PRIME runtime integration, ten-field record bundle, official benchmark scores, rights-holder instrument inspection and independent acceptance remain open.",
+  "last_change_id": "CHG-073",
+  "last_change_summary": "Record 32/32 cross-platform adapter tests, PowerShell parsing/WhatIf and official pinned AVeriTeC 2023 train/dev integrity validation; keep PRIME runtime and qualification explicitly open."
 }
