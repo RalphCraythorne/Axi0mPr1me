@@ -145,7 +145,7 @@
       {
         "name": "AVeriTeC 2025 dataset identity",
         "status": "PASS",
-        "detail": "Source file test_2025.json, Drive ID 1nmFqCWJ--bXCgmV0aVU9H6JuOZsDWPaW, 5,649,221 bytes, local SHA-256 d442cfaa65a68528c38fc932ca718ea2f176fea96ccff2f7260a921893430b19; source did not publish an independent checksum."
+        "detail": "Source file test_2025.json, Drive ID 1nmFqCWJ--bXCgmV0aVU9H6JuOZsDWPaW, 422,135 bytes, local SHA-256 d442cfaa65a68528c38fc932ca718ea2f176fea96ccff2f7260a921893430b19; source did not publish an independent checksum."
       },
       {
         "name": "AVeriTeC rights and data retention",
@@ -166,7 +166,7 @@
       "source_file_id": "1nmFqCWJ--bXCgmV0aVU9H6JuOZsDWPaW",
       "source_file_name": "test_2025.json",
       "source_checksum_published": false,
-      "bytes": 5649221,
+      "bytes": 422135,
       "sha256": "d442cfaa65a68528c38fc932ca718ea2f176fea96ccff2f7260a921893430b19",
       "claim_count": 1000,
       "unique_claim_ids": true,
@@ -184,11 +184,18 @@
     },
     "averitec_2023": {
       "dev_claim_count": 500,
-      "dev_sha256": "b4a3d6cc82ed8b3f9f4f8d1a4a1c9b8a9e5c3d1b7e2f6a4c8d9e0f1a2b3c4d5e6",
+      "dev_sha256": "499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300",
+      "dev_size_bytes": 1785475,
       "train_claim_count": 3068,
-      "train_sha256": "e2d6a4c8b1f9e3d7a5c2f8b6d1e4a9c3f7b2d5e8a1c6f9b4d3e7a2c5f8b1d6e9",
+      "train_sha256": "ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c",
+      "train_size_bytes": 10184813,
       "train_anomalies": 2,
-      "anomaly_handling": "PRESERVED_AND_REPORTED; NO SILENT REPAIR"
+      "anomaly_details": [
+        "BLANK_QUESTION_TEXT:claim_index=438:question_index=2",
+        "BLANK_CLAIM_TEXT:claim_index=1948"
+      ],
+      "anomaly_handling": "PRESERVED_AND_REPORTED; NO SILENT REPAIR",
+      "source_commit": "7c62d1ec8df3fb560d6efe2b85fa191135636f81"
     },
     "test_summary": {
       "synthetic_tests": 50,
@@ -212,5 +219,6 @@
     "Item007 record model, Item008 ARC ownership and full runtime implementation remain incomplete.",
     "AVeriTeC verdict score is NOT_CALCULATED; no PRIME predictions or semantic evidence adequacy were assessed.",
     "VERIFIED1 and production remain NOT_QUALIFIED."
-  ]
+  ],
+  "last_change_summary": "Correct exact dataset sizes and SHA-256 values from downloaded Windows/Ubuntu CI receipt artifacts; no dataset bytes retained."
 }
