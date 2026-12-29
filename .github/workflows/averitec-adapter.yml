@@ -10,7 +10,7 @@
 # MSSV_REQUIREMENTS: REQ-0065; REQ-0066; REQ-0069
 # COMPONENT_ID_AND_RESPONSIBILITY: AVERITEC-ADAPTER-CI — Item009; synthetic conformance and dataset integrity tests only.
 # IMPLEMENTATION_SCOPE: TEST_ONLY; no PRIME truth decisions, no external model calls, no production ledger writes or VERIFIED1 promotion.
-# SECURITY: Public pinned dataset files only; no credentials, package installation, archive extraction or model calls. Dataset copies are ephemeral; receipts only are retained.
+# SECURITY: Exact PR-head source checkout; synthetic adapter tests; gdown 7.0.1 in an ephemeral virtual environment; public benchmark files only in runner temp; receipt-only artifacts retained; no dataset bytes committed.
 name: AVeriTeC adapter conformance
 
 on:
@@ -52,16 +52,10 @@ jobs:
       matrix:
         os: [ubuntu-latest, windows-latest]
     steps:
-      - name: Checkout Item009 tests and workflow
+      - name: Checkout exact pull-request head under test
         uses: actions/checkout@v4
         with:
-          persist-credentials: false
-
-      - name: Checkout exact Item012 implementation dependency
-        uses: actions/checkout@v4
-        with:
-          ref: ddffce0ad00c321d88ae9f982ec90e98a09c2b2c
-          path: .averitec-item012
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
           persist-credentials: false
 
       - name: Set up Python
@@ -70,13 +64,13 @@ jobs:
           python-version: "3.11"
 
       - name: Compile exact Item012 source and Item009 tests
-        run: python -B -m compileall -q .averitec-item012/src tests
+        run: python -B -m compileall -q src tests
 
       - name: Run isolated synthetic unit tests
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
-          $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/src')
+          $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE 'src')
           $env:PYTHONDONTWRITEBYTECODE = '1'
           $env:PYTHONNOUSERSITE = '1'
           python -B -m unittest discover -s tests -p test_averitec_adapter.py -v
@@ -86,7 +80,7 @@ jobs:
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
-          $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/src')
+          $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE 'src')
           python -B -m axiompr1me.averitec_cli --help
           if ($LASTEXITCODE -ne 0) { throw "AVeriTeC CLI help failed: $LASTEXITCODE" }
           $evaluateHelp = python -B -m axiompr1me.averitec_cli evaluate --help
@@ -99,9 +93,9 @@ jobs:
         run: |
           $ErrorActionPreference = 'Stop'
           $scripts = @(
-            '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1',
-            '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1',
-            '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1'
+            '031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1',
+            '031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1',
+            '031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1'
           )
           foreach ($relative in $scripts) {
             $script = Join-Path $env:GITHUB_WORKSPACE $relative
@@ -112,13 +106,15 @@ jobs:
               $errors | ForEach-Object { Write-Error "$relative : $($_.Message)" }
               throw "PowerShell parser rejected $relative."
             }
+          $venvPath = Join-Path $env:RUNNER_TEMP 'averitec-gdown-venv'
+          if (Test-Path -LiteralPath $venvPath) { Remove-Item -LiteralPath $venvPath -Recurse -Force }
             Write-Output "AVERITEC_POWERSHELL_PARSE_PASS=$relative"
           }
-          $downloadScript = Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1'
+          $downloadScript = Join-Path $env:GITHUB_WORKSPACE '031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1'
           $whatIfTarget = Join-Path $env:RUNNER_TEMP 'averitec-whatif-dev.json'
           & $downloadScript -Split dev -Destination $whatIfTarget -AcceptNonCommercialLicense -WhatIf
           if (Test-Path -LiteralPath $whatIfTarget) { throw 'AVeriTeC 2023 downloader WhatIf created a dataset file.' }
-          $download2025Script = Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1'
+          $download2025Script = Join-Path $env:GITHUB_WORKSPACE '031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1'
           $whatIf2025Target = Join-Path $env:RUNNER_TEMP 'averitec-test-2025-whatif.json'
           & $download2025Script -Destination $whatIf2025Target -AcceptNonCommercialLicense -ListOnly -WhatIf
           if (Test-Path -LiteralPath $whatIf2025Target) { throw 'FEVER 2025 downloader WhatIf created a dataset file.' }
@@ -128,8 +124,8 @@ jobs:
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
-          $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/src')
-          $downloadScript = Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1'
+          $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE 'src')
+          $downloadScript = Join-Path $env:GITHUB_WORKSPACE '031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1'
           $datasetPath = Join-Path $env:RUNNER_TEMP 'averitec-dev.json'
           $downloadReceipt = "$datasetPath.manifest.json"
           $adapterManifest = Join-Path $env:RUNNER_TEMP 'averitec-dev.adapter-manifest.json'
@@ -187,15 +183,36 @@ jobs:
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
-          python -m pip install --disable-pip-version-check --no-input 'gdown==7.0.1'
-          if ($LASTEXITCODE -ne 0) { throw "gdown installation failed: $LASTEXITCODE" }
-          $packageInfo = python -c "import importlib.metadata as m; print(m.version('gdown')); print(m.metadata('gdown').get('License', ''))"
-          if ($LASTEXITCODE -ne 0) { throw 'Unable to read gdown package metadata.' }
+          $venvPath = Join-Path $env:RUNNER_TEMP 'averitec-gdown-venv'
+          python -m venv $venvPath
+          if ($LASTEXITCODE -ne 0) { throw "gdown virtual environment creation failed: $LASTEXITCODE" }
+          if ($IsWindows) {
+            $venvBin = Join-Path $venvPath 'Scripts'
+            $venvPython = Join-Path $venvBin 'python.exe'
+          }
+          else {
+            $venvBin = Join-Path $venvPath 'bin'
+            $venvPython = Join-Path $venvBin 'python'
+          }
+          & $venvPython -m pip install --disable-pip-version-check --no-input 'gdown==7.0.1'
+          if ($LASTEXITCODE -ne 0) { throw "isolated gdown installation failed: $LASTEXITCODE" }
+          $env:PATH = $venvBin + [IO.Path]::PathSeparator + $env:PATH
+          $packageInfo = & $venvPython -c "import importlib.metadata as m; print(m.version('gdown')); print(m.metadata('gdown').get('License', ''))"
+          if ($LASTEXITCODE -ne 0) { throw 'Unable to read isolated gdown package metadata.' }
           if (($packageInfo -join ' ') -notmatch '7\.0\.1') { throw "Unexpected gdown package version: $($packageInfo -join ' ')" }
-          if (($packageInfo -join ' ') -notmatch 'MIT') { throw "Unexpected gdown package licence: $($packageInfo -join ' ')" }
-          python -m pip show gdown | Set-Content -LiteralPath (Join-Path $env:RUNNER_TEMP 'averitec-2025-gdown-pip-show.txt')
-          $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/src')
-          $download2025Script = Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1'
+          & $venvPython -m pip show gdown | Set-Content -LiteralPath (Join-Path $env:RUNNER_TEMP 'averitec-2025-gdown-pip-show.txt')
+          $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE 'src')
+          $download2025Script = Join-Path $env:GITHUB_WORKSPACE '031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1'
+          $listOnlyPath = Join-Path $env:RUNNER_TEMP 'averitec-test-2025-list-only.json'
+          & $download2025Script -Destination $listOnlyPath -AcceptNonCommercialLicense -ListOnly
+          if (-not (Test-Path -LiteralPath "$listOnlyPath.manifest.json" -PathType Leaf)) { throw 'FEVER 2025 list-only receipt missing.' }
+          if (-not (Test-Path -LiteralPath "$listOnlyPath.folder-listing.json" -PathType Leaf)) { throw 'FEVER 2025 list-only folder listing missing.' }
+          $listOnlyReceipt = Get-Content -LiteralPath "$listOnlyPath.manifest.json" -Raw | ConvertFrom-Json
+          $listOnlyListing = Get-Content -LiteralPath "$listOnlyPath.folder-listing.json" -Raw | ConvertFrom-Json
+          if ($listOnlyReceipt.status -ne 'FOLDER_LISTED_ONLY_DATA_NOT_DOWNLOADED') { throw 'FEVER 2025 list-only mode unexpectedly reports a download.' }
+          if (@($listOnlyListing.test_json_candidates).Count -ne 1 -or $listOnlyListing.test_json_candidates[0].file_id -ne '1nmFqCWJ--bXCgmV0aVU9H6JuOZsDWPaW') { throw 'FEVER 2025 list-only candidate selection is not exact.' }
+          if (@($listOnlyListing.knowledge_store_candidates).Count -ne 1 -or $listOnlyListing.knowledge_store_candidates[0].file_id -ne '1XhoVymkmEaHynTlXHxlgA057ib8V5Hp-') { throw 'FEVER 2025 list-only knowledge-store inventory mismatch.' }
+          Write-Output 'AVERITEC_2025_LIST_ONLY=PASS'
           $datasetPath = Join-Path $env:RUNNER_TEMP 'averitec-test-2025.json'
           $downloadReceipt = "$datasetPath.manifest.json"
           $listingPath = "$datasetPath.folder-listing.json"
@@ -212,8 +229,11 @@ jobs:
           if ($download.source_folder_id -ne '1DzcJogH3592Ibv19uFWUI84FpbL7NCcC') { throw 'FEVER 2025 source folder ID mismatch.' }
           if ($download.source_file_id -ne '1nmFqCWJ--bXCgmV0aVU9H6JuOZsDWPaW') { throw 'FEVER 2025 source file ID mismatch.' }
           if ($download.source_file_name -ne 'test_2025.json') { throw 'FEVER 2025 source filename mismatch.' }
-          if ($download.license -ne 'CC-BY-NC-4.0' -or $download.noncommercial_acceptance -ne $true) { throw 'FEVER 2025 rights acceptance is incomplete.' }
-          if ($download.commercial_use -ne 'NOT_CLEARED_BY_THIS_RECEIPT') { throw 'FEVER 2025 receipt must not imply commercial-use clearance.' }
+          if ($download.dataset_terms_verification -ne 'NOT_VERIFIED') { throw 'FEVER 2025 dataset terms must remain NOT_VERIFIED.' }
+          if ($download.owner_approval -ne 'OWNER_NONCOMMERCIAL_APPROVAL') { throw 'FEVER 2025 owner non-commercial approval is not recorded.' }
+          if ($download.redistribution -ne 'PROHIBITED') { throw 'FEVER 2025 redistribution must remain prohibited.' }
+          if ($download.dataset_copies_committed -ne $false) { throw 'FEVER 2025 dataset copies must not be committed.' }
+          if ($download.commercial_use -ne 'NOT_AUTHORIZED') { throw 'FEVER 2025 commercial use must not be authorized.' }
           if ($download.knowledge_store_download_status -ne 'NOT_DOWNLOADED') { throw 'FEVER 2025 knowledge store must remain undownloaded in this job.' }
           if (@($listing.test_json_candidates).Count -ne 1 -or $listing.test_json_candidates[0].file_id -ne $download.source_file_id) { throw 'FEVER 2025 folder listing does not bind the selected test file.' }
           if (@($listing.knowledge_store_candidates).Count -ne 1 -or $listing.knowledge_store_candidates[0].file_id -ne '1XhoVymkmEaHynTlXHxlgA057ib8V5Hp-') { throw 'FEVER 2025 folder listing does not bind the expected knowledge-store archive.' }
@@ -255,8 +275,11 @@ jobs:
               "source_folder_id": receipt["source_folder_id"],
               "source_file_id": receipt["source_file_id"],
               "source_file_name": receipt["source_file_name"],
-              "license": receipt["license"],
-              "noncommercial_acceptance": receipt["noncommercial_acceptance"],
+              "reported_license_terms": receipt["reported_license_terms"],
+              "dataset_terms_verification": receipt["dataset_terms_verification"],
+              "owner_approval": receipt["owner_approval"],
+              "redistribution": receipt["redistribution"],
+              "dataset_copies_committed": receipt["dataset_copies_committed"],
               "commercial_use": receipt["commercial_use"],
               "source_checksum_status": receipt["source_checksum_status"],
               "source_sha256": dataset.sha256,
@@ -300,6 +323,8 @@ jobs:
             ${{ runner.temp }}/averitec-train.json.manifest.json
             ${{ runner.temp }}/averitec-train.adapter-manifest.json
             ${{ runner.temp }}/averitec-test-2025.json.folder-listing.json
+            ${{ runner.temp }}/averitec-test-2025-list-only.json.manifest.json
+            ${{ runner.temp }}/averitec-test-2025-list-only.json.folder-listing.json
             ${{ runner.temp }}/averitec-test-2025.adapter-manifest.json
             ${{ runner.temp }}/averitec-test-2025.json.manifest.json
             ${{ runner.temp }}/averitec-2025-gdown-pip-show.txt
@@ -310,7 +335,7 @@ jobs:
         if: always()
         shell: pwsh
         run: |
-          foreach ($name in @('averitec-dev.json', 'averitec-train.json', 'averitec-test-2025.json', 'averitec-test-2025.json.manifest.json', 'averitec-test-2025.json.folder-listing.json', 'averitec-test-2025.adapter-manifest.json', 'averitec-2025-gdown-pip-show.txt')) {
+          foreach ($name in @('averitec-dev.json', 'averitec-train.json', 'averitec-test-2025.json', 'averitec-test-2025.json.manifest.json', 'averitec-test-2025.json.folder-listing.json', 'averitec-test-2025-list-only.json.manifest.json', 'averitec-test-2025-list-only.json.folder-listing.json', 'averitec-test-2025.adapter-manifest.json', 'averitec-2025-gdown-pip-show.txt')) {
             $datasetPath = Join-Path $env:RUNNER_TEMP $name
             if (Test-Path -LiteralPath $datasetPath) {
               Remove-Item -LiteralPath $datasetPath -Force

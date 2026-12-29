@@ -4,89 +4,86 @@
   "pr_manifest": true,
   "change_id": "CHG-073",
   "project_id": "AXIOMPRIME",
-  "title": "Add synthetic AVeriTeC adapter tests",
+  "title": "Item009 exact-PR-head AVeriTeC downloader CI",
   "working_branch": "item/009-semantic-tester",
-  "base_commit": "543a2a25e37063274e8d38c7220f8763f87ba474",
+  "base_commit": "4e37e07c16fee970c2f38fee3ad6ae847ee63156",
   "declared_changed_paths": [
     ".github/workflows/averitec-adapter.yml",
-    "033_CONFORMANCE_AND_INTEGRATION_TESTS/033.00_PROJECT_REGISTER.json",
-    "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json",
-    "evidence/change_control/CHG-073-item-009-averitec-tests.json",
-    "tests/test_averitec_adapter.py"
+    "evidence/change_control/CHG-073-item-009-averitec-tests.json"
   ],
   "companion_record_matrix": {
     "000": {
       "status": "NOT_AFFECTED",
-      "reason": "No file or normative requirement owned by this item is changed in this PR."
+      "reason": "No files or normative requirements owned by this item are changed by this PR."
     },
     "001": {
-      "status": "UPDATED",
-      "reason": "Item001 PR #197 merged; live file/branch register is in main."
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Item001 master file register follow-up is required to read back the updated workflow and manifest blobs."
     },
     "002": {
       "status": "NOT_AFFECTED",
-      "reason": "No file or normative requirement owned by this item is changed in this PR."
+      "reason": "No files or normative requirements owned by this item are changed by this PR."
     },
     "003": {
       "status": "NOT_AFFECTED",
-      "reason": "No file or normative requirement owned by this item is changed in this PR."
+      "reason": "No files or normative requirements owned by this item are changed by this PR."
     },
     "004": {
       "status": "NOT_AFFECTED",
-      "reason": "No file or normative requirement owned by this item is changed in this PR."
+      "reason": "No files or normative requirements owned by this item are changed by this PR."
     },
     "005": {
-      "status": "OWNER_DECISION_PENDING",
-      "reason": "Item005 follow-up PR #203 records the post-merge CHG-073 WHY/log reconciliation and remains open draft."
+      "status": "NOT_AFFECTED",
+      "reason": "No files or normative requirements owned by this item are changed by this PR."
     },
     "006": {
-      "status": "UPDATED",
-      "reason": "Item006 PR #200 merged; owner authorization and Stage H evidence are in main."
+      "status": "NOT_AFFECTED",
+      "reason": "No files or normative requirements owned by this item are changed by this PR."
     },
     "007": {
       "status": "NOT_AFFECTED",
-      "reason": "No file or normative requirement owned by this item is changed in this PR."
+      "reason": "No files or normative requirements owned by this item are changed by this PR."
     },
     "008": {
       "status": "NOT_AFFECTED",
-      "reason": "No file or normative requirement owned by this item is changed in this PR."
+      "reason": "No files or normative requirements owned by this item are changed by this PR."
     },
     "009": {
       "status": "UPDATED",
-      "reason": "Item009 PR #205 contains the validated conformance tests, workflow, project register, receipt and CHG-073 manifest; PR remains open pending merge."
+      "reason": "Changes the Item009 AVeriTeC workflow to checkout and test the exact PR head downloader, use isolated gdown, run list-only and explicit-file modes, and assert owner-directed dataset rights status."
     },
     "010": {
       "status": "NOT_AFFECTED",
-      "reason": "No file or normative requirement owned by this item is changed in this PR."
+      "reason": "No files or normative requirements owned by this item are changed by this PR."
     },
     "011": {
       "status": "NOT_AFFECTED",
-      "reason": "No file or normative requirement owned by this item is changed in this PR."
+      "reason": "No files or normative requirements owned by this item are changed by this PR."
     },
     "012": {
-      "status": "UPDATED",
-      "reason": "Item012 PR #198 and follow-up PR #204 merged; source commit ddffce0 is in main via merge commit 543a2a25."
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Item012 PR #206 candidate must receive a new push after this workflow change is merged before exact-head validation can run."
     },
     "013": {
       "status": "NOT_AFFECTED",
-      "reason": "No file or normative requirement owned by this item is changed in this PR."
+      "reason": "No files or normative requirements owned by this item are changed by this PR."
     },
     "014": {
       "status": "NOT_AFFECTED",
-      "reason": "No file or normative requirement owned by this item is changed in this PR."
+      "reason": "No files or normative requirements owned by this item are changed by this PR."
     },
     "015": {
       "status": "NOT_AFFECTED",
-      "reason": "No file or normative requirement owned by this item is changed in this PR."
+      "reason": "No files or normative requirements owned by this item are changed by this PR."
     },
     "016": {
       "status": "NOT_AFFECTED",
-      "reason": "No file or normative requirement owned by this item is changed in this PR."
+      "reason": "No files or normative requirements owned by this item are changed by this PR."
     }
   },
   "register_followups": {},
   "fixed_path_companion_items": [
-    "033"
+    "001"
   ],
   "mssv_traceability": {
     "specification_path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
@@ -148,148 +145,48 @@
     ]
   },
   "validation": {
-    "status": "PASS_50_TESTS_2023_2025_DATA_VALIDATION_BOTH_PLATFORMS; PRIME_RUNTIME_INTEGRATION_PENDING",
+    "status": "NOT_TESTED_ON_NEW_EXACT_HEAD_WORKFLOW",
     "checks": [
       {
-        "name": "Python compile",
-        "status": "PASS_BOTH_PLATFORMS",
-        "detail": "Run 52435647888 on exact Item009 head f552e7."
-      },
-      {
-        "name": "CLI help and bundle flags",
-        "status": "PASS_BOTH_PLATFORMS",
-        "detail": "Top-level CLI, evaluate --prime-record-bundle and export-2025 --prime-record-bundle smoke checks passed."
-      },
-      {
-        "name": "50 synthetic adapter tests",
-        "status": "PASS_BOTH_PLATFORMS",
-        "detail": "50/50 passed on Ubuntu and Windows; zero failures and zero skips."
-      },
-      {
-        "name": "PowerShell 7 parser",
-        "status": "PASS_BOTH_PLATFORMS",
-        "detail": "Item012 evaluation runner and 2025 downloader parsed on Ubuntu and Windows."
-      },
-      {
-        "name": "Downloader WhatIf",
-        "status": "PASS_BOTH_PLATFORMS",
-        "detail": "No-network WhatIf passed on Ubuntu and Windows."
-      },
-      {
-        "name": "AVeriTeC 2023 dev split",
-        "status": "PASS_BOTH_PLATFORMS",
-        "detail": "500 claims; SHA-256 499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300; zero warnings."
-      },
-      {
-        "name": "AVeriTeC 2023 train split",
-        "status": "PASS_WITH_TWO_PRESERVED_SOURCE_WARNINGS",
-        "detail": "3,068 claims; SHA-256 ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c; blank question at claim 438/question 2 and blank claim at 1948 preserved and reported."
-      },
-      {
-        "name": "Official FEVER 2025 Drive folder listing",
-        "status": "PASS_BOTH_PLATFORMS",
-        "detail": "Exactly one test JSON candidate test_2025.json (file ID 1nmFqCWJ--bXCgmV0aVU9H6JuOZsDWPaW) and one knowledge-store ZIP candidate identified."
-      },
-      {
-        "name": "gdown 7.0.1 CLI",
-        "status": "PASS_BOTH_PLATFORMS",
-        "detail": "Pinned gdown 7.0.1 used for official folder listing and test-file download."
-      },
-      {
-        "name": "FEVER 2025 blind-test download and schema validation",
-        "status": "PASS_BOTH_PLATFORMS",
-        "detail": "1,000 claims; unique IDs; all unlabelled; zero data-quality warnings; 422,135 bytes; SHA-256 d442cfaa65a68528c38fc932ca718ea2f176fea96ccff2f7260a921893430b19."
-      },
-      {
-        "name": "FEVER 2025 knowledge-store archive",
-        "status": "PASS_NOT_DOWNLOADED",
-        "detail": "The separate ZIP candidate was inventoried only; not downloaded or extracted."
-      },
-      {
-        "name": "Receipt-only artifacts and cleanup",
-        "status": "PASS_BOTH_PLATFORMS",
-        "detail": "Ubuntu artifact 18108403956 (SHA-256 9739b4e9a2f08a64201f8e2cbd35ab914f5cc4383710064d8c3833330fd851ff); Windows artifact 18107473917 (SHA-256 b20529967cdb4e6c3517fbb610740ba0aaa364f4710c6b030dc75d89d4f2b7af). Dataset bytes removed; receipts only retained."
-      },
-      {
-        "name": "PRIME ten-field bundle validator",
-        "status": "PASS_STRUCTURAL_ONLY",
-        "detail": "Synthetic fixtures validate schema and coverage only; record generation, canonical hash recomputation, signatures, registry resolution and independent source readback remain NOT_TESTED."
-      },
-      {
-        "name": "PRIME runtime prediction generation",
+        "name": "Exact pull-request head checkout",
         "status": "NOT_TESTED",
-        "detail": "The adapter consumes caller-supplied predictions; no PRIME runtime prediction output is connected."
+        "detail": "Workflow now checks out github.event.pull_request.head.sha; exact-head run pending."
       },
       {
-        "name": "Official AVeriTeC 2023 score",
-        "status": "NOT_CALCULATED",
-        "detail": "No PRIME predictions or official scorer result."
+        "name": "PR #206 candidate downloader parser and WhatIf",
+        "status": "NOT_TESTED",
+        "detail": "Must run against exact PR #206 head after workflow PR merges and PR #206 receives a new push."
       },
       {
-        "name": "Official FEVER 2025 Ev2R score",
-        "status": "NOT_CALCULATED",
-        "detail": "Dataset integrity validation is not official benchmark execution."
+        "name": "FEVER 2025 list-only",
+        "status": "NOT_TESTED",
+        "detail": "Isolated gdown 7.0.1 virtual environment; exact official folder listing; no dataset bytes downloaded in this substep."
       },
       {
-        "name": "VERIFIED1 and production qualification",
-        "status": "NOT_QUALIFIED",
-        "detail": "This work does not satisfy PRIME's promotion gates."
+        "name": "FEVER 2025 explicit-file download and strict validation",
+        "status": "NOT_TESTED",
+        "detail": "Explicit file ID; 1,000-claim strict validation; metadata-only receipts retained; dataset bytes removed from runner."
+      },
+      {
+        "name": "Dataset terms and handling",
+        "status": "NOT_TESTED",
+        "detail": "Receipt must say dataset terms NOT_VERIFIED, owner non-commercial approval, redistribution PROHIBITED, no dataset copies committed."
       }
     ],
-    "latest_run": {
-      "id": 52436636447,
-      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52436636447",
-      "head_sha": "d4413f4cd63d11b6ad15ce7faa230b8f54649c3a",
-      "tests": 50,
-      "platforms": {
-        "ubuntu": "PASS",
-        "windows": "PASS"
-      },
-      "source_dependency_commit": "ddffce0ad00c321d88ae9f982ec90e98a09c2b2c",
-      "source_dependency_merge_commit": "543a2a25e37063274e8d38c7220f8763f87ba474"
-    },
-    "repository_change_control": {
-      "status": "PASS",
-      "run_id": 52436636451,
-      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52436636451",
-      "tested_head": "d4413f4cd63d11b6ad15ce7faa230b8f54649c3a",
-      "detail": "Exact-head PR change-control passed after Item009 companion status was corrected to the supported value UPDATED."
-    },
-    "base_alignment": {
-      "main_head_merged": "543a2a25e37063274e8d38c7220f8763f87ba474",
-      "previous_merge_base": "858b70f250e1da731d749a8a1cbddb606412c673",
-      "merge_method": "NON_FORCE_TWO_PARENT_MERGE_COMMIT",
-      "expected_post_merge_base": "543a2a25e37063274e8d38c7220f8763f87ba474",
-      "purpose": "Align Item009 change-control manifest to current main after Item012 follow-up PR #204 merged."
-    },
-    "previous_successful_run": {
-      "id": 52436407624,
-      "result": "PASS",
-      "tests": 50,
-      "platforms": {
-        "ubuntu": "PASS",
-        "windows": "PASS"
-      },
-      "tested_pr_head": "b6bb9d2360a49175baa9b3e212c9dc8b7a4b5591",
-      "item012_source_commit": "ddffce0ad00c321d88ae9f982ec90e98a09c2b2c",
-      "note": "Earlier exact-head run; latest is 52436636447."
-    }
+    "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE"
   },
   "side_effects": [
-    "Added 29 synthetic unit and negative test methods for the Item012 adapter.",
-    "Added cross-platform GitHub Actions workflow for synthetic tests, CLI smoke and PowerShell parser.",
-    "Corrected Item009 conformance project register.",
-    "No licensed dataset, prediction data or generated output added to Git."
+    "Workflow checks out the exact PR head SHA instead of a separately pinned Item012 baseline.",
+    "gdown 7.0.1 is installed only in an ephemeral runner virtual environment.",
+    "Runs an explicit FEVER 2025 list-only operation before the explicit-file download.",
+    "Strict validation checks the owner-directed NOT_VERIFIED/non-redistribution receipt fields.",
+    "Uploads metadata receipts only and removes dataset bytes and the temporary virtual environment."
   ],
   "limitations": [
-    "The tests and data integrity validation do not establish PRIME runtime correctness or official AVeriTeC score.",
-    "The current main tree contains no PRIME.py entry point or implemented 39-engine runtime; Phase2 remains TEST_ONLY.",
-    "Evidence semantic adequacy is NOT_ASSESSED.",
-    "Official AVeriTeC 2023 score and FEVER 2025 Ev2R score remain NOT_CALCULATED.",
-    "VERIFIED1 and production qualification remain NOT_QUALIFIED.",
-    "The optional PRIME ten-field record-bundle validator is structural only. It does not generate records, recompute canonical record hashes, verify signatures, resolve registries, independently read source artifacts, or authorize MODE 1/VERIFIED1.",
-    "The current main tree contains no PRIME.py entry point or implemented 39-engine runtime; PRIME prediction generation remains NOT_TESTED.",
-    "Item005 follow-up PR #203 remains open draft; the central WHY/log record is not yet merged."
+    "Exact candidate tests have not yet run; workflow PR must be owner-merged and PR #206 must receive a new push.",
+    "Item001 file-register follow-up is required.",
+    "PRIME-generated predictions and semantic evidence adequacy remain NOT_TESTED/NOT_ASSESSED.",
+    "Official benchmark scores remain NOT_CALCULATED; VERIFIED1 and production remain NOT_QUALIFIED."
   ],
   "file_id": "009.35",
   "owner_item": "009",
@@ -343,14 +240,12 @@
   "dataset_receipt_file_id": "009.36",
   "dataset_receipt_path": "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json",
   "pull_request": {
-    "number": 205,
-    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/205",
-    "state": "OPEN",
-    "draft": true,
+    "number": null,
+    "state": "DRAFT_PENDING_OPEN",
     "base": "main",
-    "base_sha": "543a2a25e37063274e8d38c7220f8763f87ba474",
+    "base_sha": "4e37e07c16fee970c2f38fee3ad6ae847ee63156",
     "branch": "item/009-semantic-tester",
-    "head_before_manifest_update": "f552e7add16ada0f862d69372e00ae6cbaf3c106"
+    "change_id": "CHG-073"
   },
   "last_change_summary": "Recorded exact-head conformance PASS (run 52436636447) and exact-head change-control PASS (run 52436636451) after correcting the Item009 companion status.",
   "dataset_2025_download": {
@@ -373,5 +268,151 @@
     "commercial_use": "NOT_CLEARED",
     "owner_separate_permission": "ASSERTED; INSTRUMENT_NOT_INDEPENDENTLY_INSPECTED"
   },
-  "tested_pr_head": "d4413f4cd63d11b6ad15ce7faa230b8f54649c3a"
+  "tested_pr_head": "d4413f4cd63d11b6ad15ce7faa230b8f54649c3a",
+  "previous_execution": {
+    "prior_pr205_state": "MERGED",
+    "prior_pr205_head": "249590699c5a5618e245ab52bf2e7f18db58d81a",
+    "prior_merge_commit": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+    "prior_baseline_run": {
+      "id": 52436636447,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52436636447",
+      "head_sha": "d4413f4cd63d11b6ad15ce7faa230b8f54649c3a",
+      "tests": 50,
+      "platforms": {
+        "ubuntu": "PASS",
+        "windows": "PASS"
+      },
+      "source_dependency_commit": "ddffce0ad00c321d88ae9f982ec90e98a09c2b2c",
+      "source_dependency_merge_commit": "543a2a25e37063274e8d38c7220f8763f87ba474"
+    },
+    "prior_validation": {
+      "status": "PASS_50_TESTS_2023_2025_DATA_VALIDATION_BOTH_PLATFORMS; PRIME_RUNTIME_INTEGRATION_PENDING",
+      "checks": [
+        {
+          "name": "Python compile",
+          "status": "PASS_BOTH_PLATFORMS",
+          "detail": "Run 52435647888 on exact Item009 head f552e7."
+        },
+        {
+          "name": "CLI help and bundle flags",
+          "status": "PASS_BOTH_PLATFORMS",
+          "detail": "Top-level CLI, evaluate --prime-record-bundle and export-2025 --prime-record-bundle smoke checks passed."
+        },
+        {
+          "name": "50 synthetic adapter tests",
+          "status": "PASS_BOTH_PLATFORMS",
+          "detail": "50/50 passed on Ubuntu and Windows; zero failures and zero skips."
+        },
+        {
+          "name": "PowerShell 7 parser",
+          "status": "PASS_BOTH_PLATFORMS",
+          "detail": "Item012 evaluation runner and 2025 downloader parsed on Ubuntu and Windows."
+        },
+        {
+          "name": "Downloader WhatIf",
+          "status": "PASS_BOTH_PLATFORMS",
+          "detail": "No-network WhatIf passed on Ubuntu and Windows."
+        },
+        {
+          "name": "AVeriTeC 2023 dev split",
+          "status": "PASS_BOTH_PLATFORMS",
+          "detail": "500 claims; SHA-256 499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300; zero warnings."
+        },
+        {
+          "name": "AVeriTeC 2023 train split",
+          "status": "PASS_WITH_TWO_PRESERVED_SOURCE_WARNINGS",
+          "detail": "3,068 claims; SHA-256 ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c; blank question at claim 438/question 2 and blank claim at 1948 preserved and reported."
+        },
+        {
+          "name": "Official FEVER 2025 Drive folder listing",
+          "status": "PASS_BOTH_PLATFORMS",
+          "detail": "Exactly one test JSON candidate test_2025.json (file ID 1nmFqCWJ--bXCgmV0aVU9H6JuOZsDWPaW) and one knowledge-store ZIP candidate identified."
+        },
+        {
+          "name": "gdown 7.0.1 CLI",
+          "status": "PASS_BOTH_PLATFORMS",
+          "detail": "Pinned gdown 7.0.1 used for official folder listing and test-file download."
+        },
+        {
+          "name": "FEVER 2025 blind-test download and schema validation",
+          "status": "PASS_BOTH_PLATFORMS",
+          "detail": "1,000 claims; unique IDs; all unlabelled; zero data-quality warnings; 422,135 bytes; SHA-256 d442cfaa65a68528c38fc932ca718ea2f176fea96ccff2f7260a921893430b19."
+        },
+        {
+          "name": "FEVER 2025 knowledge-store archive",
+          "status": "PASS_NOT_DOWNLOADED",
+          "detail": "The separate ZIP candidate was inventoried only; not downloaded or extracted."
+        },
+        {
+          "name": "Receipt-only artifacts and cleanup",
+          "status": "PASS_BOTH_PLATFORMS",
+          "detail": "Ubuntu artifact 18108403956 (SHA-256 9739b4e9a2f08a64201f8e2cbd35ab914f5cc4383710064d8c3833330fd851ff); Windows artifact 18107473917 (SHA-256 b20529967cdb4e6c3517fbb610740ba0aaa364f4710c6b030dc75d89d4f2b7af). Dataset bytes removed; receipts only retained."
+        },
+        {
+          "name": "PRIME ten-field bundle validator",
+          "status": "PASS_STRUCTURAL_ONLY",
+          "detail": "Synthetic fixtures validate schema and coverage only; record generation, canonical hash recomputation, signatures, registry resolution and independent source readback remain NOT_TESTED."
+        },
+        {
+          "name": "PRIME runtime prediction generation",
+          "status": "NOT_TESTED",
+          "detail": "The adapter consumes caller-supplied predictions; no PRIME runtime prediction output is connected."
+        },
+        {
+          "name": "Official AVeriTeC 2023 score",
+          "status": "NOT_CALCULATED",
+          "detail": "No PRIME predictions or official scorer result."
+        },
+        {
+          "name": "Official FEVER 2025 Ev2R score",
+          "status": "NOT_CALCULATED",
+          "detail": "Dataset integrity validation is not official benchmark execution."
+        },
+        {
+          "name": "VERIFIED1 and production qualification",
+          "status": "NOT_QUALIFIED",
+          "detail": "This work does not satisfy PRIME's promotion gates."
+        }
+      ],
+      "latest_run": {
+        "id": 52436636447,
+        "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52436636447",
+        "head_sha": "d4413f4cd63d11b6ad15ce7faa230b8f54649c3a",
+        "tests": 50,
+        "platforms": {
+          "ubuntu": "PASS",
+          "windows": "PASS"
+        },
+        "source_dependency_commit": "ddffce0ad00c321d88ae9f982ec90e98a09c2b2c",
+        "source_dependency_merge_commit": "543a2a25e37063274e8d38c7220f8763f87ba474"
+      },
+      "repository_change_control": {
+        "status": "PASS",
+        "run_id": 52436636451,
+        "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52436636451",
+        "tested_head": "d4413f4cd63d11b6ad15ce7faa230b8f54649c3a",
+        "detail": "Exact-head PR change-control passed after Item009 companion status was corrected to the supported value UPDATED."
+      },
+      "base_alignment": {
+        "main_head_merged": "543a2a25e37063274e8d38c7220f8763f87ba474",
+        "previous_merge_base": "858b70f250e1da731d749a8a1cbddb606412c673",
+        "merge_method": "NON_FORCE_TWO_PARENT_MERGE_COMMIT",
+        "expected_post_merge_base": "543a2a25e37063274e8d38c7220f8763f87ba474",
+        "purpose": "Align Item009 change-control manifest to current main after Item012 follow-up PR #204 merged."
+      },
+      "previous_successful_run": {
+        "id": 52436407624,
+        "result": "PASS",
+        "tests": 50,
+        "platforms": {
+          "ubuntu": "PASS",
+          "windows": "PASS"
+        },
+        "tested_pr_head": "b6bb9d2360a49175baa9b3e212c9dc8b7a4b5591",
+        "item012_source_commit": "ddffce0ad00c321d88ae9f982ec90e98a09c2b2c",
+        "note": "Earlier exact-head run; latest is 52436636447."
+      }
+    }
+  },
+  "title_short": "Exact-head AVeriTeC downloader CI"
 }
