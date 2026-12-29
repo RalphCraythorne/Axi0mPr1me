@@ -3399,8 +3399,8 @@
     "pending_new_manifest": "CHG-073 / 001.18; Item001 current-main register refresh",
     "pending_merge_file_count": 0,
     "live_main_baseline": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
-    "pending_item001_manifest_blob_sha": "3ca0b3f3caeea39c92a7af6bb8f51502801b47e1",
-    "pending_item001_manifest_size_bytes": 9601,
+    "pending_item001_manifest_blob_sha": "66912656c3e10fb82b3f92dfd1a46c4cc66feb2a",
+    "pending_item001_manifest_size_bytes": 8983,
     "main_baseline": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
     "baseline_main_sha": "e1c31035b8af897f33ab5953052f0c086e1020a4",
     "base_main_blob_count": 215,
@@ -5169,12 +5169,12 @@
       "owning_item": "001",
       "owning_branch": "work/item-001-chg073-register-refresh-20261229",
       "source_branch": "work/item-001-chg073-register-refresh-20261229",
-      "source_branch_commit": "ef9977384be982353d49bc21b6c1a3fb5daaad0e",
+      "source_branch_commit": "32dfc38490ae6d6d1555af8808c71868ea1688cb",
       "old_main_blob_sha": null,
-      "candidate_blob_sha": "3ca0b3f3caeea39c92a7af6bb8f51502801b47e1",
-      "size_bytes": 9601,
+      "candidate_blob_sha": "66912656c3e10fb82b3f92dfd1a46c4cc66feb2a",
+      "size_bytes": 8983,
       "status": "PR_OPEN_DRAFT",
-      "blob_sha": "3ca0b3f3caeea39c92a7af6bb8f51502801b47e1"
+      "blob_sha": "66912656c3e10fb82b3f92dfd1a46c4cc66feb2a"
     },
     {
       "file_id": "009.37",
@@ -5561,10 +5561,10 @@
       "path_exception": true,
       "change_id": "CHG-073",
       "status": "PR_OPEN_DRAFT",
-      "blob_sha": "3ca0b3f3caeea39c92a7af6bb8f51502801b47e1",
-      "candidate_blob_sha": "3ca0b3f3caeea39c92a7af6bb8f51502801b47e1",
-      "size_bytes": 9601,
-      "source_branch_commit": "ef9977384be982353d49bc21b6c1a3fb5daaad0e"
+      "blob_sha": "66912656c3e10fb82b3f92dfd1a46c4cc66feb2a",
+      "candidate_blob_sha": "66912656c3e10fb82b3f92dfd1a46c4cc66feb2a",
+      "size_bytes": 8983,
+      "source_branch_commit": "32dfc38490ae6d6d1555af8808c71868ea1688cb"
     },
     {
       "file_id": "009.37",
@@ -5779,5 +5779,5 @@
     }
   ],
   "last_change_id": "CHG-073",
-  "last_change_summary": "Read back the final corrected CHG-073 manifest blob and size for file ID 001.18."
+  "last_change_summary": "Update manifest 001.18 read-back after removing unrelated future follow-ups."
 }
