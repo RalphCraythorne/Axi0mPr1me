@@ -195,7 +195,7 @@
       "file_id": "012.25",
       "path": "evidence/change_control/CHG-073-item-012.25-stage1-adapter-hardening.json",
       "purpose": "CHG-073 sub-PR manifest for Stage I AVeriTeC adapter security remediations.",
-      "status": "CHANGE_CONTROL_MANIFEST_PENDING_PR",
+      "status": "CHANGE_CONTROL_MANIFEST_OPEN_DRAFT_PR_215",
       "path_exception": true
     }
   ],
@@ -269,11 +269,13 @@
     "baseline_source_commit": "a1e68fbe1d2cfe53dcad5c13398b7bd84a28053d",
     "baseline_adapter_blob": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
     "baseline_result": "FAIL_3; 60_PASS; 1_SKIP; 64_TOTAL",
-    "remediation_status": "CANDIDATE_NOT_TESTED",
+    "remediation_status": "OPEN_DRAFT_PR_215; CANDIDATE_NOT_TESTED",
     "planned_controls": [
       "HTTPS only; reject loopback/private/reserved IPs and local-only hostnames.",
       "Reject scoring when manifest split is test/blind, regardless of label presence.",
       "Stage receipt and review CSV in a temporary sibling directory and publish with one directory rename."
-    ]
+    ],
+    "pr_number": 215,
+    "pr_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/215"
   }
 }

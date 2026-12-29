@@ -181,8 +181,9 @@
     "Exact-head tests have not yet run on this candidate."
   ],
   "pull_request": {
-    "number": null,
-    "state": "DRAFT_PENDING_OPEN",
+    "number": 215,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/215",
+    "state": "OPEN_DRAFT",
     "base": "main",
     "base_sha": "4e37e07c16fee970c2f38fee3ad6ae847ee63156",
     "branch": "work/averitec-stage1-adapter-hardening-20261229",
