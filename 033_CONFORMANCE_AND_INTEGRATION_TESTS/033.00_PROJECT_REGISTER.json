@@ -27,6 +27,13 @@
       "purpose": "Synthetic unit and negative tests for Item012 AVeriTeC evaluation adapter",
       "status": "IMPLEMENTATION_CANDIDATE_PENDING_PR",
       "path_exception": true
+    },
+    {
+      "file_id": "009.34",
+      "path": ".github/workflows/averitec-adapter.yml",
+      "purpose": "Cross-platform synthetic test, CLI smoke and PowerShell parser workflow for the AVeriTeC adapter",
+      "status": "IMPLEMENTATION_CANDIDATE_PENDING_PR",
+      "path_exception": true
     }
   ],
   "related_registered_files": [
@@ -53,9 +60,11 @@
   ],
   "test_policy": [
     "Use synthetic fixtures for adapter unit tests; do not bundle the licensed AVeriTeC dataset.",
-    "Dataset execution and benchmark runs require the separately recorded OWNER-0004 approval and rights manifest.",
+    "Dataset execution requires OWNER-0004 approval and a rights manifest; owner separately states that additional licence permissions have been granted, but the written permission instrument has not yet been independently inspected.",
     "Evidence semantic adequacy is not inferred from structural field presence.",
-    "Anything not executed remains NOT_TESTED."
+    "Anything not executed remains NOT_TESTED.",
+    "The FEVER 2025 official leaderboard requires CSV columns id,claim,evi,label; the source JSONL remains the full provenance record.",
+    "The official Ev2R metric is not reproduced locally; do not run a published scorer containing embedded credentials."
   ],
-  "status": "PARTIAL — existing test artefacts are registered; AVeriTeC adapter tests are candidate pending PR, independent review and cross-platform execution."
+  "status": "PARTIAL — 009.33 synthetic tests and 009.34 CI workflow are candidates; exact-source CI, independent review and benchmark evaluation remain open."
 }
