@@ -1,0 +1,177 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-048",
+  "project_id": "AXIOMPRIME",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "item/041-repository-automation",
+  "base_commit": "2991b2da6749e9cf8bbac728f358f254d65ed411",
+  "declared_changed_paths": [
+    ".github/workflows/prime-stest-cross-platform.yml",
+    ".github/workflows/repository-change-control.yml",
+    "evidence/change_control/CHG-048-item-041-workflow-and-stest-check-coverage.json"
+  ],
+  "files_read": [
+    ".github/workflows/repository-change-control.yml",
+    ".github/workflows/prime-stest-cross-platform.yml",
+    "002_PROJECT_INSTRUCTIONS/002.05_BRANCH_AND_PR_RULES.md",
+    "002_PROJECT_INSTRUCTIONS/002.06_EVIDENCE_AND_STATUS_RULES.md",
+    "PR #38 workflow diff at exact head 781325e44b167d35b550340aecc1b5b264214db4",
+    "PR #174 candidate change-control workflow",
+    "001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md",
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+    "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json"
+  ],
+  "change_summary": "Item 041-owned CI workflow correction: repair the change-control validator, target current canonical Item 005 register, validate changed-item ownership, run STEST on every PR to main, and use Ubuntu + Windows as the required STEST matrix. macOS is removed from future CI by owner direction dated 2026-12-28. Windows continues to parse the PowerShell 5.1 bootstrap and validate current Item 001 mappings.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "Project history is unchanged; this owner-specific automation change is described in the Item 042 change manifest."
+    },
+    "001": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 001 numbered file changes are included."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "This PR implements existing PR/process authority. The separately requested additions to 002.05 and 002.06 will be submitted on the Item 002 branch."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "No architecture/change-register file is changed; source-change validation is pointed to the current Item 005.01 path."
+    },
+    "006": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item 006 status file is changed."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "Independent review instructions are unchanged."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No independent review record is changed."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No capability or qualification record is changed."
+    },
+    "041": {
+      "status": "UPDATED",
+      "reason": "Both repository GitHub Actions workflows are owned repository automation assets."
+    },
+    "042": {
+      "status": "UPDATED",
+      "reason": "The CHG-048 manifest records the exact workflow changes, validation and limitations."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item003 file or normative requirement is changed by PR #175; complete 17-item companion declaration."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item004 file or normative requirement is changed by PR #175; complete 17-item companion declaration."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item010 file or normative requirement is changed by PR #175; complete 17-item companion declaration."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item011 file or normative requirement is changed by PR #175; complete 17-item companion declaration."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item012 file or normative requirement is changed by PR #175; complete 17-item companion declaration."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item013 file or normative requirement is changed by PR #175; complete 17-item companion declaration."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item014 file or normative requirement is changed by PR #175; complete 17-item companion declaration."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item015 file or normative requirement is changed by PR #175; complete 17-item companion declaration."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item016 file or normative requirement is changed by PR #175; complete 17-item companion declaration."
+    }
+  },
+  "validation": {
+    "embedded_python_source": "PASS_ON_PRIOR_HEAD; RECHECK_AFTER_CURRENT_CHANGE",
+    "yaml_syntax": "PASS_ON_PRIOR_HEAD; RECHECK_AFTER_CURRENT_CHANGE",
+    "repository_change_control": "PENDING_EXACT_NEW_HEAD",
+    "prime_stest_ubuntu": "PENDING_EXACT_NEW_HEAD",
+    "prime_stest_macos": "NOT_REQUIRED_FROM_2026-12-28_OWNER_DIRECTION",
+    "prime_stest_windows": "PENDING_EXACT_NEW_HEAD",
+    "check_names": "PENDING_EXACT_FINAL_HEAD_READBACK",
+    "ruleset": "NOT_CONFIGURED",
+    "non_author_review": "PENDING",
+    "runtime_implementation": "NOT_CHANGED",
+    "production_qualification": "NOT_QUALIFIED",
+    "owner_specific_followups": "DRAFT_LINKED_PR_REQUIREMENTS_ADDED; exact PR links and SHAs required when used.",
+    "prior_candidate_head": {
+      "head_sha": "69236c7137c215c35d8d5b961d1942cd0da41601",
+      "repository_change_control_run_id": 52219876974,
+      "repository_change_control": "SUCCESS",
+      "prime_stest_run_id": 52219876968,
+      "prime_stest_platform_jobs": {
+        "ubuntu": {
+          "job_id": 161483044023,
+          "conclusion": "SUCCESS",
+          "unit_tests": 51,
+          "scope": "TEST_ONLY harness/schema/catalogue/lifecycle/receipt/menu checks"
+        },
+        "macos": {
+          "job_id": 161483043564,
+          "conclusion": "SUCCESS",
+          "unit_tests": 51,
+          "scope": "TEST_ONLY harness/schema/catalogue/lifecycle/receipt/menu checks"
+        },
+        "windows": {
+          "job_id": 161483043985,
+          "conclusion": "SUCCESS",
+          "unit_tests": 51,
+          "powershell_51_parser": "PASS",
+          "scope": "TEST_ONLY harness/schema/catalogue/lifecycle/receipt/menu checks"
+        }
+      },
+      "runtime_adapter_execution": "NOT_RUN",
+      "live_prime_runtime_qualification": "NOT_QUALIFIED"
+    },
+    "windows_current_item001_register_check": "UPDATED; PENDING_EXACT_NEW_HEAD",
+    "runtime_adapter_execution": "NOT_TESTED",
+    "runtime_qualification": "NOT_QUALIFIED",
+    "required_future_platforms": [
+      "ubuntu-latest",
+      "windows-latest"
+    ],
+    "macOS_policy": "NOT_REQUIRED_FROM_2026-12-28_OWNER_DIRECTION",
+    "historical_previous_run_note": "The earlier candidate head 69236c7137c215c35d8d5b961d1942cd0da41601 was tested on Ubuntu, macOS and Windows. Those results remain historical evidence for that exact head only; macOS is not part of future required CI.",
+    "main_base_refreshed": "2991b2da6749e9cf8bbac728f358f254d65ed411",
+    "branch_alignment": "MAIN_MERGED_NON_FORCE_TWO_PARENT_COMMIT",
+    "exact_head_revalidation": "PENDING_AFTER_BRANCH_UPDATE"
+  },
+  "side_effects": [
+    "Corrects indentation of the dynamic changed-item companion-record validator.",
+    "Detects root NNN_ and nested NNN.FF items, maps workflow files to 041 and change manifests to 042.",
+    "Requires the current 005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md path for implementation-source changes.",
+    "Removes the STEST pull_request path filters while retaining the main target and workflow_dispatch.",
+    "Allows mandatory cross-owner register/history/change-record updates to be tracked as linked owner-specific follow-up PRs, preserving the one-owner-item PR rule.",
+    "Removes macos-latest from the active STEST matrix; future STEST checks run only on ubuntu-latest and windows-latest.",
+    "Merged live main into Item041 branch with a non-force two-parent commit; retained main workflow triggers and dynamic-base logic while carrying forward PR #175 changed-item and linked-register-follow-up validation."
+  ],
+  "limitations": [
+    "Only PR #38's STEST workflow file is replayed; its obsolete Item 001/006 document edits and manifest are not copied.",
+    "Main ruleset 30653722 still has no required status checks and zero required approvals; this PR does not change it.",
+    "The pull_request change-control run executes the base-branch workflow. The changed workflow source itself must be syntax-checked separately.",
+    "No merge, deletion, tag creation, runtime implementation or production qualification is included.",
+    "A numbered/code PR that relies on a follow-up entry remains pending until the linked owner PR is merged and its registers are read back; the change-control check does not claim that a not-yet-merged follow-up is complete.",
+    "macOS is outside the required platform matrix from 2026-12-28 by owner direction; no future macOS STEST job is expected."
+  ]
+}

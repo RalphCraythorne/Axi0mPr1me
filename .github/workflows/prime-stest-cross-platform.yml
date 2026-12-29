@@ -3,16 +3,6 @@ name: PRIME STEST cross-platform checks
 on:
   pull_request:
     branches: [main]
-    paths:
-      - "030_PRIME_STEST_SUITE_BOOTSTRAP.ps1"
-      - "031_PRIME_STEST_SUITE_MSSV2.py"
-      - "032_PRIME_STEST_CATALOGUE_MSSV2.json"
-      - "033_PRIME_STEST_RECEIPT_VERIFIER_MSSV2.py"
-      - "034_PRIME_STEST_SUITE_README_MSSV2.md"
-      - "035_PRIME_STEST_UNIT_TESTS_MSSV2.py"
-      - "036_PRIME_STEST_FIXTURE_ADAPTERS_MSSV2.py"
-      - "037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py"
-      - ".github/workflows/prime-stest-cross-platform.yml"
   workflow_dispatch:
 
 permissions:
@@ -25,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest, windows-latest]
+        os: [ubuntu-latest, windows-latest]
         python-version: ["3.11"]
     steps:
       - name: Check out source
@@ -51,14 +41,77 @@ jobs:
             $parseErrors | ForEach-Object { Write-Error $_.Message }
             throw 'PowerShell 5.1 parser rejected the bootstrap script.'
           }
-          $item001 = Get-Content -LiteralPath (Join-Path $env:GITHUB_WORKSPACE '001_NUMBERING_AND_NAMING_STANDARD.md') -Raw
-          $match = [regex]::Match($item001, '(?im)^\*\*Next available number:\*\*\s*(\d{3})')
-          if (-not $match.Success) { throw 'Dynamic next-number field was not found in Item 001.' }
-          foreach ($required in @('030_PRIME_STEST_SUITE_BOOTSTRAP.ps1', '031_PRIME_STEST_SUITE_MSSV2.py', '037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py')) {
-            if ($item001 -notmatch [regex]::Escape($required)) { throw "Item 001 does not register required STEST file: $required" }
+          $item001Path = Join-Path $env:GITHUB_WORKSPACE '001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md'
+          $fileRegisterPath = Join-Path $env:GITHUB_WORKSPACE '001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json'
+          $branchRegisterPath = Join-Path $env:GITHUB_WORKSPACE '001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json'
+          foreach ($requiredPath in @($item001Path, $fileRegisterPath, $branchRegisterPath)) {
+            if (-not (Test-Path -LiteralPath $requiredPath -PathType Leaf)) {
+              throw "Canonical Item 001 register file is missing: $requiredPath"
+            }
           }
-          Write-Output ('POWERSHELL_51_PARSE=PASS')
-          Write-Output ('DYNAMIC_ITEM001_NEXT_NUMBER=' + $match.Groups[1].Value)
+          $fileRegister = Get-Content -LiteralPath $fileRegisterPath -Raw | ConvertFrom-Json
+          $branchRegister = Get-Content -LiteralPath $branchRegisterPath -Raw | ConvertFrom-Json
+          $requiredFiles = @(
+            @{ FileId = '034.01'; Path = '030_PRIME_STEST_SUITE_BOOTSTRAP.ps1' },
+            @{ FileId = '034.02'; Path = '031_PRIME_STEST_SUITE_MSSV2.py' },
+            @{ FileId = '034.03'; Path = '032_PRIME_STEST_CATALOGUE_MSSV2.json' },
+            @{ FileId = '034.04'; Path = '033_PRIME_STEST_RECEIPT_VERIFIER_MSSV2.py' },
+            @{ FileId = '034.05'; Path = '034_PRIME_STEST_SUITE_README_MSSV2.md' },
+            @{ FileId = '034.06'; Path = '035_PRIME_STEST_UNIT_TESTS_MSSV2.py' },
+            @{ FileId = '034.07'; Path = '036_PRIME_STEST_FIXTURE_ADAPTERS_MSSV2.py' },
+            @{ FileId = '034.08'; Path = '037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py' }
+          )
+          foreach ($requiredFile in $requiredFiles) {
+            $matches = @($fileRegister.current_tree_files | Where-Object { $_.file_id -eq $requiredFile.FileId })
+            if ($matches.Count -ne 1) { throw "Item 001 must register exactly one $($requiredFile.FileId) file." }
+            if ($matches[0].path -ne $requiredFile.Path) {
+              throw "Item 001 maps $($requiredFile.FileId) to '$($matches[0].path)', expected '$($requiredFile.Path)'."
+            }
+          }
+          $item034Branch = @($branchRegister.current_branches | Where-Object { $_.name -eq 'item/034-stest-suite' })
+          if ($item034Branch.Count -ne 1) { throw 'Item 001 must register exactly one permanent Item 034 branch.' }
+          Write-Output 'POWERSHELL_51_PARSE=PASS'
+          Write-Output 'CANONICAL_ITEM001_REGISTER_PATHS=PASS'
+          Write-Output 'STEST_FILE_ID_AND_PATH_MAPPING=PASS'
+          Write-Output ('ITEM034_BRANCH_HEAD=' + $item034Branch[0].head_sha)
+      - name: Validate repository change-control workflow source
+        shell: bash
+        run: |
+          python -m pip install --disable-pip-version-check PyYAML
+          python - <<'PY'
+          import ast
+          import re
+          import textwrap
+          from pathlib import Path
+          import yaml
+
+          workflow_path = Path(".github/workflows/repository-change-control.yml")
+          workflow_text = workflow_path.read_text(encoding="utf-8")
+          if "006_CHANGE_AND_WHY_REGISTER.md" in workflow_text:
+              raise SystemExit("Obsolete Item 006 register path remains")
+          if "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md" not in workflow_text:
+              raise SystemExit("Canonical Item 005 register path missing")
+
+          lines = workflow_text.splitlines()
+          start = next((i for i, line in enumerate(lines) if line.strip() == "python - <<'PY'"), None)
+          if start is None:
+              raise SystemExit("Embedded change-control Python block not found")
+          end = next((i for i in range(start + 1, len(lines)) if lines[i].strip() == "PY"), None)
+          if end is None:
+              raise SystemExit("Embedded change-control Python terminator not found")
+          embedded = textwrap.dedent("\n".join(lines[start + 1:end]))
+          ast.parse(embedded)
+
+          yaml.safe_load(workflow_text)
+          assert re.match(r"^(\d{3})_", "001_SAMPLE.md")
+          assert re.search(r"/(\d{3})\.(\d{2,3})_", "001_MASTER_REGISTER/001.02_SAMPLE.json")
+          assert 'register_followups = data.get("register_followups", {})' in workflow_text
+          assert 'FOLLOW_UP_PR_REQUIRED' in workflow_text
+          print("CHANGE_CONTROL_YAML_PARSE=PASS")
+          print("CHANGE_CONTROL_EMBEDDED_PYTHON_AST=PASS")
+          print("NUMBERED_PATH_MATCHER_SELF_TEST=PASS")
+          print("CURRENT_ITEM_005_PATH=PASS")
+          PY
       - name: Run bounded harness self-test
         run: python -B 031_PRIME_STEST_SUITE_MSSV2.py self-test --out-root "${{ runner.temp }}/prime-stest-self-test"
       - name: Preserve bounded self-test evidence
