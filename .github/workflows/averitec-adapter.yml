@@ -12,6 +12,7 @@ on:
       - "src/axiompr1me/averitec_cli.py"
       - "tests/test_averitec_adapter.py"
       - "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1"
+      - "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1"
       - ".github/workflows/averitec-adapter.yml"
   push:
     branches: [main]
@@ -20,6 +21,7 @@ on:
       - "src/axiompr1me/averitec_cli.py"
       - "tests/test_averitec_adapter.py"
       - "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1"
+      - "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1"
       - ".github/workflows/averitec-adapter.yml"
 
 permissions:
@@ -80,12 +82,18 @@ jobs:
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
-          $script = Join-Path $env:GITHUB_WORKSPACE '031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1'
-          $tokens = $null
-          $errors = $null
-          [System.Management.Automation.Language.Parser]::ParseFile($script, [ref]$tokens, [ref]$errors) | Out-Null
-          if ($errors.Count -gt 0) {
-            $errors | ForEach-Object { Write-Error $_.Message }
-            throw 'PowerShell parser rejected the AVeriTeC runner.'
+          $scripts = @(
+            '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1',
+            '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1'
+          )
+          foreach ($relative in $scripts) {
+            $script = Join-Path $env:GITHUB_WORKSPACE $relative
+            $tokens = $null
+            $errors = $null
+            [System.Management.Automation.Language.Parser]::ParseFile($script, [ref]$tokens, [ref]$errors) | Out-Null
+            if ($errors.Count -gt 0) {
+              $errors | ForEach-Object { Write-Error "$relative : $($_.Message)" }
+              throw "PowerShell parser rejected $relative."
+            }
+            Write-Output "AVERITEC_POWERSHELL_PARSE_PASS=$relative"
           }
-          Write-Output 'AVERITEC_POWERSHELL_PARSE=PASS'
