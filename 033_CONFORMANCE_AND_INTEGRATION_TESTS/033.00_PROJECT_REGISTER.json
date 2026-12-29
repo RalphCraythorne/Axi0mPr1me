@@ -34,6 +34,12 @@
       "purpose": "Cross-platform synthetic test, CLI smoke and PowerShell parser workflow for the AVeriTeC adapter",
       "status": "IMPLEMENTATION_CANDIDATE_PENDING_PR",
       "path_exception": true
+    },
+    {
+      "file_id": "009.35",
+      "path": "evidence/change_control/CHG-073-item-009-averitec-tests.json",
+      "purpose": "CHG-073 Item009 change-control manifest for AVeriTeC synthetic tests and CI workflow.",
+      "status": "CHANGE_CONTROL_MANIFEST_PENDING_PR"
     }
   ],
   "related_registered_files": [
