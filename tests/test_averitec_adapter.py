@@ -503,5 +503,46 @@ class AVeriTeCAdapterTests(unittest.TestCase):
 
 
 
+
+    def test_official_blank_claim_is_preserved_but_not_scored_or_exported(self):
+        self.dataset_path.write_text(json.dumps([{
+            "claim": "",
+            "label": "Supported",
+            "questions": [],
+        }]), encoding="utf-8")
+        dataset = load_dataset(self.dataset_path)
+        self.assertEqual(
+            dataset.data_quality_warnings,
+            ("BLANK_CLAIM_TEXT:claim_index=0",),
+        )
+        manifest = create_manifest(
+            dataset,
+            split="train",
+            dataset_release="synthetic-blank-claim-fixture",
+            source_commit=SOURCE_COMMIT,
+        )
+        self.assertEqual(manifest["data_quality_warning_count"], 1)
+        manifest_path = self.root / "blank-claim.manifest.json"
+        manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+        validate_manifest(dataset, manifest_path, accept_noncommercial=True)
+        prediction_path = self.root / "blank-claim-predictions.json"
+        prediction_path.write_text(json.dumps([{
+            "pred_label": "Supported",
+            "evidence": [{
+                "question": "Q?",
+                "answer": "A.",
+                "url": "https://example.org",
+            }],
+        }]), encoding="utf-8")
+        predictions, predictions_hash = load_predictions(prediction_path, dataset)
+        with self.assertRaisesRegex(AVeriTeCError, "blank claim"):
+            write_fever2025_submission(
+                dataset, predictions, self.root / "blank-claim-submission.csv"
+            )
+        with self.assertRaisesRegex(AVeriTeCError, "blank claim"):
+            evaluate(dataset, predictions, predictions_hash, manifest)
+
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
