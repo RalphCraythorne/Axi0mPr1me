@@ -42,12 +42,12 @@
       "reason": "Records the owner's explicit Stage H execution authorization and rights-evidence boundary in the Item006 master TODO."
     },
     "007": {
-      "status": "NOT_AFFECTED",
-      "reason": "No file or normative requirement owned by this item is changed by this Item006 owner-authorization update."
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Item001.01 assigns runtime record model/serialization/dispatcher/engines to Item007; its project-register and implementation migration remain separate."
     },
     "008": {
-      "status": "NOT_AFFECTED",
-      "reason": "No file or normative requirement owned by this item is changed by this Item006 owner-authorization update."
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Item001.01 assigns ARC ORC lifecycle/recovery to Item008; its project-register and implementation migration remain separate."
     },
     "009": {
       "status": "NOT_AFFECTED",
@@ -125,6 +125,11 @@
         "name": "linked Stage H adapter and dataset execution",
         "status": "PASS_WITH_SCOPE_LIMITS",
         "detail": "Separate Item009 run 52432101448 passed 32 synthetic tests, compile, CLI, PowerShell parser/WhatIf and pinned 2023 train/dev integrity validation on Windows and Ubuntu. This governance-only Item006 PR did not download dataset files; it records the linked evidence."
+      },
+      {
+        "name": "17-item ownership crosswalk",
+        "status": "PASS",
+        "detail": "Corrected TODO-0048/49/51/53/54/55/57 to match Item001.01; no implementation or branch ownership was silently reassigned."
       }
     ]
   },
@@ -139,7 +144,8 @@
     "This records the owner's statement; it is not itself a rights-holder licence instrument.",
     "Commercial-use permission remains unverified until the instrument and scope are inspected.",
     "Stage H execution may proceed under the published non-commercial licence with explicit acceptance and external data isolation.",
-    "Owner authorization does not waive the MSSV seven-gate promotion protocol or independent production qualification."
+    "Owner authorization does not waive the MSSV seven-gate promotion protocol or independent production qualification.",
+    "The legacy 007_APPLICATION_CORE and 008_RECORD_MODEL project-register files still require migration to the current Item007/Item008 owners; this PR only corrects the master TODO references."
   ],
   "owner_authorization": {
     "date": "2026-12-29",
@@ -178,5 +184,5 @@
     "verified1": "NOT_QUALIFIED",
     "production": "NOT_QUALIFIED"
   },
-  "candidate_branch_head": "bf8c1170c79769c24c5472e196795ffe1b521b4b"
+  "candidate_branch_head": "986245bdb1b529bba0ff9d8f9d694f6f308dc2bb"
 }
