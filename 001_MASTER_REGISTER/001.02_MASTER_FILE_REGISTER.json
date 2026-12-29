@@ -4,13 +4,13 @@
   "version_state": "single canonical target register; no parallel versioned documents",
   "baseline": {
     "branch": "main",
-    "commit": "715765dcf4237d66e6916d69ba91266f1724f589",
-    "tree": "dee3e3a4046cf131d1d85f8e68c4511fb141a6e0",
+    "commit": "2e07ef97afaff63ce16815c047791e742b01d752",
+    "tree": "2e07ef97afaff63ce16815c047791e742b01d752",
     "recursive_tree_complete": true,
-    "tree_entry_count": 262,
-    "blob_count": 197,
-    "branch_ref_count": 100,
-    "unique_branch_tip_count": 89
+    "tree_entry_count": 267,
+    "blob_count": 200,
+    "branch_ref_count": 102,
+    "unique_branch_tip_count": 90
   },
   "numbering": {
     "main_item": "NNN (000–016)",
@@ -1045,19 +1045,19 @@
       "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
     }
   ],
-  "register_state": "PR1_CANDIDATE_REGISTER_REFRESH; MAIN_715765_BASELINE_197_BLOBS_AND_100_REFS; THREE_NEW_FILES_PENDING_PR1_MERGE; CHG071_PROVISIONAL_PENDING_IN_PR189",
+  "register_state": "PR1_MERGED_AND_READBACK_VERIFIED; PR2_CANDIDATE_ALLOCATIONS_RECORDED_PENDING_OWNER_TESTS_AND_MERGE",
   "live_main_snapshot": {
     "branch": "main",
-    "commit": "715765dcf4237d66e6916d69ba91266f1724f589",
-    "tree_sha": "dee3e3a4046cf131d1d85f8e68c4511fb141a6e0",
+    "commit": "2e07ef97afaff63ce16815c047791e742b01d752",
+    "tree_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
     "recursive_tree_complete": true,
-    "tree_entry_count": 262,
-    "blob_count": 197,
-    "main_head_sha": "715765dcf4237d66e6916d69ba91266f1724f589",
-    "branch_ref_count": 100,
-    "unique_branch_tip_count": 89,
-    "captured_at_utc": "2026-12-28T23:40:24.055Z",
-    "readback": "GITHUB_COMMIT_TREE_AND_RECURSIVE_TREE_READBACK; ALL_197_REGISTER_ROWS_MATCH_PATH_BLOB_SHA_AND_SIZE"
+    "tree_entry_count": 267,
+    "blob_count": 200,
+    "main_head_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
+    "branch_ref_count": 102,
+    "unique_branch_tip_count": 90,
+    "captured_at_utc": "2026-12-29T00:00:00.000Z",
+    "readback": "GITHUB_MAIN_BRANCH_AND_RECURSIVE_TREE_READBACK; PR195 MERGE COMMIT AND THREE NEW BLOBS INCLUDED"
   },
   "current_tree_files": [
     {
@@ -1203,7 +1203,7 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": null,
-      "size_bytes": 183705,
+      "size_bytes": 195485,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Self-hash excluded; candidate register blob identity is recorded by GitHub tree read-back.",
       "blob_sha_status": "SELF_HASH_EXCLUDED"
@@ -2762,6 +2762,16 @@
       "next_action": "PR A manifest; CHG-069 allocation pending Item005 decision in PR #189."
     },
     {
+      "path": "evidence/change_control/CHG-071-item-007-prime-menu-router.json",
+      "file_id": "007.09",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "blob_sha": "aeb87e38572006a573d5672e43f7205564b2bf0f",
+      "size_bytes": 12134,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "PR195 merged; exact path/blob SHA/size read back from main."
+    },
+    {
       "path": "evidence/phase1/PHASE1_PYTEST_LOG.txt",
       "file_id": "009.23",
       "owning_item": "009",
@@ -2870,6 +2880,16 @@
       "size_bytes": 13832,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
+    },
+    {
+      "path": "menu_router_tests/router/test_router.py",
+      "file_id": "009.32",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "blob_sha": "4d3a25b0af7377f7cebc8f0999a8e32af876a99e",
+      "size_bytes": 12376,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "PR195 merged; exact path/blob SHA/size read back from main."
     },
     {
       "path": "phase2-testonly/pyproject.toml",
@@ -3071,6 +3091,16 @@
       "path_exception": true
     },
     {
+      "path": "src/axiompr1me/router.py",
+      "file_id": "007.08",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "blob_sha": "e7741a6c279987f95bde76f42b5ed47c0e0778e1",
+      "size_bytes": 16516,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "PR195 merged; exact path/blob SHA/size read back from main."
+    },
+    {
       "path": "src/axiompr1me/selfcheck.py",
       "file_id": "012.09",
       "owning_item": "012",
@@ -3093,7 +3123,7 @@
       "path_exception": true
     }
   ],
-  "canonical_file_count": 197,
+  "canonical_file_count": 200,
   "legacy_source_file_count": 162,
   "all_live_blobs_accounted": true,
   "validation": {
@@ -3190,15 +3220,15 @@
     "item004_pending_file_map_count": 5,
     "item004_pending_file_map_status": "PENDING_ITEM004_PR_AND_MAIN_READBACK",
     "chg062_manifest_id": "001.12",
-    "snapshot_main_sha": "715765dcf4237d66e6916d69ba91266f1724f589",
-    "snapshot_tree_sha": "dee3e3a4046cf131d1d85f8e68c4511fb141a6e0",
-    "snapshot_blob_count": 197,
-    "current_file_records": 197,
+    "snapshot_main_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
+    "snapshot_tree_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
+    "snapshot_blob_count": 200,
+    "current_file_records": 200,
     "unregistered_main_blob_count": 0,
     "stale_current_file_records": 0,
-    "stage": "PR1_CANDIDATE_AFTER_PR194_MAIN_READBACK",
+    "stage": "PR2_CANDIDATE_AFTER_PR195_MERGE_READBACK",
     "pending_new_manifest": "CHG-071 / 007.09; PROVISIONAL_PENDING_ITEM005_ALLOCATION_IN_PR_189",
-    "pending_merge_file_count": 3,
+    "pending_merge_file_count": 7,
     "live_main_baseline": "715765dcf4237d66e6916d69ba91266f1724f589",
     "pending_item001_manifest_blob_sha": "e7e304f9a718656c4de9a60f09e008d4a42479f2",
     "pending_item001_manifest_size_bytes": 9632,
@@ -3238,32 +3268,65 @@
     "candidate_file_ids_unique": true,
     "candidate_fixed_path_ids_reserved": true,
     "current_pr1": {
-      "working_branch": "work/item-007/prime-menu-router-20261229",
-      "base_commit": "715765dcf4237d66e6916d69ba91266f1724f589",
-      "change_id": "CHG-071",
-      "manifest_file_id": "007.09",
-      "router_file_id": "007.08",
-      "router_test_file_id": "009.32",
-      "state": "PR195_OPEN_SECURITY_REMEDIATION; EXACT_HEAD_CHANGE_CONTROL_PENDING",
-      "chg_allocation_status": "PROVISIONAL_PENDING_ITEM005_ALLOCATION_IN_PR_189",
-      "python_tests": "16 dedicated router tests PASS on local remediation working copy (log SHA-256 d59ea015e97fa5ffa8fde75cb594575f375e976e534c73fda8837bf48ab264d3); local working-copy source blobs differ from pushed exact-head blobs, so exact-head Python tests remain NOT_TESTED pending Windows and Ubuntu reruns.",
-      "router_unit_test_functions": 16,
-      "prerequisite_evidence_forgery_gap": "FIXED IN PR195 WORKING BRANCH; trusted verifier required; fail-closed when missing/rejected.",
-      "exact_head_python_tests": "NOT_TESTED",
-      "test_count": 16,
-      "router_remote_blob_sha": "e7741a6c279987f95bde76f42b5ed47c0e0778e1",
-      "router_test_remote_blob_sha": "4d3a25b0af7377f7cebc8f0999a8e32af876a99e",
-      "router_working_copy_blob_sha": {
-        "router": "6ccab30f71bc401893cd8f69732f5c6aac8efc86",
-        "tests": "f085b8ade3748013f7b25032052cf6bbdc4ec606"
+      "pr_number": 195,
+      "head_sha": "ca593fed6d24f73244cd7643e334c88f5be1af15",
+      "merge_commit_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
+      "merge_state": "MERGED_OWNER_AUTHORISED_AND_GITHUB_READBACK_VERIFIED",
+      "owner_windows_exact_head": {
+        "status": "PASS_OWNER_ACCEPTED_MANUAL_RUN",
+        "tested_sha": "ca593fed6d24f73244cd7643e334c88f5be1af15",
+        "root_pytest": "43 passed",
+        "root_exit": 0,
+        "router_pytest": "16 passed",
+        "router_exit": 0,
+        "powershell": "7.6.11",
+        "python": "py -3.11",
+        "log_path": "Z:\\_AUDIT_OUT\\runs\\pr195_ca593fed_manual.log",
+        "log_sha256": "44019E99064941A7CE56BC25D1E8CB64E78F28CB56AC0F157FC43CD21BCE096E",
+        "phase2": "NOT_TESTED",
+        "ubuntu": "NOT_TESTED",
+        "limitation": "Manual run accepted by owner for exact PR head; Chat4 runner was not used."
       },
-      "change_control": "PENDING_EXACT_PR_HEAD_WORKFLOW"
+      "owner_windows_first_attempt": {
+        "status": "NOT_VALID_FOR_PR195_EXACT_HEAD",
+        "actual_head": "41693eea0bba473610bf390916b05260764b6687",
+        "root_pytest": "43 passed",
+        "root_exit": 0,
+        "router_pytest": "14 passed",
+        "router_exit": 0,
+        "log_sha256": "463E019F57B8646E85C264D7160921A42E1C6C1E71961E50CC7EE5D82BF05774",
+        "reason": "Checkout failed; old HEAD remained in the worktree."
+      }
     },
     "chg071_allocation": {
       "change_id": "CHG-071",
       "status": "PROVISIONAL_PENDING_ITEM005_ALLOCATION_IN_PR_189",
       "allocator_pr": 189,
       "item005_modified": false
+    },
+    "current_pr2": {
+      "working_branch": "work/item-015/project-program-menus-20261229",
+      "base_commit": "2e07ef97afaff63ce16815c047791e742b01d752",
+      "change_id": "CHG-072",
+      "manifest_file_id": "015.05",
+      "allocated_ids": [
+        "015.03",
+        "015.04",
+        "009.33",
+        "009.34",
+        "009.35"
+      ],
+      "modified_existing_id": "012.04",
+      "code_files": [
+        "src/axiompr1me/menus/project_menu.py",
+        "src/axiompr1me/menus/program_menu.py",
+        "src/axiompr1me/cli.py"
+      ],
+      "tests": "NOT_TESTED",
+      "menu_suite_expected_collected": 37,
+      "menu_suite_actual_collected": "NOT_TESTED",
+      "change_control": "PENDING_EXACT_PR2_HEAD_WORKFLOW",
+      "merge": "PENDING_OWNER_WINDOWS_OVERALL_PASS"
     }
   },
   "fixed_path_exceptions": [
@@ -3398,6 +3461,36 @@
       "path": "evidence/change_control/CHG-071-item-007-prime-menu-router.json",
       "owning_item": "007",
       "reason": "Fixed-path PR1 change-control manifest."
+    },
+    {
+      "file_id": "015.03",
+      "path": "src/axiompr1me/menus/project_menu.py",
+      "owning_item": "015",
+      "reason": "Menu implementation remains inside the existing installed application package; no menus/__init__.py is created."
+    },
+    {
+      "file_id": "015.04",
+      "path": "src/axiompr1me/menus/program_menu.py",
+      "owning_item": "015",
+      "reason": "Menu implementation remains inside the existing installed application package; no menus/__init__.py is created."
+    },
+    {
+      "file_id": "009.33",
+      "path": "menu_router_tests/menu/test_menu.py",
+      "owning_item": "009",
+      "reason": "Dedicated menu tests remain outside root tests/ discovery."
+    },
+    {
+      "file_id": "009.34",
+      "path": "menu_router_tests/menu/009.34_RUN_MENU_TESTS.ps1",
+      "owning_item": "009",
+      "reason": "Windows runner is placed beside the dedicated menu suite, outside root tests/."
+    },
+    {
+      "file_id": "009.35",
+      "path": "menu_router_tests/menu/009.35_RUN_MENU_TESTS.sh",
+      "owning_item": "009",
+      "reason": "Ubuntu runner is placed beside the dedicated menu suite, outside root tests/."
     }
   ],
   "canonical_and_source_file_ids_assigned": false,
@@ -4535,12 +4628,12 @@
     {
       "file_id": "001.02",
       "path": "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
-      "old_main_blob_sha": "90d2b919db4bb2c7cdc0f84db196a226544c5cd9",
+      "old_main_blob_sha": "a4a811efe4234571bd4b2d34e1b20c17f18e57c1",
       "candidate_blob_sha": null,
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "candidate_source_branch": "work/item-007/prime-menu-router-20261229",
-      "status": "PENDING_PR1_MERGE; SELF_HASH_EXCLUDED"
+      "source_branch": "work/item-015/project-program-menus-20261229",
+      "status": "PENDING_PR2_MERGE; SELF_HASH_EXCLUDED"
     }
   ],
   "pending_pr_file_mappings": [
@@ -4549,36 +4642,72 @@
       "path": "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "source_branch": "work/item-007/prime-menu-router-20261229",
-      "status": "PENDING_PR1_MERGE; SELF_HASH_EXCLUDED",
-      "purpose": "Refresh main baseline after PR194 and register the three new PR1 files."
+      "source_branch": "work/item-015/project-program-menus-20261229",
+      "status": "PENDING_PR2_MERGE; SELF_HASH_EXCLUDED",
+      "purpose": "Refresh live main snapshot after PR195 and add PR2 file/CLI mappings."
     },
     {
-      "file_id": "007.08",
-      "path": "src/axiompr1me/router.py",
-      "owning_item": "007",
-      "owning_branch": "item/007-prime-runtime-core",
-      "source_branch": "work/item-007/prime-menu-router-20261229",
-      "status": "PENDING_PR1_MERGE",
-      "purpose": "Shared registered-operation router."
+      "file_id": "015.03",
+      "path": "src/axiompr1me/menus/project_menu.py",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "source_branch": "work/item-015/project-program-menus-20261229",
+      "status": "PENDING_PR2_MERGE",
+      "purpose": "Project Menu UI/navigation."
     },
     {
-      "file_id": "009.32",
-      "path": "menu_router_tests/router/test_router.py",
+      "file_id": "015.04",
+      "path": "src/axiompr1me/menus/program_menu.py",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "source_branch": "work/item-015/project-program-menus-20261229",
+      "status": "PENDING_PR2_MERGE",
+      "purpose": "Program Menu and three read-only operations."
+    },
+    {
+      "file_id": "012.04",
+      "path": "src/axiompr1me/cli.py",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "source_branch": "work/item-015/project-program-menus-20261229",
+      "status": "UPDATE_PENDING_PR2_MERGE",
+      "purpose": "Minimal interactive no-command Project Menu startup; existing direct commands preserved."
+    },
+    {
+      "file_id": "009.33",
+      "path": "menu_router_tests/menu/test_menu.py",
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
-      "source_branch": "work/item-007/prime-menu-router-20261229",
-      "status": "PENDING_PR1_MERGE",
-      "purpose": "Sixteen router unit tests covering route contracts, evidence scope and forged-PASS rejection."
+      "source_branch": "work/item-015/project-program-menus-20261229",
+      "status": "PENDING_PR2_MERGE",
+      "purpose": "Menu and CLI test suite with 24 ordinary functions and 13 parametrised status cases."
     },
     {
-      "file_id": "007.09",
-      "path": "evidence/change_control/CHG-071-item-007-prime-menu-router.json",
-      "owning_item": "007",
-      "owning_branch": "item/007-prime-runtime-core",
-      "source_branch": "work/item-007/prime-menu-router-20261229",
-      "status": "PENDING_PR1_MERGE; CHG_ALLOCATION_PENDING_IN_PR189",
-      "purpose": "PR1 active change-control manifest."
+      "file_id": "009.34",
+      "path": "menu_router_tests/menu/009.34_RUN_MENU_TESTS.ps1",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "source_branch": "work/item-015/project-program-menus-20261229",
+      "status": "PENDING_PR2_MERGE",
+      "purpose": "Chat4 Windows exact-head installed-package runner."
+    },
+    {
+      "file_id": "009.35",
+      "path": "menu_router_tests/menu/009.35_RUN_MENU_TESTS.sh",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "source_branch": "work/item-015/project-program-menus-20261229",
+      "status": "PENDING_PR2_MERGE",
+      "purpose": "Chat4 Ubuntu exact-head installed-package runner."
+    },
+    {
+      "file_id": "015.05",
+      "path": "evidence/change_control/CHG-072-item-015-project-program-menus.json",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "source_branch": "work/item-015/project-program-menus-20261229",
+      "status": "PENDING_PR2_MERGE; CHG_ALLOCATION_PROVISIONAL_PENDING_PR189",
+      "purpose": "PR2 change-control manifest."
     }
   ],
   "reserved_file_allocations": [
@@ -4649,7 +4778,7 @@
       "owning_branch": "item/007-prime-runtime-core",
       "purpose": "Shared registered-operation router; fixed Python module path.",
       "path_exception": true,
-      "status": "RESERVED_PENDING_PR1_MERGE"
+      "status": "CURRENT_MAIN_READBACK_VERIFIED"
     },
     {
       "file_id": "009.32",
@@ -4658,7 +4787,7 @@
       "owning_branch": "item/009-semantic-tester",
       "purpose": "Dedicated router test suite outside root tests/ discovery.",
       "path_exception": true,
-      "status": "RESERVED_PENDING_PR1_MERGE"
+      "status": "CURRENT_MAIN_READBACK_VERIFIED"
     },
     {
       "file_id": "007.09",
@@ -4668,43 +4797,132 @@
       "purpose": "Item007 PR1 change-control manifest.",
       "change_id": "CHG-071",
       "path_exception": true,
-      "status": "RESERVED_PENDING_PR1_MERGE; CHG_ALLOCATION_PENDING_IN_PR189"
+      "status": "CURRENT_MAIN_READBACK_VERIFIED"
+    },
+    {
+      "file_id": "015.03",
+      "path": "src/axiompr1me/menus/project_menu.py",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "Project Menu UI and navigation.",
+      "status": "RESERVED_PENDING_PR2_MERGE"
+    },
+    {
+      "file_id": "015.04",
+      "path": "src/axiompr1me/menus/program_menu.py",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "Program Menu and three read-only operations.",
+      "status": "RESERVED_PENDING_PR2_MERGE"
+    },
+    {
+      "file_id": "015.05",
+      "path": "evidence/change_control/CHG-072-item-015-project-program-menus.json",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "PR2 change-control manifest; CHG-072 provisional pending PR189.",
+      "change_id": "CHG-072",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_PR2_MERGE; CHG_ALLOCATION_PROVISIONAL_PENDING_PR189"
+    },
+    {
+      "file_id": "009.33",
+      "path": "menu_router_tests/menu/test_menu.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Menu and CLI test suite.",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_PR2_MERGE"
+    },
+    {
+      "file_id": "009.34",
+      "path": "menu_router_tests/menu/009.34_RUN_MENU_TESTS.ps1",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Windows installed-package test runner.",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_PR2_MERGE"
+    },
+    {
+      "file_id": "009.35",
+      "path": "menu_router_tests/menu/009.35_RUN_MENU_TESTS.sh",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Ubuntu installed-package test runner.",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_PR2_MERGE"
     }
   ],
   "pending_merge_files": [
     {
-      "file_id": "007.08",
-      "path": "src/axiompr1me/router.py",
-      "blob_sha": "e7741a6c279987f95bde76f42b5ed47c0e0778e1",
-      "size_bytes": 16516,
-      "owning_item": "007",
-      "owning_branch": "item/007-prime-runtime-core",
-      "source_pr": "PR1_PENDING_OPEN",
-      "source_branch": "work/item-007/prime-menu-router-20261229",
-      "status": "NEW_FILE_PENDING_PR1_MERGE"
+      "file_id": "015.03",
+      "path": "src/axiompr1me/menus/project_menu.py",
+      "blob_sha": "4a6f65a71252861691fdda3a99ef46f3a5a68448",
+      "size_bytes": 2413,
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "source_pr": "PR2_PENDING",
+      "status": "NEW_FILE_PENDING_PR2_MERGE"
     },
     {
-      "file_id": "009.32",
-      "path": "menu_router_tests/router/test_router.py",
-      "blob_sha": "4d3a25b0af7377f7cebc8f0999a8e32af876a99e",
-      "size_bytes": 12376,
+      "file_id": "015.04",
+      "path": "src/axiompr1me/menus/program_menu.py",
+      "blob_sha": "06786ca9f097752ef8ee3be08022efe80a856d46",
+      "size_bytes": 7782,
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "source_pr": "PR2_PENDING",
+      "status": "NEW_FILE_PENDING_PR2_MERGE"
+    },
+    {
+      "file_id": "009.33",
+      "path": "menu_router_tests/menu/test_menu.py",
+      "blob_sha": "8a33e58ec97956d315ee291cd4cec0f7963f7b71",
+      "size_bytes": 11766,
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
-      "source_pr": "PR1_PENDING_OPEN",
-      "source_branch": "work/item-007/prime-menu-router-20261229",
-      "status": "NEW_FILE_PENDING_PR1_MERGE"
+      "source_pr": "PR2_PENDING",
+      "status": "NEW_FILE_PENDING_PR2_MERGE"
     },
     {
-      "file_id": "007.09",
-      "path": "evidence/change_control/CHG-071-item-007-prime-menu-router.json",
-      "blob_sha": "b8ad6813a27f9d7bd3f4e726fa0ad4f3ea4b03ba",
-      "size_bytes": 11067,
-      "owning_item": "007",
-      "owning_branch": "item/007-prime-runtime-core",
-      "source_pr": "PR1_PENDING_OPEN",
-      "source_branch": "work/item-007/prime-menu-router-20261229",
-      "change_id": "CHG-071",
-      "status": "NEW_FILE_PENDING_PR1_MERGE; CHG_ALLOCATION_PENDING_IN_PR189"
+      "file_id": "009.34",
+      "path": "menu_router_tests/menu/009.34_RUN_MENU_TESTS.ps1",
+      "blob_sha": "3c4631183cbf2e7edd7fb0e4e7f7f36b2761e8ea",
+      "size_bytes": 18431,
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "source_pr": "PR2_PENDING",
+      "status": "NEW_FILE_PENDING_PR2_MERGE"
+    },
+    {
+      "file_id": "009.35",
+      "path": "menu_router_tests/menu/009.35_RUN_MENU_TESTS.sh",
+      "blob_sha": "a860ddfbe62aca63aa8f6ac65bb1b7c845b8452e",
+      "size_bytes": 13810,
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "source_pr": "PR2_PENDING",
+      "status": "NEW_FILE_PENDING_PR2_MERGE"
+    },
+    {
+      "file_id": "012.04",
+      "path": "src/axiompr1me/cli.py",
+      "blob_sha": "0525dfd68cada77b15b6ac2b60775e65e9e4cc0b",
+      "size_bytes": 5257,
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "source_pr": "PR2_PENDING",
+      "status": "UPDATED_FILE_PENDING_PR2_MERGE"
+    },
+    {
+      "file_id": "015.05",
+      "path": "evidence/change_control/CHG-072-item-015-project-program-menus.json",
+      "blob_sha": "87a476cd567369c8c721619e5810ccf9bfdf0e44",
+      "size_bytes": 15028,
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "source_pr": "PR2_PENDING",
+      "status": "NEW_FILE_PENDING_PR2_MERGE"
     }
   ],
   "pending_source_retirements": [
@@ -4861,5 +5079,61 @@
     }
   ],
   "last_change_id": "CHG-071",
-  "last_change_summary": "PR1 shared PRIME operation router with fail-closed independent prerequisite evidence authenticity verification; CHG-071 remains provisional pending PR189."
+  "last_change_summary": "PR2 candidate: Project/Program Menu, minimal CLI hook, menu suite and Chat4 installed-package runners; CHG-072 provisional pending Item005 allocator reconciliation in PR189.",
+  "pending_merge_file_count": 7,
+  "file_records": {
+    "015.03": {
+      "path": "src/axiompr1me/menus/project_menu.py",
+      "blob_sha": "4a6f65a71252861691fdda3a99ef46f3a5a68448",
+      "size_bytes": 2413,
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "path_exception": true
+    },
+    "015.04": {
+      "path": "src/axiompr1me/menus/program_menu.py",
+      "blob_sha": "06786ca9f097752ef8ee3be08022efe80a856d46",
+      "size_bytes": 7782,
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "path_exception": true
+    },
+    "009.33": {
+      "path": "menu_router_tests/menu/test_menu.py",
+      "blob_sha": "8a33e58ec97956d315ee291cd4cec0f7963f7b71",
+      "size_bytes": 11766,
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "path_exception": true
+    },
+    "009.34": {
+      "path": "menu_router_tests/menu/009.34_RUN_MENU_TESTS.ps1",
+      "blob_sha": "3c4631183cbf2e7edd7fb0e4e7f7f36b2761e8ea",
+      "size_bytes": 18431,
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester"
+    },
+    "009.35": {
+      "path": "menu_router_tests/menu/009.35_RUN_MENU_TESTS.sh",
+      "blob_sha": "a860ddfbe62aca63aa8f6ac65bb1b7c845b8452e",
+      "size_bytes": 13810,
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester"
+    },
+    "012.04": {
+      "path": "src/axiompr1me/cli.py",
+      "blob_sha": "0525dfd68cada77b15b6ac2b60775e65e9e4cc0b",
+      "size_bytes": 5257,
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "status": "UPDATED_FILE_PENDING_PR2"
+    },
+    "015.05": {
+      "path": "evidence/change_control/CHG-072-item-015-project-program-menus.json",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "path_exception": true,
+      "self_hash_excluded": true
+    }
+  }
 }
