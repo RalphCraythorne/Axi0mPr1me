@@ -1172,3 +1172,17 @@ The published dataset licence is CC BY-NC 4.0. The owner states separate permiss
 ### Governance state
 
 The Item005 central change-control PR and linked Item001, Item006, Item009 and Item012 PRs remain open. This entry records verified adapter/data-integrity evidence only; it does not claim a merge, PRIME runtime qualification or production release.
+
+ 
+### CHG-073 publication addendum — post-merge Item005 record
+
+**Date:** 2026-12-29  
+**Prior Item005 PR:** #189 — merged at 2026-12-29T02:26:48Z.  
+**Follow-up PR:** #203 — https://github.com/RalphCraythorne/Axi0mPr1me/pull/203 (draft; not merged).  
+**Current main base:** 2b4359d13ac64f39e4ad36d1cbe711374e88f30b.  
+**Item005 merge commit:** ba665b530b481580e37913c8cd3ad5d58e6db02b.  
+**Repository change-control:** PASS — run 52433976788.
+
+PR #189 had already merged before the final CHG-073 WHY/log updates. Those updates were therefore published as a separate post-merge Item005 follow-up PR #203, not represented as changes to the closed PR #189. The permanent Item005 branch was aligned to current main using a non-force two-parent merge; no main-branch write or force-push was performed. The active CHG-073 manifest now declares the exact six-path diff against the current main base.
+
+The latest Item009 conformance evidence remains run 52432977002: 50/50 synthetic tests PASS on Windows and Ubuntu; official train/dev integrity validation PASS; optional PRIME ten-field bundle validation PASS_STRUCTURAL_ONLY. PRIME runtime, official benchmark scores, semantic evidence adequacy, VERIFIED1 and production remain NOT_TESTED / NOT_CALCULATED / NOT_ASSESSED / NOT_QUALIFIED as applicable.
