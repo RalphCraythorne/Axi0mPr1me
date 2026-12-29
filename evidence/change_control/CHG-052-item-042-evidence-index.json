@@ -1,0 +1,185 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-052",
+  "project_id": "AXIOMPRIME",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "item/042-evidence-records-correction",
+  "base_commit": "4e37e07c16fee970c2f38fee3ad6ae847ee63156",
+  "declared_changed_paths": [
+    "042_EVIDENCE_RECORDS/042.00_PROJECT_REGISTER.json",
+    "042_EVIDENCE_RECORDS/042.022_CHANGE_AND_CI_EVIDENCE_INDEX.json",
+    "evidence/change_control/CHG-052-item-042-evidence-index.json"
+  ],
+  "files_read": [
+    "PR #173–#179 metadata, exact current heads and workflow runs",
+    "PR review submissions for #38, #39, #175–#179",
+    "ruleset 30653722 read-back",
+    "Item001 branch and legacy source inventory in PR #176",
+    "PR #178 final exact head 90e53ff0bce5f6ac5f78b60e1c548889d6bf8212 and successful check run 52252218585",
+    "PR #179 pre-manifest-refresh exact head 22548110cf3bf75028ebb815fca8f898bcb889c4 and successful check run 52252257857",
+    "PR #178 final Item006 TODO update exact head 7a040bc9d46d6fa56d17e8916ff9b1249e6113e2; change-control run 52252479904 SUCCESS"
+  ],
+  "change_summary": "Add and refresh one Item042 evidence index covering exact PR heads and CI results, the current 84-ref repository inventory, review/author status, ruleset read-back, legacy-source inventory and unresolved limitations. Future required STEST platforms are Ubuntu and Windows only; macOS is excluded by owner direction. The new evidence index has unique file ID 042.022; existing source ID 042.001 is not reused. The evidence index's exact blob SHA is recorded in the pending Item001 mapping as 042.022.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No project history or foundation files changed."
+    },
+    "001": {
+      "status": "NOT_AFFECTED",
+      "reason": "The Item001 register is not changed in this Item042 PR; PR #176 is the linked register follow-up after the new evidence file's exact blob is known."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "Project instructions are unchanged in this Item042 evidence PR."
+    },
+    "005": {
+      "status": "NOT_AFFECTED",
+      "reason": "Decision register is maintained in separate Item005 PR #177."
+    },
+    "006": {
+      "status": "NOT_AFFECTED",
+      "reason": "TODO/capability updates are maintained in separate Item006 PR #178."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No runtime implementation changed."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No review submission changed."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No qualification record changed."
+    },
+    "042": {
+      "status": "UPDATED",
+      "reason": "Adds a unique Item042 evidence index and updates its project register."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item003 source file or normative requirement is modified by PR #179; complete 17-item companion-record declaration."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item004 source file or normative requirement is modified by PR #179; complete 17-item companion-record declaration."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item010 source file or normative requirement is modified by PR #179; complete 17-item companion-record declaration."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item011 source file or normative requirement is modified by PR #179; complete 17-item companion-record declaration."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item012 source file or normative requirement is modified by PR #179; complete 17-item companion-record declaration."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item013 source file or normative requirement is modified by PR #179; complete 17-item companion-record declaration."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item014 source file or normative requirement is modified by PR #179; complete 17-item companion-record declaration."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item015 source file or normative requirement is modified by PR #179; complete 17-item companion-record declaration."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item016 source file or normative requirement is modified by PR #179; complete 17-item companion-record declaration."
+    }
+  },
+  "register_followups": {
+    "001": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/176",
+      "branch": "item/001-master-register-correction",
+      "head_sha": "ede913f0a84b35dd5fb9065be432c837ccdc8868"
+    }
+  },
+  "validation": {
+    "evidence_rows": 8,
+    "exact_final_heads_recorded": true,
+    "ci_results_exact_head_only": true,
+    "all_new_pr_authors": "RalphCraythorne",
+    "non_author_reviews": 0,
+    "ruleset": "FAIL_MISCONFIGURED_WRITE_BLOCKED",
+    "branch_deletions": 0,
+    "archive_tags_created": 0,
+    "specification_ratified": false,
+    "linked_register_followups": {
+      "001": {
+        "pr_number": 176,
+        "branch": "item/001-master-register-correction",
+        "head_sha": "ede913f0a84b35dd5fb9065be432c837ccdc8868",
+        "status": "OPEN_PENDING_MERGE"
+      }
+    },
+    "branch_refs": 84,
+    "permanent_item_branches": 43,
+    "temporary_correction_branches": 4,
+    "future_required_stest_platforms": [
+      "ubuntu-latest",
+      "windows-latest"
+    ],
+    "macos_stest": "NOT_REQUIRED_FROM_2026-12-28_OWNER_DIRECTION",
+    "pr175_exact_head": "f1d80feff001aad25f0d4fe814a942116b9b75f9",
+    "pr175_change_control": "SUCCESS",
+    "pr175_stest": {
+      "run_id": 52251088304,
+      "ubuntu_job": {
+        "job_id": 161582296338,
+        "conclusion": "SUCCESS"
+      },
+      "windows_job": {
+        "job_id": 161582295953,
+        "conclusion": "SUCCESS"
+      },
+      "macos_job": "NOT_EMITTED_BY_CURRENT_MATRIX"
+    },
+    "current_correction_prs_change_control": "SUCCESS_ON_EXACT_HEADS_PR175_TO_PR179_AS_OF_2026-12-28",
+    "pr177_head": "e13c4a5753dfccb672bf392d1ee1285cce043c7f",
+    "pr177_change_control": "SUCCESS",
+    "pr178_head": "7a040bc9d46d6fa56d17e8916ff9b1249e6113e2",
+    "pr178_change_control": "SUCCESS",
+    "pr179_pre_index_update_head": "0c1c352d0a12bdfd09ef8398c039368d213e2d0c",
+    "pr179_pre_index_update_change_control": "SUCCESS",
+    "pr176_head": "ede913f0a84b35dd5fb9065be432c837ccdc8868",
+    "pr176_change_control": "PENDING_EXACT_HEAD_CI",
+    "new_evidence_index": {
+      "file_id": "042.022",
+      "path": "042_EVIDENCE_RECORDS/042.022_CHANGE_AND_CI_EVIDENCE_INDEX.json",
+      "blob_sha": "619dc9a2d44434e3492a5a8b7ae6932aedfa64bd",
+      "status": "PENDING_REGISTER_FOLLOWUP_AND_PR_MERGE"
+    },
+    "pr176_change_control_run": 52252179174,
+    "pr178_change_control_run": 52252479904,
+    "pr179_pre_manifest_refresh_head": "22548110cf3bf75028ebb815fca8f898bcb889c4",
+    "pr179_pre_manifest_refresh_change_control_run": 52252257857,
+    "pr179_pre_manifest_refresh_change_control": "SUCCESS",
+    "main_base_refreshed": "4e37e07c16fee970c2f38fee3ad6ae847ee63156",
+    "manifest_base_source": "GIT_MERGE_BASE_ORIGIN_MAIN_TO_SUBMITTED_HEAD",
+    "branch_alignment": "MAIN_MERGED_NON_FORCE_TWO_PARENT_COMMIT",
+    "exact_head_revalidation": "PENDING_WORKFLOW_DISPATCH"
+  },
+  "side_effects": [
+    "Creates one Item042 evidence index and records exact CI and review states.",
+    "Records PR #173 historical FAIL and PR #174 superseded close.",
+    "Records exact archive-tag target inventory and the current inability to create tags.",
+    "Merged live main into Item042 evidence correction branch using a non-force two-parent commit; PR-event change-control remains subject to its stale BASE_SHA limitation, so exact-head validation is also requested through the existing workflow_dispatch trigger."
+  ],
+  "limitations": [
+    "PR #173 remains merged despite its required check failure; that failure is not reclassified.",
+    "PRs #175–#179 are owner-authored by RalphCraythorne and require a non-author reviewer; the connected write identity cannot self-approve.",
+    "The current exact-head change-control checks on PRs #175–#179 pass. PR #175 STEST passes on Ubuntu and Windows only; macOS is not in the future required matrix.",
+    "Ruleset changes and annotated tag creation are blocked by missing write capabilities in this connection.",
+    "No PR from this correction sequence has been merged; no old branch has been deleted; no archive tag has been created.",
+    "003.01 remains DRAFT / NOT_RATIFIED."
+  ]
+}

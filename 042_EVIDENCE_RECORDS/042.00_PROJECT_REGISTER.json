@@ -25,7 +25,13 @@
       "filename": "evidence/windows/009.31_WINDOWS_PHASE1_PHASE2_BASELINE_RECEIPT.md",
       "path_exception": true,
       "status": "ADDED_IN_THIS_PR"
+    },
+    {
+      "file_id": "042.022",
+      "filename": "042.022_CHANGE_AND_CI_EVIDENCE_INDEX.json",
+      "path_exception": false,
+      "status": "DRAFT_EVIDENCE_INDEX"
     }
   ],
-  "status": "UPDATED — CHG-067 Windows-only TEST_ONLY baseline receipt recorded; Phase 1 43-test lineage and Phase 2 hash-locked requirements evidence recorded; Ubuntu NOT_TESTED; qualification NOT_QUALIFIED."
+  "status": "UPDATED — CHG-067 Windows-only TEST_ONLY baseline receipt recorded; Phase 1 43-test lineage and Phase 2 hash-locked requirements evidence recorded; Ubuntu NOT_TESTED; qualification NOT_QUALIFIED. The Item009 branch adds 042.022_CHANGE_AND_CI_EVIDENCE_INDEX.json and CHG-052 metadata; the index remains NOT_OWNER_REVIEWED and requires independent owner review."
 }
