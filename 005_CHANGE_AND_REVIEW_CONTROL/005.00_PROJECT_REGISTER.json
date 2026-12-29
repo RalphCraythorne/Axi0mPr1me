@@ -48,13 +48,13 @@
     },
     {
       "file_id": "005.34",
-      "filename": "CHG-073-item-005-why-register.json",
-      "path": "evidence/change_control/CHG-073-item-005-why-register.json",
+      "filename": "CHG-075-item-005-why-register.json",
+      "path": "evidence/change_control/CHG-075-item-005-why-register.json",
       "path_exception": true,
-      "status": "ACTIVE_PR_CHANGE_CONTROL_MANIFEST"
+      "status": "ACTIVE_PR_CHANGE_CONTROL_MANIFEST; CHG-075"
     }
   ],
-  "status": "CHG-073_POST_MERGE_WHY_AND_APPEND_ONLY_LOG_RECONCILED; PR207_OPEN_DRAFT; PR205_AND_PR206_OPEN_DRAFT; EXACT_HEAD_CHANGE_CONTROL_PENDING",
+  "status": "CHG-075_ITEM005_POST_MERGE_WHY_AND_ALLOCATOR_RECONCILIATION; PR207_OPEN_DRAFT; EXACT_HEAD_CHANGE_CONTROL_PENDING; INDEPENDENT_REVIEW_PENDING",
   "legacy_source_files": [
     {
       "file_id": "005.12",
@@ -76,8 +76,8 @@
     "legacy_decision_source_path": "docs/phase2/OPEN_DECISION_REGISTER.csv",
     "legacy_decision_source_file_id": "005.12",
     "chg050_manifest_file_id": "005.07",
-    "chg073_manifest_file_id": "005.34",
-    "note": "The historical filename 005.01_CHANGE_AND_WHY_REGISTER.md is retained; the current global file ID is 005.04. The Item001 master register is authoritative for IDs."
+    "note": "The historical filename 005.01_CHANGE_AND_WHY_REGISTER.md is retained; the current global file ID is 005.04. The Item001 master register is authoritative for IDs. CHG-075 is the Item005 follow-up; CHG-073 remains allocated to Item012/PR #198, with PR #206 as a sub-PR.",
+    "chg075_manifest_file_id": "005.34"
   },
   "execution_evidence": {
     "change_id": "CHG-073",

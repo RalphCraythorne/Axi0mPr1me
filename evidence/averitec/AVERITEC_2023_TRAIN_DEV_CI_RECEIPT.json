@@ -1,0 +1,307 @@
+{
+  "schema_id": "AXIOMPRIME-AVERITEC-TRAIN-DEV-CI-RECEIPT",
+  "schema_version": "1.0.0",
+  "file_id": "009.36",
+  "change_id": "CHG-073",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "pull_request": {
+    "number": 205,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/205",
+    "state": "OPEN",
+    "draft": true,
+    "base": "main",
+    "base_sha": "543a2a25e37063274e8d38c7220f8763f87ba474",
+    "branch": "item/009-semantic-tester",
+    "head": "f552e7add16ada0f862d69372e00ae6cbaf3c106"
+  },
+  "workflow": {
+    "name": "AVeriTeC adapter conformance",
+    "run_id": 52435647888,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52435647888",
+    "conclusion": "success",
+    "event": "pull_request",
+    "tested_pr_head": "f552e7add16ada0f862d69372e00ae6cbaf3c106",
+    "workflow_blob_sha": "a72c4283d8b589c9a06895b87d55c984388e7629",
+    "item012_source_commit": "ddffce0ad00c321d88ae9f982ec90e98a09c2b2c",
+    "item012_merge_commit": "543a2a25e37063274e8d38c7220f8763f87ba474",
+    "item012_source_blob_sha": "d438b832a965e0a600ecee85e3d532804bcc02cb",
+    "test_file_blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
+    "item012_cli_blob_sha": "e36a12a0aa9f3e17a98ce36f22c5c9fd192557b6"
+  },
+  "verification": {
+    "operating_systems": {
+      "ubuntu_latest": {
+        "status": "PASS",
+        "job_id": 162205919148
+      },
+      "windows_latest": {
+        "status": "PASS",
+        "job_id": 162205919500
+      }
+    },
+    "synthetic_tests": {
+      "count": 50,
+      "ubuntu": "PASS",
+      "windows": "PASS",
+      "failures": 0,
+      "skipped": 0
+    },
+    "python_compile": {
+      "ubuntu": "PASS",
+      "windows": "PASS"
+    },
+    "cli_help_smoke": {
+      "base": "PASS",
+      "evaluate_prime_record_bundle_flag": "PASS",
+      "export_2025_prime_record_bundle_flag": "PASS",
+      "ubuntu": "PASS",
+      "windows": "PASS"
+    },
+    "powershell7_parser": {
+      "evaluation_runner": {
+        "ubuntu": "PASS",
+        "windows": "PASS"
+      },
+      "dataset_downloader": {
+        "ubuntu": "PASS",
+        "windows": "PASS"
+      }
+    },
+    "downloader_whatif": {
+      "ubuntu": "PASS",
+      "windows": "PASS"
+    },
+    "real_dataset_download_and_validation": {
+      "dev": {
+        "status": "PASS",
+        "claims": 500,
+        "source_commit": "7c62d1ec8df3fb560d6efe2b85fa191135636f81",
+        "source_git_blob_sha1": "40974243267f395dc583d805d10f043812419249",
+        "size_bytes": 1785475,
+        "sha256": "499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300",
+        "data_quality_warning_count": 0
+      },
+      "train": {
+        "status": "PASS_WITH_TWO_PRESERVED_SOURCE_WARNINGS",
+        "claims": 3068,
+        "source_commit": "7c62d1ec8df3fb560d6efe2b85fa191135636f81",
+        "source_git_blob_sha1": "0f190e115cf2ee23416e8a539c8d6ac043d7cc83",
+        "size_bytes": 10184813,
+        "sha256": "ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c",
+        "data_quality_warning_count": 2,
+        "data_quality_warnings": [
+          "BLANK_QUESTION_TEXT:claim_index=438:question_index=2",
+          "BLANK_CLAIM_TEXT:claim_index=1948"
+        ]
+      },
+      "fever_2025": {
+        "status": "PASS_BOTH_PLATFORMS",
+        "source_folder_id": "1DzcJogH3592Ibv19uFWUI84FpbL7NCcC",
+        "source_file_id": "1nmFqCWJ--bXCgmV0aVU9H6JuOZsDWPaW",
+        "source_file_name": "test_2025.json",
+        "gdown_version": "7.0.1",
+        "claims": 1000,
+        "claim_ids_unique": true,
+        "label_presence": "ALL_UNLABELLED",
+        "size_bytes": 422135,
+        "sha256": "d442cfaa65a68528c38fc932ca718ea2f176fea96ccff2f7260a921893430b19",
+        "data_quality_warning_count": 0,
+        "source_checksum_status": "NOT_PUBLISHED; LOCAL_SHA256_RECORDED",
+        "knowledge_store_zip_candidate_id": "1XhoVymkmEaHynTlXHxlgA057ib8V5Hp-",
+        "knowledge_store_download_status": "NOT_DOWNLOADED"
+      }
+    },
+    "cross_platform_sha256_match": {
+      "averitec_2023": true,
+      "fever_2025": true
+    },
+    "dataset_files_removed_from_runners": true,
+    "dataset_files_committed_to_git": false,
+    "receipts_only_artifacts": true,
+    "prime_record_bundle_validator": {
+      "status": "PASS_STRUCTURAL_ONLY_ON_SYNTHETIC_FIXTURES",
+      "test_methods": 15,
+      "cli_evaluate": "PASS",
+      "cli_export_2025": "PASS",
+      "record_generation": "NOT_IMPLEMENTED",
+      "record_hash_recomputation": "NOT_TESTED",
+      "signature_verification": "NOT_TESTED",
+      "registry_resolution": "NOT_TESTED",
+      "source_artifact_independent_readback": "NOT_TESTED",
+      "mode1_promotion": "BLOCKED",
+      "production_qualification": "NOT_QUALIFIED"
+    }
+  },
+  "artifacts": [
+    {
+      "id": 18108403956,
+      "name": "averitec-2023-2025-data-verification-receipts-ubuntu-latest",
+      "size_bytes": 5891,
+      "zip_sha256": "9739b4e9a2f08a64201f8e2cbd35ab914f5cc4383710064d8c3833330fd851ff",
+      "contents": "Receipt/listing/adapter manifest JSON only; dataset bytes removed."
+    },
+    {
+      "id": 18107473917,
+      "name": "averitec-2023-2025-data-verification-receipts-windows-latest",
+      "size_bytes": 5911,
+      "zip_sha256": "b20529967cdb4e6c3517fbb610740ba0aaa364f4710c6b030dc75d89d4f2b7af",
+      "contents": "Receipt/listing/adapter manifest JSON only; dataset bytes removed."
+    }
+  ],
+  "rights": {
+    "dataset_license": "CC-BY-NC-4.0",
+    "noncommercial_acceptance": true,
+    "commercial_use": "NOT_CLEARED",
+    "owner_separate_permission": "OWNER_ASSERTED; INSTRUMENT_NOT_INCLUDED_OR_INDEPENDENTLY_INSPECTED",
+    "knowledge_store": "NOT_DOWNLOADED"
+  },
+  "limits": {
+    "prime_predictions": "NOT_SUPPLIED",
+    "semantic_evidence_adequacy": "NOT_ASSESSED",
+    "official_averitec_2023_score": "NOT_CALCULATED",
+    "official_fever_2025_ev2r_score": "NOT_CALCULATED",
+    "verified1": "NOT_QUALIFIED",
+    "production": "NOT_QUALIFIED",
+    "record_generation": "NOT_IMPLEMENTED",
+    "record_hash_recomputation": "NOT_TESTED",
+    "signature_verification": "NOT_TESTED",
+    "registry_resolution": "NOT_TESTED",
+    "source_artifact_independent_readback": "NOT_TESTED"
+  },
+  "latest_successful_rerun": {
+    "workflow": {
+      "name": "AVeriTeC adapter conformance",
+      "run_id": 52435647888,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52435647888",
+      "conclusion": "success",
+      "event": "pull_request",
+      "tested_pr_head": "f552e7add16ada0f862d69372e00ae6cbaf3c106",
+      "workflow_blob_sha": "a72c4283d8b589c9a06895b87d55c984388e7629",
+      "item012_source_commit": "ddffce0ad00c321d88ae9f982ec90e98a09c2b2c",
+      "item012_merge_commit": "543a2a25e37063274e8d38c7220f8763f87ba474",
+      "item012_source_blob_sha": "d438b832a965e0a600ecee85e3d532804bcc02cb",
+      "test_file_blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
+      "item012_cli_blob_sha": "e36a12a0aa9f3e17a98ce36f22c5c9fd192557b6"
+    },
+    "verification": {
+      "operating_systems": {
+        "ubuntu_latest": {
+          "status": "PASS",
+          "job_id": 162205919148
+        },
+        "windows_latest": {
+          "status": "PASS",
+          "job_id": 162205919500
+        }
+      },
+      "synthetic_tests": {
+        "count": 50,
+        "ubuntu": "PASS",
+        "windows": "PASS",
+        "failures": 0,
+        "skipped": 0
+      },
+      "python_compile": {
+        "ubuntu": "PASS",
+        "windows": "PASS"
+      },
+      "cli_help_smoke": {
+        "base": "PASS",
+        "evaluate_prime_record_bundle_flag": "PASS",
+        "export_2025_prime_record_bundle_flag": "PASS",
+        "ubuntu": "PASS",
+        "windows": "PASS"
+      },
+      "powershell7_parser": {
+        "evaluation_runner": {
+          "ubuntu": "PASS",
+          "windows": "PASS"
+        },
+        "dataset_downloader": {
+          "ubuntu": "PASS",
+          "windows": "PASS"
+        }
+      },
+      "downloader_whatif": {
+        "ubuntu": "PASS",
+        "windows": "PASS"
+      },
+      "real_dataset_download_and_validation": {
+        "dev": {
+          "status": "PASS",
+          "claims": 500,
+          "source_commit": "7c62d1ec8df3fb560d6efe2b85fa191135636f81",
+          "source_git_blob_sha1": "40974243267f395dc583d805d10f043812419249",
+          "size_bytes": 1785475,
+          "sha256": "499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300",
+          "data_quality_warning_count": 0
+        },
+        "train": {
+          "status": "PASS_WITH_TWO_PRESERVED_SOURCE_WARNINGS",
+          "claims": 3068,
+          "source_commit": "7c62d1ec8df3fb560d6efe2b85fa191135636f81",
+          "source_git_blob_sha1": "0f190e115cf2ee23416e8a539c8d6ac043d7cc83",
+          "size_bytes": 10184813,
+          "sha256": "ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c",
+          "data_quality_warning_count": 2,
+          "data_quality_warnings": [
+            "BLANK_QUESTION_TEXT:claim_index=438:question_index=2",
+            "BLANK_CLAIM_TEXT:claim_index=1948"
+          ]
+        },
+        "fever_2025": {
+          "status": "PASS_BOTH_PLATFORMS",
+          "source_folder_id": "1DzcJogH3592Ibv19uFWUI84FpbL7NCcC",
+          "source_file_id": "1nmFqCWJ--bXCgmV0aVU9H6JuOZsDWPaW",
+          "source_file_name": "test_2025.json",
+          "gdown_version": "7.0.1",
+          "claims": 1000,
+          "claim_ids_unique": true,
+          "label_presence": "ALL_UNLABELLED",
+          "size_bytes": 422135,
+          "sha256": "d442cfaa65a68528c38fc932ca718ea2f176fea96ccff2f7260a921893430b19",
+          "data_quality_warning_count": 0,
+          "source_checksum_status": "NOT_PUBLISHED; LOCAL_SHA256_RECORDED",
+          "knowledge_store_zip_candidate_id": "1XhoVymkmEaHynTlXHxlgA057ib8V5Hp-",
+          "knowledge_store_download_status": "NOT_DOWNLOADED"
+        }
+      },
+      "cross_platform_sha256_match": {
+        "averitec_2023": true,
+        "fever_2025": true
+      },
+      "dataset_files_removed_from_runners": true,
+      "dataset_files_committed_to_git": false,
+      "receipts_only_artifacts": true,
+      "prime_record_bundle_validator": {
+        "status": "PASS_STRUCTURAL_ONLY_ON_SYNTHETIC_FIXTURES",
+        "test_methods": 15,
+        "cli_evaluate": "PASS",
+        "cli_export_2025": "PASS",
+        "record_generation": "NOT_IMPLEMENTED",
+        "record_hash_recomputation": "NOT_TESTED",
+        "signature_verification": "NOT_TESTED",
+        "registry_resolution": "NOT_TESTED",
+        "source_artifact_independent_readback": "NOT_TESTED",
+        "mode1_promotion": "BLOCKED",
+        "production_qualification": "NOT_QUALIFIED"
+      }
+    },
+    "artifacts": [
+      {
+        "id": 18108403956,
+        "name": "averitec-2023-2025-data-verification-receipts-ubuntu-latest",
+        "size_bytes": 5891,
+        "zip_sha256": "9739b4e9a2f08a64201f8e2cbd35ab914f5cc4383710064d8c3833330fd851ff",
+        "contents": "Receipt/listing/adapter manifest JSON only; dataset bytes removed."
+      },
+      {
+        "id": 18107473917,
+        "name": "averitec-2023-2025-data-verification-receipts-windows-latest",
+        "size_bytes": 5911,
+        "zip_sha256": "b20529967cdb4e6c3517fbb610740ba0aaa364f4710c6b030dc75d89d4f2b7af",
+        "contents": "Receipt/listing/adapter manifest JSON only; dataset bytes removed."
+      }
+    ]
+  }
+}

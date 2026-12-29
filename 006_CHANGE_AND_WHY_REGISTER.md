@@ -1207,3 +1207,12 @@ The latest Item009 conformance evidence remains run 52432977002: 50/50 synthetic
 **Closed unmerged:** PRs #199, #203 and #204; their replacements are recorded above.
 
 This addendum corrects the active PR cross-reference. It does not change the 50-test result or the separate 2025 Drive dataset validation state. The 2025 test dataset passed on Windows; the latest Ubuntu rerun remains pending. No active follow-up PR is claimed merged.
+
+
+## CHG-075 — Item005 allocation and post-merge record correction
+
+**Date:** 2026-12-29  
+**Owner:** Item005  
+**Linked PR:** #207  
+
+This record corrects the earlier draft attribution of the Item005 follow-up. CHG-072 is allocated to Item015/PR #196 (merged commit `e44576d3159736eb286b806119ea71b6e657bc31`; historical change-control FAIL remains owner-waived; Ubuntu and Phase 2 remain NOT_TESTED). CHG-073 remains allocated to Item012/PR #198 (merged commit `2b4359d13ac64f39e4ad36d1cbe711374e88f30b`, merged `2026-12-29T02:29:44Z`); Item012 PR #206 is an open-draft sub-PR of that set. CHG-074 is allocated to Item003/PR #202 (open draft). CHG-075 is allocated to this Item005/PR #207 (open draft). The Item005 change records retain the adapter's 50-test evidence as cross-item evidence only; PRIME runtime prediction generation remains NOT_TESTED, official scores NOT_CALCULATED, semantic evidence adequacy NOT_ASSESSED, and VERIFIED1/production NOT_QUALIFIED.

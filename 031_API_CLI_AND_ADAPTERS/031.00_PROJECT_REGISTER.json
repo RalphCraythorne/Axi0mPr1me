@@ -185,9 +185,10 @@
     {
       "file_id": "012.24",
       "path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
-      "purpose": "PowerShell 7 downloader for the FEVER 2025 blind test JSONL from a pinned Hugging Face revision; records file integrity, rights and knowledge-store inventory without downloading the knowledge store.",
-      "status": "IMPLEMENTATION_CANDIDATE_PENDING_POWERSHELL_CI_AND_REAL_DATA_VALIDATION",
-      "path_exception": false
+      "purpose": "PowerShell 7 downloader/listing for the official FEVER 2025 AVeriTeC Google Drive folder; pinned gdown 7.0.1; optionally downloads only a selected blind-test JSON/JSONL file; knowledge-store archives remain inventory-only.",
+      "status": "IMPLEMENTATION_CANDIDATE_CROSS_PLATFORM_VERIFIED",
+      "path_exception": false,
+      "blob_sha": "d438b832a965e0a600ecee85e3d532804bcc02cb"
     }
   ],
   "cross_item_tests": [
@@ -206,9 +207,9 @@
     "AVeriTeC dataset use is CC BY-NC 4.0 non-commercial only unless separate permission is obtained.",
     "Dataset, manifest, predictions and receipts must remain outside the Git working tree."
   ],
-  "status": "PARTIAL — AVeriTeC adapter, CLI, PowerShell runner, pinned dataset downloader and optional PRIME ten-field record-bundle structural validator pass 50-test Windows/Ubuntu CI. Official train/dev integrity checks pass with two preserved train-source anomalies. PRIME runtime generation, canonical hash/signature verification, registry resolution, official benchmark scores and production qualification remain open.",
+  "status": "PARTIAL — AVeriTeC 2023 train/dev and FEVER 2025 blind-test data integrity, plus 50 synthetic tests, pass on Ubuntu and Windows. PRIME-generated prediction integration, official benchmark scoring and production qualification remain NOT_DONE.",
   "last_change_id": "CHG-073",
-  "last_change_summary": "Add Item012.24 FEVER 2025 blind test downloader; initial discovery run pending, no 2025 data bytes stored in Git.",
+  "last_change_summary": "Cross-platform conformance run 52435523173 passed on Ubuntu and Windows: 50 tests, 2023 train/dev integrity, official FEVER 2025 Drive download/schema validation, PowerShell 7 parser/WhatIf; knowledge-store ZIP not downloaded.",
   "integration_capabilities": {
     "dataset_adapter": "PASS",
     "prediction_input": "PASS",
@@ -233,5 +234,26 @@
     "synthetic_tests": "50/50 per platform",
     "dataset_integrity": "PASS; 500 dev and 3,068 train claims",
     "train_source_warnings": 2
+  },
+  "latest_verification": {
+    "workflow_run_id": 52435523173,
+    "workflow_run_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52435523173",
+    "tested_item009_head": "dcc4f010190c3485fc93a0852a4c8fdc45621928",
+    "tested_item012_commit": "ddffce0ad00c321d88ae9f982ec90e98a09c2b2c",
+    "item012_downloader_blob_sha256": "d438b832a965e0a600ecee85e3d532804bcc02cb",
+    "synthetic_tests": "50_PASS_BOTH_PLATFORMS",
+    "python_compile": "PASS_BOTH_PLATFORMS",
+    "cli_smoke": "PASS_BOTH_PLATFORMS",
+    "powershell7_parser": "PASS_BOTH_PLATFORMS",
+    "downloader_whatif": "PASS_BOTH_PLATFORMS",
+    "averitec_2023_dev": "PASS_BOTH_PLATFORMS_500_CLAIMS_SHA256_499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300",
+    "averitec_2023_train": "PASS_BOTH_PLATFORMS_3068_CLAIMS_SHA256_ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c_TWO_SOURCE_WARNINGS_PRESERVED",
+    "fever_2025_drive_listing": "PASS_BOTH_PLATFORMS_ONE_JSON_CANDIDATE_ONE_KNOWLEDGE_STORE_ZIP",
+    "fever_2025_download": "PASS_BOTH_PLATFORMS_1000_UNLABELLED_CLAIMS",
+    "fever_2025_sha256": "d442cfaa65a68528c38fc932ca718ea2f176fea96ccff2f7260a921893430b19",
+    "fever_2025_size_bytes": 422135,
+    "fever_2025_data_quality_warnings": 0,
+    "knowledge_store_download": "NOT_DOWNLOADED",
+    "production_qualification": "NOT_QUALIFIED"
   }
 }

@@ -211,15 +211,15 @@
   "owner_item": "005",
   "owner_branch": "item/005-change-and-review-control-correction",
   "historical_manifest": true,
-  "superseded_by_change_id": "CHG-073",
+  "superseded_by_change_id": "CHG-075",
   "identity_reconciliation_addendum": {
     "date": "2026-12-29",
     "authority": "Item001 001.02 master file register",
-    "correction": "The legacy source path docs/phase2/OPEN_DECISION_REGISTER.csv is globally assigned File ID 005.12. File ID 005.04 is assigned to 005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md. The original CHG-050 narrative is preserved; this addendum corrects the machine-readable crosswalk.",
+    "correction": "The legacy source path docs/phase2/OPEN_DECISION_REGISTER.csv is globally assigned File ID 005.12. File ID 005.04 is assigned to 005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md. The original CHG-050 narrative is preserved; this addendum corrects the machine-readable crosswalk. The active Item005 follow-up manifest is CHG-075 at File ID 005.34; CHG-073 remains the Item012 AVeriTeC cross-item change.",
     "legacy_source_file_id": "005.12",
     "why_register_file_id": "005.04",
     "append_only_change_log_file_id": "005.08",
     "chg050_manifest_file_id": "005.07",
-    "chg073_manifest_file_id": "005.34"
+    "chg075_manifest_file_id": "005.34"
   }
 }

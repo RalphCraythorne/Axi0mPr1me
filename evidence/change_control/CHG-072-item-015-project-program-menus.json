@@ -1,0 +1,319 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-072",
+  "file_id": "015.05",
+  "owner_item": "015",
+  "owner_branch": "item/015-prime-menu-and-control",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "project_id": "AXIOMPRIME",
+  "target_branch": "main",
+  "working_branch": "work/item-015/project-program-menus-20261229",
+  "base_commit": "2e07ef97afaff63ce16815c047791e742b01d752",
+  "declared_changed_paths": [
+    "evidence/change_control/CHG-072-item-015-project-program-menus.json",
+    "menu_router_tests/menu/009.41_RUN_MENU_TESTS.ps1",
+    "menu_router_tests/menu/009.42_RUN_MENU_TESTS.sh",
+    "menu_router_tests/menu/test_menu.py",
+    "src/axiompr1me/cli.py",
+    "src/axiompr1me/menus/program_menu.py",
+    "src/axiompr1me/menus/project_menu.py"
+  ],
+  "files_read": [
+    "001_MASTER_REGISTER/001.01_NUMBERING_AND_NAMING_STANDARD.md",
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+    "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json (read-only)",
+    "Historical Item001.02 snapshots: archive/item/001-master-register; archive/item/001-master-register--74a2d33; archive/item/001-master-register--e307cc8; archive/item/001-master-register-correction--37ebc58",
+    "007_APPLICATION_CORE/007.00_PROJECT_REGISTER.json (read-only; stale register not modified)",
+    "002_PROJECT_INSTRUCTIONS/002.01 through 002.06 (current Git rules, execution, code, file header, branch/PR and evidence rules)",
+    "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+    "003_MASTER_SYSTEM_SPECIFICATION/003.03_REQUIREMENTS_REGISTER.csv",
+    "src/axiompr1me/router.py (read-only; Item007 007.08)",
+    "src/axiompr1me/config.py; errors.py; profile.py; selfcheck.py",
+    "src/axiompr1me/cli.py baseline; src/axiompr1me/__main__.py (read-only; already calls cli.main)",
+    "pyproject.toml; phase2-testonly/requirements-test.txt",
+    "menu_router_tests/router/test_router.py (read-only; 16 tests)",
+    "006_COMPLETION_AND_CAPABILITY/006.07_MASTER_TODO_LIST.md (read-only; TODO-0129 planned for PR2; documentation updates deferred to PR3)",
+    "Chat2 accepted Project/Program Menu plan and four owner overrides",
+    "Chat4 RUN_AXIOMPR1ME_TESTS.ps1; run_axiompr1me_tests.sh from Library",
+    "Open PRs #175 #177 #179 #180 #189 and current refs (for branch/CHG allocation scan)"
+  ],
+  "change_summary": "Implement the first runnable Project Menu and Program Menu under Item015; add a minimal interactive no-command CLI startup path under existing Item012 cli.py; preserve all existing direct commands; add the separate Item009 menu tests and Chat4 Windows/Ubuntu runners. Both menus use the same Item007 router. The Program Menu exposes exactly three read-only operations. Package revision is the installed package version string, displayed as 'Package version'; build SHA, wheel metadata and build revision are not included. Test runners export the exact Git commit, build in a separate pinned network-enabled environment, install the wheel offline with --no-index --no-deps in a clean environment, and run installed-package tests. Phase2 remains NOT_TESTED under its existing execution guard.",
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item000-owned file changes."
+    },
+    "001": {
+      "status": "NOT_AFFECTED",
+      "reason": "This PR does not modify 001.02. Registration of the new files, with exact blob SHAs and sizes, is deferred to a separate Item 001 register update after merge."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No operating instructions, workflow or validator files are modified."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "Ratified specification and requirements register are read-only authorities."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No matrix, image or provenance artefact changes."
+    },
+    "005": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "No Item005 file is changed in PR2. CHG-072 remains provisional: current main records it as unallocated, and no Item005 allocation is made in this PR."
+    },
+    "006": {
+      "status": "NOT_AFFECTED",
+      "reason": "TODO-0129 is reserved for the implementation; 006.07 decision and history updates are deferred to PR3."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "The PR195 shared router is read-only and unchanged."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "ARC ORC remains canonical execution-lifecycle controller; no ARC implementation changes."
+    },
+    "009": {
+      "status": "UPDATED",
+      "reason": "Adds one dedicated menu test suite and two exact-head installed-package runners outside root tests/ discovery."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No trust gate, key, signature or receipt implementation changes."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No ledger, bank, memory or provenance runtime changes."
+    },
+    "012": {
+      "status": "UPDATED",
+      "reason": "Updates existing cli.py file 012.04 to launch Project Menu only for interactive no-command startup; preserves version/config/init/self-check. Existing __main__.py already calls cli.main and is unchanged."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No controlled artefact, ontology, matrix or binding changes."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No source migration or disposition changes."
+    },
+    "015": {
+      "status": "UPDATED",
+      "reason": "Adds Project Menu and Program Menu modules as files 015.03 and 015.04; change manifest is 015.05."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No ACTION engine or workstream files changed."
+    },
+    "042": {
+      "status": "UPDATED",
+      "reason": "The existing change-control workflow treats the fixed evidence/change_control manifest path as Item042 companion evidence; the PR manifest records this validator-required companion status without creating an Item042 branch."
+    }
+  },
+  "fixed_path_companion_items": [
+    "001",
+    "009",
+    "012",
+    "015"
+  ],
+  "mssv_traceability": {
+    "specification_path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+    "specification_ref": "2e07ef97afaff63ce16815c047791e742b01d752",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "specification_version": "2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "implementation_scope": "IMPLEMENTATION_AND_TEST_ONLY",
+    "requirement_map": [
+      {
+        "requirement_ids": [
+          "REQ-0043",
+          "REQ-0063"
+        ],
+        "files": [
+          "src/axiompr1me/menus/project_menu.py"
+        ],
+        "scope": "Project Menu is presentation/navigation only and reuses the shared operation router; it does not replace ARC ORC or create new execution capabilities."
+      },
+      {
+        "requirement_ids": [
+          "REQ-0043",
+          "REQ-0063"
+        ],
+        "files": [
+          "src/axiompr1me/menus/program_menu.py"
+        ],
+        "scope": "Program Menu exposes only three read-only operations routed to Item012 handlers; result statuses remain separate and the inner self-check verdict is preserved."
+      },
+      {
+        "requirement_ids": [
+          "REQ-0063"
+        ],
+        "files": [
+          "src/axiompr1me/cli.py"
+        ],
+        "scope": "Interactive no-command startup delegates to Item015; existing direct commands and noninteractive usage handling remain."
+      },
+      {
+        "requirement_ids": [
+          "REQ-0063"
+        ],
+        "files": [
+          "menu_router_tests/menu/test_menu.py"
+        ],
+        "scope": "TEST_ONLY suite validates the menu hierarchy, router reuse, read-only operations, status vocabulary, CLI behaviour and installed site-packages imports."
+      },
+      {
+        "requirement_ids": [
+          "REQ-0063"
+        ],
+        "files": [
+          "menu_router_tests/menu/009.41_RUN_MENU_TESTS.ps1"
+        ],
+        "scope": "Windows TEST_ONLY runner records exact commit, pinned tooling, installed wheel, pytest counts, log hashes and offline test execution."
+      },
+      {
+        "requirement_ids": [
+          "REQ-0063"
+        ],
+        "files": [
+          "menu_router_tests/menu/009.42_RUN_MENU_TESTS.sh"
+        ],
+        "scope": "Ubuntu TEST_ONLY runner records exact commit, pinned tooling, installed wheel, pytest counts, log hashes and offline test execution."
+      }
+    ]
+  },
+  "owner_approved_design": {
+    "source": "Chat2 final Project/Program Menu plan accepted by owner, subject to four explicit overrides.",
+    "menu_contract": {
+      "project_menu": [
+        "Open Program Menu",
+        "Package version",
+        "Exit"
+      ],
+      "program_menu": [
+        "Show Version",
+        "Show Configuration",
+        "Run Self-Check",
+        "Back",
+        "Exit"
+      ],
+      "router_operations": [
+        "RUNTIME.PACKAGE_VERSION",
+        "RUNTIME.SHOW_CONFIGURATION",
+        "RUNTIME.SELF_CHECK"
+      ],
+      "runtime_operation_count": 3,
+      "all_read_only": true,
+      "no_new_subcommand": true,
+      "shared_router": true,
+      "menus_init_py": false,
+      "package_revision": "Installed package version string",
+      "package_version_label": "Package version",
+      "build_sha_embedded": false,
+      "wheel_metadata_embedded": false
+    },
+    "test_plan": {
+      "ordinary_test_functions": 24,
+      "parametrised_status_cases": 13,
+      "expected_collected_cases": 37,
+      "actual_collected_cases": "NOT_TESTED; read from pytest on owner-run exact-head execution"
+    },
+    "build_plan": "Separate build venv; network permitted to install exact pinned build tools and download pytest wheels; build wheel from Git archive of the exact commit; create clean test venv; install pytest from local wheelhouse; install application wheel with --no-index --no-deps; execute tests with no network and no installs."
+  },
+  "file_records": {
+    "015.03": {
+      "path": "src/axiompr1me/menus/project_menu.py",
+      "blob_sha": "4a6f65a71252861691fdda3a99ef46f3a5a68448",
+      "size_bytes": 2413,
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "path_exception": true
+    },
+    "015.04": {
+      "path": "src/axiompr1me/menus/program_menu.py",
+      "blob_sha": "06786ca9f097752ef8ee3be08022efe80a856d46",
+      "size_bytes": 7782,
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "path_exception": true
+    },
+    "009.40": {
+      "path": "menu_router_tests/menu/test_menu.py",
+      "blob_sha": "565c528af938dfb12aeb90cb0fae0d708b81ffb7",
+      "size_bytes": 12068,
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "path_exception": true
+    },
+    "009.41": {
+      "path": "menu_router_tests/menu/009.41_RUN_MENU_TESTS.ps1",
+      "blob_sha": "9e126a2d3f4c35c573c9c70f3b4b1a11c0508204",
+      "size_bytes": 18421,
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester"
+    },
+    "009.42": {
+      "path": "menu_router_tests/menu/009.42_RUN_MENU_TESTS.sh",
+      "blob_sha": "fe0dcd30fbabae6abc2b43ff722f746ac0e9c256",
+      "size_bytes": 13800,
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester"
+    },
+    "012.04": {
+      "path": "src/axiompr1me/cli.py",
+      "blob_sha": "0525dfd68cada77b15b6ac2b60775e65e9e4cc0b",
+      "size_bytes": 5257,
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "status": "UPDATED_FILE_PENDING_PR2"
+    },
+    "015.05": {
+      "path": "evidence/change_control/CHG-072-item-015-project-program-menus.json",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "path_exception": true,
+      "self_hash_excluded": true
+    }
+  },
+  "validation": {
+    "base_main_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
+    "base_main_tree_sha": "696103e5f73c9bea97923b989b8389dd414fee65",
+    "base_main_tree_entry_count": 267,
+    "base_main_blob_count": 200,
+    "phase1_installed": "PASS - 43 passed, 0 skipped (Windows installed wheel; tested head 649acf0846ffe35c48667f28fd764b4f7004f8ac; not the final head)",
+    "router": "PASS - 16 passed, 0 skipped (Windows installed wheel; tested head 649acf0846ffe35c48667f28fd764b4f7004f8ac; not the final head)",
+    "menu": "PASS - 37 passed, 0 skipped (Windows installed wheel; tested head 649acf0846ffe35c48667f28fd764b4f7004f8ac; not the final head)",
+    "installed_package": "PASS - Windows installed-wheel runner OVERALL=PASS on tested head 649acf0846ffe35c48667f28fd764b4f7004f8ac; Ubuntu NOT_TESTED; final-head runs pending",
+    "phase2": "NOT_TESTED — existing Step B execution guard is not bypassed",
+    "menu_ordinary_functions": 24,
+    "menu_parametrised_status_cases": 13,
+    "menu_expected_collected_cases": 37,
+    "menu_actual_collected_cases": "37 on tested head 649acf0846ffe35c48667f28fd764b4f7004f8ac",
+    "windows_runner_source_sha256": "91253047f383c4c9a2e2f2c6478e8ff83c6ebfd97e62c37641455d2f0bef266c",
+    "ubuntu_runner_source_sha256": "7fe25cedff4264c8353a040460de766597009ce6d53e85cfc84e2448ca17a4e3",
+    "windows_exact_head_command": "$pythonExe = '<ABSOLUTE_PATH_TO_PYTHON_EXE>'; pwsh -NoProfile -File .\\menu_router_tests\\menu\\009.41_RUN_MENU_TESTS.ps1 -ExpectedCommit '<PR2_HEAD_SHA>' -PythonExe $pythonExe -RepoRoot (Get-Location).Path -LogDirectory 'Z:\\_AUDIT_OUT\\runs'",
+    "ubuntu_exact_head_command": "bash menu_router_tests/menu/009.42_RUN_MENU_TESTS.sh --expected-commit '<PR2_HEAD_SHA>' --python \"$(readlink -f \"$(command -v python3)\")\" --repo-root \"$PWD\" --log-dir \"$HOME/_AUDIT_OUT/runs\"",
+    "change_control": "PENDING_EXACT_PR2_HEAD_WORKFLOW",
+    "change_id_allocation": "CHG-072 PROVISIONAL; unallocated in current main Item005 records; owner allocation pending",
+    "merge": "NOT_TO_BE_MERGED_UNTIL_OWNER_WINDOWS_OVERALL_PASS_AND_EXACT_HEAD_CHANGE_CONTROL_GREEN"
+  },
+  "side_effects": [
+    "Creates the authorised work branch from exact main 2e07ef97afaff63ce16815c047791e742b01d752.",
+    "Adds two Item015 menu modules, one Item009 menu test suite and the Chat4 Windows/Ubuntu runners.",
+    "Updates existing Item012 CLI file 012.04 only; __main__.py remains unchanged because it already calls cli.main.",
+    "Does not modify Item001 001.02; registration of the new files is deferred to a separate Item 001 update after merge.",
+    "Build/test runners use a Git archive in a disposable temp directory and store logs outside the repository.",
+    "Does not modify Item005, 012_DISPATCHER, stale 007_APPLICATION_CORE/007.00_PROJECT_REGISTER.json, src/axiompr1me/router.py, __main__.py, Phase2 implementation or production data."
+  ],
+  "limitations": [
+    "Chat1 has not executed Python tests. All PR2 test status remains NOT_TESTED until owner-run exact-head logs are supplied.",
+    "Menu suite verified at 37 passed, 0 skipped on head 649acf0846ffe35c48667f28fd764b4f7004f8ac; the final edited candidate remains NOT_TESTED until re-executed on its exact head.",
+    "The runner reports Phase2 NOT_TESTED because the existing Item002 Step B guard is not bypassed.",
+    "The menu is a read-only interface; it does not implement reasoning, dynamic DAGRE gates, evidence storage, ARC lifecycle or production qualification.",
+    "CHG-072 is provisional and unallocated in current main Item005 records; this PR does not allocate it.",
+    "No menu module __init__.py has been created."
+  ]
+}

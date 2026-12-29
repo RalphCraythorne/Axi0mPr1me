@@ -1,7 +1,7 @@
 # FILE ID: 012.24
 # CANONICAL PATH: 031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1
 # OWNER: Item 012 — item/012-input-reasoning-workbench
-# PURPOSE: Pin and download the FEVER 2025 AVeriTeC blind test JSON; inventory, but do not download, the test knowledge-store shards.
+# PURPOSE: List the official FEVER 2025 AVeriTeC Drive folder and optionally download only its blind-test JSON/JSONL file.
 # AUTHORITY: Item 003.01 MSSV V2.0.0; Items 002.02–002.04; Item 006.07 Stage H.
 # SPECIFICATION AUTHORITY: Item003.01 MSSV V2.0.0
 # MSSV_DOCUMENT: 003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md
@@ -10,14 +10,14 @@
 # MSSV_SOURCE_REF: main
 # MSSV_SOURCE_BLOB: 8a8092832c03beede824cbdabad4cafe354cb560
 # MSSV_REQUIREMENTS: REQ-0035; REQ-0045; REQ-0069
-# COMPONENT_ID_AND_RESPONSIBILITY: PRIME-AVERITEC-EVALUATION-ADAPTER — Item012; external blind-test data acquisition only; no claim-verdict authority
-# IMPLEMENTATION_SCOPE: EVALUATION_ONLY; pinned download and provenance receipt; no inference, production ledger writes or VERIFIED1 promotion
-# INPUTS/OUTPUTS: Hugging Face dataset revision and destination outside repository; blind test JSON and sidecar receipt.
-# SECURITY: No remote scripts, package installation, credential use, archive extraction or repository writes.
-# RIGHTS: CC BY-NC 4.0; explicit non-commercial acceptance required. Additional owner-asserted permission instrument is not present in this repository.
+# COMPONENT_ID_AND_RESPONSIBILITY: PRIME-AVERITEC-2025-DATASET-DOWNLOADER — Item012; external blind-test data acquisition only; no claim-verdict authority
+# IMPLEMENTATION_SCOPE: DATA_ACQUISITION_ONLY; official Drive folder listing and optional single-file download; no inference, knowledge-store download, production writes or VERIFIED1 promotion
+# INPUTS/OUTPUTS: Official FEVER 2025 Google Drive folder, destination outside repository, folder listing and sidecar receipt.
+# SECURITY: Uses pinned gdown 7.0.1 CLI supplied by the isolated workflow; no credentials, remote script execution, archive extraction or repository writes.
+# RIGHTS: CC BY-NC 4.0 non-commercial acceptance required. Owner separately asserts additional permission; permission instrument is not included or independently inspected.
 # POWERSHELL: 7+
 # CREATED: 2026-12-29; Africa/Johannesburg.
-# VALIDATION: Parser, WhatIf, real download, JSON/JSONL validation and knowledge-store inventory must pass on Windows and Ubuntu before acceptance.
+# VALIDATION: Parser, WhatIf, folder listing, exact test-file selection, download hash and strict JSONL validation required on Windows and Ubuntu.
 [CmdletBinding(SupportsShouldProcess = $true, ConfirmImpact = 'Medium')]
 param(
     [Parameter(Mandatory)]
@@ -26,8 +26,15 @@ param(
     [Parameter(Mandatory)]
     [switch]$AcceptNonCommercialLicense,
 
-    [ValidatePattern('^[0-9a-f]{40}$')]
-    [string]$Revision,
+    [Parameter(Mandatory, ParameterSetName = 'List')]
+    [switch]$ListOnly,
+
+    [Parameter(Mandatory, ParameterSetName = 'Download')]
+    [switch]$Download,
+
+    [Parameter(ParameterSetName = 'Download')]
+    [ValidatePattern('^[A-Za-z0-9_-]{10,}$')]
+    [string]$FileId,
 
     [ValidateRange(1, 536870912)]
     [long]$MaximumBytes = 52428800
@@ -37,14 +44,13 @@ Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 
 if (-not $AcceptNonCommercialLicense) {
-    throw 'The AVeriTeC dataset is CC BY-NC 4.0. Pass -AcceptNonCommercialLicense only for non-commercial use.'
+    throw 'AVeriTeC data is restricted to non-commercial use under CC BY-NC 4.0 absent a separately verified permission instrument.'
 }
 
-$sourceRepo = 'chenxwh/AVeriTeC'
-$sourceUrl = 'https://huggingface.co/datasets/chenxwh/AVeriTeC'
-$sourcePath = 'data/test_2025.json'
+$folderId = '1DzcJogH3592Ibv19uFWUI84FpbL7NCcC'
+$folderUrl = "https://drive.google.com/drive/folders/$folderId"
 $license = 'CC-BY-NC-4.0'
-$userAgent = 'Axi0mPr1me-AVeriTeC-2025-Downloader/1.0'
+$requiredGdownVersion = '7.0.1'
 $repoRoot = [System.IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
 $targetFull = [System.IO.Path]::GetFullPath($Destination)
 $parentPath = Split-Path -Parent $targetFull
@@ -59,176 +65,188 @@ if ($resolvedParent.StartsWith($repoPrefix, [System.StringComparison]::OrdinalIg
     throw "Dataset destination must be outside the Git repository: $resolvedParent"
 }
 if (Test-Path -LiteralPath $targetFull) {
-    throw "Refusing to overwrite dataset: $targetFull"
+    throw "Refusing to overwrite dataset destination: $targetFull"
 }
 $manifestPath = "$targetFull.manifest.json"
-if (Test-Path -LiteralPath $manifestPath) {
-    throw "Refusing to overwrite dataset manifest: $manifestPath"
+$listingPath = "$targetFull.folder-listing.json"
+foreach ($pathToCheck in @($manifestPath, $listingPath)) {
+    if (Test-Path -LiteralPath $pathToCheck) {
+        throw "Refusing to overwrite existing receipt/listing: $pathToCheck"
+    }
 }
 
-if (-not $PSCmdlet.ShouldProcess($targetFull, 'Resolve, download and verify the pinned FEVER 2025 AVeriTeC blind test split')) {
+$action = if ($PSCmdlet.ParameterSetName -eq 'List') { 'List official FEVER 2025 Drive folder contents without downloading data' } else { 'Download exactly one selected FEVER 2025 blind-test JSON/JSONL file' }
+if (-not $PSCmdlet.ShouldProcess($targetFull, $action)) {
     return
 }
 
+$gdown = Get-Command gdown -ErrorAction Stop
+$versionOutput = & $gdown.Source --version
+if ($LASTEXITCODE -ne 0 -or (($versionOutput -join ' ') -notmatch [regex]::Escape($requiredGdownVersion))) {
+    throw "gdown $requiredGdownVersion is required; received: $($versionOutput -join ' ')"
+}
+
+$tempListing = Join-Path $resolvedParent ('.averitec-2025-folder-' + [guid]::NewGuid().ToString('N') + '.json.tmp')
 $tempData = Join-Path $resolvedParent ('.averitec-2025-' + [guid]::NewGuid().ToString('N') + '.download.tmp')
-$tempManifest = "$tempData.manifest.tmp"
+$tempManifest = "$tempListing.manifest.tmp"
 $publishedData = $false
+$publishedListing = $false
 $publishedManifest = $false
 
 try {
-    $revisionMode = 'EXPLICIT_PIN'
-    if (-not $Revision) {
-        $repoInfo = Invoke-RestMethod -Uri "https://huggingface.co/api/datasets/$sourceRepo" -TimeoutSec 45 -Headers @{ 'User-Agent' = $userAgent }
-        $Revision = [string]$repoInfo.sha
-        $revisionMode = 'LATEST_DISCOVERED_AND_PINNED_WITHIN_THIS_RUN'
+    $listingOutput = & $gdown.Source $folderUrl --json --quiet
+    if ($LASTEXITCODE -ne 0) {
+        throw "gdown folder listing failed with exit code $LASTEXITCODE."
     }
-    if ($Revision -notmatch '^[0-9a-f]{40}$') {
-        throw "Hugging Face did not return a full 40-character repository revision: $Revision"
+    $listingText = ($listingOutput -join [Environment]::NewLine).Trim()
+    if ([string]::IsNullOrWhiteSpace($listingText)) {
+        throw 'gdown returned an empty Drive folder listing.'
     }
-
-    $treeUri = "https://huggingface.co/api/datasets/$sourceRepo/tree/$Revision/data?recursive=true&expand=true"
-    $tree = @(Invoke-RestMethod -Uri $treeUri -TimeoutSec 90 -Headers @{ 'User-Agent' = $userAgent })
-    $entry = $tree | Where-Object {
-        $_.type -eq 'file' -and ($_.path -eq $sourcePath -or $_.path -eq 'test_2025.json')
-    } | Select-Object -First 1
-    if (-not $entry) {
-        throw "Pinned Hugging Face revision does not contain $sourcePath"
+    $rawItems = @($listingText | ConvertFrom-Json)
+    if ($rawItems.Count -eq 0) {
+        throw 'The official FEVER 2025 Drive folder contains no visible files.'
     }
 
-    $expectedSize = [long]$entry.size
-    if ($expectedSize -le 0 -or $expectedSize -gt $MaximumBytes) {
-        throw "Blind test file size is outside the permitted range: $expectedSize bytes (maximum $MaximumBytes)."
-    }
-
-    $expectedGitOid = [string]$entry.oid
-    $expectedLfsSha256 = $null
-    if ($entry.PSObject.Properties.Name -contains 'lfs' -and $entry.lfs) {
-        if ($entry.lfs.PSObject.Properties.Name -contains 'oid') {
-            $expectedLfsSha256 = ([string]$entry.lfs.oid) -replace '^sha256:', ''
+    $items = @($rawItems | ForEach-Object {
+        $itemUrl = [string]$_.url
+        $itemPath = [string]$_.path
+        $itemId = $null
+        if ($itemUrl -match '[?&]id=([^&]+)') {
+            $itemId = [uri]::UnescapeDataString($Matches[1])
         }
-    }
-    if (-not $expectedGitOid -and -not $expectedLfsSha256) {
-        throw 'Hugging Face tree metadata contains no verifiable file object identity.'
-    }
-
-    $rawUri = "https://huggingface.co/$sourceRepo/resolve/$Revision/$sourcePath?download=true"
-    Invoke-WebRequest -Uri $rawUri -OutFile $tempData -TimeoutSec 600 -MaximumRedirection 5 -Headers @{
-        'User-Agent' = $userAgent
-    }
-
-    $bytes = [System.IO.File]::ReadAllBytes($tempData)
-    if ($bytes.LongLength -ne $expectedSize) {
-        throw "Downloaded byte count mismatch. Expected $expectedSize; received $($bytes.LongLength)."
-    }
-
-    $sha256 = (Get-FileHash -LiteralPath $tempData -Algorithm SHA256).Hash.ToLowerInvariant()
-    $gitBlobSha1 = $null
-    if ($expectedLfsSha256) {
-        if ($sha256 -ne $expectedLfsSha256.ToLowerInvariant()) {
-            throw "Hugging Face LFS SHA-256 mismatch. Expected $expectedLfsSha256; received $sha256."
+        elseif ($itemUrl -match '/d/([^/?]+)') {
+            $itemId = $Matches[1]
         }
-        $identityMethod = 'HUGGING_FACE_LFS_SHA256_VERIFIED'
+        [ordered]@{
+            path = $itemPath
+            url = $itemUrl
+            file_id = $itemId
+            extension = [System.IO.Path]::GetExtension($itemPath).ToLowerInvariant()
+            classification = if ([System.IO.Path]::GetExtension($itemPath).ToLowerInvariant() -in @('.jsonl', '.json')) { 'JSON_CANDIDATE' } elseif ($itemPath -match '(?i)knowledge|document|corpus|store|zip|tar') { 'KNOWLEDGE_STORE_OR_ARCHIVE_CANDIDATE' } else { 'OTHER' }
+        }
+    })
+
+    $candidates = @($items | Where-Object {
+        $_.classification -eq 'JSON_CANDIDATE' -and $_.path -match '(?i)test|claim|averitec'
+    })
+
+    $selected = $null
+    if ($PSCmdlet.ParameterSetName -eq 'Download') {
+        if ($FileId) {
+            $selected = $items | Where-Object { $_.file_id -eq $FileId } | Select-Object -First 1
+            if (-not $selected) {
+                throw "Requested Drive file ID was not present in the official folder listing: $FileId"
+            }
+            if ($selected.extension -notin @('.jsonl', '.json')) {
+                throw "Refusing to download non-JSON test data: $($selected.path)"
+            }
+        }
+        else {
+            if ($candidates.Count -ne 1) {
+                $candidateNames = ($candidates | ForEach-Object { "$($_.path) [$($_.file_id)]" }) -join '; '
+                throw "Expected exactly one test JSON/JSONL candidate; found $($candidates.Count): $candidateNames. Run -ListOnly and select an exact FileId."
+            }
+            $selected = $candidates[0]
+        }
+        if (-not $selected.file_id) {
+            throw "Selected Drive item has no extractable file ID: $($selected.path)"
+        }
+
+        $downloadUrl = "https://drive.google.com/uc?id=$($selected.file_id)"
+        $downloadOutput = & $gdown.Source $downloadUrl -O $tempData --no-cookies --retries 3 2>&1
+        $downloadExitCode = $LASTEXITCODE
+        if ($downloadExitCode -ne 0) {
+            $diagnostic = ($downloadOutput | Select-Object -Last 20) -join [Environment]::NewLine
+            throw "gdown file download failed with exit code $downloadExitCode. $diagnostic"
+        }
+        $downloadFile = [System.IO.FileInfo]::new($tempData)
+        if (-not $downloadFile.Exists) {
+            $diagnostic = ($downloadOutput | Select-Object -Last 20) -join [Environment]::NewLine
+            throw "gdown returned exit code 0 but did not create the temporary dataset file. $diagnostic"
+        }
+        $downloadSize = $downloadFile.Length
+        if ($downloadSize -le 0 -or $downloadSize -gt $MaximumBytes) {
+            throw "Downloaded test file size is outside the permitted range: $downloadSize bytes."
+        }
+        $sha256 = (Get-FileHash -LiteralPath $tempData -Algorithm SHA256).Hash.ToLowerInvariant()
+        Move-Item -LiteralPath $tempData -Destination $targetFull
+        $publishedData = $true
+        $dataStatus = 'DOWNLOADED_SHA256_RECORDED_SOURCE_CHECKSUM_NOT_AVAILABLE'
     }
     else {
-        if ($expectedGitOid -notmatch '^[0-9a-f]{40}$') {
-            throw "Hugging Face Git object ID is not a full SHA-1: $expectedGitOid"
-        }
-        $gitHeaderText = "blob $($bytes.LongLength)" + [char]0
-        $gitHeader = [System.Text.Encoding]::UTF8.GetBytes($gitHeaderText)
-        $gitPayload = [byte[]]::new($gitHeader.Length + $bytes.Length)
-        [System.Buffer]::BlockCopy($gitHeader, 0, $gitPayload, 0, $gitHeader.Length)
-        [System.Buffer]::BlockCopy($bytes, 0, $gitPayload, $gitHeader.Length, $bytes.Length)
-        $gitBlobSha1 = [System.Convert]::ToHexString([System.Security.Cryptography.SHA1]::HashData($gitPayload)).ToLowerInvariant()
-        if ($gitBlobSha1 -ne $expectedGitOid.ToLowerInvariant()) {
-            throw "Hugging Face Git blob SHA-1 mismatch. Expected $expectedGitOid; received $gitBlobSha1."
-        }
-        $identityMethod = 'HUGGING_FACE_GIT_BLOB_SHA1_VERIFIED'
+        $downloadSize = $null
+        $sha256 = $null
+        $dataStatus = 'FOLDER_LISTED_ONLY_DATA_NOT_DOWNLOADED'
     }
 
-    $knowledgeStoreStatus = 'NOT_INVENTORIED'
-    $knowledgeStoreFiles = @()
-    $knowledgeStoreTotalBytes = 0L
-    $knowledgeStoreWarning = $null
-    try {
-        $storeUri = "https://huggingface.co/api/datasets/$sourceRepo/tree/$Revision/data_store/knowledge_store/test_2025?recursive=false&expand=true"
-        $storeEntries = @(Invoke-RestMethod -Uri $storeUri -TimeoutSec 90 -Headers @{ 'User-Agent' = $userAgent })
-        $knowledgeStoreFiles = @($storeEntries | Where-Object { $_.type -eq 'file' } | ForEach-Object {
-            $size = [long]$_.size
-            $knowledgeStoreTotalBytes += $size
-            [ordered]@{
-                path = [string]$_.path
-                size_bytes = $size
-                git_object_id = [string]$_.oid
-                lfs_object_id = if ($_.PSObject.Properties.Name -contains 'lfs' -and $_.lfs) { [string]$_.lfs.oid } else { $null }
-            }
-        })
-        $knowledgeStoreStatus = 'INVENTORIED_NOT_DOWNLOADED'
-    }
-    catch {
-        $knowledgeStoreStatus = 'INVENTORY_NOT_AVAILABLE'
-        $knowledgeStoreWarning = $_.Exception.Message
-    }
-
-    $manifest = [ordered]@{
-        schema_id = 'AXIOMPRIME-AVERITEC-2025-DATASET-RECEIPT'
+    $listing = [ordered]@{
+        schema_id = 'AXIOMPRIME-AVERITEC-2025-DRIVE-FOLDER-LISTING'
         schema_version = '1.0.0'
         retrieved_at_utc = [DateTime]::UtcNow.ToString('o')
-        source_repository = $sourceRepo
-        source_url = $sourceUrl
-        source_revision = $Revision
-        source_revision_mode = $revisionMode
-        source_path = $sourcePath
-        split = 'test_2025'
-        source_file_size_bytes = $expectedSize
-        source_git_object_id = $expectedGitOid
-        source_lfs_sha256 = $expectedLfsSha256
-        source_git_blob_sha1 = $gitBlobSha1
-        file_identity_method = $identityMethod
+        source_folder_id = $folderId
+        source_folder_url = $folderUrl
+        gdown_version = $requiredGdownVersion
+        items = $items
+        test_json_candidates = $candidates
+        knowledge_store_candidates = @($items | Where-Object { $_.classification -eq 'KNOWLEDGE_STORE_OR_ARCHIVE_CANDIDATE' })
+    }
+    $listingJson = $listing | ConvertTo-Json -Depth 12
+    [System.IO.File]::WriteAllText($tempListing, $listingJson + [Environment]::NewLine, [System.Text.UTF8Encoding]::new($false))
+
+    $manifest = [ordered]@{
+        schema_id = 'AXIOMPRIME-AVERITEC-2025-DRIVE-DATASET-RECEIPT'
+        schema_version = '1.0.0'
+        retrieved_at_utc = [DateTime]::UtcNow.ToString('o')
+        source = 'FEVER 8 Shared Task 2025 official AVeriTeC test-data Google Drive folder'
+        source_folder_id = $folderId
+        source_folder_url = $folderUrl
+        source_file_id = if ($selected) { $selected.file_id } else { $null }
+        source_file_name = if ($selected) { $selected.path } else { $null }
+        source_file_url = if ($selected) { $selected.url } else { $null }
+        gdown_version = $requiredGdownVersion
+        status = $dataStatus
         sha256 = $sha256
-        size_bytes = $bytes.LongLength
-        claim_count = $null
-        claim_count_validation = 'NOT_TESTED_BY_DOWNLOADER; RUN_STRICT_JSONL_ADAPTER_VALIDATION'
+        size_bytes = $downloadSize
         license = $license
         noncommercial_acceptance = $true
         owner_separately_granted_permission = 'ASSERTED_BY_OWNER; INSTRUMENT_NOT_INDEPENDENTLY_INSPECTED'
         commercial_use = 'NOT_CLEARED_BY_THIS_RECEIPT'
-        execution = 'DATA_DOWNLOAD_ONLY; NO_PRIME_CLAIM_INFERENCE_OR_PREDICTION'
-        knowledge_store_status = $knowledgeStoreStatus
-        knowledge_store_file_count = $knowledgeStoreFiles.Count
-        knowledge_store_total_bytes = $knowledgeStoreTotalBytes
-        knowledge_store_files = $knowledgeStoreFiles
-        knowledge_store_warning = $knowledgeStoreWarning
+        execution = 'DATA_ACQUISITION_ONLY; NO_PRIME_CLAIM_INFERENCE_OR_PREDICTION'
+        test_json_candidate_count = $candidates.Count
+        knowledge_store_candidate_count = @($items | Where-Object { $_.classification -eq 'KNOWLEDGE_STORE_OR_ARCHIVE_CANDIDATE' }).Count
         knowledge_store_download_status = 'NOT_DOWNLOADED'
-        source_citation = 'FEVER 8 Shared Task 2025 AVeriTeC test data mirror; official task instructions and baseline download_data.sh.'
+        source_checksum_status = 'NOT_PUBLISHED_IN_FOLDER_LISTING; LOCAL_SHA256_RECORDED_IF_DOWNLOADED'
+        folder_listing_path = $listingPath
     }
     $manifestJson = $manifest | ConvertTo-Json -Depth 12
     [System.IO.File]::WriteAllText($tempManifest, $manifestJson + [Environment]::NewLine, [System.Text.UTF8Encoding]::new($false))
 
-    Move-Item -LiteralPath $tempData -Destination $targetFull
-    $publishedData = $true
+    Move-Item -LiteralPath $tempListing -Destination $listingPath
+    $publishedListing = $true
     Move-Item -LiteralPath $tempManifest -Destination $manifestPath
     $publishedManifest = $true
 
     [pscustomobject]@{
-        Status = 'DOWNLOADED_AND_FILE_INTEGRITY_VERIFIED'
-        SourceRevision = $Revision
-        RevisionMode = $revisionMode
-        Path = $targetFull
+        Status = $dataStatus
+        SourceFolderUrl = $folderUrl
+        Listing = $listingPath
         Manifest = $manifestPath
+        TestJsonCandidateCount = $candidates.Count
+        KnowledgeStoreCandidateCount = @($items | Where-Object { $_.classification -eq 'KNOWLEDGE_STORE_OR_ARCHIVE_CANDIDATE' }).Count
+        SelectedFileName = if ($selected) { $selected.path } else { $null }
+        SelectedFileId = if ($selected) { $selected.file_id } else { $null }
         SHA256 = $sha256
-        GitBlobSha1 = $gitBlobSha1
-        LfsSha256 = $expectedLfsSha256
-        SizeBytes = $bytes.LongLength
-        KnowledgeStoreStatus = $knowledgeStoreStatus
-        KnowledgeStoreFileCount = $knowledgeStoreFiles.Count
-        KnowledgeStoreTotalBytes = $knowledgeStoreTotalBytes
+        SizeBytes = $downloadSize
         License = $license
         CommercialUse = 'NOT_CLEARED'
-    } | ConvertTo-Json -Depth 6
+    } | ConvertTo-Json -Depth 8
 }
 catch {
     if ($publishedManifest -and (Test-Path -LiteralPath $manifestPath)) {
         Remove-Item -LiteralPath $manifestPath -Force
+    }
+    if ($publishedListing -and (Test-Path -LiteralPath $listingPath)) {
+        Remove-Item -LiteralPath $listingPath -Force
     }
     if ($publishedData -and (Test-Path -LiteralPath $targetFull)) {
         Remove-Item -LiteralPath $targetFull -Force
@@ -236,7 +254,7 @@ catch {
     throw
 }
 finally {
-    foreach ($temporaryPath in @($tempData, $tempManifest)) {
+    foreach ($temporaryPath in @($tempListing, $tempData, $tempManifest)) {
         if (Test-Path -LiteralPath $temporaryPath) {
             Remove-Item -LiteralPath $temporaryPath -Force
         }
