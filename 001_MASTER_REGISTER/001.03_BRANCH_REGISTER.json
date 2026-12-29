@@ -74,7 +74,7 @@
     {
       "item": "006",
       "name": "item/006-completion-and-capability",
-      "head_sha": "bf8c1170c79769c24c5472e196795ffe1b521b4b",
+      "head_sha": "0ec3f3fdb9b3205957e32de4fd9ef40486864334",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Capability assessment, TODO, missing inputs and release gates",
@@ -455,7 +455,7 @@
     "owner_written_approval_required_for_history_rewrite": true
   },
   "current_snapshot": {
-    "captured_at_utc": "2026-12-29T02:23:19.306Z",
+    "captured_at_utc": "2026-12-29T02:26:15.747Z",
     "main_head_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
     "total_current_branches": 102,
     "target_item_branch_count": 17,
@@ -502,7 +502,7 @@
     ],
     "self_reference_note": "Item001 head recorded is the parent of this refresh; final Item001 head is read back after commit.",
     "live_unique_head_commit_count": 88,
-    "live_readback_scope": "Exact current Item005/006/009/012 owner branch heads refreshed from GitHub API; full branch census not repeated.",
+    "live_readback_scope": "Item006 exact branch head refreshed after CHG-073 TODO and manifest updates; full branch census not repeated.",
     "stage_b_comparison_note": "Stage B receipt and tag-comparison fields retained as historical 2026-12-28 evidence; archive-tag reassessment is not performed by this PR."
   },
   "current_branches": [
@@ -717,7 +717,7 @@
     },
     {
       "name": "item/006-completion-and-capability",
-      "head_sha": "bf8c1170c79769c24c5472e196795ffe1b521b4b",
+      "head_sha": "0ec3f3fdb9b3205957e32de4fd9ef40486864334",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -14042,8 +14042,8 @@
     "captured_at_utc": "2026-12-29T02:23:19.306Z",
     "exact_live_api_readback": true,
     "stage_b_tag_reassessment": "NOT_PERFORMED; previous tag evidence remains historical",
-    "item006_head_sha": "3355f8bd78199a41dd16541d32ea1c0012af7043",
-    "item006_refreshed_at_utc": "2026-12-29T02:16:15.361Z",
+    "item006_head_sha": "0ec3f3fdb9b3205957e32de4fd9ef40486864334",
+    "item006_refreshed_at_utc": "2026-12-29T02:26:15.747Z",
     "exact_item006_branch_readback": true,
     "refreshed_owner_heads": {
       "item/005-change-and-review-control": "5e1594b18c5109e4b137b0fa31df46ef97ff458c",
