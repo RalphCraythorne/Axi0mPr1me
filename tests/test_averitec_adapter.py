@@ -35,6 +35,7 @@ from axiompr1me.averitec import (
     load_predictions,
     validate_manifest,
     write_evaluation,
+    write_fever2025_submission,
 )
 
 SOURCE_COMMIT = "7c62d1ec8df3fb560d6efe2b85fa191135636f81"
@@ -363,6 +364,22 @@ class AVeriTeCAdapterTests(unittest.TestCase):
         predictions, _ = load_predictions(prediction_path, dataset)
         self.assertEqual(predictions[0]["pred_label"], "Not Enough Evidence")
         self.assertTrue(evidence_structure_status(predictions[0])[0])
+        submission_path = self.root / "submission.csv"
+        written = write_fever2025_submission(dataset, predictions, submission_path)
+        import csv
+        with written.open("r", encoding="utf-8", newline="") as stream:
+            reader = csv.DictReader(stream)
+            self.assertEqual(reader.fieldnames, ["id", "claim", "evi", "label"])
+            rows = list(reader)
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["id"], "c-1")
+        self.assertEqual(rows[0]["label"], "Not Enough Evidence")
+        self.assertEqual(
+            rows[0]["evi"],
+            "What is known?\\t\\t\\nNo sufficient evidence.",
+        )
+        with self.assertRaisesRegex(AVeriTeCError, "refusing to overwrite"):
+            write_fever2025_submission(dataset, predictions, submission_path)
 
     def test_2025_claim_id_format_requires_scraped_text(self):
         prediction = {
