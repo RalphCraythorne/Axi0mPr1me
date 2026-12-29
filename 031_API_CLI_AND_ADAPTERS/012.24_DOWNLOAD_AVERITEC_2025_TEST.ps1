@@ -13,7 +13,7 @@
 # COMPONENT_ID_AND_RESPONSIBILITY: PRIME-AVERITEC-2025-DATASET-DOWNLOADER — Item012; external blind-test data acquisition only; no claim-verdict authority
 # IMPLEMENTATION_SCOPE: DATA_ACQUISITION_ONLY; pinned download and provenance receipt; no inference, knowledge-store download, production ledger writes or VERIFIED1 promotion
 # INPUTS/OUTPUTS: Hugging Face dataset revision and destination outside repository; blind test JSON and sidecar receipt.
-# SECURITY: No remote scripts, package installation, credential use, archive extraction or repository writes.
+# SECURITY: Reads optional read-only HF_TOKEN from process environment for gated access; token is never printed or persisted. No remote scripts, package installation, archive extraction or repository writes.
 # RIGHTS: CC BY-NC 4.0; explicit non-commercial acceptance required. Additional owner-asserted permission instrument is not present in this repository.
 # POWERSHELL: 7+
 # CREATED: 2026-12-29; Africa/Johannesburg.
@@ -45,6 +45,11 @@ $sourceUrl = 'https://huggingface.co/chenxwh/AVeriTeC'
 $sourcePath = 'data/test_2025.json'
 $license = 'CC-BY-NC-4.0'
 $userAgent = 'Axi0mPr1me-AVeriTeC-2025-Downloader/1.0'
+$hfToken = [Environment]::GetEnvironmentVariable('HF_TOKEN')
+$headers = @{ 'User-Agent' = $userAgent }
+if (-not [string]::IsNullOrWhiteSpace($hfToken)) {
+    $headers['Authorization'] = "Bearer $hfToken"
+}
 $repoRoot = [System.IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
 $targetFull = [System.IO.Path]::GetFullPath($Destination)
 $parentPath = Split-Path -Parent $targetFull
@@ -70,13 +75,25 @@ if (-not $PSCmdlet.ShouldProcess($targetFull, 'Resolve, download and verify the 
     return
 }
 
+if ([string]::IsNullOrWhiteSpace($hfToken)) {
+    throw 'HF_TOKEN environment variable is required for this gated dataset. Add a read-only token as a protected GitHub Actions secret; never paste it into chat or commit it.'
+}
+
 $tempData = Join-Path $resolvedParent ('.averitec-2025-' + [guid]::NewGuid().ToString('N') + '.download.tmp')
 $tempManifest = "$tempData.manifest.tmp"
 $publishedData = $false
 $publishedManifest = $false
 
 try {
-    $repoInfo = Invoke-RestMethod -Uri "https://huggingface.co/api/models/$sourceRepo" -TimeoutSec 45 -Headers @{ 'User-Agent' = $userAgent }
+    try {
+        $repoInfo = Invoke-RestMethod -Uri "https://huggingface.co/api/models/$sourceRepo" -TimeoutSec 45 -Headers $headers
+    }
+    catch {
+        $status = 0
+        try { $status = [int]$_.Exception.Response.StatusCode } catch { }
+        if ($status -in 401, 403) { throw "Hugging Face denied repository metadata access (HTTP $status). Confirm account access and the read-only HF_TOKEN secret; credential values are never logged." }
+        throw "Hugging Face repository metadata request failed (HTTP $status); response body suppressed."
+    }
     $publishedLicense = [string]$repoInfo.cardData.license
     if ($publishedLicense.ToLowerInvariant() -ne 'cc-by-nc-4.0') {
         throw "Published Hugging Face license metadata must be cc-by-nc-4.0; received '$publishedLicense'."
@@ -92,7 +109,15 @@ try {
     }
 
     $treeUri = "https://huggingface.co/api/models/$sourceRepo/tree/$Revision/data?recursive=true&expand=true"
-    $tree = @(Invoke-RestMethod -Uri $treeUri -TimeoutSec 90 -Headers @{ 'User-Agent' = $userAgent })
+    try {
+        $tree = @(Invoke-RestMethod -Uri $treeUri -TimeoutSec 90 -Headers $headers)
+    }
+    catch {
+        $status = 0
+        try { $status = [int]$_.Exception.Response.StatusCode } catch { }
+        if ($status -in 401, 403) { throw "Hugging Face denied repository tree access (HTTP $status). Confirm account access and the read-only HF_TOKEN secret; credential values are never logged." }
+        throw "Hugging Face repository tree request failed (HTTP $status); response body suppressed."
+    }
     $entry = $tree | Where-Object {
         $_.type -eq 'file' -and ($_.path -eq $sourcePath -or $_.path -eq 'test_2025.json')
     } | Select-Object -First 1
@@ -117,8 +142,14 @@ try {
     }
 
     $rawUri = "https://huggingface.co/$sourceRepo/resolve/$Revision/$sourcePath?download=true"
-    Invoke-WebRequest -Uri $rawUri -OutFile $tempData -TimeoutSec 600 -MaximumRedirection 5 -Headers @{
-        'User-Agent' = $userAgent
+    try {
+        Invoke-WebRequest -Uri $rawUri -OutFile $tempData -TimeoutSec 600 -MaximumRedirection 5 -Headers $headers
+    }
+    catch {
+        $status = 0
+        try { $status = [int]$_.Exception.Response.StatusCode } catch { }
+        if ($status -in 401, 403) { throw "Hugging Face denied blind-test download (HTTP $status). Confirm dataset access and the read-only HF_TOKEN secret; credential values are never logged." }
+        throw "Hugging Face blind-test download failed (HTTP $status); response body suppressed."
     }
 
     $bytes = [System.IO.File]::ReadAllBytes($tempData)
@@ -182,6 +213,8 @@ try {
         source_url = $sourceUrl
         source_revision = $Revision
         source_revision_mode = $revisionMode
+        authentication_mode = 'HF_TOKEN_ENVIRONMENT'
+        credential_value_stored = $false
         source_path = $sourcePath
         split = 'test_2025'
         source_file_size_bytes = $expectedSize
