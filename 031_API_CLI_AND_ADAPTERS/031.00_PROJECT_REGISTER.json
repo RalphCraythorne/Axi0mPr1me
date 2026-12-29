@@ -145,29 +145,29 @@
     {
       "file_id": "012.18",
       "path": "src/axiompr1me/averitec.py",
-      "purpose": "Offline AVeriTeC data, rights manifest, prediction and evaluation library",
-      "status": "IMPLEMENTATION_CANDIDATE_TESTED_PENDING_INDEPENDENT_REVIEW",
+      "purpose": "Offline AVeriTeC 2023 JSON and FEVER 2025 JSONL loading, rights/integrity manifests, prediction validation, structural PRIME ten-field bundle validation and evaluation/export.",
+      "status": "IMPLEMENTATION_CANDIDATE_PENDING_39_CASE_EXACT_HEAD_CI_AND_INDEPENDENT_REVIEW",
       "path_exception": true
     },
     {
       "file_id": "012.19",
       "path": "src/axiompr1me/averitec_cli.py",
-      "purpose": "Offline AVeriTeC manifest, validation and evaluation CLI",
-      "status": "IMPLEMENTATION_CANDIDATE_TESTED_PENDING_INDEPENDENT_REVIEW",
+      "purpose": "Offline AVeriTeC manifest, validation, evaluation, FEVER 2025 export and optional PRIME record-bundle CLI.",
+      "status": "IMPLEMENTATION_CANDIDATE_PENDING_39_CASE_EXACT_HEAD_CI_AND_INDEPENDENT_REVIEW",
       "path_exception": true
     },
     {
       "file_id": "012.20",
       "path": "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1",
-      "purpose": "Fail-closed PowerShell 7 AVeriTeC runner",
-      "status": "IMPLEMENTATION_CANDIDATE_TESTED_PENDING_INDEPENDENT_REVIEW",
+      "purpose": "Fail-closed PowerShell 7 AVeriTeC evaluation runner; external paths, explicit rights acceptance, no network or production ledger writes.",
+      "status": "IMPLEMENTATION_CANDIDATE_PENDING_39_CASE_EXACT_HEAD_CI_AND_INDEPENDENT_REVIEW",
       "path_exception": false
     },
     {
       "file_id": "012.21",
       "path": "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md",
-      "purpose": "AVeriTeC adapter operator and rights instructions",
-      "status": "IMPLEMENTATION_CANDIDATE_TESTED_PENDING_INDEPENDENT_REVIEW",
+      "purpose": "AVeriTeC 2023/FEVER 2025 adapter operator, rights, data quality, bundle validator and production limitations.",
+      "status": "DOCUMENTATION_REVIEWED_PENDING_INDEPENDENT_REVIEW",
       "path_exception": false
     },
     {
@@ -179,8 +179,8 @@
     {
       "file_id": "012.23",
       "path": "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1",
-      "purpose": "PowerShell 7 downloader for pinned official AVeriTeC 2023 train/dev JSON; verifies Git blob SHA-1 and writes SHA-256 rights/provenance receipt outside the repository.",
-      "status": "IMPLEMENTATION_CANDIDATE_TESTED_PENDING_INDEPENDENT_REVIEW"
+      "purpose": "PowerShell 7 downloader for pinned official AVeriTeC 2023 train/dev JSON; verifies Git blob SHA-1 and writes SHA-256 rights/provenance receipts outside repository.",
+      "status": "IMPLEMENTATION_CANDIDATE_PENDING_39_CASE_EXACT_HEAD_CI_AND_INDEPENDENT_REVIEW"
     }
   ],
   "cross_item_tests": [
@@ -199,7 +199,7 @@
     "AVeriTeC dataset use is CC BY-NC 4.0 non-commercial only unless separate permission is obtained.",
     "Dataset, manifest, predictions and receipts must remain outside the Git working tree."
   ],
-  "status": "PARTIAL — 32 synthetic tests and pinned AVeriTeC 2023 train/dev integrity validation PASS on Windows and Ubuntu; independent review, PRIME runtime integration and official benchmark scoring remain open.",
+  "status": "PARTIAL",
   "last_change_id": "CHG-073",
-  "last_change_summary": "Record 32/32 cross-platform adapter tests, PowerShell parsing/WhatIf and official pinned AVeriTeC 2023 train/dev integrity validation; keep PRIME runtime and qualification explicitly open."
+  "last_change_summary": "Expanded AVeriTeC adapter to FEVER 2025 JSONL and structural PRIME bundle validation; current 39-case exact-head cross-platform run pending."
 }
