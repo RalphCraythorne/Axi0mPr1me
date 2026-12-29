@@ -3246,9 +3246,18 @@
       "router_test_file_id": "009.32",
       "state": "PR195_OPEN_SECURITY_REMEDIATION; EXACT_HEAD_CHANGE_CONTROL_PENDING",
       "chg_allocation_status": "PROVISIONAL_PENDING_ITEM005_ALLOCATION_IN_PR_189",
-      "python_tests": "16 dedicated router tests PASS against exact source blob SHAs; remote commit read-back and exact-head change-control remain pending.",
+      "python_tests": "16 dedicated router tests PASS on local remediation working copy (log SHA-256 d59ea015e97fa5ffa8fde75cb594575f375e976e534c73fda8837bf48ab264d3); local working-copy source blobs differ from pushed exact-head blobs, so exact-head Python tests remain NOT_TESTED pending Windows and Ubuntu reruns.",
       "router_unit_test_functions": 16,
-      "prerequisite_evidence_forgery_gap": "FIXED IN PR195 WORKING BRANCH; trusted verifier required; fail-closed when missing/rejected."
+      "prerequisite_evidence_forgery_gap": "FIXED IN PR195 WORKING BRANCH; trusted verifier required; fail-closed when missing/rejected.",
+      "exact_head_python_tests": "NOT_TESTED",
+      "test_count": 16,
+      "router_remote_blob_sha": "e7741a6c279987f95bde76f42b5ed47c0e0778e1",
+      "router_test_remote_blob_sha": "4d3a25b0af7377f7cebc8f0999a8e32af876a99e",
+      "router_working_copy_blob_sha": {
+        "router": "6ccab30f71bc401893cd8f69732f5c6aac8efc86",
+        "tests": "f085b8ade3748013f7b25032052cf6bbdc4ec606"
+      },
+      "change_control": "PENDING_EXACT_PR_HEAD_WORKFLOW"
     },
     "chg071_allocation": {
       "change_id": "CHG-071",

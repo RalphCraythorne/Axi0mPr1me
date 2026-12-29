@@ -26,7 +26,7 @@
     "GitHub main branch and 100 live branch refs; 89 distinct branch-tip commits",
     "Root pyproject.toml and tests/test_phase1.py (read-only; no test execution)"
   ],
-  "change_summary": "Add the shared PRIME operation router under Item 007 and its 14-test unit suite under Item 009. Refresh only the Item001 master file register to the exact post-PR194 main baseline and register the two code/test paths plus this manifest as pending PR1 files. This router routes registered project operations only; it does not replace the canonical engine dispatcher or ARC ORC. Menus, CLI hooks and installed-package test helpers are deliberately reserved for a later owner-authorized PR. Security remediation: prerequisite evidence supplied by a dispatch caller is no longer trusted from its type/status/scope alone. A separately configured application-level prerequisite verifier must authenticate each receipt against an authoritative evidence store or controlled signature-verification mechanism; absent or rejected verification blocks before handler invocation.",
+  "change_summary": "Add the shared PRIME operation router under Item 007 and its 16-test unit suite under Item 009. Refresh only the Item001 master file register to the exact post-PR194 main baseline and register the two code/test paths plus this manifest as pending PR1 files. This router routes registered project operations only; it does not replace the canonical engine dispatcher or ARC ORC. Menus, CLI hooks and installed-package test helpers are deliberately reserved for a later owner-authorized PR. Security remediation: prerequisite evidence supplied by a dispatch caller is no longer trusted from its type/status/scope alone. A separately configured application-level prerequisite verifier must authenticate each receipt against an authoritative evidence store or controlled signature-verification mechanism; absent or rejected verification blocks before handler invocation.",
   "companion_record_matrix": {
     "000": {
       "status": "NOT_AFFECTED",
@@ -170,7 +170,7 @@
     "router_blob_sha": "e7741a6c279987f95bde76f42b5ed47c0e0778e1",
     "router_test_blob_sha": "4d3a25b0af7377f7cebc8f0999a8e32af876a99e",
     "router_unit_test_functions": 16,
-    "python_tests": "PASS — 16 dedicated router tests passed locally against the exact router/test source bytes recorded by the blob SHAs in this manifest. Test run: PYTHONPATH=src python -m pytest -q menu_router_tests/router; Python 3.13.5; Linux x86_64; exit 0; 16 passed; log SHA-256 7d06deb8ec0d44070d686e2fbecce07723191c241c050135c1b2f98fdda973fc. Remote exact-head read-back and PR change-control workflow remain separate checks.",
+    "python_tests": "PASS — 16 dedicated router tests passed in the local remediation working copy. Command: PYTHONPATH=src python -m pytest -q menu_router_tests/router; Python 3.13.5; Linux x86_64; exit 0; 16 passed; raw log SHA-256 d59ea015e97fa5ffa8fde75cb594575f375e976e534c73fda8837bf48ab264d3. Scope limitation: local working-copy Git blob IDs were router 6ccab30f71bc401893cd8f69732f5c6aac8efc86 and tests f085b8ade3748013f7b25032052cf6bbdc4ec606; these do NOT match the pushed exact-head blobs listed below.",
     "root_pytest": "NOT_TESTED by this remediation run. Owner-reported 43 passed on the previous head used root pytest discovery (pyproject.toml testpaths=tests) and did not collect menu_router_tests/router; do not count it as router evidence.",
     "windows_test_command": "py -3.11 -m pytest -q menu_router_tests/router",
     "ubuntu_test_command": "python3.11 -m pytest -q menu_router_tests/router",
@@ -181,7 +181,18 @@
     "prerequisite_forgery_tests": [
       "test_fake_pass_prerequisite_evidence_cannot_unlock_gated_operation",
       "test_trusted_evidence_verifier_rejects_forged_pass_with_unknown_receipt_id"
-    ]
+    ],
+    "exact_head_python_tests": "NOT_TESTED — byte-identical exact-head execution has not been performed. Pushed blobs are router e7741a6c279987f95bde76f42b5ed47c0e0778e1 and tests 4d3a25b0af7377f7cebc8f0999a8e32af876a99e. Owner Windows and Ubuntu runs must use this exact PR head and explicit menu_router_tests/router path.",
+    "owner_windows_pre_fix": "NOT_VALID_FOR_SECURITY_FIX — owner-reported 43 passed was on previous head 41693eea0bba473610bf390916b05260764b6687 and root pytest collection (pyproject testpaths=tests), not the dedicated router suite.",
+    "router_working_copy_test_blobs": {
+      "router": "6ccab30f71bc401893cd8f69732f5c6aac8efc86",
+      "tests": "f085b8ade3748013f7b25032052cf6bbdc4ec606"
+    },
+    "router_exact_head_blobs": {
+      "router": "e7741a6c279987f95bde76f42b5ed47c0e0778e1",
+      "tests": "4d3a25b0af7377f7cebc8f0999a8e32af876a99e"
+    },
+    "router_test_log_sha256": "d59ea015e97fa5ffa8fde75cb594575f375e976e534c73fda8837bf48ab264d3"
   },
   "side_effects": [
     "Creates the authorized work branch from exact main 715765dcf4237d66e6916d69ba91266f1724f589.",
