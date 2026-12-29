@@ -183,7 +183,7 @@ jobs:
           Write-Output "AVERITEC_2023_TRAIN_SHA256=$trainSha256"
           Write-Output "AVERITEC_2023_TRAIN_WARNINGS=$($trainValidation.data_quality_warning_count)"
 
-      - name: List official FEVER 2025 Google Drive folder (no dataset download)
+      - name: Download and validate official FEVER 2025 blind test JSON (non-commercial)
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
@@ -194,43 +194,108 @@ jobs:
           if (($packageInfo -join ' ') -notmatch '7\.0\.1') { throw "Unexpected gdown package version: $($packageInfo -join ' ')" }
           if (($packageInfo -join ' ') -notmatch 'MIT') { throw "Unexpected gdown package licence: $($packageInfo -join ' ')" }
           python -m pip show gdown | Set-Content -LiteralPath (Join-Path $env:RUNNER_TEMP 'averitec-2025-gdown-pip-show.txt')
+          $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/src')
           $download2025Script = Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1'
-          $listingDestination = Join-Path $env:RUNNER_TEMP 'averitec-test-2025.json'
-          & $download2025Script -Destination $listingDestination -AcceptNonCommercialLicense -ListOnly
-          if ($LASTEXITCODE -ne 0) { throw "FEVER 2025 Drive folder listing failed: $LASTEXITCODE" }
-          $listingPath = "$listingDestination.folder-listing.json"
-          $manifestPath = "$listingDestination.manifest.json"
-          if (-not (Test-Path -LiteralPath $listingPath -PathType Leaf)) { throw 'FEVER 2025 Drive listing receipt was not created.' }
-          if (-not (Test-Path -LiteralPath $manifestPath -PathType Leaf)) { throw 'FEVER 2025 Drive manifest was not created.' }
+          $datasetPath = Join-Path $env:RUNNER_TEMP 'averitec-test-2025.json'
+          $downloadReceipt = "$datasetPath.manifest.json"
+          $listingPath = "$datasetPath.folder-listing.json"
+          $adapterReceipt = Join-Path $env:RUNNER_TEMP 'averitec-test-2025.adapter-manifest.json'
+          & $download2025Script -Destination $datasetPath -AcceptNonCommercialLicense -Download -FileId '1nmFqCWJ--bXCgmV0aVU9H6JuOZsDWPaW'
+          if ($LASTEXITCODE -ne 0) { throw "FEVER 2025 test data download failed: $LASTEXITCODE" }
+          if (-not (Test-Path -LiteralPath $datasetPath -PathType Leaf)) { throw 'FEVER 2025 test dataset was not downloaded.' }
+          foreach ($receiptPath in @($downloadReceipt, $listingPath)) {
+            if (-not (Test-Path -LiteralPath $receiptPath -PathType Leaf)) { throw "Expected FEVER 2025 receipt missing: $receiptPath" }
+          }
+          $download = Get-Content -LiteralPath $downloadReceipt -Raw | ConvertFrom-Json
           $listing = Get-Content -LiteralPath $listingPath -Raw | ConvertFrom-Json
-          $receipt = Get-Content -LiteralPath $manifestPath -Raw | ConvertFrom-Json
-          if ($receipt.status -ne 'FOLDER_LISTED_ONLY_DATA_NOT_DOWNLOADED') { throw 'FEVER 2025 folder listing did not remain in list-only mode.' }
-          if ($receipt.source_folder_id -ne '1DzcJogH3592Ibv19uFWUI84FpbL7NCcC') { throw 'FEVER 2025 official Drive folder ID mismatch.' }
-          $candidates = @($listing.test_json_candidates)
-          $knowledge = @($listing.knowledge_store_candidates)
-          $listingSha256 = (Get-FileHash -LiteralPath $listingPath -Algorithm SHA256).Hash.ToLowerInvariant()
-          Write-Output "AVERITEC_2025_FOLDER_LISTING_SHA256=$listingSha256"
-          Write-Output "AVERITEC_2025_TEST_CANDIDATE_COUNT=$($candidates.Count)"
-          foreach ($candidate in $candidates) {
-            Write-Output "AVERITEC_2025_TEST_CANDIDATE=$($candidate.path)|$($candidate.file_id)"
+          if ($download.status -ne 'DOWNLOADED_SHA256_RECORDED_SOURCE_CHECKSUM_NOT_AVAILABLE') { throw 'FEVER 2025 download receipt status is incorrect.' }
+          if ($download.source_folder_id -ne '1DzcJogH3592Ibv19uFWUI84FpbL7NCcC') { throw 'FEVER 2025 source folder ID mismatch.' }
+          if ($download.source_file_id -ne '1nmFqCWJ--bXCgmV0aVU9H6JuOZsDWPaW') { throw 'FEVER 2025 source file ID mismatch.' }
+          if ($download.source_file_name -ne 'test_2025.json') { throw 'FEVER 2025 source filename mismatch.' }
+          if ($download.license -ne 'CC-BY-NC-4.0' -or $download.noncommercial_acceptance -ne $true) { throw 'FEVER 2025 rights acceptance is incomplete.' }
+          if ($download.commercial_use -ne 'NOT_CLEARED_BY_THIS_RECEIPT') { throw 'FEVER 2025 receipt must not imply commercial-use clearance.' }
+          if ($download.knowledge_store_download_status -ne 'NOT_DOWNLOADED') { throw 'FEVER 2025 knowledge store must remain undownloaded in this job.' }
+          if (@($listing.test_json_candidates).Count -ne 1 -or $listing.test_json_candidates[0].file_id -ne $download.source_file_id) { throw 'FEVER 2025 folder listing does not bind the selected test file.' }
+          $actualSha256 = (Get-FileHash -LiteralPath $datasetPath -Algorithm SHA256).Hash.ToLowerInvariant()
+          if ($download.sha256 -ne $actualSha256) { throw 'FEVER 2025 downloader SHA-256 does not match the downloaded file.' }
+          $env:AVERITEC_2025_DATASET = $datasetPath
+          $env:AVERITEC_2025_RECEIPT = $downloadReceipt
+          $env:AVERITEC_2025_ADAPTER_RECEIPT = $adapterReceipt
+          @'
+          import json, os
+          from pathlib import Path
+          from axiompr1me.averitec import load_dataset
+
+          dataset_path = Path(os.environ["AVERITEC_2025_DATASET"])
+          receipt_path = Path(os.environ["AVERITEC_2025_RECEIPT"])
+          adapter_path = Path(os.environ["AVERITEC_2025_ADAPTER_RECEIPT"])
+          dataset = load_dataset(dataset_path)
+          if len(dataset.claims) != 1000:
+              raise SystemExit(f"Expected 1000 FEVER 2025 blind claims; received {len(dataset.claims)}")
+          if len(set(dataset.claim_ids)) != len(dataset.claim_ids):
+              raise SystemExit("FEVER 2025 claim IDs are not unique")
+          if any(not isinstance(x, str) or not x.strip() for x in dataset.claim_ids):
+              raise SystemExit("FEVER 2025 claim IDs must be non-empty strings")
+          if any(claim.get("label") not in (None, "") for claim in dataset.claims):
+              raise SystemExit("Blind FEVER 2025 test data unexpectedly contains labels")
+          receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
+          if receipt.get("sha256") != dataset.sha256 or receipt.get("size_bytes") != dataset.size_bytes:
+              raise SystemExit("FEVER 2025 downloader receipt does not match dataset bytes")
+          receipt["claim_count"] = len(dataset.claims)
+          receipt["claim_ids_unique"] = True
+          receipt["label_presence"] = "ALL_UNLABELLED"
+          receipt["adapter_validation_status"] = "PASS_STRICT_DATASET_SCHEMA"
+          receipt["data_quality_warning_count"] = len(dataset.data_quality_warnings)
+          receipt["data_quality_warnings"] = list(dataset.data_quality_warnings)
+          receipt_path.write_text(json.dumps(receipt, sort_keys=True, indent=2) + "\n", encoding="utf-8")
+          adapter = {
+              "schema_id": "AXIOMPRIME-AVERITEC-2025-ADAPTER-VALIDATION",
+              "schema_version": "1.0.0",
+              "source_folder_id": receipt["source_folder_id"],
+              "source_file_id": receipt["source_file_id"],
+              "source_file_name": receipt["source_file_name"],
+              "source_sha256": dataset.sha256,
+              "claim_count": len(dataset.claims),
+              "claim_ids_unique": True,
+              "label_presence": "ALL_UNLABELLED",
+              "data_quality_warning_count": len(dataset.data_quality_warnings),
+              "data_quality_warnings": list(dataset.data_quality_warnings),
+              "semantic_evidence_adequacy": "NOT_ASSESSED",
+              "prime_predictions": "NOT_SUPPLIED",
+              "official_ev2r_score": "NOT_CALCULATED",
+              "verified1": "NOT_QUALIFIED",
+              "production_qualification": "NOT_QUALIFIED",
           }
-          Write-Output "AVERITEC_2025_KNOWLEDGE_STORE_CANDIDATE_COUNT=$($knowledge.Count)"
-          foreach ($item in $knowledge) {
-            Write-Output "AVERITEC_2025_KNOWLEDGE_STORE_CANDIDATE=$($item.path)|$($item.file_id)"
-          }
-          Write-Output 'AVERITEC_2025_DATASET_DOWNLOAD=NOT_TESTED_LIST_ONLY'
+          adapter_path.write_text(json.dumps(adapter, sort_keys=True, indent=2) + "\n", encoding="utf-8")
+          print(json.dumps({
+              "status": "PASS_STRICT_DATASET_SCHEMA",
+              "claim_count": len(dataset.claims),
+              "dataset_sha256": dataset.sha256,
+              "source_file_id": receipt["source_file_id"],
+              "data_quality_warning_count": len(dataset.data_quality_warnings),
+              "knowledge_store_status": "INVENTORIED_NOT_DOWNLOADED",
+              "knowledge_store_candidate_count": len(receipt.get("knowledge_store_files", [])),
+          }, sort_keys=True))
+          '@ | python -
+          if ($LASTEXITCODE -ne 0) { throw "FEVER 2025 strict dataset validation failed: $LASTEXITCODE" }
+          $verified = Get-Content -LiteralPath $downloadReceipt -Raw | ConvertFrom-Json
+          Write-Output "AVERITEC_2025_CLAIMS=$($verified.claim_count)"
+          Write-Output "AVERITEC_2025_SHA256=$($verified.sha256)"
+          Write-Output "AVERITEC_2025_SOURCE_FILE_ID=$($verified.source_file_id)"
+          Write-Output "AVERITEC_2025_DATASET_VALIDATION=PASS"
 
       - name: Preserve dataset verification receipts only
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: averitec-2023-2025-drive-listing-receipts-${{ matrix.os }}
+          name: averitec-2023-2025-data-verification-receipts-${{ matrix.os }}
           path: |
             ${{ runner.temp }}/averitec-dev.json.manifest.json
             ${{ runner.temp }}/averitec-dev.adapter-manifest.json
             ${{ runner.temp }}/averitec-train.json.manifest.json
             ${{ runner.temp }}/averitec-train.adapter-manifest.json
             ${{ runner.temp }}/averitec-test-2025.json.folder-listing.json
+            ${{ runner.temp }}/averitec-test-2025.adapter-manifest.json
             ${{ runner.temp }}/averitec-test-2025.json.manifest.json
             ${{ runner.temp }}/averitec-2025-gdown-pip-show.txt
           if-no-files-found: warn
@@ -240,7 +305,7 @@ jobs:
         if: always()
         shell: pwsh
         run: |
-          foreach ($name in @('averitec-dev.json', 'averitec-train.json', 'averitec-test-2025.json', 'averitec-test-2025.json.manifest.json', 'averitec-test-2025.json.folder-listing.json', 'averitec-2025-gdown-pip-show.txt')) {
+          foreach ($name in @('averitec-dev.json', 'averitec-train.json', 'averitec-test-2025.json', 'averitec-test-2025.json.manifest.json', 'averitec-test-2025.json.folder-listing.json', 'averitec-test-2025.adapter-manifest.json', 'averitec-2025-gdown-pip-show.txt')) {
             $datasetPath = Join-Path $env:RUNNER_TEMP $name
             if (Test-Path -LiteralPath $datasetPath) {
               Remove-Item -LiteralPath $datasetPath -Force
