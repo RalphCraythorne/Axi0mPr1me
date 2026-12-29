@@ -4884,10 +4884,10 @@
       "path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
       "owning_item": "012",
       "owning_branch": "work/averitec-2025-drive-downloader-fix-20261229",
-      "source_branch_commit": "718fb691f924bc352bb2da89b513b5fc63fe07ba",
+      "source_branch_commit": "97069057fb6860fec27810a4d69501c106a4c81a",
       "old_main_blob_sha": "0cf4a60f0d154b4c1812d9617331179f73891e85",
-      "candidate_blob_sha": "4b921f45c352a8d3a068b7e6bd7687e18b40ccd2",
-      "size_bytes": 12131,
+      "candidate_blob_sha": "ab614ba21cc6b9978b9cc764d44845b6aecc5057",
+      "size_bytes": 12719,
       "status": "PENDING_PR_201"
     }
   ],
@@ -5202,9 +5202,9 @@
       "path_exception": false,
       "change_id": "CHG-073",
       "status": "PENDING_PR_201",
-      "source_branch_commit": "718fb691f924bc352bb2da89b513b5fc63fe07ba",
-      "blob_sha": "4b921f45c352a8d3a068b7e6bd7687e18b40ccd2",
-      "size_bytes": 12131,
+      "source_branch_commit": "97069057fb6860fec27810a4d69501c106a4c81a",
+      "blob_sha": "ab614ba21cc6b9978b9cc764d44845b6aecc5057",
+      "size_bytes": 12719,
       "pull_request_number": 198,
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
       "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
@@ -5417,5 +5417,5 @@
     }
   ],
   "last_change_id": "CHG-073",
-  "last_change_summary": "Register follow-up official FEVER 2025 Drive downloader, operator instructions and Item012 register candidate blobs for PR201."
+  "last_change_summary": "Refresh exact 012.24 candidate blob after Drive downloader hardening."
 }
