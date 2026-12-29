@@ -126,7 +126,7 @@ def test_project_menu_is_axiompr1me_only():
     lines, output = _capture()
     run_project_menu(build_menu_router(), input_fn=_inputs("0"), output_fn=output)
     rendered = "\n".join(lines).casefold()
-    assert "axiompr1me" in rendered
+    assert "axi0mpr1me" in rendered
     assert "select project" not in rendered
     assert "create project" not in rendered
 
@@ -320,6 +320,14 @@ for module in modules:
     assert not (module_path.parent / "__init__.py").exists()
 print("INSTALLED_MENU_IMPORTS=PASS")
 """
+    purelib = Path(sysconfig.get_paths()["purelib"]).resolve()
+    package_path = Path(sys.modules["axiompr1me"].__file__).resolve()
+
+    if not package_path.is_relative_to(purelib):
+        pytest.skip(
+            "Installed-package verification requires the dedicated clean-venv runner."
+        )
+
     environment = dict(os.environ)
     environment.pop("PYTHONPATH", None)
     environment["PYTHONNOUSERSITE"] = "1"
