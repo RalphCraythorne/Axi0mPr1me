@@ -817,7 +817,7 @@ def write_fever2025_submission(
                     raise AVeriTeCError(f"submission claim_id mismatch at index {index}")
                 if not isinstance(reference.get("claim"), str) or not reference["claim"].strip():
                     raise AVeriTeCError(
-                        f"cannot export blank claim {dataset.claim_ids[index]}"
+                        f"cannot export blank reference claim text for {dataset.claim_ids[index]}"
                     )
                 claim_text = prediction.get("claim", reference["claim"])
                 if claim_text != reference["claim"]:
@@ -929,7 +929,7 @@ def evaluate(
         )
     if any(warning.startswith("BLANK_CLAIM_TEXT:") for warning in dataset.data_quality_warnings):
         raise AVeriTeCError(
-            "reference dataset contains a blank claim; evaluation is blocked until the official source record is corrected or excluded by an organiser-approved rule"
+            "reference dataset contains blank reference claim text; evaluation is blocked until the official source record is corrected or excluded by an organiser-approved rule"
         )
     report, rows = _evaluate_labelled_reference_dataset(
         dataset, predictions, predictions_hash, manifest
