@@ -5082,6 +5082,16 @@
       "path_exception": false,
       "change_id": "CHG-073",
       "status": "RESERVED_PENDING_CREATION"
+    },
+    {
+      "file_id": "003.05",
+      "path": "evidence/change_control/CHG-074-item-003-requirement-owner-crosswalk.json",
+      "owning_item": "003",
+      "owning_branch": "item/003-master-system-specification",
+      "purpose": "Change-control manifest for reconciling the 003.03 requirements register owner column to the current 17-item owner mapping in 001.01.",
+      "path_exception": true,
+      "change_id": "CHG-074",
+      "status": "RESERVED_PENDING_PR"
     }
   ],
   "pending_merge_files": [
@@ -5273,6 +5283,6 @@
       "merged_main_commit": "e1c31035b8af897f33ab5953052f0c086e1020a4"
     }
   ],
-  "last_change_id": "CHG-073",
-  "last_change_summary": "Reserve Item012.24 for the separately pinned AVeriTeC 2025 blind test dataset downloader."
+  "last_change_id": "CHG-074",
+  "last_change_summary": "Reserve Item003.05 before publishing the requirements-owner crosswalk manifest."
 }
