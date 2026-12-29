@@ -5072,6 +5072,16 @@
       "size_bytes": 7515,
       "pull_request_number": 199,
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/199"
+    },
+    {
+      "file_id": "012.24",
+      "path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "purpose": "Pinned Hugging Face AVeriTeC 2025 blind test JSONL downloader with revision/file integrity receipts and non-commercial rights gate.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "RESERVED_PENDING_CREATION"
     }
   ],
   "pending_merge_files": [
@@ -5264,5 +5274,5 @@
     }
   ],
   "last_change_id": "CHG-073",
-  "last_change_summary": "Refresh Item006.14 manifest blob and source branch head after owner authorization and TODO ownership-crosswalk updates."
+  "last_change_summary": "Reserve Item012.24 for the separately pinned AVeriTeC 2025 blind test dataset downloader."
 }
