@@ -1186,3 +1186,12 @@ The Item005 central change-control PR and linked Item001, Item006, Item009 and I
 PR #189 had already merged before the final CHG-073 WHY/log updates. Those updates were therefore published as a separate post-merge Item005 follow-up PR #203, not represented as changes to the closed PR #189. The permanent Item005 branch was aligned to current main using a non-force two-parent merge; no main-branch write or force-push was performed. The active CHG-073 manifest now declares the exact six-path diff against the current main base.
 
 The latest Item009 conformance evidence remains run 52432977002: 50/50 synthetic tests PASS on Windows and Ubuntu; official train/dev integrity validation PASS; optional PRIME ten-field bundle validation PASS_STRUCTURAL_ONLY. PRIME runtime, official benchmark scores, semantic evidence adequacy, VERIFIED1 and production remain NOT_TESTED / NOT_CALCULATED / NOT_ASSESSED / NOT_QUALIFIED as applicable.
+
+ 
+### CHG-073 follow-up PR replacement addendum
+
+**Date:** 2026-12-29  
+**Closed PR:** #203 — closed unmerged; its pull-request event used stale base SHA 2b4359d13ac64f39e4ad36d1cbe711374e88f30b after main advanced to 858b70f250e1da731d749a8a1cbddb606412c673. The branch push check passed against the refreshed merge base, but the PR event detected two active manifests because the stale base included other merged CHG-073 manifests.  
+**Replacement PR:** #206 — draft, opened against the refreshed main base; exact active-manifest and changed-path validation pending.  
+**Reason:** Preserve the single-active-manifest rule and ensure the push and pull-request workflows evaluate the same base commit. No force-push or main-branch write was performed.
+
