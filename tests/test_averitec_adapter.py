@@ -289,5 +289,112 @@ class AVeriTeCAdapterTests(unittest.TestCase):
         )
 
 
+
+    def test_averitec_2023_nested_question_answer_format(self):
+        self.dataset_path.write_text(json.dumps([{
+            "claim": "Legacy claim",
+            "label": "Supported",
+            "justification": "A supported claim.",
+            "questions": [{
+                "question": "What is the source?",
+                "answers": [{
+                    "answer": "The source supports the claim.",
+                    "source_url": "https://example.org/source",
+                    "answer_type": "Extractive",
+                }],
+            }],
+        }]), encoding="utf-8")
+        dataset = load_dataset(self.dataset_path)
+        prediction_path = self.root / "legacy-predictions.json"
+        prediction_path.write_text(json.dumps([{
+            "label": "Supported",
+            "justification": "A supported claim.",
+            "questions": [{
+                "question": "What is the source?",
+                "answers": [{
+                    "answer": "The source supports the claim.",
+                    "source_url": "https://example.org/source",
+                }],
+            }],
+        }]), encoding="utf-8")
+        predictions, _ = load_predictions(prediction_path, dataset)
+        self.assertEqual(predictions[0]["pred_label"], "Supported")
+        self.assertEqual(
+            evidence_structure_status(predictions[0]),
+            (True, "AVeriteC_2023_QA_STRUCTURE_COMPLETE_NOT_SEMANTICALLY_ASSESSED"),
+        )
+
+    def test_averitec_2025_jsonl_claim_and_prediction_format(self):
+        self.dataset_path.write_text(
+            '{"claim_id":"c-1","claim":"A claim","label":"Not Enough Info"}\n',
+            encoding="utf-8",
+        )
+        dataset = load_dataset(self.dataset_path)
+        self.assertEqual(dataset.claim_ids, ("c-1",))
+        self.assertEqual(dataset.claims[0]["label"], "Not Enough Info")
+        prediction_path = self.root / "2025-predictions.jsonl"
+        prediction_path.write_text(
+            json.dumps({
+                "claim_id": "c-1",
+                "claim": "A claim",
+                "pred_label": "Not Enough Evidence",
+                "evidence": [{
+                    "question": "What is known?",
+                    "answer": "No sufficient evidence.",
+                    "url": "https://example.org/source",
+                    "scraped_text": "The source text.",
+                }],
+            }) + "\n",
+            encoding="utf-8",
+        )
+        predictions, _ = load_predictions(prediction_path, dataset)
+        self.assertEqual(predictions[0]["pred_label"], "Not Enough Evidence")
+        self.assertTrue(evidence_structure_status(predictions[0])[0])
+
+    def test_2025_claim_id_format_requires_scraped_text(self):
+        prediction = {
+            "claim_id": "c-1",
+            "pred_label": "Supported",
+            "evidence": [{
+                "question": "Q?",
+                "answer": "A.",
+                "url": "https://example.org",
+            }],
+        }
+        ok, status = evidence_structure_status(prediction)
+        self.assertFalse(ok)
+        self.assertIn("SCRAPED_TEXT_MISSING", status)
+
+    def test_prediction_claim_text_must_match_reference(self):
+        pred = self.root / "mismatched-claim.json"
+        pred.write_text(json.dumps([
+            {"claim": "Different claim", "pred_label": "Supported"},
+            {"pred_label": "Refuted"},
+        ]), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "claim text mismatch"):
+            load_predictions(pred, self.dataset)
+
+    def test_jsonl_rejects_duplicate_keys(self):
+        self.dataset_path.write_text(
+            '{"claim":"A","label":"Supported","label":"Refuted"}\n',
+            encoding="utf-8",
+        )
+        with self.assertRaisesRegex(AVeriTeCError, "duplicate JSON object key"):
+            load_dataset(self.dataset_path)
+
+    def test_2023_question_answer_without_text_is_rejected(self):
+        self.dataset_path.write_text(json.dumps([{
+            "claim": "A",
+            "label": "Supported",
+            "questions": [{
+                "question": "Q?",
+                "answers": [{"source_url": "https://example.org"}],
+            }],
+        }]), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "has no answer text"):
+            load_dataset(self.dataset_path)
+
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
