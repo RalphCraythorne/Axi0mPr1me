@@ -17,7 +17,7 @@
 # RIGHTS: Acquired under owner non-commercial approval; dataset terms NOT_VERIFIED; no redistribution; no dataset copies committed.
 # POWERSHELL: 7+
 # CREATED: 2026-12-29; Africa/Johannesburg.
-# VALIDATION: Parser, WhatIf, folder listing, exact test-file selection, download hash and strict JSONL validation required on Windows and Ubuntu.
+# VALIDATION: Parser, WhatIf, folder listing, exact test-file selection, download hash and strict JSONL validation required on Windows. Ubuntu: NOT_SUPPORTED by owner decision, not tested.
 [CmdletBinding(SupportsShouldProcess = $true, ConfirmImpact = 'Medium')]
 param(
     [Parameter(Mandatory)]

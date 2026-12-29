@@ -6,7 +6,7 @@
   "project_id": "AXIOMPRIME",
   "title": "Add isolated AVeriTeC evaluation adapter and PowerShell runner",
   "working_branch": "work/averitec-2025-drive-downloader-fix-20261229",
-  "base_commit": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
+  "base_commit": "1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0",
   "declared_changed_paths": [
     "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
     "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
@@ -253,7 +253,7 @@
         "detail": "Dataset integrity and synthetic tests do not satisfy PRIME's seven promotion gates."
       }
     ],
-    "follow_up": "PR #206 remains an open draft sub-PR under CHG-073. Run exact-head tests on this candidate before any status promotion.",
+    "follow_up": "Windows exact-head parser, WhatIf, folder listing, explicit-file selection, download hash and strict JSONL validation remain NOT_TESTED for the current candidate branch. Ubuntu: NOT_SUPPORTED by owner decision, not tested. Historical Ubuntu/Windows baseline receipts above remain unchanged.",
     "latest_run": {
       "id": 52432977002,
       "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432977002",
@@ -382,7 +382,7 @@
     "legacy_traxiom_ollama_verifier": "NOT_REUSED; external LLM stance generation conflicts with PRIME truth-authority boundary"
   },
   "tested_source_blob_sha": "d438b832a965e0a600ecee85e3d532804bcc02cb",
-  "last_change_summary": "Merged current main into the downloader candidate branch using a normal non-force two-parent commit. Candidate downloader identity is bound to its current PR branch blob; exact-head Windows and Ubuntu checks remain pending. Historical baseline results are not reused as candidate evidence.",
+  "last_change_summary": "Main was merged normally into this downloader candidate branch. Current candidate requires Windows exact-head validation; Ubuntu: NOT_SUPPORTED by owner decision, not tested. Historical baseline Ubuntu/Windows receipts remain unchanged.",
   "dataset_2025_download": {
     "script_file_id": "012.24",
     "script_path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
@@ -484,5 +484,6 @@
     "merge_commit_sha": "4fdc72f0aa9dd0263f464e7e90d362b014224458",
     "exact_candidate_tests": "PENDING",
     "qualification": "NOT_IMPLIED_BY_BRANCH_SYNC"
-  }
+  },
+  "owner_exception": "Owner exception to Item002 sections 2/6.1 for WHY/TODO companions only, granted 2026-12-29."
 }
