@@ -14,7 +14,7 @@
   "purpose": "Input reasoning workbench: application CLI, adapters, API boundaries, observability, audit and deployment packaging.",
   "subfolder_policy": "Plain grouping names only; every file is assigned one Item012 file ID and registered in 001.02.",
   "file_identifier_rule": "012.FF — two-digit serial while below 100; never reused.",
-  "next_file_serial": 25,
+  "next_file_serial": 26,
   "authority": [
     "003.01 MSSV V2.0.0",
     "002.02",
@@ -146,8 +146,9 @@
       "file_id": "012.18",
       "path": "src/axiompr1me/averitec.py",
       "purpose": "Offline AVeriTeC 2023 JSON and FEVER 2025 JSONL loading, rights/integrity manifests, prediction validation, structural PRIME ten-field bundle validation and evaluation/export.",
-      "status": "CI_VERIFIED_PENDING_PR_MERGE",
-      "path_exception": true
+      "status": "STAGE_I_REMEDIATION_CANDIDATE_PENDING_EXACT_HEAD_RETEST",
+      "path_exception": true,
+      "blob_sha": "bb8f99b360f393877c3515cf85b28a5a9cf7bfb0"
     },
     {
       "file_id": "012.19",
@@ -195,6 +196,13 @@
       "candidate_branch": "work/averitec-2025-drive-downloader-fix-20261229",
       "candidate_source_head": "65ae86b851771ed0ce8135e31fa6640a604753b2",
       "candidate_test_status": "NOT_TESTED"
+    },
+    {
+      "file_id": "012.25",
+      "path": "evidence/change_control/CHG-073-item-012.25-stage1-adapter-hardening.json",
+      "purpose": "CHG-073 sub-PR manifest for Stage I AVeriTeC adapter security remediations.",
+      "status": "CHANGE_CONTROL_MANIFEST_OPEN_DRAFT_PR_215",
+      "path_exception": true
     }
   ],
   "cross_item_tests": [
@@ -215,7 +223,7 @@
   ],
   "status": "PARTIAL — merged PR204 downloader baseline, AVeriTeC train/dev integrity and 50 synthetic adapter tests remain PASS on Ubuntu and Windows. PR206 hardened downloader candidate is NOT_TESTED. PRIME prediction generation, official benchmark scores and production qualification remain NOT_DONE.",
   "last_change_id": "CHG-073",
-  "last_change_summary": "PR206 candidate against main 4e37e07c16fee970c2f38fee3ad6ae847ee63156; prior verified baseline d438b832a965e0a600ecee85e3d532804bcc02cb retained; candidate blob ab614ba21cc6b9978b9cc764d44845b6aecc5057 remains NOT_TESTED.",
+  "last_change_summary": "PR206 downloader candidate remains NOT_TESTED (candidate blob ab614ba21cc6b9978b9cc764d44845b6aecc5057). Main also records PR215 Stage I remediation baseline: three control gaps identified; exact-head remediation verification is recorded in Item010/Item006. Historical Ubuntu/Windows baseline receipts are retained unchanged.",
   "integration_capabilities": {
     "dataset_adapter": "PASS",
     "prediction_input": "PASS",
@@ -261,5 +269,19 @@
     "fever_2025_data_quality_warnings": 0,
     "knowledge_store_download": "NOT_DOWNLOADED",
     "production_qualification": "NOT_QUALIFIED"
+  },
+  "stage_i_remediation": {
+    "baseline_run_id": 52540776682,
+    "baseline_source_commit": "6edd4842718e8148b055ce65147a830f3a76fc25",
+    "baseline_adapter_blob": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
+    "baseline_result": "FAIL_3; 60_PASS; 1_SKIP; 64_TOTAL",
+    "remediation_status": "OPEN_DRAFT_PR_215; CANDIDATE_NOT_TESTED; BASELINE_ONLY_CI_PASS",
+    "planned_controls": [
+      "HTTPS only; reject loopback/private/reserved IPs and local-only hostnames.",
+      "Reject scoring when manifest split is test/blind, regardless of label presence.",
+      "Stage receipt and review CSV in a temporary sibling directory and publish with one directory rename."
+    ],
+    "pr_number": 215,
+    "pr_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/215"
   }
 }
