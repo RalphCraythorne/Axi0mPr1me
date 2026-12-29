@@ -1,61 +1,191 @@
 {
-  "item": "031",
-  "name": "API_CLI_AND_ADAPTERS",
-  "branch": "item/031-api-cli-and-adapters",
-  "folder": "API_CLI_AND_ADAPTERS",
-  "ownership_rule": "Only this branch owns Item 031 files.",
-  "purpose": "CLI, API and supported adapters with validated contracts.",
-  "subfolder_policy": "Plain grouping names only; every file inside the subfolder still has an item-specific file ID registered in 001.02.",
-  "file_identifier_rule": "031.FF — two-digit serial while below 100 files; never reused",
-  "planned_files": [
+  "schema_id": "AXIOMPRIME-ITEM-012-PROJECT-REGISTER",
+  "schema_version": "1.0.0",
+  "file_id": "012.13",
+  "canonical_path": "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json",
+  "item": "012",
+  "name": "INPUT_REASONING_WORKBENCH",
+  "branch": "item/012-input-reasoning-workbench",
+  "folder": "031_API_CLI_AND_ADAPTERS",
+  "folder_status": "LEGACY_FOLDER_PATH_PENDING_CANONICAL_ITEM012_FOLDER_RECONCILIATION",
+  "target_folder": "012_INPUT_REASONING_WORKBENCH",
+  "target_folder_status": "NOT_CREATED",
+  "ownership_rule": "Only item/012-input-reasoning-workbench owns Item 012 files. Cross-item tests remain on their owning Item 009 branch.",
+  "purpose": "Input reasoning workbench: application CLI, adapters, API boundaries, observability, audit and deployment packaging.",
+  "subfolder_policy": "Plain grouping names only; every file is assigned one Item012 file ID and registered in 001.02.",
+  "file_identifier_rule": "012.FF — two-digit serial while below 100; never reused.",
+  "next_file_serial": "012.22",
+  "authority": [
+    "003.01 MSSV V2.0.0",
+    "002.02",
+    "002.03",
+    "002.04",
+    "006.07"
+  ],
+  "registered_files": [
     {
-      "file_id": "031.01",
-      "filename": "INTERFACE_SPEC.md",
-      "path_exception": false,
-      "status": "PLANNED"
+      "file_id": "012.01",
+      "path": "pyproject.toml",
+      "purpose": "Python packaging metadata",
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true
     },
     {
-      "file_id": "031.02",
-      "filename": "cli.py",
-      "path_exception": true,
-      "status": "PLANNED"
+      "file_id": "012.02",
+      "path": "src/axiompr1me/__init__.py",
+      "purpose": "Python package initializer",
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true
     },
     {
-      "file_id": "031.03",
-      "filename": "__main__.py",
-      "path_exception": true,
-      "status": "PLANNED"
+      "file_id": "012.03",
+      "path": "src/axiompr1me/__main__.py",
+      "purpose": "Python package module entry point",
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true
     },
     {
-      "file_id": "031.04",
-      "filename": "api.py",
-      "path_exception": true,
-      "status": "PLANNED"
+      "file_id": "012.04",
+      "path": "src/axiompr1me/cli.py",
+      "purpose": "PRIME CLI",
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true
     },
     {
-      "file_id": "031.05",
-      "filename": "adapter_base.py",
-      "path_exception": true,
-      "status": "PLANNED"
+      "file_id": "012.05",
+      "path": "src/axiompr1me/config.py",
+      "purpose": "Configuration handling",
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true
     },
     {
-      "file_id": "031.06",
-      "filename": "http_adapter.py",
-      "path_exception": true,
-      "status": "PLANNED"
+      "file_id": "012.06",
+      "path": "src/axiompr1me/errors.py",
+      "purpose": "Application errors",
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true
     },
     {
-      "file_id": "031.07",
-      "filename": "fixture_adapters.py",
-      "path_exception": true,
-      "status": "PLANNED"
+      "file_id": "012.07",
+      "path": "src/axiompr1me/logging_setup.py",
+      "purpose": "Logging setup",
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true
     },
     {
-      "file_id": "031.08",
-      "filename": "__init__.py",
-      "path_exception": true,
-      "status": "PLANNED"
+      "file_id": "012.08",
+      "path": "src/axiompr1me/profile.py",
+      "purpose": "Execution profile handling",
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true
+    },
+    {
+      "file_id": "012.09",
+      "path": "src/axiompr1me/selfcheck.py",
+      "purpose": "Application self-check",
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true
+    },
+    {
+      "file_id": "012.10",
+      "path": "phase2-testonly/scripts/RUN_PHASE2_TESTONLY.ps1",
+      "purpose": "Phase 2 TEST_ONLY runner",
+      "status": "TEST_ONLY_LEGACY_PATH_PENDING_RECONCILIATION",
+      "path_exception": true
+    },
+    {
+      "file_id": "012.11",
+      "path": "phase2-testonly/pyproject.toml",
+      "purpose": "Phase 2 TEST_ONLY package metadata",
+      "status": "TEST_ONLY_LEGACY_PATH_PENDING_RECONCILIATION",
+      "path_exception": true
+    },
+    {
+      "file_id": "012.12",
+      "path": "phase2-testonly/requirements-test.txt",
+      "purpose": "Phase 2 TEST_ONLY dependency lock",
+      "status": "TEST_ONLY_LEGACY_PATH_PENDING_RECONCILIATION",
+      "path_exception": true
+    },
+    {
+      "file_id": "012.13",
+      "path": "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json",
+      "purpose": "Item 012 project register",
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": false
+    },
+    {
+      "file_id": "012.14",
+      "path": "032_OBSERVABILITY_AND_AUDIT/032.00_PROJECT_REGISTER.json",
+      "purpose": "Observability and audit register",
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": false
+    },
+    {
+      "file_id": "012.15",
+      "path": "037_DEPLOYMENT_AND_PACKAGING/037.00_PROJECT_REGISTER.json",
+      "purpose": "Deployment and packaging register",
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": false
+    },
+    {
+      "file_id": "012.16",
+      "path": "037_PRIME_STEST_HTTP_ADAPTER_TEMPLATE_MSSV2.py",
+      "purpose": "PRIME STEST HTTP adapter template",
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": false
+    },
+    {
+      "file_id": "012.17",
+      "path": "phase2-testonly/README.md",
+      "purpose": "Phase 2 TEST_ONLY package readme",
+      "status": "TEST_ONLY_LEGACY_PATH_PENDING_RECONCILIATION",
+      "path_exception": true
+    },
+    {
+      "file_id": "012.18",
+      "path": "src/axiompr1me/averitec.py",
+      "purpose": "Offline AVeriTeC data, rights manifest, prediction and evaluation library",
+      "status": "IMPLEMENTATION_CANDIDATE_PENDING_PR",
+      "path_exception": true
+    },
+    {
+      "file_id": "012.19",
+      "path": "src/axiompr1me/averitec_cli.py",
+      "purpose": "Offline AVeriTeC manifest, validation and evaluation CLI",
+      "status": "IMPLEMENTATION_CANDIDATE_PENDING_PR",
+      "path_exception": true
+    },
+    {
+      "file_id": "012.20",
+      "path": "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1",
+      "purpose": "Fail-closed PowerShell 7 AVeriTeC runner",
+      "status": "IMPLEMENTATION_CANDIDATE_PENDING_PR",
+      "path_exception": false
+    },
+    {
+      "file_id": "012.21",
+      "path": "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md",
+      "purpose": "AVeriTeC adapter operator and rights instructions",
+      "status": "IMPLEMENTATION_CANDIDATE_PENDING_PR",
+      "path_exception": false
     }
   ],
-  "status": "NOT_STARTED — see Item 006 master TODO."
+  "cross_item_tests": [
+    {
+      "file_id": "009.33",
+      "path": "tests/test_averitec_adapter.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "status": "IMPLEMENTATION_CANDIDATE_PENDING_PR"
+    }
+  ],
+  "design_boundaries": [
+    "This adapter evaluates externally produced predictions; it is not a PRIME reasoning authority.",
+    "No external LLM or retrieval service determines a PRIME verdict.",
+    "The adapter does not calculate the official AVeriTeC score or semantic evidence adequacy.",
+    "AVeriTeC dataset use is CC BY-NC 4.0 non-commercial only unless separate permission is obtained.",
+    "Dataset, manifest, predictions and receipts must remain outside the Git working tree."
+  ],
+  "status": "PARTIAL — application foundation and TEST_ONLY artefacts are registered; AVeriTeC adapter is a candidate pending owner PRs, independent review and cross-platform verification. Production qualification is NOT_ESTABLISHED."
 }
