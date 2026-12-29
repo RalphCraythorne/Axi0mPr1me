@@ -4,13 +4,13 @@
   "version_state": "single canonical target register; no parallel versioned documents",
   "baseline": {
     "branch": "main",
-    "commit": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
-    "tree": "468ee19e14b6cb7f3ec5d63e9af4a2a5d1721973",
+    "commit": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
+    "tree": "af38349ed0e6c8cf2baa84867b981d757bc50969",
     "recursive_tree_complete": true,
-    "tree_entry_count": 283,
-    "blob_count": 215,
-    "branch_ref_count": 104,
-    "unique_branch_tip_count": 92
+    "tree_entry_count": 304,
+    "blob_count": 234,
+    "branch_ref_count": 106,
+    "unique_branch_tip_count": 97
   },
   "numbering": {
     "main_item": "NNN (000–016)",
@@ -1048,16 +1048,16 @@
   "register_state": "PR1_CANDIDATE_REGISTER_REFRESH; MAIN_CEE6D1_BASELINE_215_BLOBS_AND_104_REFS; MANIFEST_001.18_READBACK; 009.37_RECEIPT_RESERVED; PHASE2_SOURCE_MIGRATION_OPEN",
   "live_main_snapshot": {
     "branch": "main",
-    "commit": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
-    "tree_sha": "468ee19e14b6cb7f3ec5d63e9af4a2a5d1721973",
+    "commit": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
+    "tree_sha": "af38349ed0e6c8cf2baa84867b981d757bc50969",
     "recursive_tree_complete": true,
-    "tree_entry_count": 283,
-    "blob_count": 215,
-    "main_head_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
-    "branch_ref_count": 104,
-    "unique_branch_tip_count": 92,
-    "captured_at_utc": "2026-12-29T02:59:57.686Z",
-    "readback": "GITHUB_COMMIT_TREE_AND_RECURSIVE_TREE_READBACK; ALL_215_REGISTER_ROWS_MATCH_PATH_BLOB_SHA_AND_SIZE; SELF_HASH_EXCLUDED"
+    "tree_entry_count": 304,
+    "blob_count": 234,
+    "main_head_sha": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
+    "branch_ref_count": 106,
+    "unique_branch_tip_count": 97,
+    "captured_at_utc": "2026-12-29T15:28:16.101Z",
+    "readback": "GITHUB TREE AND BRANCH REF READBACK; 234/234 LIVE BLOBS REGISTERED; 001.02 SELF HASH EXCLUDED"
   },
   "current_tree_files": [
     {
@@ -1065,8 +1065,8 @@
       "file_id": "002.09",
       "owning_item": "002",
       "owning_branch": "item/002-project-instructions",
-      "blob_sha": "c40d747dbaa90c44c9c164dc6bbab0f1448679ea",
-      "size_bytes": 3956,
+      "blob_sha": "92874ca71e8a2a91c5d512c0f23e56eee50cb787",
+      "size_bytes": 12169,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
@@ -1094,45 +1094,59 @@
       "path_exception": true
     },
     {
+      "path": ".github/workflows/010.07_STAGE_I_REDTEAM.yml",
+      "file_id": "010.07",
+      "owning_item": "010",
+      "owning_branch": "item/010-evidence-trust-security",
+      "purpose": "Stage I synthetic red-team Actions workflow.",
+      "blob_sha": "53b9a4241792dcd6030b82e52a5a29ca6d0d4859",
+      "size_bytes": 4983,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
       "path": ".github/workflows/averitec-adapter.yml",
       "file_id": "009.34",
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
-      "blob_sha": "a72c4283d8b589c9a06895b87d55c984388e7629",
-      "size_bytes": 22046,
+      "blob_sha": "c8a398ae41b8083afb96647c46a3c389b70e9369",
+      "size_bytes": 24692,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
       "path": ".github/workflows/phase2-testonly.yml",
-      "file_id": "002.29",
+      "file_id": "002.57",
       "owning_item": "002",
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "16532d2874d035dc51eaf5d3d9959bb3adbd3278",
       "size_bytes": 8599,
-      "status": "CANONICAL_REGISTERED",
+      "status": "LIVE_FIXED_PATH_ID_REASSIGNMENT; EMBEDDED_HEADER_UPDATE_PENDING",
       "next_action": "Exact current-main path and Git blob SHA read back.",
-      "path_exception": true
+      "path_exception": true,
+      "legacy_file_id": "002.29"
     },
     {
       "path": ".github/workflows/prime-stest-cross-platform.yml",
-      "file_id": "002.30",
+      "file_id": "002.58",
       "owning_item": "002",
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "5d4c5c9b38a21befa23cdcff99a6dce8cd96d849",
       "size_bytes": 3150,
-      "status": "CANONICAL_REGISTERED",
+      "status": "LIVE_FIXED_PATH_ID_REASSIGNMENT; EMBEDDED_HEADER_UPDATE_PENDING",
       "next_action": "Exact current-main path and Git blob SHA read back.",
-      "path_exception": true
+      "path_exception": true,
+      "legacy_file_id": "002.30"
     },
     {
       "path": ".github/workflows/repository-change-control.yml",
       "file_id": "002.31",
       "owning_item": "002",
       "owning_branch": "item/002-project-instructions",
-      "blob_sha": "0a541e65ba68723702c935546fe67c5115798e75",
-      "size_bytes": 7902,
+      "blob_sha": "d4d3d6df002be4409b3e5ee7ab76f02ce82abcbb",
+      "size_bytes": 9083,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
@@ -1214,8 +1228,8 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": null,
-      "size_bytes": 209745,
-      "status": "CANONICAL_REGISTERED",
+      "size_bytes": 226797,
+      "status": "CANONICAL_REGISTERED; SELF_HASH_EXCLUDED",
       "next_action": "Self-reference excluded; verified by remote Git tree.",
       "blob_sha_status": "SELF_HASH_EXCLUDED"
     },
@@ -1224,8 +1238,8 @@
       "file_id": "001.03",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "4ad21f1b81936ce7b0add4e4364098422d3600d4",
-      "size_bytes": 618374,
+      "blob_sha": "5b38cb49bf28fc0b70892e8ea9fbd8a01380ac58",
+      "size_bytes": 619198,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
@@ -1254,8 +1268,8 @@
       "file_id": "002.07",
       "owning_item": "002",
       "owning_branch": "item/002-project-instructions",
-      "blob_sha": "f254152b4ef4cb9f5f9db7cf7abd1583e43745db",
-      "size_bytes": 4845,
+      "blob_sha": "8c952d197aa0abdbea7d9350b5933d6af3f77c9a",
+      "size_bytes": 6366,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
@@ -1483,6 +1497,30 @@
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
+      "path": "002_PROJECT_INSTRUCTIONS/002.29_CURRENT_REF_ARCHIVE_SNAPSHOT.json",
+      "file_id": "002.29",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Current branch-head archive snapshot.",
+      "blob_sha": "ae970732e3c165391f4e08d8984fa8e643549aa8",
+      "size_bytes": 25915,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": false,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
+      "path": "002_PROJECT_INSTRUCTIONS/002.30_CURRENT_REF_ARCHIVE_READBACK.json",
+      "file_id": "002.30",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Annotated archive-tag readback.",
+      "blob_sha": "868b1cd74003c448f7ee1f27c8f153d377ca676b",
+      "size_bytes": 28242,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": false,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
       "path": "003_MASTER_SYSTEM_SPECIFICATION/003.00_PROJECT_REGISTER.json",
       "file_id": "003.04",
       "owning_item": "003",
@@ -1577,8 +1615,8 @@
       "file_id": "005.03",
       "owning_item": "005",
       "owning_branch": "item/005-change-and-review-control",
-      "blob_sha": "fe5659b58cd144e27fc5b5e363aaa4771b138a3c",
-      "size_bytes": 1915,
+      "blob_sha": "5bd6bd274d961605856a427c379e6c985acefc12",
+      "size_bytes": 6411,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
@@ -1587,8 +1625,8 @@
       "file_id": "005.04",
       "owning_item": "005",
       "owning_branch": "item/005-change-and-review-control",
-      "blob_sha": "d3ecb991b9f90a1fed8463be1cee7cafefd95ecd",
-      "size_bytes": 40292,
+      "blob_sha": "b6fdda6edad253c4468aec6b2e1bc223c6b5e3b6",
+      "size_bytes": 45722,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
@@ -1597,8 +1635,8 @@
       "file_id": "005.05",
       "owning_item": "005",
       "owning_branch": "item/005-change-and-review-control",
-      "blob_sha": "17af038ae3d2fb05d6ad028fa0c037cf101cbd7f",
-      "size_bytes": 7607,
+      "blob_sha": "980c723168a838c1c4c4bb25d6382063f87a652b",
+      "size_bytes": 9601,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": false
@@ -1619,8 +1657,8 @@
       "file_id": "005.08",
       "owning_item": "005",
       "owning_branch": "item/005-change-and-review-control",
-      "blob_sha": "012daa563e24b3d97424043de679a27df4631cd9",
-      "size_bytes": 140185,
+      "blob_sha": "6abc12e6e16899b887addbfa69b56c018a9808ad",
+      "size_bytes": 148038,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
@@ -1966,12 +2004,48 @@
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
+      "path": "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md",
+      "file_id": "010.04",
+      "owning_item": "010",
+      "owning_branch": "item/010-evidence-trust-security",
+      "purpose": "Stage I threat model and test matrix.",
+      "blob_sha": "eb43bd078ebabcec173384ea94f531666671645d",
+      "size_bytes": 14733,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": false,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
+      "path": "026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py",
+      "file_id": "010.06",
+      "owning_item": "010",
+      "owning_branch": "item/010-evidence-trust-security",
+      "purpose": "Synthetic Stage I red-team harness.",
+      "blob_sha": "c8ae1c8abd7494a6b88a2cdce73d47c6cb5449e6",
+      "size_bytes": 13328,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": false,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
+      "path": "026_SECURITY/010.08_STAGE_I_RUN_RECEIPT_INDEX.json",
+      "file_id": "010.08",
+      "owning_item": "010",
+      "owning_branch": "item/010-evidence-trust-security",
+      "purpose": "Stage I run receipt index.",
+      "blob_sha": "f278da64778ead5758ef34eee529dda424bd09d7",
+      "size_bytes": 7612,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": false,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
       "path": "026_SECURITY/026.00_PROJECT_REGISTER.json",
       "file_id": "010.03",
       "owning_item": "010",
       "owning_branch": "item/010-evidence-trust-security",
-      "blob_sha": "c44b7790d71706b8132f39f41b0a6d650c7a6499",
-      "size_bytes": 1235,
+      "blob_sha": "496706f6a0dc61402ccb76523233dc9cc10f49b3",
+      "size_bytes": 3004,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
@@ -2030,10 +2104,22 @@
       "file_id": "015.01",
       "owning_item": "015",
       "owning_branch": "item/015-prime-menu-and-control",
-      "blob_sha": "b7896c20b8a0465782d0b23bae822950e0377ac0",
-      "size_bytes": 1573,
+      "blob_sha": "640954e04f7ff805b24beac3f48da95791b9bd8a",
+      "size_bytes": 2380,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
+    },
+    {
+      "path": "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md",
+      "file_id": "015.06",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "Expanded PRIME menu/ACC/DAGRE standard; legacy 030.01 filename pending normalization.",
+      "blob_sha": "f9daa57f8ff3ade34ed997ffac38e269e2d25a9d",
+      "size_bytes": 58725,
+      "status": "LEGACY_ID_AND_FILENAME_NORMALISATION_PENDING",
+      "path_exception": true,
+      "next_action": "Item015 owner must normalize ID/name without changing the retained content blob."
     },
     {
       "path": "030_PRIME_STEST_SUITE_BOOTSTRAP.ps1",
@@ -2444,16 +2530,6 @@
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
-      "path": "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
-      "file_id": "015.02",
-      "owning_item": "015",
-      "owning_branch": "item/015-prime-menu-and-control",
-      "blob_sha": "cad52b47952eee3de7b931b66afbe076b30a84a5",
-      "size_bytes": 29947,
-      "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current-main path and Git blob SHA read back."
-    },
-    {
       "path": "AGENTS.md",
       "file_id": "000.03",
       "owning_item": "000",
@@ -2705,11 +2781,23 @@
       "file_id": "005.07",
       "owning_item": "005",
       "owning_branch": "item/005-change-and-review-control",
-      "blob_sha": "00de2703ec6530e8d602551773bc18c4c91f353f",
-      "size_bytes": 9098,
+      "blob_sha": "1749e78df6093a87f228bcf1e783a8b9e9a6995f",
+      "size_bytes": 10113,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
+    },
+    {
+      "path": "evidence/change_control/CHG-053-item-030-menu-acc-dagre-reconciliation.json",
+      "file_id": "015.07",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "Item015 CHG-053 consolidation manifest.",
+      "blob_sha": "1541a7d4fe336c0cefdc51d4ee12836883e585f1",
+      "size_bytes": 9679,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
     },
     {
       "path": "evidence/change_control/CHG-054-item-002-common-control-consolidation.json",
@@ -2797,6 +2885,18 @@
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
+      "path": "evidence/change_control/CHG-064-item-002-current-ref-archive.json",
+      "file_id": "002.56",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Item002 CHG-064 archive manifest.",
+      "blob_sha": "6d495bf9299fcf9e5d7176f19dcc91583123edf9",
+      "size_bytes": 8598,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
       "file_id": "001.13",
       "path": "evidence/change_control/CHG-065-item-001-live-register-refresh.json",
       "owning_item": "001",
@@ -2862,6 +2962,30 @@
       "path_exception": true
     },
     {
+      "path": "evidence/change_control/CHG-072-item-015-project-program-menus.json",
+      "file_id": "015.05",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "Item015 CHG-072 menu implementation manifest.",
+      "blob_sha": "5a79c4981ea3fcc95612188507601201a69d622d",
+      "size_bytes": 15671,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
+      "path": "evidence/change_control/CHG-073-item-001-register-refresh.json",
+      "file_id": "001.18",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "purpose": "Item001 register refresh manifest.",
+      "blob_sha": "66912656c3e10fb82b3f92dfd1a46c4cc66feb2a",
+      "size_bytes": 8983,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
       "path": "evidence/change_control/CHG-073-item-001-register.json",
       "file_id": "001.17",
       "owning_item": "001",
@@ -2871,6 +2995,18 @@
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
+    },
+    {
+      "path": "evidence/change_control/CHG-073-item-002.55-live-base-validator.json",
+      "file_id": "002.55",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Item002 live-base validator manifest.",
+      "blob_sha": "f56dcba337acc8949f20f04744a647267ebb11a3",
+      "size_bytes": 5838,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
     },
     {
       "path": "evidence/change_control/CHG-073-item-006-owner-authorization.json",
@@ -2888,8 +3024,8 @@
       "file_id": "009.35",
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
-      "blob_sha": "46afa2201cd785e630cd06e2bfa1f6adeac07015",
-      "size_bytes": 16647,
+      "blob_sha": "6332a0a4c2ac00ddc53543e51ac49665f185d6cc",
+      "size_bytes": 18830,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
@@ -2904,6 +3040,42 @@
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
+    },
+    {
+      "path": "evidence/change_control/CHG-075-item-005-why-register.json",
+      "file_id": "005.34",
+      "owning_item": "005",
+      "owning_branch": "item/005-change-and-review-control",
+      "purpose": "Item005 CHG-075 post-merge manifest.",
+      "blob_sha": "92f2406c17ce427e08bd6a4950562958d9ba1951",
+      "size_bytes": 12882,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
+      "path": "evidence/change_control/CHG-076-item-005-allocator-update.json",
+      "file_id": "005.35",
+      "owning_item": "005",
+      "owning_branch": "item/005-change-and-review-control",
+      "purpose": "Item005 CHG-076 allocator manifest.",
+      "blob_sha": "72806fd054989915df41e9a59a7040e75387fe87",
+      "size_bytes": 5395,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
+      "path": "evidence/change_control/CHG-076-item-010-stage-i-plan.json",
+      "file_id": "010.05",
+      "owning_item": "010",
+      "owning_branch": "item/010-evidence-trust-security",
+      "purpose": "Item010 Stage I plan manifest.",
+      "blob_sha": "ae4ab0089c9d544dc8056f4caf62add941e31203",
+      "size_bytes": 11629,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
     },
     {
       "path": "evidence/phase1/PHASE1_PYTEST_LOG.txt",
@@ -3014,6 +3186,42 @@
       "size_bytes": 13832,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
+    },
+    {
+      "path": "menu_router_tests/menu/009.41_RUN_MENU_TESTS.ps1",
+      "file_id": "009.41",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Windows menu runner.",
+      "blob_sha": "9e126a2d3f4c35c573c9c70f3b4b1a11c0508204",
+      "size_bytes": 18421,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": false,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
+      "path": "menu_router_tests/menu/009.42_RUN_MENU_TESTS.sh",
+      "file_id": "009.42",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Ubuntu menu runner.",
+      "blob_sha": "fe0dcd30fbabae6abc2b43ff722f746ac0e9c256",
+      "size_bytes": 13800,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": false,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
+      "path": "menu_router_tests/menu/test_menu.py",
+      "file_id": "009.40",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Menu conformance test module.",
+      "blob_sha": "b8e21a686806c2d501fef1e40e7b141d355c6d7e",
+      "size_bytes": 13306,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
     },
     {
       "path": "menu_router_tests/router/test_router.py",
@@ -3197,8 +3405,8 @@
       "file_id": "012.04",
       "owning_item": "012",
       "owning_branch": "item/012-input-reasoning-workbench",
-      "blob_sha": "1085a1bd2f8848716f65d000ee6c2b5dd8d98729",
-      "size_bytes": 3460,
+      "blob_sha": "0525dfd68cada77b15b6ac2b60775e65e9e4cc0b",
+      "size_bytes": 5257,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
@@ -3235,6 +3443,30 @@
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
+    },
+    {
+      "path": "src/axiompr1me/menus/program_menu.py",
+      "file_id": "015.04",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "Program Menu Python module.",
+      "blob_sha": "971968bacf15d9d3d313b1b1045ffdcddd0007c5",
+      "size_bytes": 8659,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
+      "path": "src/axiompr1me/menus/project_menu.py",
+      "file_id": "015.03",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "Project Menu Python module.",
+      "blob_sha": "4a6f65a71252861691fdda3a99ef46f3a5a68448",
+      "size_bytes": 2413,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
     },
     {
       "path": "src/axiompr1me/profile.py",
@@ -3292,7 +3524,7 @@
       "path_exception": true
     }
   ],
-  "canonical_file_count": 215,
+  "canonical_file_count": 234,
   "legacy_source_file_count": 162,
   "all_live_blobs_accounted": true,
   "validation": {
@@ -3315,9 +3547,9 @@
     "physical_filename_normalisation": "NOT_DONE",
     "source_content_reconciliation": "NOT_DONE",
     "init_py_removal": "NOT_DONE",
-    "final_ref_readback": "NOT_DONE",
+    "final_ref_readback": "PENDING_PR_BRANCH_COMMIT_READBACK",
     "next_action": "Merge the Item001 current-main register refresh. Then migrate legacy owner folders and phase2-testonly source, remove all __init__.py files, and implement the Item007 record model under CHG-075.",
-    "fixed_path_ids_match": true,
+    "fixed_path_ids_match": "PARTIAL; WORKFLOW HEADER AND ITEM015 LEGACY FILENAME UPDATES PENDING",
     "collision_corrections": [
       {
         "path": "002_PROJECT_INSTRUCTIONS/002.02_WINDOWS_EXECUTION_RULES.md",
@@ -3373,11 +3605,26 @@
         "path": "phase2-testonly/tests/test_phase2.py",
         "from": "009.02",
         "to": "009.29"
+      },
+      {
+        "path": ".github/workflows/phase2-testonly.yml",
+        "from": "002.29",
+        "to": "002.57"
+      },
+      {
+        "path": ".github/workflows/prime-stest-cross-platform.yml",
+        "from": "002.30",
+        "to": "002.58"
+      },
+      {
+        "path": "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md",
+        "from": "030.01",
+        "to": "015.06"
       }
     ],
-    "register_self_hash": "EXCLUDED_AND_VERIFIED_BY_REMOTE_TREE",
+    "register_self_hash": "EXCLUDED_AND_VERIFIED_BY_GITHUB_TREE_READBACK",
     "target_owner_model": "17_ITEMS_000_TO_016",
-    "pending_register_updates": 1,
+    "pending_register_updates": 0,
     "pending_manifest_file_id": "001.18",
     "item004_pending_pure_move": {
       "old_folder": "004_SOURCE_IMAGE_EVIDENCE",
@@ -3389,23 +3636,23 @@
     "item004_pending_file_map_count": 5,
     "item004_pending_file_map_status": "PENDING_ITEM004_PR_AND_MAIN_READBACK",
     "chg062_manifest_id": "001.12",
-    "snapshot_main_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
-    "snapshot_tree_sha": "468ee19e14b6cb7f3ec5d63e9af4a2a5d1721973",
-    "snapshot_blob_count": 215,
-    "current_file_records": 215,
+    "snapshot_main_sha": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
+    "snapshot_tree_sha": "af38349ed0e6c8cf2baa84867b981d757bc50969",
+    "snapshot_blob_count": 234,
+    "current_file_records": 234,
     "unregistered_main_blob_count": 0,
     "stale_current_file_records": 0,
-    "stage": "POST_CHG073_MAIN_REGISTER_REFRESH_PENDING_PR206",
-    "pending_new_manifest": "CHG-073 / 001.18; Item001 current-main register refresh",
+    "stage": "POST_OWNER_MERGES_211_212_213_214; ITEM001_REFRESH_PR_PENDING",
+    "pending_new_manifest": "CHG-073 / 001.18",
     "pending_merge_file_count": 0,
-    "live_main_baseline": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+    "live_main_baseline": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
     "pending_item001_manifest_blob_sha": "66912656c3e10fb82b3f92dfd1a46c4cc66feb2a",
     "pending_item001_manifest_size_bytes": 8983,
     "main_baseline": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
     "baseline_main_sha": "e1c31035b8af897f33ab5953052f0c086e1020a4",
-    "base_main_blob_count": 215,
+    "base_main_blob_count": 234,
     "candidate_branch_blob_count": 216,
-    "item005": "UNCHANGED",
+    "item005": "UNCHANGED_IN_THIS_PR",
     "change_id_allocation": {
       "PR_A": "CHG-069",
       "PR_B": "CHG-070",
@@ -3413,8 +3660,8 @@
       "allocator_pr": 189
     },
     "candidate_branch_tree_entry_count": 284,
-    "branch_ref_count": 104,
-    "unique_branch_tip_count": 92,
+    "branch_ref_count": 106,
+    "unique_branch_tip_count": 97,
     "candidate_branch_ref_count": 104,
     "candidate_branch_unique_tip_count": 92,
     "pr194_post_merge_readback": {
@@ -3461,7 +3708,8 @@
       "allocator_pr": 189,
       "item005_modified": true
     },
-    "base_main_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91"
+    "base_main_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+    "merge_commit": "72491af100e852e8b507f23532000ea15c21794b"
   },
   "fixed_path_exceptions": [
     {
@@ -3507,16 +3755,16 @@
       "reason": "GitHub Actions fixed path"
     },
     {
-      "file_id": "002.29",
+      "file_id": "002.57",
       "path": ".github/workflows/phase2-testonly.yml",
       "owning_item": "002",
-      "reason": "GitHub Actions fixed path"
+      "reason": "GitHub Actions fixed path; owner header update pending after ID collision correction."
     },
     {
-      "file_id": "002.30",
+      "file_id": "002.58",
       "path": ".github/workflows/prime-stest-cross-platform.yml",
       "owning_item": "002",
-      "reason": "GitHub Actions fixed path"
+      "reason": "GitHub Actions fixed path; owner header update pending after ID collision correction."
     },
     {
       "file_id": "002.31",
@@ -3666,7 +3914,73 @@
       "file_id": "001.18",
       "path": "evidence/change_control/CHG-073-item-001-register-refresh.json",
       "owning_item": "001",
-      "reason": "Fixed-path change-control manifest."
+      "reason": "Item001 fixed-path manifest."
+    },
+    {
+      "file_id": "010.07",
+      "path": ".github/workflows/010.07_STAGE_I_REDTEAM.yml",
+      "owning_item": "010",
+      "reason": "GitHub Actions fixed path."
+    },
+    {
+      "file_id": "015.07",
+      "path": "evidence/change_control/CHG-053-item-030-menu-acc-dagre-reconciliation.json",
+      "owning_item": "015",
+      "reason": "Item015 fixed-path manifest."
+    },
+    {
+      "file_id": "002.56",
+      "path": "evidence/change_control/CHG-064-item-002-current-ref-archive.json",
+      "owning_item": "002",
+      "reason": "Item002 fixed-path manifest."
+    },
+    {
+      "file_id": "015.05",
+      "path": "evidence/change_control/CHG-072-item-015-project-program-menus.json",
+      "owning_item": "015",
+      "reason": "Item015 fixed-path manifest."
+    },
+    {
+      "file_id": "002.55",
+      "path": "evidence/change_control/CHG-073-item-002.55-live-base-validator.json",
+      "owning_item": "002",
+      "reason": "Item002 fixed-path manifest."
+    },
+    {
+      "file_id": "005.34",
+      "path": "evidence/change_control/CHG-075-item-005-why-register.json",
+      "owning_item": "005",
+      "reason": "Item005 fixed-path manifest."
+    },
+    {
+      "file_id": "005.35",
+      "path": "evidence/change_control/CHG-076-item-005-allocator-update.json",
+      "owning_item": "005",
+      "reason": "Item005 fixed-path manifest."
+    },
+    {
+      "file_id": "010.05",
+      "path": "evidence/change_control/CHG-076-item-010-stage-i-plan.json",
+      "owning_item": "010",
+      "reason": "Item010 fixed-path manifest."
+    },
+    {
+      "file_id": "015.04",
+      "path": "src/axiompr1me/menus/program_menu.py",
+      "owning_item": "015",
+      "reason": "Importable module."
+    },
+    {
+      "file_id": "015.03",
+      "path": "src/axiompr1me/menus/project_menu.py",
+      "owning_item": "015",
+      "reason": "Importable module."
+    },
+    {
+      "file_id": "009.40",
+      "path": "menu_router_tests/menu/test_menu.py",
+      "owning_item": "009",
+      "reason": "Explicit test module."
     }
   ],
   "canonical_and_source_file_ids_assigned": false,
@@ -3734,6 +4048,13 @@
       "change_id": "CHG-050",
       "retired_in_pr": 189,
       "status": "RETIRED_MAIN_READBACK_VERIFIED"
+    },
+    {
+      "file_id": "015.02",
+      "old_path": "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
+      "old_blob_sha": "cad52b47952eee3de7b931b66afbe076b30a84a5",
+      "disposition": "RETIRED_NEVER_REUSE; CHG-053 removed superseded root-level standard after exact line comparison; current expanded standard is separately registered as Item015.06.",
+      "retired_in_change": "CHG-053"
     }
   ],
   "file_id_owner_reassignments": [
@@ -4808,6 +5129,30 @@
       "new_file_id": "009.01",
       "old_owner": "033",
       "new_owner": "009"
+    },
+    {
+      "path": ".github/workflows/phase2-testonly.yml",
+      "old_file_id": "002.29",
+      "new_file_id": "002.57",
+      "old_owner": "002",
+      "new_owner": "002",
+      "reason": "002.29 now identifies Item002 archive snapshot JSON; workflow allocated next free Item002 ID; header update remains pending."
+    },
+    {
+      "path": ".github/workflows/prime-stest-cross-platform.yml",
+      "old_file_id": "002.30",
+      "new_file_id": "002.58",
+      "old_owner": "002",
+      "new_owner": "002",
+      "reason": "002.30 now identifies Item002 archive readback JSON; workflow allocated next free Item002 ID; header update remains pending."
+    },
+    {
+      "path": "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md",
+      "old_file_id": "030.01",
+      "new_file_id": "015.06",
+      "old_owner": "030",
+      "new_owner": "015",
+      "reason": "Old Item030 mapped to new Item015; 015.02 retired, 015.03-.05 assigned; 015.06 allocated to expanded standard pending filename/header normalization."
     }
   ],
   "pending_merge_updates": [
@@ -5575,6 +5920,234 @@
       "path_exception": true,
       "change_id": "CHG-073",
       "status": "RESERVED_PENDING_RECEIPT_PR"
+    },
+    {
+      "file_id": "010.07",
+      "path": ".github/workflows/010.07_STAGE_I_REDTEAM.yml",
+      "owning_item": "010",
+      "owning_branch": "item/010-evidence-trust-security",
+      "purpose": "Stage I synthetic red-team Actions workflow.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "53b9a4241792dcd6030b82e52a5a29ca6d0d4859",
+      "size_bytes": 4983
+    },
+    {
+      "file_id": "002.29",
+      "path": "002_PROJECT_INSTRUCTIONS/002.29_CURRENT_REF_ARCHIVE_SNAPSHOT.json",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Current branch-head archive snapshot.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "ae970732e3c165391f4e08d8984fa8e643549aa8",
+      "size_bytes": 25915
+    },
+    {
+      "file_id": "002.30",
+      "path": "002_PROJECT_INSTRUCTIONS/002.30_CURRENT_REF_ARCHIVE_READBACK.json",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Annotated archive-tag readback.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "868b1cd74003c448f7ee1f27c8f153d377ca676b",
+      "size_bytes": 28242
+    },
+    {
+      "file_id": "010.04",
+      "path": "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md",
+      "owning_item": "010",
+      "owning_branch": "item/010-evidence-trust-security",
+      "purpose": "Stage I threat model and test matrix.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "eb43bd078ebabcec173384ea94f531666671645d",
+      "size_bytes": 14733
+    },
+    {
+      "file_id": "010.06",
+      "path": "026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py",
+      "owning_item": "010",
+      "owning_branch": "item/010-evidence-trust-security",
+      "purpose": "Synthetic Stage I red-team harness.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "c8ae1c8abd7494a6b88a2cdce73d47c6cb5449e6",
+      "size_bytes": 13328
+    },
+    {
+      "file_id": "010.08",
+      "path": "026_SECURITY/010.08_STAGE_I_RUN_RECEIPT_INDEX.json",
+      "owning_item": "010",
+      "owning_branch": "item/010-evidence-trust-security",
+      "purpose": "Stage I run receipt index.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "f278da64778ead5758ef34eee529dda424bd09d7",
+      "size_bytes": 7612
+    },
+    {
+      "file_id": "015.06",
+      "path": "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "Expanded PRIME menu/ACC/DAGRE standard; legacy 030.01 filename pending normalization.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "f9daa57f8ff3ade34ed997ffac38e269e2d25a9d",
+      "size_bytes": 58725
+    },
+    {
+      "file_id": "015.07",
+      "path": "evidence/change_control/CHG-053-item-030-menu-acc-dagre-reconciliation.json",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "Item015 CHG-053 consolidation manifest.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "1541a7d4fe336c0cefdc51d4ee12836883e585f1",
+      "size_bytes": 9679
+    },
+    {
+      "file_id": "002.56",
+      "path": "evidence/change_control/CHG-064-item-002-current-ref-archive.json",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Item002 CHG-064 archive manifest.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "6d495bf9299fcf9e5d7176f19dcc91583123edf9",
+      "size_bytes": 8598
+    },
+    {
+      "file_id": "015.05",
+      "path": "evidence/change_control/CHG-072-item-015-project-program-menus.json",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "Item015 CHG-072 menu implementation manifest.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "5a79c4981ea3fcc95612188507601201a69d622d",
+      "size_bytes": 15671
+    },
+    {
+      "file_id": "002.55",
+      "path": "evidence/change_control/CHG-073-item-002.55-live-base-validator.json",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Item002 live-base validator manifest.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "f56dcba337acc8949f20f04744a647267ebb11a3",
+      "size_bytes": 5838
+    },
+    {
+      "file_id": "005.34",
+      "path": "evidence/change_control/CHG-075-item-005-why-register.json",
+      "owning_item": "005",
+      "owning_branch": "item/005-change-and-review-control",
+      "purpose": "Item005 CHG-075 post-merge manifest.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "92f2406c17ce427e08bd6a4950562958d9ba1951",
+      "size_bytes": 12882
+    },
+    {
+      "file_id": "005.35",
+      "path": "evidence/change_control/CHG-076-item-005-allocator-update.json",
+      "owning_item": "005",
+      "owning_branch": "item/005-change-and-review-control",
+      "purpose": "Item005 CHG-076 allocator manifest.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "72806fd054989915df41e9a59a7040e75387fe87",
+      "size_bytes": 5395
+    },
+    {
+      "file_id": "010.05",
+      "path": "evidence/change_control/CHG-076-item-010-stage-i-plan.json",
+      "owning_item": "010",
+      "owning_branch": "item/010-evidence-trust-security",
+      "purpose": "Item010 Stage I plan manifest.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "ae4ab0089c9d544dc8056f4caf62add941e31203",
+      "size_bytes": 11629
+    },
+    {
+      "file_id": "009.41",
+      "path": "menu_router_tests/menu/009.41_RUN_MENU_TESTS.ps1",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Windows menu runner.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "9e126a2d3f4c35c573c9c70f3b4b1a11c0508204",
+      "size_bytes": 18421
+    },
+    {
+      "file_id": "009.42",
+      "path": "menu_router_tests/menu/009.42_RUN_MENU_TESTS.sh",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Ubuntu menu runner.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "fe0dcd30fbabae6abc2b43ff722f746ac0e9c256",
+      "size_bytes": 13800
+    },
+    {
+      "file_id": "009.40",
+      "path": "menu_router_tests/menu/test_menu.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Menu conformance test module.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "b8e21a686806c2d501fef1e40e7b141d355c6d7e",
+      "size_bytes": 13306
+    },
+    {
+      "file_id": "015.04",
+      "path": "src/axiompr1me/menus/program_menu.py",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "Program Menu Python module.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "971968bacf15d9d3d313b1b1045ffdcddd0007c5",
+      "size_bytes": 8659
+    },
+    {
+      "file_id": "015.03",
+      "path": "src/axiompr1me/menus/project_menu.py",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "Project Menu Python module.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "4a6f65a71252861691fdda3a99ef46f3a5a68448",
+      "size_bytes": 2413
     }
   ],
   "pending_merge_files": [
@@ -5779,5 +6352,5 @@
     }
   ],
   "last_change_id": "CHG-073",
-  "last_change_summary": "Update manifest 001.18 read-back after removing unrelated future follow-ups."
+  "last_change_summary": "Refreshed to fa0dbd25131459b09900f4fa41e2bf349cedbfb1: 234 blobs, 106 refs, 97 unique branch tips. 50 legacy source files and physical migration remain pending."
 }

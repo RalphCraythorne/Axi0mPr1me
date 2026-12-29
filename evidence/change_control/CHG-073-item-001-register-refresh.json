@@ -5,11 +5,12 @@
   "file_id": "001.18",
   "change_id": "CHG-073",
   "project_id": "AXIOMPRIME",
-  "title": "Refresh Item001 master file and branch registers after CHG-073 merges",
-  "working_branch": "work/item-001-chg073-register-refresh-20261229",
-  "base_commit": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
-  "branch_head_at_manifest_creation": "ea2ddb5db59b8f3e7fba1057c0ecc600c888806a",
+  "title": "Refresh Item001 registers to main fa0dbd2",
+  "working_branch": "item/001-master-register",
+  "base_commit": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
+  "branch_head_at_manifest_creation": "72491af100e852e8b507f23532000ea15c21794b",
   "declared_changed_paths": [
+    "001_MASTER_REGISTER/001.00_PROJECT_REGISTER.json",
     "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
     "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
     "evidence/change_control/CHG-073-item-001-register-refresh.json"
@@ -96,115 +97,108 @@
     "requirement_map": []
   },
   "validation": {
-    "status": "PARTIAL",
+    "status": "PASS_WITH_OPEN_FOLLOWUPS",
     "checks": [
       {
-        "name": "main commit and tree readback",
+        "name": "main tree",
         "status": "PASS",
-        "detail": "main HEAD cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91; tree 468ee19e14b6cb7f3ec5d63e9af4a2a5d1721973; 283 tree entries and 215 blobs."
+        "detail": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1; tree af38349ed0e6c8cf2baa84867b981d757bc50969; 304 entries; 234 blobs."
       },
       {
-        "name": "master file register reconciliation",
+        "name": "branch census",
         "status": "PASS",
-        "detail": "215/215 live blob paths, SHA-1 blob IDs and sizes match; zero missing, stale or absent paths after retiring 005.12."
+        "detail": "106 branch names, 97 unique tips, 17 permanent owner branches."
+      },
+      {
+        "name": "file register",
+        "status": "PASS",
+        "detail": "234/234 live paths have exact blob SHA/size; Item001.02 self-hash excluded."
       },
       {
         "name": "file ID uniqueness",
         "status": "PASS",
-        "detail": "215 current-tree IDs unique; 005.12 permanently retired; 001.18 and 009.37 reserved."
+        "detail": "234 unique live file IDs; retired 015.02 not reused; conflicting workflow IDs corrected to 002.57/.58."
       },
       {
-        "name": "branch register inventory",
-        "status": "PASS",
-        "detail": "104 live branch refs read from API pages 1 and 2; 92 unique branch tips; 17 permanent target item branches."
-      },
-      {
-        "name": "PR189/195/197/198/200/204/205 dispositions",
-        "status": "PASS",
-        "detail": "All seven referenced PRs are merged to main; corresponding file IDs and merge commits recorded."
-      },
-      {
-        "name": "AVeriTeC 2023/2025 cross-platform validation",
-        "status": "PASS",
-        "detail": "PR205 workflow run 52435647888: 50 synthetic tests; 2023 dev 500/train 3068; 2025 blind test 1000 claims on Windows and Ubuntu."
-      },
-      {
-        "name": "AVeriTeC 2025 dataset identity",
-        "status": "PASS",
-        "detail": "Source file test_2025.json, Drive ID 1nmFqCWJ--bXCgmV0aVU9H6JuOZsDWPaW, 422,135 bytes, local SHA-256 d442cfaa65a68528c38fc932ca718ea2f176fea96ccff2f7260a921893430b19; source did not publish an independent checksum."
-      },
-      {
-        "name": "AVeriTeC rights and data retention",
+        "name": "filename/header follow-ups",
         "status": "PARTIAL",
-        "detail": "CC BY-NC 4.0; non-commercial acceptance and additional owner permission are asserted. Licence instrument not independently inspected; no dataset bytes committed or retained in CI artifact."
+        "detail": "Item002 workflow headers and Item015 legacy standard filename/header require owner-side normalization."
       },
       {
-        "name": "production/VERIFIED1",
+        "name": "legacy source content",
+        "status": "PARTIAL",
+        "detail": "50 legacy source files remain un-reconciled."
+      },
+      {
+        "name": "archive-tag reassessment",
+        "status": "NOT_TESTED",
+        "detail": "Historical Stage-B tag fields preserved; no retag audit across 106 current heads."
+      },
+      {
+        "name": "qualification",
         "status": "NOT_QUALIFIED",
-        "detail": "No PRIME predictions, official benchmark score, semantic evidence adequacy assessment, signed controlled artefacts or seven-gate production qualification."
+        "detail": "No PRIME reasoning, semantic evidence adequacy, VERIFIED1, or production qualification is implied."
       }
     ]
   },
   "evidence": {
-    "averitec_2025": {
-      "task": "FEVER 8 Shared Task 2025",
-      "source_folder_id": "1DzcJogH3592Ibv19uFWUI84FpbL7NCcC",
-      "source_file_id": "1nmFqCWJ--bXCgmV0aVU9H6JuOZsDWPaW",
-      "source_file_name": "test_2025.json",
-      "source_checksum_published": false,
-      "bytes": 422135,
-      "sha256": "d442cfaa65a68528c38fc932ca718ea2f176fea96ccff2f7260a921893430b19",
-      "claim_count": 1000,
-      "unique_claim_ids": true,
-      "labels_present": false,
-      "data_quality_warnings": 0,
-      "windows_and_ubuntu_identical_sha256": true,
-      "knowledge_store_archive_id": "1XhoVymkmEaHynTlXHxlgA057ib8V5Hp-",
-      "knowledge_store_status": "INVENTORIED_NOT_DOWNLOADED",
-      "dataset_bytes_committed": false,
-      "dataset_bytes_retained_in_ci_artifact": false,
-      "ci_run_id": 52435647888,
-      "windows_artifact_id": 18107473917,
-      "ubuntu_artifact_id": 18108403956,
-      "artifact_expiry": "2027-01-28T03:02:17Z"
+    "captured_at_utc": "2026-12-29T15:28:16.101Z",
+    "main": {
+      "sha": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
+      "tree_sha": "af38349ed0e6c8cf2baa84867b981d757bc50969",
+      "tree_entries": 304,
+      "blob_count": 234
     },
-    "averitec_2023": {
-      "dev_claim_count": 500,
-      "dev_sha256": "499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300",
-      "dev_size_bytes": 1785475,
-      "train_claim_count": 3068,
-      "train_sha256": "ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c",
-      "train_size_bytes": 10184813,
-      "train_anomalies": 2,
-      "anomaly_details": [
-        "BLANK_QUESTION_TEXT:claim_index=438:question_index=2",
-        "BLANK_CLAIM_TEXT:claim_index=1948"
-      ],
-      "anomaly_handling": "PRESERVED_AND_REPORTED; NO SILENT REPAIR",
-      "source_commit": "7c62d1ec8df3fb560d6efe2b85fa191135636f81"
+    "branches": {
+      "count": 106,
+      "unique_tips": 97,
+      "permanent": 17,
+      "non_target": 88
     },
-    "test_summary": {
-      "synthetic_tests": 50,
-      "windows": "PASS",
-      "ubuntu": "PASS",
-      "python_compile": "PASS",
-      "cli_smoke": "PASS",
-      "powershell_parser_and_whatif": "PASS"
+    "merged_prs": [
+      {
+        "pr": 211,
+        "sha": "0f7334c2fe7c6158db5fe30559384ecb1367e0db"
+      },
+      {
+        "pr": 212,
+        "sha": "cc7c041b0edab41e309736a218551dfa8dbe1c10"
+      },
+      {
+        "pr": 214,
+        "sha": "8d48f2f61c6c8d63bf2dd5e38f2f7952abf496c1"
+      },
+      {
+        "pr": 213,
+        "sha": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
+        "owner_comment": 8189804939
+      }
+    ],
+    "candidate_checks": {
+      "pr215": {
+        "head": "c41d364746fd15f05e37ba5ee1c746f53ebc5918",
+        "run": 52549773312,
+        "artifact_sha256": "677d5daff2a2bc78ea9c923950a0d71356cb4764be18d2ad02a00edec4696143"
+      },
+      "pr206": {
+        "head": "1c0171d6d1b534bde499d2ece1422c376588c84d",
+        "run": 52549993494,
+        "ubuntu_artifact_sha256": "698063b4541ccb150dd97ff43414acd51d1ec1670759d022b41a0fd104dd9d82",
+        "windows_artifact_sha256": "c929a9a0b0643ce8f2981771647aa87b01044154b58065d305aa2505b55fd435"
+      }
     }
   },
   "side_effects": [
-    "Updated only Item001 register files on an isolated work branch.",
-    "Registered all 215 live main blobs and exact blob IDs/sizes.",
-    "Retired file ID 005.12 after PR189 migration; never reuse.",
-    "Reserved file ID 001.18 for this PR manifest and 009.37 for the metadata-only 2025 validation receipt.",
-    "No main-branch changes, merge, force-push, tag movement, dataset commit or knowledge-store download."
+    "Normal non-force main merge into permanent Item001 branch; no main change or PR merge.",
+    "Refreshed 001.00/.02/.03 only and registered 234 current blobs/106 refs.",
+    "Retired 015.02; registered 015.06/.07; corrected workflow collision IDs 002.57/.58.",
+    "No MSSV text, Item005 normative records, runtime source, dataset content, or source branches modified."
   ],
   "limitations": [
-    "File ID 009.37 is reserved but its receipt file is not yet created.",
-    "The current main still contains legacy phase2-testonly and __init__.py paths prohibited by the canonical structure; migration remains outstanding.",
-    "Item007 record model, Item008 ARC ownership and full runtime implementation remain incomplete.",
-    "AVeriTeC verdict score is NOT_CALCULATED; no PRIME predictions or semantic evidence adequacy were assessed.",
-    "VERIFIED1 and production remain NOT_QUALIFIED."
+    "50 legacy files remain pending content disposition; physical migration is NOT_DONE.",
+    "Item002 workflow header and Item015 filename/header corrections remain owner follow-ups.",
+    "No archive-tag reassessment; no PRIME or VERIFIED1 qualification."
   ],
-  "last_change_summary": "Remove unrelated future Item007/008 work from the CHG-073 register-refresh follow-up map; those remain separate future change control."
+  "last_change_summary": "Item001 snapshot against fa0dbd25131459b09900f4fa41e2bf349cedbfb1; 234 blobs; 106 branches; register owner review pending.",
+  "status": "ITEM001_REGISTER_REFRESHED_ON_OWNER_BRANCH; OWNER_REVIEW_PENDING"
 }
