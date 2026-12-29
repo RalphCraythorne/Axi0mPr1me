@@ -14,7 +14,7 @@
 # IMPLEMENTATION_SCOPE: DATA_ACQUISITION_ONLY; official Drive folder listing and optional single-file download; no inference, knowledge-store download, production writes or VERIFIED1 promotion
 # INPUTS/OUTPUTS: Official FEVER 2025 Google Drive folder, destination outside repository, folder listing and sidecar receipt.
 # SECURITY: Uses pinned gdown 7.0.1 CLI supplied by the isolated workflow; no credentials, remote script execution, archive extraction or repository writes.
-# RIGHTS: CC BY-NC 4.0 non-commercial acceptance required. Owner separately asserts additional permission; permission instrument is not included or independently inspected.
+# RIGHTS: Acquired under owner non-commercial approval; dataset terms NOT_VERIFIED; no redistribution; no dataset copies committed.
 # POWERSHELL: 7+
 # CREATED: 2026-12-29; Africa/Johannesburg.
 # VALIDATION: Parser, WhatIf, folder listing, exact test-file selection, download hash and strict JSONL validation required on Windows and Ubuntu.
@@ -49,7 +49,8 @@ if (-not $AcceptNonCommercialLicense) {
 
 $folderId = '1DzcJogH3592Ibv19uFWUI84FpbL7NCcC'
 $folderUrl = "https://drive.google.com/drive/folders/$folderId"
-$license = 'CC-BY-NC-4.0'
+$reportedTerms = 'CC-BY-NC-4.0'
+$datasetTermsVerification = 'NOT_VERIFIED'
 $requiredGdownVersion = '7.0.1'
 $repoRoot = [System.IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
 $targetFull = [System.IO.Path]::GetFullPath($Destination)
@@ -209,10 +210,12 @@ try {
         status = $dataStatus
         sha256 = $sha256
         size_bytes = $downloadSize
-        license = $license
-        noncommercial_acceptance = $true
-        owner_separately_granted_permission = 'ASSERTED_BY_OWNER; INSTRUMENT_NOT_INDEPENDENTLY_INSPECTED'
-        commercial_use = 'NOT_CLEARED_BY_THIS_RECEIPT'
+        reported_license_terms = $reportedTerms
+        dataset_terms_verification = $datasetTermsVerification
+        owner_approval = 'OWNER_NONCOMMERCIAL_APPROVAL'
+        redistribution = 'PROHIBITED'
+        dataset_copies_committed = $false
+        commercial_use = 'NOT_AUTHORIZED'
         execution = 'DATA_ACQUISITION_ONLY; NO_PRIME_CLAIM_INFERENCE_OR_PREDICTION'
         test_json_candidate_count = $candidates.Count
         knowledge_store_candidate_count = @($items | Where-Object { $_.classification -eq 'KNOWLEDGE_STORE_OR_ARCHIVE_CANDIDATE' }).Count
@@ -239,8 +242,11 @@ try {
         SelectedFileId = if ($selected) { $selected.file_id } else { $null }
         SHA256 = $sha256
         SizeBytes = $downloadSize
-        License = $license
-        CommercialUse = 'NOT_CLEARED'
+        DatasetTermsVerification = $datasetTermsVerification
+        OwnerApproval = 'OWNER_NONCOMMERCIAL_APPROVAL'
+        Redistribution = 'PROHIBITED'
+        DatasetCopiesCommitted = $false
+        CommercialUse = 'NOT_AUTHORIZED'
     } | ConvertTo-Json -Depth 8
 }
 catch {
