@@ -1,0 +1,96 @@
+name: Stage I synthetic red-team
+on:
+  push:
+    branches: [main]
+    paths:
+      - '026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py'
+      - '.github/workflows/010.07_STAGE_I_REDTEAM.yml'
+      - 'src/axiompr1me/averitec.py'
+      - 'tests/test_averitec_adapter.py'
+  pull_request:
+    branches: [main]
+    paths:
+      - '026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py'
+      - '.github/workflows/010.07_STAGE_I_REDTEAM.yml'
+      - 'src/axiompr1me/averitec.py'
+      - 'tests/test_averitec_adapter.py'
+permissions:
+  contents: read
+concurrency:
+  group: stage-i-redteam-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
+jobs:
+  redteam:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout exact plan PR head
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Checkout base test harness for code-only PRs
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha || github.sha }}
+          path: _stage1_harness
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Pull bounded Python test image before isolated execution
+        id: pull
+        shell: pwsh
+        run: |
+          docker pull python:3.11-slim
+          if ($LASTEXITCODE -ne 0) { throw "Python test image pull failed: $LASTEXITCODE" }
+          $imageRef = (docker image inspect --format '{{index .RepoDigests 0}}' python:3.11-slim).Trim()
+          if ($LASTEXITCODE -ne 0 -or $imageRef -notmatch '^python@sha256:[0-9a-f]{64}$') { throw "Unable to bind exact Python image digest: $imageRef" }
+          "image=$imageRef" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
+      - name: Run synthetic tests in network-disabled container
+        shell: pwsh
+        env:
+          SOURCE_COMMIT: ${{ github.event.pull_request.head.sha || github.sha }}
+          RUN_ID: ${{ github.run_id }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.sha }}
+          IMAGE_REF: ${{ steps.pull.outputs.image }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $sourceCommit = $env:SOURCE_COMMIT
+          $head = (git rev-parse HEAD).Trim()
+          if ($head -ne $sourceCommit) { throw "Checked out SHA $head does not equal PR head $sourceCommit" }
+          $adapterSpec = $sourceCommit + ':src/axiompr1me/averitec.py'
+          $existingTestSpec = $sourceCommit + ':tests/test_averitec_adapter.py'
+          $stage1TestPath = '026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py'
+          $stage1TestSpec = $sourceCommit + ':' + $stage1TestPath
+          $harnessRoot = Join-Path $env:GITHUB_WORKSPACE '_stage1_harness'
+          $harnessMount = $harnessRoot + ':/harness:ro'
+          $testRunnerPath = '/work/' + $stage1TestPath
+          $adapterBlob = (git rev-parse $adapterSpec).Trim()
+          $existingTestBlob = (git rev-parse $existingTestSpec).Trim()
+          if (Test-Path (Join-Path $env:GITHUB_WORKSPACE $stage1TestPath)) {
+            $stage1TestBlob = (git rev-parse $stage1TestSpec).Trim()
+          } else {
+            $harnessSpec = $env:BASE_SHA + ':' + $stage1TestPath
+            $stage1TestBlob = (git -C $harnessRoot rev-parse $harnessSpec).Trim()
+            $testRunnerPath = '/harness/' + $stage1TestPath
+          }
+          foreach ($sha in @($sourceCommit, $adapterBlob, $existingTestBlob, $stage1TestBlob)) {
+            if ($sha -notmatch '^[0-9a-f]{40}$') { throw "Invalid exact source identity: $sha" }
+          }
+          $out = Join-Path $env:RUNNER_TEMP 'stage1-out'
+          New-Item -ItemType Directory -Path $out -Force | Out-Null
+          $workspaceMount = $env:GITHUB_WORKSPACE + ':/work:ro'
+          $outMount = $out + ':/out:rw'
+          $uid = (& id -u).Trim()
+          $gid = (& id -g).Trim()
+          $userSpec = $uid + ':' + $gid
+          docker run --rm --network none --read-only --tmpfs /tmp:rw,nosuid,nodev,size=256m,mode=1777 --memory=1g --cpus=2 --pids-limit=128 --security-opt no-new-privileges --cap-drop ALL --user $userSpec -v $workspaceMount -v $outMount -v $harnessMount -w /work -e "PYTHONPATH=/work/src:/work/tests" -e "PYTHONDONTWRITEBYTECODE=1" -e "SOURCE_COMMIT=$sourceCommit" -e "ADAPTER_BLOB_SHA=$adapterBlob" -e "EXISTING_TEST_BLOB_SHA=$existingTestBlob" -e "STAGE1_TEST_BLOB_SHA=$stage1TestBlob" -e "RUN_ID=$env:RUN_ID" -e "IMAGE_DIGEST=$env:IMAGE_REF" $env:IMAGE_REF python $testRunnerPath --output /out
+          if ($LASTEXITCODE -ne 0) { throw "Stage I synthetic red-team suite returned $LASTEXITCODE; see uploaded receipt/log." }
+      - name: Retain Stage I raw log and receipt
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: stage1-redteam-${{ github.run_id }}
+          path: ${{ runner.temp }}/stage1-out
+          if-no-files-found: warn
+          retention-days: 90

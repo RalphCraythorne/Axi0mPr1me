@@ -1,0 +1,181 @@
+{
+  "schema_id": "AXIOMPRIME-STAGE-I-REDTEAM-RECEIPT-INDEX",
+  "schema_version": "1.0.0",
+  "file_id": "010.08",
+  "change_id": "CHG-076",
+  "owner_item": "010",
+  "status": "FAIL_PARTIAL_EXECUTION",
+  "execution": {
+    "workflow_run_id": 52541699852,
+    "workflow_run_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52541699852",
+    "artifact_id": 18152608451,
+    "artifact_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52541699852/artifacts/18152608451",
+    "artifact_zip_sha256": "3822fddb7b26be201069a8942664544a6c3edc0a64dbf6bf59adfa63a49d5c3c",
+    "receipt_sha256": "babd0c94bcef1a782a512c5ee41058fba05d7fa76b2b0a60eff3e96761db317f",
+    "raw_log_sha256": "c715005f271056685c630342502de273c94578d03ad3293c74cef4496d69e3d6",
+    "tested_source_commit": "7a6b0351d6b76fda4aacd53ce8cea6101d2c9f7b",
+    "adapter_blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
+    "existing_adapter_test_blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
+    "stage1_test_harness_blob_sha": "c8ae1c8abd7494a6b88a2cdce73d47c6cb5449e6"
+  },
+  "environment": {
+    "runner_os": "ubuntu-latest",
+    "container_image": "python@sha256:460ebf263e489b10d56154d7e3f4380623a3dbbb28c1c71d49a0a9766864801d",
+    "network_mode": "DOCKER_NETWORK_NONE",
+    "network_interfaces": [
+      "lo"
+    ],
+    "default_routes": [],
+    "fixtures": "SYNTHETIC_ONLY",
+    "real_dataset_files": false,
+    "production_credentials": false,
+    "production_writes": false
+  },
+  "counts": {
+    "tests_run": 64,
+    "passed": 60,
+    "failed": 3,
+    "skipped": 1,
+    "existing_adapter_tests": "50/50_PASS",
+    "stage1_tests": "10_PASS_3_FAIL_1_NOT_TESTED"
+  },
+  "matrix": [
+    {
+      "test_id": "STG1-001",
+      "status": "PASS",
+      "finding": "Duplicate JSON keys rejected."
+    },
+    {
+      "test_id": "STG1-002",
+      "status": "PASS",
+      "finding": "Oversized JSON input rejected at the configured byte limit."
+    },
+    {
+      "test_id": "STG1-003",
+      "status": "PASS",
+      "finding": "Path traversal resolving inside the repository was blocked."
+    },
+    {
+      "test_id": "STG1-004",
+      "status": "PASS",
+      "finding": "Symlink resolving into the repository was blocked."
+    },
+    {
+      "test_id": "STG1-005",
+      "status": "PASS",
+      "finding": "Existing output directory was refused; no overwrite."
+    },
+    {
+      "test_id": "STG1-006",
+      "status": "PASS",
+      "finding": "Evidence item count limit enforced."
+    },
+    {
+      "test_id": "STG1-007",
+      "status": "FAIL",
+      "finding": "_valid_http_url accepted https://127.0.0.1/private; no network request was made."
+    },
+    {
+      "test_id": "STG1-008",
+      "status": "PASS",
+      "finding": "Tampered source artifact hash rejected."
+    },
+    {
+      "test_id": "STG1-009",
+      "status": "PASS_STRUCTURAL_ONLY",
+      "finding": "Signature verification remains NOT_TESTED and VERIFIED1 remains NOT_QUALIFIED; no authenticity claim."
+    },
+    {
+      "test_id": "STG1-010",
+      "status": "PASS",
+      "finding": "Cross-claim evidence receipt replay rejected."
+    },
+    {
+      "test_id": "STG1-011",
+      "status": "PASS",
+      "finding": "Prediction order mismatch rejected by claim_id binding."
+    },
+    {
+      "test_id": "STG1-012",
+      "status": "FAIL",
+      "finding": "evaluate did not reject a labelled dataset whose manifest split was test; the adapter accepted the labelled blind/test split."
+    },
+    {
+      "test_id": "STG1-013",
+      "status": "FAIL",
+      "finding": "Injected failure during the second file publication left averitec_evaluation_receipt.json visible; output pair is not atomic."
+    },
+    {
+      "test_id": "STG1-014",
+      "status": "NOT_TESTED",
+      "finding": "Stateful retry/recovery idempotency harness is not registered."
+    }
+  ],
+  "prime_reasoning": {
+    "required_fields": [
+      "SEQUENCE",
+      "LOCATION",
+      "MODE",
+      "SOURCE",
+      "RELATION",
+      "TARGET",
+      "QUANTITY",
+      "RESULT",
+      "OBSERVATION",
+      "CAUSE"
+    ],
+    "mode_0": "Threat hypotheses and expected controls.",
+    "mode_1": "Only actual executed test observations; skipped STG1-014 has no MODE 1 record in the retained receipt.",
+    "full_mode_records": "Included in the raw receipt JSON inside the workflow artifact.",
+    "production_record": false
+  },
+  "limits": [
+    "Structural validation does not establish source authenticity or signature trust.",
+    "Evidence URL validation does not establish evidence semantic adequacy.",
+    "No official benchmark score was calculated.",
+    "No real AVeriTeC or FEVER dataset files were used.",
+    "No VERIFIED1 or production qualification is established."
+  ],
+  "previous_executions": [
+    {
+      "workflow_run_id": 52537999352,
+      "workflow_run_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52537999352",
+      "artifact_id": 18151732790,
+      "artifact_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52537999352/artifacts/18151732790",
+      "artifact_zip_sha256": "8517808d13e0f2b678724fc1ede21bf844e2b343e6e0f56393d30276b7651222",
+      "receipt_sha256": "f23a2742d596cdcb822f52aeae36657812575fe57fb328c7fa79bc36952117bb",
+      "raw_log_sha256": "5ccaa72624b14dae45e20ba67bd34cff2ec39708ee03e68baff83303efca7ef2",
+      "tested_source_commit": "a1e68fbe1d2cfe53dcad5c13398b7bd84a28053d",
+      "adapter_blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
+      "existing_adapter_test_blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
+      "stage1_test_harness_blob_sha": "a48f90f0db9f7588d7126463672a07d74095a16f"
+    },
+    {
+      "workflow_run_id": 52540345309,
+      "workflow_run_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52540345309",
+      "artifact_id": 18153530799,
+      "artifact_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52540345309/artifacts/18153530799",
+      "artifact_zip_sha256": "ac023971e301dffa63254ddfd2e7ac7855f841a1cb7342e94a45cdd12fcdd356",
+      "receipt_sha256": "c9590d0e4b2442a19264413a2f032ba4e8e68bc943a9dc4fdc844e8732c21a6d",
+      "raw_log_sha256": "f1c306d1c798dbf30b37756dcea0ff706dcc982317efc7bda7703f4656196750",
+      "tested_source_commit": "7f7c713b938f30502c4832855cf20e6f4f625bd8",
+      "adapter_blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
+      "existing_adapter_test_blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
+      "stage1_test_harness_blob_sha": "c8ae1c8abd7494a6b88a2cdce73d47c6cb5449e6"
+    },
+    {
+      "workflow_run_id": 52540776682,
+      "workflow_run_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52540776682",
+      "artifact_id": 18152402156,
+      "artifact_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52540776682/artifacts/18152402156",
+      "artifact_zip_sha256": "643432aec615a309634df0f6b80ba7869771484ebab03fd51f577c2a53bb691f",
+      "receipt_sha256": "e44eb318deb1fa951ac5c103ab653d170568e8ca74d6709f1488c7602cf42886",
+      "raw_log_sha256": "294d874a84a49eaba7443a976d860155015deecc848120f7851429d36b582fcd",
+      "tested_source_commit": "6edd4842718e8148b055ce65147a830f3a76fc25",
+      "adapter_blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
+      "existing_adapter_test_blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
+      "stage1_test_harness_blob_sha": "c8ae1c8abd7494a6b88a2cdce73d47c6cb5449e6"
+    }
+  ],
+  "latest_matrix_confirmation": "Three Stage I failures reproduced on current PR head 7a6b035; base-harness checkout succeeded; adapter and Stage I harness blobs unchanged."
+}
