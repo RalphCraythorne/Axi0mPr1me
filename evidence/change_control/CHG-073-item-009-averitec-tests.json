@@ -148,7 +148,7 @@
     ]
   },
   "validation": {
-    "status": "PASS_FOR_50_SYNTHETIC_TESTS_AND_REAL_2023_TRAIN_DEV_DATA_INTEGRITY",
+    "status": "PENDING_EXACT_HEAD_CI; 50-TEST_AND_2023_DATASET_EVIDENCE_RETAINED",
     "checks": [
       {
         "name": "Python compile",
@@ -244,6 +244,21 @@
         "name": "official FEVER 2025 Ev2R",
         "status": "NOT_CALCULATED",
         "detail": "No 2025 benchmark execution; official evaluator was not run."
+      },
+      {
+        "name": "50-test and 2023 dataset historical CI",
+        "status": "PASS",
+        "detail": "Workflow run 52432977002 passed 50/50 synthetic tests on Windows and Ubuntu; 500 dev and 3,068 train claims validated with cross-platform hashes."
+      },
+      {
+        "name": "FEVER 2025 access gate",
+        "status": "IMPLEMENTED_PENDING_EXACT_HEAD_CI",
+        "detail": "Workflow requires a protected HF_TOKEN secret and AVERITEC_2025_DATASET_DOWNLOAD_ENABLED=true; absent credentials produce BLOCKED_AUTH_REQUIRED status and skip anonymous download."
+      },
+      {
+        "name": "current workflow exact-head CI",
+        "status": "NOT_TESTED",
+        "detail": "The workflow now pins Item012 commit 6a15dd01c39e23390b30210b03533adc6d0e58c1 and must pass after this PR is reopened against current main."
       }
     ],
     "latest_run": {
@@ -298,16 +313,16 @@
   "owner_item": "009",
   "owner_branch": "item/009-semantic-tester",
   "source_blob_readback": {
-    "tests/test_averitec_adapter.py": "97dd4ee3858da8ec7e7aff7e0b6baeb57c473629",
-    ".github/workflows/averitec-adapter.yml": "381ee09b120917f73938651dd61a421a1440ee68",
+    "tests/test_averitec_adapter.py": "8557193622a4400d405e72173c5cfb7149bf2fee",
+    ".github/workflows/averitec-adapter.yml": "a5b9e5d0af50a3602734c167549579dcaca3c6da",
     "033_CONFORMANCE_AND_INTEGRATION_TESTS/033.00_PROJECT_REGISTER.json": "8f30fbcc103c5f7dbb33d89ff7f26fbb0f97e01c",
-    "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json": "d6880eecfd9f518dc7c63db3fca5a80301b46ee7"
+    "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json": "42224e833f89a21895d520e7dcb1bf312d00c887"
   },
   "test_method_count": 50,
   "item012_source_dependency_commit": "fd5d56a1005ed869a87aebebb93b800d7d460ae7",
   "manifest_parent_commit": "d9e47731a847abdae36dbe3481bdc08ea0777596",
   "manifest_self_reference_note": "The exact tested Item009 head is 5a5f35d295a889e16177c83f103840fba24ad510. Subsequent commits update only receipt/register/manifest metadata; test and workflow blobs are recorded in source_blob_readback.",
-  "candidate_branch_head": "5a5f35d295a889e16177c83f103840fba24ad510",
+  "candidate_branch_head": "767780f1ff242181c5cec4cb0e03117a45d037a4",
   "ci_evidence": {
     "run_id": 52431863560,
     "run_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52431863560",
@@ -329,5 +344,6 @@
     "base_sha": "858b70f250e1da731d749a8a1cbddb606412c673",
     "branch": "item/009-semantic-tester",
     "head_before_manifest_update": "e9bfb1e064deaea1e5cfaa59d3153a65ab5efc95"
-  }
+  },
+  "last_change_summary": "Rebase the Item009 conformance PR scope to current main and include protected FEVER 2025 access gate."
 }
