@@ -85,11 +85,32 @@
       "path": "evidence/change_control/CHG-057-item-002-history-validator.json",
       "path_exception": true,
       "status": "ACTIVE_PR_MANIFEST"
+    },
+    {
+      "file_id": "002.31",
+      "filename": "002.31_REPOSITORY_CHANGE_CONTROL.yml",
+      "path": ".github/workflows/repository-change-control.yml",
+      "path_exception": true,
+      "status": "LIVE_MAIN_BASE_VALIDATOR"
+    },
+    {
+      "file_id": "002.55",
+      "filename": "CHG-073-item-002.55-live-base-validator.json",
+      "path": "evidence/change_control/CHG-073-item-002.55-live-base-validator.json",
+      "path_exception": true,
+      "status": "PR_CHANGE_CONTROL_MANIFEST"
+    },
+    {
+      "file_id": "002.56",
+      "filename": "CHG-064-item-002-current-ref-archive.json",
+      "path": "evidence/change_control/CHG-064-item-002-current-ref-archive.json",
+      "path_exception": true,
+      "status": "PR_CHANGE_CONTROL_MANIFEST"
     }
   ],
   "status": "ACTIVE_OPERATING_AUTHORITY; CURRENT_REF_ARCHIVE_SNAPSHOT_96_HEADS_RECORDED; 96_NEW_SHA_BOUND_ANNOTATED_TAGS_VERIFIED; LEGACY_84_SNAPSHOT_MISMATCH_RECORDED_AS_OWNER_ACTION",
-  "last_change_id": "CHG-064",
-  "last_change_summary": "Retain the exact 96-branch annotated archive-tag read-back receipt and record SHA-256 checksums for the JSON and ZIP artifact. Preserve all existing tags and the original 84-ref snapshot. Record the single legacy snapshot/tag mismatch without changing either object.",
+  "last_change_id": "CHG-073",
+  "last_change_summary": "Reconcile the CHG-064 archive change and CHG-073 live-base validator as separate manifest path partitions; correct Item002 file-ID collisions and preserve both change scopes.",
   "files": {
     "002.13": "002_PROJECT_INSTRUCTIONS/002.13_STAGE_00_ARCHIVE.ps1",
     "002.14": "002_PROJECT_INSTRUCTIONS/002.14_STAGE_01_HISTORY_AUDIT.ps1",
@@ -109,7 +130,9 @@
     "002.28": ".github/workflows/002.28_STAGE_STATIC_VALIDATION.yml (fixed GitHub Actions path)",
     "002.29": "002_PROJECT_INSTRUCTIONS/002.29_CURRENT_REF_ARCHIVE_SNAPSHOT.json",
     "002.30": "002_PROJECT_INSTRUCTIONS/002.30_CURRENT_REF_ARCHIVE_READBACK.json",
-    "002.31": "evidence/change_control/CHG-064-item-002-current-ref-archive.json (fixed path PR manifest)"
+    "002.31": ".github/workflows/repository-change-control.yml",
+    "002.55": "evidence/change_control/CHG-073-item-002.55-live-base-validator.json (fixed path PR manifest)",
+    "002.56": "evidence/change_control/CHG-064-item-002-current-ref-archive.json (fixed path PR manifest)"
   },
   "change_summary": "Add Windows/Ubuntu stage scripts 00–10, reusable repository history validator, importable main ruleset JSON and owner configuration/read-back steps.. Add 002.29 exact 96-head tag snapshot; do not modify the prior 84-ref snapshot. Add 002.30 exact 96-tag read-back receipt and 002.31 Item002 change-control manifest; do not touch the legacy 84-ref snapshot or tags."
 }
