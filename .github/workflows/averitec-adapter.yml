@@ -216,6 +216,7 @@ jobs:
           if ($download.commercial_use -ne 'NOT_CLEARED_BY_THIS_RECEIPT') { throw 'FEVER 2025 receipt must not imply commercial-use clearance.' }
           if ($download.knowledge_store_download_status -ne 'NOT_DOWNLOADED') { throw 'FEVER 2025 knowledge store must remain undownloaded in this job.' }
           if (@($listing.test_json_candidates).Count -ne 1 -or $listing.test_json_candidates[0].file_id -ne $download.source_file_id) { throw 'FEVER 2025 folder listing does not bind the selected test file.' }
+          if (@($listing.knowledge_store_candidates).Count -ne 1 -or $listing.knowledge_store_candidates[0].file_id -ne '1XhoVymkmEaHynTlXHxlgA057ib8V5Hp-') { throw 'FEVER 2025 folder listing does not bind the expected knowledge-store archive.' }
           $actualSha256 = (Get-FileHash -LiteralPath $datasetPath -Algorithm SHA256).Hash.ToLowerInvariant()
           if ($download.sha256 -ne $actualSha256) { throw 'FEVER 2025 downloader SHA-256 does not match the downloaded file.' }
           $env:AVERITEC_2025_DATASET = $datasetPath
@@ -254,6 +255,10 @@ jobs:
               "source_folder_id": receipt["source_folder_id"],
               "source_file_id": receipt["source_file_id"],
               "source_file_name": receipt["source_file_name"],
+              "license": receipt["license"],
+              "noncommercial_acceptance": receipt["noncommercial_acceptance"],
+              "commercial_use": receipt["commercial_use"],
+              "source_checksum_status": receipt["source_checksum_status"],
               "source_sha256": dataset.sha256,
               "claim_count": len(dataset.claims),
               "claim_ids_unique": True,
@@ -274,7 +279,7 @@ jobs:
               "source_file_id": receipt["source_file_id"],
               "data_quality_warning_count": len(dataset.data_quality_warnings),
               "knowledge_store_status": "INVENTORIED_NOT_DOWNLOADED",
-              "knowledge_store_candidate_count": len(receipt.get("knowledge_store_files", [])),
+              "knowledge_store_candidate_count": receipt["knowledge_store_candidate_count"],
           }, sort_keys=True))
           '@ | python -
           if ($LASTEXITCODE -ne 0) { throw "FEVER 2025 strict dataset validation failed: $LASTEXITCODE" }
