@@ -35,6 +35,7 @@ from .averitec import (
     load_dataset,
     load_predictions,
     validate_manifest,
+    validate_prime_record_bundle,
     write_evaluation,
     write_fever2025_submission,
 )
@@ -69,6 +70,7 @@ def _parser() -> argparse.ArgumentParser:
     run.add_argument("--manifest", required=True)
     run.add_argument("--predictions", required=True)
     run.add_argument("--output-dir", required=True)
+    run.add_argument("--prime-record-bundle")
     run.add_argument("--accept-noncommercial-license", action="store_true")
 
     export_2025 = sub.add_parser("export-2025", allow_abbrev=False)
@@ -76,6 +78,7 @@ def _parser() -> argparse.ArgumentParser:
     export_2025.add_argument("--manifest", required=True)
     export_2025.add_argument("--predictions", required=True)
     export_2025.add_argument("--output", required=True)
+    export_2025.add_argument("--prime-record-bundle")
     export_2025.add_argument("--accept-noncommercial-license", action="store_true")
     return parser
 
@@ -91,6 +94,8 @@ def main(argv: list[str] | None = None) -> int:
             ensure_external_to_repository(args.manifest, repository_root)
         if args.command in {"evaluate", "export-2025"}:
             ensure_external_to_repository(args.predictions, repository_root)
+            if args.prime_record_bundle:
+                ensure_external_to_repository(args.prime_record_bundle, repository_root)
         if args.command == "evaluate":
             ensure_external_to_repository(args.output_dir, repository_root)
         if args.command == "export-2025":
@@ -146,6 +151,15 @@ def main(argv: list[str] | None = None) -> int:
             return EXIT_OK
 
         predictions, predictions_hash = load_predictions(args.predictions, dataset)
+        prime_record_report = {
+            "status": "NOT_SUPPLIED",
+            "mode1_promotion": "BLOCKED",
+            "verified1": "NOT_QUALIFIED",
+        }
+        if args.prime_record_bundle:
+            prime_record_report = validate_prime_record_bundle(
+                args.prime_record_bundle, dataset, predictions
+            )
         if args.command == "export-2025":
             output = write_fever2025_submission(dataset, predictions, args.output)
             print(json.dumps({
@@ -156,9 +170,11 @@ def main(argv: list[str] | None = None) -> int:
                 "rows": len(predictions),
                 "columns": ["id", "claim", "evi", "label"],
                 "official_ev2r_score": "NOT_CALCULATED",
+                "prime_record_bundle": prime_record_report,
             }, sort_keys=True))
             return EXIT_OK
         report, rows = evaluate(dataset, predictions, predictions_hash, manifest)
+        report["prime_record_bundle"] = prime_record_report
         report_path, review_path = write_evaluation(args.output_dir, report, rows)
         print(json.dumps({
             "status": report["status"],
@@ -167,6 +183,8 @@ def main(argv: list[str] | None = None) -> int:
             "label_accuracy": report["metrics"]["label_accuracy"],
             "evidence_structural_coverage": report["metrics"]["evidence_structural_coverage"],
             "evidence_semantic_adequacy": "NOT_ASSESSED",
+            "prime_record_bundle_status": prime_record_report["status"],
+            "verified1": "NOT_QUALIFIED",
         }, sort_keys=True))
         return EXIT_OK
     except AVeriTeCError as exc:
