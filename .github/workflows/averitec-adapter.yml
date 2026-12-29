@@ -74,7 +74,7 @@ jobs:
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
-          $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE 'src')
+          $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/src')
           python -B -m axiompr1me.averitec_cli --help
           if ($LASTEXITCODE -ne 0) { throw "AVeriTeC CLI help failed: $LASTEXITCODE" }
 
