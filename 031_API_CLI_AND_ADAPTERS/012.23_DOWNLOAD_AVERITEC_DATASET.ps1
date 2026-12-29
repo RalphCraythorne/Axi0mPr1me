@@ -1,9 +1,23 @@
 # FILE ID: 012.23
+# CANONICAL PATH: 031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1
 # OWNER: Item 012 — item/012-input-reasoning-workbench
 # PURPOSE: Download a pinned official AVeriTeC 2023 JSON split and verify its Git blob identity.
+# AUTHORITY: Item 003.01 MSSV V2.0.0; Items 002.02–002.04; Item 006.07 Stage H.
+# SPECIFICATION AUTHORITY: Item003.01 MSSV V2.0.0
+# MSSV_DOCUMENT: 003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md
+# MSSV_VERSION: V2.0.0
+# MSSV_STATUS: OWNER-RATIFIED
+# MSSV_SOURCE_REF: main
+# MSSV_SOURCE_BLOB: 8a8092832c03beede824cbdabad4cafe354cb560
+# MSSV_REQUIREMENTS: REQ-0035; REQ-0045; REQ-0069
+# COMPONENT_ID_AND_RESPONSIBILITY: PRIME-AVERITEC-EVALUATION-ADAPTER — Item012; external dataset acquisition only; no claim-verdict authority
+# IMPLEMENTATION_SCOPE: EVALUATION_ONLY; pinned download and provenance receipt only; no production runtime writes, VERIFIED1 promotion or external model calls
+# INPUTS/OUTPUTS: Pinned external dataset URL and destination outside repository; dataset file and sidecar receipt.
 # SECURITY: No code execution, package installation, credential use or repository writes.
-# RIGHTS: CC BY-NC 4.0; non-commercial acceptance required. Separate owner-asserted permission remains unverified.
+# RIGHTS: CC BY-NC 4.0; explicit non-commercial acceptance required. Additional owner-asserted permission instrument is not present in this repository.
 # POWERSHELL: 7+
+# CREATED: 2026-12-29; Africa/Johannesburg.
+# VALIDATION: PowerShell parser and WhatIf CI checks pending current exact head; network download verification is separately reported.
 [CmdletBinding(SupportsShouldProcess = $true, ConfirmImpact = 'Medium')]
 param(
     [Parameter(Mandatory)]
