@@ -49,7 +49,7 @@ jobs:
       - name: Checkout exact Item012 implementation dependency
         uses: actions/checkout@v4
         with:
-          ref: cb7b33171567d8c03a991f4c91bf641e01c40ea3
+          ref: c60ab9fdea0ba32f82b6e644fb74022f223b346f
           path: .averitec-item012
           persist-credentials: false
 
@@ -118,6 +118,10 @@ jobs:
           & $downloadScript -Split dev -Destination $datasetPath -AcceptNonCommercialLicense
           if (-not (Test-Path -LiteralPath $datasetPath -PathType Leaf)) { throw 'Pinned AVeriTeC dev dataset was not downloaded.' }
           $download = Get-Content -LiteralPath $downloadReceipt -Raw | ConvertFrom-Json
+          $expectedSourceVerification = 'SOURCE_COMMIT_PINNED; FILE_GIT_BLOB_SHA1_VERIFIED; COMMIT_SIGNATURE_NOT_VERIFIED'
+          if ($download.execution -ne 'DATA_DOWNLOAD_ONLY; NO_PRIME_CLAIM_INFERENCE_OR_PREDICTION') { throw 'Dev receipt execution scope is incorrect.' }
+          if ($download.source_commit_verification -ne $expectedSourceVerification) { throw 'Dev source-commit verification boundary is incorrect.' }
+          if ($download.commercial_use -ne 'NOT_CLEARED_BY_THIS_RECEIPT') { throw 'Dev receipt must not imply commercial-use clearance.' }
           $actualSha256 = (Get-FileHash -LiteralPath $datasetPath -Algorithm SHA256).Hash.ToLowerInvariant()
           if ($download.source_git_blob_sha1 -ne '40974243267f395dc583d805d10f043812419249') { throw 'Downloader receipt Git blob SHA-1 mismatch.' }
           if ($download.sha256 -ne $actualSha256) { throw 'Downloader receipt SHA-256 mismatch.' }
@@ -139,6 +143,9 @@ jobs:
           & $downloadScript -Split train -Destination $trainPath -AcceptNonCommercialLicense
           if (-not (Test-Path -LiteralPath $trainPath -PathType Leaf)) { throw 'Pinned AVeriTeC train dataset was not downloaded.' }
           $trainDownload = Get-Content -LiteralPath $trainReceipt -Raw | ConvertFrom-Json
+          if ($trainDownload.execution -ne 'DATA_DOWNLOAD_ONLY; NO_PRIME_CLAIM_INFERENCE_OR_PREDICTION') { throw 'Train receipt execution scope is incorrect.' }
+          if ($trainDownload.source_commit_verification -ne $expectedSourceVerification) { throw 'Train source-commit verification boundary is incorrect.' }
+          if ($trainDownload.commercial_use -ne 'NOT_CLEARED_BY_THIS_RECEIPT') { throw 'Train receipt must not imply commercial-use clearance.' }
           $trainSha256 = (Get-FileHash -LiteralPath $trainPath -Algorithm SHA256).Hash.ToLowerInvariant()
           if ($trainDownload.source_git_blob_sha1 -ne '0f190e115cf2ee23416e8a539c8d6ac043d7cc83') { throw 'Train Git blob SHA-1 mismatch.' }
           if ($trainDownload.sha256 -ne $trainSha256) { throw 'Train receipt SHA-256 mismatch.' }
