@@ -130,7 +130,7 @@
       {
         "name": "branch register inventory",
         "status": "PASS",
-        "detail": "104 live branch refs read from API pages 1 and 2; 91 unique branch tips; 17 permanent target item branches."
+        "detail": "104 live branch refs read from API pages 1 and 2; 92 unique branch tips; 17 permanent target item branches."
       },
       {
         "name": "PR189/195/197/198/200/204/205 dispositions",
@@ -220,5 +220,5 @@
     "AVeriTeC verdict score is NOT_CALCULATED; no PRIME predictions or semantic evidence adequacy were assessed.",
     "VERIFIED1 and production remain NOT_QUALIFIED."
   ],
-  "last_change_summary": "Correct exact dataset sizes and SHA-256 values from downloaded Windows/Ubuntu CI receipt artifacts; no dataset bytes retained."
+  "last_change_summary": "Correct live unique branch-tip count to the final 104-ref readback."
 }
