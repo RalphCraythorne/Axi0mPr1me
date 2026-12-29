@@ -163,13 +163,8 @@
     ]
   },
   "validation": {
-    "status": "PARTIAL_PENDING_39_CASE_EXACT_HEAD_RERUN",
+    "status": "PASS_FOR_50_TESTS_DATASET_INTEGRITY_AND_STRUCTURAL_BUNDLE_VALIDATION; PRIME_RUNTIME_NOT_TESTED",
     "checks": [
-      {
-        "name": "32 synthetic tests",
-        "status": "PASS_ON_PRIOR_SOURCE_BLOB",
-        "detail": "32/32 passed on Ubuntu and Windows in workflow run 52432101448 against source blob b55a9a06bdaf84881ff250a458680b4efe05287a and test blob 97dd4ee3858da8ec7e7aff7e0b6baeb57c473629. This commit updates only the source header; exact new source commit will be rerun."
-      },
       {
         "name": "Python compile",
         "status": "PASS_ON_PRIOR_SOURCE_BLOB",
@@ -231,22 +226,79 @@
         "detail": "Workflow run 52432101448 completed successfully on Ubuntu and Windows: 32/32 tests, compile, CLI, both PowerShell parsers, WhatIf and pinned train/dev download+validation. Tested Item009 head 565f699951d7b60b51d3efbcd6f98e2f3f66078d; workflow pin ee00cc6a8737eac1a19b3cbd8c9fe326105a171b. All four executable dependency file blobs match the current Item012 branch."
       },
       {
-        "name": "39-case AVeriTeC/2025/PRIME-bundle synthetic suite",
-        "status": "NOT_TESTED",
-        "detail": "The 39-test suite and exact Item012 source pin are being rerun on current PR #199; earlier 32-test evidence applies only to the prior source/test blobs."
-      },
-      {
         "name": "2025 blind test dataset download",
         "status": "NOT_TESTED",
         "detail": "Official task page and baseline download instructions inspected; the 2025 blind test dataset and knowledge store have not yet been downloaded or validated."
       },
       {
+        "name": "50 synthetic tests",
+        "status": "PASS",
+        "detail": "50/50 passed on Ubuntu and Windows in workflow run 52432977002; tested Item009 head 5a5f35d295a889e16177c83f103840fba24ad510; Item012 dependency commit 5c5013b51122362a2ca7a6bed2f3954fa68ff3e2; zero failures and zero skips."
+      },
+      {
+        "name": "Python compile and CLI",
+        "status": "PASS",
+        "detail": "Python 3.11 compile, top-level CLI help, evaluate help and export-2025 help passed on Ubuntu and Windows."
+      },
+      {
+        "name": "CLI PRIME bundle integration",
+        "status": "PASS",
+        "detail": "Synthetic integration tests exercise evaluate and export-2025 with --prime-record-bundle; both report PASS_STRUCTURAL_ONLY while VERIFIED1 remains NOT_QUALIFIED."
+      },
+      {
         "name": "PRIME ten-field record bundle validator",
-        "status": "IMPLEMENTED_PENDING_EXACT_HEAD_TEST",
-        "detail": "Structural-only receiver validates ten-field order and evidence-link cross-file bindings; signature, registry, canonical hash and source readback checks remain NOT_TESTED."
+        "status": "PASS_STRUCTURAL_ONLY",
+        "detail": "Validates schema/version, exact ten-field order, positive increasing SEQUENCE, MODE0-only, earlier CAUSE, dataset/prediction claim coverage, unique SHA-256 record hashes, evidence receipt and artifact hash bindings, registry-version metadata, verification-state vocabulary and explicit UTC timestamps. Does not generate records or verify canonical hashes/signatures/registries/source artifacts."
+      },
+      {
+        "name": "PowerShell 7 parser and downloader WhatIf",
+        "status": "PASS",
+        "detail": "Both PowerShell scripts parsed and downloader WhatIf smoke passed on Ubuntu and Windows."
+      },
+      {
+        "name": "AVeriTeC 2023 dev split",
+        "status": "PASS",
+        "detail": "500 claims; SHA-256 499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300; zero data-quality warnings; both OS hashes matched."
+      },
+      {
+        "name": "AVeriTeC 2023 train split",
+        "status": "PASS_WITH_TWO_SOURCE_WARNINGS",
+        "detail": "3,068 claims; SHA-256 ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c; two source anomalies preserved and reported; both OS hashes matched."
+      },
+      {
+        "name": "receipt-only artifacts",
+        "status": "PASS",
+        "detail": "Ubuntu artifact 18107591693 ZIP SHA-256 9644c3a6dc642dbb3e4c73b20b8c01c4a5fb1873287009d0286308fd11bde54e; Windows artifact 18107578405 ZIP SHA-256 ddee3966d196870b337774504b1b83224db0a467a3c582b533b80807c8da4a5a. Receipt/manifest JSON only; dataset files removed from runners."
+      },
+      {
+        "name": "PRIME runtime prediction generation",
+        "status": "NOT_TESTED",
+        "detail": "No PRIME.py or 39-engine runtime in main; adapter consumes externally supplied predictions."
+      },
+      {
+        "name": "official AVeriTeC 2023 score",
+        "status": "NOT_CALCULATED",
+        "detail": "No PRIME predictions or official scorer result."
+      },
+      {
+        "name": "official FEVER 2025 Ev2R score",
+        "status": "NOT_CALCULATED",
+        "detail": "No official 2025 blind-test execution."
       }
     ],
-    "follow_up": "Header-only source revision is included in this commit and will be tested on its exact resulting source commit before changing the overall adapter status to PASS."
+    "follow_up": "Header-only source revision is included in this commit and will be tested on its exact resulting source commit before changing the overall adapter status to PASS.",
+    "latest_run": {
+      "id": 52432977002,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432977002",
+      "tested_item009_head": "5a5f35d295a889e16177c83f103840fba24ad510",
+      "item012_dependency_commit": "5c5013b51122362a2ca7a6bed2f3954fa68ff3e2",
+      "test_count": 50,
+      "platforms": {
+        "ubuntu": "PASS",
+        "windows": "PASS"
+      },
+      "bundle_validator": "PASS_STRUCTURAL_ONLY"
+    }
   },
   "side_effects": [
     "Added source and operator files only to item/012-input-reasoning-workbench.",
@@ -263,7 +315,8 @@
     "The adapter rejects MODE 1 and never grants VERIFIED1 or production qualification.",
     "The official AVeriTeC 2023 score and FEVER 2025 Ev2R score are NOT_CALCULATED.",
     "The published CC BY-NC 4.0 licence remains the default; the owner separately asserts additional permission, but the permission instrument has not been independently inspected.",
-    "Commercial use is NOT_CLEARED by this receipt."
+    "Commercial use is NOT_CLEARED by this receipt.",
+    "The optional ten-field validator does not generate PRIME records or produce predictions; record generation and runtime integration remain NOT_IMPLEMENTED/NOT_TESTED."
   ],
   "rights_authority": {
     "owner_statement": "Owner explicitly authorized execution, download, testing and use on 2026-12-29, and stated that separate licence permissions have been granted.",
@@ -319,14 +372,14 @@
       "windows": "1d250082e7e25e695da90bfcdfd2342c018e2295f0fcd8ff6908e29a7c81f174"
     }
   },
-  "candidate_branch_head": "ef30aef4666661d21eb0b0ad00707888366dec42",
+  "candidate_branch_head": "a598042260b302b2a66992737e9d0920c3de48db",
   "source_blob_readback": {
-    "src/axiompr1me/averitec.py": "b55a9a06bdaf84881ff250a458680b4efe05287a",
-    "src/axiompr1me/averitec_cli.py": "871257d97c576971c20372e96a7a3b3630df89b4",
+    "src/axiompr1me/averitec.py": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
+    "src/axiompr1me/averitec_cli.py": "e36a12a0aa9f3e17a98ce36f22c5c9fd192557b6",
     "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1": "cb37b6600b398e192f66d092f8de803423d89b17",
-    "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md": "694fdb07ff2076c0404eb39e3181bcb696fe1b9a",
+    "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md": "19968b5855c33f45f70c19d5aa91ce7b4cfd6bf7",
     "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1": "ed1cc24b10e4993b2bce199086a66d10a2d05f3a",
-    "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json": "19a654020d97a65232591216bed90080b9ee3e1b"
+    "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json": "dff90f5303fd77ecb5c6e6f6c2ec2f430d943938"
   },
   "manifest_self_reference_note": "candidate_branch_head is the exact Item012 source commit used for validation; this manifest update is a later metadata-only commit and is not substituted for the source-under-test commit.",
   "tested_source_commit": "ee00cc6a8737eac1a19b3cbd8c9fe326105a171b",
