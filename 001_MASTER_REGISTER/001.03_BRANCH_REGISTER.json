@@ -455,7 +455,7 @@
     "owner_written_approval_required_for_history_rewrite": true
   },
   "current_snapshot": {
-    "captured_at_utc": "2026-12-29T15:34:35.385Z",
+    "captured_at_utc": "2026-12-29T15:35:07.883Z",
     "main_head_sha": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
     "total_current_branches": 106,
     "target_item_branch_count": 17,
@@ -571,7 +571,7 @@
     },
     {
       "name": "item/001-master-register",
-      "head_sha": "72491af100e852e8b507f23532000ea15c21794b",
+      "head_sha": "9e07489a76bfe00b6d66e158568803d0ffe1180d",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -14116,7 +14116,7 @@
     ],
     "removed_branch_count": 0,
     "removed_branch_names": [],
-    "captured_at_utc": "2026-12-29T15:34:35.385Z",
+    "captured_at_utc": "2026-12-29T15:35:07.883Z",
     "exact_live_api_readback": true,
     "stage_b_tag_reassessment": "NOT_PERFORMED; historical Stage-B tags preserved",
     "refreshed_owner_heads": {
@@ -14140,9 +14140,9 @@
     },
     "exact_owner_branch_readback": true,
     "item001_parent_head_sha": "72491af100e852e8b507f23532000ea15c21794b",
-    "self_register_refresh_utc": "2026-12-29T15:28:16.101Z",
+    "self_register_refresh_utc": "2026-12-29T15:35:07.883Z",
     "exact_parent_head_readback": true,
-    "self_reference_note": "All live branch heads were read back at 2026-12-29T15:34:35.385Z; Item005 head d285a530d3527e2048156e8af8d69805e7a4ce28 matches. Item001's own row intentionally records pre-final-refresh parent 7585482ada634510333c68dc33c648ea7fc96670; final Item001 branch commit is external to the register to avoid self-referential hash.",
+    "self_reference_note": "All 106 refs read back; 105 non-self branch heads match exact GitHub readback. This Item001 row records its immediate pre-update parent 9e07489a76bfe00b6d66e158568803d0ffe1180d; final commit SHA is stated externally to avoid self-referential commit hash.",
     "archive_tag_reassessment": "NOT_PERFORMED",
     "live_unique_head_commit_count": 97,
     "late_readback_updates": [

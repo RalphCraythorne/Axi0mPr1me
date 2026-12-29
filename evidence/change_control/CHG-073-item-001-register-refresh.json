@@ -200,8 +200,9 @@
       ],
       "self_branch_exception": {
         "branch": "item/001-master-register",
-        "registered_parent_head": "7585482ada634510333c68dc33c648ea7fc96670",
-        "final_head_to_be_read_back_after_this_commit": true
+        "registered_parent_head": "9e07489a76bfe00b6d66e158568803d0ffe1180d",
+        "final_head_to_be_read_back_after_this_commit": true,
+        "rule": "The register cannot include its own final commit SHA; record its immediate parent and report final branch SHA externally."
       }
     }
   },
