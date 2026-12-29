@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# FILE: menu_router_tests/menu/009.35_RUN_MENU_TESTS.sh
-# FILE ID: 009.35
+# FILE: menu_router_tests/menu/009.42_RUN_MENU_TESTS.sh
+# FILE ID: 009.42
 # WHAT THIS FILE DOES: Exports the exact tested commit, builds a wheel in a separate pinned build environment, installs offline and runs Phase 1, router and menu suites.
 # SPECIFICATION AUTHORITY: Owner-approved Project/Program Menu final plan and the owner's installed-package build/test overrides.
 # MSSV_DOCUMENT: 003.01_MSSV_V2_0_0_RATIFIED.md
@@ -348,7 +348,7 @@ echo "SUMMARY_LOG=$SUMMARY_LOG"
 echo "SUMMARY_LOG_SHA256=$SUMMARY_HASH"
 
 if (( overall_rc == 0 )); then
-  echo 'OVERALL=PASS (all mandatory suites and installed-package checks completed; absent menu suite remains NOT_TESTED).'
+  echo 'OVERALL=PASS (all mandatory suites and installed-package checks completed; Phase 2 remains NOT_TESTED).'
   exit 0
 fi
 echo 'OVERALL=FAIL_OR_BLOCKED'

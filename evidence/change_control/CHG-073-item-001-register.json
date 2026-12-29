@@ -1,0 +1,147 @@
+{
+  "schema_id": "AXIOMPRIME-PR-CHANGE-MANIFEST",
+  "schema_version": "1.0.0",
+  "pr_manifest": true,
+  "change_id": "CHG-073",
+  "project_id": "AXIOMPRIME",
+  "title": "Register AVeriTeC adapter file IDs and refresh live branch inventory",
+  "working_branch": "item/001-master-register",
+  "base_commit": "2e07ef97afaff63ce16815c047791e742b01d752",
+  "declared_changed_paths": [
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+    "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
+    "evidence/change_control/CHG-073-item-001-register.json"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Reserved file IDs and refreshed exact live branch-head register."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "005": {
+      "status": "UPDATED",
+      "reason": "Item005 PR #189 is merged on main; CHG-073 central allocation is recorded."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Item006 owner-authorization PR #200 is merged on main; this records permission to execute, not a third-party rights instrument or production qualification."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "009": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Separate Item009 test PR #199 is open; it is not part of this Item001 register PR."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "012": {
+      "status": "UPDATED",
+      "reason": "Item012 adapter PR #198 is merged on main; PRIME runtime integration and official scores remain untested."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    }
+  },
+  "register_followups": {},
+  "fixed_path_companion_items": [],
+  "mssv_traceability": {
+    "specification_path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+    "specification_ref": "main",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "specification_version": "V2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "implementation_scope": "GOVERNANCE_REGISTER_UPDATE",
+    "requirement_map": []
+  },
+  "validation": {
+    "status": "PASS",
+    "checks": [
+      {
+        "name": "live branch API inventory",
+        "status": "PASS",
+        "detail": "102 live branch refs read back from GitHub API pages 1 and 2."
+      },
+      {
+        "name": "permanent item branch readback",
+        "status": "PASS",
+        "detail": "All 17 target item branches present; current heads refreshed."
+      },
+      {
+        "name": "file identity allocation",
+        "status": "PASS",
+        "detail": "012.18–012.21 and 009.33–009.34 reserved before their owner PR set is merged."
+      },
+      {
+        "name": "candidate blob readback",
+        "status": "PASS",
+        "detail": "Final candidate blob identities and byte sizes read back from owner branches and mapped to PRs #198/#199."
+      },
+      {
+        "name": "Item005 central change register",
+        "status": "PASS",
+        "detail": "Item005 PR #189 merged on main as 79387d2f3d11d2b7719cd8093f9a8f5bdd881a7c; CHG-073 central allocation is present."
+      }
+    ]
+  },
+  "side_effects": [
+    "Updated Item001.02 reserved file IDs and pending PR mappings for the Item012 and Item009 AVeriTeC work.",
+    "Updated Item001.03 live branch-head snapshot from all 102 refs.",
+    "No main-branch changes; no branch deletion, force-push, tag movement or merge."
+  ],
+  "limitations": [
+    "This PR records candidate file allocations and live refs; it does not merge or qualify implementation.",
+    "Item005 central change-register PR #189 remains open.",
+    "Item012 implementation PR #198 and Item009 tests/CI PR #199 remain separate and open."
+  ],
+  "file_id": "001.17",
+  "owner_item": "001",
+  "owner_branch": "item/001-master-register",
+  "follow_up": "Item009 PR #199 remains open. Its 50-test and 2023 dataset checks pass on a prior exact source pin; current 2025 blind-test acquisition is blocked by upstream Hugging Face HTTP 401 and is not counted as PASS.",
+  "source_blob_readback": {
+    "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json": "4ad21f1b81936ce7b0add4e4364098422d3600d4",
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json": "d53c3155d1002188cb6994b089aba51e65bb9742"
+  },
+  "manifest_parent_commit": "e02516ee4bca6aa6185232493781286ac12c1a63",
+  "candidate_branch_head": "e02516ee4bca6aa6185232493781286ac12c1a63",
+  "manifest_self_reference_note": "The manifest parent commit is the Item001 branch head immediately before this manifest update. The final branch head is read back after commit."
+}

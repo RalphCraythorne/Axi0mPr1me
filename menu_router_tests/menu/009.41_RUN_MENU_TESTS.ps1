@@ -1,6 +1,6 @@
 #requires -Version 7.0
-# FILE: menu_router_tests/menu/009.34_RUN_MENU_TESTS.ps1
-# FILE ID: 009.34
+# FILE: menu_router_tests/menu/009.41_RUN_MENU_TESTS.ps1
+# FILE ID: 009.41
 # WHAT THIS FILE DOES: Exports the exact tested commit, builds a wheel in a separate pinned build environment, installs offline and runs Phase 1, router and menu suites.
 # SPECIFICATION AUTHORITY: Owner-approved Project/Program Menu final plan and the owner's installed-package build/test overrides.
 # MSSV_DOCUMENT: 003.01_MSSV_V2_0_0_RATIFIED.md
@@ -368,7 +368,7 @@ print("PACKAGE_VERSION=" + axiompr1me.__version__)
     $summaryHash = (Get-FileHash -LiteralPath $summaryLog -Algorithm SHA256).Hash.ToLowerInvariant()
     Write-Host "SUMMARY_LOG=$summaryLog"
     Write-Host "SUMMARY_LOG_SHA256=$summaryHash"
-    Write-Host 'OVERALL=PASS (all mandatory suites and installed-package checks completed; absent menu suite remains NOT_TESTED).'
+    Write-Host 'OVERALL=PASS (all mandatory suites and installed-package checks completed; Phase 2 remains NOT_TESTED).'
     $overall = 'PASS'
 }
 catch {

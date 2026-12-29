@@ -4,13 +4,13 @@
   "version_state": "single canonical target register; no parallel versioned documents",
   "baseline": {
     "branch": "main",
-    "commit": "2e07ef97afaff63ce16815c047791e742b01d752",
-    "tree": "2e07ef97afaff63ce16815c047791e742b01d752",
+    "commit": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+    "tree": "468ee19e14b6cb7f3ec5d63e9af4a2a5d1721973",
     "recursive_tree_complete": true,
-    "tree_entry_count": 267,
-    "blob_count": 200,
-    "branch_ref_count": 102,
-    "unique_branch_tip_count": 90
+    "tree_entry_count": 283,
+    "blob_count": 215,
+    "branch_ref_count": 104,
+    "unique_branch_tip_count": 92
   },
   "numbering": {
     "main_item": "NNN (000–016)",
@@ -34,7 +34,7 @@
     "fail_on_invalid_owner": true,
     "fail_on_file_path_mismatch": true
   },
-  "source_inventory_status": "Exact main snapshot c06361f110359cb72d9d5b2b5f4224afea9c91f0: 187 blobs; every blob has a unique target-owner ID. Physical moves, header corrections and source dispositions remain pending.",
+  "source_inventory_status": "Exact main snapshot cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91: 215 blobs; every live blob has a unique target-owner file ID. Physical folder moves, phase2-testonly removal, __init__.py removal and source disposition remain open.",
   "source_inventory": [
     {
       "source_path": ".github/workflows/phase2-testonly.yml",
@@ -1045,19 +1045,19 @@
       "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
     }
   ],
-  "register_state": "PR1_MERGED_AND_READBACK_VERIFIED; PR2_CANDIDATE_ALLOCATIONS_RECORDED_PENDING_OWNER_TESTS_AND_MERGE",
+  "register_state": "PR1_CANDIDATE_REGISTER_REFRESH; MAIN_CEE6D1_BASELINE_215_BLOBS_AND_104_REFS; MANIFEST_001.18_READBACK; 009.37_RECEIPT_RESERVED; PHASE2_SOURCE_MIGRATION_OPEN",
   "live_main_snapshot": {
     "branch": "main",
-    "commit": "2e07ef97afaff63ce16815c047791e742b01d752",
-    "tree_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
+    "commit": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+    "tree_sha": "468ee19e14b6cb7f3ec5d63e9af4a2a5d1721973",
     "recursive_tree_complete": true,
-    "tree_entry_count": 267,
-    "blob_count": 200,
-    "main_head_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
-    "branch_ref_count": 102,
-    "unique_branch_tip_count": 90,
-    "captured_at_utc": "2026-12-29T00:00:00.000Z",
-    "readback": "GITHUB_MAIN_BRANCH_AND_RECURSIVE_TREE_READBACK; PR195 MERGE COMMIT AND THREE NEW BLOBS INCLUDED"
+    "tree_entry_count": 283,
+    "blob_count": 215,
+    "main_head_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+    "branch_ref_count": 104,
+    "unique_branch_tip_count": 92,
+    "captured_at_utc": "2026-12-29T02:59:57.686Z",
+    "readback": "GITHUB_COMMIT_TREE_AND_RECURSIVE_TREE_READBACK; ALL_215_REGISTER_ROWS_MATCH_PATH_BLOB_SHA_AND_SIZE; SELF_HASH_EXCLUDED"
   },
   "current_tree_files": [
     {
@@ -1089,6 +1089,17 @@
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "d44f36b21bcbfc0b720dcfe6224715de376d2378",
       "size_bytes": 4634,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
+      "path_exception": true
+    },
+    {
+      "path": ".github/workflows/averitec-adapter.yml",
+      "file_id": "009.34",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "blob_sha": "a72c4283d8b589c9a06895b87d55c984388e7629",
+      "size_bytes": 22046,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
@@ -1203,9 +1214,9 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": null,
-      "size_bytes": 195761,
+      "size_bytes": 209745,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "Self-hash excluded; candidate register blob identity is recorded by GitHub tree read-back.",
+      "next_action": "Self-reference excluded; verified by remote Git tree.",
       "blob_sha_status": "SELF_HASH_EXCLUDED"
     },
     {
@@ -1213,8 +1224,8 @@
       "file_id": "001.03",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "738cb4138a4a381d054ee6a9d40a6f6267f61493",
-      "size_bytes": 615594,
+      "blob_sha": "4ad21f1b81936ce7b0add4e4364098422d3600d4",
+      "size_bytes": 618374,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
@@ -1566,8 +1577,8 @@
       "file_id": "005.03",
       "owning_item": "005",
       "owning_branch": "item/005-change-and-review-control",
-      "blob_sha": "af01e5880cf880be277bb776ed35194b51b7c3df",
-      "size_bytes": 907,
+      "blob_sha": "fe5659b58cd144e27fc5b5e363aaa4771b138a3c",
+      "size_bytes": 1915,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
@@ -1576,10 +1587,32 @@
       "file_id": "005.04",
       "owning_item": "005",
       "owning_branch": "item/005-change-and-review-control",
-      "blob_sha": "ee6aa5e9be1e3daf01ac556912d7ccb44e0f3601",
-      "size_bytes": 9687,
+      "blob_sha": "d3ecb991b9f90a1fed8463be1cee7cafefd95ecd",
+      "size_bytes": 40292,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
+    },
+    {
+      "path": "005_CHANGE_AND_REVIEW_CONTROL/005.05_CHANGE_ID_ALLOCATION.csv",
+      "file_id": "005.05",
+      "owning_item": "005",
+      "owning_branch": "item/005-change-and-review-control",
+      "blob_sha": "17af038ae3d2fb05d6ad028fa0c037cf101cbd7f",
+      "size_bytes": 7607,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
+      "path_exception": false
+    },
+    {
+      "path": "005_CHANGE_AND_REVIEW_CONTROL/005.06_OWNER_DECISION_REGISTER.csv",
+      "file_id": "005.06",
+      "owning_item": "005",
+      "owning_branch": "item/005-change-and-review-control",
+      "blob_sha": "99982e616fa4d704234b52933c47ac1ee142be2f",
+      "size_bytes": 11109,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
+      "path_exception": false
     },
     {
       "path": "006_CHANGE_AND_WHY_REGISTER.md",
@@ -1594,8 +1627,8 @@
     {
       "file_id": "006.05",
       "path": "006_COMPLETION_AND_CAPABILITY/006.05_PROJECT_REGISTER.json",
-      "blob_sha": "0a420789e4e0de5f1d3847388f7fa4434867cae7",
-      "size_bytes": 2664,
+      "blob_sha": "6c525421cdcd4a3b2125c898550aff47196ba62e",
+      "size_bytes": 3867,
       "owning_item": "006",
       "owning_branch": "item/006-completion-and-capability",
       "status": "CANONICAL_REGISTERED",
@@ -1614,8 +1647,8 @@
     {
       "file_id": "006.07",
       "path": "006_COMPLETION_AND_CAPABILITY/006.07_MASTER_TODO_LIST.md",
-      "blob_sha": "4a44b12dda09acbcffbe2cb3eed8919515f981eb",
-      "size_bytes": 34305,
+      "blob_sha": "2e59ccd474ab8c8850e2e4f02e152f0318eea553",
+      "size_bytes": 38680,
       "owning_item": "006",
       "owning_branch": "item/006-completion-and-capability",
       "status": "CANONICAL_REGISTERED",
@@ -2013,12 +2046,56 @@
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
+      "path": "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1",
+      "file_id": "012.20",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "blob_sha": "cb37b6600b398e192f66d092f8de803423d89b17",
+      "size_bytes": 6432,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
+      "path_exception": false
+    },
+    {
+      "path": "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md",
+      "file_id": "012.21",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "blob_sha": "b05ea19b38144164c7ac6946400229bb2b8c37a1",
+      "size_bytes": 19472,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
+      "path_exception": false
+    },
+    {
+      "path": "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1",
+      "file_id": "012.23",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "blob_sha": "e1728711ecce47a5f219086ef324ef11d040288d",
+      "size_bytes": 7241,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
+      "path_exception": false
+    },
+    {
+      "path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
+      "file_id": "012.24",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "blob_sha": "d438b832a965e0a600ecee85e3d532804bcc02cb",
+      "size_bytes": 12554,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
+      "path_exception": false
+    },
+    {
       "path": "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json",
       "file_id": "012.13",
       "owning_item": "012",
       "owning_branch": "item/012-input-reasoning-workbench",
-      "blob_sha": "122a28ee868dc6d86e964a94de31d07bf03364bd",
-      "size_bytes": 1631,
+      "blob_sha": "1d5b4a7312bbc809e584438c87c6b9eb0b811f52",
+      "size_bytes": 10842,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "previous_target_file_id": "012.01"
@@ -2059,8 +2136,8 @@
       "file_id": "009.09",
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
-      "blob_sha": "7e687bbec9113a81efa70fda907c98e6b93df0da",
-      "size_bytes": 1253,
+      "blob_sha": "43a11cc61c69c279b0bdd169d6a67542f7cc4cdc",
+      "size_bytes": 6164,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
@@ -2418,16 +2495,6 @@
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
-      "path": "docs/phase2/OPEN_DECISION_REGISTER.csv",
-      "file_id": "005.12",
-      "owning_item": "005",
-      "owning_branch": "item/005-change-and-review-control",
-      "blob_sha": "d65be1d200db3b672f439846e2651c8981c2abe5",
-      "size_bytes": 2087,
-      "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current-main path and Git blob SHA read back."
-    },
-    {
       "path": "docs/phase2/RECONCILIATION_AND_AMENDMENT_REGISTER.md",
       "file_id": "005.13",
       "owning_item": "005",
@@ -2446,6 +2513,17 @@
       "size_bytes": 3488,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
+    },
+    {
+      "path": "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json",
+      "file_id": "009.36",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "blob_sha": "b81e8b1b959efc342396c39cb6871b68351c3b29",
+      "size_bytes": 11327,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
+      "path_exception": true
     },
     {
       "path": "evidence/change_control/CHG-031-prime-stest-governance.json",
@@ -2623,6 +2701,17 @@
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
+      "path": "evidence/change_control/CHG-050-item-005-owner-decisions.json",
+      "file_id": "005.07",
+      "owning_item": "005",
+      "owning_branch": "item/005-change-and-review-control",
+      "blob_sha": "00de2703ec6530e8d602551773bc18c4c91f353f",
+      "size_bytes": 9098,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
+      "path_exception": true
+    },
+    {
       "path": "evidence/change_control/CHG-054-item-002-common-control-consolidation.json",
       "file_id": "005.29",
       "owning_item": "005",
@@ -2769,7 +2858,52 @@
       "blob_sha": "aeb87e38572006a573d5672e43f7205564b2bf0f",
       "size_bytes": 12134,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "PR195 merged; exact path/blob SHA/size read back from main."
+      "next_action": "Exact current-main path and Git blob SHA read back.",
+      "path_exception": true
+    },
+    {
+      "path": "evidence/change_control/CHG-073-item-001-register.json",
+      "file_id": "001.17",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "blob_sha": "f333d41819b12bfeb78e234d6370df0d1eaf48cd",
+      "size_bytes": 6122,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
+      "path_exception": true
+    },
+    {
+      "path": "evidence/change_control/CHG-073-item-006-owner-authorization.json",
+      "file_id": "006.14",
+      "owning_item": "006",
+      "owning_branch": "item/006-completion-and-capability",
+      "blob_sha": "4ec6bb02290a4b77b678c0631a34187a3ef1107a",
+      "size_bytes": 9022,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
+      "path_exception": true
+    },
+    {
+      "path": "evidence/change_control/CHG-073-item-009-averitec-tests.json",
+      "file_id": "009.35",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "blob_sha": "46afa2201cd785e630cd06e2bfa1f6adeac07015",
+      "size_bytes": 16647,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
+      "path_exception": true
+    },
+    {
+      "path": "evidence/change_control/CHG-073-item-012-averitec-adapter.json",
+      "file_id": "012.22",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "blob_sha": "54f46829565cb5801835769e9d21bda0bb314160",
+      "size_bytes": 23016,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
+      "path_exception": true
     },
     {
       "path": "evidence/phase1/PHASE1_PYTEST_LOG.txt",
@@ -2889,7 +3023,8 @@
       "blob_sha": "4d3a25b0af7377f7cebc8f0999a8e32af876a99e",
       "size_bytes": 12376,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "PR195 merged; exact path/blob SHA/size read back from main."
+      "next_action": "Exact current-main path and Git blob SHA read back.",
+      "path_exception": true
     },
     {
       "path": "phase2-testonly/pyproject.toml",
@@ -3036,6 +3171,28 @@
       "path_exception": true
     },
     {
+      "path": "src/axiompr1me/averitec_cli.py",
+      "file_id": "012.19",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "blob_sha": "e36a12a0aa9f3e17a98ce36f22c5c9fd192557b6",
+      "size_bytes": 9020,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
+      "path_exception": true
+    },
+    {
+      "path": "src/axiompr1me/averitec.py",
+      "file_id": "012.18",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
+      "size_bytes": 56389,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
+      "path_exception": true
+    },
+    {
       "path": "src/axiompr1me/cli.py",
       "file_id": "012.04",
       "owning_item": "012",
@@ -3098,7 +3255,8 @@
       "blob_sha": "e7741a6c279987f95bde76f42b5ed47c0e0778e1",
       "size_bytes": 16516,
       "status": "CANONICAL_REGISTERED",
-      "next_action": "PR195 merged; exact path/blob SHA/size read back from main."
+      "next_action": "Exact current-main path and Git blob SHA read back.",
+      "path_exception": true
     },
     {
       "path": "src/axiompr1me/selfcheck.py",
@@ -3107,6 +3265,17 @@
       "owning_branch": "item/012-input-reasoning-workbench",
       "blob_sha": "12fb7f32b52a6b8d07da7edffb096c732e9c1915",
       "size_bytes": 2545,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path and Git blob SHA read back.",
+      "path_exception": true
+    },
+    {
+      "path": "tests/test_averitec_adapter.py",
+      "file_id": "009.33",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
+      "size_bytes": 36508,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
@@ -3123,7 +3292,7 @@
       "path_exception": true
     }
   ],
-  "canonical_file_count": 200,
+  "canonical_file_count": 215,
   "legacy_source_file_count": 162,
   "all_live_blobs_accounted": true,
   "validation": {
@@ -3147,7 +3316,7 @@
     "source_content_reconciliation": "NOT_DONE",
     "init_py_removal": "NOT_DONE",
     "final_ref_readback": "NOT_DONE",
-    "next_action": "Merge refreshed Item001 registers/crosswalk, then perform source moves and content correction on each new owner branch.",
+    "next_action": "Merge the Item001 current-main register refresh. Then migrate legacy owner folders and phase2-testonly source, remove all __init__.py files, and implement the Item007 record model under CHG-075.",
     "fixed_path_ids_match": true,
     "collision_corrections": [
       {
@@ -3209,7 +3378,7 @@
     "register_self_hash": "EXCLUDED_AND_VERIFIED_BY_REMOTE_TREE",
     "target_owner_model": "17_ITEMS_000_TO_016",
     "pending_register_updates": 1,
-    "pending_manifest_file_id": "007.09",
+    "pending_manifest_file_id": "001.18",
     "item004_pending_pure_move": {
       "old_folder": "004_SOURCE_IMAGE_EVIDENCE",
       "new_folder": "004_MATRIX_AND_PROVENANCE",
@@ -3220,33 +3389,34 @@
     "item004_pending_file_map_count": 5,
     "item004_pending_file_map_status": "PENDING_ITEM004_PR_AND_MAIN_READBACK",
     "chg062_manifest_id": "001.12",
-    "snapshot_main_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
-    "snapshot_tree_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
-    "snapshot_blob_count": 200,
-    "current_file_records": 200,
+    "snapshot_main_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+    "snapshot_tree_sha": "468ee19e14b6cb7f3ec5d63e9af4a2a5d1721973",
+    "snapshot_blob_count": 215,
+    "current_file_records": 215,
     "unregistered_main_blob_count": 0,
     "stale_current_file_records": 0,
-    "stage": "PR2_CANDIDATE_AFTER_PR195_MERGE_READBACK",
-    "pending_new_manifest": "CHG-071 / 007.09; PROVISIONAL_PENDING_ITEM005_ALLOCATION_IN_PR_189",
-    "pending_merge_file_count": 7,
-    "live_main_baseline": "715765dcf4237d66e6916d69ba91266f1724f589",
-    "pending_item001_manifest_blob_sha": "e7e304f9a718656c4de9a60f09e008d4a42479f2",
-    "pending_item001_manifest_size_bytes": 9632,
-    "main_baseline": "e1c31035b8af897f33ab5953052f0c086e1020a4",
+    "stage": "POST_CHG073_MAIN_REGISTER_REFRESH_PENDING_PR206",
+    "pending_new_manifest": "CHG-073 / 001.18; Item001 current-main register refresh",
+    "pending_merge_file_count": 0,
+    "live_main_baseline": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+    "pending_item001_manifest_blob_sha": "66912656c3e10fb82b3f92dfd1a46c4cc66feb2a",
+    "pending_item001_manifest_size_bytes": 8983,
+    "main_baseline": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
     "baseline_main_sha": "e1c31035b8af897f33ab5953052f0c086e1020a4",
-    "base_main_blob_count": 197,
-    "candidate_branch_blob_count": 200,
+    "base_main_blob_count": 215,
+    "candidate_branch_blob_count": 216,
     "item005": "UNCHANGED",
     "change_id_allocation": {
       "PR_A": "CHG-069",
       "PR_B": "CHG-070",
-      "status": "PENDING_ITEM005_ALLOCATION_IN_PR_189"
+      "status": "ALLOCATED_IN_PR189; MERGED_MAIN",
+      "allocator_pr": 189
     },
-    "candidate_branch_tree_entry_count": 265,
-    "branch_ref_count": 100,
-    "unique_branch_tip_count": 89,
-    "candidate_branch_ref_count": 101,
-    "candidate_branch_unique_tip_count": 90,
+    "candidate_branch_tree_entry_count": 284,
+    "branch_ref_count": 104,
+    "unique_branch_tip_count": 92,
+    "candidate_branch_ref_count": 104,
+    "candidate_branch_unique_tip_count": 92,
     "pr194_post_merge_readback": {
       "pull_request": 194,
       "merge_commit": "715765dcf4237d66e6916d69ba91266f1724f589",
@@ -3260,74 +3430,38 @@
       "prior_pending_register_changes": "MERGED_AND_READ_BACK_FROM_MAIN",
       "exact_register_comparison": "197_OF_197_PATHS_BLOB_SHAS_AND_SIZES_MATCH"
     },
-    "pending_merge_file_ids": [
-      "007.08",
-      "009.32",
-      "007.09"
-    ],
+    "pending_merge_file_ids": [],
     "candidate_file_ids_unique": true,
     "candidate_fixed_path_ids_reserved": true,
     "current_pr1": {
-      "pr_number": 195,
-      "head_sha": "ca593fed6d24f73244cd7643e334c88f5be1af15",
-      "merge_commit_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
-      "merge_state": "MERGED_OWNER_AUTHORISED_AND_GITHUB_READBACK_VERIFIED",
-      "owner_windows_exact_head": {
-        "status": "PASS_OWNER_ACCEPTED_MANUAL_RUN",
-        "tested_sha": "ca593fed6d24f73244cd7643e334c88f5be1af15",
-        "root_pytest": "43 passed",
-        "root_exit": 0,
-        "router_pytest": "16 passed",
-        "router_exit": 0,
-        "powershell": "7.6.11",
-        "python": "py -3.11",
-        "log_path": "Z:\\_AUDIT_OUT\\runs\\pr195_ca593fed_manual.log",
-        "log_sha256": "44019E99064941A7CE56BC25D1E8CB64E78F28CB56AC0F157FC43CD21BCE096E",
-        "phase2": "NOT_TESTED",
-        "ubuntu": "NOT_TESTED",
-        "limitation": "Manual run accepted by owner for exact PR head; Chat4 runner was not used."
+      "working_branch": "work/item-007/prime-menu-router-20261229",
+      "base_commit": "715765dcf4237d66e6916d69ba91266f1724f589",
+      "change_id": "CHG-071",
+      "manifest_file_id": "007.09",
+      "router_file_id": "007.08",
+      "router_test_file_id": "009.32",
+      "state": "PR195_MERGED_MAIN",
+      "chg_allocation_status": "ALLOCATED_IN_PR189",
+      "python_tests": "16 dedicated router tests PASS on local remediation working copy (log SHA-256 d59ea015e97fa5ffa8fde75cb594575f375e976e534c73fda8837bf48ab264d3); local working-copy source blobs differ from pushed exact-head blobs, so exact-head Python tests remain NOT_TESTED pending Windows and Ubuntu reruns.",
+      "router_unit_test_functions": 16,
+      "prerequisite_evidence_forgery_gap": "FIXED IN PR195 WORKING BRANCH; trusted verifier required; fail-closed when missing/rejected.",
+      "exact_head_python_tests": "WINDOWS_PASS; UBUNTU_NOT_TESTED",
+      "test_count": 16,
+      "router_remote_blob_sha": "e7741a6c279987f95bde76f42b5ed47c0e0778e1",
+      "router_test_remote_blob_sha": "4d3a25b0af7377f7cebc8f0999a8e32af876a99e",
+      "router_working_copy_blob_sha": {
+        "router": "6ccab30f71bc401893cd8f69732f5c6aac8efc86",
+        "tests": "f085b8ade3748013f7b25032052cf6bbdc4ec606"
       },
-      "owner_windows_first_attempt": {
-        "status": "NOT_VALID_FOR_PR195_EXACT_HEAD",
-        "actual_head": "41693eea0bba473610bf390916b05260764b6687",
-        "root_pytest": "43 passed",
-        "root_exit": 0,
-        "router_pytest": "14 passed",
-        "router_exit": 0,
-        "log_sha256": "463E019F57B8646E85C264D7160921A42E1C6C1E71961E50CC7EE5D82BF05774",
-        "reason": "Checkout failed; old HEAD remained in the worktree."
-      }
+      "change_control": "MERGED_MAIN; exact-head status recorded in PR195"
     },
     "chg071_allocation": {
       "change_id": "CHG-071",
-      "status": "PROVISIONAL_PENDING_ITEM005_ALLOCATION_IN_PR_189",
+      "status": "ALLOCATED_IN_PR189; PR195_MERGED_MAIN",
       "allocator_pr": 189,
-      "item005_modified": false
+      "item005_modified": true
     },
-    "current_pr2": {
-      "working_branch": "work/item-015/project-program-menus-20261229",
-      "base_commit": "2e07ef97afaff63ce16815c047791e742b01d752",
-      "change_id": "CHG-072",
-      "manifest_file_id": "015.05",
-      "allocated_ids": [
-        "015.03",
-        "015.04",
-        "009.33",
-        "009.34",
-        "009.35"
-      ],
-      "modified_existing_id": "012.04",
-      "code_files": [
-        "src/axiompr1me/menus/project_menu.py",
-        "src/axiompr1me/menus/program_menu.py",
-        "src/axiompr1me/cli.py"
-      ],
-      "tests": "NOT_TESTED",
-      "menu_suite_expected_collected": 37,
-      "menu_suite_actual_collected": "NOT_TESTED",
-      "change_control": "PENDING_EXACT_PR2_HEAD_WORKFLOW",
-      "merge": "PENDING_OWNER_WINDOWS_OVERALL_PASS"
-    }
+    "base_main_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91"
   },
   "fixed_path_exceptions": [
     {
@@ -3463,40 +3597,76 @@
       "reason": "Fixed-path PR1 change-control manifest."
     },
     {
-      "file_id": "015.03",
-      "path": "src/axiompr1me/menus/project_menu.py",
-      "owning_item": "015",
-      "reason": "Menu implementation remains inside the existing installed application package; no menus/__init__.py is created."
+      "file_id": "012.18",
+      "path": "src/axiompr1me/averitec.py",
+      "owning_item": "012",
+      "reason": "Python importable application module."
     },
     {
-      "file_id": "015.04",
-      "path": "src/axiompr1me/menus/program_menu.py",
-      "owning_item": "015",
-      "reason": "Menu implementation remains inside the existing installed application package; no menus/__init__.py is created."
+      "file_id": "012.19",
+      "path": "src/axiompr1me/averitec_cli.py",
+      "owning_item": "012",
+      "reason": "Python module CLI entry point invoked with python -m."
     },
     {
       "file_id": "009.33",
-      "path": "menu_router_tests/menu/test_menu.py",
+      "path": "tests/test_averitec_adapter.py",
       "owning_item": "009",
-      "reason": "Dedicated menu tests remain outside root tests/ discovery."
+      "reason": "Pytest/unittest test discovery fixed path."
+    },
+    {
+      "file_id": "005.07",
+      "path": "evidence/change_control/CHG-050-item-005-owner-decisions.json",
+      "owning_item": "005",
+      "reason": "Fixed-path change-control manifest."
+    },
+    {
+      "file_id": "001.17",
+      "path": "evidence/change_control/CHG-073-item-001-register.json",
+      "owning_item": "001",
+      "reason": "Fixed-path change-control manifest."
+    },
+    {
+      "file_id": "006.14",
+      "path": "evidence/change_control/CHG-073-item-006-owner-authorization.json",
+      "owning_item": "006",
+      "reason": "Fixed-path owner-authorization manifest."
+    },
+    {
+      "file_id": "012.22",
+      "path": "evidence/change_control/CHG-073-item-012-averitec-adapter.json",
+      "owning_item": "012",
+      "reason": "Fixed-path change-control manifest."
     },
     {
       "file_id": "009.34",
-      "path": "menu_router_tests/menu/009.34_RUN_MENU_TESTS.ps1",
+      "path": ".github/workflows/averitec-adapter.yml",
       "owning_item": "009",
-      "reason": "Windows runner is placed beside the dedicated menu suite, outside root tests/."
+      "reason": "GitHub Actions fixed workflow path."
     },
     {
       "file_id": "009.35",
-      "path": "menu_router_tests/menu/009.35_RUN_MENU_TESTS.sh",
+      "path": "evidence/change_control/CHG-073-item-009-averitec-tests.json",
       "owning_item": "009",
-      "reason": "Ubuntu runner is placed beside the dedicated menu suite, outside root tests/."
+      "reason": "Fixed-path change-control manifest."
     },
     {
-      "file_id": "015.05",
-      "path": "evidence/change_control/CHG-072-item-015-project-program-menus.json",
-      "owning_item": "015",
-      "reason": "PR2 fixed-path evidence manifest; CHG-072 provisional pending Item005 allocator reconciliation in PR189."
+      "file_id": "009.36",
+      "path": "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json",
+      "owning_item": "009",
+      "reason": "Fixed-path CI evidence receipt."
+    },
+    {
+      "file_id": "009.37",
+      "path": "evidence/averitec/009.37_AVERITEC_2025_DATASET_VALIDATION_RECEIPT.json",
+      "owning_item": "009",
+      "reason": "Metadata-only dataset validation evidence receipt; fixed evidence path."
+    },
+    {
+      "file_id": "001.18",
+      "path": "evidence/change_control/CHG-073-item-001-register-refresh.json",
+      "owning_item": "001",
+      "reason": "Fixed-path change-control manifest."
     }
   ],
   "canonical_and_source_file_ids_assigned": false,
@@ -3554,6 +3724,16 @@
       "reason": "The numbering standard remains 001.01 with unchanged filename and contents. Historical 001.06 references redirect to 001.01.",
       "change_id": "CHG-069",
       "status": "PENDING_PR_A_MERGE"
+    },
+    {
+      "file_id": "005.12",
+      "old_path": "docs/phase2/OPEN_DECISION_REGISTER.csv",
+      "old_blob_sha": "d65be1d200db3b672f439846e2651c8981c2abe5",
+      "disposition": "RETIRED_NEVER_REUSE; SOURCE_CONTENT_MIGRATED_TO_005.06_OWNER_DECISION_REGISTER_IN_CHG-050; ORIGINAL_PATH_REMOVED",
+      "reason": "PR #189 removed the legacy CSV and added the owner decision register; source ID 005.12 is permanently retired.",
+      "change_id": "CHG-050",
+      "retired_in_pr": 189,
+      "status": "RETIRED_MAIN_READBACK_VERIFIED"
     }
   ],
   "file_id_owner_reassignments": [
@@ -4634,12 +4814,12 @@
     {
       "file_id": "001.02",
       "path": "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
-      "old_main_blob_sha": "a4a811efe4234571bd4b2d34e1b20c17f18e57c1",
+      "old_main_blob_sha": "90d2b919db4bb2c7cdc0f84db196a226544c5cd9",
       "candidate_blob_sha": null,
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "source_branch": "work/item-015/project-program-menus-20261229",
-      "status": "PENDING_PR2_MERGE; SELF_HASH_EXCLUDED"
+      "candidate_source_branch": "work/item-007/prime-menu-router-20261229",
+      "status": "PENDING_PR1_MERGE; SELF_HASH_EXCLUDED"
     }
   ],
   "pending_pr_file_mappings": [
@@ -4648,72 +4828,365 @@
       "path": "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "source_branch": "work/item-015/project-program-menus-20261229",
-      "status": "PENDING_PR2_MERGE; SELF_HASH_EXCLUDED",
-      "purpose": "Refresh live main snapshot after PR195 and add PR2 file/CLI mappings."
+      "source_branch": "work/item-007/prime-menu-router-20261229",
+      "status": "PENDING_PR1_MERGE; SELF_HASH_EXCLUDED",
+      "purpose": "Refresh main baseline after PR194 and register the three new PR1 files."
     },
     {
-      "file_id": "015.03",
-      "path": "src/axiompr1me/menus/project_menu.py",
-      "owning_item": "015",
-      "owning_branch": "item/015-prime-menu-and-control",
-      "source_branch": "work/item-015/project-program-menus-20261229",
-      "status": "PENDING_PR2_MERGE",
-      "purpose": "Project Menu UI/navigation."
+      "file_id": "007.08",
+      "path": "src/axiompr1me/router.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "source_branch": "work/item-007/prime-menu-router-20261229",
+      "status": "MERGED_MAIN",
+      "purpose": "Shared registered-operation router.",
+      "source_branch_commit": "ca593fed6d24f73244cd7643e334c88f5be1af15",
+      "candidate_blob_sha": "e7741a6c279987f95bde76f42b5ed47c0e0778e1",
+      "blob_sha": "e7741a6c279987f95bde76f42b5ed47c0e0778e1",
+      "size_bytes": 16516,
+      "pull_request_number": 195,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/195",
+      "merge_commit_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
+      "merged_at_utc": "2026-12-29T01:03:17Z"
     },
     {
-      "file_id": "015.04",
-      "path": "src/axiompr1me/menus/program_menu.py",
-      "owning_item": "015",
-      "owning_branch": "item/015-prime-menu-and-control",
-      "source_branch": "work/item-015/project-program-menus-20261229",
-      "status": "PENDING_PR2_MERGE",
-      "purpose": "Program Menu and three read-only operations."
+      "file_id": "009.32",
+      "path": "menu_router_tests/router/test_router.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "source_branch": "work/item-007/prime-menu-router-20261229",
+      "status": "MERGED_MAIN",
+      "purpose": "Sixteen router unit tests covering route contracts, evidence scope and forged-PASS rejection.",
+      "source_branch_commit": "ca593fed6d24f73244cd7643e334c88f5be1af15",
+      "candidate_blob_sha": "4d3a25b0af7377f7cebc8f0999a8e32af876a99e",
+      "blob_sha": "4d3a25b0af7377f7cebc8f0999a8e32af876a99e",
+      "size_bytes": 12376,
+      "pull_request_number": 195,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/195",
+      "merge_commit_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
+      "merged_at_utc": "2026-12-29T01:03:17Z"
     },
     {
-      "file_id": "012.04",
-      "path": "src/axiompr1me/cli.py",
+      "file_id": "007.09",
+      "path": "evidence/change_control/CHG-071-item-007-prime-menu-router.json",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "source_branch": "work/item-007/prime-menu-router-20261229",
+      "status": "MERGED_MAIN",
+      "purpose": "PR1 active change-control manifest.",
+      "source_branch_commit": "ca593fed6d24f73244cd7643e334c88f5be1af15",
+      "candidate_blob_sha": "aeb87e38572006a573d5672e43f7205564b2bf0f",
+      "blob_sha": "aeb87e38572006a573d5672e43f7205564b2bf0f",
+      "size_bytes": 12134,
+      "pull_request_number": 195,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/195",
+      "merge_commit_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
+      "merged_at_utc": "2026-12-29T01:03:17Z"
+    },
+    {
+      "file_id": "012.13",
+      "path": "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json",
       "owning_item": "012",
       "owning_branch": "item/012-input-reasoning-workbench",
-      "source_branch": "work/item-015/project-program-menus-20261229",
-      "status": "UPDATE_PENDING_PR2_MERGE",
-      "purpose": "Minimal interactive no-command Project Menu startup; existing direct commands preserved."
+      "source_branch_commit": "f44c88fe0e3d06ae7176e3b49a16f3326b14500d",
+      "old_main_blob_sha": "122a28ee868dc6d86e964a94de31d07bf03364bd",
+      "candidate_blob_sha": "1e65be9c25830237e5c5538fdf3ea2a12067af82",
+      "size_bytes": 7420,
+      "status": "MERGED_MAIN",
+      "pull_request_number": 198,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "blob_sha": "1e65be9c25830237e5c5538fdf3ea2a12067af82",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:31:45.821Z"
+    },
+    {
+      "file_id": "012.18",
+      "path": "src/axiompr1me/averitec.py",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "source_branch_commit": "1388d71f221052934b512c766ff833f7feadd590",
+      "blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
+      "size_bytes": 56389,
+      "candidate_blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
+      "old_main_blob_sha": null,
+      "status": "MERGED_MAIN",
+      "pull_request_number": 198,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:29:44Z"
+    },
+    {
+      "file_id": "012.19",
+      "path": "src/axiompr1me/averitec_cli.py",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "source_branch_commit": "1388d71f221052934b512c766ff833f7feadd590",
+      "blob_sha": "e36a12a0aa9f3e17a98ce36f22c5c9fd192557b6",
+      "size_bytes": 9020,
+      "candidate_blob_sha": "e36a12a0aa9f3e17a98ce36f22c5c9fd192557b6",
+      "old_main_blob_sha": null,
+      "status": "MERGED_MAIN",
+      "pull_request_number": 198,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:29:44Z"
+    },
+    {
+      "file_id": "012.20",
+      "path": "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "source_branch_commit": "1388d71f221052934b512c766ff833f7feadd590",
+      "blob_sha": "cb37b6600b398e192f66d092f8de803423d89b17",
+      "size_bytes": 6432,
+      "candidate_blob_sha": "cb37b6600b398e192f66d092f8de803423d89b17",
+      "old_main_blob_sha": null,
+      "status": "MERGED_MAIN",
+      "pull_request_number": 198,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:29:44Z"
+    },
+    {
+      "file_id": "012.21",
+      "path": "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "source_branch_commit": "1388d71f221052934b512c766ff833f7feadd590",
+      "blob_sha": "b05ea19b38144164c7ac6946400229bb2b8c37a1",
+      "size_bytes": 19472,
+      "candidate_blob_sha": "b05ea19b38144164c7ac6946400229bb2b8c37a1",
+      "old_main_blob_sha": null,
+      "status": "MERGED_MAIN",
+      "pull_request_number": 198,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:29:44Z"
+    },
+    {
+      "file_id": "009.09",
+      "path": "033_CONFORMANCE_AND_INTEGRATION_TESTS/033.00_PROJECT_REGISTER.json",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "source_branch_commit": "249590699c5a5618e245ab52bf2e7f18db58d81a",
+      "old_main_blob_sha": "7e687bbec9113a81efa70fda907c98e6b93df0da",
+      "candidate_blob_sha": "43a11cc61c69c279b0bdd169d6a67542f7cc4cdc",
+      "size_bytes": 6164,
+      "status": "MERGED_MAIN",
+      "pull_request_number": 205,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/205",
+      "blob_sha": "8f30fbcc103c5f7dbb33d89ff7f26fbb0f97e01c",
+      "source_branch": "item/009-semantic-tester",
+      "merge_commit_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+      "merged_at_utc": "2026-12-29T02:56:08Z"
     },
     {
       "file_id": "009.33",
-      "path": "menu_router_tests/menu/test_menu.py",
+      "path": "tests/test_averitec_adapter.py",
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
-      "source_branch": "work/item-015/project-program-menus-20261229",
-      "status": "PENDING_PR2_MERGE",
-      "purpose": "Menu and CLI test suite with 24 ordinary functions and 13 parametrised status cases."
+      "source_branch_commit": "249590699c5a5618e245ab52bf2e7f18db58d81a",
+      "blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
+      "size_bytes": 36508,
+      "candidate_blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
+      "old_main_blob_sha": null,
+      "status": "MERGED_MAIN",
+      "pull_request_number": 205,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/205",
+      "merge_commit_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+      "merged_at_utc": "2026-12-29T02:56:08Z",
+      "source_branch": "item/009-semantic-tester"
     },
     {
       "file_id": "009.34",
-      "path": "menu_router_tests/menu/009.34_RUN_MENU_TESTS.ps1",
+      "path": ".github/workflows/averitec-adapter.yml",
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
-      "source_branch": "work/item-015/project-program-menus-20261229",
-      "status": "PENDING_PR2_MERGE",
-      "purpose": "Chat4 Windows exact-head installed-package runner."
+      "source_branch_commit": "249590699c5a5618e245ab52bf2e7f18db58d81a",
+      "candidate_blob_sha": "a72c4283d8b589c9a06895b87d55c984388e7629",
+      "blob_sha": "a72c4283d8b589c9a06895b87d55c984388e7629",
+      "size_bytes": 22046,
+      "status": "MERGED_MAIN",
+      "pull_request_number": 205,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/205",
+      "merge_commit_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+      "merged_at_utc": "2026-12-29T02:56:08Z",
+      "source_branch": "item/009-semantic-tester",
+      "old_main_blob_sha": null
+    },
+    {
+      "file_id": "012.22",
+      "path": "evidence/change_control/CHG-073-item-012-averitec-adapter.json",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "source_branch_commit": "cd3442895edd3c716359cce7f28a66d0aef6d412",
+      "candidate_blob_sha": "54f46829565cb5801835769e9d21bda0bb314160",
+      "blob_sha": "54f46829565cb5801835769e9d21bda0bb314160",
+      "size_bytes": 23016,
+      "status": "MERGED_MAIN",
+      "pull_request_number": 204,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/204",
+      "merge_commit_sha": "543a2a25e37063274e8d38c7220f8763f87ba474",
+      "merged_at_utc": "2026-12-29T02:48:36Z"
     },
     {
       "file_id": "009.35",
-      "path": "menu_router_tests/menu/009.35_RUN_MENU_TESTS.sh",
+      "path": "evidence/change_control/CHG-073-item-009-averitec-tests.json",
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
-      "source_branch": "work/item-015/project-program-menus-20261229",
-      "status": "PENDING_PR2_MERGE",
-      "purpose": "Chat4 Ubuntu exact-head installed-package runner."
+      "source_branch_commit": "249590699c5a5618e245ab52bf2e7f18db58d81a",
+      "candidate_blob_sha": "46afa2201cd785e630cd06e2bfa1f6adeac07015",
+      "blob_sha": "46afa2201cd785e630cd06e2bfa1f6adeac07015",
+      "size_bytes": 16647,
+      "status": "MERGED_MAIN",
+      "pull_request_number": 205,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/205",
+      "merge_commit_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+      "merged_at_utc": "2026-12-29T02:56:08Z",
+      "source_branch": "item/009-semantic-tester",
+      "old_main_blob_sha": null
     },
     {
-      "file_id": "015.05",
-      "path": "evidence/change_control/CHG-072-item-015-project-program-menus.json",
-      "owning_item": "015",
-      "owning_branch": "item/015-prime-menu-and-control",
-      "source_branch": "work/item-015/project-program-menus-20261229",
-      "status": "PENDING_PR2_MERGE; CHG_ALLOCATION_PROVISIONAL_PENDING_PR189",
-      "purpose": "PR2 change-control manifest."
+      "file_id": "001.17",
+      "path": "evidence/change_control/CHG-073-item-001-register.json",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "source_branch_commit": "3b7124dfd512656eee918b3c40afd90f262ff110",
+      "candidate_blob_sha": "f333d41819b12bfeb78e234d6370df0d1eaf48cd",
+      "blob_sha": "f333d41819b12bfeb78e234d6370df0d1eaf48cd",
+      "size_bytes": 6122,
+      "status": "MERGED_MAIN",
+      "pull_request_number": 197,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/197",
+      "merge_commit_sha": "858b70f250e1da731d749a8a1cbddb606412c673",
+      "merged_at_utc": "2026-12-29T02:35:02Z"
+    },
+    {
+      "file_id": "012.23",
+      "path": "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "source_branch_commit": "1388d71f221052934b512c766ff833f7feadd590",
+      "candidate_blob_sha": "e1728711ecce47a5f219086ef324ef11d040288d",
+      "blob_sha": "e1728711ecce47a5f219086ef324ef11d040288d",
+      "size_bytes": 7241,
+      "status": "MERGED_MAIN",
+      "pull_request_number": 198,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:29:44Z"
+    },
+    {
+      "file_id": "006.14",
+      "path": "evidence/change_control/CHG-073-item-006-owner-authorization.json",
+      "owning_item": "006",
+      "owning_branch": "item/006-completion-and-capability",
+      "source_branch_commit": "0ec3f3fdb9b3205957e32de4fd9ef40486864334",
+      "candidate_blob_sha": "4ec6bb02290a4b77b678c0631a34187a3ef1107a",
+      "size_bytes": 9022,
+      "old_main_blob_sha": null,
+      "status": "MERGED_MAIN",
+      "pull_request_number": 200,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/200",
+      "merge_commit_sha": "b741d2a0814ad4f27b70da37e26ef33cffc49612",
+      "merged_at_utc": "2026-12-29T02:27:14Z",
+      "blob_sha": "4ec6bb02290a4b77b678c0631a34187a3ef1107a"
+    },
+    {
+      "file_id": "009.36",
+      "path": "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "source_branch_commit": "249590699c5a5618e245ab52bf2e7f18db58d81a",
+      "candidate_blob_sha": "b81e8b1b959efc342396c39cb6871b68351c3b29",
+      "size_bytes": 11327,
+      "old_main_blob_sha": null,
+      "status": "MERGED_MAIN",
+      "pull_request_number": 205,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/205",
+      "blob_sha": "b81e8b1b959efc342396c39cb6871b68351c3b29",
+      "merge_commit_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+      "merged_at_utc": "2026-12-29T02:56:08Z",
+      "source_branch": "item/009-semantic-tester"
+    },
+    {
+      "file_id": "003.05",
+      "path": "evidence/change_control/CHG-074-item-003-requirement-owner-crosswalk.json",
+      "owning_item": "003",
+      "owning_branch": "item/003-master-system-specification",
+      "source_branch_commit": "4753f972d28bcb4d29df5367fc716758d132e5bd",
+      "candidate_blob_sha": "cb70bd3391508e7cd873c721c753f4c45dfc8cd9",
+      "size_bytes": 7460,
+      "old_main_blob_sha": null,
+      "status": "PR_OPEN_DRAFT",
+      "pull_request_number": 202,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/202"
+    },
+    {
+      "file_id": "003.00",
+      "path": "003_MASTER_SYSTEM_SPECIFICATION/003.00_PROJECT_REGISTER.json",
+      "owning_item": "003",
+      "owning_branch": "item/003-master-system-specification",
+      "source_branch_commit": "4753f972d28bcb4d29df5367fc716758d132e5bd",
+      "candidate_blob_sha": "8cc6f123da5a752a964b17aaf07363d2dba3b2db",
+      "size_bytes": 3836,
+      "old_main_blob_sha": null,
+      "status": "PR_OPEN_DRAFT",
+      "pull_request_number": 201,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/201"
+    },
+    {
+      "file_id": "003.03",
+      "path": "003_MASTER_SYSTEM_SPECIFICATION/003.03_REQUIREMENTS_REGISTER.csv",
+      "owning_item": "003",
+      "owning_branch": "item/003-master-system-specification",
+      "source_branch_commit": "4753f972d28bcb4d29df5367fc716758d132e5bd",
+      "candidate_blob_sha": "cc5bb8d5bf4c8973b9b98170df171fb09e6c0d21",
+      "size_bytes": 28143,
+      "old_main_blob_sha": null,
+      "status": "PR_OPEN_DRAFT",
+      "pull_request_number": 201,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/201"
+    },
+    {
+      "file_id": "012.24",
+      "path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "source_branch_commit": "cd3442895edd3c716359cce7f28a66d0aef6d412",
+      "candidate_blob_sha": "d438b832a965e0a600ecee85e3d532804bcc02cb",
+      "size_bytes": 12554,
+      "status": "MERGED_MAIN",
+      "pull_request_number": 204,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/204",
+      "merge_commit_sha": "543a2a25e37063274e8d38c7220f8763f87ba474",
+      "merged_at_utc": "2026-12-29T02:48:36Z",
+      "blob_sha": "d438b832a965e0a600ecee85e3d532804bcc02cb"
+    },
+    {
+      "file_id": "001.18",
+      "path": "evidence/change_control/CHG-073-item-001-register-refresh.json",
+      "owning_item": "001",
+      "owning_branch": "work/item-001-chg073-register-refresh-20261229",
+      "source_branch": "work/item-001-chg073-register-refresh-20261229",
+      "source_branch_commit": "32dfc38490ae6d6d1555af8808c71868ea1688cb",
+      "old_main_blob_sha": null,
+      "candidate_blob_sha": "66912656c3e10fb82b3f92dfd1a46c4cc66feb2a",
+      "size_bytes": 8983,
+      "status": "PR_OPEN_DRAFT",
+      "blob_sha": "66912656c3e10fb82b3f92dfd1a46c4cc66feb2a"
+    },
+    {
+      "file_id": "009.37",
+      "path": "evidence/averitec/009.37_AVERITEC_2025_DATASET_VALIDATION_RECEIPT.json",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "source_branch": "item/009-semantic-tester",
+      "source_branch_commit": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+      "old_main_blob_sha": null,
+      "candidate_blob_sha": null,
+      "size_bytes": null,
+      "status": "RESERVED_PENDING_RECEIPT_PR"
     }
   ],
   "reserved_file_allocations": [
@@ -4784,7 +5257,14 @@
       "owning_branch": "item/007-prime-runtime-core",
       "purpose": "Shared registered-operation router; fixed Python module path.",
       "path_exception": true,
-      "status": "CURRENT_MAIN_READBACK_VERIFIED"
+      "status": "MERGED_MAIN",
+      "source_branch_commit": "ca593fed6d24f73244cd7643e334c88f5be1af15",
+      "blob_sha": "e7741a6c279987f95bde76f42b5ed47c0e0778e1",
+      "size_bytes": 16516,
+      "pull_request_number": 195,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/195",
+      "merge_commit_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
+      "merged_at_utc": "2026-12-29T01:03:17Z"
     },
     {
       "file_id": "009.32",
@@ -4793,7 +5273,14 @@
       "owning_branch": "item/009-semantic-tester",
       "purpose": "Dedicated router test suite outside root tests/ discovery.",
       "path_exception": true,
-      "status": "CURRENT_MAIN_READBACK_VERIFIED"
+      "status": "MERGED_MAIN",
+      "source_branch_commit": "ca593fed6d24f73244cd7643e334c88f5be1af15",
+      "blob_sha": "4d3a25b0af7377f7cebc8f0999a8e32af876a99e",
+      "size_bytes": 12376,
+      "pull_request_number": 195,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/195",
+      "merge_commit_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
+      "merged_at_utc": "2026-12-29T01:03:17Z"
     },
     {
       "file_id": "007.09",
@@ -4803,132 +5290,327 @@
       "purpose": "Item007 PR1 change-control manifest.",
       "change_id": "CHG-071",
       "path_exception": true,
-      "status": "CURRENT_MAIN_READBACK_VERIFIED"
+      "status": "MERGED_MAIN",
+      "source_branch_commit": "ca593fed6d24f73244cd7643e334c88f5be1af15",
+      "blob_sha": "aeb87e38572006a573d5672e43f7205564b2bf0f",
+      "size_bytes": 12134,
+      "pull_request_number": 195,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/195",
+      "merge_commit_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
+      "merged_at_utc": "2026-12-29T01:03:17Z"
     },
     {
-      "file_id": "015.03",
-      "path": "src/axiompr1me/menus/project_menu.py",
-      "owning_item": "015",
-      "owning_branch": "item/015-prime-menu-and-control",
-      "purpose": "Project Menu UI and navigation.",
-      "status": "RESERVED_PENDING_PR2_MERGE"
+      "file_id": "012.18",
+      "path": "src/axiompr1me/averitec.py",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "purpose": "Offline AVeriTeC dataset/manifest/prediction validation, original 2023 JSON, 2025 JSONL, FEVER 2025 CSV export and data-quality warning preservation.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "MERGED_MAIN",
+      "source_branch_commit": "1388d71f221052934b512c766ff833f7feadd590",
+      "blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
+      "size_bytes": 56389,
+      "pull_request_number": 198,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:29:44Z"
     },
     {
-      "file_id": "015.04",
-      "path": "src/axiompr1me/menus/program_menu.py",
-      "owning_item": "015",
-      "owning_branch": "item/015-prime-menu-and-control",
-      "purpose": "Program Menu and three read-only operations.",
-      "status": "RESERVED_PENDING_PR2_MERGE"
+      "file_id": "012.19",
+      "path": "src/axiompr1me/averitec_cli.py",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "purpose": "CLI for rights/integrity preflight, evaluation and FEVER 2025 submission CSV export.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "MERGED_MAIN",
+      "source_branch_commit": "1388d71f221052934b512c766ff833f7feadd590",
+      "blob_sha": "e36a12a0aa9f3e17a98ce36f22c5c9fd192557b6",
+      "size_bytes": 9020,
+      "pull_request_number": 198,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:29:44Z"
     },
     {
-      "file_id": "015.05",
-      "path": "evidence/change_control/CHG-072-item-015-project-program-menus.json",
-      "owning_item": "015",
-      "owning_branch": "item/015-prime-menu-and-control",
-      "purpose": "PR2 change-control manifest; CHG-072 provisional pending PR189.",
-      "change_id": "CHG-072",
-      "path_exception": true,
-      "status": "RESERVED_PENDING_PR2_MERGE; CHG_ALLOCATION_PROVISIONAL_PENDING_PR189"
+      "file_id": "012.20",
+      "path": "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "purpose": "PowerShell 7 fail-closed offline AVeriTeC evaluation runner.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "MERGED_MAIN",
+      "source_branch_commit": "1388d71f221052934b512c766ff833f7feadd590",
+      "blob_sha": "cb37b6600b398e192f66d092f8de803423d89b17",
+      "size_bytes": 6432,
+      "pull_request_number": 198,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:29:44Z"
+    },
+    {
+      "file_id": "012.21",
+      "path": "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "purpose": "Operator, format, rights, official scoring, evaluator-security, source anomaly and PRIME runtime status instructions.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "MERGED_MAIN",
+      "source_branch_commit": "1388d71f221052934b512c766ff833f7feadd590",
+      "blob_sha": "b05ea19b38144164c7ac6946400229bb2b8c37a1",
+      "size_bytes": 19472,
+      "pull_request_number": 198,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:29:44Z"
     },
     {
       "file_id": "009.33",
-      "path": "menu_router_tests/menu/test_menu.py",
+      "path": "tests/test_averitec_adapter.py",
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
-      "purpose": "Menu and CLI test suite.",
+      "purpose": "32 synthetic unit and negative tests for Item012 AVeriTeC adapter and 2023/2025 format, source anomaly and fail-closed contracts.",
       "path_exception": true,
-      "status": "RESERVED_PENDING_PR2_MERGE"
+      "change_id": "CHG-073",
+      "status": "MERGED_MAIN",
+      "source_branch_commit": "249590699c5a5618e245ab52bf2e7f18db58d81a",
+      "blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
+      "size_bytes": 36508,
+      "pull_request_number": 205,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/205",
+      "merge_commit_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+      "merged_at_utc": "2026-12-29T02:56:08Z"
     },
     {
       "file_id": "009.34",
-      "path": "menu_router_tests/menu/009.34_RUN_MENU_TESTS.ps1",
+      "path": ".github/workflows/averitec-adapter.yml",
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
-      "purpose": "Windows installed-package test runner.",
+      "purpose": "Cross-platform synthetic tests, CLI smoke, PowerShell parser/WhatIf and pinned real dataset integrity workflow.",
       "path_exception": true,
-      "status": "RESERVED_PENDING_PR2_MERGE"
+      "change_id": "CHG-073",
+      "status": "MERGED_MAIN",
+      "source_branch_commit": "249590699c5a5618e245ab52bf2e7f18db58d81a",
+      "blob_sha": "a72c4283d8b589c9a06895b87d55c984388e7629",
+      "size_bytes": 22046,
+      "pull_request_number": 205,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/205",
+      "merge_commit_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+      "merged_at_utc": "2026-12-29T02:56:08Z"
+    },
+    {
+      "file_id": "012.22",
+      "path": "evidence/change_control/CHG-073-item-012-averitec-adapter.json",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "purpose": "Item012 CHG-073 implementation change-control manifest.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "MERGED_MAIN",
+      "source_branch_commit": "cd3442895edd3c716359cce7f28a66d0aef6d412",
+      "blob_sha": "54f46829565cb5801835769e9d21bda0bb314160",
+      "size_bytes": 23016,
+      "pull_request_number": 204,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/204",
+      "merge_commit_sha": "543a2a25e37063274e8d38c7220f8763f87ba474",
+      "merged_at_utc": "2026-12-29T02:48:36Z"
     },
     {
       "file_id": "009.35",
-      "path": "menu_router_tests/menu/009.35_RUN_MENU_TESTS.sh",
+      "path": "evidence/change_control/CHG-073-item-009-averitec-tests.json",
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
-      "purpose": "Ubuntu installed-package test runner.",
+      "purpose": "Item009 CHG-073 tests/CI change-control manifest.",
       "path_exception": true,
-      "status": "RESERVED_PENDING_PR2_MERGE"
+      "change_id": "CHG-073",
+      "status": "MERGED_MAIN",
+      "source_branch_commit": "249590699c5a5618e245ab52bf2e7f18db58d81a",
+      "blob_sha": "46afa2201cd785e630cd06e2bfa1f6adeac07015",
+      "size_bytes": 16647,
+      "pull_request_number": 205,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/205",
+      "merge_commit_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+      "merged_at_utc": "2026-12-29T02:56:08Z"
+    },
+    {
+      "file_id": "001.17",
+      "path": "evidence/change_control/CHG-073-item-001-register.json",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "purpose": "Item001 CHG-073 register and allocation change-control manifest.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "MERGED_MAIN",
+      "source_branch_commit": "3b7124dfd512656eee918b3c40afd90f262ff110",
+      "blob_sha": "f333d41819b12bfeb78e234d6370df0d1eaf48cd",
+      "size_bytes": 6122,
+      "pull_request_number": 197,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/197",
+      "merge_commit_sha": "858b70f250e1da731d749a8a1cbddb606412c673",
+      "merged_at_utc": "2026-12-29T02:35:02Z"
+    },
+    {
+      "file_id": "012.23",
+      "path": "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "purpose": "Pinned PowerShell 7 downloader for official AVeriTeC 2023 dev/train JSON; verifies Git blob SHA-1 and writes SHA-256 receipt outside repository.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "MERGED_MAIN",
+      "source_branch_commit": "1388d71f221052934b512c766ff833f7feadd590",
+      "blob_sha": "e1728711ecce47a5f219086ef324ef11d040288d",
+      "size_bytes": 7241,
+      "pull_request_number": 198,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:29:44Z"
+    },
+    {
+      "file_id": "012.13",
+      "path": "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "purpose": "Item012 project register including AVeriTeC adapter and downloader file IDs.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "MERGED_MAIN",
+      "source_branch_commit": "f44c88fe0e3d06ae7176e3b49a16f3326b14500d",
+      "blob_sha": "1e65be9c25830237e5c5538fdf3ea2a12067af82",
+      "size_bytes": 7420,
+      "pull_request_number": 198,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "merged_at_utc": "2026-12-29T02:31:45.821Z"
+    },
+    {
+      "file_id": "006.14",
+      "path": "evidence/change_control/CHG-073-item-006-owner-authorization.json",
+      "owning_item": "006",
+      "owning_branch": "item/006-completion-and-capability",
+      "purpose": "CHG-073 record of owner authorization for Stage H AVeriTeC execution and rights/qualification boundary.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "MERGED_MAIN",
+      "source_branch_commit": "0ec3f3fdb9b3205957e32de4fd9ef40486864334",
+      "blob_sha": "4ec6bb02290a4b77b678c0631a34187a3ef1107a",
+      "size_bytes": 9022,
+      "pull_request_number": 200,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/200",
+      "merge_commit_sha": "b741d2a0814ad4f27b70da37e26ef33cffc49612",
+      "merged_at_utc": "2026-12-29T02:27:14Z"
+    },
+    {
+      "file_id": "009.36",
+      "path": "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Durable receipt for 32-test Windows/Ubuntu pass and official 2023 train/dev data integrity validation; metadata only.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "MERGED_MAIN",
+      "source_branch_commit": "249590699c5a5618e245ab52bf2e7f18db58d81a",
+      "blob_sha": "b81e8b1b959efc342396c39cb6871b68351c3b29",
+      "size_bytes": 11327,
+      "pull_request_number": 205,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/205",
+      "merge_commit_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+      "merged_at_utc": "2026-12-29T02:56:08Z"
+    },
+    {
+      "file_id": "012.24",
+      "path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "purpose": "PowerShell 7 downloader for official FEVER 8 Shared Task 2025 Google Drive blind-test JSON; explicit file ID, non-commercial acceptance, SHA-256 receipt; knowledge-store archive not downloaded.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "MERGED_MAIN",
+      "source_branch_commit": "cd3442895edd3c716359cce7f28a66d0aef6d412",
+      "blob_sha": "d438b832a965e0a600ecee85e3d532804bcc02cb",
+      "size_bytes": 12554,
+      "pull_request_number": 204,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/204",
+      "merge_commit_sha": "543a2a25e37063274e8d38c7220f8763f87ba474",
+      "merged_at_utc": "2026-12-29T02:48:36Z"
+    },
+    {
+      "file_id": "003.05",
+      "path": "evidence/change_control/CHG-074-item-003-requirement-owner-crosswalk.json",
+      "owning_item": "003",
+      "owning_branch": "item/003-master-system-specification",
+      "purpose": "Change-control manifest for reconciling the 003.03 requirements register owner column to the current 17-item owner mapping in 001.01.",
+      "path_exception": true,
+      "change_id": "CHG-074",
+      "status": "PR_OPEN_DRAFT",
+      "source_branch_commit": "4753f972d28bcb4d29df5367fc716758d132e5bd",
+      "blob_sha": "cb70bd3391508e7cd873c721c753f4c45dfc8cd9",
+      "size_bytes": 7460,
+      "pull_request_number": 202,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/202"
+    },
+    {
+      "file_id": "001.18",
+      "path": "evidence/change_control/CHG-073-item-001-register-refresh.json",
+      "owning_item": "001",
+      "owning_branch": "work/item-001-chg073-register-refresh-20261229",
+      "purpose": "Item001 CHG-073 current-main file/branch register refresh manifest.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "PR_OPEN_DRAFT",
+      "blob_sha": "66912656c3e10fb82b3f92dfd1a46c4cc66feb2a",
+      "candidate_blob_sha": "66912656c3e10fb82b3f92dfd1a46c4cc66feb2a",
+      "size_bytes": 8983,
+      "source_branch_commit": "32dfc38490ae6d6d1555af8808c71868ea1688cb"
+    },
+    {
+      "file_id": "009.37",
+      "path": "evidence/averitec/009.37_AVERITEC_2025_DATASET_VALIDATION_RECEIPT.json",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Metadata-only receipt for official FEVER 2025 blind-test download and cross-platform strict schema validation; no dataset bytes retained.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "RESERVED_PENDING_RECEIPT_PR"
     }
   ],
   "pending_merge_files": [
     {
-      "file_id": "015.03",
-      "path": "src/axiompr1me/menus/project_menu.py",
-      "blob_sha": "4a6f65a71252861691fdda3a99ef46f3a5a68448",
-      "size_bytes": 2413,
-      "owning_item": "015",
-      "owning_branch": "item/015-prime-menu-and-control",
-      "source_pr": "PR2_PENDING",
-      "status": "NEW_FILE_PENDING_PR2_MERGE"
+      "file_id": "007.08",
+      "path": "src/axiompr1me/router.py",
+      "blob_sha": "e7741a6c279987f95bde76f42b5ed47c0e0778e1",
+      "size_bytes": 16516,
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "source_pr": "PR1_PENDING_OPEN",
+      "source_branch": "work/item-007/prime-menu-router-20261229",
+      "status": "NEW_FILE_PENDING_PR1_MERGE"
     },
     {
-      "file_id": "015.04",
-      "path": "src/axiompr1me/menus/program_menu.py",
-      "blob_sha": "06786ca9f097752ef8ee3be08022efe80a856d46",
-      "size_bytes": 7782,
-      "owning_item": "015",
-      "owning_branch": "item/015-prime-menu-and-control",
-      "source_pr": "PR2_PENDING",
-      "status": "NEW_FILE_PENDING_PR2_MERGE"
-    },
-    {
-      "file_id": "009.33",
-      "path": "menu_router_tests/menu/test_menu.py",
-      "blob_sha": "8a33e58ec97956d315ee291cd4cec0f7963f7b71",
-      "size_bytes": 11766,
+      "file_id": "009.32",
+      "path": "menu_router_tests/router/test_router.py",
+      "blob_sha": "4d3a25b0af7377f7cebc8f0999a8e32af876a99e",
+      "size_bytes": 12376,
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
-      "source_pr": "PR2_PENDING",
-      "status": "NEW_FILE_PENDING_PR2_MERGE"
+      "source_pr": "PR1_PENDING_OPEN",
+      "source_branch": "work/item-007/prime-menu-router-20261229",
+      "status": "NEW_FILE_PENDING_PR1_MERGE"
     },
     {
-      "file_id": "009.34",
-      "path": "menu_router_tests/menu/009.34_RUN_MENU_TESTS.ps1",
-      "blob_sha": "3c4631183cbf2e7edd7fb0e4e7f7f36b2761e8ea",
-      "size_bytes": 18431,
-      "owning_item": "009",
-      "owning_branch": "item/009-semantic-tester",
-      "source_pr": "PR2_PENDING",
-      "status": "NEW_FILE_PENDING_PR2_MERGE"
-    },
-    {
-      "file_id": "009.35",
-      "path": "menu_router_tests/menu/009.35_RUN_MENU_TESTS.sh",
-      "blob_sha": "a860ddfbe62aca63aa8f6ac65bb1b7c845b8452e",
-      "size_bytes": 13810,
-      "owning_item": "009",
-      "owning_branch": "item/009-semantic-tester",
-      "source_pr": "PR2_PENDING",
-      "status": "NEW_FILE_PENDING_PR2_MERGE"
-    },
-    {
-      "file_id": "012.04",
-      "path": "src/axiompr1me/cli.py",
-      "blob_sha": "0525dfd68cada77b15b6ac2b60775e65e9e4cc0b",
-      "size_bytes": 5257,
-      "owning_item": "012",
-      "owning_branch": "item/012-input-reasoning-workbench",
-      "source_pr": "PR2_PENDING",
-      "status": "UPDATED_FILE_PENDING_PR2_MERGE"
-    },
-    {
-      "file_id": "015.05",
-      "path": "evidence/change_control/CHG-072-item-015-project-program-menus.json",
-      "blob_sha": "87a476cd567369c8c721619e5810ccf9bfdf0e44",
-      "size_bytes": 15028,
-      "owning_item": "015",
-      "owning_branch": "item/015-prime-menu-and-control",
-      "source_pr": "PR2_PENDING",
-      "status": "NEW_FILE_PENDING_PR2_MERGE"
+      "file_id": "007.09",
+      "path": "evidence/change_control/CHG-071-item-007-prime-menu-router.json",
+      "blob_sha": "b8ad6813a27f9d7bd3f4e726fa0ad4f3ea4b03ba",
+      "size_bytes": 11067,
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "source_pr": "PR1_PENDING_OPEN",
+      "source_branch": "work/item-007/prime-menu-router-20261229",
+      "change_id": "CHG-071",
+      "status": "NEW_FILE_PENDING_PR1_MERGE; CHG_ALLOCATION_RECORDED_PR189_MERGED"
     }
   ],
   "pending_source_retirements": [
@@ -5082,64 +5764,20 @@
       "status": "SOURCE_PATH_REMOVED_IN_PR188; MAIN_READBACK_VERIFIED",
       "disposition": "MOVED_TO_ITEM006_OWNER_FOLDER; destination blob registered as current",
       "merged_main_commit": "e1c31035b8af897f33ab5953052f0c086e1020a4"
+    },
+    {
+      "file_id": "005.12",
+      "path": "docs/phase2/OPEN_DECISION_REGISTER.csv",
+      "old_main_blob_sha": "d65be1d200db3b672f439846e2651c8981c2abe5",
+      "new_path": "005_CHANGE_AND_REVIEW_CONTROL/005.06_OWNER_DECISION_REGISTER.csv",
+      "new_blob_sha": "99982e616fa4d704234b52933c47ac1ee142be2f",
+      "owning_item": "005",
+      "source_pr": "PR #189",
+      "status": "SOURCE_PATH_REMOVED_IN_PR189; MAIN_READBACK_VERIFIED",
+      "disposition": "SOURCE_DECISIONS_MIGRATED_TO_005.06; OLD_FILE_ID_RETIRED_NEVER_REUSE",
+      "merged_main_commit": "79387d2f3d11d2b7719cd8093f9a8f5bdd881a7c"
     }
   ],
-  "last_change_id": "CHG-071",
-  "last_change_summary": "PR2 candidate: Project/Program Menu, minimal CLI hook, menu suite and Chat4 installed-package runners; CHG-072 provisional pending Item005 allocator reconciliation in PR189.",
-  "pending_merge_file_count": 7,
-  "file_records": {
-    "015.03": {
-      "path": "src/axiompr1me/menus/project_menu.py",
-      "blob_sha": "4a6f65a71252861691fdda3a99ef46f3a5a68448",
-      "size_bytes": 2413,
-      "owning_item": "015",
-      "owning_branch": "item/015-prime-menu-and-control",
-      "path_exception": true
-    },
-    "015.04": {
-      "path": "src/axiompr1me/menus/program_menu.py",
-      "blob_sha": "06786ca9f097752ef8ee3be08022efe80a856d46",
-      "size_bytes": 7782,
-      "owning_item": "015",
-      "owning_branch": "item/015-prime-menu-and-control",
-      "path_exception": true
-    },
-    "009.33": {
-      "path": "menu_router_tests/menu/test_menu.py",
-      "blob_sha": "8a33e58ec97956d315ee291cd4cec0f7963f7b71",
-      "size_bytes": 11766,
-      "owning_item": "009",
-      "owning_branch": "item/009-semantic-tester",
-      "path_exception": true
-    },
-    "009.34": {
-      "path": "menu_router_tests/menu/009.34_RUN_MENU_TESTS.ps1",
-      "blob_sha": "3c4631183cbf2e7edd7fb0e4e7f7f36b2761e8ea",
-      "size_bytes": 18431,
-      "owning_item": "009",
-      "owning_branch": "item/009-semantic-tester"
-    },
-    "009.35": {
-      "path": "menu_router_tests/menu/009.35_RUN_MENU_TESTS.sh",
-      "blob_sha": "a860ddfbe62aca63aa8f6ac65bb1b7c845b8452e",
-      "size_bytes": 13810,
-      "owning_item": "009",
-      "owning_branch": "item/009-semantic-tester"
-    },
-    "012.04": {
-      "path": "src/axiompr1me/cli.py",
-      "blob_sha": "0525dfd68cada77b15b6ac2b60775e65e9e4cc0b",
-      "size_bytes": 5257,
-      "owning_item": "012",
-      "owning_branch": "item/012-input-reasoning-workbench",
-      "status": "UPDATED_FILE_PENDING_PR2"
-    },
-    "015.05": {
-      "path": "evidence/change_control/CHG-072-item-015-project-program-menus.json",
-      "owning_item": "015",
-      "owning_branch": "item/015-prime-menu-and-control",
-      "path_exception": true,
-      "self_hash_excluded": true
-    }
-  }
+  "last_change_id": "CHG-073",
+  "last_change_summary": "Update manifest 001.18 read-back after removing unrelated future follow-ups."
 }

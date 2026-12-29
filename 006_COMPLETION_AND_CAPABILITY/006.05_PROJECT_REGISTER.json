@@ -60,8 +60,32 @@
       "path": "evidence/change_control/CHG-063-item-006-completion-capability.json",
       "path_exception": true,
       "status": "CHANGE_CONTROL_MANIFEST"
+    },
+    {
+      "file_id": "006.14",
+      "filename": "CHG-073-item-006-owner-authorization.json",
+      "path": "evidence/change_control/CHG-073-item-006-owner-authorization.json",
+      "path_exception": true,
+      "status": "CHANGE_CONTROL_MANIFEST"
     }
   ],
-  "status": "17_ITEM_LAYOUT_OWNER_FOLDER_AND_FILES_MOVED; CHG-063 MANIFEST FILE ID 006.13 REGISTERED; CONTENT REVIEW AND RECEIPT RECONCILIATION PENDING",
-  "last_change_id": "CHG-063"
+  "status": "PARTIAL — OWNER-0004 authorization and current Item001 ownership crosswalk recorded; linked PR and downstream Item007/008 implementation/register work remain open.",
+  "last_change_id": "CHG-073",
+  "execution_evidence": {
+    "change_id": "CHG-073",
+    "workflow_run": 52432101448,
+    "workflow_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432101448",
+    "status": "PASS_ON_UBUNTU_AND_WINDOWS",
+    "synthetic_tests": "32/32",
+    "dev_dataset_sha256": "499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300",
+    "train_dataset_sha256": "ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c",
+    "evidence_file_id": "009.36",
+    "evidence_path": "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json",
+    "runtime_predictions": "NOT_TESTED",
+    "ten_field_record_integration": "NOT_IMPLEMENTED",
+    "official_scores": "NOT_CALCULATED",
+    "verified1": "NOT_QUALIFIED",
+    "production": "NOT_QUALIFIED"
+  },
+  "last_change_summary": "Record owner authorization for Stage H and correct runtime/ARC ownership references to the current 17-item register."
 }

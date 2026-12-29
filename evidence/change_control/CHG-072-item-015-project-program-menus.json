@@ -11,10 +11,9 @@
   "working_branch": "work/item-015/project-program-menus-20261229",
   "base_commit": "2e07ef97afaff63ce16815c047791e742b01d752",
   "declared_changed_paths": [
-    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
     "evidence/change_control/CHG-072-item-015-project-program-menus.json",
-    "menu_router_tests/menu/009.34_RUN_MENU_TESTS.ps1",
-    "menu_router_tests/menu/009.35_RUN_MENU_TESTS.sh",
+    "menu_router_tests/menu/009.41_RUN_MENU_TESTS.ps1",
+    "menu_router_tests/menu/009.42_RUN_MENU_TESTS.sh",
     "menu_router_tests/menu/test_menu.py",
     "src/axiompr1me/cli.py",
     "src/axiompr1me/menus/program_menu.py",
@@ -46,8 +45,8 @@
       "reason": "No Item000-owned file changes."
     },
     "001": {
-      "status": "UPDATED",
-      "reason": "Refreshes the 001.02 live-main snapshot after PR195 and records the six PR2 new files plus the existing 012.04 CLI update as pending PR2 changes."
+      "status": "NOT_AFFECTED",
+      "reason": "This PR does not modify 001.02. Registration of the new files, with exact blob SHAs and sizes, is deferred to a separate Item 001 register update after merge."
     },
     "002": {
       "status": "NOT_AFFECTED",
@@ -63,7 +62,7 @@
     },
     "005": {
       "status": "OWNER_DECISION_PENDING",
-      "reason": "No Item005 file is changed in PR2. CHG-072 remains provisional pending the allocator reconciliation in open PR189."
+      "reason": "No Item005 file is changed in PR2. CHG-072 remains provisional: current main records it as unallocated, and no Item005 allocation is made in this PR."
     },
     "006": {
       "status": "NOT_AFFECTED",
@@ -171,7 +170,7 @@
           "REQ-0063"
         ],
         "files": [
-          "menu_router_tests/menu/009.34_RUN_MENU_TESTS.ps1"
+          "menu_router_tests/menu/009.41_RUN_MENU_TESTS.ps1"
         ],
         "scope": "Windows TEST_ONLY runner records exact commit, pinned tooling, installed wheel, pytest counts, log hashes and offline test execution."
       },
@@ -180,7 +179,7 @@
           "REQ-0063"
         ],
         "files": [
-          "menu_router_tests/menu/009.35_RUN_MENU_TESTS.sh"
+          "menu_router_tests/menu/009.42_RUN_MENU_TESTS.sh"
         ],
         "scope": "Ubuntu TEST_ONLY runner records exact commit, pinned tooling, installed wheel, pytest counts, log hashes and offline test execution."
       }
@@ -241,24 +240,24 @@
       "owning_branch": "item/015-prime-menu-and-control",
       "path_exception": true
     },
-    "009.33": {
+    "009.40": {
       "path": "menu_router_tests/menu/test_menu.py",
-      "blob_sha": "8a33e58ec97956d315ee291cd4cec0f7963f7b71",
-      "size_bytes": 11766,
+      "blob_sha": "565c528af938dfb12aeb90cb0fae0d708b81ffb7",
+      "size_bytes": 12068,
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
       "path_exception": true
     },
-    "009.34": {
-      "path": "menu_router_tests/menu/009.34_RUN_MENU_TESTS.ps1",
-      "blob_sha": "3c4631183cbf2e7edd7fb0e4e7f7f36b2761e8ea",
+    "009.41": {
+      "path": "menu_router_tests/menu/009.41_RUN_MENU_TESTS.ps1",
+      "blob_sha": "c03cb19749f990a6e55945b0204544f92efb49ee",
       "size_bytes": 18431,
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester"
     },
-    "009.35": {
-      "path": "menu_router_tests/menu/009.35_RUN_MENU_TESTS.sh",
-      "blob_sha": "a860ddfbe62aca63aa8f6ac65bb1b7c845b8452e",
+    "009.42": {
+      "path": "menu_router_tests/menu/009.42_RUN_MENU_TESTS.sh",
+      "blob_sha": "0e530aacf33d8d4012f60882a01418c5d5380bc6",
       "size_bytes": 13810,
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester"
@@ -281,40 +280,40 @@
   },
   "validation": {
     "base_main_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
-    "base_main_tree_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
+    "base_main_tree_sha": "696103e5f73c9bea97923b989b8389dd414fee65",
     "base_main_tree_entry_count": 267,
     "base_main_blob_count": 200,
-    "phase1_installed": "NOT_TESTED",
-    "router": "NOT_TESTED",
-    "menu": "NOT_TESTED",
-    "installed_package": "NOT_TESTED",
+    "phase1_installed": "PASS - 43 passed, 0 skipped (Windows installed wheel; tested head 649acf0846ffe35c48667f28fd764b4f7004f8ac; not the final head)",
+    "router": "PASS - 16 passed, 0 skipped (Windows installed wheel; tested head 649acf0846ffe35c48667f28fd764b4f7004f8ac; not the final head)",
+    "menu": "PASS - 37 passed, 0 skipped (Windows installed wheel; tested head 649acf0846ffe35c48667f28fd764b4f7004f8ac; not the final head)",
+    "installed_package": "PASS - Windows installed-wheel runner OVERALL=PASS on tested head 649acf0846ffe35c48667f28fd764b4f7004f8ac; Ubuntu NOT_TESTED; final-head runs pending",
     "phase2": "NOT_TESTED — existing Step B execution guard is not bypassed",
     "menu_ordinary_functions": 24,
     "menu_parametrised_status_cases": 13,
     "menu_expected_collected_cases": 37,
-    "menu_actual_collected_cases": "NOT_TESTED",
-    "windows_runner_source_sha256": "258cf35617c7a6816b233940415c559acdd80e1ffbce95c9c4db924836ec89b8",
-    "ubuntu_runner_source_sha256": "b9d7fa47d79eeece813085e821c189ad907d9d2889aa235bfe711df15a593199",
-    "windows_exact_head_command": "$pythonExe = (py -3 -c 'import sys; print(sys.executable)').Trim(); pwsh -NoProfile -File .\\menu_router_tests\\menu\\009.34_RUN_MENU_TESTS.ps1 -ExpectedCommit '<PR2_HEAD_SHA>' -PythonExe $pythonExe -RepoRoot (Get-Location).Path -LogDirectory 'Z:\\_AUDIT_OUT\\runs'",
-    "ubuntu_exact_head_command": "bash menu_router_tests/menu/009.35_RUN_MENU_TESTS.sh --expected-commit '<PR2_HEAD_SHA>' --python \"$(readlink -f \"$(command -v python3)\")\" --repo-root \"$PWD\" --log-dir \"$HOME/_AUDIT_OUT/runs\"",
+    "menu_actual_collected_cases": "37 on tested head 649acf0846ffe35c48667f28fd764b4f7004f8ac",
+    "windows_runner_source_sha256": "578de858ec503fadd0cae65fd46b64129a1ee58f53bc42c734ec3c4e6b9e4a03",
+    "ubuntu_runner_source_sha256": "17821cc05125e6dabcf03d0ffaeffa4ef517b8283f60eab8a3b1ea362696a4f6",
+    "windows_exact_head_command": "$pythonExe = '<ABSOLUTE_PATH_TO_PYTHON_EXE>'; pwsh -NoProfile -File .\\menu_router_tests\\menu\\009.41_RUN_MENU_TESTS.ps1 -ExpectedCommit '<PR2_HEAD_SHA>' -PythonExe $pythonExe -RepoRoot (Get-Location).Path -LogDirectory 'Z:\\_AUDIT_OUT\\runs'",
+    "ubuntu_exact_head_command": "bash menu_router_tests/menu/009.42_RUN_MENU_TESTS.sh --expected-commit '<PR2_HEAD_SHA>' --python \"$(readlink -f \"$(command -v python3)\")\" --repo-root \"$PWD\" --log-dir \"$HOME/_AUDIT_OUT/runs\"",
     "change_control": "PENDING_EXACT_PR2_HEAD_WORKFLOW",
-    "change_id_allocation": "CHG-072 PROVISIONAL; pending reconciliation against Item005 allocator in PR189",
+    "change_id_allocation": "CHG-072 PROVISIONAL; unallocated in current main Item005 records; owner allocation pending",
     "merge": "NOT_TO_BE_MERGED_UNTIL_OWNER_WINDOWS_OVERALL_PASS_AND_EXACT_HEAD_CHANGE_CONTROL_GREEN"
   },
   "side_effects": [
     "Creates the authorised work branch from exact main 2e07ef97afaff63ce16815c047791e742b01d752.",
     "Adds two Item015 menu modules, one Item009 menu test suite and the Chat4 Windows/Ubuntu runners.",
     "Updates existing Item012 CLI file 012.04 only; __main__.py remains unchanged because it already calls cli.main.",
-    "Refreshes Item001 001.02 to include the PR195 merge and records PR2 pending files.",
+    "Does not modify Item001 001.02; registration of the new files is deferred to a separate Item 001 update after merge.",
     "Build/test runners use a Git archive in a disposable temp directory and store logs outside the repository.",
     "Does not modify Item005, 012_DISPATCHER, stale 007_APPLICATION_CORE/007.00_PROJECT_REGISTER.json, src/axiompr1me/router.py, __main__.py, Phase2 implementation or production data."
   ],
   "limitations": [
     "Chat1 has not executed Python tests. All PR2 test status remains NOT_TESTED until owner-run exact-head logs are supplied.",
-    "Actual pytest-collected menu count is not claimed; the Chat4 runner records the real collection count from the exact PR2 commit.",
+    "Menu suite verified at 37 passed, 0 skipped on head 649acf0846ffe35c48667f28fd764b4f7004f8ac; the final edited candidate remains NOT_TESTED until re-executed on its exact head.",
     "The runner reports Phase2 NOT_TESTED because the existing Item002 Step B guard is not bypassed.",
     "The menu is a read-only interface; it does not implement reasoning, dynamic DAGRE gates, evidence storage, ARC lifecycle or production qualification.",
-    "CHG-072 is provisional pending PR189 allocator reconciliation.",
+    "CHG-072 is provisional and unallocated in current main Item005 records; this PR does not allocate it.",
     "No menu module __init__.py has been created."
   ]
 }

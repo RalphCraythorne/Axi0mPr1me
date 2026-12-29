@@ -1,5 +1,5 @@
 # FILE: menu_router_tests/menu/test_menu.py
-# FILE ID: 009.33
+# FILE ID: 009.40
 # WHAT THIS FILE DOES: Tests both menus, three read-only operations, CLI startup, router integration and installed-package imports.
 # SPECIFICATION AUTHORITY: Owner-approved PRIME Project Menu and Program Menu final plan, with the four owner overrides; MSSV V2.0.0 remains normative.
 # MSSV_DOCUMENT: 003.01_MSSV_V2_0_0_RATIFIED.md
