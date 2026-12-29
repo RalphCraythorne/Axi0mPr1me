@@ -1,6 +1,6 @@
 {
   "schema": "axiompr1me-change/1.0",
-  "pr_manifest": true,
+  "pr_manifest": false,
   "change_id": "CHG-050",
   "project_id": "AXIOMPRIME",
   "repository": "RalphCraythorne/Axi0mPr1me",
@@ -128,11 +128,11 @@
     "legacy_ids_preserved": true,
     "source_blob_sha": "d65be1d200db3b672f439846e2651c8981c2abe5",
     "new_register_file_id": "005.06",
-    "legacy_file_id_retired_after_merge": "005.04",
+    "legacy_file_id_retired_after_merge": "005.12",
     "manifest_file_id": "005.07",
     "csv_schema_validation": "NOT_TESTED_PENDING_CI",
     "owner_decisions_created_by_migration": 0,
-    "file_register": "PENDING_PR176_MERGE_AND_POST_MERGE_READBACK",
+    "file_register": "UPDATED_IN_LINKED_ITEM001_PR197; POST_MERGE_READBACK_PENDING",
     "legacy_open_decision_migration": {
       "legacy_id": "005.04",
       "legacy_source_blob_sha": "d65be1d200db3b672f439846e2651c8981c2abe5",
@@ -177,7 +177,8 @@
     "Removes the obsolete source path docs/phase2/OPEN_DECISION_REGISTER.csv after its contents have been merged into 005.06.",
     "Leaves permanent source File ID 005.04 retired only after merge/read-back; never reuses it.",
     "Registers the fixed-path CHG-050 manifest as Item005.07.",
-    "Links Item001 PR176 to register 005.05–005.07 and retire 005.04 after post-merge read-back."
+    "Links Item001 PR176 to register 005.05–005.07 and retire 005.04 after post-merge read-back.",
+    "CHG-050 is retained as a historical change record and is no longer the active PR manifest; active PR manifest is CHG-073 Item005.34."
   ],
   "limitations": [
     "Ruleset 30653722 remains misconfigured and is read-only to this connector.",
@@ -188,11 +189,6 @@
     "The Item001 file/retired-ID register follow-up is linked in PR176 and must merge/read back before this PR can merge."
   ],
   "file_ids": {
-    "005.04": {
-      "path": "docs/phase2/OPEN_DECISION_REGISTER.csv",
-      "status": "LEGACY_SOURCE_REMOVED_IN_THIS_PR; RETIRE_AFTER_MERGE",
-      "destination": "005.06_OWNER_DECISION_REGISTER.csv"
-    },
     "005.05": {
       "path": "005_CHANGE_AND_REVIEW_CONTROL/005.05_CHANGE_ID_ALLOCATION.csv",
       "status": "CURRENT"
@@ -204,9 +200,26 @@
     "005.07": {
       "path": "evidence/change_control/CHG-050-item-005-owner-decisions.json",
       "status": "FIXED_PATH_MANIFEST"
+    },
+    "005.12": {
+      "path": "docs/phase2/OPEN_DECISION_REGISTER.csv",
+      "status": "LEGACY_SOURCE_REMOVED_IN_THIS_PR; RETIRE_AFTER_POST_MERGE_READBACK",
+      "destination": "005.06_OWNER_DECISION_REGISTER.csv"
     }
   },
   "file_id": "005.07",
   "owner_item": "005",
-  "owner_branch": "item/005-change-and-review-control-correction"
+  "owner_branch": "item/005-change-and-review-control-correction",
+  "historical_manifest": true,
+  "superseded_by_change_id": "CHG-073",
+  "identity_reconciliation_addendum": {
+    "date": "2026-12-29",
+    "authority": "Item001 001.02 master file register",
+    "correction": "The legacy source path docs/phase2/OPEN_DECISION_REGISTER.csv is globally assigned File ID 005.12. File ID 005.04 is assigned to 005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md. The original CHG-050 narrative is preserved; this addendum corrects the machine-readable crosswalk.",
+    "legacy_source_file_id": "005.12",
+    "why_register_file_id": "005.04",
+    "append_only_change_log_file_id": "005.08",
+    "chg050_manifest_file_id": "005.07",
+    "chg073_manifest_file_id": "005.34"
+  }
 }
