@@ -32,8 +32,8 @@
       "reason": "No Item 000-owned file is changed by this Item002 evidence receipt and register update."
     },
     "001": {
-      "status": "NOT_AFFECTED",
-      "reason": "No Item 001-owned file is changed by this Item002 evidence receipt and register update."
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Item001 master file register follow-up is required for the changed Item002 local register and new 002.55/002.56 manifest identities."
     },
     "002": {
       "status": "UPDATED",
@@ -48,8 +48,8 @@
       "reason": "No Item 004-owned file is changed by this Item002 evidence receipt and register update."
     },
     "005": {
-      "status": "NOT_AFFECTED",
-      "reason": "No Item 005-owned file is changed by this Item002 evidence receipt and register update."
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Item005 allocator row follow-up is required to link CHG-064 to the owner-review PR; no ratified Item005 specification text is changed."
     },
     "006": {
       "status": "NOT_AFFECTED",
@@ -140,7 +140,8 @@
     "mssv": "003.01 byte-identical; not included in this change",
     "item005": "NOT_CHANGED",
     "tests": "No executable code changed; Windows/Ubuntu test runs NOT_REQUIRED for this evidence-only change",
-    "status": "NOT_TESTED_ON_RECONCILED_MULTI_MANIFEST_HEAD"
+    "status": "NOT_TESTED_ON_RECONCILED_MULTI_MANIFEST_HEAD",
+    "note": "This CHG-064 manifest owns only its five declared Item002 archive paths. CHG-073 is a separate disjoint manifest partition in the same PR branch."
   },
   "side_effects": [
     "Adds the full 96-entry current-ref tag read-back as Item002.30.",
