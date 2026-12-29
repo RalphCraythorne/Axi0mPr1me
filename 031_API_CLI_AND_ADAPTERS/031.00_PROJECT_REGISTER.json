@@ -185,9 +185,11 @@
     {
       "file_id": "012.24",
       "path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
-      "purpose": "PowerShell 7 downloader for the FEVER 2025 blind test JSONL from a pinned Hugging Face revision; records file integrity, rights and knowledge-store inventory without downloading the knowledge store.",
-      "status": "IMPLEMENTATION_CANDIDATE_PENDING_POWERSHELL_CI_AND_REAL_DATA_VALIDATION",
-      "path_exception": false
+      "purpose": "PowerShell 7 downloader/listing for the official FEVER 2025 AVeriTeC Google Drive folder; gdown 7.0.1; list-first and explicit single-file selection; downloads only the blind test JSON/JSONL; knowledge-store archives remain inventory-only.",
+      "status": "IMPLEMENTATION_CANDIDATE_PENDING_GDOWN_FOLDER_LISTING_CI",
+      "path_exception": false,
+      "blob_sha": "4b921f45c352a8d3a068b7e6bd7687e18b40ccd2",
+      "size_bytes": 12131
     }
   ],
   "cross_item_tests": [
@@ -206,9 +208,9 @@
     "AVeriTeC dataset use is CC BY-NC 4.0 non-commercial only unless separate permission is obtained.",
     "Dataset, manifest, predictions and receipts must remain outside the Git working tree."
   ],
-  "status": "PARTIAL — AVeriTeC adapter, CLI, PowerShell runner, pinned dataset downloader and optional PRIME ten-field record-bundle structural validator pass 50-test Windows/Ubuntu CI. Official train/dev integrity checks pass with two preserved train-source anomalies. PRIME runtime generation, canonical hash/signature verification, registry resolution, official benchmark scores and production qualification remain open.",
+  "status": "PARTIAL — 50 tests and 2023 train/dev integrity pass; official FEVER 2025 Drive listing/download/JSONL validation remain NOT_TESTED; PRIME runtime not implemented.",
   "last_change_id": "CHG-073",
-  "last_change_summary": "Add Item012.24 FEVER 2025 blind test downloader; initial discovery run pending, no 2025 data bytes stored in Git.",
+  "last_change_summary": "Correct official FEVER 2025 Google Drive downloader publication and register exact candidate blob.",
   "integration_capabilities": {
     "dataset_adapter": "PASS",
     "prediction_input": "PASS",
