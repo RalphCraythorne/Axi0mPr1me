@@ -4771,6 +4771,19 @@
       "size_bytes": 6797,
       "old_main_blob_sha": null,
       "status": "PR_OPEN_DRAFT"
+    },
+    {
+      "file_id": "009.36",
+      "path": "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "source_branch_commit": "615c67a469655066c8b0fcab14755b4c992f0179",
+      "candidate_blob_sha": "d6880eecfd9f518dc7c63db3fca5a80301b46ee7",
+      "size_bytes": 4101,
+      "old_main_blob_sha": null,
+      "status": "PR_OPEN_DRAFT",
+      "pull_request_number": 199,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/199"
     }
   ],
   "reserved_file_allocations": [
@@ -5041,6 +5054,21 @@
       "size_bytes": 6797,
       "pull_request_number": null,
       "pull_request_url": null
+    },
+    {
+      "file_id": "009.36",
+      "path": "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "CI receipt containing exact 32-test Windows/Ubuntu pass and pinned AVeriTeC 2023 train/dev SHA-256 and source-quality warnings; no dataset content.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "PR_OPEN_DRAFT",
+      "source_branch_commit": "615c67a469655066c8b0fcab14755b4c992f0179",
+      "blob_sha": "d6880eecfd9f518dc7c63db3fca5a80301b46ee7",
+      "size_bytes": 4101,
+      "pull_request_number": 199,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/199"
     }
   ],
   "pending_merge_files": [
@@ -5233,5 +5261,5 @@
     }
   ],
   "last_change_id": "CHG-073",
-  "last_change_summary": "Refresh final candidate blob identities and source branch heads for Item006.14, Item009.33–009.35 and Item012.18–012.23."
+  "last_change_summary": "Allocate Item009.36 and record exact blob for the 2023 train/dev cross-platform execution receipt."
 }
