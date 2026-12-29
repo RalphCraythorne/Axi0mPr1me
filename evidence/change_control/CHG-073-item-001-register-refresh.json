@@ -84,21 +84,7 @@
       "reason": "No Item-specific source or requirement changed by this register refresh."
     }
   },
-  "register_followups": {
-    "009.37": {
-      "status": "RESERVED_PENDING_RECEIPT_PR",
-      "path": "evidence/averitec/009.37_AVERITEC_2025_DATASET_VALIDATION_RECEIPT.json",
-      "purpose": "Durable metadata-only receipt for 2025 blind-test acquisition and cross-platform validation."
-    },
-    "007": {
-      "status": "FOLLOW_UP_REQUIRED",
-      "purpose": "Canonical Item007 runtime-core migration, record model implementation and phase2-testonly/__init__.py remediation remain outstanding under CHG-075."
-    },
-    "008": {
-      "status": "FOLLOW_UP_REQUIRED",
-      "purpose": "Canonical Item008 ARC orchestrator/domain-classification register migration remains outstanding under CHG-075."
-    }
-  },
+  "register_followups": {},
   "fixed_path_companion_items": [],
   "mssv_traceability": {
     "specification_path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
@@ -220,5 +206,5 @@
     "AVeriTeC verdict score is NOT_CALCULATED; no PRIME predictions or semantic evidence adequacy were assessed.",
     "VERIFIED1 and production remain NOT_QUALIFIED."
   ],
-  "last_change_summary": "Correct live unique branch-tip count to the final 104-ref readback."
+  "last_change_summary": "Remove unrelated future Item007/008 work from the CHG-073 register-refresh follow-up map; those remain separate future change control."
 }
