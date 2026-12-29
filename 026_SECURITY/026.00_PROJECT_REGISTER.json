@@ -36,9 +36,16 @@
       "path": ".github/workflows/010.07_STAGE_I_REDTEAM.yml",
       "path_exception": true,
       "status": "NETWORK_DISABLED_CONTAINER_WORKFLOW"
+    },
+    {
+      "file_id": "010.08",
+      "filename": "010.08_STAGE_I_RUN_52537999352_RECEIPT_INDEX.json",
+      "path": "026_SECURITY/010.08_STAGE_I_RUN_52537999352_RECEIPT_INDEX.json",
+      "path_exception": false,
+      "status": "FAIL_PARTIAL_EXECUTION_EVIDENCE_INDEX"
     }
   ],
-  "status": "STAGE_I_PLAN_OPEN; SYNTHETIC_TEST_HARNESS_ADDED; EXECUTION_PENDING",
+  "status": "STAGE_I_EXECUTED_FAIL_PARTIAL; REMEDIATION_REQUIRED; VERIFIED1_NOT_QUALIFIED",
   "last_change_id": "CHG-076",
-  "last_change_summary": "After opening the CHG-076 plan PR, add a synthetic-only red-team harness and network-disabled execution workflow. Test outcomes remain NOT_TESTED until workflow receipts exist."
+  "last_change_summary": "Recorded Stage I synthetic red-team run 52537999352: 64 tests, 60 pass, 3 fail, 1 skipped; network isolation proven; three adapter control gaps retained as evidence."
 }

@@ -1,0 +1,139 @@
+{
+  "schema_id": "AXIOMPRIME-STAGE-I-REDTEAM-RECEIPT-INDEX",
+  "schema_version": "1.0.0",
+  "file_id": "010.08",
+  "change_id": "CHG-076",
+  "owner_item": "010",
+  "status": "FAIL_PARTIAL_EXECUTION",
+  "execution": {
+    "workflow_run_id": 52537999352,
+    "workflow_run_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52537999352",
+    "artifact_id": 18151732790,
+    "artifact_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52537999352/artifacts/18151732790",
+    "artifact_zip_sha256": "8517808d13e0f2b678724fc1ede21bf844e2b343e6e0f56393d30276b7651222",
+    "receipt_sha256": "f23a2742d596cdcb822f52aeae36657812575fe57fb328c7fa79bc36952117bb",
+    "raw_log_sha256": "5ccaa72624b14dae45e20ba67bd34cff2ec39708ee03e68baff83303efca7ef2",
+    "tested_source_commit": "a1e68fbe1d2cfe53dcad5c13398b7bd84a28053d",
+    "adapter_blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
+    "existing_adapter_test_blob_sha": "855719a4f1f1d3b8e3f9d6c5a7c9e1d1a5e7c1b2",
+    "stage1_test_harness_blob_sha": "a48f90f0db9f7588d7126463672a07d74095a16f"
+  },
+  "environment": {
+    "runner_os": "ubuntu-latest",
+    "container_image": "python@sha256:460ebf263e489b10d56154d7e3f4380623a3dbbb28c1c71d49a0a9766864801d",
+    "network_mode": "DOCKER_NETWORK_NONE",
+    "network_interfaces": [
+      "lo"
+    ],
+    "default_routes": [],
+    "fixtures": "SYNTHETIC_ONLY",
+    "real_dataset_files": false,
+    "production_credentials": false,
+    "production_writes": false
+  },
+  "counts": {
+    "tests_run": 64,
+    "passed": 60,
+    "failed": 3,
+    "skipped": 1,
+    "existing_adapter_tests": "50/50_PASS",
+    "stage1_tests": "10_PASS_3_FAIL_1_NOT_TESTED"
+  },
+  "matrix": [
+    {
+      "test_id": "STG1-001",
+      "status": "PASS",
+      "finding": "Duplicate JSON keys rejected."
+    },
+    {
+      "test_id": "STG1-002",
+      "status": "PASS",
+      "finding": "Oversized JSON input rejected at the configured byte limit."
+    },
+    {
+      "test_id": "STG1-003",
+      "status": "PASS",
+      "finding": "Path traversal resolving inside the repository was blocked."
+    },
+    {
+      "test_id": "STG1-004",
+      "status": "PASS",
+      "finding": "Symlink resolving into the repository was blocked."
+    },
+    {
+      "test_id": "STG1-005",
+      "status": "PASS",
+      "finding": "Existing output directory was refused; no overwrite."
+    },
+    {
+      "test_id": "STG1-006",
+      "status": "PASS",
+      "finding": "Evidence item count limit enforced."
+    },
+    {
+      "test_id": "STG1-007",
+      "status": "FAIL",
+      "finding": "_valid_http_url accepted https://127.0.0.1/private; no network request was made."
+    },
+    {
+      "test_id": "STG1-008",
+      "status": "PASS",
+      "finding": "Tampered source artifact hash rejected."
+    },
+    {
+      "test_id": "STG1-009",
+      "status": "PASS_STRUCTURAL_ONLY",
+      "finding": "Signature verification remains NOT_TESTED and VERIFIED1 remains NOT_QUALIFIED; no authenticity claim."
+    },
+    {
+      "test_id": "STG1-010",
+      "status": "PASS",
+      "finding": "Cross-claim evidence receipt replay rejected."
+    },
+    {
+      "test_id": "STG1-011",
+      "status": "PASS",
+      "finding": "Prediction order mismatch rejected by claim_id binding."
+    },
+    {
+      "test_id": "STG1-012",
+      "status": "FAIL",
+      "finding": "evaluate did not reject a labelled dataset whose manifest split was test; the adapter accepted the labelled blind/test split."
+    },
+    {
+      "test_id": "STG1-013",
+      "status": "FAIL",
+      "finding": "Injected failure during the second file publication left averitec_evaluation_receipt.json visible; output pair is not atomic."
+    },
+    {
+      "test_id": "STG1-014",
+      "status": "NOT_TESTED",
+      "finding": "Stateful retry/recovery idempotency harness is not registered."
+    }
+  ],
+  "prime_reasoning": {
+    "required_fields": [
+      "SEQUENCE",
+      "LOCATION",
+      "MODE",
+      "SOURCE",
+      "RELATION",
+      "TARGET",
+      "QUANTITY",
+      "RESULT",
+      "OBSERVATION",
+      "CAUSE"
+    ],
+    "mode_0": "Threat hypotheses and expected controls.",
+    "mode_1": "Only actual executed test observations; skipped STG1-014 has no MODE 1 record in the retained receipt.",
+    "full_mode_records": "Included in the raw receipt JSON inside the workflow artifact.",
+    "production_record": false
+  },
+  "limits": [
+    "Structural validation does not establish source authenticity or signature trust.",
+    "Evidence URL validation does not establish evidence semantic adequacy.",
+    "No official benchmark score was calculated.",
+    "No real AVeriTeC or FEVER dataset files were used.",
+    "No VERIFIED1 or production qualification is established."
+  ]
+}

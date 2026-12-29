@@ -3,13 +3,17 @@ on:
   push:
     branches: [main]
     paths:
-      - '026_SECURITY/**'
+      - '026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py'
       - '.github/workflows/010.07_STAGE_I_REDTEAM.yml'
+      - 'src/axiompr1me/averitec.py'
+      - 'tests/test_averitec_adapter.py'
   pull_request:
     branches: [main]
     paths:
-      - '026_SECURITY/**'
+      - '026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py'
       - '.github/workflows/010.07_STAGE_I_REDTEAM.yml'
+      - 'src/axiompr1me/averitec.py'
+      - 'tests/test_averitec_adapter.py'
 permissions:
   contents: read
 concurrency:

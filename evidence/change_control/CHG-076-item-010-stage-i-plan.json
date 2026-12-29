@@ -12,7 +12,8 @@
     "026_SECURITY/026.00_PROJECT_REGISTER.json",
     "evidence/change_control/CHG-076-item-010-stage-i-plan.json",
     "026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py",
-    ".github/workflows/010.07_STAGE_I_REDTEAM.yml"
+    ".github/workflows/010.07_STAGE_I_REDTEAM.yml",
+    "026_SECURITY/010.08_STAGE_I_RUN_52537999352_RECEIPT_INDEX.json"
   ],
   "companion_record_matrix": {
     "000": {
@@ -147,7 +148,7 @@
     ]
   },
   "validation": {
-    "status": "OUTPUT_MOUNT_PERMISSION_FIX_PENDING_RERUN",
+    "status": "STAGE_I_EXECUTED_FAIL_PARTIAL",
     "checks": [
       {
         "name": "Threat model",
@@ -173,6 +174,11 @@
         "name": "Network isolation",
         "status": "NOT_TESTED",
         "detail": "Tests run inside Docker --network none with read-only source mount and bounded resources; receipt must prove only loopback interface and no default route."
+      },
+      {
+        "name": "Stage I synthetic red-team run 52537999352",
+        "status": "FAIL",
+        "detail": "64 tests: 60 passed, 3 failed, 1 skipped. Network isolation proven by Docker network-none container; synthetic fixtures only. See 010.08 and retained artifact."
       }
     ],
     "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE",
@@ -188,7 +194,9 @@
     "Item001 master file register update is required for 010.03, 010.04 and 010.05 read-back.",
     "Item005 allocator row update for CHG-076 is required.",
     "No Stage I test result, authenticity claim, semantic adequacy claim, benchmark score or production qualification is asserted.",
-    "Harness targets the AVeriTeC adapter source on this plan PR head; PR #206 candidate downloader remains separately NOT_TESTED."
+    "Harness targets the AVeriTeC adapter source on this plan PR head; PR #206 candidate downloader remains separately NOT_TESTED.",
+    "Stage I run 52537999352 failed STG1-007, STG1-012 and STG1-013; STG1-014 remains NOT_TESTED.",
+    "The three defects require Item012 remediation and a new exact-head Stage I run before any merge eligibility."
   ],
   "file_id": "010.05",
   "owner_item": "010",
@@ -202,11 +210,24 @@
     "change_id": "CHG-076"
   },
   "test_execution": {
-    "status": "BLOCKED_PENDING_OWNER_MERGE_OF_PLAN_PR",
-    "network": "DOCKER_NETWORK_NONE_REQUIRED_AND_PROVED_IN_RECEIPT",
+    "status": "FAIL_PARTIAL_EXECUTION",
+    "workflow_run_id": 52537999352,
+    "artifact_id": 18151732790,
+    "artifact_zip_sha256": "8517808d13e0f2b678724fc1ede21bf844e2b343e6e0f56393d30276b7651222",
+    "receipt_sha256": "f23a2742d596cdcb822f52aeae36657812575fe57fb328c7fa79bc36952117bb",
+    "raw_log_sha256": "5ccaa72624b14dae45e20ba67bd34cff2ec39708ee03e68baff83303efca7ef2",
+    "source_commit": "a1e68fbe1d2cfe53dcad5c13398b7bd84a28053d",
+    "adapter_blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
+    "stage1_test_blob_sha": "a48f90f0db9f7588d7126463672a07d74095a16f",
+    "network": "DOCKER_NETWORK_NONE_PROVED",
     "fixtures": "SYNTHETIC_ONLY",
-    "real_dataset_files": "PROHIBITED",
-    "production": "PROHIBITED"
+    "real_dataset_files": "NONE",
+    "results": {
+      "tests_run": 64,
+      "passed": 60,
+      "failed": 3,
+      "skipped": 1
+    }
   },
   "candidate_workflow_blob_sha": "13980952dfba4ecc9c6852a532de4fccd33bf95a",
   "candidate_test_blob_sha": "a48f90f0db9f7588d7126463672a07d74095a16f"
