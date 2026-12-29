@@ -522,3 +522,268 @@ def write_evaluation(
     os.replace(report_tmp, report_path)
     os.replace(review_tmp, review_path)
     return report_path, review_path
+
+
+# ---------------------------------------------------------------------------
+# FORMAT COMPATIBILITY LAYER — AVeriTeC 2023 JSON and FEVER 2025 JSONL
+# The original functions above are retained for traceability; these final
+# definitions harden the public API used by the CLI.
+# ---------------------------------------------------------------------------
+
+_LABEL_LOOKUP.update({
+    "not enough info": "Not Enough Evidence",
+    "not enough evidence": "Not Enough Evidence",
+    "conflicting evidence/cherry-picking": "Conflicting Evidence/Cherrypicking",
+    "conflicting evidence/cherry picking": "Conflicting Evidence/Cherrypicking",
+})
+
+
+def _load_json_or_jsonl(path: str | Path, *, max_bytes: int) -> tuple[Any, str, int]:
+    file_path = Path(path)
+    try:
+        raw = file_path.read_bytes()
+    except OSError as exc:
+        raise AVeriTeCError(f"cannot read input file: {file_path}") from exc
+    if not raw:
+        raise AVeriTeCError(f"input file is empty: {file_path}")
+    if len(raw) > max_bytes:
+        raise AVeriTeCError(
+            f"input exceeds size limit ({len(raw)} > {max_bytes} bytes)"
+        )
+    try:
+        text = raw.decode("utf-8", errors="strict")
+    except UnicodeDecodeError as exc:
+        raise AVeriTeCError(f"input is not strict UTF-8: {file_path}") from exc
+
+    def parse_one(value: str, line_number: int | None = None) -> Any:
+        try:
+            return json.loads(
+                value,
+                object_pairs_hook=_unique_object,
+                parse_constant=_reject_constant,
+            )
+        except (json.JSONDecodeError, AVeriTeCError) as exc:
+            where = f" at line {line_number}" if line_number is not None else ""
+            raise AVeriTeCError(
+                f"invalid strict JSON{where} in {file_path}: {exc}"
+            ) from exc
+
+    try:
+        document = parse_one(text)
+    except AVeriTeCError as whole_error:
+        records = []
+        for line_number, line in enumerate(text.splitlines(), start=1):
+            if not line.strip():
+                continue
+            records.append(parse_one(line, line_number))
+        if not records:
+            raise whole_error
+        if not all(isinstance(record, dict) for record in records):
+            raise AVeriTeCError("JSONL input must contain one JSON object per non-empty line")
+        document = records
+
+    if isinstance(document, dict) and "claim" in document:
+        document = [document]
+    return document, hashlib.sha256(raw).hexdigest(), len(raw)
+
+
+def load_dataset(path: str | Path) -> Dataset:
+    source = Path(path)
+    document, content_hash, content_size = _load_json_or_jsonl(
+        source, max_bytes=MAX_DATASET_BYTES
+    )
+    raw_claims = _extract_claims(document)
+    id_presence = ["claim_id" in item for item in raw_claims]
+    if any(id_presence) and not all(id_presence):
+        raise AVeriTeCError(
+            "dataset must either provide claim_id for every claim or omit it for every claim"
+        )
+
+    claims: list[dict[str, Any]] = []
+    claim_ids: list[str] = []
+    for index, item in enumerate(raw_claims):
+        claim_text = item.get("claim")
+        if not isinstance(claim_text, str) or not claim_text.strip():
+            raise AVeriTeCError(f"claim at index {index} has no non-empty 'claim' text")
+        canonical_label(item.get("label"))
+
+        questions = item.get("questions", [])
+        if questions is None:
+            questions = []
+        if not isinstance(questions, list):
+            raise AVeriTeCError(f"claim at index {index}: questions must be an array")
+        if len(questions) > MAX_QUESTIONS_PER_CLAIM:
+            raise AVeriTeCError(f"claim at index {index}: too many questions")
+        for question_index, question in enumerate(questions):
+            if not isinstance(question, dict):
+                raise AVeriTeCError(
+                    f"claim at index {index}: question {question_index} must be an object"
+                )
+            if not isinstance(question.get("question"), str) or not question["question"].strip():
+                raise AVeriTeCError(
+                    f"claim at index {index}: question {question_index} has no question text"
+                )
+            answers = question.get("answers", [])
+            if answers is None:
+                answers = []
+            if isinstance(answers, dict):
+                answers = [answers]
+            if not isinstance(answers, list):
+                raise AVeriTeCError(
+                    f"claim at index {index}: question {question_index} answers must be an array"
+                )
+            for answer_index, answer in enumerate(answers):
+                if isinstance(answer, str):
+                    if not answer.strip():
+                        raise AVeriTeCError(
+                            f"claim at index {index}: question {question_index} answer {answer_index} is empty"
+                        )
+                elif isinstance(answer, dict):
+                    answer_text = answer.get("answer")
+                    if not isinstance(answer_text, str) or not answer_text.strip():
+                        raise AVeriTeCError(
+                            f"claim at index {index}: question {question_index} answer {answer_index} has no answer text"
+                        )
+                else:
+                    raise AVeriTeCError(
+                        f"claim at index {index}: question {question_index} answer {answer_index} must be text or an object"
+                    )
+
+        if "claim_id" in item:
+            claim_id = item["claim_id"]
+            if (
+                not isinstance(claim_id, (str, int))
+                or isinstance(claim_id, bool)
+                or not str(claim_id).strip()
+            ):
+                raise AVeriTeCError(
+                    f"claim at index {index}: claim_id must be a non-empty string or integer"
+                )
+        else:
+            claim_id = str(index)
+        claim_id = str(claim_id)
+        if claim_id in claim_ids:
+            raise AVeriTeCError(f"duplicate claim_id: {claim_id!r}")
+        claim_ids.append(claim_id)
+        claims.append(item)
+
+    return Dataset(source, content_hash, content_size, tuple(claims), tuple(claim_ids))
+
+
+def load_predictions(
+    path: str | Path, dataset: Dataset
+) -> tuple[list[dict[str, Any]], str]:
+    source = Path(path)
+    document, prediction_hash, _ = _load_json_or_jsonl(
+        source, max_bytes=MAX_PREDICTIONS_BYTES
+    )
+    if isinstance(document, dict):
+        candidates = document.get("predictions")
+        if isinstance(candidates, list):
+            document = candidates
+        elif "claim" in document:
+            document = [document]
+    if not isinstance(document, list) or not document:
+        raise AVeriTeCError("predictions must be a non-empty JSON array or JSONL file")
+    if len(document) != len(dataset.claims):
+        raise AVeriTeCError(
+            f"prediction count {len(document)} does not match reference count {len(dataset.claims)}"
+        )
+
+    normalized: list[dict[str, Any]] = []
+    for index, item in enumerate(document):
+        if not isinstance(item, dict):
+            raise AVeriTeCError(f"prediction at index {index} must be an object")
+        reference = dataset.claims[index]
+        reference_has_id = "claim_id" in reference
+        prediction_id = item.get("claim_id")
+        if reference_has_id and prediction_id is None:
+            raise AVeriTeCError(
+                f"prediction at index {index} is missing required claim_id"
+            )
+        if prediction_id is not None and str(prediction_id) != dataset.claim_ids[index]:
+            raise AVeriTeCError(f"prediction claim_id mismatch at index {index}")
+        prediction_claim = item.get("claim")
+        if prediction_claim is not None and prediction_claim != reference["claim"]:
+            raise AVeriTeCError(f"prediction claim text mismatch at index {index}")
+        label_value = item.get("pred_label", item.get("label"))
+        normalized.append({**item, "pred_label": canonical_label(label_value)})
+    return normalized, prediction_hash
+
+
+def evidence_structure_status(prediction: dict[str, Any]) -> tuple[bool, str]:
+    evidence = prediction.get("evidence")
+    if isinstance(evidence, list):
+        if not evidence:
+            return False, "MISSING_EVIDENCE"
+        if len(evidence) > MAX_EVIDENCE_ITEMS:
+            return False, "TOO_MANY_EVIDENCE_ITEMS"
+        task_2025 = "claim_id" in prediction
+        for index, item in enumerate(evidence):
+            if not isinstance(item, dict):
+                return False, f"EVIDENCE_ITEM_{index}_NOT_OBJECT"
+            question = item.get("question")
+            answer = item.get("answer")
+            if question is not None and (
+                not isinstance(question, str) or not question.strip()
+            ):
+                return False, f"EVIDENCE_ITEM_{index}_QUESTION_INVALID"
+            if not isinstance(answer, str) or not answer.strip():
+                return False, f"EVIDENCE_ITEM_{index}_ANSWER_MISSING"
+            if not _valid_http_url(item.get("url")):
+                return False, f"EVIDENCE_ITEM_{index}_URL_INVALID"
+            if task_2025 and (
+                not isinstance(item.get("scraped_text"), str)
+                or not item["scraped_text"].strip()
+            ):
+                return False, f"EVIDENCE_ITEM_{index}_SCRAPED_TEXT_MISSING"
+        return True, (
+            "FEVER_2025_SUBMISSION_STRUCTURE_COMPLETE_NOT_SEMANTICALLY_ASSESSED"
+            if task_2025
+            else "STRUCTURALLY_COMPLETE_NOT_SEMANTICALLY_ASSESSED"
+        )
+
+    questions = prediction.get("questions")
+    if isinstance(questions, list) and questions:
+        if len(questions) > MAX_QUESTIONS_PER_CLAIM:
+            return False, "TOO_MANY_QUESTIONS"
+        evidence_count = 0
+        for question_index, question in enumerate(questions):
+            if not isinstance(question, dict):
+                return False, f"QUESTION_{question_index}_NOT_OBJECT"
+            question_text = question.get("question")
+            if not isinstance(question_text, str) or not question_text.strip():
+                return False, f"QUESTION_{question_index}_TEXT_MISSING"
+            answers = question.get("answers", [])
+            if isinstance(answers, dict):
+                answers = [answers]
+            if not isinstance(answers, list):
+                return False, f"QUESTION_{question_index}_ANSWERS_INVALID"
+            for answer_index, answer in enumerate(answers):
+                if isinstance(answer, str):
+                    answer_text = answer
+                    answer_url = None
+                    cached_url = None
+                elif isinstance(answer, dict):
+                    answer_text = answer.get("answer")
+                    answer_url = answer.get("source_url")
+                    cached_url = answer.get("cached_source_url")
+                else:
+                    return False, f"QUESTION_{question_index}_ANSWER_{answer_index}_INVALID"
+                if not isinstance(answer_text, str) or not answer_text.strip():
+                    return False, f"QUESTION_{question_index}_ANSWER_{answer_index}_TEXT_MISSING"
+                if answer_url is not None or cached_url is not None:
+                    if not (_valid_http_url(answer_url) or _valid_http_url(cached_url)):
+                        return False, f"QUESTION_{question_index}_ANSWER_{answer_index}_URL_INVALID"
+                evidence_count += 1
+        if evidence_count == 0:
+            return False, "NO_QUESTION_ANSWER_EVIDENCE"
+        return True, "AVeriteC_2023_QA_STRUCTURE_COMPLETE_NOT_SEMANTICALLY_ASSESSED"
+
+    string_evidence = prediction.get("string_evidence")
+    if isinstance(string_evidence, list) and string_evidence:
+        if all(isinstance(value, str) and value.strip() for value in string_evidence):
+            return True, "TEXT_ONLY_EVIDENCE_NOT_URL_VERIFIED"
+        return False, "STRING_EVIDENCE_INVALID"
+
+    return False, "MISSING_EVIDENCE"
