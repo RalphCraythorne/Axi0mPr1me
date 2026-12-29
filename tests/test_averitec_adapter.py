@@ -16,7 +16,7 @@
 # INPUTS/OUTPUTS: Synthetic temporary JSON fixtures; no real dataset or network access.
 # DEPENDENCIES: Python 3.11+ standard library unittest.
 # CREATED: 2026-12-29; Africa/Johannesburg.
-# TESTS: 33 synthetic tests planned; exact-head Windows/Ubuntu CI NOT_TESTED for this revision.
+# TESTS: 39 synthetic tests; exact-head Windows/Ubuntu CI NOT_TESTED for current source pin.
 # -----------------------------------------------------------------------------
 from __future__ import annotations
 
