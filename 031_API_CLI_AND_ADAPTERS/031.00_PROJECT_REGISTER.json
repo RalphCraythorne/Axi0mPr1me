@@ -146,28 +146,28 @@
       "file_id": "012.18",
       "path": "src/axiompr1me/averitec.py",
       "purpose": "Offline AVeriTeC 2023 JSON and FEVER 2025 JSONL loading, rights/integrity manifests, prediction validation, structural PRIME ten-field bundle validation and evaluation/export.",
-      "status": "IMPLEMENTATION_CANDIDATE_PENDING_39_CASE_EXACT_HEAD_CI_AND_INDEPENDENT_REVIEW",
+      "status": "CI_VERIFIED_PENDING_PR_MERGE",
       "path_exception": true
     },
     {
       "file_id": "012.19",
       "path": "src/axiompr1me/averitec_cli.py",
       "purpose": "Offline AVeriTeC manifest, validation, evaluation, FEVER 2025 export and optional PRIME record-bundle CLI.",
-      "status": "IMPLEMENTATION_CANDIDATE_PENDING_39_CASE_EXACT_HEAD_CI_AND_INDEPENDENT_REVIEW",
+      "status": "CI_VERIFIED_PENDING_PR_MERGE",
       "path_exception": true
     },
     {
       "file_id": "012.20",
       "path": "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1",
       "purpose": "Fail-closed PowerShell 7 AVeriTeC evaluation runner; external paths, explicit rights acceptance, no network or production ledger writes.",
-      "status": "IMPLEMENTATION_CANDIDATE_PENDING_39_CASE_EXACT_HEAD_CI_AND_INDEPENDENT_REVIEW",
+      "status": "CI_VERIFIED_PENDING_PR_MERGE",
       "path_exception": false
     },
     {
       "file_id": "012.21",
       "path": "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md",
       "purpose": "AVeriTeC 2023/FEVER 2025 adapter operator, rights, data quality, bundle validator and production limitations.",
-      "status": "DOCUMENTATION_REVIEWED_PENDING_INDEPENDENT_REVIEW",
+      "status": "DOC_UPDATED_PENDING_PR_MERGE",
       "path_exception": false
     },
     {
@@ -180,7 +180,7 @@
       "file_id": "012.23",
       "path": "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1",
       "purpose": "PowerShell 7 downloader for pinned official AVeriTeC 2023 train/dev JSON; verifies Git blob SHA-1 and writes SHA-256 rights/provenance receipts outside repository.",
-      "status": "IMPLEMENTATION_CANDIDATE_PENDING_39_CASE_EXACT_HEAD_CI_AND_INDEPENDENT_REVIEW"
+      "status": "CI_VERIFIED_PENDING_PR_MERGE"
     },
     {
       "file_id": "012.24",
@@ -206,7 +206,32 @@
     "AVeriTeC dataset use is CC BY-NC 4.0 non-commercial only unless separate permission is obtained.",
     "Dataset, manifest, predictions and receipts must remain outside the Git working tree."
   ],
-  "status": "PARTIAL",
+  "status": "PARTIAL — AVeriTeC adapter, CLI, PowerShell runner, pinned dataset downloader and optional PRIME ten-field record-bundle structural validator pass 50-test Windows/Ubuntu CI. Official train/dev integrity checks pass with two preserved train-source anomalies. PRIME runtime generation, canonical hash/signature verification, registry resolution, official benchmark scores and production qualification remain open.",
   "last_change_id": "CHG-073",
-  "last_change_summary": "Reserve Item012.24 for the FEVER 2025 blind test dataset downloader; no 2025 dataset bytes are stored in Git."
+  "last_change_summary": "Record optional ten-field PRIME bundle structural validator, CLI integration, 50-test cross-platform pass and pinned official train/dev integrity evidence.",
+  "integration_capabilities": {
+    "dataset_adapter": "PASS",
+    "prediction_input": "PASS",
+    "fever_2025_submission_export": "PASS_FORMAT_AND_SYNTHETIC_TESTS",
+    "prime_ten_field_bundle": "OPTIONAL_STRUCTURAL_VALIDATOR",
+    "record_generation": "NOT_IMPLEMENTED",
+    "record_hash_recomputation": "NOT_TESTED",
+    "signature_verification": "NOT_TESTED",
+    "registry_resolution": "NOT_TESTED",
+    "independent_source_artifact_readback": "NOT_TESTED",
+    "mode1_promotion": "BLOCKED",
+    "verified1": "NOT_QUALIFIED"
+  },
+  "latest_ci": {
+    "run_id": 52432977002,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432977002",
+    "result": "PASS",
+    "platforms": [
+      "ubuntu-latest",
+      "windows-latest"
+    ],
+    "synthetic_tests": "50/50 per platform",
+    "dataset_integrity": "PASS; 500 dev and 3,068 train claims",
+    "train_source_warnings": 2
+  }
 }
