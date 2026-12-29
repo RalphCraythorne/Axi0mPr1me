@@ -1,0 +1,257 @@
+{
+  "schema_id": "AXIOMPRIME-PR-CHANGE-MANIFEST",
+  "schema_version": "1.0.0",
+  "pr_manifest": true,
+  "change_id": "CHG-073",
+  "project_id": "AXIOMPRIME",
+  "title": "Stage I AVeriTeC adapter security remediations",
+  "parent_pr": 198,
+  "sub_pr_of": 198,
+  "related_sub_prs": [
+    206
+  ],
+  "owner_item": "012",
+  "owner_branch": "item/012-input-reasoning-workbench",
+  "working_branch": "work/averitec-stage1-adapter-hardening-20261229",
+  "base_commit": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
+  "file_id": "012.25",
+  "declared_changed_paths": [
+    "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
+    "006_COMPLETION_AND_CAPABILITY/006.07_MASTER_TODO_LIST.md",
+    "026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py",
+    "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json",
+    "evidence/change_control/CHG-073-item-012.25-stage1-adapter-hardening.json",
+    "src/axiompr1me/averitec.py",
+    "tests/test_averitec_adapter.py"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item000 files changed."
+    },
+    "001": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Item001 master file register must reconcile the updated Item012 source blob, local register blob and new file ID 012.25."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item002 files changed."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "Ratified Item003 MSSV V2.0.0 is cited but not modified."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item004 files changed."
+    },
+    "005": {
+      "status": "UPDATED",
+      "reason": "Item005 WHY entry accompanies the assertion wording-only follow-up under the owner exception granted 2026-12-29."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Item006 TODO entry accompanies the assertion wording-only follow-up under the owner exception granted 2026-12-29."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item007 files changed."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item008 files changed."
+    },
+    "009": {
+      "status": "UPDATED",
+      "reason": "The existing Item009 adapter assertion is updated to expect the current fail-closed error wording; refusal behaviour is unchanged."
+    },
+    "010": {
+      "status": "UPDATED",
+      "reason": "The Item010 Stage I STG1-012 assertion is updated to expect the current fail-closed error wording; harness isolation is unchanged."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item011 files changed."
+    },
+    "012": {
+      "status": "UPDATED",
+      "reason": "Three adapter control defects identified by Stage I are addressed in this candidate source change."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item013 files changed."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item014 files changed."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item015 files changed."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item016 files changed."
+    }
+  },
+  "fixed_path_companion_items": [],
+  "mssv_traceability": {
+    "specification_path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+    "specification_ref": "main",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "specification_version": "V2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "implementation_scope": "IMPLEMENTATION",
+    "requirement_map": [
+      {
+        "requirement_id": "REQ-0014",
+        "files": [
+          "src/axiompr1me/averitec.py"
+        ],
+        "mapping_status": "Validate external evidence URL structure and reject unsafe local/private targets; no network retrieval."
+      },
+      {
+        "requirement_id": "REQ-0035",
+        "files": [
+          "src/axiompr1me/averitec.py"
+        ],
+        "mapping_status": "Publish evaluation receipt and review output as one staged directory."
+      },
+      {
+        "requirement_id": "REQ-0045",
+        "files": [
+          "src/axiompr1me/averitec.py"
+        ],
+        "mapping_status": "Maintain evaluation-only and fail-closed behaviour."
+      },
+      {
+        "requirement_id": "REQ-0065",
+        "files": [
+          "src/axiompr1me/averitec.py"
+        ],
+        "mapping_status": "Support adversarial test requirements for URL, blind split and partial publication."
+      },
+      {
+        "requirement_id": "REQ-0066",
+        "files": [
+          "src/axiompr1me/averitec.py"
+        ],
+        "mapping_status": "Preserve test/evaluation manifest split constraints."
+      },
+      {
+        "requirement_id": "REQ-0069",
+        "files": [
+          "src/axiompr1me/averitec.py"
+        ],
+        "mapping_status": "Keep qualification blocked until adversarial retest and independent verification."
+      },
+      {
+        "requirement_id": "REQ-0045",
+        "files": [
+          "tests/test_averitec_adapter.py",
+          "026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py"
+        ],
+        "mapping_status": "Assertions verify that blind/test splits remain unscoreable; no implementation/refusal behaviour change."
+      },
+      {
+        "requirement_id": "REQ-0065",
+        "files": [
+          "tests/test_averitec_adapter.py",
+          "026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py"
+        ],
+        "mapping_status": "Adversarial regression assertions remain aligned with the exact fail-closed refusal message."
+      },
+      {
+        "requirement_id": "REQ-0066",
+        "files": [
+          "tests/test_averitec_adapter.py",
+          "026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py"
+        ],
+        "mapping_status": "Regression assertions confirm split-based scoring refusal for labelled test/blind data."
+      }
+    ]
+  },
+  "validation": {
+    "status": "ASSERTION_WORDING_FIXES_PENDING_EXACT_HEAD_WINDOWS_AND_STAGE_I_VERIFICATION",
+    "checks": [
+      {
+        "name": "Stage I baseline evidence",
+        "status": "FAIL",
+        "detail": "Run 52537999352: STG1-007, STG1-012, STG1-013 failed; STG1-014 NOT_TESTED."
+      },
+      {
+        "name": "Candidate URL restrictions",
+        "status": "NOT_TESTED",
+        "detail": "HTTPS-only and public-host structural checks."
+      },
+      {
+        "name": "Blind/test split scoring guard",
+        "status": "NOT_TESTED",
+        "detail": "evaluate rejects test/blind splits even if labels are present."
+      },
+      {
+        "name": "Atomic output publication",
+        "status": "NOT_TESTED",
+        "detail": "Stage both files in a sibling temp directory and publish with one rename."
+      },
+      {
+        "name": "Repository change-control",
+        "status": "PASS",
+        "run_id": 52540518166,
+        "detail": "Passed on exact PR215 head 6190995362dce1b62de57dabbdb8f8d0b0c28211."
+      },
+      {
+        "name": "AVeriTeC adapter conformance",
+        "status": "PASS_BASELINE_ONLY_NOT_CANDIDATE",
+        "run_id": 52540518178,
+        "detail": "Ubuntu and Windows jobs passed but checked out pinned baseline ddffce0ad00c321d88ae9f982ec90e98a09c2b2c / blob d438b832a965e0a600ecee85e3d532804bcc02cb. Candidate source blob bb8f99b360f393877c3515cf85b28a5a9cf7bfb0 was not tested."
+      },
+      {
+        "name": "Stage I baseline",
+        "status": "FAIL",
+        "run_id": 52540776682,
+        "detail": "Current main adapter blob 435a6ae295d0c2ed539e0881db90d4309c4499d5; 64 tests, 60 passed, 3 failed, 1 skipped."
+      },
+      {
+        "name": "Assertion wording alignment",
+        "status": "PENDING_EXACT_HEAD",
+        "detail": "Only expected error text changed in the STG1-012 and existing adapter assertions; scoring refusal implementation unchanged."
+      }
+    ],
+    "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE",
+    "candidate_test_status": "NOT_TESTED"
+  },
+  "side_effects": [
+    "No network or dataset access is added.",
+    "No real dataset files are used by Stage I.",
+    "No production writes, VERIFIED1 promotion or official benchmark score."
+  ],
+  "limitations": [
+    "DNS resolution and redirects are not performed; URL validation is structural only.",
+    "Semantic evidence adequacy and source authenticity remain NOT_TESTED.",
+    "Stateful retry/recovery idempotency STG1-014 remains NOT_TESTED.",
+    "Exact-head tests have not yet run on this candidate.",
+    "The existing conformance workflow on main is pinned to ddffce0; exact candidate testing requires owner merge of PR #212. Stage I exact-head retest requires owner merge of PR #213."
+  ],
+  "pull_request": {
+    "number": 215,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/215",
+    "state": "OPEN_DRAFT",
+    "base": "main",
+    "base_sha": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
+    "branch": "work/averitec-stage1-adapter-hardening-20261229",
+    "change_id": "CHG-073"
+  },
+  "branch_sync": {
+    "method": "NON_FORCE_TWO_PARENT_MERGE_COMMIT",
+    "main_parent_sha": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
+    "source_branch_parent_sha": "45d071942d4cef1d25e0aa255cd8d7746068e7ef",
+    "pre_merge_candidate_source_blob_sha": "bb8f99b360f393877c3515cf85b28a5a9cf7bfb0",
+    "final_branch_head_sha": "b81ef509da5de1235b4d86ea2e7b2e1ce13c77a2",
+    "qualification": "NOT_IMPLIED_BY_BRANCH_SYNC",
+    "merge_commit_sha": "b81ef509da5de1235b4d86ea2e7b2e1ce13c77a2",
+    "candidate_source_blob_sha": "bb8f99b360f393877c3515cf85b28a5a9cf7bfb0",
+    "exact_head_test_status": "PENDING"
+  },
+  "last_change_summary": "Assertion wording-only follow-up on PR #215: STG1-012 and existing adapter test now expect the current blind/test split refusal message. Scoring refusal implementation and Linux Docker --network none isolation are unchanged. Owner exception 2026-12-29 applies only to WHY/TODO companions."
+}
