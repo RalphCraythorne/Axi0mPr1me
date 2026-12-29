@@ -1132,3 +1132,43 @@ The owner instructed: “Keep action delete the rest”. PR #36 removed exactly 
 ### Limitations and disposition
 
 The original PR's failed governance check remains a historical FAIL. This follow-up provides a properly declared governance record for the retrospective correction but cannot make the already-merged PR's original check pass. The repository must continue to enforce required checks on future PRs. No runtime, security, independent-verification or production-qualification status is upgraded.
+
+ 
+## CHG-073 — AVeriTeC adapter, dataset integrity and PRIME record-bundle validation
+
+**Date:** 2026-12-29  
+**Owner:** Item 005 — change rationale and evidence register  
+**Related change:** CHG-073; cross-item implementation  
+**Linked pull requests:** #189 (Item005 central record), #197 (Item001 register), #198 (Item012 adapter), #199 (Item009 tests/CI), #200 (Item006 owner authorization)
+
+### Why
+
+The project needed a reproducible, offline evaluation boundary for AVeriTeC and FEVER 2025 formats without delegating PRIME truth/verdict authority to an external model. It also needed verifiable dataset provenance, strict handling of malformed source records, and a structural receiving check for optional PRIME ten-field evidence bundles.
+
+### Changes recorded
+
+- Added the Item012 Python AVeriTeC dataset/prediction adapter and CLI, PowerShell 7 evaluation runner, pinned train/dev downloader, operator documentation and optional PRIME ten-field record-bundle structural validator.
+- Added Item009 synthetic, negative and CLI integration tests, plus cross-platform GitHub Actions validation.
+- Added Item006 owner-authorization and Stage H execution evidence to the master TODO and capability register.
+- Updated Item001 file/branch mappings and this Item005 WHY/CHG register.
+- Kept the official dataset outside Git. CI downloaded pinned files to ephemeral runners, verified Git blob identities, byte counts and SHA-256, retained receipt-only artifacts, then removed the dataset files.
+
+### Verified evidence
+
+- GitHub Actions run 52432977002: 50/50 synthetic tests passed on Ubuntu and Windows; zero failures and zero skips.
+- Python 3.11 compile, CLI help and both CLI PRIME-bundle paths passed.
+- Both PowerShell 7 scripts parsed; downloader WhatIf passed.
+- Official 2023 dev split: 500 claims; SHA-256 499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300.
+- Official 2023 train split: 3,068 claims; SHA-256 ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c.
+- Two train-source anomalies were preserved and reported: blank question at claim index 438/question index 2; blank claim at index 1948. The blank-claim record is not scored or exported.
+- Receipt-only artifacts: Ubuntu 18107591693 (ZIP SHA-256 9644c3a6dc642dbb3e4c73b20b8c01c4a5fb1873287009d0286308fd11bde54e); Windows 18107578405 (ZIP SHA-256 ddee3966d196870b337774504b1b83224db0a467a3c582b533b80807c8da4a5a).
+
+### Limits — not promoted
+
+The ten-field bundle validator is structural only. It does not generate PRIME records, recompute canonical record hashes, verify signatures, resolve controlled registries, independently read source artifacts or authorize MODE 1. PRIME runtime prediction generation is NOT_TESTED; official AVeriTeC 2023 and FEVER 2025 scores are NOT_CALCULATED; semantic evidence adequacy is NOT_ASSESSED; VERIFIED1 and production qualification remain NOT_QUALIFIED.
+
+The published dataset licence is CC BY-NC 4.0. The owner states separate permission has been granted, but the rights-holder instrument and scope are not present in the repository and have not been independently inspected. The CI dataset run was non-commercial; commercial use is not cleared by this receipt.
+
+### Governance state
+
+The Item005 central change-control PR and linked Item001, Item006, Item009 and Item012 PRs remain open. This entry records verified adapter/data-integrity evidence only; it does not claim a merge, PRIME runtime qualification or production release.
