@@ -1,0 +1,128 @@
+{
+  "schema_id": "AXIOMPRIME-PR-CHANGE-MANIFEST",
+  "schema_version": "1.0.0",
+  "pr_manifest": true,
+  "change_id": "CHG-076",
+  "project_id": "AXIOMPRIME",
+  "title": "Update CHG-064 PR link and allocate CHG-076 to Stage I plan",
+  "working_branch": "item/005-change-and-review-control",
+  "base_commit": "4e37e07c16fee970c2f38fee3ad6ae847ee63156",
+  "declared_changed_paths": [
+    "005_CHANGE_AND_REVIEW_CONTROL/005.05_CHANGE_ID_ALLOCATION.csv",
+    "005_CHANGE_AND_REVIEW_CONTROL/005.00_PROJECT_REGISTER.json",
+    "evidence/change_control/CHG-076-item-005-allocator-update.json"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item000 files changed."
+    },
+    "001": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Item001 master file register follow-up is required for the updated 005.00, 005.05 and new 005.35 manifest."
+    },
+    "002": {
+      "status": "UPDATED",
+      "reason": "CHG-064 allocator row now links the Item002 PR #211; owner item and branch remain unchanged."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item003 files changed."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item004 files changed."
+    },
+    "005": {
+      "status": "UPDATED",
+      "reason": "Updates allocator and Item005 project register only; no ratified MSSV text is changed."
+    },
+    "006": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item006 files changed."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item007 files changed."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item008 files changed."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item009 files changed."
+    },
+    "010": {
+      "status": "UPDATED",
+      "reason": "Allocates CHG-076 to Item010 Stage I plan PR #213."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item011 files changed."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "CHG-073 allocation remains unchanged; no Item012 files changed."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item013 files changed."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item014 files changed."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item015 files changed."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item016 files changed."
+    }
+  },
+  "fixed_path_companion_items": [],
+  "validation": {
+    "status": "NOT_TESTED_ON_THIS_COMMIT",
+    "checks": [
+      {
+        "name": "Allocator uniqueness",
+        "status": "NOT_TESTED",
+        "detail": "CHG-076 was confirmed unused in main allocator before insertion."
+      },
+      {
+        "name": "CHG-064 ownership preservation",
+        "status": "NOT_TESTED",
+        "detail": "Owner Item002 and branch item/002-project-instructions are unchanged."
+      },
+      {
+        "name": "Ratified MSSV preservation",
+        "status": "NOT_TESTED",
+        "detail": "No Item005 specification text is changed."
+      }
+    ],
+    "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE"
+  },
+  "side_effects": [
+    "CHG-064 allocator row gains PR #211 link; owner Item002 remains unchanged.",
+    "CHG-076 allocated to Item010 Stage I plan PR #213.",
+    "No ratified Item005 MSSV specification text is modified."
+  ],
+  "limitations": [
+    "Item001 master file register update remains required.",
+    "PR #211 and PR #213 remain owner-merge decisions.",
+    "No Stage I tests have been executed."
+  ],
+  "file_id": "005.35",
+  "owner_item": "005",
+  "owner_branch": "item/005-change-and-review-control",
+  "pull_request": {
+    "number": null,
+    "state": "DRAFT_PENDING_OPEN",
+    "base": "main",
+    "base_sha": "4e37e07c16fee970c2f38fee3ad6ae847ee63156",
+    "branch": "item/005-change-and-review-control",
+    "change_id": "CHG-076"
+  }
+}
