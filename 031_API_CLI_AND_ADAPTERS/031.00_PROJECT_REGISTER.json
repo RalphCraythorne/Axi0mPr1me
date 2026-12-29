@@ -185,10 +185,16 @@
     {
       "file_id": "012.24",
       "path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
-      "purpose": "PowerShell 7 downloader/listing for the official FEVER 2025 AVeriTeC Google Drive folder; pinned gdown 7.0.1; optionally downloads only a selected blind-test JSON/JSONL file; knowledge-store archives remain inventory-only.",
-      "status": "IMPLEMENTATION_CANDIDATE_CROSS_PLATFORM_VERIFIED",
+      "purpose": "PR206 hardened PowerShell 7 downloader candidate; stricter file classification, selected-file checks, HTTPS Google Drive host validation and atomic publication. NOT_TESTED.",
+      "status": "PR206_DRAFT_CANDIDATE_NOT_TESTED; BASELINE_MAIN_VERIFIED",
       "path_exception": false,
-      "blob_sha": "d438b832a965e0a600ecee85e3d532804bcc02cb"
+      "blob_sha": "ab614ba21cc6b9978b9cc764d44845b6aecc5057",
+      "previous_verified_blob_sha": "d438b832a965e0a600ecee85e3d532804bcc02cb",
+      "previous_verified_status": "IMPLEMENTATION_CANDIDATE_CROSS_PLATFORM_VERIFIED",
+      "candidate_pr": 206,
+      "candidate_branch": "work/averitec-2025-drive-downloader-fix-20261229",
+      "candidate_source_head": "65ae86b851771ed0ce8135e31fa6640a604753b2",
+      "candidate_test_status": "NOT_TESTED"
     }
   ],
   "cross_item_tests": [
@@ -207,9 +213,9 @@
     "AVeriTeC dataset use is CC BY-NC 4.0 non-commercial only unless separate permission is obtained.",
     "Dataset, manifest, predictions and receipts must remain outside the Git working tree."
   ],
-  "status": "PARTIAL — AVeriTeC 2023 train/dev and FEVER 2025 blind-test data integrity, plus 50 synthetic tests, pass on Ubuntu and Windows. PRIME-generated prediction integration, official benchmark scoring and production qualification remain NOT_DONE.",
+  "status": "PARTIAL — merged PR204 downloader baseline, AVeriTeC train/dev integrity and 50 synthetic adapter tests remain PASS on Ubuntu and Windows. PR206 hardened downloader candidate is NOT_TESTED. PRIME prediction generation, official benchmark scores and production qualification remain NOT_DONE.",
   "last_change_id": "CHG-073",
-  "last_change_summary": "Cross-platform conformance run 52435523173 passed on Ubuntu and Windows: 50 tests, 2023 train/dev integrity, official FEVER 2025 Drive download/schema validation, PowerShell 7 parser/WhatIf; knowledge-store ZIP not downloaded.",
+  "last_change_summary": "PR206 candidate against main 4e37e07c16fee970c2f38fee3ad6ae847ee63156; prior verified baseline d438b832a965e0a600ecee85e3d532804bcc02cb retained; candidate blob ab614ba21cc6b9978b9cc764d44845b6aecc5057 remains NOT_TESTED.",
   "integration_capabilities": {
     "dataset_adapter": "PASS",
     "prediction_input": "PASS",

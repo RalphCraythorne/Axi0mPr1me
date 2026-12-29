@@ -14,7 +14,7 @@
 # IMPLEMENTATION_SCOPE: DATA_ACQUISITION_ONLY; official Drive folder listing and optional single-file download; no inference, knowledge-store download, production writes or VERIFIED1 promotion
 # INPUTS/OUTPUTS: Official FEVER 2025 Google Drive folder, destination outside repository, folder listing and sidecar receipt.
 # SECURITY: Uses pinned gdown 7.0.1 CLI supplied by the isolated workflow; no credentials, remote script execution, archive extraction or repository writes.
-# RIGHTS: CC BY-NC 4.0 non-commercial acceptance required. Owner separately asserts additional permission; permission instrument is not included or independently inspected.
+# RIGHTS: Acquired under owner non-commercial approval; dataset terms NOT_VERIFIED; no redistribution; no dataset copies committed.
 # POWERSHELL: 7+
 # CREATED: 2026-12-29; Africa/Johannesburg.
 # VALIDATION: Parser, WhatIf, folder listing, exact test-file selection, download hash and strict JSONL validation required on Windows and Ubuntu.
@@ -49,7 +49,8 @@ if (-not $AcceptNonCommercialLicense) {
 
 $folderId = '1DzcJogH3592Ibv19uFWUI84FpbL7NCcC'
 $folderUrl = "https://drive.google.com/drive/folders/$folderId"
-$license = 'CC-BY-NC-4.0'
+$reportedTerms = 'CC-BY-NC-4.0_REPORTED_NOT_VERIFIED'
+$datasetTermsVerification = 'NOT_VERIFIED'
 $requiredGdownVersion = '7.0.1'
 $repoRoot = [System.IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
 $targetFull = [System.IO.Path]::GetFullPath($Destination)
@@ -122,7 +123,7 @@ try {
             url = $itemUrl
             file_id = $itemId
             extension = [System.IO.Path]::GetExtension($itemPath).ToLowerInvariant()
-            classification = if ([System.IO.Path]::GetExtension($itemPath).ToLowerInvariant() -in @('.jsonl', '.json')) { 'JSON_CANDIDATE' } elseif ($itemPath -match '(?i)knowledge|document|corpus|store|zip|tar') { 'KNOWLEDGE_STORE_OR_ARCHIVE_CANDIDATE' } else { 'OTHER' }
+            classification = if ($itemPath -match '(?i)knowledge|document|corpus|store|zip|tar') { 'KNOWLEDGE_STORE_OR_ARCHIVE_CANDIDATE' } elseif ([System.IO.Path]::GetExtension($itemPath).ToLowerInvariant() -in @('.jsonl', '.json')) { 'JSON_CANDIDATE' } else { 'OTHER' }
         }
     })
 
@@ -137,8 +138,8 @@ try {
             if (-not $selected) {
                 throw "Requested Drive file ID was not present in the official folder listing: $FileId"
             }
-            if ($selected.extension -notin @('.jsonl', '.json')) {
-                throw "Refusing to download non-JSON test data: $($selected.path)"
+            if ($selected.classification -ne 'JSON_CANDIDATE' -or $selected.extension -notin @('.jsonl', '.json') -or $selected.path -notmatch '(?i)test|claim|averitec') {
+                throw "Refusing to download a file not classified as the test JSON/JSONL candidate: $($selected.path)"
             }
         }
         else {
@@ -151,25 +152,27 @@ try {
         if (-not $selected.file_id) {
             throw "Selected Drive item has no extractable file ID: $($selected.path)"
         }
+        $selectedUri = $null
+        if (-not [uri]::TryCreate([string]$selected.url, [System.UriKind]::Absolute, [ref]$selectedUri)) {
+            throw "Selected Drive item URL is not an absolute URI: $($selected.path)"
+        }
+        if ($selectedUri.Scheme -ne 'https' -or $selectedUri.Host -notin @('drive.google.com', 'docs.google.com')) {
+            throw "Refusing non-Google-Drive or non-HTTPS source URL: $($selected.url)"
+        }
 
-        $downloadUrl = "https://drive.google.com/uc?id=$($selected.file_id)"
-        $downloadOutput = & $gdown.Source $downloadUrl -O $tempData --no-cookies --retries 3 2>&1
-        $downloadExitCode = $LASTEXITCODE
-        if ($downloadExitCode -ne 0) {
-            $diagnostic = ($downloadOutput | Select-Object -Last 20) -join [Environment]::NewLine
-            throw "gdown file download failed with exit code $downloadExitCode. $diagnostic"
+        & $gdown.Source $selected.url -O $tempData --quiet --retries 3
+        if ($LASTEXITCODE -ne 0) {
+            throw "gdown file download failed with exit code $LASTEXITCODE."
         }
-        $downloadFile = [System.IO.FileInfo]::new($tempData)
-        if (-not $downloadFile.Exists) {
-            $diagnostic = ($downloadOutput | Select-Object -Last 20) -join [Environment]::NewLine
-            throw "gdown returned exit code 0 but did not create the temporary dataset file. $diagnostic"
+        if (-not (Test-Path -LiteralPath $tempData -PathType Leaf)) {
+            throw 'gdown reported success but did not create the temporary dataset file.'
         }
-        $downloadSize = $downloadFile.Length
+        $downloadSize = (Get-Item -LiteralPath $tempData).Length
         if ($downloadSize -le 0 -or $downloadSize -gt $MaximumBytes) {
             throw "Downloaded test file size is outside the permitted range: $downloadSize bytes."
         }
         $sha256 = (Get-FileHash -LiteralPath $tempData -Algorithm SHA256).Hash.ToLowerInvariant()
-        Move-Item -LiteralPath $tempData -Destination $targetFull
+        [System.IO.File]::Move($tempData, $targetFull)
         $publishedData = $true
         $dataStatus = 'DOWNLOADED_SHA256_RECORDED_SOURCE_CHECKSUM_NOT_AVAILABLE'
     }
@@ -207,10 +210,12 @@ try {
         status = $dataStatus
         sha256 = $sha256
         size_bytes = $downloadSize
-        license = $license
-        noncommercial_acceptance = $true
-        owner_separately_granted_permission = 'ASSERTED_BY_OWNER; INSTRUMENT_NOT_INDEPENDENTLY_INSPECTED'
-        commercial_use = 'NOT_CLEARED_BY_THIS_RECEIPT'
+        reported_license_terms = $reportedTerms
+        dataset_terms_verification = $datasetTermsVerification
+        owner_approval = 'OWNER_NONCOMMERCIAL_APPROVAL'
+        redistribution = 'PROHIBITED'
+        dataset_copies_committed = $false
+        commercial_use = 'NOT_AUTHORIZED'
         execution = 'DATA_ACQUISITION_ONLY; NO_PRIME_CLAIM_INFERENCE_OR_PREDICTION'
         test_json_candidate_count = $candidates.Count
         knowledge_store_candidate_count = @($items | Where-Object { $_.classification -eq 'KNOWLEDGE_STORE_OR_ARCHIVE_CANDIDATE' }).Count
@@ -221,9 +226,9 @@ try {
     $manifestJson = $manifest | ConvertTo-Json -Depth 12
     [System.IO.File]::WriteAllText($tempManifest, $manifestJson + [Environment]::NewLine, [System.Text.UTF8Encoding]::new($false))
 
-    Move-Item -LiteralPath $tempListing -Destination $listingPath
+    [System.IO.File]::Move($tempListing, $listingPath)
     $publishedListing = $true
-    Move-Item -LiteralPath $tempManifest -Destination $manifestPath
+    [System.IO.File]::Move($tempManifest, $manifestPath)
     $publishedManifest = $true
 
     [pscustomobject]@{
@@ -237,8 +242,11 @@ try {
         SelectedFileId = if ($selected) { $selected.file_id } else { $null }
         SHA256 = $sha256
         SizeBytes = $downloadSize
-        License = $license
-        CommercialUse = 'NOT_CLEARED'
+        DatasetTermsVerification = $datasetTermsVerification
+        OwnerApproval = 'OWNER_NONCOMMERCIAL_APPROVAL'
+        Redistribution = 'PROHIBITED'
+        DatasetCopiesCommitted = $false
+        CommercialUse = 'NOT_AUTHORIZED'
     } | ConvertTo-Json -Depth 8
 }
 catch {

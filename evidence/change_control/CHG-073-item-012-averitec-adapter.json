@@ -5,9 +5,11 @@
   "change_id": "CHG-073",
   "project_id": "AXIOMPRIME",
   "title": "Add isolated AVeriTeC evaluation adapter and PowerShell runner",
-  "working_branch": "item/012-input-reasoning-workbench",
-  "base_commit": "858b70f250e1da731d749a8a1cbddb606412c673",
+  "working_branch": "work/averitec-2025-drive-downloader-fix-20261229",
+  "base_commit": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
   "declared_changed_paths": [
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json",
+    "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json",
     "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md",
     "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
     "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json",
@@ -20,7 +22,7 @@
     },
     "001": {
       "status": "UPDATED",
-      "reason": "Item001 PR #197 is merged on main as 858b70f250e1da731d749a8a1cbddb606412c673; file ID 012.24 is allocated."
+      "reason": "Item001.02/.03 refreshed against main 4e37e07c16fee970c2f38fee3ad6ae847ee63156: 224 blobs, 105 refs; Item015 file ID 015.02 is authoritative and 039.58 is alias; legacy 030 folder kept."
     },
     "002": {
       "status": "NOT_AFFECTED",
@@ -64,7 +66,7 @@
     },
     "012": {
       "status": "UPDATED",
-      "reason": "Adds the isolated evaluation-only adapter, CLI, PowerShell runner, operator documentation and Item012 register correction."
+      "reason": "PR #206 remains an open draft sub-PR of CHG-073. Its hardened downloader candidate is distinct and NOT_TESTED; merged PR204 baseline evidence remains PASS."
     },
     "013": {
       "status": "NOT_AFFECTED",
@@ -163,7 +165,7 @@
     ]
   },
   "validation": {
-    "status": "PASS_DATA_ACQUISITION_AND_CROSS_PLATFORM_CONFORMANCE; PRIME_RUNTIME_INTEGRATION_PENDING",
+    "status": "BASELINE_PASS; PR206_CANDIDATE_NOT_TESTED; PRIME_RUNTIME_INTEGRATION_PENDING",
     "checks": [
       {
         "name": "Python compile",
@@ -251,7 +253,7 @@
         "detail": "Dataset integrity and synthetic tests do not satisfy PRIME's seven promotion gates."
       }
     ],
-    "follow_up": "Header-only source revision is included in this commit and will be tested on its exact resulting source commit before changing the overall adapter status to PASS.",
+    "follow_up": "PR #206 remains an open draft sub-PR under CHG-073. Run exact-head tests on this candidate before any status promotion.",
     "latest_run": {
       "id": 52432977002,
       "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432977002",
@@ -263,6 +265,18 @@
         "windows": "PASS"
       },
       "bundle_validator": "PASS_STRUCTURAL_ONLY"
+    },
+    "pr206_candidate": {
+      "status": "NOT_TESTED",
+      "pull_request": 206,
+      "branch": "work/averitec-2025-drive-downloader-fix-20261229",
+      "source_head_sha": "65ae86b851771ed0ce8135e31fa6640a604753b2",
+      "baseline_script_blob_sha": "d438b832a965e0a600ecee85e3d532804bcc02cb",
+      "candidate_script_blob_sha": "ba0e334883bf6a6957dbea2ada02ffe60db6312c",
+      "exact_head_tests": "NOT_TESTED",
+      "note": "Prior PR204 workflow 52435523173 does not qualify this candidate.",
+      "candidate_head_sha": "121f9466eb0935e2970d9fbdae7101db86e9dd33",
+      "baseline_status": "PASS_PREVIOUS_RUN_52435523173; DOES_NOT_QUALIFY_CANDIDATE"
     }
   },
   "side_effects": [
@@ -291,8 +305,13 @@
   "rights_authority": {
     "owner_statement": "Owner explicitly authorized execution, download, testing and use on 2026-12-29, and stated that separate licence permissions have been granted.",
     "permission_instrument": "NOT_SUPPLIED_OR_INDEPENDENTLY_INSPECTED_IN_THIS_REPOSITORY",
-    "published_license": "CC-BY-NC-4.0",
-    "runtime_policy": "Proceed with the dataset under its published non-commercial permission; record the separate permission as owner-asserted. Do not claim commercial clearance until the grant instrument, grantor, scope and term are inspected."
+    "published_license": "NOT_VERIFIED",
+    "runtime_policy": "Proceed with the dataset under its published non-commercial permission; record the separate permission as owner-asserted. Do not claim commercial clearance until the grant instrument, grantor, scope and term are inspected.",
+    "owner_approval": "OWNER_NONCOMMERCIAL_APPROVAL",
+    "dataset_terms_verification": "NOT_VERIFIED",
+    "redistribution": "PROHIBITED",
+    "dataset_copies_committed": false,
+    "required_dataset_wording": "acquired under owner non-commercial approval; dataset terms NOT_VERIFIED; no redistribution; no dataset copies committed"
   },
   "format_support": [
     "Original AVeriTeC 2023 JSON with nested questions/answers.",
@@ -342,7 +361,7 @@
       "windows": "1d250082e7e25e695da90bfcdfd2342c018e2295f0fcd8ff6908e29a7c81f174"
     }
   },
-  "candidate_branch_head": "ddffce0ad00c321d88ae9f982ec90e98a09c2b2c",
+  "candidate_branch_head": "ddf489869c2eac05472a369e1538a07b5cdc3f22",
   "source_blob_readback": {
     "src/axiompr1me/averitec.py": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
     "src/axiompr1me/averitec_cli.py": "e36a12a0aa9f3e17a98ce36f22c5c9fd192557b6",
@@ -350,9 +369,9 @@
     "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md": "b05ea19b38144164c7ac6946400229bb2b8c37a1",
     "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1": "ed1cc24b10e4993b2bce199086a66d10a2d05f3a",
     "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json": "1d5b4a7312bbc809e584438c87c6b9eb0b811f52",
-    "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1": "d438b832a965e0a600ecee85e3d532804bcc02cb"
+    "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1": "28869bfc961ae27c90d1e930932471bae63564d6"
   },
-  "manifest_self_reference_note": "candidate_branch_head and tested_source_commit identify the exact Item012 source code commit ddffce0. The subsequent README/register/manifest commits are metadata-only and preserve the tested script blob SHA d438b832. Final Item012 branch head is read back after this manifest update.",
+  "manifest_self_reference_note": "candidate_branch_head identifies the exact pre-sync source branch head; candidate_blob_sha identifies the exact downloader source blob. The final two-parent merge commit and final branch head are recorded in branch_sync and the PR body. Baseline workflow results remain separately labelled and do not qualify this candidate.",
   "tested_source_commit": "ddffce0ad00c321d88ae9f982ec90e98a09c2b2c",
   "runtime_integration_status": {
     "canonical_prime_entrypoint": "NOT_FOUND_IN_CURRENT_MAIN_TREE",
@@ -363,7 +382,7 @@
     "legacy_traxiom_ollama_verifier": "NOT_REUSED; external LLM stance generation conflicts with PRIME truth-authority boundary"
   },
   "tested_source_blob_sha": "d438b832a965e0a600ecee85e3d532804bcc02cb",
-  "last_change_summary": "Recorded exact cross-platform pass for 50 tests, AVeriTeC 2023 train/dev integrity, official FEVER 2025 Drive download/schema validation and receipt-only artifact retention; knowledge-store ZIP was not downloaded.",
+  "last_change_summary": "Merged current main into the downloader candidate branch using a normal non-force two-parent commit. Candidate downloader identity is bound to its current PR branch blob; exact-head Windows and Ubuntu checks remain pending. Historical baseline results are not reused as candidate evidence.",
   "dataset_2025_download": {
     "script_file_id": "012.24",
     "script_path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
@@ -373,7 +392,7 @@
     "source_file_id": "1nmFqCWJ--bXCgmV0aVU9H6JuOZsDWPaW",
     "source_file_name": "test_2025.json",
     "gdown_version": "7.0.1",
-    "status": "PASS_BOTH_PLATFORMS",
+    "status": "ACQUIRED_UNDER_OWNER_NONCOMMERCIAL_APPROVAL",
     "claim_count": 1000,
     "claim_ids_unique": true,
     "label_presence": "ALL_UNLABELLED",
@@ -383,10 +402,16 @@
     "source_checksum_status": "NOT_PUBLISHED_IN_FOLDER_LISTING; LOCAL_SHA256_RECORDED",
     "knowledge_store_candidate_file_id": "1XhoVymkmEaHynTlXHxlgA057ib8V5Hp-",
     "knowledge_store_download_status": "NOT_DOWNLOADED",
-    "license": "CC-BY-NC-4.0",
+    "license": "NOT_VERIFIED",
     "noncommercial_acceptance": true,
     "commercial_use": "NOT_CLEARED",
-    "owner_separate_permission": "ASSERTED; INSTRUMENT_NOT_INDEPENDENTLY_INSPECTED"
+    "owner_separate_permission": "ASSERTED; INSTRUMENT_NOT_INDEPENDENTLY_INSPECTED",
+    "dataset_terms_verification": "NOT_VERIFIED",
+    "owner_approval": "OWNER_NONCOMMERCIAL_APPROVAL",
+    "redistribution": "PROHIBITED",
+    "dataset_copies_committed": false,
+    "reported_license_terms": "CC-BY-NC-4.0_REPORTED_NOT_VERIFIED",
+    "owner_required_wording": "acquired under owner non-commercial approval; dataset terms NOT_VERIFIED; no redistribution; no dataset copies committed"
   },
   "follow_up": "Merge Item012 and Item009 changes, then separately integrate the adapter with actual PRIME-generated predictions and the canonical PRIME record path without changing PRIME reasoning or verdict authority. Calculate official scores only through an approved official scorer route. No VERIFIED1 promotion or production qualification is claimed.",
   "external_data_sources": [
@@ -394,11 +419,17 @@
       "dataset": "FEVER 8 Shared Task 2025 AVeriTeC blind test data",
       "source_url": "https://drive.google.com/drive/folders/1DzcJogH3592Ibv19uFWUI84FpbL7NCcC",
       "source_type": "OFFICIAL_TASK_PAGE_LINKED_GOOGLE_DRIVE_FOLDER",
-      "source_file": "NOT_YET_IDENTIFIED_FROM_FOLDER_LISTING",
+      "source_file": "test_2025.json",
       "acquisition_tool": "gdown==7.0.1",
-      "data_download_status": "NOT_TESTED",
+      "data_download_status": "ACQUIRED_UNDER_OWNER_NONCOMMERCIAL_APPROVAL",
       "knowledge_store_status": "NOT_DOWNLOADED; FOLDER_LISTING_ONLY",
-      "source_checksum_status": "NOT_PUBLISHED_IN_FOLDER_LISTING; LOCAL_SHA256_TO_BE_RECORDED"
+      "source_checksum_status": "NOT_PUBLISHED_IN_FOLDER_LISTING; LOCAL_SHA256_TO_BE_RECORDED",
+      "source_file_id": "1nmFqCWJ--bXCgmV0aVU9H6JuOZsDWPaW",
+      "sha256": "d442cfaa65a68528c38fc932ca718ea2f176fea96ccff2f7260a921893430b19",
+      "dataset_terms_verification": "NOT_VERIFIED",
+      "redistribution": "PROHIBITED",
+      "dataset_copies_committed": false,
+      "owner_required_wording": "acquired under owner non-commercial approval; dataset terms NOT_VERIFIED; no redistribution; no dataset copies committed"
     }
   ],
   "ci_evidence": {
@@ -429,5 +460,29 @@
       }
     ]
   },
-  "manifest_parent_commit": "6d9506502dceb74d7c2fe338296954ab8d110801"
+  "manifest_parent_commit": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
+  "pr206_candidate": {
+    "pull_request_number": 206,
+    "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/206",
+    "state": "OPEN_DRAFT",
+    "draft": true,
+    "branch": "work/averitec-2025-drive-downloader-fix-20261229",
+    "source_head_sha": "ddf489869c2eac05472a369e1538a07b5cdc3f22",
+    "candidate_blob_sha": "28869bfc961ae27c90d1e930932471bae63564d6",
+    "baseline_verified_blob_sha": "d438b832a965e0a600ecee85e3d532804bcc02cb",
+    "status": "NOT_TESTED",
+    "baseline_status": "PASS_PREVIOUS_RUN_52435523173; DOES_NOT_QUALIFY_THIS_CANDIDATE"
+  },
+  "branch_sync": {
+    "method": "NON_FORCE_TWO_PARENT_MERGE_COMMIT",
+    "main_parent_sha": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
+    "source_branch_parent_sha": "ddf489869c2eac05472a369e1538a07b5cdc3f22",
+    "merge_base_sha": "4e37e07c16fee970c2f38fee3ad6ae847ee63156",
+    "candidate_downloader_path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
+    "candidate_downloader_blob_sha": "28869bfc961ae27c90d1e930932471bae63564d6",
+    "final_branch_head_sha": "RECORDED_IN_PR_BODY_AFTER_PUSH",
+    "merge_commit_sha": "TO_BE_RECORDED_AFTER_PUSH",
+    "exact_candidate_tests": "PENDING",
+    "qualification": "NOT_IMPLIED_BY_BRANCH_SYNC"
+  }
 }
