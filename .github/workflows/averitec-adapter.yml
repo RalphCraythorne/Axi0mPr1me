@@ -1,0 +1,318 @@
+# FILE ID: 009.34 — reserved in Item001 register PR #197; pending merge.
+# OWNER: Item 009 — item/009-semantic-tester
+# PURPOSE: Reproducible synthetic tests, PowerShell checks and pinned AVeriTeC 2023/FEVER 2025 dataset validation.
+# SPECIFICATION AUTHORITY: Item003.01 MSSV V2.0.0
+# MSSV_DOCUMENT: 003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md
+# MSSV_VERSION: V2.0.0
+# MSSV_STATUS: OWNER-RATIFIED
+# MSSV_SOURCE_REF: main
+# MSSV_SOURCE_BLOB: 8a8092832c03beede824cbdabad4cafe354cb560
+# MSSV_REQUIREMENTS: REQ-0065; REQ-0066; REQ-0069
+# COMPONENT_ID_AND_RESPONSIBILITY: AVERITEC-ADAPTER-CI — Item009; synthetic conformance and dataset integrity tests only.
+# IMPLEMENTATION_SCOPE: TEST_ONLY; no PRIME truth decisions, no external model calls, no production ledger writes or VERIFIED1 promotion.
+# SECURITY: Public pinned dataset files only; no credentials, package installation, archive extraction or model calls. Dataset copies are ephemeral; receipts only are retained.
+name: AVeriTeC adapter conformance
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "src/axiompr1me/averitec.py"
+      - "src/axiompr1me/averitec_cli.py"
+      - "tests/test_averitec_adapter.py"
+      - "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1"
+      - "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1"
+      - "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1"
+      - ".github/workflows/averitec-adapter.yml"
+  push:
+    branches: [main]
+    paths:
+      - "src/axiompr1me/averitec.py"
+      - "src/axiompr1me/averitec_cli.py"
+      - "tests/test_averitec_adapter.py"
+      - "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1"
+      - "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1"
+      - "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1"
+      - ".github/workflows/averitec-adapter.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: averitec-adapter-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  synthetic-tests:
+    name: Adapter conformance (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - name: Checkout Item009 tests and workflow
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Checkout exact Item012 implementation dependency
+        uses: actions/checkout@v4
+        with:
+          ref: ddffce0ad00c321d88ae9f982ec90e98a09c2b2c
+          path: .averitec-item012
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Compile exact Item012 source and Item009 tests
+        run: python -B -m compileall -q .averitec-item012/src tests
+
+      - name: Run isolated synthetic unit tests
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/src')
+          $env:PYTHONDONTWRITEBYTECODE = '1'
+          $env:PYTHONNOUSERSITE = '1'
+          python -B -m unittest discover -s tests -p test_averitec_adapter.py -v
+          if ($LASTEXITCODE -ne 0) { throw "AVeriTeC synthetic unit suite failed: $LASTEXITCODE" }
+
+      - name: Validate CLI entry point
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/src')
+          python -B -m axiompr1me.averitec_cli --help
+          if ($LASTEXITCODE -ne 0) { throw "AVeriTeC CLI help failed: $LASTEXITCODE" }
+          $evaluateHelp = python -B -m axiompr1me.averitec_cli evaluate --help
+          if ($LASTEXITCODE -ne 0 -or ($evaluateHelp -join [Environment]::NewLine) -notmatch '--prime-record-bundle') { throw 'Evaluate CLI help is missing --prime-record-bundle.' }
+          $exportHelp = python -B -m axiompr1me.averitec_cli export-2025 --help
+          if ($LASTEXITCODE -ne 0 -or ($exportHelp -join [Environment]::NewLine) -notmatch '--prime-record-bundle') { throw 'Export CLI help is missing --prime-record-bundle.' }
+
+      - name: Parse PowerShell 7 scripts and verify WhatIf
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $scripts = @(
+            '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1',
+            '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1',
+            '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1'
+          )
+          foreach ($relative in $scripts) {
+            $script = Join-Path $env:GITHUB_WORKSPACE $relative
+            $tokens = $null
+            $errors = $null
+            [System.Management.Automation.Language.Parser]::ParseFile($script, [ref]$tokens, [ref]$errors) | Out-Null
+            if ($errors.Count -gt 0) {
+              $errors | ForEach-Object { Write-Error "$relative : $($_.Message)" }
+              throw "PowerShell parser rejected $relative."
+            }
+            Write-Output "AVERITEC_POWERSHELL_PARSE_PASS=$relative"
+          }
+          $downloadScript = Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1'
+          $whatIfTarget = Join-Path $env:RUNNER_TEMP 'averitec-whatif-dev.json'
+          & $downloadScript -Split dev -Destination $whatIfTarget -AcceptNonCommercialLicense -WhatIf
+          if (Test-Path -LiteralPath $whatIfTarget) { throw 'AVeriTeC 2023 downloader WhatIf created a dataset file.' }
+          $download2025Script = Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1'
+          $whatIf2025Target = Join-Path $env:RUNNER_TEMP 'averitec-test-2025-whatif.json'
+          & $download2025Script -Destination $whatIf2025Target -AcceptNonCommercialLicense -ListOnly -WhatIf
+          if (Test-Path -LiteralPath $whatIf2025Target) { throw 'FEVER 2025 downloader WhatIf created a dataset file.' }
+          Write-Output 'AVERITEC_DOWNLOADER_WHATIF=PASS'
+
+      - name: Download and validate pinned official AVeriTeC 2023 train/dev splits
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/src')
+          $downloadScript = Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1'
+          $datasetPath = Join-Path $env:RUNNER_TEMP 'averitec-dev.json'
+          $downloadReceipt = "$datasetPath.manifest.json"
+          $adapterManifest = Join-Path $env:RUNNER_TEMP 'averitec-dev.adapter-manifest.json'
+          & $downloadScript -Split dev -Destination $datasetPath -AcceptNonCommercialLicense
+          if (-not (Test-Path -LiteralPath $datasetPath -PathType Leaf)) { throw 'Pinned AVeriTeC dev dataset was not downloaded.' }
+          $download = Get-Content -LiteralPath $downloadReceipt -Raw | ConvertFrom-Json
+          $expectedSourceVerification = 'SOURCE_COMMIT_PINNED; FILE_GIT_BLOB_SHA1_VERIFIED; COMMIT_SIGNATURE_NOT_VERIFIED'
+          if ($download.execution -ne 'DATA_DOWNLOAD_ONLY; NO_PRIME_CLAIM_INFERENCE_OR_PREDICTION') { throw 'Dev receipt execution scope is incorrect.' }
+          if ($download.source_commit_verification -ne $expectedSourceVerification) { throw 'Dev source-commit verification boundary is incorrect.' }
+          if ($download.commercial_use -ne 'NOT_CLEARED_BY_THIS_RECEIPT') { throw 'Dev receipt must not imply commercial-use clearance.' }
+          $actualSha256 = (Get-FileHash -LiteralPath $datasetPath -Algorithm SHA256).Hash.ToLowerInvariant()
+          if ($download.source_git_blob_sha1 -ne '40974243267f395dc583d805d10f043812419249') { throw 'Dev downloader receipt Git blob SHA-1 mismatch.' }
+          if ($download.sha256 -ne $actualSha256) { throw 'Dev downloader receipt SHA-256 mismatch.' }
+          if ($download.size_bytes -ne 1785475) { throw 'Dev downloader receipt size mismatch.' }
+          python -B -m axiompr1me.averitec_cli create-manifest --dataset $datasetPath --output $adapterManifest --split dev --dataset-release 'AVeriTeC-2023@7c62d1ec8df3fb560d6efe2b85fa191135636f81' --source-commit '7c62d1ec8df3fb560d6efe2b85fa191135636f81' --accept-noncommercial-license
+          if ($LASTEXITCODE -ne 0) { throw "Dev manifest creation failed: $LASTEXITCODE" }
+          $validationOutput = python -B -m axiompr1me.averitec_cli validate --dataset $datasetPath --manifest $adapterManifest --accept-noncommercial-license
+          if ($LASTEXITCODE -ne 0) { throw "Dev dataset validation failed: $LASTEXITCODE" }
+          $validation = $validationOutput | ConvertFrom-Json
+          if ($validation.claim_count -ne 500) { throw "Expected 500 dev claims; received $($validation.claim_count)." }
+          if ($validation.status -ne 'PASS_DATASET_INTEGRITY_AND_RIGHTS_METADATA') { throw 'Dev dataset validation did not return PASS.' }
+          Write-Output "AVERITEC_2023_DEV_CLAIMS=$($validation.claim_count)"
+          Write-Output "AVERITEC_2023_DEV_SHA256=$actualSha256"
+
+          $trainPath = Join-Path $env:RUNNER_TEMP 'averitec-train.json'
+          $trainReceipt = "$trainPath.manifest.json"
+          $trainAdapterManifest = Join-Path $env:RUNNER_TEMP 'averitec-train.adapter-manifest.json'
+          & $downloadScript -Split train -Destination $trainPath -AcceptNonCommercialLicense
+          if (-not (Test-Path -LiteralPath $trainPath -PathType Leaf)) { throw 'Pinned AVeriTeC train dataset was not downloaded.' }
+          $trainDownload = Get-Content -LiteralPath $trainReceipt -Raw | ConvertFrom-Json
+          if ($trainDownload.execution -ne 'DATA_DOWNLOAD_ONLY; NO_PRIME_CLAIM_INFERENCE_OR_PREDICTION') { throw 'Train receipt execution scope is incorrect.' }
+          if ($trainDownload.source_commit_verification -ne $expectedSourceVerification) { throw 'Train source-commit verification boundary is incorrect.' }
+          if ($trainDownload.commercial_use -ne 'NOT_CLEARED_BY_THIS_RECEIPT') { throw 'Train receipt must not imply commercial-use clearance.' }
+          $trainSha256 = (Get-FileHash -LiteralPath $trainPath -Algorithm SHA256).Hash.ToLowerInvariant()
+          if ($trainDownload.source_git_blob_sha1 -ne '0f190e115cf2ee23416e8a539c8d6ac043d7cc83') { throw 'Train Git blob SHA-1 mismatch.' }
+          if ($trainDownload.sha256 -ne $trainSha256) { throw 'Train receipt SHA-256 mismatch.' }
+          if ($trainDownload.size_bytes -ne 10184813) { throw 'Train receipt size mismatch.' }
+          python -B -m axiompr1me.averitec_cli create-manifest --dataset $trainPath --output $trainAdapterManifest --split train --dataset-release 'AVeriTeC-2023@7c62d1ec8df3fb560d6efe2b85fa191135636f81' --source-commit '7c62d1ec8df3fb560d6efe2b85fa191135636f81' --accept-noncommercial-license
+          if ($LASTEXITCODE -ne 0) { throw "Train manifest creation failed: $LASTEXITCODE" }
+          $trainValidationOutput = python -B -m axiompr1me.averitec_cli validate --dataset $trainPath --manifest $trainAdapterManifest --accept-noncommercial-license
+          if ($LASTEXITCODE -ne 0) { throw "Train dataset validation failed: $LASTEXITCODE" }
+          $trainValidation = $trainValidationOutput | ConvertFrom-Json
+          if ($trainValidation.claim_count -ne 3068) { throw "Expected 3068 train claims; received $($trainValidation.claim_count)." }
+          if ($trainValidation.data_quality_warning_count -ne 2) { throw "Expected two documented source warnings; received $($trainValidation.data_quality_warning_count)." }
+          $expectedWarnings = @('BLANK_CLAIM_TEXT:claim_index=1948', 'BLANK_QUESTION_TEXT:claim_index=438:question_index=2')
+          foreach ($warning in $expectedWarnings) {
+            if (@($trainValidation.data_quality_warnings) -notcontains $warning) { throw "Expected source warning missing: $warning" }
+          }
+          if ($trainValidation.status -ne 'PASS_DATASET_INTEGRITY_AND_RIGHTS_METADATA') { throw 'Train dataset validation did not return PASS.' }
+          Write-Output "AVERITEC_2023_TRAIN_CLAIMS=$($trainValidation.claim_count)"
+          Write-Output "AVERITEC_2023_TRAIN_SHA256=$trainSha256"
+          Write-Output "AVERITEC_2023_TRAIN_WARNINGS=$($trainValidation.data_quality_warning_count)"
+
+      - name: Download and validate official FEVER 2025 blind test JSON (non-commercial)
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          python -m pip install --disable-pip-version-check --no-input 'gdown==7.0.1'
+          if ($LASTEXITCODE -ne 0) { throw "gdown installation failed: $LASTEXITCODE" }
+          $packageInfo = python -c "import importlib.metadata as m; print(m.version('gdown')); print(m.metadata('gdown').get('License', ''))"
+          if ($LASTEXITCODE -ne 0) { throw 'Unable to read gdown package metadata.' }
+          if (($packageInfo -join ' ') -notmatch '7\.0\.1') { throw "Unexpected gdown package version: $($packageInfo -join ' ')" }
+          if (($packageInfo -join ' ') -notmatch 'MIT') { throw "Unexpected gdown package licence: $($packageInfo -join ' ')" }
+          python -m pip show gdown | Set-Content -LiteralPath (Join-Path $env:RUNNER_TEMP 'averitec-2025-gdown-pip-show.txt')
+          $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/src')
+          $download2025Script = Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1'
+          $datasetPath = Join-Path $env:RUNNER_TEMP 'averitec-test-2025.json'
+          $downloadReceipt = "$datasetPath.manifest.json"
+          $listingPath = "$datasetPath.folder-listing.json"
+          $adapterReceipt = Join-Path $env:RUNNER_TEMP 'averitec-test-2025.adapter-manifest.json'
+          & $download2025Script -Destination $datasetPath -AcceptNonCommercialLicense -Download -FileId '1nmFqCWJ--bXCgmV0aVU9H6JuOZsDWPaW'
+          if ($LASTEXITCODE -ne 0) { throw "FEVER 2025 test data download failed: $LASTEXITCODE" }
+          if (-not (Test-Path -LiteralPath $datasetPath -PathType Leaf)) { throw 'FEVER 2025 test dataset was not downloaded.' }
+          foreach ($receiptPath in @($downloadReceipt, $listingPath)) {
+            if (-not (Test-Path -LiteralPath $receiptPath -PathType Leaf)) { throw "Expected FEVER 2025 receipt missing: $receiptPath" }
+          }
+          $download = Get-Content -LiteralPath $downloadReceipt -Raw | ConvertFrom-Json
+          $listing = Get-Content -LiteralPath $listingPath -Raw | ConvertFrom-Json
+          if ($download.status -ne 'DOWNLOADED_SHA256_RECORDED_SOURCE_CHECKSUM_NOT_AVAILABLE') { throw 'FEVER 2025 download receipt status is incorrect.' }
+          if ($download.source_folder_id -ne '1DzcJogH3592Ibv19uFWUI84FpbL7NCcC') { throw 'FEVER 2025 source folder ID mismatch.' }
+          if ($download.source_file_id -ne '1nmFqCWJ--bXCgmV0aVU9H6JuOZsDWPaW') { throw 'FEVER 2025 source file ID mismatch.' }
+          if ($download.source_file_name -ne 'test_2025.json') { throw 'FEVER 2025 source filename mismatch.' }
+          if ($download.license -ne 'CC-BY-NC-4.0' -or $download.noncommercial_acceptance -ne $true) { throw 'FEVER 2025 rights acceptance is incomplete.' }
+          if ($download.commercial_use -ne 'NOT_CLEARED_BY_THIS_RECEIPT') { throw 'FEVER 2025 receipt must not imply commercial-use clearance.' }
+          if ($download.knowledge_store_download_status -ne 'NOT_DOWNLOADED') { throw 'FEVER 2025 knowledge store must remain undownloaded in this job.' }
+          if (@($listing.test_json_candidates).Count -ne 1 -or $listing.test_json_candidates[0].file_id -ne $download.source_file_id) { throw 'FEVER 2025 folder listing does not bind the selected test file.' }
+          if (@($listing.knowledge_store_candidates).Count -ne 1 -or $listing.knowledge_store_candidates[0].file_id -ne '1XhoVymkmEaHynTlXHxlgA057ib8V5Hp-') { throw 'FEVER 2025 folder listing does not bind the expected knowledge-store archive.' }
+          $actualSha256 = (Get-FileHash -LiteralPath $datasetPath -Algorithm SHA256).Hash.ToLowerInvariant()
+          if ($download.sha256 -ne $actualSha256) { throw 'FEVER 2025 downloader SHA-256 does not match the downloaded file.' }
+          $env:AVERITEC_2025_DATASET = $datasetPath
+          $env:AVERITEC_2025_RECEIPT = $downloadReceipt
+          $env:AVERITEC_2025_ADAPTER_RECEIPT = $adapterReceipt
+          @'
+          import json, os
+          from pathlib import Path
+          from axiompr1me.averitec import load_dataset
+
+          dataset_path = Path(os.environ["AVERITEC_2025_DATASET"])
+          receipt_path = Path(os.environ["AVERITEC_2025_RECEIPT"])
+          adapter_path = Path(os.environ["AVERITEC_2025_ADAPTER_RECEIPT"])
+          dataset = load_dataset(dataset_path)
+          if len(dataset.claims) != 1000:
+              raise SystemExit(f"Expected 1000 FEVER 2025 blind claims; received {len(dataset.claims)}")
+          if len(set(dataset.claim_ids)) != len(dataset.claim_ids):
+              raise SystemExit("FEVER 2025 claim IDs are not unique")
+          if any(not isinstance(x, str) or not x.strip() for x in dataset.claim_ids):
+              raise SystemExit("FEVER 2025 claim IDs must be non-empty strings")
+          if any(claim.get("label") not in (None, "") for claim in dataset.claims):
+              raise SystemExit("Blind FEVER 2025 test data unexpectedly contains labels")
+          receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
+          if receipt.get("sha256") != dataset.sha256 or receipt.get("size_bytes") != dataset.size_bytes:
+              raise SystemExit("FEVER 2025 downloader receipt does not match dataset bytes")
+          receipt["claim_count"] = len(dataset.claims)
+          receipt["claim_ids_unique"] = True
+          receipt["label_presence"] = "ALL_UNLABELLED"
+          receipt["adapter_validation_status"] = "PASS_STRICT_DATASET_SCHEMA"
+          receipt["data_quality_warning_count"] = len(dataset.data_quality_warnings)
+          receipt["data_quality_warnings"] = list(dataset.data_quality_warnings)
+          receipt_path.write_text(json.dumps(receipt, sort_keys=True, indent=2) + "\n", encoding="utf-8")
+          adapter = {
+              "schema_id": "AXIOMPRIME-AVERITEC-2025-ADAPTER-VALIDATION",
+              "schema_version": "1.0.0",
+              "source_folder_id": receipt["source_folder_id"],
+              "source_file_id": receipt["source_file_id"],
+              "source_file_name": receipt["source_file_name"],
+              "license": receipt["license"],
+              "noncommercial_acceptance": receipt["noncommercial_acceptance"],
+              "commercial_use": receipt["commercial_use"],
+              "source_checksum_status": receipt["source_checksum_status"],
+              "source_sha256": dataset.sha256,
+              "claim_count": len(dataset.claims),
+              "claim_ids_unique": True,
+              "label_presence": "ALL_UNLABELLED",
+              "data_quality_warning_count": len(dataset.data_quality_warnings),
+              "data_quality_warnings": list(dataset.data_quality_warnings),
+              "semantic_evidence_adequacy": "NOT_ASSESSED",
+              "prime_predictions": "NOT_SUPPLIED",
+              "official_ev2r_score": "NOT_CALCULATED",
+              "verified1": "NOT_QUALIFIED",
+              "production_qualification": "NOT_QUALIFIED",
+          }
+          adapter_path.write_text(json.dumps(adapter, sort_keys=True, indent=2) + "\n", encoding="utf-8")
+          print(json.dumps({
+              "status": "PASS_STRICT_DATASET_SCHEMA",
+              "claim_count": len(dataset.claims),
+              "dataset_sha256": dataset.sha256,
+              "source_file_id": receipt["source_file_id"],
+              "data_quality_warning_count": len(dataset.data_quality_warnings),
+              "knowledge_store_status": "INVENTORIED_NOT_DOWNLOADED",
+              "knowledge_store_candidate_count": receipt["knowledge_store_candidate_count"],
+          }, sort_keys=True))
+          '@ | python -
+          if ($LASTEXITCODE -ne 0) { throw "FEVER 2025 strict dataset validation failed: $LASTEXITCODE" }
+          $verified = Get-Content -LiteralPath $downloadReceipt -Raw | ConvertFrom-Json
+          Write-Output "AVERITEC_2025_CLAIMS=$($verified.claim_count)"
+          Write-Output "AVERITEC_2025_SHA256=$($verified.sha256)"
+          Write-Output "AVERITEC_2025_SOURCE_FILE_ID=$($verified.source_file_id)"
+          Write-Output "AVERITEC_2025_DATASET_VALIDATION=PASS"
+
+      - name: Preserve dataset verification receipts only
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: averitec-2023-2025-data-verification-receipts-${{ matrix.os }}
+          path: |
+            ${{ runner.temp }}/averitec-dev.json.manifest.json
+            ${{ runner.temp }}/averitec-dev.adapter-manifest.json
+            ${{ runner.temp }}/averitec-train.json.manifest.json
+            ${{ runner.temp }}/averitec-train.adapter-manifest.json
+            ${{ runner.temp }}/averitec-test-2025.json.folder-listing.json
+            ${{ runner.temp }}/averitec-test-2025.adapter-manifest.json
+            ${{ runner.temp }}/averitec-test-2025.json.manifest.json
+            ${{ runner.temp }}/averitec-2025-gdown-pip-show.txt
+          if-no-files-found: warn
+          retention-days: 30
+
+      - name: Remove ephemeral licensed dataset copy
+        if: always()
+        shell: pwsh
+        run: |
+          foreach ($name in @('averitec-dev.json', 'averitec-train.json', 'averitec-test-2025.json', 'averitec-test-2025.json.manifest.json', 'averitec-test-2025.json.folder-listing.json', 'averitec-test-2025.adapter-manifest.json', 'averitec-2025-gdown-pip-show.txt')) {
+            $datasetPath = Join-Path $env:RUNNER_TEMP $name
+            if (Test-Path -LiteralPath $datasetPath) {
+              Remove-Item -LiteralPath $datasetPath -Force
+            }
+          }
