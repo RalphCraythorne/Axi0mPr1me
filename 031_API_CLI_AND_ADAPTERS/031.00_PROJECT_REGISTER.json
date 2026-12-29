@@ -188,7 +188,7 @@
       "purpose": "PowerShell 7 downloader for the FEVER 2025 blind test JSONL from a pinned Hugging Face revision; records file integrity, rights and knowledge-store inventory without downloading the knowledge store.",
       "status": "IMPLEMENTATION_CANDIDATE_BLOCKED_AUTH_REQUIRED",
       "path_exception": false,
-      "blob_sha": "78ebc130010a02a929113487ba058d7bb4d5ec05"
+      "blob_sha": "8f51390c32ac5087b8ed32084469d313fb071fb6"
     }
   ],
   "cross_item_tests": [
@@ -207,7 +207,7 @@
     "AVeriTeC dataset use is CC BY-NC 4.0 non-commercial only unless separate permission is obtained.",
     "Dataset, manifest, predictions and receipts must remain outside the Git working tree."
   ],
-  "status": "PARTIAL — 50 tests and 2023 train/dev integrity pass; 2025 blind-test download blocked pending protected HF_TOKEN; PRIME runtime not implemented.",
+  "status": "PARTIAL — 50 tests and 2023 train/dev integrity pass; 2025 blind-test download requires protected HF_TOKEN and explicit enable flag; PRIME runtime not implemented.",
   "last_change_id": "CHG-073",
   "last_change_summary": "Harden Item012.24 gated FEVER 2025 download with protected HF_TOKEN environment; token is not logged or persisted.",
   "integration_capabilities": {
