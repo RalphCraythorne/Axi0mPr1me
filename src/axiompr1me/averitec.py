@@ -1137,6 +1137,8 @@ def validate_prime_record_bundle(
         record_hash = metadata.get("record_hash")
         if not isinstance(record_hash, str) or not _PRIME_SHA256_RE.fullmatch(record_hash):
             raise AVeriTeCError(f"PRIME record {sequence} metadata.record_hash must be SHA-256 hex")
+        if record_hash in record_hashes:
+            raise AVeriTeCError(f"duplicate PRIME record_hash in bundle: {record_hash}")
         if metadata.get("schema_version") != "V2.0.0":
             raise AVeriTeCError(f"PRIME record {sequence} metadata schema_version must be V2.0.0")
 
