@@ -251,7 +251,7 @@
         "detail": "Dataset integrity and synthetic tests do not satisfy PRIME's seven promotion gates."
       }
     ],
-    "follow_up": "Header-only source revision is included in this commit and will be tested on its exact resulting source commit before changing the overall adapter status to PASS.",
+    "follow_up": "The header-only source revision is included in the owner-specific Item012 platform-disposition PR. Windows exact-head parser, WhatIf, listing, explicit-file download, hash and strict JSONL checks remain NOT_TESTED pending that exact head. Ubuntu: NOT_SUPPORTED by owner decision, not tested. Historical Ubuntu/Windows baseline receipts above remain unchanged.",
     "latest_run": {
       "id": 52432977002,
       "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432977002",
@@ -363,7 +363,7 @@
     "legacy_traxiom_ollama_verifier": "NOT_REUSED; external LLM stance generation conflicts with PRIME truth-authority boundary"
   },
   "tested_source_blob_sha": "d438b832a965e0a600ecee85e3d532804bcc02cb",
-  "last_change_summary": "Recorded exact cross-platform pass for 50 tests, AVeriTeC 2023 train/dev integrity, official FEVER 2025 Drive download/schema validation and receipt-only artifact retention; knowledge-store ZIP was not downloaded.",
+  "last_change_summary": "Historical baseline acquisition and cross-platform receipts remain unchanged. Forward-looking candidate verification is Windows-only; Ubuntu: NOT_SUPPORTED by owner decision, not tested.",
   "dataset_2025_download": {
     "script_file_id": "012.24",
     "script_path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",

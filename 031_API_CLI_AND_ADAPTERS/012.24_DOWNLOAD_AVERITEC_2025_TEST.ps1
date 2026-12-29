@@ -17,7 +17,7 @@
 # RIGHTS: CC BY-NC 4.0 non-commercial acceptance required. Owner separately asserts additional permission; permission instrument is not included or independently inspected.
 # POWERSHELL: 7+
 # CREATED: 2026-12-29; Africa/Johannesburg.
-# VALIDATION: Parser, WhatIf, folder listing, exact test-file selection, download hash and strict JSONL validation required on Windows and Ubuntu.
+# VALIDATION: Parser, WhatIf, folder listing, exact test-file selection, download hash and strict JSONL validation required on Windows. Ubuntu: NOT_SUPPORTED by owner decision, not tested.
 [CmdletBinding(SupportsShouldProcess = $true, ConfirmImpact = 'Medium')]
 param(
     [Parameter(Mandatory)]
