@@ -146,6 +146,14 @@ function Get-LfsPointerMetadata {
 }
 
 try {
+    $repoInfo = Invoke-RestMethod -Uri "https://huggingface.co/api/datasets/$sourceRepo" -TimeoutSec 45 -Headers @{
+        'User-Agent' = $userAgent
+    }
+    $publishedLicense = [string]$repoInfo.cardData.license
+    if ($publishedLicense.ToLowerInvariant() -ne 'cc-by-nc-4.0') {
+        throw "Published Hugging Face license metadata must be cc-by-nc-4.0; received '$publishedLicense'."
+    }
+
     New-Item -ItemType Directory -Path $tempRepo -Force | Out-Null
     $env:GIT_LFS_SKIP_SMUDGE = '1'
     $env:GIT_TERMINAL_PROMPT = '0'
@@ -272,6 +280,9 @@ try {
         claim_count = $null
         claim_count_validation = 'NOT_TESTED_BY_DOWNLOADER; RUN_STRICT_JSONL_ADAPTER_VALIDATION'
         license = $license
+        published_license = $publishedLicense
+        published_license_match = $true
+        license_metadata_url = "https://huggingface.co/api/datasets/$sourceRepo"
         noncommercial_acceptance = $true
         owner_separately_granted_permission = 'ASSERTED_BY_OWNER; INSTRUMENT_NOT_INDEPENDENTLY_INSPECTED'
         commercial_use = 'NOT_CLEARED_BY_THIS_RECEIPT'
