@@ -188,8 +188,8 @@
       "purpose": "PowerShell 7 downloader/listing for the official FEVER 2025 AVeriTeC Google Drive folder; gdown 7.0.1; list-first and explicit single-file selection; downloads only the blind test JSON/JSONL; knowledge-store archives remain inventory-only.",
       "status": "IMPLEMENTATION_CANDIDATE_PENDING_GDOWN_FOLDER_LISTING_CI",
       "path_exception": false,
-      "blob_sha": "4b921f45c352a8d3a068b7e6bd7687e18b40ccd2",
-      "size_bytes": 12131
+      "blob_sha": "ab614ba21cc6b9978b9cc764d44845b6aecc5057",
+      "size_bytes": 12719
     }
   ],
   "cross_item_tests": [
@@ -210,7 +210,7 @@
   ],
   "status": "PARTIAL — 50 tests and 2023 train/dev integrity pass; official FEVER 2025 Drive listing/download/JSONL validation remain NOT_TESTED; PRIME runtime not implemented.",
   "last_change_id": "CHG-073",
-  "last_change_summary": "Correct official FEVER 2025 Google Drive downloader publication and register exact candidate blob.",
+  "last_change_summary": "Harden FEVER 2025 Drive downloader classification and source URL validation; update exact file blob.",
   "integration_capabilities": {
     "dataset_adapter": "PASS",
     "prediction_input": "PASS",
