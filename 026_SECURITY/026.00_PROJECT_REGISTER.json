@@ -39,23 +39,23 @@
     },
     {
       "file_id": "010.08",
-      "filename": "010.08_STAGE_I_RUN_52537999352_RECEIPT_INDEX.json",
-      "path": "026_SECURITY/010.08_STAGE_I_RUN_52537999352_RECEIPT_INDEX.json",
+      "filename": "010.08_STAGE_I_RUN_RECEIPT_INDEX.json",
+      "path": "026_SECURITY/010.08_STAGE_I_RUN_RECEIPT_INDEX.json",
       "path_exception": false,
       "status": "FAIL_PARTIAL_EXECUTION_EVIDENCE_INDEX"
     }
   ],
   "status": "STAGE_I_EXECUTED_FAIL_PARTIAL; REMEDIATION_REQUIRED; VERIFIED1_NOT_QUALIFIED",
   "last_change_id": "CHG-076",
-  "last_change_summary": "Stage I baseline and reproduction run 52540345309: 64 tests, 60 pass, 3 fail, 1 skipped. Network isolation proven. Three adapter control gaps reproduced; remediation PR #215 opened, candidate retest pending.",
+  "last_change_summary": "Latest Stage I reproduction run 52540776682 on exact PR head 6edd484: 64 tests, 60 pass, 3 fail, 1 skipped. Network isolation proven; three adapter control gaps reproduced. Candidate remediation PR #215 remains NOT_TESTED.",
   "stage_i_execution": {
-    "latest_run_id": 52540345309,
-    "latest_source_commit": "7f7c713b938f30502c4832855cf20e6f4f625bd8",
+    "latest_run_id": 52540776682,
+    "latest_source_commit": "6edd4842718e8148b055ce65147a830f3a76fc25",
     "latest_result": "FAIL_3; 60_PASS; 1_SKIP; 64_TOTAL",
-    "artifact_id": 18153530799,
-    "artifact_zip_sha256": "ac023971e301dffa63254ddfd2e7ac7855f841a1cb7342e94a45cdd12fcdd356",
-    "receipt_sha256": "c9590d0e4b2442a19264413a2f032ba4e8e68bc943a9dc4fdc844e8732c21a6d",
-    "raw_log_sha256": "f1c306d1c798dbf30b37756dcea0ff706dcc982317efc7bda7703f4656196750",
+    "artifact_id": 18152402156,
+    "artifact_zip_sha256": "643432aec615a309634df0f6b80ba7869771484ebab03fd51f577c2a53bb691f",
+    "receipt_sha256": "e44eb318deb1fa951ac5c103ab653d170568e8ca74d6709f1488c7602cf42886",
+    "raw_log_sha256": "294d874a84a49eaba7443a976d860155015deecc848120f7851429d36b582fcd",
     "remediation_pr": 215,
     "remediation_status": "CANDIDATE_NOT_TESTED"
   }
