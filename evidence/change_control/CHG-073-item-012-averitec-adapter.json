@@ -471,7 +471,7 @@
     "candidate_blob_sha": "28869bfc961ae27c90d1e930932471bae63564d6",
     "baseline_verified_blob_sha": "d438b832a965e0a600ecee85e3d532804bcc02cb",
     "status": "NOT_TESTED",
-    "baseline_status": "PASS_PREVIOUS_RUN_52435523173; DOES_NOT_QUALIFY_THIS_CANDIDATE"
+    "baseline_status": "BASELINE_PASS_ONLY; DOES_NOT_QUALIFY_THIS_CANDIDATE"
   },
   "branch_sync": {
     "method": "NON_FORCE_TWO_PARENT_MERGE_COMMIT",
@@ -480,8 +480,8 @@
     "merge_base_sha": "4e37e07c16fee970c2f38fee3ad6ae847ee63156",
     "candidate_downloader_path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
     "candidate_downloader_blob_sha": "28869bfc961ae27c90d1e930932471bae63564d6",
-    "final_branch_head_sha": "RECORDED_IN_PR_BODY_AFTER_PUSH",
-    "merge_commit_sha": "TO_BE_RECORDED_AFTER_PUSH",
+    "final_branch_head_sha": "4fdc72f0aa9dd0263f464e7e90d362b014224458",
+    "merge_commit_sha": "4fdc72f0aa9dd0263f464e7e90d362b014224458",
     "exact_candidate_tests": "PENDING",
     "qualification": "NOT_IMPLIED_BY_BRANCH_SYNC"
   }
