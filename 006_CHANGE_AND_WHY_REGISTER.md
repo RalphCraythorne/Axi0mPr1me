@@ -1132,3 +1132,87 @@ The owner instructed: “Keep action delete the rest”. PR #36 removed exactly 
 ### Limitations and disposition
 
 The original PR's failed governance check remains a historical FAIL. This follow-up provides a properly declared governance record for the retrospective correction but cannot make the already-merged PR's original check pass. The repository must continue to enforce required checks on future PRs. No runtime, security, independent-verification or production-qualification status is upgraded.
+
+ 
+## CHG-073 — AVeriTeC adapter, dataset integrity and PRIME record-bundle validation
+
+**Date:** 2026-12-29  
+**Owner:** Item 005 — change rationale and evidence register  
+**Related change:** CHG-073; cross-item implementation  
+**Linked pull requests:** #189 (Item005 central record), #197 (Item001 register), #198 (Item012 adapter), #199 (Item009 tests/CI), #200 (Item006 owner authorization)
+
+### Why
+
+The project needed a reproducible, offline evaluation boundary for AVeriTeC and FEVER 2025 formats without delegating PRIME truth/verdict authority to an external model. It also needed verifiable dataset provenance, strict handling of malformed source records, and a structural receiving check for optional PRIME ten-field evidence bundles.
+
+### Changes recorded
+
+- Added the Item012 Python AVeriTeC dataset/prediction adapter and CLI, PowerShell 7 evaluation runner, pinned train/dev downloader, operator documentation and optional PRIME ten-field record-bundle structural validator.
+- Added Item009 synthetic, negative and CLI integration tests, plus cross-platform GitHub Actions validation.
+- Added Item006 owner-authorization and Stage H execution evidence to the master TODO and capability register.
+- Updated Item001 file/branch mappings and this Item005 WHY/CHG register.
+- Kept the official dataset outside Git. CI downloaded pinned files to ephemeral runners, verified Git blob identities, byte counts and SHA-256, retained receipt-only artifacts, then removed the dataset files.
+
+### Verified evidence
+
+- GitHub Actions run 52432977002: 50/50 synthetic tests passed on Ubuntu and Windows; zero failures and zero skips.
+- Python 3.11 compile, CLI help and both CLI PRIME-bundle paths passed.
+- Both PowerShell 7 scripts parsed; downloader WhatIf passed.
+- Official 2023 dev split: 500 claims; SHA-256 499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300.
+- Official 2023 train split: 3,068 claims; SHA-256 ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c.
+- Two train-source anomalies were preserved and reported: blank question at claim index 438/question index 2; blank claim at index 1948. The blank-claim record is not scored or exported.
+- Receipt-only artifacts: Ubuntu 18107591693 (ZIP SHA-256 9644c3a6dc642dbb3e4c73b20b8c01c4a5fb1873287009d0286308fd11bde54e); Windows 18107578405 (ZIP SHA-256 ddee3966d196870b337774504b1b83224db0a467a3c582b533b80807c8da4a5a).
+
+### Limits — not promoted
+
+The ten-field bundle validator is structural only. It does not generate PRIME records, recompute canonical record hashes, verify signatures, resolve controlled registries, independently read source artifacts or authorize MODE 1. PRIME runtime prediction generation is NOT_TESTED; official AVeriTeC 2023 and FEVER 2025 scores are NOT_CALCULATED; semantic evidence adequacy is NOT_ASSESSED; VERIFIED1 and production qualification remain NOT_QUALIFIED.
+
+The published dataset licence is CC BY-NC 4.0. The owner states separate permission has been granted, but the rights-holder instrument and scope are not present in the repository and have not been independently inspected. The CI dataset run was non-commercial; commercial use is not cleared by this receipt.
+
+### Governance state
+
+The Item005 central change-control PR and linked Item001, Item006, Item009 and Item012 PRs remain open. This entry records verified adapter/data-integrity evidence only; it does not claim a merge, PRIME runtime qualification or production release.
+
+ 
+### CHG-073 publication addendum — post-merge Item005 record
+
+**Date:** 2026-12-29  
+**Prior Item005 PR:** #189 — merged at 2026-12-29T02:26:48Z.  
+**Follow-up PR:** #203 — https://github.com/RalphCraythorne/Axi0mPr1me/pull/203 (draft; not merged).  
+**Current main base:** 2b4359d13ac64f39e4ad36d1cbe711374e88f30b.  
+**Item005 merge commit:** ba665b530b481580e37913c8cd3ad5d58e6db02b.  
+**Repository change-control:** PASS — run 52433976788.
+
+PR #189 had already merged before the final CHG-073 WHY/log updates. Those updates were therefore published as a separate post-merge Item005 follow-up PR #203, not represented as changes to the closed PR #189. The permanent Item005 branch was aligned to current main using a non-force two-parent merge; no main-branch write or force-push was performed. The active CHG-073 manifest now declares the exact six-path diff against the current main base.
+
+The latest Item009 conformance evidence remains run 52432977002: 50/50 synthetic tests PASS on Windows and Ubuntu; official train/dev integrity validation PASS; optional PRIME ten-field bundle validation PASS_STRUCTURAL_ONLY. PRIME runtime, official benchmark scores, semantic evidence adequacy, VERIFIED1 and production remain NOT_TESTED / NOT_CALCULATED / NOT_ASSESSED / NOT_QUALIFIED as applicable.
+
+ 
+### CHG-073 follow-up PR replacement addendum
+
+**Date:** 2026-12-29  
+**Closed PR:** #203 — closed unmerged; its pull-request event used stale base SHA 2b4359d13ac64f39e4ad36d1cbe711374e88f30b after main advanced to 858b70f250e1da731d749a8a1cbddb606412c673. The branch push check passed against the refreshed merge base, but the PR event detected two active manifests because the stale base included other merged CHG-073 manifests.  
+**Replacement PR:** #206 — draft, opened against the refreshed main base; exact active-manifest and changed-path validation pending.  
+**Reason:** Preserve the single-active-manifest rule and ensure the push and pull-request workflows evaluate the same base commit. No force-push or main-branch write was performed.
+
+
+ 
+### CHG-073 active PR set correction
+
+**Date:** 2026-12-29  
+**Item005:** PR #207 — draft; replacement for closed-unmerged PR #203.  
+**Item012:** PR #206 — draft; replacement for closed-unmerged PR #204.  
+**Item009:** PR #205 — draft; replacement for closed-unmerged PR #199.  
+**Merged:** PRs #189, #197, #198 and #200.  
+**Closed unmerged:** PRs #199, #203 and #204; their replacements are recorded above.
+
+This addendum corrects the active PR cross-reference. It does not change the 50-test result or the separate 2025 Drive dataset validation state. The 2025 test dataset passed on Windows; the latest Ubuntu rerun remains pending. No active follow-up PR is claimed merged.
+
+
+## CHG-075 — Item005 allocation and post-merge record correction
+
+**Date:** 2026-12-29  
+**Owner:** Item005  
+**Linked PR:** #207  
+
+This record corrects the earlier draft attribution of the Item005 follow-up. CHG-072 is allocated to Item015/PR #196 (merged commit `e44576d3159736eb286b806119ea71b6e657bc31`; historical change-control FAIL remains owner-waived; Ubuntu and Phase 2 remain NOT_TESTED). CHG-073 remains allocated to Item012/PR #198 (merged commit `2b4359d13ac64f39e4ad36d1cbe711374e88f30b`, merged `2026-12-29T02:29:44Z`); Item012 PR #206 is an open-draft sub-PR of that set. CHG-074 is allocated to Item003/PR #202 (open draft). CHG-075 is allocated to this Item005/PR #207 (open draft). The Item005 change records retain the adapter's 50-test evidence as cross-item evidence only; PRIME runtime prediction generation remains NOT_TESTED, official scores NOT_CALCULATED, semantic evidence adequacy NOT_ASSESSED, and VERIFIED1/production NOT_QUALIFIED.

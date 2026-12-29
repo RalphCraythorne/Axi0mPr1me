@@ -1,0 +1,221 @@
+{
+  "schema": "axiompr1me-change/1.0",
+  "pr_manifest": true,
+  "change_id": "CHG-075",
+  "project_id": "AXIOMPRIME",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "target_branch": "main",
+  "working_branch": "item/005-change-and-review-control",
+  "base_commit": "840884f3b46695c1ffa51502e351a5079d1212f4",
+  "declared_changed_paths": [
+    "005_CHANGE_AND_REVIEW_CONTROL/005.00_PROJECT_REGISTER.json",
+    "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
+    "005_CHANGE_AND_REVIEW_CONTROL/005.05_CHANGE_ID_ALLOCATION.csv",
+    "006_CHANGE_AND_WHY_REGISTER.md",
+    "evidence/change_control/CHG-050-item-005-owner-decisions.json",
+    "evidence/change_control/CHG-075-item-005-why-register.json"
+  ],
+  "change_summary": "Allocate CHG-072 to Item015/PR196 and CHG-074 to Item003/PR202; retain CHG-073 under Item012/PR198 with Item012 PR #206 recorded as a sub-PR; allocate CHG-075 to this Item005 PR #207; reconcile Item005 WHY and append-only change log without upgrading any failed, waived, or untested status.",
+  "files_read": [
+    "Item001 001.02 master file register",
+    "Item001 001.03 branch register",
+    "Item005 005.00 project register",
+    "Item005 005.01 WHY register",
+    "Item005 005.05 CHG allocator",
+    "Item005 005.06 owner decision register",
+    "Item005 005.07 CHG-050 historical manifest",
+    "Item005 005.08 append-only change log",
+    "Item006 Stage H authorization and master TODO",
+    "Item009 50-test cross-platform receipt and change manifest",
+    "Item012 adapter source, CLI, downloader and change manifest",
+    "GitHub Actions run 52432977002"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No project-history authority or project identity file is changed by this Item005 register reconciliation."
+    },
+    "001": {
+      "status": "UPDATED",
+      "reason": "Item001 PR #197 merged, but its main file/branch registers require a new live-main refresh after subsequent merges; that refresh remains a separate Item001 follow-up."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No operating-rule or instruction file is changed."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No ratified MSSV text or requirements-register content is changed."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No controlled matrix image or provenance record is changed."
+    },
+    "005": {
+      "status": "UPDATED",
+      "reason": "Updates Item005 project register, WHY register, allocator and append-only log; CHG-073 remains under Item012/PR198, CHG-075 is the Item005 follow-up, and CHG-050 remains historical."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Item006 PR #200 merged; this change does not close TODO-0068 or TODO-0121, which still require implementation and Item001/source-disposition follow-up."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No review-instruction file is changed."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No independent review submission or reviewer decision is changed."
+    },
+    "009": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Current Item009 conformance PR #205 remains open draft; earlier PR #199 is closed unmerged."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No production evidence-gate, signing-key or qualification policy is changed."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No ledger, bank, Merkle, correction or memory-provenance implementation is changed."
+    },
+    "012": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Item012 2025 Drive downloader PR #206 remains open draft; earlier PRs #198 merged and #204 closed unmerged."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No ontology, activation matrix, criticality or engine-binding file is changed."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No source-corpus integration or migration inventory is changed."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No menu or DAGRE routing file is changed."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No ACTION owner file or ACTION-derived implementation is changed."
+    }
+  },
+  "validation": {
+    "owner_authorization": "OWNER_GRANTED_EXECUTION_AND_CHANGE_AUTHORITY; independent review and repository protections remain applicable.",
+    "adapter_ci_run": 52432977002,
+    "adapter_ci_result": "50/50 synthetic tests PASS on Ubuntu and Windows; official train/dev dataset integrity PASS.",
+    "prime_bundle_validation": "PASS_STRUCTURAL_ONLY; record generation, canonical hash recomputation, signature verification, registry resolution and independent artifact read-back NOT_TESTED.",
+    "prime_runtime_prediction_generation": "NOT_TESTED",
+    "official_averitec_2023_score": "NOT_CALCULATED",
+    "official_fever_2025_ev2r_score": "NOT_CALCULATED",
+    "semantic_evidence_adequacy": "NOT_ASSESSED",
+    "verified1": "NOT_QUALIFIED",
+    "production": "NOT_QUALIFIED",
+    "repository_change_control": "PENDING_PR207_EXACT_HEAD_CI",
+    "independent_review": "NOT_RECORDED",
+    "merge": "NOT_MERGED",
+    "base_alignment": {
+      "main_head_merged": "840884f3b46695c1ffa51502e351a5079d1212f4",
+      "previous_base": "858b70f250e1da731d749a8a1cbddb606412c673",
+      "merge_method": "NON_FORCE_TWO_PARENT_MERGE_COMMIT",
+      "expected_post_merge_base": "840884f3b46695c1ffa51502e351a5079d1212f4",
+      "purpose": "Merge live main into the Item005 branch after preserving the six-path CHG-075 record update; no main ref movement."
+    },
+    "previous_push_failure": {
+      "run_id": 52433724253,
+      "status": "FAIL",
+      "cause": "The branch had diverged from current main after PR #189 merged; push workflow used merge-base 5e1594 while the manifest still declared the older PR base f03d2.",
+      "correction": "Merge current main into the Item005 branch, then pin base_commit to current main and declare the exact six-path post-merge diff."
+    },
+    "follow_up_pr": "207_OPEN_DRAFT_PENDING_EXACT_HEAD_CHANGE_CONTROL_AND_INDEPENDENT_REVIEW; CHG-075",
+    "pr189": "MERGED_2026-12-29T02:26:48Z",
+    "previous_pr203_failure": {
+      "run_id": 52434368237,
+      "result": "FAIL",
+      "base_sha_used": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+      "actual_merge_base": "858b70f250e1da731d749a8a1cbddb606412c673",
+      "cause": "The closed PR203 retained the older base snapshot; the PR event diff included merged CHG-073 manifests from main and therefore found two active manifests.",
+      "resolution": "PR203 closed unmerged; replacement PR206 created against refreshed main base 858b70f250e1da731d749a8a1cbddb606412c673."
+    },
+    "pr203": "CLOSED_UNMERGED_STALE_BASE",
+    "pr206": "OPEN_DRAFT_ITEM012_CHG073_SUB_PR",
+    "pr204": "CLOSED_UNMERGED_REPLACED_BY_PR206",
+    "pr205": "OPEN_DRAFT_ITEM009_CONFORMANCE",
+    "pr207": "OPEN_DRAFT_ITEM005_CHG075_WHY_LOG",
+    "pr198": "MERGED_2026-12-29T02:29:44Z; MERGE_COMMIT_2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+    "pr196": "MERGED_2026-12-29T12:26:08Z; MERGE_COMMIT_e44576d3159736eb286b806119ea71b6e657bc31; CHANGE_CONTROL_FAIL_RETAINED_OWNER_WAIVED; UBUNTU_NOT_TESTED; PHASE2_NOT_TESTED",
+    "pr202": "OPEN_DRAFT_ITEM003_CHG074",
+    "execution_status": "RECORDS_ONLY; NO_NEW_RUNTIME_OR_BENCHMARK_TESTS_EXECUTED"
+  },
+  "side_effects": [
+    "Adds CHG-075 to the central Item005 change-ID allocator; CHG-073 remains allocated to Item012/PR198, with PR206 linked as an Item012 sub-PR.",
+    "Updates the Item005 WHY register with the current 50-test, dataset-integrity and structural-bundle validation state.",
+    "Appends the detailed CHG-073 execution record to the canonical append-only root log, File ID 005.08.",
+    "Reconciles the Item005 local project register to the Item001 global file-ID assignments.",
+    "Retains CHG-050 as a historical record and makes this CHG-073 manifest the sole active PR manifest for this branch.",
+    "Keeps the licensed dataset outside Git and records receipt-only workflow artifacts.",
+    "Merges current main into the permanent Item005 branch with a non-force two-parent commit; no main-branch mutation is performed.",
+    "Initial Item005 follow-up PR #203 closed unmerged; successor PR #207 is the CHG-075 Item005 record-reconciliation PR.",
+    "Refreshes the Item005 branch to current main after PR #197 merge; no main-branch mutation and no force-push.",
+    "PR #203 closed unmerged after stale-base validation; PR #207 is the Item005 CHG-075 successor; PR #206 is the Item012 CHG-073 source sub-PR.",
+    "Current active follow-up PRs are #205 (Item009), #206 (Item012) and #207 (Item005); earlier #199, #203 and #204 are closed unmerged.",
+    "Allocates CHG-072 to Item015/PR196, retains CHG-073 for Item012/PR198 and links #206 as its sub-PR, and allocates CHG-074 to Item003/PR202."
+  ],
+  "limitations": [
+    "The owner states separate dataset permission has been granted; the rights-holder instrument and scope are not present in the repository and have not been independently inspected. CI use was non-commercial under the published CC BY-NC 4.0 terms.",
+    "The AVeriTeC adapter consumes supplied predictions; PRIME runtime prediction generation is NOT_TESTED.",
+    "The optional ten-field bundle validator is structural only and does not generate records, recompute canonical hashes, verify signatures, resolve registries or independently read source artifacts.",
+    "Official benchmark scores are NOT_CALCULATED; semantic evidence adequacy is NOT_ASSESSED.",
+    "VERIFIED1 and production qualification remain NOT_QUALIFIED.",
+    "PRs #197, #198 and #200 are merged; PRs #199, #203 and #204 are closed unmerged; PRs #205, #206 and #207 are open draft. Independent review and post-merge read-back remain outstanding where required.",
+    "Item012 PR #206 is an open-draft CHG-073 sub-PR; exact-head change-control and independent review are pending.",
+    "Item009 PR #205 and Item012 PR #206 remain open draft; Item005 PR #207 is a separate CHG-075 follow-up. Exact-head CI and independent review remain pending."
+  ],
+  "file_ids": {
+    "005.04": {
+      "path": "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
+      "status": "CANONICAL_WHY_REGISTER; GLOBAL_ID_FROM_ITEM001"
+    },
+    "005.05": {
+      "path": "005_CHANGE_AND_REVIEW_CONTROL/005.05_CHANGE_ID_ALLOCATION.csv",
+      "status": "CANONICAL_CHG_ALLOCATOR"
+    },
+    "005.06": {
+      "path": "005_CHANGE_AND_REVIEW_CONTROL/005.06_OWNER_DECISION_REGISTER.csv",
+      "status": "CANONICAL_OWNER_DECISION_REGISTER"
+    },
+    "005.07": {
+      "path": "evidence/change_control/CHG-050-item-005-owner-decisions.json",
+      "status": "HISTORICAL_MANIFEST"
+    },
+    "005.08": {
+      "path": "006_CHANGE_AND_WHY_REGISTER.md",
+      "status": "CANONICAL_APPEND_ONLY_CHANGE_LOG"
+    },
+    "005.12": {
+      "path": "docs/phase2/OPEN_DECISION_REGISTER.csv",
+      "status": "LEGACY_SOURCE_REMOVED_IN_CANDIDATE; RETIRE_AFTER_POST_MERGE_READBACK"
+    },
+    "005.34": {
+      "path": "evidence/change_control/CHG-075-item-005-why-register.json",
+      "status": "ACTIVE_PR_MANIFEST; CHG-075"
+    }
+  },
+  "file_id": "005.34",
+  "owner_item": "005",
+  "owner_branch": "item/005-change-and-review-control",
+  "pull_request": {
+    "number": 207,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/207",
+    "state": "OPEN",
+    "draft": true,
+    "base": "main",
+    "base_sha": "840884f3b46695c1ffa51502e351a5079d1212f4",
+    "branch": "item/005-change-and-review-control",
+    "replaces_pr": 203,
+    "change_id": "CHG-075",
+    "title": "CHG-075: Item005 post-merge WHY and allocator reconciliation",
+    "prior_head": "6e02c56e5e687b3d25f69700fc7844da391f136b"
+  },
+  "title": "Item005 post-merge WHY, allocator and append-only log reconciliation"
+}
