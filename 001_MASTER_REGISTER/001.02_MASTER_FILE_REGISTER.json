@@ -6183,11 +6183,11 @@
       "file_id": "012.26",
       "path": "evidence/change_control/CHG-080-item-012-downloader-platform-disposition.json",
       "owning_item": "012",
-      "owning_branch": "work/averitec-2025-drive-downloader-fix-20261229",
-      "purpose": "Owner-specific change manifest for CHG-080.",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "purpose": "CHG-080 owner-specific Item012 platform-disposition manifest; PR #223.",
       "change_id": "CHG-080",
       "path_exception": true,
-      "status": "RESERVED_PENDING_OWNER_PR"
+      "status": "RESERVED_PENDING_OWNER_PR_223"
     },
     {
       "file_id": "002.57",
@@ -6432,5 +6432,5 @@
     }
   ],
   "last_change_id": "CHG-078",
-  "last_change_summary": "Reserve unique manifest file IDs for the owner-specific 2026-12-29 Ubuntu/Linux test disposition PRs. Main snapshot remains fa0dbd and is explicitly stale against current main 1a2ea8f; current-main register refresh is pending."
+  "last_change_summary": "Reserve owner-specific manifest IDs CHG-077–084. Item012 manifest CHG-080 now belongs to permanent Item012 branch and PR #223. Current-main register refresh remains pending."
 }
