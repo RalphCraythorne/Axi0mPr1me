@@ -29,7 +29,7 @@
     {
       "item": "001",
       "name": "item/001-master-register",
-      "head_sha": "ab47a626114eddb0de3b13eedaf45f9a8463fff9",
+      "head_sha": "06de252ab7e73a991c09b84c6227465131576641",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Global numbering, file/branch registers and old-to-new crosswalk",
@@ -65,7 +65,7 @@
     {
       "item": "005",
       "name": "item/005-change-and-review-control",
-      "head_sha": "16668bb433a02ce3203d24efc2b9d10c8853a2a9",
+      "head_sha": "5e1594b18c5109e4b137b0fa31df46ef97ff458c",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "WHY/change register, decisions, review and change evidence",
@@ -74,7 +74,7 @@
     {
       "item": "006",
       "name": "item/006-completion-and-capability",
-      "head_sha": "3355f8bd78199a41dd16541d32ea1c0012af7043",
+      "head_sha": "bf8c1170c79769c24c5472e196795ffe1b521b4b",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Capability assessment, TODO, missing inputs and release gates",
@@ -101,7 +101,7 @@
     {
       "item": "009",
       "name": "item/009-semantic-tester",
-      "head_sha": "883c69ef86de0695f8587e7b9e2aa9125099f612",
+      "head_sha": "ddbea41c439c4b93417b97be286625a144f41e9f",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Contracts, conformance, integration, STEST, security/recovery tests, traceability and qualification",
@@ -128,7 +128,7 @@
     {
       "item": "012",
       "name": "item/012-input-reasoning-workbench",
-      "head_sha": "f44c88fe0e3d06ae7176e3b49a16f3326b14500d",
+      "head_sha": "76db07e8a131f1b2d94e3d8d1fb477694d687a52",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "API, CLI, adapters, observability, packaging and deployment",
@@ -455,7 +455,7 @@
     "owner_written_approval_required_for_history_rewrite": true
   },
   "current_snapshot": {
-    "captured_at_utc": "2026-12-29T02:21:42.123Z",
+    "captured_at_utc": "2026-12-29T02:23:19.306Z",
     "main_head_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
     "total_current_branches": 102,
     "target_item_branch_count": 17,
@@ -500,9 +500,9 @@
         "tag": "archive/main--0cb9250"
       }
     ],
-    "self_reference_note": "Item001 branch head recorded here is the parent commit of this 001.03 refresh; final Item001 branch head is read back from GitHub after this commit.",
+    "self_reference_note": "Item001 head recorded is the parent of this refresh; final Item001 head is read back after commit.",
     "live_unique_head_commit_count": 88,
-    "live_readback_scope": "FULL_BRANCH_LIST_API_PAGES_1_AND_2; ALL_CURRENT_BRANCH_HEADS_READ_BACK",
+    "live_readback_scope": "Exact current Item005/006/009/012 owner branch heads refreshed from GitHub API; full branch census not repeated.",
     "stage_b_comparison_note": "Stage B receipt and tag-comparison fields retained as historical 2026-12-28 evidence; archive-tag reassessment is not performed by this PR."
   },
   "current_branches": [
@@ -565,7 +565,7 @@
     },
     {
       "name": "item/001-master-register",
-      "head_sha": "ab47a626114eddb0de3b13eedaf45f9a8463fff9",
+      "head_sha": "06de252ab7e73a991c09b84c6227465131576641",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -679,7 +679,7 @@
     },
     {
       "name": "item/005-change-and-review-control",
-      "head_sha": "16668bb433a02ce3203d24efc2b9d10c8853a2a9",
+      "head_sha": "5e1594b18c5109e4b137b0fa31df46ef97ff458c",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -717,7 +717,7 @@
     },
     {
       "name": "item/006-completion-and-capability",
-      "head_sha": "3355f8bd78199a41dd16541d32ea1c0012af7043",
+      "head_sha": "bf8c1170c79769c24c5472e196795ffe1b521b4b",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -869,7 +869,7 @@
     },
     {
       "name": "item/009-semantic-tester",
-      "head_sha": "883c69ef86de0695f8587e7b9e2aa9125099f612",
+      "head_sha": "ddbea41c439c4b93417b97be286625a144f41e9f",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -983,7 +983,7 @@
     },
     {
       "name": "item/012-input-reasoning-workbench",
-      "head_sha": "f44c88fe0e3d06ae7176e3b49a16f3326b14500d",
+      "head_sha": "76db07e8a131f1b2d94e3d8d1fb477694d687a52",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -14039,20 +14039,20 @@
       "work/item-015/project-program-menus-20261229"
     ],
     "removed_branch_count": 0,
-    "captured_at_utc": "2026-12-29T02:21:42.123Z",
+    "captured_at_utc": "2026-12-29T02:23:19.306Z",
     "exact_live_api_readback": true,
-    "stage_b_tag_reassessment": "NOT_PERFORMED; prior Stage B tag evidence retained as historical",
+    "stage_b_tag_reassessment": "NOT_PERFORMED; previous tag evidence remains historical",
     "item006_head_sha": "3355f8bd78199a41dd16541d32ea1c0012af7043",
     "item006_refreshed_at_utc": "2026-12-29T02:16:15.361Z",
     "exact_item006_branch_readback": true,
     "refreshed_owner_heads": {
-      "item/005-change-and-review-control": "aa7f192e5c6320e927fb100475edd9ee04ed3cc4",
-      "item/006-completion-and-capability": "3355f8bd78199a41dd16541d32ea1c0012af7043",
-      "item/009-semantic-tester": "615c67a469655066c8b0fcab14755b4c992f0179",
-      "item/012-input-reasoning-workbench": "33fc5d44f861eeaff58ebc2b54a5a512fd166a0b"
+      "item/005-change-and-review-control": "5e1594b18c5109e4b137b0fa31df46ef97ff458c",
+      "item/006-completion-and-capability": "bf8c1170c79769c24c5472e196795ffe1b521b4b",
+      "item/009-semantic-tester": "ddbea41c439c4b93417b97be286625a144f41e9f",
+      "item/012-input-reasoning-workbench": "76db07e8a131f1b2d94e3d8d1fb477694d687a52"
     },
     "exact_owner_branch_readback": true,
-    "item001_parent_head_sha": "520a9f0ac91c9e14fb4252614c507bd05ef0ccc5",
+    "item001_parent_head_sha": "06de252ab7e73a991c09b84c6227465131576641",
     "self_register_refresh_utc": "2026-12-29T02:20:23.196Z",
     "exact_parent_head_readback": true
   },
