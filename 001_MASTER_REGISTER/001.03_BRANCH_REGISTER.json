@@ -455,7 +455,7 @@
     "owner_written_approval_required_for_history_rewrite": true
   },
   "current_snapshot": {
-    "captured_at_utc": "2026-12-29T03:01:54.572Z",
+    "captured_at_utc": "2026-12-29T03:02:43.768Z",
     "main_head_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
     "total_current_branches": 104,
     "target_item_branch_count": 17,
@@ -500,7 +500,7 @@
         "tag": "archive/main--0cb9250"
       }
     ],
-    "self_reference_note": "work/item-001-chg073-register-refresh-20261229 parent head at capture: 1fad5aa064f9a0c770f73dbf0c100a0e4ad8aefc; final branch-register refresh commit and resulting branch head must be read back after commit.",
+    "self_reference_note": "work/item-001-chg073-register-refresh-20261229 parent head at capture: fee47306211a50e42d34a43145a77cf5d7186ae9; final branch-register refresh commit and resulting branch head must be read back after commit.",
     "live_unique_head_commit_count": 92,
     "live_readback_scope": "Full live GitHub API branch census: all 104 refs read back; every current_branches head_sha refreshed. Archive-tag reassessment not performed.",
     "stage_b_comparison_note": "Stage B receipt and tag-comparison fields retained as historical 2026-12-28 evidence; archive-tag reassessment is not performed by this PR.",
@@ -2335,7 +2335,7 @@
     },
     {
       "name": "work/item-001-chg073-register-refresh-20261229",
-      "head_sha": "1fad5aa064f9a0c770f73dbf0c100a0e4ad8aefc",
+      "head_sha": "fee47306211a50e42d34a43145a77cf5d7186ae9",
       "protected": false,
       "classification": "TEMPORARY_OWNER_WORK_BRANCH",
       "new_owner": [
@@ -2344,7 +2344,7 @@
       "archive_tag": null,
       "retirement_status": "REVIEW_AFTER_PR_DISPOSITION",
       "is_permanent_target_branch": false,
-      "current_head_archive_tag_status": "NOT_AVAILABLE_NOT_READ"
+      "current_head_archive_tag_status": "NOT_RECHECKED_AFTER_HEAD_CHANGE"
     },
     {
       "name": "work/item-001/post-merge-register-refresh-20261229",
@@ -14057,25 +14057,15 @@
     "branch_count": 104,
     "permanent_item_branch_count": 17,
     "non_target_branch_count": 86,
-    "changed_branch_head_count": 8,
+    "changed_branch_head_count": 1,
     "changed_branch_names": [
-      "item/001-master-register",
-      "item/005-change-and-review-control",
-      "item/006-completion-and-capability",
-      "item/007-prime-runtime-core",
-      "item/008-arc-orchestrator",
-      "item/009-semantic-tester",
-      "item/012-input-reasoning-workbench",
-      "main"
-    ],
-    "added_branch_count": 2,
-    "added_branch_names": [
-      "work/averitec-2025-drive-downloader-fix-20261229",
       "work/item-001-chg073-register-refresh-20261229"
     ],
+    "added_branch_count": 0,
+    "added_branch_names": [],
     "removed_branch_count": 0,
     "removed_branch_names": [],
-    "captured_at_utc": "2026-12-29T03:01:54.572Z",
+    "captured_at_utc": "2026-12-29T03:02:43.768Z",
     "exact_live_api_readback": true,
     "stage_b_tag_reassessment": "NOT_PERFORMED; prior Stage B tag evidence retained as historical",
     "refreshed_owner_heads": {
@@ -14087,11 +14077,11 @@
       "item/012-input-reasoning-workbench": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91"
     },
     "exact_owner_branch_readback": true,
-    "item001_parent_head_sha": "1fad5aa064f9a0c770f73dbf0c100a0e4ad8aefc",
-    "self_register_refresh_utc": "2026-12-29T03:01:54.572Z",
+    "item001_parent_head_sha": "fee47306211a50e42d34a43145a77cf5d7186ae9",
+    "self_register_refresh_utc": "2026-12-29T03:02:43.768Z",
     "exact_parent_head_readback": true,
     "item003_head_sha": "4753f972d28bcb4d29df5367fc716758d132e5bd",
-    "item003_refreshed_at_utc": "2026-12-29T03:01:54.572Z",
+    "item003_refreshed_at_utc": "2026-12-29T03:02:43.768Z",
     "exact_item003_branch_readback": true
   },
   "pr_a_branch_readback_note": "The 99-ref current snapshot is the base-main readback before creating this PR A work branch. The new PR A branch is listed separately under temporary_item_correction_branches to avoid a self-referential branch-head SHA."
