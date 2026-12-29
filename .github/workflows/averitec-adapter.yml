@@ -183,8 +183,35 @@ jobs:
           Write-Output "AVERITEC_2023_TRAIN_SHA256=$trainSha256"
           Write-Output "AVERITEC_2023_TRAIN_WARNINGS=$($trainValidation.data_quality_warning_count)"
 
-      - name: Download and validate FEVER 2025 blind test JSON (non-commercial)
+      - name: Check FEVER 2025 access configuration
+        id: hf_auth
         shell: pwsh
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          DOWNLOAD_ENABLED: ${{ vars.AVERITEC_2025_DATASET_DOWNLOAD_ENABLED }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          if ([string]::IsNullOrWhiteSpace($env:HF_TOKEN)) {
+            "available=false" >> $env:GITHUB_OUTPUT
+            "reason=HF_TOKEN_MISSING" >> $env:GITHUB_OUTPUT
+            Write-Warning 'HF_TOKEN secret is not configured; FEVER 2025 download will not be attempted.'
+          }
+          elseif ($env:DOWNLOAD_ENABLED -ne 'true') {
+            "available=false" >> $env:GITHUB_OUTPUT
+            "reason=DOWNLOAD_NOT_ENABLED" >> $env:GITHUB_OUTPUT
+            Write-Warning 'FEVER 2025 download is disabled; set AVERITEC_2025_DATASET_DOWNLOAD_ENABLED=true after access approval.'
+          }
+          else {
+            "available=true" >> $env:GITHUB_OUTPUT
+            "reason=ENABLED" >> $env:GITHUB_OUTPUT
+            Write-Output 'AVERITEC_2025_ACCESS=AVAILABLE'
+          }
+
+      - name: Download and validate FEVER 2025 blind test JSON (non-commercial)
+        if: steps.hf_auth.outputs.available == 'true'
+        shell: pwsh
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
           $ErrorActionPreference = 'Stop'
           $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/src')
@@ -240,6 +267,30 @@ jobs:
           Write-Output "AVERITEC_2025_KNOWLEDGE_STORE_FILE_COUNT=$($verified.knowledge_store_file_count)"
           Write-Output "AVERITEC_2025_KNOWLEDGE_STORE_TOTAL_BYTES=$($verified.knowledge_store_total_bytes)"
 
+      - name: Record FEVER 2025 acquisition gate status
+        if: steps.hf_auth.outputs.available != 'true'
+        shell: pwsh
+        env:
+          ACCESS_REASON: ${{ steps.hf_auth.outputs.reason }}
+        run: |
+          $statusPath = Join-Path $env:RUNNER_TEMP 'averitec-test-2025.access-status.json'
+          $statusValue = if ($env:ACCESS_REASON -eq 'HF_TOKEN_MISSING') { 'BLOCKED_AUTH_REQUIRED' } else { 'NOT_ENABLED' }
+          $status = [ordered]@{
+            schema_id = 'AXIOMPRIME-AVERITEC-2025-ACCESS-STATUS'
+            schema_version = '1.0.0'
+            status = $statusValue
+            source_repository = 'chenxwh/AVeriTeC'
+            source_path = 'data/test_2025.json'
+            authentication_required = $true
+            token_value_stored = $false
+            dataset_downloaded = $false
+            dataset_content_retained = $false
+            reason = $env:ACCESS_REASON
+          }
+          $status | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath $statusPath -Encoding utf8
+          Write-Output "AVERITEC_2025_DATASET_VALIDATION=$statusValue"
+          Write-Output 'AVERITEC_2025_DATASET_DOWNLOAD=NOT_TESTED'
+
       - name: Preserve dataset verification receipts only
         if: always()
         uses: actions/upload-artifact@v4
@@ -252,6 +303,7 @@ jobs:
             ${{ runner.temp }}/averitec-train.adapter-manifest.json
             ${{ runner.temp }}/averitec-test-2025.json.manifest.json
             ${{ runner.temp }}/averitec-test-2025.adapter-manifest.json
+            ${{ runner.temp }}/averitec-test-2025.access-status.json
           if-no-files-found: warn
           retention-days: 30
 
