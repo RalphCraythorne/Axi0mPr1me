@@ -120,6 +120,11 @@
         "name": "VERIFIED1/production",
         "status": "NOT_QUALIFIED",
         "detail": "Owner authorized this as the objective. Seven gates, production signed artefacts, independent verification and release qualification remain mandatory."
+      },
+      {
+        "name": "linked Stage H adapter and dataset execution",
+        "status": "PASS_WITH_SCOPE_LIMITS",
+        "detail": "Separate Item009 run 52432101448 passed 32 synthetic tests, compile, CLI, PowerShell parser/WhatIf and pinned 2023 train/dev integrity validation on Windows and Ubuntu. This governance-only Item006 PR did not download dataset files; it records the linked evidence."
       }
     ]
   },
@@ -127,7 +132,8 @@
     "Updated only Item006 owner TODO and Item006 project register on item/006-completion-and-capability.",
     "No dataset was downloaded by this governance-only PR.",
     "No runtime, canonical ledger, MODE 1 record, VERIFIED1 status or production release was created.",
-    "No main-branch change, merge, force-push, branch deletion or tag movement."
+    "No main-branch change, merge, force-push, branch deletion or tag movement.",
+    "Linked external execution evidence is recorded by reference only; Item006 PR itself did not download or retain dataset content."
   ],
   "limitations": [
     "This records the owner's statement; it is not itself a rights-holder licence instrument.",
@@ -141,5 +147,36 @@
     "stage_h_owner_0004": "APPROVED_FOR_EXECUTION",
     "separate_permission_instrument": "NOT_SUPPLIED_OR_INDEPENDENTLY_INSPECTED",
     "runtime_use": "NON_COMMERCIAL_ONLY_UNDER_PUBLISHED_CC_BY_NC_4_0_UNTIL_SEPARATE_PERMISSION_SCOPE_IS_VERIFIED"
-  }
+  },
+  "execution_evidence": {
+    "workflow_run": 52432101448,
+    "workflow_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432101448",
+    "tested_platforms": [
+      "ubuntu-latest",
+      "windows-latest"
+    ],
+    "synthetic_tests": "32/32 PASS",
+    "powershell7_parser": "PASS",
+    "downloader_whatif": "PASS",
+    "official_averitec_2023_dev": {
+      "claims": 500,
+      "sha256": "499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300"
+    },
+    "official_averitec_2023_train": {
+      "claims": 3068,
+      "sha256": "ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c",
+      "quality_warnings": [
+        "BLANK_QUESTION_TEXT:claim_index=438:question_index=2",
+        "BLANK_CLAIM_TEXT:claim_index=1948"
+      ]
+    },
+    "evidence_file": "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json",
+    "evidence_file_id": "009.36",
+    "prime_runtime": "NOT_TESTED",
+    "ten_field_record_integration": "NOT_IMPLEMENTED",
+    "official_scores": "NOT_CALCULATED",
+    "verified1": "NOT_QUALIFIED",
+    "production": "NOT_QUALIFIED"
+  },
+  "candidate_branch_head": "bf8c1170c79769c24c5472e196795ffe1b521b4b"
 }
