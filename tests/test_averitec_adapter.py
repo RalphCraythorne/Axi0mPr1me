@@ -551,7 +551,7 @@ class AVeriTeCAdapterTests(unittest.TestCase):
         predictions, predictions_hash = load_predictions(prediction_path, dataset)
         submission_path = self.root / "unlabelled-submission.csv"
         write_fever2025_submission(dataset, predictions, submission_path)
-        with self.assertRaisesRegex(AVeriTeCError, "reference dataset is unlabelled"):
+        with self.assertRaisesRegex(AVeriTeCError, "blind/test split is not scoreable"):
             evaluate(dataset, predictions, predictions_hash, manifest)
 
 
