@@ -62,8 +62,8 @@
       "reason": "No Item011 files changed."
     },
     "012": {
-      "status": "NOT_AFFECTED",
-      "reason": "CHG-073 allocation remains unchanged; no Item012 files changed."
+      "status": "UPDATED",
+      "reason": "CHG-073 remains allocated to Item012 / parent PR #198; PR #206 remains its FEVER downloader sub-PR and PR #215 is recorded as a separate Stage I adapter-hardening sub-PR."
     },
     "013": {
       "status": "NOT_AFFECTED",
@@ -107,7 +107,8 @@
   "side_effects": [
     "CHG-064 allocator row gains PR #211 link; owner Item002 remains unchanged.",
     "CHG-076 allocated to Item010 Stage I plan PR #213.",
-    "No ratified Item005 MSSV specification text is modified."
+    "No ratified Item005 MSSV specification text is modified.",
+    "CHG-073 allocator row records PR #215 as an additional Item012 sub-PR; owner and parent allocation remain unchanged."
   ],
   "limitations": [
     "Item001 master file register update remains required.",
