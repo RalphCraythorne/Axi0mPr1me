@@ -281,14 +281,14 @@
     },
     "dataset_files_retained": "NO; removed from ephemeral runners"
   },
-  "candidate_branch_head": "491f0f086776f9c543b9928daf907b05c64581de",
+  "candidate_branch_head": "ef30aef4666661d21eb0b0ad00707888366dec42",
   "source_blob_readback": {
     "src/axiompr1me/averitec.py": "b55a9a06bdaf84881ff250a458680b4efe05287a",
     "src/axiompr1me/averitec_cli.py": "871257d97c576971c20372e96a7a3b3630df89b4",
     "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1": "cb37b6600b398e192f66d092f8de803423d89b17",
     "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md": "694fdb07ff2076c0404eb39e3181bcb696fe1b9a",
     "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1": "ed1cc24b10e4993b2bce199086a66d10a2d05f3a",
-    "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json": "1e65be9c25830237e5c5538fdf3ea2a12067af82"
+    "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json": "19a654020d97a65232591216bed90080b9ee3e1b"
   },
   "manifest_self_reference_note": "candidate_branch_head is the exact Item012 source commit used for validation; this manifest update is a later metadata-only commit and is not substituted for the source-under-test commit.",
   "tested_source_commit": "4724dca9841863e748fa856aa6b1942ef4e2a738",
