@@ -3244,9 +3244,11 @@
       "manifest_file_id": "007.09",
       "router_file_id": "007.08",
       "router_test_file_id": "009.32",
-      "state": "PENDING_PR_CREATION",
+      "state": "PR195_OPEN_SECURITY_REMEDIATION; EXACT_HEAD_CHANGE_CONTROL_PENDING",
       "chg_allocation_status": "PROVISIONAL_PENDING_ITEM005_ALLOCATION_IN_PR_189",
-      "python_tests": "NOT_TESTED"
+      "python_tests": "16 dedicated router tests PASS against exact source blob SHAs; remote commit read-back and exact-head change-control remain pending.",
+      "router_unit_test_functions": 16,
+      "prerequisite_evidence_forgery_gap": "FIXED IN PR195 WORKING BRANCH; trusted verifier required; fail-closed when missing/rejected."
     },
     "chg071_allocation": {
       "change_id": "CHG-071",
@@ -4558,7 +4560,7 @@
       "owning_branch": "item/009-semantic-tester",
       "source_branch": "work/item-007/prime-menu-router-20261229",
       "status": "PENDING_PR1_MERGE",
-      "purpose": "Fourteen router unit tests in a suite outside root tests/ discovery."
+      "purpose": "Sixteen router unit tests covering route contracts, evidence scope and forged-PASS rejection."
     },
     {
       "file_id": "007.09",
@@ -4664,8 +4666,8 @@
     {
       "file_id": "007.08",
       "path": "src/axiompr1me/router.py",
-      "blob_sha": "9aa63565e1691f4d066dadac20ef6dcb8425d68d",
-      "size_bytes": 13961,
+      "blob_sha": "e7741a6c279987f95bde76f42b5ed47c0e0778e1",
+      "size_bytes": 16516,
       "owning_item": "007",
       "owning_branch": "item/007-prime-runtime-core",
       "source_pr": "PR1_PENDING_OPEN",
@@ -4675,8 +4677,8 @@
     {
       "file_id": "009.32",
       "path": "menu_router_tests/router/test_router.py",
-      "blob_sha": "b97439a3661b7c1822ebc2dfeeb2ba8e15f7495b",
-      "size_bytes": 9350,
+      "blob_sha": "4d3a25b0af7377f7cebc8f0999a8e32af876a99e",
+      "size_bytes": 12376,
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
       "source_pr": "PR1_PENDING_OPEN",
@@ -4686,8 +4688,8 @@
     {
       "file_id": "007.09",
       "path": "evidence/change_control/CHG-071-item-007-prime-menu-router.json",
-      "blob_sha": "04575f1f737d59ad04458b89758dee5a6201822d",
-      "size_bytes": 9373,
+      "blob_sha": "b8ad6813a27f9d7bd3f4e726fa0ad4f3ea4b03ba",
+      "size_bytes": 11067,
       "owning_item": "007",
       "owning_branch": "item/007-prime-runtime-core",
       "source_pr": "PR1_PENDING_OPEN",
@@ -4849,6 +4851,6 @@
       "merged_main_commit": "e1c31035b8af897f33ab5953052f0c086e1020a4"
     }
   ],
-  "last_change_id": "CHG-069",
-  "last_change_summary": "PR A reconciles the exact 942aedb main baseline and 99 branch refs; project register 001.00; numbering standard 001.01 unchanged; CHG-049 .11; CHG-062 .12; retires .05 and .06 with redirects; CHG-068 .15; PR A manifest .16. CHG-069/070 allocations remain pending in PR #189."
+  "last_change_id": "CHG-071",
+  "last_change_summary": "PR1 shared PRIME operation router with fail-closed independent prerequisite evidence authenticity verification; CHG-071 remains provisional pending PR189."
 }

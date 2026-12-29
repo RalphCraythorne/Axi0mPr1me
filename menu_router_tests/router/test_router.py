@@ -75,6 +75,41 @@ def _prerequisite(operation_id, requirement_id, *, target=TARGET, revision=REVIS
     )
 
 
+def _trusted_evidence_verifier(*trusted_records):
+    """Model an independent immutable evidence store for unit tests."""
+    trusted = {
+        record.evidence_id: (
+            record.requirement_id,
+            record.operation_id,
+            record.target,
+            record.revision,
+            record.status,
+            record.reason,
+        )
+        for record in trusted_records
+    }
+
+    def verify(candidate, route, target, revision):
+        recorded = trusted.get(candidate.evidence_id)
+        supplied = (
+            candidate.requirement_id,
+            candidate.operation_id,
+            candidate.target,
+            candidate.revision,
+            candidate.status,
+            candidate.reason,
+        )
+        return (
+            recorded is not None
+            and recorded == supplied
+            and candidate.operation_id == route.operation_id
+            and candidate.target == target
+            and candidate.revision == revision
+        )
+
+    return verify
+
+
 def test_registers_unique_operation_and_lists_contract():
     router = Router()
     route = _route()
@@ -126,13 +161,13 @@ def test_missing_prerequisite_returns_blocked():
 
 
 def test_failed_prerequisite_returns_blocked_with_reason():
-    router = Router()
-    router.register(_route(prerequisite_ids=("repository_identified",)))
     evidence = _prerequisite(
         "PRIME.STATUS", "repository_identified",
         status=Status.FAIL,
         reason="The remote repository identity did not match.",
     )
+    router = Router(prerequisite_verifier=_trusted_evidence_verifier(evidence))
+    router.register(_route(prerequisite_ids=("repository_identified",)))
     result = router.dispatch(
         "PRIME.STATUS", target=TARGET, revision=REVISION,
         prerequisite_evidence={"repository_identified": evidence},
@@ -162,13 +197,13 @@ def test_not_applicable_prerequisite_requires_reason():
             revision=REVISION,
             status=Status.NOT_APPLICABLE,
         )
-    router = Router()
-    router.register(_route(prerequisite_ids=("optional_gate",)))
     evidence = _prerequisite(
         "PRIME.STATUS", "optional_gate",
         status=Status.NOT_APPLICABLE,
         reason="This operation is read-only and has no write approval gate.",
     )
+    router = Router(prerequisite_verifier=_trusted_evidence_verifier(evidence))
+    router.register(_route(prerequisite_ids=("optional_gate",)))
     result = router.dispatch(
         "PRIME.STATUS", target=TARGET, revision=REVISION,
         prerequisite_evidence={"optional_gate": evidence},
@@ -255,3 +290,56 @@ def test_pass_requires_verifier_evidence_for_exact_scope():
     mismatched_router.register(_route(verifier=mismatched_verifier))
     conflicted = mismatched_router.dispatch("PRIME.STATUS", target=TARGET, revision=REVISION)
     assert conflicted.status is Status.CONFLICT
+
+
+
+def test_fake_pass_prerequisite_evidence_cannot_unlock_gated_operation():
+    calls = []
+    fake_pass = _prerequisite("PRIME.DESTRUCTIVE.CLEAN", "repository_verified")
+    route = _route(
+        operation_id="PRIME.DESTRUCTIVE.CLEAN",
+        prerequisite_ids=("repository_verified",),
+        handler=lambda inputs, context: calls.append("executed") or {"deleted": True},
+    )
+    router = Router()  # No trusted verifier is configured in the application.
+    router.register(route)
+    result = router.dispatch(
+        route.operation_id,
+        target=TARGET,
+        revision=REVISION,
+        prerequisite_evidence={"repository_verified": fake_pass},
+    )
+    assert fake_pass.status is Status.PASS
+    assert result.status is Status.BLOCKED
+    assert "not been authenticated" in result.reason
+    assert calls == []
+
+
+def test_trusted_evidence_verifier_rejects_forged_pass_with_unknown_receipt_id():
+    calls = []
+    fake_pass = Evidence(
+        evidence_id="forged:caller-generated",
+        requirement_id="repository_verified",
+        operation_id="PRIME.DESTRUCTIVE.CLEAN",
+        target=TARGET,
+        revision=REVISION,
+        status=Status.PASS,
+        reason="Caller says repository is verified.",
+    )
+    route = _route(
+        operation_id="PRIME.DESTRUCTIVE.CLEAN",
+        prerequisite_ids=("repository_verified",),
+        handler=lambda inputs, context: calls.append("executed") or {"deleted": True},
+    )
+    router = Router(prerequisite_verifier=_trusted_evidence_verifier())
+    router.register(route)
+    result = router.dispatch(
+        route.operation_id,
+        target=TARGET,
+        revision=REVISION,
+        prerequisite_evidence={"repository_verified": fake_pass},
+    )
+    assert fake_pass.status is Status.PASS
+    assert result.status is Status.BLOCKED
+    assert "failed trusted authenticity verification" in result.reason
+    assert calls == []

@@ -18,6 +18,9 @@ ARC ORC remains the sole controller of the canonical run lifecycle.
 
 A handler result is never a PASS by itself. A verifier must return evidence
 bound to the exact operation, target and revision before PASS is reported.
+Caller-supplied prerequisite evidence is untrusted until a separately
+configured trusted verifier authenticates it against an authoritative evidence
+store or controlled signature-verification mechanism. The default is fail-closed.
 """
 from __future__ import annotations
 
@@ -107,6 +110,11 @@ class OwnerApproval:
 Handler: TypeAlias = Callable[[Mapping[str, Any], Mapping[str, Any]], Any]
 Verifier: TypeAlias = Callable[[Any, Mapping[str, Any], Mapping[str, Any], str, str], Evidence | None]
 ApprovalVerifier: TypeAlias = Callable[[OwnerApproval, "Route"], bool]
+# This callback is part of the trusted application boundary. It MUST verify
+# evidence authenticity/provenance against an authoritative store or controlled
+# signature verifier; checking Evidence type, status, or caller-supplied fields
+# alone is insufficient.
+PrerequisiteVerifier: TypeAlias = Callable[[Evidence, "Route", str, str], bool]
 
 _CONSEQUENTIAL = frozenset({
     OperationType.REPOSITORY_WRITE,
@@ -165,13 +173,27 @@ class DispatchResult:
 
 
 class Router:
-    """Register and dispatch operations; never infer approval or evidence."""
+    """Register and dispatch operations; never infer approval or evidence.
 
-    def __init__(self, *, approval_verifier: ApprovalVerifier | None = None) -> None:
+    `prerequisite_verifier` is trusted configuration installed by the application,
+    not supplied by an individual dispatch caller. It must authenticate each
+    prerequisite record against an authoritative evidence store or controlled
+    signature-verification mechanism. No configured verifier means BLOCKED.
+    """
+
+    def __init__(
+        self,
+        *,
+        approval_verifier: ApprovalVerifier | None = None,
+        prerequisite_verifier: PrerequisiteVerifier | None = None,
+    ) -> None:
         if approval_verifier is not None and not callable(approval_verifier):
             raise ValueError("approval_verifier must be callable or None")
+        if prerequisite_verifier is not None and not callable(prerequisite_verifier):
+            raise ValueError("prerequisite_verifier must be callable or None")
         self._routes: dict[str, Route] = {}
         self._approval_verifier = approval_verifier
+        self._prerequisite_verifier = prerequisite_verifier
 
     def register(self, route: Route) -> None:
         if not isinstance(route, Route):
@@ -245,6 +267,31 @@ class Router:
                     f"Prerequisite {requirement_id} evidence is bound to another operation, target or revision.",
                     evidence=evidence,
                 )
+            # A caller can construct an Evidence(status=PASS) object. Scope and
+            # type checks do not establish its origin or authenticity. Verify it
+            # independently before trusting ANY supplied status, including FAIL
+            # or NOT_APPLICABLE. Missing/failed/raising verification fails closed.
+            if self._prerequisite_verifier is None:
+                return self._result(
+                    operation_id, Status.BLOCKED,
+                    f"Prerequisite {requirement_id} has not been authenticated: no trusted prerequisite verifier is configured.",
+                    evidence=evidence,
+                )
+            try:
+                authenticated = self._prerequisite_verifier(evidence, route, target, revision)
+            except Exception as exc:
+                return self._result(
+                    operation_id, Status.NOT_PROVED,
+                    f"Prerequisite {requirement_id} verification raised {type(exc).__name__}: {exc}",
+                    evidence=evidence,
+                )
+            if authenticated is not True:
+                return self._result(
+                    operation_id, Status.BLOCKED,
+                    f"Prerequisite {requirement_id} evidence failed trusted authenticity verification.",
+                    evidence=evidence,
+                )
+
             if evidence.status is Status.PASS:
                 continue
             if evidence.status is Status.NOT_APPLICABLE and _text(evidence.reason):
