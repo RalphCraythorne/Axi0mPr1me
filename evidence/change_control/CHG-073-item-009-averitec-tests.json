@@ -8,6 +8,7 @@
   "working_branch": "item/009-semantic-tester",
   "base_commit": "2e07ef97afaff63ce16815c047791e742b01d752",
   "declared_changed_paths": [
+    ".github/workflows/averitec-adapter.yml",
     "033_CONFORMANCE_AND_INTEGRATION_TESTS/033.00_PROJECT_REGISTER.json",
     "evidence/change_control/CHG-073-item-009-averitec-tests.json",
     "tests/test_averitec_adapter.py"
@@ -149,35 +150,42 @@
     "status": "PARTIAL",
     "checks": [
       {
-        "name": "local synthetic unit suite",
-        "status": "PASS",
-        "detail": "23/23 tests passed against local candidate source copy; exact GitHub branch test rerun NOT_TESTED."
+        "name": "previous synthetic test version",
+        "status": "PASS_HISTORICAL_ONLY",
+        "detail": "23/23 passed on the earlier candidate before current format and exporter tests were added."
       },
       {
-        "name": "Item012 exact source dependency",
+        "name": "current exact-head synthetic suite",
         "status": "NOT_TESTED",
-        "detail": "Item012 implementation PR #198 is separate and not merged."
+        "detail": "29 test methods are registered; current exact branch head has not been executed."
       },
       {
-        "name": "Windows/Ubuntu CI",
+        "name": "cross-platform workflow",
         "status": "NOT_TESTED",
-        "detail": "No completed cross-platform run for this exact PR head."
+        "detail": "New workflow runs on Windows and Ubuntu after it is present on main and the next matching PR/push occurs."
+      },
+      {
+        "name": "PowerShell 7 parser/runtime",
+        "status": "NOT_TESTED",
+        "detail": "Workflow includes a PowerShell parser check; no workflow run has occurred yet."
       },
       {
         "name": "real AVeriTeC dataset",
         "status": "NOT_TESTED",
-        "detail": "No dataset downloaded or evaluated; OWNER-0004 remains open."
+        "detail": "No dataset execution or benchmark score."
       }
     ]
   },
   "side_effects": [
-    "Added synthetic test code and corrected Item009 project register only on item/009-semantic-tester.",
-    "Tests create temporary synthetic JSON fixtures and do not access the network or licensed dataset.",
-    "No main-branch changes, merge, branch deletion, force-push or tag movement."
+    "Added 29 synthetic unit and negative test methods for the Item012 adapter.",
+    "Added cross-platform GitHub Actions workflow for synthetic tests, CLI smoke and PowerShell parser.",
+    "Corrected Item009 conformance project register.",
+    "No licensed dataset, prediction data or generated output added to Git."
   ],
   "limitations": [
-    "These tests do not establish PRIME runtime correctness or official AVeriTeC score.",
-    "They require Item012 implementation PR #198 to be merged before running from main.",
-    "Exact GitHub read-back source execution and Windows/Ubuntu CI remain NOT_TESTED."
+    "Current 29-test suite remains NOT_TESTED until the exact GitHub branch source is executed.",
+    "The workflow is not active on main until PR #199 is merged; no CI result is claimed.",
+    "These tests do not establish PRIME runtime correctness, semantic evidence adequacy or official AVeriTeC score.",
+    "Real benchmark and VERIFIED1/production qualification remain NOT_TESTED/NOT_QUALIFIED."
   ]
 }
