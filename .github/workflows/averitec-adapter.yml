@@ -26,13 +26,13 @@ permissions:
   contents: read
 
 concurrency:
-  group: averitec-adapter-\${{ github.ref }}
+  group: averitec-adapter-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
   synthetic-tests:
-    name: Synthetic tests (\${{ matrix.os }})
-    runs-on: \${{ matrix.os }}
+    name: Synthetic tests (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
