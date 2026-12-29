@@ -163,7 +163,7 @@
     ]
   },
   "validation": {
-    "status": "PASS_FOR_50_TESTS_DATASET_INTEGRITY_AND_STRUCTURAL_BUNDLE_VALIDATION; PRIME_RUNTIME_NOT_TESTED",
+    "status": "PARTIAL_PENDING_OFFICIAL_DRIVE_FOLDER_LISTING",
     "checks": [
       {
         "name": "Python compile",
@@ -299,6 +299,11 @@
         "name": "2025 download workflow gate",
         "status": "PENDING",
         "detail": "Item009 workflow must require both protected HF_TOKEN secret and AVERITEC_2025_DATASET_DOWNLOAD_ENABLED=true; without either, it must record BLOCKED_AUTH_REQUIRED and continue 2023/synthetic checks."
+      },
+      {
+        "name": "Official FEVER 2025 Drive folder listing",
+        "status": "NOT_TESTED",
+        "detail": "HF mirror did not contain data/test_2025.json at the pinned revision. The official task-page Drive folder is now the source of record; gdown 7.0.1 list-only acquisition pending cross-platform CI."
       }
     ],
     "follow_up": "Header-only source revision is included in this commit and will be tested on its exact resulting source commit before changing the overall adapter status to PASS.",
@@ -322,7 +327,8 @@
     "No main-branch changes, merge, branch deletion, force-push or tag movement.",
     "Owner has now expressly authorized Stage H execution; no production PRIME ledger mutation or VERIFIED1 promotion is performed by the adapter.",
     "Added structural-only ten-field PRIME record bundle validation and FEVER 2025 JSONL submission-format support; MODE 1 remains blocked.",
-    "Added Item012.24 PowerShell 7 downloader for the FEVER 2025 blind test JSONL; it writes the data and receipt outside the repository and does not download/extract knowledge-store shards."
+    "Added Item012.24 PowerShell 7 downloader for the FEVER 2025 blind test JSONL; it writes the data and receipt outside the repository and does not download/extract knowledge-store shards.",
+    "Replaced the unavailable Hugging Face test_2025.json source path with the official FEVER 2025 task-page Google Drive folder; added gdown 7.0.1 list-only and optional single-file download."
   ],
   "limitations": [
     "This adapter validates datasets and externally supplied predictions; it does not generate PRIME predictions or determine claim truth.",
@@ -333,7 +339,9 @@
     "The published CC BY-NC 4.0 licence remains the default; the owner separately asserts additional permission, but the permission instrument has not been independently inspected.",
     "Commercial use is NOT_CLEARED by this receipt.",
     "The optional ten-field validator does not generate PRIME records or produce predictions; record generation and runtime integration remain NOT_IMPLEMENTED/NOT_TESTED.",
-    "The FEVER 2025 blind test and its knowledge-store shards have not yet been downloaded; the new downloader inventories the knowledge-store directory but intentionally does not download or extract it until size and runtime requirements are established."
+    "The official FEVER 2025 blind-test data are linked from the task page via Google Drive; the prior Hugging Face mirror path did not contain data/test_2025.json and is not used as the source of record.",
+    "The Drive folder listing does not publish a source checksum in the listing metadata; after download, the adapter records local SHA-256 but this alone is not an independent source checksum.",
+    "The knowledge-store archives are listed only and are not downloaded or extracted until the exact file set, aggregate size and PRIME retrieval-runtime requirements are established."
   ],
   "rights_authority": {
     "owner_statement": "Owner explicitly authorized execution, download, testing and use on 2026-12-29, and stated that separate licence permissions have been granted.",
@@ -410,7 +418,7 @@
     "legacy_traxiom_ollama_verifier": "NOT_REUSED; external LLM stance generation conflicts with PRIME truth-authority boundary"
   },
   "tested_source_blob_sha": "NOT_TESTED_ON_EXACT_CURRENT_HEAD",
-  "last_change_summary": "Corrected CHG-073 declared paths to the exact four-file follow-up diff and reconciled merged companion PRs.",
+  "last_change_summary": "Correct the FEVER 2025 source-of-record to the official task-linked Google Drive folder after confirming the Hugging Face mirror path is absent.",
   "dataset_2025_download": {
     "script_file_id": "012.24",
     "script_path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
@@ -427,5 +435,17 @@
     "owner_separate_permission": "ASSERTED; INSTRUMENT_NOT_INDEPENDENTLY_INSPECTED",
     "enable_switch": "AVERITEC_2025_DATASET_DOWNLOAD_ENABLED=true AND HF_TOKEN secret present"
   },
-  "follow_up": "Item009 PR #199 must pin the exact merged Item012 commit, pass the protected HF_TOKEN only to the FEVER 2025 download step, gate the step on both HF_TOKEN and AVERITEC_2025_DATASET_DOWNLOAD_ENABLED=true, and record BLOCKED_AUTH_REQUIRED/NOT_ENABLED when either is absent. Real 2025 data acquisition remains NOT_TESTED until a valid token and account access are configured."
+  "follow_up": "Item009 PR #199 must pin the exact merged Item012 commit, pass the protected HF_TOKEN only to the FEVER 2025 download step, gate the step on both HF_TOKEN and AVERITEC_2025_DATASET_DOWNLOAD_ENABLED=true, and record BLOCKED_AUTH_REQUIRED/NOT_ENABLED when either is absent. Real 2025 data acquisition remains NOT_TESTED until a valid token and account access are configured.",
+  "external_data_sources": [
+    {
+      "dataset": "FEVER 8 Shared Task 2025 AVeriTeC blind test data",
+      "source_url": "https://drive.google.com/drive/folders/1DzcJogH3592Ibv19uFWUI84FpbL7NCcC",
+      "source_type": "OFFICIAL_TASK_PAGE_LINKED_GOOGLE_DRIVE_FOLDER",
+      "source_file": "NOT_YET_IDENTIFIED_FROM_FOLDER_LISTING",
+      "acquisition_tool": "gdown==7.0.1",
+      "data_download_status": "NOT_TESTED",
+      "knowledge_store_status": "NOT_DOWNLOADED; FOLDER_LISTING_ONLY",
+      "source_checksum_status": "NOT_PUBLISHED_IN_FOLDER_LISTING; LOCAL_SHA256_TO_BE_RECORDED"
+    }
+  ]
 }
