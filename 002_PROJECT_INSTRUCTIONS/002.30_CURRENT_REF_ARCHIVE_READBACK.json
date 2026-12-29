@@ -1,0 +1,677 @@
+{
+  "count": 96,
+  "tags": [
+    {
+      "branch": "archive/source-corpus",
+      "tag": "archive/archive/source-corpus--e8d162b",
+      "tag_object_sha": "e8dac3d2ba8e2eadde3d7e2c64d05cbfe90b6423",
+      "target_commit_sha": "e8d162b2b29a004c86616d4176e54c9268a7d933",
+      "status": "PASS"
+    },
+    {
+      "branch": "integration-20261226",
+      "tag": "archive/integration-20261226--585bbd8",
+      "tag_object_sha": "cedc0457024f2a04bdfc61176990a1fe604baee6",
+      "target_commit_sha": "585bbd8f73e0a8cd25ea746a77a8a5e63e116f1a",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/000-project-foundation",
+      "tag": "archive/item/000-project-foundation--3eb442f",
+      "tag_object_sha": "071aba53da7ab81454aa9bc31aa9db4cd552623e",
+      "target_commit_sha": "3eb442faa69afae6861008883eea2e7aff757d41",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/001-master-register",
+      "tag": "archive/item/001-master-register--e307cc8",
+      "tag_object_sha": "7189cec14899522322f991c9016fe6d6fbd5f0d8",
+      "target_commit_sha": "e307cc8e487aa3d70916e44ffbab3de81e800c9f",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/001-master-register-correction",
+      "tag": "archive/item/001-master-register-correction--37ebc58",
+      "tag_object_sha": "48c9e19a96e436eaad61b105616305dadd6cbaf8",
+      "target_commit_sha": "37ebc586c92ea1866ba015d2be260a213ff54e4d",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/002-project-instructions",
+      "tag": "archive/item/002-project-instructions--55de935",
+      "tag_object_sha": "8fda4296dc9ef70e2506cbc9cd849b8be34831dd",
+      "target_commit_sha": "55de935b0548dc59c8489e1f9ef507f77dace944",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/003-master-system-specification",
+      "tag": "archive/item/003-master-system-specification--ce1b5f7",
+      "tag_object_sha": "6d6d87e6033f555cc3d7d0b127d1507343cd20d2",
+      "target_commit_sha": "ce1b5f718b509ec356bd1d0727bfa59a90fbf451",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/004-matrix-and-provenance",
+      "tag": "archive/item/004-matrix-and-provenance--6045ba2",
+      "tag_object_sha": "46c879b54cf7754ecafc5df66e1c834200b2fb45",
+      "target_commit_sha": "6045ba20f1466eaf78c5b23ebcd812c50e39da61",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/004-source-image-evidence",
+      "tag": "archive/item/004-source-image-evidence--ffa92b6",
+      "tag_object_sha": "5d30789726dcee47b00b0f9d2bffd7bc4b931821",
+      "target_commit_sha": "ffa92b69a35c149781e62b1e786c7fbf91109e5b",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/005-change-and-review-control",
+      "tag": "archive/item/005-change-and-review-control--800a515",
+      "tag_object_sha": "4a5e5c8a2a0c8d1269bdb7af573a9d0bca69b1a4",
+      "target_commit_sha": "800a515d8ee460490eedec6fb9a2d114dc7c86b7",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/005-change-and-review-control-correction",
+      "tag": "archive/item/005-change-and-review-control-correction--059025f",
+      "tag_object_sha": "29e3a52142a45c3c012d3b11b69da1e534faed7d",
+      "target_commit_sha": "059025fe189d4ac747fa61d02411668d59bc1d57",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/006-completion-and-capability",
+      "tag": "archive/item/006-completion-and-capability--66e3ced",
+      "tag_object_sha": "3677579fc176866e4dfdb187bcaea409d5d2ccf6",
+      "target_commit_sha": "66e3ced6b01223d9d71efab0084446402c75292d",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/006-program-status-and-todo",
+      "tag": "archive/item/006-program-status-and-todo--a963786",
+      "tag_object_sha": "81b7f6eb255d5fecab41885484d14170061de7c2",
+      "target_commit_sha": "a963786c05887fc85625ff333b4806ef10d750da",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/006-program-status-and-todo-correction",
+      "tag": "archive/item/006-program-status-and-todo-correction--9e71a05",
+      "tag_object_sha": "7dce16dcffb8744d7d4a45b766e164122b211acc",
+      "target_commit_sha": "9e71a05cbf5d6e6f252dd239aeeeee9d1e23bb1a",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/007-application-core",
+      "tag": "archive/item/007-application-core--d33a184",
+      "tag_object_sha": "a26b305262dc7b6a9de08f48f9e2f75ac9fa815b",
+      "target_commit_sha": "d33a184fe652a38544414af9f274cb0f663c85f8",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/007-prime-runtime-core",
+      "tag": "archive/item/007-prime-runtime-core--0bce8e6",
+      "tag_object_sha": "5dd2d76d2a60c7e8df0e0d8005b2a504330b06f1",
+      "target_commit_sha": "0bce8e6e3f7d0223c420fbb52c9fa934827516f1",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/008-arc-orchestrator",
+      "tag": "archive/item/008-arc-orchestrator--0bce8e6",
+      "tag_object_sha": "837e6be4d18cc72e96daa9a86b13bfc502fdfd6d",
+      "target_commit_sha": "0bce8e6e3f7d0223c420fbb52c9fa934827516f1",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/008-record-model",
+      "tag": "archive/item/008-record-model--ab734e7",
+      "tag_object_sha": "a0fadfd8c8a9069fb92906303c29534c609cfda0",
+      "target_commit_sha": "ab734e799440678753a75f3849e52798b34e48a1",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/009-engine-contracts",
+      "tag": "archive/item/009-engine-contracts--43bfc39",
+      "tag_object_sha": "e6e54f4e839182ae107031630a58af74e3ef032f",
+      "target_commit_sha": "43bfc39a8834c77e36a6025ba1f460f8f9f4b4b2",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/009-semantic-tester",
+      "tag": "archive/item/009-semantic-tester--0bce8e6",
+      "tag_object_sha": "c7d206e843e2fea8e199865afcef08f0a38d32ac",
+      "target_commit_sha": "0bce8e6e3f7d0223c420fbb52c9fa934827516f1",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/010-engine-contract-tests",
+      "tag": "archive/item/010-engine-contract-tests--2d8416d",
+      "tag_object_sha": "a0f49d28d6ab099217159b37dd71e9729fc301a4",
+      "target_commit_sha": "2d8416d5ec10072f7802ab341e7f680a46e8969c",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/010-evidence-trust-security",
+      "tag": "archive/item/010-evidence-trust-security--0bce8e6",
+      "tag_object_sha": "239312836543a4e316bd4a49c5f2a1b3d111aa84",
+      "target_commit_sha": "0bce8e6e3f7d0223c420fbb52c9fa934827516f1",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/011-data-memory-provenance",
+      "tag": "archive/item/011-data-memory-provenance--0bce8e6",
+      "tag_object_sha": "e2b1add400a59b9855eb3792e21a0d32899c0de1",
+      "target_commit_sha": "0bce8e6e3f7d0223c420fbb52c9fa934827516f1",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/011-engines",
+      "tag": "archive/item/011-engines--e865c39",
+      "tag_object_sha": "5bdbb51530976cd19899eb9c282c732337e31645",
+      "target_commit_sha": "e865c398ed07b50a4f2cc5ee3efa2779762db4a2",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/012-dispatcher",
+      "tag": "archive/item/012-dispatcher--53fed09",
+      "tag_object_sha": "6f36fc6d049272721130eb0eeac7ceea06b61179",
+      "target_commit_sha": "53fed09499fd08c052c7a5c471c13995d3191861",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/012-input-reasoning-workbench",
+      "tag": "archive/item/012-input-reasoning-workbench--0bce8e6",
+      "tag_object_sha": "86f7bf29a93a150fec8b988360129a6b3596b9b4",
+      "target_commit_sha": "0bce8e6e3f7d0223c420fbb52c9fa934827516f1",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/013-controlled-artefacts",
+      "tag": "archive/item/013-controlled-artefacts--0bce8e6",
+      "tag_object_sha": "2937b942c96fc0a81eea654d6ef4194c7235e7fb",
+      "target_commit_sha": "0bce8e6e3f7d0223c420fbb52c9fa934827516f1",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/013-domain-classification",
+      "tag": "archive/item/013-domain-classification--37f97a9",
+      "tag_object_sha": "96065e750272efa2cf446c600512dedb469c7827",
+      "target_commit_sha": "37f97a9b0130768bb02b9d7464fe3f1853ee167a",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/014-arc-orchestrator",
+      "tag": "archive/item/014-arc-orchestrator--858382b",
+      "tag_object_sha": "2d21fa33c0c751359db3ce73abc292ddcd55a354",
+      "target_commit_sha": "858382bad176121a6e617f304b2ff3d4175b05ed",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/014-source-integration-and-migration",
+      "tag": "archive/item/014-source-integration-and-migration--0bce8e6",
+      "tag_object_sha": "e9742c4b10651870e9972f07c43224d396b56f4d",
+      "target_commit_sha": "0bce8e6e3f7d0223c420fbb52c9fa934827516f1",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/015-domain-ontology",
+      "tag": "archive/item/015-domain-ontology--d8da558",
+      "tag_object_sha": "537e72fa7fbed9f90f0dc5fdc3684f6f4f42d480",
+      "target_commit_sha": "d8da558c19638f43f9629f33fe3c091bac921f01",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/015-prime-menu-and-control",
+      "tag": "archive/item/015-prime-menu-and-control--0bce8e6",
+      "tag_object_sha": "ad082dc3f8d3cdc9d3da5b703a2884f03f3f5feb",
+      "target_commit_sha": "0bce8e6e3f7d0223c420fbb52c9fa934827516f1",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/016-action",
+      "tag": "archive/item/016-action--0bce8e6",
+      "tag_object_sha": "cf1dd905b4407c32d4f348224b7418dc43677606",
+      "target_commit_sha": "0bce8e6e3f7d0223c420fbb52c9fa934827516f1",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/016-activation-matrix",
+      "tag": "archive/item/016-activation-matrix--88f6b97",
+      "tag_object_sha": "51740badd8943db9cb0478f4fb265c8f73cada17",
+      "target_commit_sha": "88f6b97ca024ec2cc9266a83539eb0cb7f061617",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/017-criticality-table",
+      "tag": "archive/item/017-criticality-table--15699f7",
+      "tag_object_sha": "095c6bc711ced47e50383322e4d7fcb72c686ae9",
+      "target_commit_sha": "15699f74b40a2b32a9c711fbacccf63fa03a0ba8",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/018-engine-binding-manifest",
+      "tag": "archive/item/018-engine-binding-manifest--f468008",
+      "tag_object_sha": "50cabee62850cf0b6d652afa8ef304c4a5aae54e",
+      "target_commit_sha": "f4680085002415744450af0e9eac0284b976db1b",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/019-vocabularies",
+      "tag": "archive/item/019-vocabularies--7416ae4",
+      "tag_object_sha": "b3cd37eca63ac641fd09d564d6e17b4d435b253a",
+      "target_commit_sha": "7416ae48825ff70ed2771f935f8356df8d3c0722",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/020-schemas",
+      "tag": "archive/item/020-schemas--d968b6b",
+      "tag_object_sha": "9cfaaad7f6f0fa301e90fb721458594662ab63ef",
+      "target_commit_sha": "d968b6b20057d9cc6269e0cefd7b9c3d6bb56316",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/021-authority-and-keys",
+      "tag": "archive/item/021-authority-and-keys--51e3d4b",
+      "tag_object_sha": "2f25f6f6e63037bb54fd905aefc68e7818c9c206",
+      "target_commit_sha": "51e3d4bf8f8db33420a23d98ab28adab1bcfd375",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/022-aggregation-and-migration-rules",
+      "tag": "archive/item/022-aggregation-and-migration-rules--668934a",
+      "tag_object_sha": "260486043df94a8084e8a2df0bd4896c0969035e",
+      "target_commit_sha": "668934a18fbf8b85117d64e18627da700bacf854",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/023-artefact-manifest",
+      "tag": "archive/item/023-artefact-manifest--e390d1f",
+      "tag_object_sha": "14a6603781071deaa9ea9acb47cded9e6b2690a1",
+      "target_commit_sha": "e390d1ff1dadcae164f8873fd9cbdaae3b930842",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/024-evidence-and-promotion-gates",
+      "tag": "archive/item/024-evidence-and-promotion-gates--08560dd",
+      "tag_object_sha": "a564105cedf8170afb893057fbeb813f97fdc09c",
+      "target_commit_sha": "08560dde9de1a8199d214a77032526424b4815f2",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/025-signing-and-receipts",
+      "tag": "archive/item/025-signing-and-receipts--f99661d",
+      "tag_object_sha": "a6e46093caef271ab30fa7321063bff1cb93e50c",
+      "target_commit_sha": "f99661dc9355f9a82aa2bf7580907f45e92794fb",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/026-security",
+      "tag": "archive/item/026-security--ccfc73a",
+      "tag_object_sha": "d30ce3efce1af20ed5d41ba5fdf99531654ad521",
+      "target_commit_sha": "ccfc73a6d2024cb43ed87760472c2082f07a38f3",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/027-ledger-and-storage",
+      "tag": "archive/item/027-ledger-and-storage--668756c",
+      "tag_object_sha": "96cb7d50ea9eea550b4b12ec531f67cb3b234f15",
+      "target_commit_sha": "668756ca46e8fe774d469e92b23ab660edc37024",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/028-banks-episodes-and-memory",
+      "tag": "archive/item/028-banks-episodes-and-memory--b7630ad",
+      "tag_object_sha": "c0ad93887016448e5d2cfaf8578a63a4afba7484",
+      "target_commit_sha": "b7630ad0172e8d0e8678efe4be0a37dc4d9f07ab",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/029-correction-and-knowledge",
+      "tag": "archive/item/029-correction-and-knowledge--1de3cdc",
+      "tag_object_sha": "11f85511b8c3a1f5e44fe9bba05dc8fb154b62f9",
+      "target_commit_sha": "1de3cdcbecb1553d60a202bcda4f9cce53f7606e",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/030-menu-acc-and-dagre",
+      "tag": "archive/item/030-menu-acc-and-dagre--09ffc88",
+      "tag_object_sha": "9a9e14b0f8b6398777ed16db6445358d111c8bd7",
+      "target_commit_sha": "09ffc88565963d91c1865fc6aa5fefaf5e32a523",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/031-api-cli-and-adapters",
+      "tag": "archive/item/031-api-cli-and-adapters--d8cf569",
+      "tag_object_sha": "e5d5f47e739dc459bf8203e15afb8bed96811515",
+      "target_commit_sha": "d8cf5695ed4c123e1d22b5a8d3000aaa465643a1",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/032-observability-and-audit",
+      "tag": "archive/item/032-observability-and-audit--f600827",
+      "tag_object_sha": "20fafd043f97f69e24d691eedf36a25ff998d6c9",
+      "target_commit_sha": "f600827885add75e7adbc593217415ffcace8ae5",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/033-conformance-and-integration-tests",
+      "tag": "archive/item/033-conformance-and-integration-tests--70c53c3",
+      "tag_object_sha": "bc6264d1cf1cc6a56478c196896d83a716b31e07",
+      "target_commit_sha": "70c53c3fb45b66918b75e03e1583f3a17d2006b6",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/034-stest-suite",
+      "tag": "archive/item/034-stest-suite--437aa02",
+      "tag_object_sha": "b45a5d454867f3412709f9325f8cd1c7d297bfbf",
+      "target_commit_sha": "437aa02a3dc75788cfb6625b0b7e80377453727b",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/035-security-and-recovery-tests",
+      "tag": "archive/item/035-security-and-recovery-tests--11defa3",
+      "tag_object_sha": "0552efee7e78fd8f2ac31be11ce79b69779b1a5d",
+      "target_commit_sha": "11defa3217620d6c61a6bffdb06fd970896476ed",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/036-qualification",
+      "tag": "archive/item/036-qualification--b5d46db",
+      "tag_object_sha": "11b4d83bf48b728728b432126c0c96b9a9ca7c1b",
+      "target_commit_sha": "b5d46db9bce1a7972e42f981f9e2226d71a7ad02",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/037-deployment-and-packaging",
+      "tag": "archive/item/037-deployment-and-packaging--925eea8",
+      "tag_object_sha": "55ad840193f2dbf19b187a09630f6e9ec54c8912",
+      "target_commit_sha": "925eea873706a98302432a3b829481c0dee66c48",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/038-backup-restore-and-recovery",
+      "tag": "archive/item/038-backup-restore-and-recovery--3734729",
+      "tag_object_sha": "0cc8d6234e42fd9c9c1c737a050db12ffda8fdf9",
+      "target_commit_sha": "37347297926cdd10685c60b223093fe6c92a8a8e",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/039-source-integration-and-migration",
+      "tag": "archive/item/039-source-integration-and-migration--c265c6f",
+      "tag_object_sha": "102c110b6adfba5af004b2d1b942665d083dfce2",
+      "target_commit_sha": "c265c6f1ec8b6b6bbaf292229022d88039b6e6bb",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/040-action",
+      "tag": "archive/item/040-action--8ffb04d",
+      "tag_object_sha": "28f9818dc5ef2ce6df416df602f50c61d9ec26cd",
+      "target_commit_sha": "8ffb04d109d8cdc4f2d83ac2bb0e0a4322f3a846",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/041-repository-automation",
+      "tag": "archive/item/041-repository-automation--f1d80fe",
+      "tag_object_sha": "c8f7f5fef4d9f4c454f90a1db30c53446e88368f",
+      "target_commit_sha": "f1d80feff001aad25f0d4fe814a942116b9b75f9",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/042-evidence-records",
+      "tag": "archive/item/042-evidence-records--09bc5e5",
+      "tag_object_sha": "98bc5f3e2236e171b67a7e582307521da1690ac3",
+      "target_commit_sha": "09bc5e5a0f61d2c883f46d900bb87424b9501286",
+      "status": "PASS"
+    },
+    {
+      "branch": "item/042-evidence-records-correction",
+      "tag": "archive/item/042-evidence-records-correction--741959a",
+      "tag_object_sha": "5ad244f242da8266fa962183a8c7a844fc491fdd",
+      "target_commit_sha": "741959a62f273bac50bb9c03a7c15bfde724a871",
+      "status": "PASS"
+    },
+    {
+      "branch": "main",
+      "tag": "archive/main--8b42877",
+      "tag_object_sha": "2980ce86b4540aec889c00204bcaf1a9a3836ab9",
+      "target_commit_sha": "8b428771271db83d2f943f2cc58a55b046155463",
+      "status": "PASS"
+    },
+    {
+      "branch": "phase/01-application-skeleton",
+      "tag": "archive/phase/01-application-skeleton--c0db4d7",
+      "tag_object_sha": "cf378bfef1c09e9c5fc48543d2d99b0c189ab449",
+      "target_commit_sha": "c0db4d72a3d7916b6e5d93666fd826a1acfe3421",
+      "status": "PASS"
+    },
+    {
+      "branch": "phase/02-record-ledger",
+      "tag": "archive/phase/02-record-ledger--dcff4ce",
+      "tag_object_sha": "5b8eda3162c1bb91189b48046deea0c699231c92",
+      "target_commit_sha": "dcff4cea284f018d1bb856d5b3dffdcb5e14b845",
+      "status": "PASS"
+    },
+    {
+      "branch": "project/action",
+      "tag": "archive/project/action--f2f29e8",
+      "tag_object_sha": "cdaaf8247fb68e72cdaec8f5d39f5583cbecbf38",
+      "target_commit_sha": "f2f29e8d7a481af2563e4ff540d4be98c99eaf96",
+      "status": "PASS"
+    },
+    {
+      "branch": "project/arc-orchestrator",
+      "tag": "archive/project/arc-orchestrator--7c65c8a",
+      "tag_object_sha": "d8cd82dcd282228b2430433d24f42fa49173cc7e",
+      "target_commit_sha": "7c65c8a37b7805d88f3a84bb7225d269fabeb736",
+      "status": "PASS"
+    },
+    {
+      "branch": "project/cog2",
+      "tag": "archive/project/cog2--1d8abb1",
+      "tag_object_sha": "c1e7f927a53ca02f4f1e4883e385961dd513e0e3",
+      "target_commit_sha": "1d8abb1b4763f655643b89e9bcf761e99410904c",
+      "status": "PASS"
+    },
+    {
+      "branch": "project/data-memory-provenance",
+      "tag": "archive/project/data-memory-provenance--7fbdedf",
+      "tag_object_sha": "9dc53f94a829178eccd0ceccc2a0cbf17fd5efae",
+      "target_commit_sha": "7fbdedf6afaf40c2e74b2b68cddab1fd9c7daa7e",
+      "status": "PASS"
+    },
+    {
+      "branch": "project/drme-workbench",
+      "tag": "archive/project/drme-workbench--ee12801",
+      "tag_object_sha": "14a289da7ecb95d8213b6c9941972379fde610f6",
+      "target_commit_sha": "ee1280117fe3a9bc1acb88324f34694dc4fa753e",
+      "status": "PASS"
+    },
+    {
+      "branch": "project/evidence-trust-security",
+      "tag": "archive/project/evidence-trust-security--8dea04b",
+      "tag_object_sha": "97f3086af69d2a8376a756dc5754bd971df0cf3e",
+      "target_commit_sha": "8dea04ba11635ae0bc4dd11ca256ac3bb9460f17",
+      "status": "PASS"
+    },
+    {
+      "branch": "project/input-reasoning-workbench",
+      "tag": "archive/project/input-reasoning-workbench--9626136",
+      "tag_object_sha": "cc063ba567e1cd2bac22468964ba776e4a918afc",
+      "target_commit_sha": "96261364faaffd8606ca4801f7ece0012c299d42",
+      "status": "PASS"
+    },
+    {
+      "branch": "project/m2m",
+      "tag": "archive/project/m2m--aba53e7",
+      "tag_object_sha": "e5142eac51af5c10adae172bff7fdebb35ad93ce",
+      "target_commit_sha": "aba53e7b1caef79bdd80df6c0c15ececdca266a5",
+      "status": "PASS"
+    },
+    {
+      "branch": "project/pco-integrity-suite",
+      "tag": "archive/project/pco-integrity-suite--c1d70ad",
+      "tag_object_sha": "a3684b9efa0c8cb8d4bdcc00bf93dc731ecc15df",
+      "target_commit_sha": "c1d70ad9951d08af9d2152ef5f40b4b4d4bba400",
+      "status": "PASS"
+    },
+    {
+      "branch": "project/prime-runtime-core",
+      "tag": "archive/project/prime-runtime-core--d9c5b46",
+      "tag_object_sha": "f59f14b2293e85840b4c452e5c1d5a3974ad67c0",
+      "target_commit_sha": "d9c5b4607749761f9a97b6816421f552c2b4288e",
+      "status": "PASS"
+    },
+    {
+      "branch": "project/semantic-tester",
+      "tag": "archive/project/semantic-tester--c144948",
+      "tag_object_sha": "53d465265a7c632e5007ec5878c6218011a61034",
+      "target_commit_sha": "c144948b94992fe1237c3314ac428d944131b957",
+      "status": "PASS"
+    },
+    {
+      "branch": "project/10-prime",
+      "tag": "archive/project/10-prime--6b64592",
+      "tag_object_sha": "f7c291caff5422eb4766bb0fbcdfb70582b85683",
+      "target_commit_sha": "6b64592e541fd6f6a2582b4e3449ce2acc0dbdef",
+      "status": "PASS"
+    },
+    {
+      "branch": "project/10-prime-39",
+      "tag": "archive/project/10-prime-39--801cba4",
+      "tag_object_sha": "5b44520da8401cc14c7e0963962105c6dc7c22e6",
+      "target_commit_sha": "801cba44c894e6916b4eec664423b4adbbf1903f",
+      "status": "PASS"
+    },
+    {
+      "branch": "spec/mssv-next",
+      "tag": "archive/spec/mssv-next--e8d162b",
+      "tag_object_sha": "d66bc02c1c9cd46b99ca6a0129a33f57d925ed5c",
+      "target_commit_sha": "e8d162b2b29a004c86616d4176e54c9268a7d933",
+      "status": "PASS"
+    },
+    {
+      "branch": "work/axiomprime/architecture-restructure-20261226",
+      "tag": "archive/work/axiomprime/architecture-restructure-20261226--64d5ddf",
+      "tag_object_sha": "70e4ec7bff3f2d214f45c8a57b4569876cd81847",
+      "target_commit_sha": "64d5ddfb986dbe5869c3d98da0e5d930b638d9e4",
+      "status": "PASS"
+    },
+    {
+      "branch": "work/axiomprime/item-043-merge-record-20261225",
+      "tag": "archive/work/axiomprime/item-043-merge-record-20261225--333cbe4",
+      "tag_object_sha": "9a782c69306835ddac3010cf15cd672f13411823",
+      "target_commit_sha": "333cbe449b409265392859ba4a6a6180c63fdfae",
+      "status": "PASS"
+    },
+    {
+      "branch": "work/axiomprime/nine-architecture-requirements-investigation-20261225",
+      "tag": "archive/work/axiomprime/nine-architecture-requirements-investigation-20261225--fd714e0",
+      "tag_object_sha": "e95ec8d3da42bfea2ca20fbc129786323a066964",
+      "target_commit_sha": "fd714e00351197486b73926b6ef4952f20c0d4ad",
+      "status": "PASS"
+    },
+    {
+      "branch": "work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2",
+      "tag": "archive/work/axiomprime/phase2-canonical-serialization-remediation-20261225-r2--5267694",
+      "tag_object_sha": "93c5374e197a5e500339c9280056e9f81d66e82b",
+      "target_commit_sha": "5267694c75195c4d0950580996af941c44b78ace",
+      "status": "PASS"
+    },
+    {
+      "branch": "work/axiomprime/phase2-canonical-serialization-remediation-20261225",
+      "tag": "archive/work/axiomprime/phase2-canonical-serialization-remediation-20261225--8b42b16",
+      "tag_object_sha": "30aeab3c354b4cea5047bda33eb13b3908ee7304",
+      "target_commit_sha": "8b42b16fd8ea340c86367cf5df9d87e7017158c8",
+      "status": "PASS"
+    },
+    {
+      "branch": "work/axiomprime/project-consolidation-item-043-20261225",
+      "tag": "archive/work/axiomprime/project-consolidation-item-043-20261225--718c664",
+      "tag_object_sha": "70fc3924d467fde8e9768ca327eeb8d419cee8a9",
+      "target_commit_sha": "718c66481c4dc3f90fabc5ed890ebc7302ef5d63",
+      "status": "PASS"
+    },
+    {
+      "branch": "work/axiomprime/001-register-reorg-20261226",
+      "tag": "archive/work/axiomprime/001-register-reorg-20261226--61df77b",
+      "tag_object_sha": "9285f65d70d07f5fa94648ed4b0a251f7acc77fd",
+      "target_commit_sha": "61df77b3cedc8047d70ff8c0d995021e1cd3426f",
+      "status": "PASS"
+    },
+    {
+      "branch": "work/axiomprime/020-021-publication-reconciliation-20261226",
+      "tag": "archive/work/axiomprime/020-021-publication-reconciliation-20261226--6155761",
+      "tag_object_sha": "ef44c9cb798257873358cd3a71c4bca43503d0dd",
+      "target_commit_sha": "61557616ba7f39371c36017f4f1d2ad1c936b279",
+      "status": "PASS"
+    },
+    {
+      "branch": "work/axiomprime/043-audit-register-reconciliation-20261227",
+      "tag": "archive/work/axiomprime/043-audit-register-reconciliation-20261227--ad78d5f",
+      "tag_object_sha": "cd56972fcb39a2ac074fe7ebef3a6ee520fed79e",
+      "target_commit_sha": "ad78d5f7383bac0cd6fc2c4e403edeea486fcc35",
+      "status": "PASS"
+    },
+    {
+      "branch": "work/axiomprime/044-folder-removal-governance-record-20261227",
+      "tag": "archive/work/axiomprime/044-folder-removal-governance-record-20261227--e5f1584",
+      "tag_object_sha": "f2a88b445765652fc103effdfbf7bf88ac09ec02",
+      "target_commit_sha": "e5f15846b2e6c83dd447f50c438673563bcd5625",
+      "status": "PASS"
+    },
+    {
+      "branch": "work/axiomprime/044-project-creation-standard-20261226",
+      "tag": "archive/work/axiomprime/044-project-creation-standard-20261226--e9ff03e",
+      "tag_object_sha": "f5de2fe81c7cb6371740fff582097a437cbcad12",
+      "target_commit_sha": "e9ff03ed1c501252e13073f2e164ace70dd0bd70",
+      "status": "PASS"
+    },
+    {
+      "branch": "work/axiomprime/044-theory-one-register-phase-only-20261226",
+      "tag": "archive/work/axiomprime/044-theory-one-register-phase-only-20261226--7837a8b",
+      "tag_object_sha": "e421cd1c6f031c5100d5129eaa1700e66300a2e8",
+      "target_commit_sha": "7837a8b4c1c0b29ca959327df9744f8dc7b2790b",
+      "status": "PASS"
+    },
+    {
+      "branch": "work/axiomprime/045-stest-required-check-coverage-governance-20261227",
+      "tag": "archive/work/axiomprime/045-stest-required-check-coverage-governance-20261227--781325e",
+      "tag_object_sha": "266a7d2c30f9b4eb3a21f836d2b591686c2cbdb0",
+      "target_commit_sha": "781325e44b167d35b550340aecc1b5b264214db4",
+      "status": "PASS"
+    },
+    {
+      "branch": "work/axiomprime/050-lineage-scope-clarification-20261226",
+      "tag": "archive/work/axiomprime/050-lineage-scope-clarification-20261226--402c9b5",
+      "tag_object_sha": "96354b61022c055f39913d8317492e5c01eb7b96",
+      "target_commit_sha": "402c9b5233c13fb69ffc0fc5b502195dab879add",
+      "status": "PASS"
+    },
+    {
+      "branch": "work/axiomprime/051-acc-menu-consolidation-20261227",
+      "tag": "archive/work/axiomprime/051-acc-menu-consolidation-20261227--bd2e7f8",
+      "tag_object_sha": "876285c6a8c72a1b963c6b783e02192fc57489ad",
+      "target_commit_sha": "bd2e7f8b44588452014d22f5143388d83e34d2c6",
+      "status": "PASS"
+    },
+    {
+      "branch": "work/axiomprime/052-stest-required-check-coverage-20261227",
+      "tag": "archive/work/axiomprime/052-stest-required-check-coverage-20261227--a784fe0",
+      "tag_object_sha": "ee0d20e84a81a138144e34d972632a28ecfb8dd0",
+      "target_commit_sha": "a784fe02868fbfb10559f30e9382a79ac9274c5a",
+      "status": "PASS"
+    },
+    {
+      "branch": "work/prime-stest-merge-record-20261225",
+      "tag": "archive/work/prime-stest-merge-record-20261225--5c80edb",
+      "tag_object_sha": "43d06c7eb03127107ae061c1574e35a665b18c41",
+      "target_commit_sha": "5c80edbda3f2aba17c19a15b666d8fe54ceab33c",
+      "status": "PASS"
+    },
+    {
+      "branch": "work/prime-stest-suite-v1-20261225",
+      "tag": "archive/work/prime-stest-suite-v1-20261225--fd714e0",
+      "tag_object_sha": "e945da6a921eb41f5121386ae0361fb52e63a5f7",
+      "target_commit_sha": "fd714e00351197486b73926b6ef4952f20c0d4ad",
+      "status": "PASS"
+    }
+  ]
+}
