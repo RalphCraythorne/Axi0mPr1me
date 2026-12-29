@@ -4862,33 +4862,39 @@
       "path": "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json",
       "owning_item": "012",
       "owning_branch": "work/averitec-2025-drive-downloader-fix-20261229",
-      "source_branch_commit": "718fb691f924bc352bb2da89b513b5fc63fe07ba",
+      "source_branch_commit": "1aeef71c440150c9c38ac0c7d65d64675bb76381",
       "old_main_blob_sha": "1e65be9c25830237e5c5538fdf3ea2a12067af82",
       "candidate_blob_sha": "e79be4c5879faf358fd8857a8e9c1758e84a00ed",
       "size_bytes": 9328,
-      "status": "PENDING_PR_201"
+      "status": "PR_OPEN_DRAFT_206",
+      "pull_request_number": 206,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/206"
     },
     {
       "file_id": "012.21",
       "path": "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md",
       "owning_item": "012",
       "owning_branch": "work/averitec-2025-drive-downloader-fix-20261229",
-      "source_branch_commit": "718fb691f924bc352bb2da89b513b5fc63fe07ba",
+      "source_branch_commit": "1aeef71c440150c9c38ac0c7d65d64675bb76381",
       "old_main_blob_sha": "19968b5855c33f45f70c19d5aa91ce7b4cfd6bf7",
       "candidate_blob_sha": "830e12cccb7ae1fa271a39e4dfb46c9c0ec8ffc1",
       "size_bytes": 19098,
-      "status": "PENDING_PR_201"
+      "status": "PR_OPEN_DRAFT_206",
+      "pull_request_number": 206,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/206"
     },
     {
       "file_id": "012.24",
       "path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
       "owning_item": "012",
       "owning_branch": "work/averitec-2025-drive-downloader-fix-20261229",
-      "source_branch_commit": "97069057fb6860fec27810a4d69501c106a4c81a",
+      "source_branch_commit": "1aeef71c440150c9c38ac0c7d65d64675bb76381",
       "old_main_blob_sha": "0cf4a60f0d154b4c1812d9617331179f73891e85",
       "candidate_blob_sha": "ab614ba21cc6b9978b9cc764d44845b6aecc5057",
       "size_bytes": 12719,
-      "status": "PENDING_PR_201"
+      "status": "PR_OPEN_DRAFT_206",
+      "pull_request_number": 206,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/206"
     }
   ],
   "reserved_file_allocations": [
@@ -5039,12 +5045,12 @@
       "purpose": "Operator, format, rights, official scoring, evaluator-security, source anomaly and PRIME runtime status instructions.",
       "path_exception": false,
       "change_id": "CHG-073",
-      "status": "PENDING_PR_201",
-      "source_branch_commit": "718fb691f924bc352bb2da89b513b5fc63fe07ba",
+      "status": "PR_OPEN_DRAFT_206",
+      "source_branch_commit": "1aeef71c440150c9c38ac0c7d65d64675bb76381",
       "blob_sha": "830e12cccb7ae1fa271a39e4dfb46c9c0ec8ffc1",
       "size_bytes": 19098,
-      "pull_request_number": 198,
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "pull_request_number": 206,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/206",
       "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
       "merged_at_utc": "2026-12-29T02:31:45.821Z",
       "previous_main_blob_sha": "19968b5855c33f45f70c19d5aa91ce7b4cfd6bf7"
@@ -5151,12 +5157,12 @@
       "purpose": "Item012 project register including AVeriTeC adapter and downloader file IDs.",
       "path_exception": false,
       "change_id": "CHG-073",
-      "status": "PENDING_PR_201",
-      "source_branch_commit": "718fb691f924bc352bb2da89b513b5fc63fe07ba",
+      "status": "PR_OPEN_DRAFT_206",
+      "source_branch_commit": "1aeef71c440150c9c38ac0c7d65d64675bb76381",
       "blob_sha": "e79be4c5879faf358fd8857a8e9c1758e84a00ed",
       "size_bytes": 9328,
-      "pull_request_number": 198,
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "pull_request_number": 206,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/206",
       "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
       "merged_at_utc": "2026-12-29T02:31:45.821Z",
       "previous_main_blob_sha": "1e65be9c25830237e5c5538fdf3ea2a12067af82"
@@ -5201,12 +5207,12 @@
       "purpose": "Pinned Hugging Face AVeriTeC 2025 blind test JSONL downloader with revision/file integrity receipts and non-commercial rights gate.",
       "path_exception": false,
       "change_id": "CHG-073",
-      "status": "PENDING_PR_201",
-      "source_branch_commit": "97069057fb6860fec27810a4d69501c106a4c81a",
+      "status": "PR_OPEN_DRAFT_206",
+      "source_branch_commit": "1aeef71c440150c9c38ac0c7d65d64675bb76381",
       "blob_sha": "ab614ba21cc6b9978b9cc764d44845b6aecc5057",
       "size_bytes": 12719,
-      "pull_request_number": 198,
-      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198",
+      "pull_request_number": 206,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/206",
       "merge_commit_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
       "merged_at_utc": "2026-12-29T02:31:45.821Z",
       "previous_main_blob_sha": "0cf4a60f0d154b4c1812d9617331179f73891e85"
@@ -5417,5 +5423,5 @@
     }
   ],
   "last_change_id": "CHG-073",
-  "last_change_summary": "Refresh exact 012.24 candidate blob after Drive downloader hardening."
+  "last_change_summary": "Link Item012.13, 012.21 and 012.24 candidate blobs to draft follow-up PR #206."
 }
