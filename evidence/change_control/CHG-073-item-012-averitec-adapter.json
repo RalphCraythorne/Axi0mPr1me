@@ -230,11 +230,6 @@
         "detail": "Workflow run 52432101448 completed successfully on Ubuntu and Windows: 32/32 tests, compile, CLI, both PowerShell parsers, WhatIf and pinned train/dev download+validation. Tested Item009 head 565f699951d7b60b51d3efbcd6f98e2f3f66078d; workflow pin ee00cc6a8737eac1a19b3cbd8c9fe326105a171b. All four executable dependency file blobs match the current Item012 branch."
       },
       {
-        "name": "2025 blind test dataset download",
-        "status": "NOT_TESTED",
-        "detail": "Official task page and baseline download instructions inspected; the 2025 blind test dataset and knowledge store have not yet been downloaded or validated."
-      },
-      {
         "name": "50 synthetic tests",
         "status": "PASS",
         "detail": "50/50 passed on Ubuntu and Windows in workflow run 52432977002; tested Item009 head 5a5f35d295a889e16177c83f103840fba24ad510; Item012 dependency commit 5c5013b51122362a2ca7a6bed2f3954fa68ff3e2; zero failures and zero skips."
@@ -293,6 +288,16 @@
         "name": "FEVER 2025 blind test dataset download",
         "status": "NOT_TESTED",
         "detail": "Item012.24 added; first pinned Hugging Face revision discovery, file integrity verification, strict JSONL validation and knowledge-store inventory are pending cross-platform CI."
+      },
+      {
+        "name": "FEVER 2025 blind test download",
+        "status": "BLOCKED_AUTH_REQUIRED",
+        "detail": "GitHub Actions run 52433445135 attempted the official baseline source but Hugging Face returned authentication denial. No dataset bytes were retained. Downloader now accepts a protected read-only HF_TOKEN; workflow must skip this step when the secret is absent and record the block."
+      },
+      {
+        "name": "HF_TOKEN secret handling",
+        "status": "STATIC_REVIEW_PENDING_CI",
+        "detail": "Item012.24 reads HF_TOKEN from process environment, supplies it to Git/HTTPS requests, does not print or persist it, and restores Git environment configuration in finally. Exact-head Windows/Ubuntu parser/WhatIf run pending."
       }
     ],
     "follow_up": "Header-only source revision is included in this commit and will be tested on its exact resulting source commit before changing the overall adapter status to PASS.",
@@ -341,7 +346,7 @@
     "FEVER 2025 leaderboard CSV projection with exact id,claim,evi,label columns.",
     "Unlabelled blind test split is accepted for submission export; scoring is blocked when gold labels are absent."
   ],
-  "security_finding": "The FEVER 2025 evaluator source inspected at revision ac9e2ed21e3c9abfe6b04de553ac4157f094f25c contains a hard-coded API credential; it was not copied or executed.",
+  "security_finding": "FEVER 2025 official metric.py contains an embedded API credential and is not used. The dataset download requires a read-only Hugging Face token stored only as a protected environment/Actions secret; no credential is committed or included in receipts.",
   "file_id": "012.22",
   "owner_item": "012",
   "owner_branch": "item/012-input-reasoning-workbench",
@@ -390,7 +395,8 @@
     "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1": "cb37b6600b398e192f66d092f8de803423d89b17",
     "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md": "19968b5855c33f45f70c19d5aa91ce7b4cfd6bf7",
     "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1": "ed1cc24b10e4993b2bce199086a66d10a2d05f3a",
-    "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json": "dff90f5303fd77ecb5c6e6f6c2ec2f430d943938"
+    "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json": "dff90f5303fd77ecb5c6e6f6c2ec2f430d943938",
+    "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1": "78ebc130010a02a929113487ba058d7bb4d5ec05"
   },
   "manifest_self_reference_note": "candidate_branch_head is the exact Item012 source commit used for validation; this manifest update is a later metadata-only commit and is not substituted for the source-under-test commit.",
   "tested_source_commit": "ee00cc6a8737eac1a19b3cbd8c9fe326105a171b",
@@ -403,5 +409,20 @@
     "legacy_traxiom_ollama_verifier": "NOT_REUSED; external LLM stance generation conflicts with PRIME truth-authority boundary"
   },
   "tested_source_blob_sha": "b55a9a06bdaf84881ff250a458680b4efe05287a",
-  "last_change_summary": "Added Item012.24 FEVER 2025 blind test downloader and expanded the Item012 manifest to record the new external-data acquisition boundary."
+  "last_change_summary": "Harden FEVER 2025 blind-test acquisition for gated Hugging Face access using protected HF_TOKEN environment and no-secret receipts.",
+  "dataset_2025_download": {
+    "script_file_id": "012.24",
+    "script_path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
+    "source_repository": "chenxwh/AVeriTeC",
+    "source_path": "data/test_2025.json",
+    "source_commit": "NOT_RESOLVED_IN_SUCCESSFUL_RUN",
+    "authentication": "READ_ONLY_HF_TOKEN_FROM_PROCESS_ENVIRONMENT",
+    "token_storage": "NEVER_LOGGED_OR_PERSISTED",
+    "status": "BLOCKED_AUTH_REQUIRED",
+    "knowledge_store": "INVENTORY_METADATA_ONLY; NO_SHARD_DOWNLOAD_OR_EXTRACTION",
+    "dataset_bytes_downloaded": false,
+    "noncommercial_license_acceptance_required": true,
+    "commercial_use": "NOT_CLEARED",
+    "owner_separate_permission": "ASSERTED; INSTRUMENT_NOT_INDEPENDENTLY_INSPECTED"
+  }
 }
