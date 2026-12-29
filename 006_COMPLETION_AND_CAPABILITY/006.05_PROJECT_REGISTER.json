@@ -69,6 +69,22 @@
       "status": "CHANGE_CONTROL_MANIFEST"
     }
   ],
-  "status": "OWNER_AUTHORIZATION_FOR_STAGE_H_RECORDED; PR AND MASTER REGISTER READBACK PENDING",
-  "last_change_id": "CHG-073"
+  "status": "OWNER_AUTHORIZATION_RECORDED; STAGE_H_ADAPTER_AND_DATASET_INTEGRITY_PASS; PRIME_RUNTIME_AND_VERIFIED1_NOT_QUALIFIED; PR_AND_MASTER_REGISTER_READBACK_PENDING",
+  "last_change_id": "CHG-073",
+  "execution_evidence": {
+    "change_id": "CHG-073",
+    "workflow_run": 52432101448,
+    "workflow_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432101448",
+    "status": "PASS_ON_UBUNTU_AND_WINDOWS",
+    "synthetic_tests": "32/32",
+    "dev_dataset_sha256": "499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300",
+    "train_dataset_sha256": "ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c",
+    "evidence_file_id": "009.36",
+    "evidence_path": "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json",
+    "runtime_predictions": "NOT_TESTED",
+    "ten_field_record_integration": "NOT_IMPLEMENTED",
+    "official_scores": "NOT_CALCULATED",
+    "verified1": "NOT_QUALIFIED",
+    "production": "NOT_QUALIFIED"
+  }
 }
