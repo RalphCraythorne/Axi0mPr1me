@@ -14,7 +14,7 @@
   "purpose": "Input reasoning workbench: application CLI, adapters, API boundaries, observability, audit and deployment packaging.",
   "subfolder_policy": "Plain grouping names only; every file is assigned one Item012 file ID and registered in 001.02.",
   "file_identifier_rule": "012.FF — two-digit serial while below 100; never reused.",
-  "next_file_serial": "012.24",
+  "next_file_serial": 25,
   "authority": [
     "003.01 MSSV V2.0.0",
     "002.02",
@@ -181,6 +181,13 @@
       "path": "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1",
       "purpose": "PowerShell 7 downloader for pinned official AVeriTeC 2023 train/dev JSON; verifies Git blob SHA-1 and writes SHA-256 rights/provenance receipts outside repository.",
       "status": "IMPLEMENTATION_CANDIDATE_PENDING_39_CASE_EXACT_HEAD_CI_AND_INDEPENDENT_REVIEW"
+    },
+    {
+      "file_id": "012.24",
+      "path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
+      "purpose": "PowerShell 7 downloader for the official FEVER 2025 AVeriTeC blind test JSONL from a pinned Hugging Face dataset revision; writes external integrity and rights receipts.",
+      "status": "PLANNED_PENDING_CREATION",
+      "path_exception": false
     }
   ],
   "cross_item_tests": [
@@ -201,5 +208,5 @@
   ],
   "status": "PARTIAL",
   "last_change_id": "CHG-073",
-  "last_change_summary": "Expanded AVeriTeC adapter to FEVER 2025 JSONL and structural PRIME bundle validation; current 39-case exact-head cross-platform run pending."
+  "last_change_summary": "Reserve Item012.24 for the FEVER 2025 blind test dataset downloader; no 2025 dataset bytes are stored in Git."
 }
