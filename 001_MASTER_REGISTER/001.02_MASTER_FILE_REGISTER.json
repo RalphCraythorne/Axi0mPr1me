@@ -10,7 +10,7 @@
     "tree_entry_count": 283,
     "blob_count": 215,
     "branch_ref_count": 104,
-    "unique_branch_tip_count": 91
+    "unique_branch_tip_count": 92
   },
   "numbering": {
     "main_item": "NNN (000–016)",
@@ -1055,7 +1055,7 @@
     "blob_count": 215,
     "main_head_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
     "branch_ref_count": 104,
-    "unique_branch_tip_count": 91,
+    "unique_branch_tip_count": 92,
     "captured_at_utc": "2026-12-29T02:59:57.686Z",
     "readback": "GITHUB_COMMIT_TREE_AND_RECURSIVE_TREE_READBACK; ALL_215_REGISTER_ROWS_MATCH_PATH_BLOB_SHA_AND_SIZE; SELF_HASH_EXCLUDED"
   },
@@ -3414,9 +3414,9 @@
     },
     "candidate_branch_tree_entry_count": 284,
     "branch_ref_count": 104,
-    "unique_branch_tip_count": 91,
+    "unique_branch_tip_count": 92,
     "candidate_branch_ref_count": 104,
-    "candidate_branch_unique_tip_count": 91,
+    "candidate_branch_unique_tip_count": 92,
     "pr194_post_merge_readback": {
       "pull_request": 194,
       "merge_commit": "715765dcf4237d66e6916d69ba91266f1724f589",
@@ -5779,5 +5779,5 @@
     }
   ],
   "last_change_id": "CHG-073",
-  "last_change_summary": "Record read-back blob for Item001 CHG-073 register manifest 001.18 and correct validation baseline metadata."
+  "last_change_summary": "Update exact live branch-tip count to 92 after refreshing all 104 branch refs."
 }
