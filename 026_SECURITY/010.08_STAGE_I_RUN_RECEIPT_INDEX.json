@@ -6,14 +6,14 @@
   "owner_item": "010",
   "status": "FAIL_PARTIAL_EXECUTION",
   "execution": {
-    "workflow_run_id": 52540776682,
-    "workflow_run_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52540776682",
-    "artifact_id": 18152402156,
-    "artifact_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52540776682/artifacts/18152402156",
-    "artifact_zip_sha256": "643432aec615a309634df0f6b80ba7869771484ebab03fd51f577c2a53bb691f",
-    "receipt_sha256": "e44eb318deb1fa951ac5c103ab653d170568e8ca74d6709f1488c7602cf42886",
-    "raw_log_sha256": "294d874a84a49eaba7443a976d860155015deecc848120f7851429d36b582fcd",
-    "tested_source_commit": "6edd4842718e8148b055ce65147a830f3a76fc25",
+    "workflow_run_id": 52541699852,
+    "workflow_run_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52541699852",
+    "artifact_id": 18152608451,
+    "artifact_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52541699852/artifacts/18152608451",
+    "artifact_zip_sha256": "3822fddb7b26be201069a8942664544a6c3edc0a64dbf6bf59adfa63a49d5c3c",
+    "receipt_sha256": "babd0c94bcef1a782a512c5ee41058fba05d7fa76b2b0a60eff3e96761db317f",
+    "raw_log_sha256": "c715005f271056685c630342502de273c94578d03ad3293c74cef4496d69e3d6",
+    "tested_source_commit": "7a6b0351d6b76fda4aacd53ce8cea6101d2c9f7b",
     "adapter_blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
     "existing_adapter_test_blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
     "stage1_test_harness_blob_sha": "c8ae1c8abd7494a6b88a2cdce73d47c6cb5449e6"
@@ -162,7 +162,20 @@
       "adapter_blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
       "existing_adapter_test_blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
       "stage1_test_harness_blob_sha": "c8ae1c8abd7494a6b88a2cdce73d47c6cb5449e6"
+    },
+    {
+      "workflow_run_id": 52540776682,
+      "workflow_run_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52540776682",
+      "artifact_id": 18152402156,
+      "artifact_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52540776682/artifacts/18152402156",
+      "artifact_zip_sha256": "643432aec615a309634df0f6b80ba7869771484ebab03fd51f577c2a53bb691f",
+      "receipt_sha256": "e44eb318deb1fa951ac5c103ab653d170568e8ca74d6709f1488c7602cf42886",
+      "raw_log_sha256": "294d874a84a49eaba7443a976d860155015deecc848120f7851429d36b582fcd",
+      "tested_source_commit": "6edd4842718e8148b055ce65147a830f3a76fc25",
+      "adapter_blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
+      "existing_adapter_test_blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
+      "stage1_test_harness_blob_sha": "c8ae1c8abd7494a6b88a2cdce73d47c6cb5449e6"
     }
   ],
-  "latest_matrix_confirmation": "Three Stage I failures reproduced on current PR head 6edd484; the base-harness checkout step succeeded; the tested adapter source and Stage I harness blobs are unchanged from the preceding reproduction."
+  "latest_matrix_confirmation": "Three Stage I failures reproduced on current PR head 7a6b035; base-harness checkout succeeded; adapter and Stage I harness blobs unchanged."
 }
