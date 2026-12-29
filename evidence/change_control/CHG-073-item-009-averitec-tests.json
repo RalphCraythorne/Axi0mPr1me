@@ -150,29 +150,44 @@
     "status": "PARTIAL",
     "checks": [
       {
-        "name": "previous synthetic test version",
-        "status": "PASS_HISTORICAL_ONLY",
-        "detail": "23/23 passed on the earlier candidate before current format and exporter tests were added."
+        "name": "previous exact-head cross-platform synthetic suite",
+        "status": "FAIL",
+        "detail": "Windows and Ubuntu ran 31 tests against Item012 commit ba2d029417dc557ec114c61be1ee73d5c9bc4930; 30 passed and one errored because data_quality_warnings was not initialized in the then-current source."
       },
       {
-        "name": "current exact-head synthetic suite",
-        "status": "NOT_TESTED",
-        "detail": "29 test methods are registered; current exact branch head has not been executed."
+        "name": "current test inventory",
+        "status": "PASS_STATIC",
+        "detail": "31 test methods are present in Item009 test source; source blob 4210a38806bc18a6ef780ee114b4cf756007c081."
       },
       {
-        "name": "cross-platform workflow",
-        "status": "NOT_TESTED",
-        "detail": "New workflow runs on Windows and Ubuntu after it is present on main and the next matching PR/push occurs."
+        "name": "current source dependency pin",
+        "status": "UPDATED",
+        "detail": "Workflow now checks out exact Item012 source commit fd5d56a1005ed869a87aebebb93b800d7d460ae7 after removal of the shadowed duplicate loader."
       },
       {
-        "name": "PowerShell 7 parser/runtime",
+        "name": "current exact-head Windows/Ubuntu suite",
         "status": "NOT_TESTED",
-        "detail": "Workflow includes a PowerShell parser check; no workflow run has occurred yet."
+        "detail": "New workflow commit d3529c994ec7b5b41631460ad331057f69f02855 awaits GitHub Actions execution."
       },
       {
-        "name": "real AVeriTeC dataset",
+        "name": "PowerShell 7 parser and downloader WhatIf",
         "status": "NOT_TESTED",
-        "detail": "No dataset execution or benchmark score."
+        "detail": "Included in updated cross-platform workflow."
+      },
+      {
+        "name": "official AVeriTeC 2023 train/dev download and integrity",
+        "status": "NOT_TESTED",
+        "detail": "Included in workflow; requires successful synthetic tests first. Data copies are ephemeral; only verification receipts are retained."
+      },
+      {
+        "name": "official benchmark score",
+        "status": "NOT_CALCULATED",
+        "detail": "No predictions or official scorer run."
+      },
+      {
+        "name": "VERIFIED1 / production qualification",
+        "status": "NOT_QUALIFIED",
+        "detail": "Test adapter only; cannot promote MODE 0 records or qualify PRIME production."
       }
     ]
   },
@@ -190,5 +205,14 @@
   ],
   "file_id": "009.35",
   "owner_item": "009",
-  "owner_branch": "item/009-semantic-tester"
+  "owner_branch": "item/009-semantic-tester",
+  "source_blob_readback": {
+    "tests/test_averitec_adapter.py": "4210a38806bc18a6ef780ee114b4cf756007c081",
+    ".github/workflows/averitec-adapter.yml": "d3529c994ec7b5b41631460ad331057f69f02855",
+    "033_CONFORMANCE_AND_INTEGRATION_TESTS/033.00_PROJECT_REGISTER.json": "1a26120b8852cb258751e64abd4aadb932e2c71c"
+  },
+  "test_method_count": 31,
+  "item012_source_dependency_commit": "fd5d56a1005ed869a87aebebb93b800d7d460ae7",
+  "manifest_parent_commit": "18a3d05d9914844ca357a4ed04827249806fc661",
+  "manifest_self_reference_note": "manifest_parent_commit is the Item009 branch commit before this metadata update; the source-under-test commit is pinned separately and is not inferred from this manifest commit."
 }
