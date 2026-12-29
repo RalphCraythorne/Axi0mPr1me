@@ -1,0 +1,150 @@
+{
+  "schema_id": "AXIOMPRIME-PR-CHANGE-MANIFEST",
+  "schema_version": "1.0.0",
+  "pr_manifest": true,
+  "change_id": "CHG-076",
+  "project_id": "AXIOMPRIME",
+  "title": "Update CHG-064 PR link and allocate CHG-076 to Stage I plan",
+  "working_branch": "item/005-change-and-review-control",
+  "base_commit": "4e37e07c16fee970c2f38fee3ad6ae847ee63156",
+  "declared_changed_paths": [
+    "005_CHANGE_AND_REVIEW_CONTROL/005.05_CHANGE_ID_ALLOCATION.csv",
+    "005_CHANGE_AND_REVIEW_CONTROL/005.00_PROJECT_REGISTER.json",
+    "evidence/change_control/CHG-076-item-005-allocator-update.json"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item000 files changed."
+    },
+    "001": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Item001 master file register follow-up is required for the updated 005.00, 005.05 and new 005.35 manifest."
+    },
+    "002": {
+      "status": "UPDATED",
+      "reason": "CHG-064 allocator row now links the Item002 PR #211; owner item and branch remain unchanged."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item003 files changed."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item004 files changed."
+    },
+    "005": {
+      "status": "UPDATED",
+      "reason": "Updates allocator and Item005 project register only; no ratified MSSV text is changed."
+    },
+    "006": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item006 files changed."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item007 files changed."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item008 files changed."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item009 files changed."
+    },
+    "010": {
+      "status": "UPDATED",
+      "reason": "Allocates CHG-076 to Item010 Stage I plan PR #213."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item011 files changed."
+    },
+    "012": {
+      "status": "UPDATED",
+      "reason": "CHG-073 remains allocated to Item012 / parent PR #198; PR #206 remains its FEVER downloader sub-PR and PR #215 is recorded as a separate Stage I adapter-hardening sub-PR."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item013 files changed."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item014 files changed."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item015 files changed."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item016 files changed."
+    }
+  },
+  "fixed_path_companion_items": [],
+  "validation": {
+    "status": "STAGEI_EXECUTED_FAIL_PARTIAL; PR215_REMEDIATION_OPEN_DRAFT",
+    "checks": [
+      {
+        "name": "Allocator uniqueness",
+        "status": "NOT_TESTED",
+        "detail": "CHG-076 was confirmed unused in main allocator before insertion."
+      },
+      {
+        "name": "CHG-064 ownership preservation",
+        "status": "NOT_TESTED",
+        "detail": "Owner Item002 and branch item/002-project-instructions are unchanged."
+      },
+      {
+        "name": "Ratified MSSV preservation",
+        "status": "NOT_TESTED",
+        "detail": "No Item005 specification text is changed."
+      },
+      {
+        "name": "Stage I execution",
+        "status": "FAIL",
+        "detail": "Run 52540345309: 64 tests, 60 PASS, 3 FAIL, 1 NOT_TESTED; STG1-007, STG1-012, STG1-013 failed; STG1-014 NOT_TESTED."
+      },
+      {
+        "name": "Remediation PR #215 control checks",
+        "status": "PASS_CHANGE_CONTROL_ONLY",
+        "detail": "Run 52540518166 passed repository change-control on exact PR215 head. Adapter conformance run 52540518178 passed but checked out pinned baseline ddffce0, not the PR215 candidate; candidate remains NOT_TESTED."
+      },
+      {
+        "name": "Qualification",
+        "status": "NOT_QUALIFIED",
+        "detail": "VERIFIED1 and production remain NOT_QUALIFIED; no official benchmark score."
+      }
+    ],
+    "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE",
+    "stage_i_run": 52540345309,
+    "stage_i_result": "FAIL_3; 60_PASS; 1_SKIP; 64_TOTAL",
+    "remediation_pr": 215
+  },
+  "side_effects": [
+    "CHG-064 allocator row gains PR #211 link; owner Item002 remains unchanged.",
+    "CHG-076 allocated to Item010 Stage I plan PR #213.",
+    "No ratified Item005 MSSV specification text is modified.",
+    "CHG-073 allocator row records PR #215 as an additional Item012 sub-PR; owner and parent allocation remain unchanged.",
+    "Records the completed Stage I fail/partial result and the open Item012 remediation sub-PR #215; no status is promoted."
+  ],
+  "limitations": [
+    "Item001 master file register update remains required.",
+    "PR #211 and PR #213 remain owner-merge decisions.",
+    "No Stage I tests have been executed.",
+    "Stage I failures remain open until exact-head Item012 remediation tests pass; the PR215 candidate is NOT_TESTED."
+  ],
+  "file_id": "005.35",
+  "owner_item": "005",
+  "owner_branch": "item/005-change-and-review-control",
+  "pull_request": {
+    "number": 214,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/214",
+    "state": "OPEN_DRAFT",
+    "base": "main",
+    "base_sha": "4e37e07c16fee970c2f38fee3ad6ae847ee63156",
+    "branch": "item/005-change-and-review-control",
+    "change_id": "CHG-076"
+  }
+}
