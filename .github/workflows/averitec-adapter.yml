@@ -1,8 +1,8 @@
 # FILE ID: 009.34 — workflow path allocation pending Item001 register.
 # OWNER: Item 009 — item/009-semantic-tester
-# PURPOSE: Reproducible synthetic tests, PowerShell checks and pinned 2023 dataset validation.
+# PURPOSE: Reproducible synthetic tests, PowerShell checks and pinned AVeriTeC 2023/2025 dataset validation.
 # CHG-073: Final rerun after preserving source blank-claim and blank-question anomalies.
-# SECURITY: Downloads only the pinned official 2023 train/dev JSON splits; no credentials, model calls or package installation. Dataset copies are ephemeral and receipts only are retained.
+# SECURITY: Downloads pinned official 2023 train/dev and FEVER 2025 blind-test data only; inventories but does not download the test knowledge store; no credentials, model calls or package installation. Dataset copies are ephemeral and receipts only are retained.
 name: AVeriTeC adapter conformance
 
 on:
@@ -14,6 +14,7 @@ on:
       - "tests/test_averitec_adapter.py"
       - "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1"
       - "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1"
+      - "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1"
       - ".github/workflows/averitec-adapter.yml"
   push:
     branches: [main]
@@ -23,6 +24,7 @@ on:
       - "tests/test_averitec_adapter.py"
       - "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1"
       - "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1"
+      - "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1"
       - ".github/workflows/averitec-adapter.yml"
 
 permissions:
@@ -49,7 +51,7 @@ jobs:
       - name: Checkout exact Item012 implementation dependency
         uses: actions/checkout@v4
         with:
-          ref: 5c5013b51122362a2ca7a6bed2f3954fa68ff3e2
+          ref: 1388d71f221052934b512c766ff833f7feadd590
           path: .averitec-item012
           persist-credentials: false
 
@@ -89,7 +91,8 @@ jobs:
           $ErrorActionPreference = 'Stop'
           $scripts = @(
             '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1',
-            '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1'
+            '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1',
+            '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1'
           )
           foreach ($relative in $scripts) {
             $script = Join-Path $env:GITHUB_WORKSPACE $relative
@@ -109,6 +112,13 @@ jobs:
             throw 'Downloader WhatIf unexpectedly created a dataset file.'
           }
           Write-Output 'AVERITEC_DOWNLOADER_WHATIF=PASS'
+          $download2025Script = Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1'
+          $whatIf2025Target = Join-Path $env:RUNNER_TEMP 'averitec-test-2025-whatif.json'
+          & $download2025Script -Destination $whatIf2025Target -AcceptNonCommercialLicense -WhatIf
+          if (Test-Path -LiteralPath $whatIf2025Target) {
+            throw 'FEVER 2025 downloader WhatIf unexpectedly created a dataset file.'
+          }
+          Write-Output 'AVERITEC_2025_DOWNLOADER_WHATIF=PASS'
 
       - name: Download and validate pinned official AVeriTeC 2023 train/dev splits (non-commercial)
         shell: pwsh
@@ -176,6 +186,109 @@ jobs:
           Write-Output "AVERITEC_2023_TRAIN_QUALITY_WARNINGS=$($trainValidation.data_quality_warning_count)"
           Write-Output "AVERITEC_2023_TRAIN_QUALITY_WARNING_DETAILS=$($expectedWarnings -join ';')"
           Write-Output 'AVERITEC_2023_TRAIN_DATASET_VALIDATION=PASS'
+
+      - name: Download and validate FEVER 2025 blind test JSON (non-commercial)
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/src')
+          $download2025Script = Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1'
+          $datasetPath = Join-Path $env:RUNNER_TEMP 'averitec-test-2025.json'
+          $downloadReceipt = "$datasetPath.manifest.json"
+          $adapterReceipt = Join-Path $env:RUNNER_TEMP 'averitec-test-2025.adapter-manifest.json'
+          & $download2025Script -Destination $datasetPath -AcceptNonCommercialLicense
+          if (-not (Test-Path -LiteralPath $datasetPath -PathType Leaf)) { throw 'FEVER 2025 blind test data was not downloaded.' }
+          $download = Get-Content -LiteralPath $downloadReceipt -Raw | ConvertFrom-Json
+          if ($download.execution -ne 'DATA_DOWNLOAD_ONLY; NO_PRIME_CLAIM_INFERENCE_OR_PREDICTION') { throw 'FEVER 2025 receipt execution scope is incorrect.' }
+          if ($download.commercial_use -ne 'NOT_CLEARED_BY_THIS_RECEIPT') { throw 'FEVER 2025 receipt must not imply commercial-use clearance.' }
+          if ($download.source_revision -notmatch '^[0-9a-f]{40}        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: averitec-2023-2025-verification-receipts-${{ matrix.os }}
+          path: |
+            ${{ runner.temp }}/averitec-dev.json.manifest.json
+            ${{ runner.temp }}/averitec-dev.adapter-manifest.json
+            ${{ runner.temp }}/averitec-train.json.manifest.json
+            ${{ runner.temp }}/averitec-train.adapter-manifest.json
+            ${{ runner.temp }}/averitec-test-2025.json.manifest.json
+            ${{ runner.temp }}/averitec-test-2025.adapter-manifest.json
+          if-no-files-found: warn
+          retention-days: 30
+
+      - name: Remove ephemeral licensed dataset copy
+        if: always()
+        shell: pwsh
+        run: |
+          foreach ($name in @('averitec-dev.json', 'averitec-train.json', 'averitec-test-2025.json')) {
+            $datasetPath = Join-Path $env:RUNNER_TEMP $name
+            if (Test-Path -LiteralPath $datasetPath) {
+              Remove-Item -LiteralPath $datasetPath -Force
+            }
+          }
+) { throw 'FEVER 2025 source revision is not pinned to a full commit.' }
+          $env:AVERITEC_2025_DATASET = $datasetPath
+          $env:AVERITEC_2025_RECEIPT = $downloadReceipt
+          $env:AVERITEC_2025_ADAPTER_RECEIPT = $adapterReceipt
+          @'
+          import json, os
+          from pathlib import Path
+          from axiompr1me.averitec import load_dataset
+
+          dataset_path = Path(os.environ["AVERITEC_2025_DATASET"])
+          receipt_path = Path(os.environ["AVERITEC_2025_RECEIPT"])
+          adapter_path = Path(os.environ["AVERITEC_2025_ADAPTER_RECEIPT"])
+          dataset = load_dataset(dataset_path)
+          if len(dataset.claims) != 1000:
+              raise SystemExit(f"Expected 1000 FEVER 2025 blind claims; received {len(dataset.claims)}")
+          if len(set(dataset.claim_ids)) != len(dataset.claim_ids):
+              raise SystemExit("FEVER 2025 claim IDs are not unique")
+          if any(claim.get("label") not in (None, "") for claim in dataset.claims):
+              raise SystemExit("Blind FEVER 2025 test data unexpectedly contains labels")
+          receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
+          receipt["claim_count"] = len(dataset.claims)
+          receipt["claim_ids_unique"] = True
+          receipt["label_presence"] = "ALL_UNLABELLED"
+          receipt["adapter_validation_status"] = "PASS_STRICT_DATASET_SCHEMA"
+          receipt["data_quality_warning_count"] = len(dataset.data_quality_warnings)
+          receipt["data_quality_warnings"] = list(dataset.data_quality_warnings)
+          receipt_path.write_text(json.dumps(receipt, sort_keys=True, indent=2) + "\n", encoding="utf-8")
+          adapter = {
+              "schema_id": "AXIOMPRIME-AVERITEC-2025-ADAPTER-VALIDATION",
+              "schema_version": "1.0.0",
+              "source_revision": receipt["source_revision"],
+              "source_sha256": dataset.sha256,
+              "claim_count": len(dataset.claims),
+              "claim_ids_unique": True,
+              "label_presence": "ALL_UNLABELLED",
+              "data_quality_warning_count": len(dataset.data_quality_warnings),
+              "data_quality_warnings": list(dataset.data_quality_warnings),
+              "semantic_evidence_adequacy": "NOT_ASSESSED",
+              "prime_predictions": "NOT_SUPPLIED",
+              "official_ev2r_score": "NOT_CALCULATED",
+              "verified1": "NOT_QUALIFIED",
+              "production_qualification": "NOT_QUALIFIED",
+          }
+          adapter_path.write_text(json.dumps(adapter, sort_keys=True, indent=2) + "\n", encoding="utf-8")
+          print(json.dumps({
+              "status": "PASS_STRICT_DATASET_SCHEMA",
+              "claim_count": len(dataset.claims),
+              "dataset_sha256": dataset.sha256,
+              "source_revision": receipt["source_revision"],
+              "data_quality_warning_count": len(dataset.data_quality_warnings),
+              "knowledge_store_status": receipt["knowledge_store_status"],
+              "knowledge_store_file_count": receipt["knowledge_store_file_count"],
+              "knowledge_store_total_bytes": receipt["knowledge_store_total_bytes"],
+          }, sort_keys=True))
+          '@ | python -
+          if ($LASTEXITCODE -ne 0) { throw "FEVER 2025 strict dataset validation failed: $LASTEXITCODE" }
+          $verified = Get-Content -LiteralPath $downloadReceipt -Raw | ConvertFrom-Json
+          Write-Output "AVERITEC_2025_CLAIMS=$($verified.claim_count)"
+          Write-Output "AVERITEC_2025_SHA256=$($verified.sha256)"
+          Write-Output "AVERITEC_2025_SOURCE_REVISION=$($verified.source_revision)"
+          Write-Output "AVERITEC_2025_KNOWLEDGE_STORE_STATUS=$($verified.knowledge_store_status)"
+          Write-Output "AVERITEC_2025_KNOWLEDGE_STORE_FILE_COUNT=$($verified.knowledge_store_file_count)"
+          Write-Output "AVERITEC_2025_KNOWLEDGE_STORE_TOTAL_BYTES=$($verified.knowledge_store_total_bytes)"
+          Write-Output 'AVERITEC_2025_DATASET_VALIDATION=PASS'
 
       - name: Preserve dataset verification receipts only
         if: always()
