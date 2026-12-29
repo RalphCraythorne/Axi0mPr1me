@@ -4770,7 +4770,9 @@
       "candidate_blob_sha": "6d08cb3795a3de72e4d7fd4723fbadc5764b0652",
       "size_bytes": 6797,
       "old_main_blob_sha": null,
-      "status": "PR_OPEN_DRAFT"
+      "status": "PR_OPEN_DRAFT",
+      "pull_request_number": 200,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/200"
     },
     {
       "file_id": "009.36",
@@ -5052,8 +5054,8 @@
       "source_branch_commit": "3355f8bd78199a41dd16541d32ea1c0012af7043",
       "blob_sha": "6d08cb3795a3de72e4d7fd4723fbadc5764b0652",
       "size_bytes": 6797,
-      "pull_request_number": null,
-      "pull_request_url": null
+      "pull_request_number": 200,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/200"
     },
     {
       "file_id": "009.36",
@@ -5261,5 +5263,5 @@
     }
   ],
   "last_change_id": "CHG-073",
-  "last_change_summary": "Allocate Item009.36 and record exact blob for the 2023 train/dev cross-platform execution receipt."
+  "last_change_summary": "Record exact CHG-073 candidate blobs, including Item006.14 and Item009.36 evidence receipt, with linked owner PRs."
 }
