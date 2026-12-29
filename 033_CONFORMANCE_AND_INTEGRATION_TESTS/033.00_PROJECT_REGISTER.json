@@ -78,18 +78,19 @@
     "The FEVER 2025 official leaderboard requires CSV columns id,claim,evi,label; the source JSONL remains the full provenance record.",
     "The official Ev2R metric is not reproduced locally; do not run a published scorer containing embedded credentials."
   ],
-  "status": "PASS — 50 synthetic tests, optional PRIME ten-field bundle structural validation, CLI bundle integration, and official AVeriTeC 2023 train/dev integrity validation passed on Windows and Ubuntu. PRIME runtime and official scoring remain open. PR #198 and #200 are merged; PR #197 is merged; PR #203 remains open draft.",
+  "status": "PARTIAL — 50 synthetic tests and 2023 train/dev integrity passed on prior CI; exact-head workflow rerun pending. FEVER 2025 acquisition gated by HF_TOKEN and explicit enable variable. PRIME runtime/official score remain NOT_QUALIFIED.",
   "latest_verification": {
     "workflow_run": 52432977002,
     "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432977002",
-    "result": "PASS",
+    "result": "PASS_HISTORICAL_HEAD; EXACT_CURRENT_HEAD_PENDING",
     "platforms": [
       "ubuntu-latest",
       "windows-latest"
     ],
     "synthetic_tests": "50/50 each; zero failures; zero skips",
     "dataset_validation": "PASS; 500 dev and 3,068 train claims; two preserved train source anomalies",
-    "prime_bundle": "PASS_STRUCTURAL_ONLY; no hash recomputation, signature verification, registry resolution, independent source readback, record generation or MODE1 promotion"
+    "prime_bundle": "PASS_STRUCTURAL_ONLY; no hash recomputation, signature verification, registry resolution, independent source readback, record generation or MODE1 promotion",
+    "note": "50/50 synthetic tests on Windows/Ubuntu; 2023 dev/train validation PASS. New workflow additionally gates 2025 download on HF_TOKEN and explicit enable variable; rerun pending."
   },
   "linked_prs": {
     "item001": {
@@ -109,7 +110,7 @@
       "status": "MERGED"
     },
     "item009": {
-      "number": 199,
+      "number": 205,
       "status": "OPEN_DRAFT"
     }
   }
