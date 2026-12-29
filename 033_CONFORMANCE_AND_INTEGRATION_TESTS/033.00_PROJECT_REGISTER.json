@@ -24,27 +24,27 @@
     {
       "file_id": "009.33",
       "path": "tests/test_averitec_adapter.py",
-      "purpose": "50 synthetic tests including AVeriTeC 2023/2025 formats, data-quality anomalies, strict PRIME ten-field bundle validation, negative cases and CLI evaluate/export bundle integration.",
+      "purpose": "50 synthetic and negative tests for AVeriTeC 2023/2025 formats, evidence binding, data-quality anomalies, CLI export and structural PRIME ten-field bundle validation.",
       "status": "CI_VERIFIED_PENDING_PR_MERGE",
       "path_exception": true
     },
     {
       "file_id": "009.34",
       "path": ".github/workflows/averitec-adapter.yml",
-      "purpose": "Cross-platform 50-test synthetic suite, CLI flag/integration smoke, PowerShell 7 parser/WhatIf and pinned official train/dev dataset integrity workflow.",
+      "purpose": "Ubuntu/Windows 50-test conformance workflow; PowerShell 7 parser/WhatIf; pinned 2023 train/dev integrity; official 2025 Drive download and strict schema validation; receipt-only artifacts and cleanup.",
       "status": "CI_VERIFIED_PENDING_PR_MERGE",
       "path_exception": true
     },
     {
       "file_id": "009.35",
       "path": "evidence/change_control/CHG-073-item-009-averitec-tests.json",
-      "purpose": "CHG-073 Item009 change-control manifest for AVeriTeC synthetic tests and CI workflow.",
-      "status": "CHANGE_CONTROL_MANIFEST_PENDING_PR"
+      "purpose": "CHG-073 Item009 manifest recording exact cross-platform 50-test and 2023/2025 dataset validation evidence.",
+      "status": "CHANGE_CONTROL_MANIFEST_PENDING_PR_MERGE"
     },
     {
       "file_id": "009.36",
       "path": "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json",
-      "purpose": "Durable receipt for 50-test Windows/Ubuntu pass, PRIME record bundle structural tests and pinned official 2023 train/dev integrity validation; metadata and hashes only, no dataset content.",
+      "purpose": "Metadata-only receipts for 50-test, 2023 train/dev and FEVER 2025 dataset validation; no dataset content committed.",
       "status": "EVIDENCE_RECORDED"
     }
   ],
@@ -78,40 +78,63 @@
     "The FEVER 2025 official leaderboard requires CSV columns id,claim,evi,label; the source JSONL remains the full provenance record.",
     "The official Ev2R metric is not reproduced locally; do not run a published scorer containing embedded credentials."
   ],
-  "status": "PARTIAL — 50 synthetic tests and 2023 train/dev integrity passed on prior CI; exact-head workflow rerun pending. FEVER 2025 acquisition gated by HF_TOKEN and explicit enable variable. PRIME runtime/official score remain NOT_QUALIFIED.",
+  "status": "PARTIAL — 50 synthetic tests, AVeriTeC 2023 train/dev integrity and FEVER 2025 blind-test data download/schema validation PASS on Ubuntu and Windows. PRIME runtime prediction integration, official benchmark scores and production qualification remain NOT_DONE.",
   "latest_verification": {
-    "workflow_run": 52432977002,
-    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432977002",
-    "result": "PASS_HISTORICAL_HEAD; EXACT_CURRENT_HEAD_PENDING",
-    "platforms": [
-      "ubuntu-latest",
-      "windows-latest"
-    ],
+    "workflow_run": 52435647888,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52435647888",
+    "result": "PASS_BOTH_PLATFORMS",
+    "tested_pr_head": "f552e7add16ada0f862d69372e00ae6cbaf3c106",
+    "item012_source_commit": "ddffce0ad00c321d88ae9f982ec90e98a09c2b2c",
+    "item012_merge_commit": "543a2a25e37063274e8d38c7220f8763f87ba474",
     "synthetic_tests": "50/50 each; zero failures; zero skips",
-    "dataset_validation": "PASS; 500 dev and 3,068 train claims; two preserved train source anomalies",
-    "prime_bundle": "PASS_STRUCTURAL_ONLY; no hash recomputation, signature verification, registry resolution, independent source readback, record generation or MODE1 promotion",
-    "note": "50/50 synthetic tests on Windows/Ubuntu; 2023 dev/train validation PASS. New workflow additionally gates 2025 download on HF_TOKEN and explicit enable variable; rerun pending."
+    "python_compile": "PASS_BOTH_PLATFORMS",
+    "cli_smoke": "PASS_BOTH_PLATFORMS",
+    "powershell7_parser": "PASS_BOTH_PLATFORMS",
+    "downloader_whatif": "PASS_BOTH_PLATFORMS",
+    "averitec_2023_dev": "PASS_500_CLAIMS_SHA256_499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300",
+    "averitec_2023_train": "PASS_3068_CLAIMS_SHA256_ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c_TWO_SOURCE_WARNINGS_PRESERVED",
+    "fever_2025": "PASS_1000_UNLABELLED_CLAIMS_SHA256_d442cfaa65a68528c38fc932ca718ea2f176fea96ccff2f7260a921893430b19",
+    "fever_2025_size_bytes": 422135,
+    "knowledge_store_download": "NOT_DOWNLOADED",
+    "prime_bundle": "PASS_STRUCTURAL_ONLY; record generation/hash recomputation/signature verification/registry resolution/source readback not implemented or tested",
+    "production_qualification": "NOT_QUALIFIED",
+    "artifacts": [
+      18108403956,
+      18107473917
+    ]
   },
-  "linked_prs": {
-    "item001": {
+  "linked_prs": [
+    {
+      "number": 189,
+      "status": "MERGED",
+      "item": "005"
+    },
+    {
       "number": 197,
-      "status": "MERGED"
+      "status": "MERGED",
+      "item": "001"
     },
-    "item005": {
-      "number": 203,
-      "status": "OPEN_DRAFT"
-    },
-    "item006": {
-      "number": 200,
-      "status": "MERGED"
-    },
-    "item012": {
+    {
       "number": 198,
-      "status": "MERGED"
+      "status": "MERGED",
+      "item": "012"
     },
-    "item009": {
+    {
+      "number": 200,
+      "status": "MERGED",
+      "item": "006"
+    },
+    {
+      "number": 204,
+      "status": "MERGED",
+      "item": "012",
+      "merge_commit": "543a2a25e37063274e8d38c7220f8763f87ba474"
+    },
+    {
       "number": 205,
-      "status": "OPEN_DRAFT"
+      "status": "OPEN_DRAFT",
+      "item": "009",
+      "head": "f552e7add16ada0f862d69372e00ae6cbaf3c106"
     }
-  }
+  ]
 }
