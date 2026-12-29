@@ -54,7 +54,7 @@
       "status": "ACTIVE_PR_CHANGE_CONTROL_MANIFEST"
     }
   ],
-  "status": "CHG-073_POST_MERGE_WHY_AND_APPEND_ONLY_LOG_RECONCILED; PR206_OPEN_DRAFT; PR203_CLOSED_UNMERGED_STALE_BASE; REPOSITORY_CHANGE_CONTROL_PENDING_NEW_PR",
+  "status": "CHG-073_POST_MERGE_WHY_AND_APPEND_ONLY_LOG_RECONCILED; PR207_OPEN_DRAFT; PR205_AND_PR206_OPEN_DRAFT; EXACT_HEAD_CHANGE_CONTROL_PENDING",
   "legacy_source_files": [
     {
       "file_id": "005.12",
@@ -90,14 +90,16 @@
     "verified1": "NOT_QUALIFIED"
   },
   "active_change_control_pr": {
-    "number": 206,
-    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/206",
-    "state": "OPEN_DRAFT_PENDING_BASE_REFRESH_VERIFICATION",
+    "number": 207,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/207",
+    "state": "OPEN_DRAFT",
     "base": "main",
     "base_sha": "858b70f250e1da731d749a8a1cbddb606412c673",
     "branch": "item/005-change-and-review-control",
     "change_id": "CHG-073",
-    "replaced_pr": 203,
+    "replaced_prs": [
+      203
+    ],
     "independent_review": "PENDING",
     "merge": "NOT_MERGED"
   },
@@ -110,7 +112,35 @@
     {
       "number": 203,
       "status": "CLOSED_UNMERGED",
-      "reason": "PR event used stale base SHA 2b4359 after main had advanced to 858b70; push event passed at the aligned merge base. Replaced by PR206 with a fresh base snapshot."
+      "reason": "Stale PR base SHA 2b4359 after main advanced; replaced by PR207."
     }
-  ]
+  ],
+  "linked_change_prs": {
+    "item001": {
+      "number": 197,
+      "status": "MERGED"
+    },
+    "item005": {
+      "number": 207,
+      "status": "OPEN_DRAFT"
+    },
+    "item006": {
+      "number": 200,
+      "status": "MERGED"
+    },
+    "item009": {
+      "number": 205,
+      "status": "OPEN_DRAFT",
+      "supersedes": 199
+    },
+    "item012_adapter": {
+      "number": 198,
+      "status": "MERGED"
+    },
+    "item012_2025_source": {
+      "number": 206,
+      "status": "OPEN_DRAFT",
+      "supersedes": 204
+    }
+  }
 }
