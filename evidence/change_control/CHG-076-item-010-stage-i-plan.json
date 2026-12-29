@@ -147,7 +147,7 @@
     ]
   },
   "validation": {
-    "status": "HARNESS_AND_TRACEABILITY_CORRECTED; CI_RERUN_PENDING",
+    "status": "WORKFLOW_SOURCE_BLOB_BINDING_FIXED; RERUN_PENDING",
     "checks": [
       {
         "name": "Threat model",
@@ -176,7 +176,7 @@
       }
     ],
     "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE",
-    "note": "The new workflow file is not yet on main, so it cannot run on this plan PR until the owner merges PR #213. After merge, the main push event checks out the exact merge commit and runs the synthetic-only suite in a Docker network-none container."
+    "note": "Previous run failed before test execution because PowerShell parsed $sourceCommit:path as a drive-qualified variable. The workflow now builds Git object specs by concatenation; no test results were produced by the failed run."
   },
   "side_effects": [
     "No test was executed by this plan commit.",
@@ -208,6 +208,6 @@
     "real_dataset_files": "PROHIBITED",
     "production": "PROHIBITED"
   },
-  "candidate_workflow_blob_sha": "4d011d006c0099e6295589bb6f865116a0209f15",
+  "candidate_workflow_blob_sha": "72706443536a919bd2289efbb1402e6ad9bebb62",
   "candidate_test_blob_sha": "a48f90f0db9f7588d7126463672a07d74095a16f"
 }

@@ -46,9 +46,12 @@ jobs:
           $sourceCommit = $env:SOURCE_COMMIT
           $head = (git rev-parse HEAD).Trim()
           if ($head -ne $sourceCommit) { throw "Checked out SHA $head does not equal PR head $sourceCommit" }
-          $adapterBlob = (git rev-parse "$sourceCommit:src/axiompr1me/averitec.py").Trim()
-          $existingTestBlob = (git rev-parse "$sourceCommit:tests/test_averitec_adapter.py").Trim()
-          $stage1TestBlob = (git rev-parse "$sourceCommit:026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py").Trim()
+          $adapterSpec = $sourceCommit + ':src/axiompr1me/averitec.py'
+          $existingTestSpec = $sourceCommit + ':tests/test_averitec_adapter.py'
+          $stage1TestSpec = $sourceCommit + ':026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py'
+          $adapterBlob = (git rev-parse $adapterSpec).Trim()
+          $existingTestBlob = (git rev-parse $existingTestSpec).Trim()
+          $stage1TestBlob = (git rev-parse $stage1TestSpec).Trim()
           foreach ($sha in @($sourceCommit, $adapterBlob, $existingTestBlob, $stage1TestBlob)) {
             if ($sha -notmatch '^[0-9a-f]{40}$') { throw "Invalid exact source identity: $sha" }
           }
