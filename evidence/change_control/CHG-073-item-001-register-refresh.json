@@ -186,6 +186,23 @@
         "ubuntu_artifact_sha256": "698063b4541ccb150dd97ff43414acd51d1ec1670759d022b41a0fd104dd9d82",
         "windows_artifact_sha256": "c929a9a0b0643ce8f2981771647aa87b01044154b58065d305aa2505b55fd435"
       }
+    },
+    "branch_census": {
+      "branch_count": 106,
+      "unique_branch_tips": 97,
+      "permanent_item_branches": 17,
+      "non_target_branches": 88,
+      "late_readback_branch_updates": [
+        {
+          "branch": "item/005-change-and-review-control",
+          "head_sha": "d285a530d3527e2048156e8af8d69805e7a4ce28"
+        }
+      ],
+      "self_branch_exception": {
+        "branch": "item/001-master-register",
+        "registered_parent_head": "7585482ada634510333c68dc33c648ea7fc96670",
+        "final_head_to_be_read_back_after_this_commit": true
+      }
     }
   },
   "side_effects": [
@@ -199,6 +216,6 @@
     "Item002 workflow header and Item015 filename/header corrections remain owner follow-ups.",
     "No archive-tag reassessment; no PRIME or VERIFIED1 qualification."
   ],
-  "last_change_summary": "Item001 snapshot against fa0dbd25131459b09900f4fa41e2bf349cedbfb1; 234 blobs; 106 branches; register owner review pending.",
+  "last_change_summary": "Item001 snapshot against fa0dbd25131459b09900f4fa41e2bf349cedbfb1; 234 blobs; 106 branches; register owner review pending. Final branch census includes the completed Item005 allocator update head d285a530d3527e2048156e8af8d69805e7a4ce28; Item001 self-head remains an explicit parent-head exception.",
   "status": "ITEM001_REGISTER_REFRESHED_ON_OWNER_BRANCH; OWNER_REVIEW_PENDING"
 }

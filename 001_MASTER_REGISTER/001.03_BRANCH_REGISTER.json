@@ -455,7 +455,7 @@
     "owner_written_approval_required_for_history_rewrite": true
   },
   "current_snapshot": {
-    "captured_at_utc": "2026-12-29T15:28:16.101Z",
+    "captured_at_utc": "2026-12-29T15:34:35.385Z",
     "main_head_sha": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
     "total_current_branches": 106,
     "target_item_branch_count": 17,
@@ -502,7 +502,7 @@
     ],
     "self_reference_note": "work/item-001-chg073-register-refresh-20261229 parent head at capture: 09bef127a40b2a6d889b2aa843c8d2ec4a4ee702; final branch-register refresh commit and resulting branch head must be read back after commit.",
     "live_unique_head_commit_count": 97,
-    "live_readback_scope": "106 GitHub refs read back from API pages 1 and 2; all names/heads exact. Stage-B tag reassessment NOT_PERFORMED.",
+    "live_readback_scope": "Final post-allocator-update GitHub API census: all 106 names/heads match, except Item001's own branch head is represented by its parent to avoid self-reference.",
     "stage_b_comparison_note": "Stage B receipt and tag-comparison fields retained as historical 2026-12-28 evidence; archive-tag reassessment is not performed by this PR.",
     "item006_head_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
     "item006_refreshed_at_utc": "2026-12-29T03:03:59.647Z",
@@ -685,7 +685,7 @@
     },
     {
       "name": "item/005-change-and-review-control",
-      "head_sha": "44230d740b38da055755069f224de0559ce47114",
+      "head_sha": "d285a530d3527e2048156e8af8d69805e7a4ce28",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -14095,7 +14095,7 @@
     "branch_count": 106,
     "permanent_item_branch_count": 17,
     "non_target_branch_count": 88,
-    "changed_branch_head_count": 11,
+    "changed_branch_head_count": 12,
     "changed_branch_names": [
       "item/001-master-register",
       "item/002-project-instructions",
@@ -14116,7 +14116,7 @@
     ],
     "removed_branch_count": 0,
     "removed_branch_names": [],
-    "captured_at_utc": "2026-12-29T15:28:16.101Z",
+    "captured_at_utc": "2026-12-29T15:34:35.385Z",
     "exact_live_api_readback": true,
     "stage_b_tag_reassessment": "NOT_PERFORMED; historical Stage-B tags preserved",
     "refreshed_owner_heads": {
@@ -14142,8 +14142,16 @@
     "item001_parent_head_sha": "72491af100e852e8b507f23532000ea15c21794b",
     "self_register_refresh_utc": "2026-12-29T15:28:16.101Z",
     "exact_parent_head_readback": true,
-    "self_reference_note": "Item001 branch row records pre-register commit parent 72491af100e852e8b507f23532000ea15c21794b; final head is read back after push and given in PR because self-reference cannot be stored in its own tree.",
-    "archive_tag_reassessment": "NOT_PERFORMED"
+    "self_reference_note": "All live branch heads were read back at 2026-12-29T15:34:35.385Z; Item005 head d285a530d3527e2048156e8af8d69805e7a4ce28 matches. Item001's own row intentionally records pre-final-refresh parent 7585482ada634510333c68dc33c648ea7fc96670; final Item001 branch commit is external to the register to avoid self-referential hash.",
+    "archive_tag_reassessment": "NOT_PERFORMED",
+    "live_unique_head_commit_count": 97,
+    "late_readback_updates": [
+      {
+        "branch": "item/005-change-and-review-control",
+        "head_sha": "d285a530d3527e2048156e8af8d69805e7a4ce28",
+        "reason": "Item005 allocator follow-up PR #217 created after first Item001 branch census."
+      }
+    ]
   },
   "pr_a_branch_readback_note": "Item001 register refresh is on permanent owner branch after normal non-force merge of main; final branch head read back after push.",
   "live_unique_head_commit_count": 97
