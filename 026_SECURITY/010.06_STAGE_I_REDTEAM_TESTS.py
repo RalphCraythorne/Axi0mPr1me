@@ -68,7 +68,7 @@ class StageIRedTeamTests(unittest.TestCase):
     def test_stg1_012_labelled_blind_test_split_is_not_scored(self):
         _,_,predictions=self.fixture._prime_record_bundle_fixture()
         manifest=dict(self.fixture.manifest); manifest["split"]="test"
-        with self.assertRaisesRegex(AVeriTeCError,"unlabelled"): averitec.evaluate(self.dataset,predictions,"f"*64,manifest)
+        with self.assertRaisesRegex(AVeriTeCError,"blind/test split is not scoreable"): averitec.evaluate(self.dataset,predictions,"f"*64,manifest)
     def test_stg1_013_partial_publication_failure_leaves_no_final_output(self):
         output=self.root/"partial-publication"
         def fail_publish(src,dst):
