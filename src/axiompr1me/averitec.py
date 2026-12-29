@@ -2,7 +2,7 @@
 # CANONICAL PATH: src/axiompr1me/averitec.py
 # OWNER: Item 012 — item/012-input-reasoning-workbench
 # PURPOSE: Strict offline AVeriTeC dataset, rights-manifest, prediction and evaluation adapter.
-# STATUS: IMPLEMENTATION CANDIDATE; independent review and repository CI pending.
+# STATUS: IMPLEMENTATION CANDIDATE; adapter/data CI evidence is recorded in Item009.36; independent review and PRIME runtime integration remain pending.
 # AUTHORITY: Item 003.01 MSSV V2.0.0; Items 002.02–002.04; Item 006.07 Stage H.
 # SPECIFICATION AUTHORITY: Item003.01 MSSV V2.0.0
 # MSSV_DOCUMENT: 003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md
@@ -16,7 +16,7 @@
 # INPUTS/OUTPUTS: External JSON dataset, manifest and predictions; evaluation receipt and human-review CSV.
 # DEPENDENCIES: Python 3.11+ standard library only. No network or model calls.
 # CREATED: 2026-12-29; Africa/Johannesburg.
-# TESTS: tests/test_averitec_adapter.py; local synthetic suite 23/23 PASS; cross-platform NOT_TESTED.
+# TESTS: tests/test_averitec_adapter.py; exact cross-platform results are recorded in Item009.36; PRIME runtime NOT_TESTED.
 # -----------------------------------------------------------------------------
 """Bounded, offline AVeriTeC dataset and prediction validation.
 

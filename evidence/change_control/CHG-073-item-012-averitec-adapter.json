@@ -146,32 +146,32 @@
     ]
   },
   "validation": {
-    "status": "PASS_FOR_ADAPTER_AND_DATASET_INTEGRITY; PRIME_RUNTIME_NOT_TESTED",
+    "status": "PARTIAL_PENDING_HEADER_REVISION_RERUN",
     "checks": [
       {
         "name": "32 synthetic tests",
-        "status": "PASS",
-        "detail": "32/32 passed on Ubuntu and Windows in workflow run 52431863560; exact test blob 97dd4ee3858da8ec7e7aff7e0b6baeb57c473629."
+        "status": "PASS_ON_PRIOR_SOURCE_BLOB",
+        "detail": "32/32 passed on Ubuntu and Windows in workflow run 52432101448 against source blob b55a9a06bdaf84881ff250a458680b4efe05287a and test blob 97dd4ee3858da8ec7e7aff7e0b6baeb57c473629. This commit updates only the source header; exact new source commit will be rerun."
       },
       {
         "name": "Python compile",
-        "status": "PASS",
-        "detail": "Exact Item012 source commit 4724dca9841863e748fa856aa6b1942ef4e2a738 compiled on Ubuntu and Windows."
+        "status": "PASS_ON_PRIOR_SOURCE_BLOB",
+        "detail": "Python 3.11 compilation passed on Ubuntu and Windows in run 52432101448; header-only source revision pending exact-head rerun."
       },
       {
         "name": "CLI smoke",
-        "status": "PASS",
-        "detail": "CLI --help executed successfully on Ubuntu and Windows."
+        "status": "PASS_ON_PRIOR_SOURCE_BLOB",
+        "detail": "CLI --help passed on Ubuntu and Windows in run 52432101448; header-only source revision pending exact-head rerun."
       },
       {
         "name": "PowerShell 7 parser",
         "status": "PASS",
-        "detail": "Evaluation runner and pinned dataset downloader parsed successfully on Ubuntu and Windows."
+        "detail": "Evaluation runner and pinned dataset downloader parsed successfully on Ubuntu and Windows in run 52432101448."
       },
       {
         "name": "Downloader WhatIf",
         "status": "PASS",
-        "detail": "No-network -WhatIf smoke passed on Ubuntu and Windows."
+        "detail": "No-network -WhatIf smoke passed on Ubuntu and Windows in run 52432101448."
       },
       {
         "name": "AVeriTeC 2023 dev data",
@@ -186,7 +186,7 @@
       {
         "name": "dataset receipts",
         "status": "PASS",
-        "detail": "Ubuntu artifact 18108220436 and Windows artifact 18108045260 contain receipt/manifests only; dataset files were deleted from both ephemeral runners."
+        "detail": "Latest run 52432101448 artifacts: Ubuntu 18106328992 (ZIP SHA-256 95840acfde8e62301dbf9a4aacda18c02ec409ab95e300b63ea8ebafc077ee88); Windows 18106543213 (ZIP SHA-256 1d250082e7e25e695da90bfcdfd2342c018e2295f0fcd8ff6908e29a7c81f174). Each contains four receipt/manifest JSON files only; no dataset bytes."
       },
       {
         "name": "PRIME runtime prediction generation",
@@ -213,7 +213,8 @@
         "status": "PASS",
         "detail": "Workflow run 52432101448 completed successfully on Ubuntu and Windows: 32/32 tests, compile, CLI, both PowerShell parsers, WhatIf and pinned train/dev download+validation. Tested Item009 head 565f699951d7b60b51d3efbcd6f98e2f3f66078d; workflow pin ee00cc6a8737eac1a19b3cbd8c9fe326105a171b. All four executable dependency file blobs match the current Item012 branch."
       }
-    ]
+    ],
+    "follow_up": "Header-only source revision is included in this commit and will be tested on its exact resulting source commit before changing the overall adapter status to PASS."
   },
   "side_effects": [
     "Added source and operator files only to item/012-input-reasoning-workbench.",
@@ -273,13 +274,17 @@
       "BLANK_QUESTION_TEXT:claim_index=438:question_index=2",
       "BLANK_CLAIM_TEXT:claim_index=1948"
     ],
-    "ci_run_id": 52431863560,
-    "ci_run_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52431863560",
+    "ci_run_id": 52432101448,
+    "ci_run_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432101448",
     "receipt_artifact_ids": {
-      "ubuntu": 18108220436,
-      "windows": 18108045260
+      "ubuntu": 18106328992,
+      "windows": 18106543213
     },
-    "dataset_files_retained": "NO; removed from ephemeral runners"
+    "dataset_files_retained": "NO; removed from ephemeral runners",
+    "receipt_artifact_zip_sha256": {
+      "ubuntu": "95840acfde8e62301dbf9a4aacda18c02ec409ab95e300b63ea8ebafc077ee88",
+      "windows": "1d250082e7e25e695da90bfcdfd2342c018e2295f0fcd8ff6908e29a7c81f174"
+    }
   },
   "candidate_branch_head": "ef30aef4666661d21eb0b0ad00707888366dec42",
   "source_blob_readback": {
@@ -291,7 +296,7 @@
     "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json": "19a654020d97a65232591216bed90080b9ee3e1b"
   },
   "manifest_self_reference_note": "candidate_branch_head is the exact Item012 source commit used for validation; this manifest update is a later metadata-only commit and is not substituted for the source-under-test commit.",
-  "tested_source_commit": "4724dca9841863e748fa856aa6b1942ef4e2a738",
+  "tested_source_commit": "ee00cc6a8737eac1a19b3cbd8c9fe326105a171b",
   "runtime_integration_status": {
     "canonical_prime_entrypoint": "NOT_FOUND_IN_CURRENT_MAIN_TREE",
     "canonical_39_engine_runtime": "NOT_IMPLEMENTED_IN_CURRENT_MAIN_TREE",
@@ -299,5 +304,6 @@
     "prime_predictions_generated": "NOT_TESTED",
     "ten_field_record_bundle": "NOT_IMPLEMENTED",
     "legacy_traxiom_ollama_verifier": "NOT_REUSED; external LLM stance generation conflicts with PRIME truth-authority boundary"
-  }
+  },
+  "tested_source_blob_sha": "b55a9a06bdaf84881ff250a458680b4efe05287a"
 }

@@ -14,7 +14,7 @@
   "purpose": "Input reasoning workbench: application CLI, adapters, API boundaries, observability, audit and deployment packaging.",
   "subfolder_policy": "Plain grouping names only; every file is assigned one Item012 file ID and registered in 001.02.",
   "file_identifier_rule": "012.FF — two-digit serial while below 100; never reused.",
-  "next_file_serial": "012.22",
+  "next_file_serial": "012.24",
   "authority": [
     "003.01 MSSV V2.0.0",
     "002.02",
@@ -146,28 +146,28 @@
       "file_id": "012.18",
       "path": "src/axiompr1me/averitec.py",
       "purpose": "Offline AVeriTeC data, rights manifest, prediction and evaluation library",
-      "status": "CI_VERIFIED_PENDING_PR_MERGE",
+      "status": "IMPLEMENTATION_CANDIDATE_TESTED_PENDING_INDEPENDENT_REVIEW",
       "path_exception": true
     },
     {
       "file_id": "012.19",
       "path": "src/axiompr1me/averitec_cli.py",
       "purpose": "Offline AVeriTeC manifest, validation and evaluation CLI",
-      "status": "CI_VERIFIED_PENDING_PR_MERGE",
+      "status": "IMPLEMENTATION_CANDIDATE_TESTED_PENDING_INDEPENDENT_REVIEW",
       "path_exception": true
     },
     {
       "file_id": "012.20",
       "path": "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1",
       "purpose": "Fail-closed PowerShell 7 AVeriTeC runner",
-      "status": "CI_VERIFIED_PENDING_PR_MERGE",
+      "status": "IMPLEMENTATION_CANDIDATE_TESTED_PENDING_INDEPENDENT_REVIEW",
       "path_exception": false
     },
     {
       "file_id": "012.21",
       "path": "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md",
       "purpose": "AVeriTeC adapter operator and rights instructions",
-      "status": "DOC_UPDATED_PENDING_PR_MERGE",
+      "status": "IMPLEMENTATION_CANDIDATE_TESTED_PENDING_INDEPENDENT_REVIEW",
       "path_exception": false
     },
     {
@@ -180,7 +180,7 @@
       "file_id": "012.23",
       "path": "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1",
       "purpose": "PowerShell 7 downloader for pinned official AVeriTeC 2023 train/dev JSON; verifies Git blob SHA-1 and writes SHA-256 rights/provenance receipt outside the repository.",
-      "status": "CI_VERIFIED_PENDING_PR_MERGE"
+      "status": "IMPLEMENTATION_CANDIDATE_TESTED_PENDING_INDEPENDENT_REVIEW"
     }
   ],
   "cross_item_tests": [
@@ -189,7 +189,7 @@
       "path": "tests/test_averitec_adapter.py",
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
-      "status": "IMPLEMENTATION_CANDIDATE_PENDING_PR"
+      "status": "32_TESTS_PASS_ON_WINDOWS_AND_UBUNTU_PENDING_INDEPENDENT_REVIEW"
     }
   ],
   "design_boundaries": [
@@ -199,7 +199,7 @@
     "AVeriTeC dataset use is CC BY-NC 4.0 non-commercial only unless separate permission is obtained.",
     "Dataset, manifest, predictions and receipts must remain outside the Git working tree."
   ],
-  "status": "PARTIAL — AVeriTeC adapter, CLI, PowerShell runner, pinned dataset downloader and operator guide have passing 32-test Windows/Ubuntu CI and pinned official train/dev integrity receipts. PRIME runtime integration, ten-field record bundle, official benchmark scores, rights-holder instrument inspection and independent acceptance remain open.",
+  "status": "PARTIAL — 32 synthetic tests and pinned AVeriTeC 2023 train/dev integrity validation PASS on Windows and Ubuntu; independent review, PRIME runtime integration and official benchmark scoring remain open.",
   "last_change_id": "CHG-073",
   "last_change_summary": "Record 32/32 cross-platform adapter tests, PowerShell parsing/WhatIf and official pinned AVeriTeC 2023 train/dev integrity validation; keep PRIME runtime and qualification explicitly open."
 }
