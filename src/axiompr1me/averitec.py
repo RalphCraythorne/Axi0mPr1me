@@ -697,7 +697,14 @@ def load_dataset(path: str | Path) -> Dataset:
         claim_ids.append(claim_id)
         claims.append(item)
 
-    return Dataset(source, content_hash, content_size, tuple(claims), tuple(claim_ids))
+    return Dataset(
+        source,
+        content_hash,
+        content_size,
+        tuple(claims),
+        tuple(claim_ids),
+        tuple(data_quality_warnings),
+    )
 
 
 def load_predictions(
