@@ -7,9 +7,10 @@
   "purpose": "Owns change reasons, review instructions, review results, owner decisions and the unique CHG allocator.",
   "canonical_files": [
     {
-      "file_id": "005.01",
+      "file_id": "005.04",
       "filename": "005.01_CHANGE_AND_WHY_REGISTER.md",
-      "status": "CANONICAL"
+      "path": "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
+      "status": "CANONICAL; GLOBAL_ID_FROM_ITEM001"
     },
     {
       "file_id": "005.02",
@@ -36,20 +37,67 @@
       "filename": "CHG-050-item-005-owner-decisions.json",
       "path": "evidence/change_control/CHG-050-item-005-owner-decisions.json",
       "path_exception": true,
-      "status": "CHANGE_CONTROL_MANIFEST"
+      "status": "HISTORICAL_CHANGE_CONTROL_MANIFEST"
+    },
+    {
+      "file_id": "005.08",
+      "filename": "006_CHANGE_AND_WHY_REGISTER.md",
+      "path": "006_CHANGE_AND_WHY_REGISTER.md",
+      "path_exception": true,
+      "status": "CANONICAL_APPEND_ONLY_CHANGE_LOG"
+    },
+    {
+      "file_id": "005.34",
+      "filename": "CHG-073-item-005-why-register.json",
+      "path": "evidence/change_control/CHG-073-item-005-why-register.json",
+      "path_exception": true,
+      "status": "ACTIVE_PR_CHANGE_CONTROL_MANIFEST"
     }
   ],
-  "status": "OWNER_DECISION_REGISTER_CONSOLIDATED; SOURCE_COPY_REMOVAL_AND_POST_MERGE_REGISTER_READBACK_PENDING",
+  "status": "CHG-073_POST_MERGE_WHY_AND_APPEND_ONLY_LOG_RECONCILED; PR203_OPEN_DRAFT; REPOSITORY_CHANGE_CONTROL_PASS_ON_PRECEDING_HEAD; POST_MERGE_READBACK_PENDING",
   "legacy_source_files": [
     {
-      "file_id": "005.04",
+      "file_id": "005.12",
       "path": "docs/phase2/OPEN_DECISION_REGISTER.csv",
       "blob_sha": "d65be1d200db3b672f439846e2651c8981c2abe5",
       "size_bytes": 2087,
       "destination_file_id": "005.06",
       "destination_path": "005_CHANGE_AND_REVIEW_CONTROL/005.06_OWNER_DECISION_REGISTER.csv",
       "status": "CONTENT_MERGED_IN_CANDIDATE; DELETE_SOURCE_PATH_IN_THIS_PR",
-      "disposition": "MERGE_13_LEGACY_DECISIONS_WITH_SOURCE_IDS_PRESERVED; RETIRE_ID_005.04_ONLY_AFTER_POST_MERGE_READBACK"
+      "disposition": "MERGE_13_LEGACY_DECISIONS_WITH_SOURCE_IDS_PRESERVED; RETIRE_ID_005.12_ONLY_AFTER_POST_MERGE_READBACK"
     }
-  ]
+  ],
+  "global_register_reconciliation": {
+    "authority": "Item001 001.02 master file register",
+    "why_register_path": "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
+    "why_register_file_id": "005.04",
+    "append_only_change_log_path": "006_CHANGE_AND_WHY_REGISTER.md",
+    "append_only_change_log_file_id": "005.08",
+    "legacy_decision_source_path": "docs/phase2/OPEN_DECISION_REGISTER.csv",
+    "legacy_decision_source_file_id": "005.12",
+    "chg050_manifest_file_id": "005.07",
+    "chg073_manifest_file_id": "005.34",
+    "note": "The historical filename 005.01_CHANGE_AND_WHY_REGISTER.md is retained; the current global file ID is 005.04. The Item001 master register is authoritative for IDs."
+  },
+  "execution_evidence": {
+    "change_id": "CHG-073",
+    "workflow_run": 52432977002,
+    "result": "50/50 synthetic tests PASS on Ubuntu and Windows; official train/dev dataset integrity PASS",
+    "receipt": "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json",
+    "prime_bundle_validator": "PASS_STRUCTURAL_ONLY",
+    "prime_runtime": "NOT_TESTED",
+    "official_scores": "NOT_CALCULATED",
+    "verified1": "NOT_QUALIFIED"
+  },
+  "active_change_control_pr": {
+    "number": 203,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/203",
+    "state": "OPEN_DRAFT",
+    "base": "main",
+    "base_sha": "858b70f250e1da731d749a8a1cbddb606412c673",
+    "branch": "item/005-change-and-review-control",
+    "change_id": "CHG-073",
+    "independent_review": "PENDING",
+    "merge": "NOT_MERGED"
+  }
 }
