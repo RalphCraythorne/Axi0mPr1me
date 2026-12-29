@@ -160,12 +160,12 @@
       {
         "name": "FEVER 2025 list-only",
         "status": "NOT_TESTED",
-        "detail": "Isolated gdown 7.0.1 virtual environment; exact official folder listing; no dataset bytes downloaded in this substep."
+        "detail": "Isolated gdown 7.0.1 virtual environment; exact official folder listing; no dataset bytes downloaded in this substep. Candidate execution is gated to PR #206 after this workflow change is owner-merged."
       },
       {
         "name": "FEVER 2025 explicit-file download and strict validation",
         "status": "NOT_TESTED",
-        "detail": "Explicit file ID; 1,000-claim strict validation; metadata-only receipts retained; dataset bytes removed from runner."
+        "detail": "Explicit file ID; 1,000-claim strict validation; metadata-only receipts retained; dataset bytes removed from runner. Candidate execution is gated to PR #206 after this workflow change is owner-merged."
       },
       {
         "name": "Dataset terms and handling",
@@ -173,7 +173,9 @@
         "detail": "Receipt must say dataset terms NOT_VERIFIED, owner non-commercial approval, redistribution PROHIBITED, no dataset copies committed."
       }
     ],
-    "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE"
+    "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE",
+    "pr206_only_dataset_step": true,
+    "note": "FEVER 2025 list-only and explicit-file download step is gated to pull request #206. PR #212's workflow self-test does not acquire real 2025 data."
   },
   "side_effects": [
     "Workflow checks out the exact PR head SHA instead of a separately pinned Item012 baseline.",
@@ -414,5 +416,6 @@
       }
     }
   },
-  "title_short": "Exact-head AVeriTeC downloader CI"
+  "title_short": "Exact-head AVeriTeC downloader CI",
+  "candidate_workflow_blob_sha": "c8a398ae41b8083afb96647c46a3c389b70e9369"
 }
