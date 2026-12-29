@@ -104,3 +104,50 @@ jobs:
             throw 'Downloader WhatIf unexpectedly created a dataset file.'
           }
           Write-Output 'AVERITEC_DOWNLOADER_WHATIF=PASS'
+
+      - name: Download and validate pinned official AVeriTeC 2023 dev split
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/src')
+          $downloadScript = Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1'
+          $datasetPath = Join-Path $env:RUNNER_TEMP 'averitec-dev.json'
+          $downloadReceipt = "$datasetPath.manifest.json"
+          $adapterManifest = Join-Path $env:RUNNER_TEMP 'averitec-dev.adapter-manifest.json'
+          & $downloadScript -Split dev -Destination $datasetPath -AcceptNonCommercialLicense
+          if (-not (Test-Path -LiteralPath $datasetPath -PathType Leaf)) { throw 'Pinned AVeriTeC dev dataset was not downloaded.' }
+          $download = Get-Content -LiteralPath $downloadReceipt -Raw | ConvertFrom-Json
+          $actualSha256 = (Get-FileHash -LiteralPath $datasetPath -Algorithm SHA256).Hash.ToLowerInvariant()
+          if ($download.source_git_blob_sha1 -ne '40974243267f395dc583d805d10f043812419249') { throw 'Downloader receipt Git blob SHA-1 mismatch.' }
+          if ($download.sha256 -ne $actualSha256) { throw 'Downloader receipt SHA-256 mismatch.' }
+          if ($download.size_bytes -ne 1785475) { throw 'Downloader receipt size mismatch.' }
+          python -B -m axiompr1me.averitec_cli create-manifest --dataset $datasetPath --output $adapterManifest --split dev --dataset-release 'AVeriTeC-2023@7c62d1ec8df3fb560d6efe2b85fa191135636f81' --source-commit '7c62d1ec8df3fb560d6efe2b85fa191135636f81' --accept-noncommercial-license
+          if ($LASTEXITCODE -ne 0) { throw "Dataset manifest creation failed: $LASTEXITCODE" }
+          $validationOutput = python -B -m axiompr1me.averitec_cli validate --dataset $datasetPath --manifest $adapterManifest --accept-noncommercial-license
+          if ($LASTEXITCODE -ne 0) { throw "Real dataset validation failed: $LASTEXITCODE" }
+          $validation = $validationOutput | ConvertFrom-Json
+          if ($validation.claim_count -ne 500) { throw "Expected 500 dev claims; received $($validation.claim_count)." }
+          if ($validation.status -ne 'PASS_DATASET_INTEGRITY_AND_RIGHTS_METADATA') { throw 'Dataset validation did not return the expected PASS status.' }
+          Write-Output "AVERITEC_2023_DEV_CLAIMS=$($validation.claim_count)"
+          Write-Output "AVERITEC_2023_DEV_SHA256=$actualSha256"
+          Write-Output 'AVERITEC_2023_DEV_DATASET_VALIDATION=PASS'
+
+      - name: Preserve dataset verification receipts only
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: averitec-dev-verification-receipts-${{ matrix.os }}
+          path: |
+            ${{ runner.temp }}/averitec-dev.json.manifest.json
+            ${{ runner.temp }}/averitec-dev.adapter-manifest.json
+          if-no-files-found: warn
+          retention-days: 30
+
+      - name: Remove ephemeral licensed dataset copy
+        if: always()
+        shell: pwsh
+        run: |
+          $datasetPath = Join-Path $env:RUNNER_TEMP 'averitec-dev.json'
+          if (Test-Path -LiteralPath $datasetPath) {
+            Remove-Item -LiteralPath $datasetPath -Force
+          }
