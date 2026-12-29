@@ -1,0 +1,284 @@
+# FILE ID: 009.33
+# CANONICAL PATH: tests/test_averitec_adapter.py
+# OWNER: Item 009 — item/009-semantic-tester
+# PURPOSE: Unit and negative tests for Item 012 AVeriTeC evaluation adapter.
+# STATUS: IMPLEMENTATION CANDIDATE; independent review and repository CI pending.
+# AUTHORITY: Item 003.01 MSSV V2.0.0; Items 002.02–002.04; Item 006.07 Stage H.
+# INPUTS/OUTPUTS: Synthetic temporary JSON fixtures; no real dataset or network access.
+# DEPENDENCIES: Python 3.11+ standard library unittest.
+# CREATED: 2026-12-29; Africa/Johannesburg.
+# TESTS: 23/23 PASS locally; Windows/Ubuntu CI NOT_TESTED.
+# -----------------------------------------------------------------------------
+from __future__ import annotations
+
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+from axiompr1me.averitec import (
+    AVeriTeCError,
+    create_manifest,
+    evaluate,
+    ensure_external_to_repository,
+    evidence_structure_status,
+    load_dataset,
+    load_predictions,
+    validate_manifest,
+    write_evaluation,
+)
+
+SOURCE_COMMIT = "7c62d1ec8df3fb560d6efe2b85fa191135636f81"
+
+
+class AVeriTeCAdapterTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.root = Path(self.temp.name)
+        self.dataset_path = self.root / "dev.json"
+        self.dataset_path.write_text(json.dumps([
+            {"claim": "Claim A", "label": "Supported", "questions": []},
+            {"claim": "Claim B", "label": "Refuted", "questions": []},
+        ]), encoding="utf-8")
+        self.dataset = load_dataset(self.dataset_path)
+        self.manifest_path = self.root / "manifest.json"
+        self.manifest = create_manifest(
+            self.dataset,
+            split="dev",
+            dataset_release="test-fixture-1",
+            source_commit=SOURCE_COMMIT,
+        )
+        self.manifest_path.write_text(json.dumps(self.manifest), encoding="utf-8")
+
+    def tearDown(self):
+        self.temp.cleanup()
+
+    def test_valid_dataset_and_manifest(self):
+        checked = validate_manifest(
+            self.dataset, self.manifest_path, accept_noncommercial=True
+        )
+        self.assertEqual(checked["split"], "dev")
+        self.assertEqual(len(self.dataset.claims), 2)
+
+    def test_rights_acceptance_is_mandatory(self):
+        with self.assertRaisesRegex(AVeriTeCError, "explicit acceptance"):
+            validate_manifest(
+                self.dataset, self.manifest_path, accept_noncommercial=False
+            )
+
+    def test_external_path_guard_rejects_repository_paths(self):
+        with self.assertRaisesRegex(AVeriTeCError, "outside the Git repository"):
+            ensure_external_to_repository(self.root / "inside.json", self.root)
+        external = self.root.parent / "external-dataset.json"
+        self.assertEqual(
+            ensure_external_to_repository(external, self.root), external.resolve()
+        )
+
+    def test_manifest_hash_mismatch_fails(self):
+        altered = dict(self.manifest, dataset_file_sha256="0" * 64)
+        self.manifest_path.write_text(json.dumps(altered), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "SHA-256"):
+            validate_manifest(
+                self.dataset, self.manifest_path, accept_noncommercial=True
+            )
+
+    def test_manifest_rejects_wrong_license(self):
+        altered = dict(self.manifest, license="CC-BY-4.0")
+        self.manifest_path.write_text(json.dumps(altered), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "license"):
+            validate_manifest(
+                self.dataset, self.manifest_path, accept_noncommercial=True
+            )
+
+    def test_manifest_requires_full_commit_sha(self):
+        with self.assertRaisesRegex(AVeriTeCError, "40-character"):
+            create_manifest(
+                self.dataset,
+                split="dev",
+                dataset_release="x",
+                source_commit="abc",
+            )
+
+    def test_manifest_binds_source_path_to_split(self):
+        altered = dict(self.manifest, source_path="data/test.json")
+        self.manifest_path.write_text(json.dumps(altered), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "source_path"):
+            validate_manifest(
+                self.dataset, self.manifest_path, accept_noncommercial=True
+            )
+
+    def test_duplicate_json_keys_rejected(self):
+        self.dataset_path.write_text(
+            '[{"claim":"A","claim":"B","label":"Supported"}]', encoding="utf-8"
+        )
+        with self.assertRaisesRegex(AVeriTeCError, "duplicate JSON object key"):
+            load_dataset(self.dataset_path)
+
+    def test_nonfinite_json_number_rejected(self):
+        self.dataset_path.write_text(
+            '[{"claim":"A","label":"Supported","x":NaN}]', encoding="utf-8"
+        )
+        with self.assertRaisesRegex(AVeriTeCError, "non-standard JSON"):
+            load_dataset(self.dataset_path)
+
+    def test_empty_dataset_rejected(self):
+        self.dataset_path.write_text("[]", encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "no claims"):
+            load_dataset(self.dataset_path)
+
+    def test_unknown_label_rejected(self):
+        self.dataset_path.write_text(
+            json.dumps([{"claim": "A", "label": "Maybe"}]), encoding="utf-8"
+        )
+        with self.assertRaisesRegex(AVeriTeCError, "unsupported"):
+            load_dataset(self.dataset_path)
+
+    def test_duplicate_claim_ids_rejected(self):
+        self.dataset_path.write_text(json.dumps([
+            {"claim": "A", "label": "Supported", "claim_id": "x"},
+            {"claim": "B", "label": "Refuted", "claim_id": "x"},
+        ]), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "duplicate claim_id"):
+            load_dataset(self.dataset_path)
+
+    def test_mixed_claim_id_presence_rejected(self):
+        self.dataset_path.write_text(json.dumps([
+            {"claim": "A", "label": "Supported", "claim_id": "A-1"},
+            {"claim": "B", "label": "Refuted"},
+        ]), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "every claim or omit it"):
+            load_dataset(self.dataset_path)
+
+    def test_prediction_count_must_match(self):
+        pred = self.root / "pred.json"
+        pred.write_text(json.dumps([{"pred_label": "Supported"}]), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "does not match"):
+            load_predictions(pred, self.dataset)
+
+    def test_prediction_label_is_normalized(self):
+        pred = self.root / "pred.json"
+        pred.write_text(json.dumps([
+            {"pred_label": " supported "}, {"label": "Refuted"}
+        ]), encoding="utf-8")
+        values, _ = load_predictions(pred, self.dataset)
+        self.assertEqual(values[0]["pred_label"], "Supported")
+        self.assertEqual(values[1]["pred_label"], "Refuted")
+
+    def test_prediction_claim_ids_are_bound_to_reference_order(self):
+        self.dataset_path.write_text(json.dumps([
+            {"claim": "A", "label": "Supported", "claim_id": "A-1"},
+            {"claim": "B", "label": "Refuted", "claim_id": "B-2"},
+        ]), encoding="utf-8")
+        dataset = load_dataset(self.dataset_path)
+        pred = self.root / "predictions-with-ids.json"
+        pred.write_text(json.dumps([
+            {"claim_id": "B-2", "pred_label": "Supported"},
+            {"claim_id": "A-1", "pred_label": "Refuted"},
+        ]), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "claim_id mismatch"):
+            load_predictions(pred, dataset)
+
+    def test_reference_claim_ids_require_prediction_claim_ids(self):
+        self.dataset_path.write_text(json.dumps([
+            {"claim": "A", "label": "Supported", "claim_id": "A-1"},
+            {"claim": "B", "label": "Refuted", "claim_id": "B-2"},
+        ]), encoding="utf-8")
+        dataset = load_dataset(self.dataset_path)
+        pred = self.root / "predictions-no-ids.json"
+        pred.write_text(json.dumps([
+            {"pred_label": "Supported"}, {"pred_label": "Refuted"}
+        ]), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "missing required claim_id"):
+            load_predictions(pred, dataset)
+
+    def test_evidence_requires_http_url_and_text(self):
+        ok, status = evidence_structure_status({"evidence": [{
+            "question": "Q?", "answer": "A", "url": "https://example.org/evidence"
+        }]})
+        self.assertTrue(ok)
+        self.assertTrue(status.startswith("STRUCTURALLY_COMPLETE"))
+        ok, status = evidence_structure_status({"evidence": [{
+            "question": "Q?", "answer": "A", "url": "file:///secret"
+        }]})
+        self.assertFalse(ok)
+        self.assertIn("URL_INVALID", status)
+
+    def test_evidence_rejects_userinfo_and_invalid_port(self):
+        for url in (
+            "https://user:pass@example.org/evidence",
+            "https://example.org:bad/evidence",
+        ):
+            ok, status = evidence_structure_status({"evidence": [{
+                "question": "Q", "answer": "A", "url": url
+            }]})
+            self.assertFalse(ok)
+            self.assertIn("URL_INVALID", status)
+
+    def test_evidence_limit_is_enforced(self):
+        evidence = [
+            {"question": "Q", "answer": "A", "url": "https://example.org"}
+            for _ in range(11)
+        ]
+        ok, status = evidence_structure_status({"evidence": evidence})
+        self.assertFalse(ok)
+        self.assertEqual(status, "TOO_MANY_EVIDENCE_ITEMS")
+
+    def test_evaluation_keeps_semantic_adequacy_unassessed(self):
+        predictions = [
+            {"pred_label": "Supported", "evidence": [{
+                "question": "Q", "answer": "A", "url": "https://example.org/a"
+            }]},
+            {"pred_label": "Supported", "evidence": []},
+        ]
+        report, rows = evaluate(
+            self.dataset, predictions, "a" * 64, self.manifest
+        )
+        self.assertEqual(report["metrics"]["label_correct"], 1)
+        self.assertEqual(report["metrics"]["evidence_structurally_complete"], 1)
+        self.assertEqual(report["evidence_semantic_adequacy"], "NOT_ASSESSED")
+        self.assertEqual(report["official_averitec_score"], "NOT_CALCULATED")
+        self.assertEqual(len(rows), 2)
+        self.assertIn("question", rows[0]["evidence_json"])
+
+    def test_output_writer_refuses_to_overwrite(self):
+        predictions = [
+            {"pred_label": "Supported", "evidence": [{
+                "question": "Q", "answer": "A", "url": "https://example.org/a"
+            }]},
+            {"pred_label": "Refuted", "evidence": [{
+                "question": "Q", "answer": "A", "url": "https://example.org/b"
+            }]},
+        ]
+        report, rows = evaluate(
+            self.dataset, predictions, "c" * 64, self.manifest
+        )
+        output = self.root / "protected-output"
+        report_path, _ = write_evaluation(output, report, rows)
+        original = report_path.read_bytes()
+        with self.assertRaisesRegex(AVeriTeCError, "existing output directory"):
+            write_evaluation(output, report, rows)
+        self.assertEqual(report_path.read_bytes(), original)
+
+    def test_output_files_are_written(self):
+        predictions = [
+            {"pred_label": "Supported", "evidence": [{
+                "question": "Q", "answer": "A", "url": "https://example.org/a"
+            }]},
+            {"pred_label": "Refuted", "evidence": [{
+                "question": "Q", "answer": "A", "url": "https://example.org/b"
+            }]},
+        ]
+        report, rows = evaluate(
+            self.dataset, predictions, "b" * 64, self.manifest
+        )
+        report_path, review_path = write_evaluation(self.root / "out", report, rows)
+        self.assertTrue(report_path.is_file())
+        self.assertTrue(review_path.is_file())
+        self.assertEqual(
+            json.loads(report_path.read_text(encoding="utf-8"))["metrics"]["label_accuracy"],
+            1.0,
+        )
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
