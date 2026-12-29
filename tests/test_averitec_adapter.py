@@ -427,5 +427,45 @@ class AVeriTeCAdapterTests(unittest.TestCase):
 
 
 
+
+    def test_unlabelled_2025_test_split_exports_but_does_not_score(self):
+        dataset_path = self.root / "unlabelled-test.jsonl"
+        dataset_path.write_text(
+            '{"claim_id":"test-1","claim":"Blind test claim"}\n',
+            encoding="utf-8",
+        )
+        dataset = load_dataset(dataset_path)
+        manifest = create_manifest(
+            dataset,
+            split="test",
+            dataset_release="synthetic-unlabelled-test",
+            source_commit=SOURCE_COMMIT,
+        )
+        manifest_path = self.root / "unlabelled.manifest.json"
+        manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+        validate_manifest(manifest_path=manifest_path, dataset=dataset, accept_noncommercial=True)
+        prediction_path = self.root / "unlabelled-predictions.jsonl"
+        prediction_path.write_text(
+            json.dumps({
+                "claim_id": "test-1",
+                "claim": "Blind test claim",
+                "pred_label": "Supported",
+                "evidence": [{
+                    "question": "What is the source?",
+                    "answer": "A source answer.",
+                    "url": "https://example.org/source",
+                    "scraped_text": "Source page text.",
+                }],
+            }) + "\n",
+            encoding="utf-8",
+        )
+        predictions, predictions_hash = load_predictions(prediction_path, dataset)
+        submission_path = self.root / "unlabelled-submission.csv"
+        write_fever2025_submission(dataset, predictions, submission_path)
+        with self.assertRaisesRegex(AVeriTeCError, "reference dataset is unlabelled"):
+            evaluate(dataset, predictions, predictions_hash, manifest)
+
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
