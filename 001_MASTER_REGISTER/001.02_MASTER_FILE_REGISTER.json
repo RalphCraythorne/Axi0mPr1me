@@ -1045,7 +1045,7 @@
       "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
     }
   ],
-  "register_state": "PR1_CANDIDATE_REGISTER_REFRESH; MAIN_CEE6D1B_BASELINE_215_BLOBS_AND_104_REFS; CHG-073_AVERITEC_2023_2025_CROSS_PLATFORM_VALIDATION_MERGED; 009.37_RECEIPT_RESERVED_PENDING_CREATION; PHASE2_SOURCE_MIGRATION_OPEN",
+  "register_state": "PR1_CANDIDATE_REGISTER_REFRESH; MAIN_CEE6D1_BASELINE_215_BLOBS_AND_104_REFS; MANIFEST_001.18_READBACK; 009.37_RECEIPT_RESERVED; PHASE2_SOURCE_MIGRATION_OPEN",
   "live_main_snapshot": {
     "branch": "main",
     "commit": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
@@ -3398,20 +3398,21 @@
     "stage": "POST_CHG073_MAIN_REGISTER_REFRESH_PENDING_PR206",
     "pending_new_manifest": "CHG-073 / 001.18; Item001 current-main register refresh",
     "pending_merge_file_count": 0,
-    "live_main_baseline": "715765dcf4237d66e6916d69ba91266f1724f589",
-    "pending_item001_manifest_blob_sha": "e7e304f9a718656c4de9a60f09e008d4a42479f2",
-    "pending_item001_manifest_size_bytes": 9632,
-    "main_baseline": "e1c31035b8af897f33ab5953052f0c086e1020a4",
+    "live_main_baseline": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+    "pending_item001_manifest_blob_sha": "8b023be881d39e91f63be96c7e6684e72a7ec018",
+    "pending_item001_manifest_size_bytes": 9660,
+    "main_baseline": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
     "baseline_main_sha": "e1c31035b8af897f33ab5953052f0c086e1020a4",
-    "base_main_blob_count": 197,
-    "candidate_branch_blob_count": 200,
+    "base_main_blob_count": 215,
+    "candidate_branch_blob_count": 216,
     "item005": "UNCHANGED",
     "change_id_allocation": {
       "PR_A": "CHG-069",
       "PR_B": "CHG-070",
-      "status": "PENDING_ITEM005_ALLOCATION_IN_PR_189"
+      "status": "ALLOCATED_IN_PR189; MERGED_MAIN",
+      "allocator_pr": 189
     },
-    "candidate_branch_tree_entry_count": 283,
+    "candidate_branch_tree_entry_count": 284,
     "branch_ref_count": 104,
     "unique_branch_tip_count": 91,
     "candidate_branch_ref_count": 104,
@@ -3459,7 +3460,8 @@
       "status": "ALLOCATED_IN_PR189; PR195_MERGED_MAIN",
       "allocator_pr": 189,
       "item005_modified": true
-    }
+    },
+    "base_main_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91"
   },
   "fixed_path_exceptions": [
     {
@@ -3659,6 +3661,12 @@
       "path": "evidence/averitec/009.37_AVERITEC_2025_DATASET_VALIDATION_RECEIPT.json",
       "owning_item": "009",
       "reason": "Metadata-only dataset validation evidence receipt; fixed evidence path."
+    },
+    {
+      "file_id": "001.18",
+      "path": "evidence/change_control/CHG-073-item-001-register-refresh.json",
+      "owning_item": "001",
+      "reason": "Fixed-path change-control manifest."
     }
   ],
   "canonical_and_source_file_ids_assigned": false,
@@ -5161,11 +5169,12 @@
       "owning_item": "001",
       "owning_branch": "work/item-001-chg073-register-refresh-20261229",
       "source_branch": "work/item-001-chg073-register-refresh-20261229",
-      "source_branch_commit": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+      "source_branch_commit": "233652b01282f105e4f8d1b0299cc74501a3fe0f",
       "old_main_blob_sha": null,
-      "candidate_blob_sha": null,
-      "size_bytes": null,
-      "status": "RESERVED_PENDING_PR206"
+      "candidate_blob_sha": "8b023be881d39e91f63be96c7e6684e72a7ec018",
+      "size_bytes": 9660,
+      "status": "PR_OPEN_DRAFT",
+      "blob_sha": "8b023be881d39e91f63be96c7e6684e72a7ec018"
     },
     {
       "file_id": "009.37",
@@ -5551,7 +5560,11 @@
       "purpose": "Item001 CHG-073 current-main file/branch register refresh manifest.",
       "path_exception": true,
       "change_id": "CHG-073",
-      "status": "RESERVED_PENDING_PR206"
+      "status": "PR_OPEN_DRAFT",
+      "blob_sha": "8b023be881d39e91f63be96c7e6684e72a7ec018",
+      "candidate_blob_sha": "8b023be881d39e91f63be96c7e6684e72a7ec018",
+      "size_bytes": 9660,
+      "source_branch_commit": "233652b01282f105e4f8d1b0299cc74501a3fe0f"
     },
     {
       "file_id": "009.37",
@@ -5766,5 +5779,5 @@
     }
   ],
   "last_change_id": "CHG-073",
-  "last_change_summary": "Refresh exact current-main file inventory after merged AVeriTeC and router PRs; record all 215 blobs, retire 005.12, reserve 001.18 and 009.37."
+  "last_change_summary": "Record read-back blob for Item001 CHG-073 register manifest 001.18 and correct validation baseline metadata."
 }
