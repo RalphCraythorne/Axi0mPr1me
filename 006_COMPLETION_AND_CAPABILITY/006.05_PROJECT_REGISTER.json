@@ -69,7 +69,7 @@
       "status": "CHANGE_CONTROL_MANIFEST"
     }
   ],
-  "status": "OWNER_AUTHORIZATION_RECORDED; STAGE_H_ADAPTER_AND_DATASET_INTEGRITY_PASS; PRIME_RUNTIME_AND_VERIFIED1_NOT_QUALIFIED; PR_AND_MASTER_REGISTER_READBACK_PENDING",
+  "status": "PARTIAL — OWNER-0004 authorization and current Item001 ownership crosswalk recorded; linked PR and downstream Item007/008 implementation/register work remain open.",
   "last_change_id": "CHG-073",
   "execution_evidence": {
     "change_id": "CHG-073",
@@ -86,5 +86,6 @@
     "official_scores": "NOT_CALCULATED",
     "verified1": "NOT_QUALIFIED",
     "production": "NOT_QUALIFIED"
-  }
+  },
+  "last_change_summary": "Record owner authorization for Stage H and correct runtime/ARC ownership references to the current 17-item register."
 }
