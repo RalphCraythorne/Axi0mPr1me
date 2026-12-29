@@ -134,40 +134,53 @@
   "latest_successful_rerun": {
     "workflow": {
       "name": "AVeriTeC adapter conformance",
-      "run_id": 52432101448,
-      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432101448",
+      "run_id": 52432977002,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432977002",
       "conclusion": "success",
       "event": "pull_request",
-      "tested_pr_head": "565f699951d7b60b51d3efbcd6f98e2f3f66078d",
-      "workflow_blob_sha": "381ee09b120917f73938651dd61a421a1440ee68",
-      "item012_dependency_commit": "ee00cc6a8737eac1a19b3cbd8c9fe326105a171b",
-      "item012_current_equivalent_commit": "cba3a1bf40fc3065d24d6beb348bb6d6e02ffc0f",
-      "executable_dependency_blobs": {
-        "src/axiompr1me/averitec.py": "b55a9a06bdaf84881ff250a458680b4efe05287a",
-        "src/axiompr1me/averitec_cli.py": "871257d97c576971c20372e96a7a3b3630df89b4",
+      "tested_pr_head": "5a5f35d295a889e16177c83f103840fba24ad510",
+      "workflow_blob_sha": "b3ce05ec552d18adce2d109fe7731909c43ac150",
+      "item012_dependency_commit": "5c5013b51122362a2ca7a6bed2f3954fa68ff3e2",
+      "item012_source_blobs": {
+        "src/axiompr1me/averitec.py": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
+        "src/axiompr1me/averitec_cli.py": "e36a12a0aa9f3e17a98ce36f22c5c9fd192557b6",
         "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1": "cb37b6600b398e192f66d092f8de803423d89b17",
         "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1": "ed1cc24b10e4993b2bce199086a66d10a2d05f3a"
       },
-      "test_file_blob_sha": "97dd4ee3858da8ec7e7aff7e0b6baeb57c473629"
+      "test_file_blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee"
     },
     "verification": {
       "operating_systems": {
         "ubuntu_latest": {
           "status": "PASS",
-          "job_id": 162193957771
+          "job_id": 162196894370
         },
         "windows_latest": {
           "status": "PASS",
-          "job_id": 162193957449
+          "job_id": 162196894115
         }
       },
       "synthetic_tests": {
-        "count": 32,
+        "count": 50,
         "ubuntu": "PASS",
         "windows": "PASS",
         "failures": 0,
         "skipped": 0
       },
+      "test_coverage": [
+        "dataset/manifest validation",
+        "source quality anomaly preservation",
+        "prediction and evidence binding",
+        "FEVER 2025 export",
+        "optional PRIME ten-field bundle structural validation",
+        "MODE 1 rejection",
+        "CAUSE order",
+        "record hash syntax/uniqueness",
+        "evidence receipt/hash binding",
+        "UTC timestamp validation",
+        "CLI evaluate bundle path",
+        "CLI export-2025 bundle path"
+      ],
       "python_compile": {
         "ubuntu": "PASS",
         "windows": "PASS"
@@ -175,6 +188,10 @@
       "cli_help_smoke": {
         "ubuntu": "PASS",
         "windows": "PASS"
+      },
+      "cli_bundle_flags": {
+        "evaluate": "PASS",
+        "export_2025": "PASS"
       },
       "powershell7_parser": {
         "evaluation_runner": {
@@ -210,22 +227,34 @@
         "dataset_files_removed_from_runners": true,
         "dataset_files_committed_to_git": false,
         "receipts_only_artifacts": true
+      },
+      "prime_record_bundle": {
+        "status": "PASS_STRUCTURAL_ONLY",
+        "record_generation": "NOT_IMPLEMENTED",
+        "canonical_hash_recomputation": "NOT_TESTED",
+        "signature_verification": "NOT_TESTED",
+        "registry_resolution": "NOT_TESTED",
+        "source_artifact_independent_readback": "NOT_TESTED",
+        "mode1_promotion": "BLOCKED",
+        "verified1": "NOT_QUALIFIED"
       }
     },
     "artifacts": [
       {
-        "id": 18106328992,
+        "id": 18107591693,
         "name": "averitec-2023-train-dev-verification-receipts-ubuntu-latest",
-        "size_bytes": 2880,
+        "size_bytes": 3061,
+        "zip_sha256": "9644c3a6dc642dbb3e4c73b20b8c01c4a5fb1873287009d0286308fd11bde54e",
         "retention_days": 30,
-        "contents": "Downloader sidecar receipts and adapter manifests only; no dataset file."
+        "contents": "Receipt and adapter manifest JSON only; no dataset bytes."
       },
       {
-        "id": 18106543213,
+        "id": 18107578405,
         "name": "averitec-2023-train-dev-verification-receipts-windows-latest",
-        "size_bytes": 2888,
+        "size_bytes": 3071,
+        "zip_sha256": "ddee3966d196870b337774504b1b83224db0a467a3c582b533b80807c8da4a5a",
         "retention_days": 30,
-        "contents": "Downloader sidecar receipts and adapter manifests only; no dataset file."
+        "contents": "Receipt and adapter manifest JSON only; no dataset bytes."
       }
     ]
   }
