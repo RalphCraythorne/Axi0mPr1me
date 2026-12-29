@@ -4760,6 +4760,17 @@
       "status": "PR_OPEN_DRAFT",
       "pull_request_number": 198,
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
+    },
+    {
+      "file_id": "006.14",
+      "path": "evidence/change_control/CHG-073-item-006-owner-authorization.json",
+      "owning_item": "006",
+      "owning_branch": "item/006-completion-and-capability",
+      "source_branch_commit": "3355f8bd78199a41dd16541d32ea1c0012af7043",
+      "candidate_blob_sha": "6d08cb3795a3de72e4d7fd4723fbadc5764b0652",
+      "size_bytes": 6797,
+      "old_main_blob_sha": null,
+      "status": "PR_OPEN_DRAFT"
     }
   ],
   "reserved_file_allocations": [
@@ -5015,6 +5026,21 @@
       "size_bytes": 7420,
       "pull_request_number": 198,
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/198"
+    },
+    {
+      "file_id": "006.14",
+      "path": "evidence/change_control/CHG-073-item-006-owner-authorization.json",
+      "owning_item": "006",
+      "owning_branch": "item/006-completion-and-capability",
+      "purpose": "CHG-073 record of owner authorization for Stage H AVeriTeC execution and rights/qualification boundary.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "PR_OPEN_DRAFT",
+      "source_branch_commit": "3355f8bd78199a41dd16541d32ea1c0012af7043",
+      "blob_sha": "6d08cb3795a3de72e4d7fd4723fbadc5764b0652",
+      "size_bytes": 6797,
+      "pull_request_number": null,
+      "pull_request_url": null
     }
   ],
   "pending_merge_files": [
@@ -5207,5 +5233,5 @@
     }
   ],
   "last_change_id": "CHG-073",
-  "last_change_summary": "Reserve 012.23 pinned dataset downloader and refresh Item012/009 project register, README, workflow, manifest and exact owner branch/blob mappings."
+  "last_change_summary": "Allocate Item006.14 and record exact candidate blob for the Item006 Stage H owner-authorization update."
 }
