@@ -7,30 +7,29 @@
   "pull_request": 199,
   "workflow": {
     "name": "AVeriTeC adapter conformance",
-    "run_id": 52432862181,
-    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432862181",
+    "run_id": 52432977002,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432977002",
     "conclusion": "success",
     "event": "pull_request",
-    "tested_pr_head": "d4c4066c48cf5565cc2a60d274415a1d7db6b814",
+    "tested_pr_head": "5a5f35d295a889e16177c83f103840fba24ad510",
     "workflow_blob_sha": "b3ce05ec552d18adce2d109fe7731909c43ac150",
     "item012_source_commit": "5c5013b51122362a2ca7a6bed2f3954fa68ff3e2",
     "item012_source_blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
-    "test_file_blob_sha": "36143bf3b9f8fdba5a72da0bd189c632215c6ec5",
-    "item012_cli_blob_sha": "e36a12a0aa9f3e17a98ce36f22c5c9fd192557b6"
+    "test_file_blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee"
   },
   "verification": {
     "operating_systems": {
       "ubuntu_latest": {
         "status": "PASS",
-        "job_id": 162196560866
+        "job_id": 162196894370
       },
       "windows_latest": {
         "status": "PASS",
-        "job_id": 162196560765
+        "job_id": 162196894115
       }
     },
     "synthetic_tests": {
-      "count": 48,
+      "count": 50,
       "ubuntu": "PASS",
       "windows": "PASS",
       "failures": 0,
@@ -91,29 +90,39 @@
     },
     "prime_record_bundle_validator": {
       "status": "PASS_STRUCTURAL_ONLY_ON_SYNTHETIC_FIXTURES",
-      "tests": 10,
-      "mode1_promotion": "BLOCKED",
-      "record_hash_recomputation": "NOT_TESTED",
+      "tested_behaviours": [
+        "ten-field exact key set/order",
+        "MODE 0 only; MODE 1 blocked",
+        "monotonic SEQUENCE and prior-only CAUSE",
+        "claim coverage and prediction/evidence receipt binding",
+        "unique record hashes and SHA-256 syntax",
+        "UTC timestamps and link schema",
+        "strict duplicate-key JSON rejection",
+        "numeric QUANTITY metadata requirement"
+      ],
       "signature_verification": "NOT_TESTED",
-      "registry_resolution": "NOT_TESTED",
+      "record_hash_recomputation": "NOT_TESTED",
+      "registry_signature_and_version_verification": "NOT_TESTED",
       "source_artifact_independent_readback": "NOT_TESTED",
-      "production_qualification": "NOT_QUALIFIED"
+      "VERIFIED1": "NOT_QUALIFIED"
     }
   },
   "artifacts": [
     {
-      "id": 18106833575,
+      "id": 18107591693,
       "name": "averitec-2023-train-dev-verification-receipts-ubuntu-latest",
       "size_bytes": 3061,
-      "retention_days": 30,
-      "contents": "Dev/train downloader receipts and adapter manifests only; no dataset file."
+      "downloaded_zip_sha256": "9644c3a6dc642dbb3e4c73b20b8c01c4a5fb1873287009d0286308fd11bde54e",
+      "contents": "Four receipt/adapter-manifest JSON files only; no dataset bytes.",
+      "retention_days": 30
     },
     {
-      "id": 18106444036,
+      "id": 18107578405,
       "name": "averitec-2023-train-dev-verification-receipts-windows-latest",
-      "size_bytes": 3069,
-      "retention_days": 30,
-      "contents": "Dev/train downloader receipts and adapter manifests only; no dataset file."
+      "size_bytes": 3071,
+      "downloaded_zip_sha256": "ddee3966d196870b337774504b1b83224db0a467a3c582b533b80807c8da4a5a",
+      "contents": "Four receipt/adapter-manifest JSON files only; no dataset bytes.",
+      "retention_days": 30
     }
   ],
   "rights": {
@@ -124,7 +133,7 @@
   },
   "limits": {
     "prime_runtime_predictions": "NOT_TESTED; canonical PRIME.py/runtime reasoner is absent from current main tree.",
-    "ten_field_prime_record_bundle": "STRUCTURAL_VALIDATOR_IMPLEMENTED_AND_TESTED_SYNTHETICALLY; NO_REAL_PRIME_BUNDLE_SUPPLIED",
+    "ten_field_prime_record_bundle": "STRUCTURAL_ONLY_SYNTHETIC_FIXTURES; no real PRIME record bundle supplied.",
     "official_averitec_2023_score": "NOT_CALCULATED",
     "official_fever_2025_ev2r_score": "NOT_CALCULATED",
     "semantic_evidence_adequacy": "NOT_ASSESSED",
