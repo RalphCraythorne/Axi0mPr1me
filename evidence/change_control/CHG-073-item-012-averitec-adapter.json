@@ -1,0 +1,192 @@
+{
+  "schema_id": "AXIOMPRIME-PR-CHANGE-MANIFEST",
+  "schema_version": "1.0.0",
+  "pr_manifest": true,
+  "change_id": "CHG-073",
+  "project_id": "AXIOMPRIME",
+  "title": "Add isolated AVeriTeC evaluation adapter and PowerShell runner",
+  "working_branch": "item/012-input-reasoning-workbench",
+  "base_commit": "2e07ef97afaff63ce16815c047791e742b01d752",
+  "declared_changed_paths": [
+    "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1",
+    "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md",
+    "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json",
+    "evidence/change_control/CHG-073-item-012-averitec-adapter.json",
+    "src/axiompr1me/averitec.py",
+    "src/axiompr1me/averitec_cli.py"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "001": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Item001 file-ID allocation and register PR #197 must merge before this implementation PR."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "005": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Central Item005 CHG-073 record and owner-branch reconciliation remain pending; do not merge until recorded."
+    },
+    "006": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Update the master TODO after the owner implementation/test PRs are dispositioned."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "009": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Separate Item009 test PR #199 is open and must follow this implementation."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "012": {
+      "status": "UPDATED",
+      "reason": "Adds the isolated evaluation-only adapter, CLI, PowerShell runner, operator documentation and Item012 register correction."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed in this PR."
+    }
+  },
+  "register_followups": {},
+  "fixed_path_companion_items": [
+    "031"
+  ],
+  "mssv_traceability": {
+    "specification_path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+    "specification_ref": "main",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "specification_version": "V2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "implementation_scope": "EVALUATION_ONLY",
+    "requirement_map": [
+      {
+        "requirement_id": "REQ-0003",
+        "files": [
+          "src/axiompr1me/averitec.py",
+          "src/axiompr1me/averitec_cli.py"
+        ],
+        "mapping_status": "SUPPORTING_EVALUATION_ADAPTER_ONLY; DOES_NOT_CREATE_CANONICAL_ENGINE_OR_VERDICT_AUTHORITY"
+      },
+      {
+        "requirement_id": "REQ-0014",
+        "files": [
+          "src/axiompr1me/averitec.py"
+        ],
+        "mapping_status": "STRUCTURAL_EVIDENCE_OBJECT_VALIDATION_ONLY; DOES_NOT_QUALIFY_IMMUTABLE_PRODUCTION_EVIDENCE_LINKS"
+      },
+      {
+        "requirement_id": "REQ-0035",
+        "files": [
+          "src/axiompr1me/averitec.py",
+          "src/axiompr1me/averitec_cli.py",
+          "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1"
+        ],
+        "mapping_status": "DATASET_AND_PREDICTION_HASH_RECEIPT_BINDING_ONLY; NO_SIGNATURE_OR_VERIFIED1"
+      },
+      {
+        "requirement_id": "REQ-0045",
+        "files": [
+          "src/axiompr1me/averitec.py",
+          "src/axiompr1me/averitec_cli.py",
+          "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1"
+        ],
+        "mapping_status": "EXTERNAL_DATA_AND_OUTPUT_ISOLATION; TEST_EVALUATION_ONLY; NO_PRODUCTION_LEDGER_MUTATION"
+      },
+      {
+        "requirement_id": "REQ-0069",
+        "files": [
+          "src/axiompr1me/averitec.py",
+          "src/axiompr1me/averitec_cli.py",
+          "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1"
+        ],
+        "mapping_status": "TRACEABILITY_AND_FAIL_CLOSED_STATUS_REPORTING; NOT_RELEASE_QUALIFICATION"
+      }
+    ]
+  },
+  "validation": {
+    "status": "PARTIAL",
+    "checks": [
+      {
+        "name": "local synthetic unit suite",
+        "status": "PASS",
+        "detail": "23/23 tests passed against local candidate source copy; exact GitHub branch source rerun NOT_TESTED."
+      },
+      {
+        "name": "Python compilation",
+        "status": "PASS",
+        "detail": "Python 3.11 compile check passed against local candidate source copy."
+      },
+      {
+        "name": "CLI end-to-end smoke",
+        "status": "PASS",
+        "detail": "Synthetic manifest creation, rights/integrity validation and evaluation receipt/CSV generation passed."
+      },
+      {
+        "name": "PowerShell parser/runtime",
+        "status": "NOT_TESTED",
+        "detail": "pwsh was unavailable in authoring container."
+      },
+      {
+        "name": "Windows/Ubuntu CI",
+        "status": "NOT_TESTED",
+        "detail": "No completed cross-platform run for this exact PR head."
+      },
+      {
+        "name": "real AVeriTeC 2025 dataset",
+        "status": "NOT_TESTED",
+        "detail": "No dataset downloaded or evaluated; OWNER-0004 remains open."
+      }
+    ]
+  },
+  "side_effects": [
+    "Added source and operator files only to item/012-input-reasoning-workbench.",
+    "No dataset, prediction data or evaluation output was added to Git.",
+    "No network retrieval, package installation, LLM invocation, production ledger write or PRIME verdict generation occurs.",
+    "No main-branch changes, merge, branch deletion, force-push or tag movement."
+  ],
+  "limitations": [
+    "The adapter does not run PRIME and does not determine claim truth; it validates externally produced predictions.",
+    "Evidence checks are structural only; semantic adequacy, source authenticity, relevance, sufficiency and temporal validity are NOT_ASSESSED.",
+    "The official AVeriTeC score is NOT_CALCULATED; use the exact organisers' evaluator for the exact release.",
+    "The source commit in the dataset manifest is owner-declared and not independently verified by this offline adapter.",
+    "The official dataset/baseline licence is CC BY-NC 4.0; use is non-commercial only absent separate permission."
+  ]
+}
