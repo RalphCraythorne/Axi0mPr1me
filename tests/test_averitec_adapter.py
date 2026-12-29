@@ -4,6 +4,15 @@
 # PURPOSE: Unit and negative tests for Item 012 AVeriTeC evaluation adapter.
 # STATUS: IMPLEMENTATION CANDIDATE; independent review and repository CI pending.
 # AUTHORITY: Item 003.01 MSSV V2.0.0; Items 002.02–002.04; Item 006.07 Stage H.
+# SPECIFICATION AUTHORITY: Item003.01 MSSV V2.0.0
+# MSSV_DOCUMENT: 003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md
+# MSSV_VERSION: V2.0.0
+# MSSV_STATUS: OWNER-RATIFIED
+# MSSV_SOURCE_REF: main
+# MSSV_SOURCE_BLOB: 8a8092832c03beede824cbdabad4cafe354cb560
+# MSSV_REQUIREMENTS: REQ-0003; REQ-0014; REQ-0035; REQ-0045; REQ-0069
+# COMPONENT_ID_AND_RESPONSIBILITY: PRIME-AVERITEC-EVALUATION-ADAPTER — Item012; offline evaluation only; no claim-verdict authority
+# IMPLEMENTATION_SCOPE: EVALUATION_ONLY; no production runtime writes, VERIFIED1 promotion, network retrieval or external model calls
 # INPUTS/OUTPUTS: Synthetic temporary JSON fixtures; no real dataset or network access.
 # DEPENDENCIES: Python 3.11+ standard library unittest.
 # CREATED: 2026-12-29; Africa/Johannesburg.
