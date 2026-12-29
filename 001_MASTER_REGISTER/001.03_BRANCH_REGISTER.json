@@ -4,7 +4,7 @@
   "rule": "Exactly main plus the seventeen permanent item branches item/000 through item/016. All other refs are source inventory only until every unique file/blob has a final disposition. UNIQUE_WORK branches are never retired.",
   "snapshot": {
     "captured_at": "2026-12-29",
-    "observed_branch_count": 99,
+    "observed_branch_count": 102,
     "old_layout_permanent_branch_count": 43,
     "target_permanent_item_branch_count": 17,
     "missing_target_branches": [],
@@ -12,7 +12,7 @@
   },
   "default_branch": {
     "name": "main",
-    "head_sha": "0cb92503d19380ee721d9f316b08c7997b658ce1",
+    "head_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
     "protected": true,
     "live_api_readback": true
   },
@@ -29,7 +29,7 @@
     {
       "item": "001",
       "name": "item/001-master-register",
-      "head_sha": "74a2d33441f245237ef4ee7f8be6bfbeebc06f7b",
+      "head_sha": "357f2b356bb8acf1f38f57cdaab5bcd22108ce98",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Global numbering, file/branch registers and old-to-new crosswalk",
@@ -74,7 +74,7 @@
     {
       "item": "006",
       "name": "item/006-completion-and-capability",
-      "head_sha": "c5c5dbb1acd1452a89ae49ee3bcd5aad230822c7",
+      "head_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Capability assessment, TODO, missing inputs and release gates",
@@ -101,7 +101,7 @@
     {
       "item": "009",
       "name": "item/009-semantic-tester",
-      "head_sha": "0bce8e6e3f7d0223c420fbb52c9fa934827516f1",
+      "head_sha": "b73e959eed7b4ebb6874198d64e144ead8b4d3e3",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Contracts, conformance, integration, STEST, security/recovery tests, traceability and qualification",
@@ -128,7 +128,7 @@
     {
       "item": "012",
       "name": "item/012-input-reasoning-workbench",
-      "head_sha": "0bce8e6e3f7d0223c420fbb52c9fa934827516f1",
+      "head_sha": "779f16c4df907e0c297a1fe7d83e169cdc353a8a",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "API, CLI, adapters, observability, packaging and deployment",
@@ -455,11 +455,11 @@
     "owner_written_approval_required_for_history_rewrite": true
   },
   "current_snapshot": {
-    "captured_at_utc": "2026-12-28T22:27:44.408Z",
-    "main_head_sha": "942aedb58c54f0d38fab7de98890c2d73ebfcf72",
-    "total_current_branches": 99,
+    "captured_at_utc": "2026-12-29T01:43:16.096Z",
+    "main_head_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
+    "total_current_branches": 102,
     "target_item_branch_count": 17,
-    "non_target_branch_count": 81,
+    "non_target_branch_count": 84,
     "exact_ref_readback": true,
     "branch_names_unique": true,
     "stage_b_snapshot_branch_count": 96,
@@ -500,9 +500,9 @@
         "tag": "archive/main--0cb9250"
       }
     ],
-    "self_reference_note": "This branch-register commit advances the Item001 head; final live Item001 PR head is authoritative from GitHub PR metadata and must be tagged before Stage J.",
+    "self_reference_note": "Item001 branch head in this snapshot is the parent of this 001.03 refresh commit; the final Item001 head is read back from GitHub after the commit.",
     "live_unique_head_commit_count": 88,
-    "live_readback_scope": "BASE_MAIN_BEFORE_PR_A_WORK_BRANCH_CREATION",
+    "live_readback_scope": "FULL_BRANCH_LIST_API_PAGES_1_AND_2; ALL_102_BRANCH_HEADS_READ_BACK",
     "stage_b_comparison_note": "Stage B receipt and tag-comparison fields retained as historical 2026-12-28 evidence; archive-tag reassessment is not performed by this PR."
   },
   "current_branches": [
@@ -565,7 +565,7 @@
     },
     {
       "name": "item/001-master-register",
-      "head_sha": "74a2d33441f245237ef4ee7f8be6bfbeebc06f7b",
+      "head_sha": "357f2b356bb8acf1f38f57cdaab5bcd22108ce98",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -580,7 +580,7 @@
       "stage_b_tag_target_sha": "e307cc8e487aa3d70916e44ffbab3de81e800c9f",
       "stage_b_tag_readback": "PASS",
       "current_head_archive_tag": "archive/item/001-master-register--5dbbc65",
-      "current_head_archive_tag_status": "NOT_RECHECKED_AFTER_HEAD_CHANGE_IN_PR_A_REGISTER_REFRESH"
+      "current_head_archive_tag_status": "NOT_RECHECKED_AFTER_HEAD_CHANGE"
     },
     {
       "name": "item/001-master-register-correction",
@@ -717,7 +717,7 @@
     },
     {
       "name": "item/006-completion-and-capability",
-      "head_sha": "c5c5dbb1acd1452a89ae49ee3bcd5aad230822c7",
+      "head_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -732,7 +732,7 @@
       "stage_b_tag_target_sha": "66e3ced6b01223d9d71efab0084446402c75292d",
       "stage_b_tag_readback": "PASS",
       "current_head_archive_tag": "archive/item/006-completion-and-capability--c5c5dbb",
-      "current_head_archive_tag_status": "PENDING_NEW_SHA_BOUND_TAG_AND_READBACK"
+      "current_head_archive_tag_status": "NOT_RECHECKED_AFTER_HEAD_CHANGE"
     },
     {
       "name": "item/006-program-status-and-todo",
@@ -869,7 +869,7 @@
     },
     {
       "name": "item/009-semantic-tester",
-      "head_sha": "0bce8e6e3f7d0223c420fbb52c9fa934827516f1",
+      "head_sha": "b73e959eed7b4ebb6874198d64e144ead8b4d3e3",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -884,7 +884,7 @@
       "stage_b_tag_target_sha": "0bce8e6e3f7d0223c420fbb52c9fa934827516f1",
       "stage_b_tag_readback": "PASS",
       "current_head_archive_tag": "archive/item/009-semantic-tester--0bce8e6",
-      "current_head_archive_tag_status": "PASS"
+      "current_head_archive_tag_status": "NOT_RECHECKED_AFTER_HEAD_CHANGE"
     },
     {
       "name": "item/010-engine-contract-tests",
@@ -983,7 +983,7 @@
     },
     {
       "name": "item/012-input-reasoning-workbench",
-      "head_sha": "0bce8e6e3f7d0223c420fbb52c9fa934827516f1",
+      "head_sha": "779f16c4df907e0c297a1fe7d83e169cdc353a8a",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -998,7 +998,7 @@
       "stage_b_tag_target_sha": "0bce8e6e3f7d0223c420fbb52c9fa934827516f1",
       "stage_b_tag_readback": "PASS",
       "current_head_archive_tag": "archive/item/012-input-reasoning-workbench--0bce8e6",
-      "current_head_archive_tag_status": "PASS"
+      "current_head_archive_tag_status": "NOT_RECHECKED_AFTER_HEAD_CHANGE"
     },
     {
       "name": "item/013-controlled-artefacts",
@@ -1669,7 +1669,7 @@
     },
     {
       "name": "main",
-      "head_sha": "942aedb58c54f0d38fab7de98890c2d73ebfcf72",
+      "head_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
       "protected": true,
       "classification": "DEFAULT_BRANCH",
       "new_owner": [
@@ -1684,7 +1684,7 @@
       "stage_b_tag_target_sha": "8b428771271db83d2f943f2cc58a55b046155463",
       "stage_b_tag_readback": "PASS",
       "current_head_archive_tag": "archive/main--0cb9250",
-      "current_head_archive_tag_status": "NOT_RECHECKED_AFTER_HEAD_CHANGE_IN_PR_A_REGISTER_REFRESH"
+      "current_head_archive_tag_status": "NOT_RECHECKED_AFTER_HEAD_CHANGE"
     },
     {
       "name": "phase/01-application-skeleton",
@@ -2315,6 +2315,32 @@
       "current_head_archive_tag_status": "PASS"
     },
     {
+      "name": "work/item-001/post-merge-register-refresh-20261229",
+      "head_sha": "e743c51d978cd65f7e2fcf6d19dcbb06ced1d049",
+      "protected": false,
+      "classification": "TEMPORARY_OWNER_WORK_BRANCH",
+      "new_owner": [
+        "001"
+      ],
+      "archive_tag": null,
+      "retirement_status": "REVIEW_AFTER_PR_DISPOSITION",
+      "is_permanent_target_branch": false,
+      "current_head_archive_tag_status": "NOT_AVAILABLE_NOT_READ"
+    },
+    {
+      "name": "work/item-007/prime-menu-router-20261229",
+      "head_sha": "ca593fed6d24f73244cd7643e334c88f5be1af15",
+      "protected": false,
+      "classification": "TEMPORARY_OWNER_WORK_BRANCH",
+      "new_owner": [
+        "007"
+      ],
+      "archive_tag": null,
+      "retirement_status": "REVIEW_AFTER_PR_DISPOSITION",
+      "is_permanent_target_branch": false,
+      "current_head_archive_tag_status": "NOT_AVAILABLE_NOT_READ"
+    },
+    {
       "name": "work/item-009/windows-phase1-phase2-evidence-20261228",
       "head_sha": "9317044716e97a0025ea5d413d12dee1ba6c398a",
       "protected": false,
@@ -2349,6 +2375,19 @@
       "stage_b_tag_target_sha": null,
       "stage_b_tag_readback": "NOT_IN_2026-12-28_STAGE_B_SNAPSHOT",
       "current_head_archive_tag_status": "NOT_FOUND_IN_LIVE_TAG_REF_READBACK"
+    },
+    {
+      "name": "work/item-015/project-program-menus-20261229",
+      "head_sha": "97c1ae56abefad8edbb93726d35b872e366e8b70",
+      "protected": false,
+      "classification": "TEMPORARY_OWNER_WORK_BRANCH",
+      "new_owner": [
+        "015"
+      ],
+      "archive_tag": null,
+      "retirement_status": "REVIEW_AFTER_PR_DISPOSITION",
+      "is_permanent_target_branch": false,
+      "current_head_archive_tag_status": "NOT_AVAILABLE_NOT_READ"
     },
     {
       "name": "work/prime-stest-merge-record-20261225",
@@ -13982,22 +14021,27 @@
   ],
   "source_inventory_branch_count": 99,
   "last_live_register_refresh": {
-    "main_sha": "942aedb58c54f0d38fab7de98890c2d73ebfcf72",
-    "branch_count": 99,
+    "main_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
+    "branch_count": 102,
     "permanent_item_branch_count": 17,
-    "non_target_branch_count": 81,
-    "changed_branch_head_count_since_previous_register": 8,
+    "non_target_branch_count": 84,
+    "changed_branch_head_count": 5,
     "changed_branch_names": [
       "item/001-master-register",
-      "item/002-project-instructions",
-      "item/039-source-integration-and-migration",
-      "item/041-repository-automation",
-      "main",
-      "work/axiomprime/chg-manifest-link-corrections-20261228",
-      "work/item-009/windows-phase1-phase2-evidence-20261228",
-      "work/item-009/windows-phase1-phase2-evidence-20261228-mainbase"
+      "item/006-completion-and-capability",
+      "item/009-semantic-tester",
+      "item/012-input-reasoning-workbench",
+      "main"
     ],
-    "captured_at_utc": "2026-12-28T22:27:44.408Z",
+    "added_branch_count": 3,
+    "added_branch_names": [
+      "work/item-001/post-merge-register-refresh-20261229",
+      "work/item-007/prime-menu-router-20261229",
+      "work/item-015/project-program-menus-20261229"
+    ],
+    "removed_branch_count": 0,
+    "captured_at_utc": "2026-12-29T01:43:16.097Z",
+    "exact_live_api_readback": true,
     "stage_b_tag_reassessment": "NOT_PERFORMED; prior Stage B tag evidence retained as historical"
   },
   "pr_a_branch_readback_note": "The 99-ref current snapshot is the base-main readback before creating this PR A work branch. The new PR A branch is listed separately under temporary_item_correction_branches to avoid a self-referential branch-head SHA."
