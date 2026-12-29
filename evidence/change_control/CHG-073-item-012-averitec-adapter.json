@@ -118,7 +118,8 @@
         "files": [
           "src/axiompr1me/averitec.py",
           "src/axiompr1me/averitec_cli.py",
-          "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1"
+          "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1",
+          "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1"
         ],
         "mapping_status": "DATASET_AND_PREDICTION_HASH_RECEIPT_BINDING_ONLY; NO_SIGNATURE_OR_VERIFIED1"
       },
@@ -127,7 +128,8 @@
         "files": [
           "src/axiompr1me/averitec.py",
           "src/axiompr1me/averitec_cli.py",
-          "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1"
+          "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1",
+          "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1"
         ],
         "mapping_status": "EXTERNAL_DATA_AND_OUTPUT_ISOLATION; TEST_EVALUATION_ONLY; NO_PRODUCTION_LEDGER_MUTATION"
       },
@@ -136,7 +138,8 @@
         "files": [
           "src/axiompr1me/averitec.py",
           "src/axiompr1me/averitec_cli.py",
-          "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1"
+          "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1",
+          "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1"
         ],
         "mapping_status": "TRACEABILITY_AND_FAIL_CLOSED_STATUS_REPORTING; NOT_RELEASE_QUALIFICATION"
       }
@@ -177,8 +180,8 @@
       },
       {
         "name": "pinned dataset downloader",
-        "status": "NOT_TESTED",
-        "detail": "PowerShell 7 script added; exact source download, Git blob verification and sidecar receipt not yet executed."
+        "status": "PARTIAL",
+        "detail": "Source is pinned and CI now exercises download/hash verification. Latest change-control identified missing MSSV header and requirement mapping; corrected in ba845590dfc91c1096118adc7db19fb081e99581; rerun pending."
       },
       {
         "name": "current 30-test suite",
@@ -243,13 +246,13 @@
     "no_dataset_file_in_git": true,
     "receipt": "Downloader computes Git blob SHA-1 and SHA-256, then writes sidecar receipt outside repository."
   },
-  "candidate_branch_head": "a3eec221d75cd68557fc3d9396cbe46832406f91",
+  "candidate_branch_head": "ba845590dfc91c1096118adc7db19fb081e99581",
   "source_blob_readback": {
     "src/axiompr1me/averitec.py": "85e359418048e0a1e7ec7f54233ffcd23ad7908c",
     "src/axiompr1me/averitec_cli.py": "bdd9fbfbd4a4b88026fd8ad81a0097309d2a4a74",
     "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1": "cb37b6600b398e192f66d092f8de803423d89b17",
     "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md": "369178eecc0dce63d4040082e5d57959857f2633",
-    "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1": "49a7501bfb02967bd5325d2640b673b941fd4192",
+    "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1": "ed1cc24b10e4993b2bce199086a66d10a2d05f3a",
     "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json": "1e65be9c25830237e5c5538fdf3ea2a12067af82"
   }
 }
