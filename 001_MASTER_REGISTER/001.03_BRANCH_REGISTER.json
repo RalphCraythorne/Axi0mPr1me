@@ -29,7 +29,7 @@
     {
       "item": "001",
       "name": "item/001-master-register",
-      "head_sha": "e474d8bd3b9afd783465b01032b329ed883a4fbb",
+      "head_sha": "ab47a626114eddb0de3b13eedaf45f9a8463fff9",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Global numbering, file/branch registers and old-to-new crosswalk",
@@ -128,7 +128,7 @@
     {
       "item": "012",
       "name": "item/012-input-reasoning-workbench",
-      "head_sha": "caecc410ea4d3427e233c85e88d1b451b65bf8d0",
+      "head_sha": "f44c88fe0e3d06ae7176e3b49a16f3326b14500d",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "API, CLI, adapters, observability, packaging and deployment",
@@ -455,7 +455,7 @@
     "owner_written_approval_required_for_history_rewrite": true
   },
   "current_snapshot": {
-    "captured_at_utc": "2026-12-29T02:21:16.129Z",
+    "captured_at_utc": "2026-12-29T02:21:42.123Z",
     "main_head_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
     "total_current_branches": 102,
     "target_item_branch_count": 17,
@@ -565,7 +565,7 @@
     },
     {
       "name": "item/001-master-register",
-      "head_sha": "e474d8bd3b9afd783465b01032b329ed883a4fbb",
+      "head_sha": "ab47a626114eddb0de3b13eedaf45f9a8463fff9",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -983,7 +983,7 @@
     },
     {
       "name": "item/012-input-reasoning-workbench",
-      "head_sha": "caecc410ea4d3427e233c85e88d1b451b65bf8d0",
+      "head_sha": "f44c88fe0e3d06ae7176e3b49a16f3326b14500d",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -14039,7 +14039,7 @@
       "work/item-015/project-program-menus-20261229"
     ],
     "removed_branch_count": 0,
-    "captured_at_utc": "2026-12-29T02:21:16.129Z",
+    "captured_at_utc": "2026-12-29T02:21:42.123Z",
     "exact_live_api_readback": true,
     "stage_b_tag_reassessment": "NOT_PERFORMED; prior Stage B tag evidence retained as historical",
     "item006_head_sha": "3355f8bd78199a41dd16541d32ea1c0012af7043",
