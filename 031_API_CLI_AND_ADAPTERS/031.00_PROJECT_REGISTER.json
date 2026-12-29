@@ -185,8 +185,8 @@
     {
       "file_id": "012.24",
       "path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
-      "purpose": "PowerShell 7 downloader for the official FEVER 2025 AVeriTeC blind test JSONL from a pinned Hugging Face dataset revision; writes external integrity and rights receipts.",
-      "status": "PLANNED_PENDING_CREATION",
+      "purpose": "PowerShell 7 downloader for the FEVER 2025 blind test JSONL from a pinned Hugging Face revision; records file integrity, rights and knowledge-store inventory without downloading the knowledge store.",
+      "status": "IMPLEMENTATION_CANDIDATE_PENDING_POWERSHELL_CI_AND_REAL_DATA_VALIDATION",
       "path_exception": false
     }
   ],
@@ -208,7 +208,7 @@
   ],
   "status": "PARTIAL — AVeriTeC adapter, CLI, PowerShell runner, pinned dataset downloader and optional PRIME ten-field record-bundle structural validator pass 50-test Windows/Ubuntu CI. Official train/dev integrity checks pass with two preserved train-source anomalies. PRIME runtime generation, canonical hash/signature verification, registry resolution, official benchmark scores and production qualification remain open.",
   "last_change_id": "CHG-073",
-  "last_change_summary": "Record optional ten-field PRIME bundle structural validator, CLI integration, 50-test cross-platform pass and pinned official train/dev integrity evidence.",
+  "last_change_summary": "Add Item012.24 FEVER 2025 blind test downloader; initial discovery run pending, no 2025 data bytes stored in Git.",
   "integration_capabilities": {
     "dataset_adapter": "PASS",
     "prediction_input": "PASS",
