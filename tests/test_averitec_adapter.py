@@ -10,7 +10,7 @@
 # MSSV_STATUS: OWNER-RATIFIED
 # MSSV_SOURCE_REF: main
 # MSSV_SOURCE_BLOB: 8a8092832c03beede824cbdabad4cafe354cb560
-# MSSV_REQUIREMENTS: REQ-0003; REQ-0014; REQ-0035; REQ-0045; REQ-0069
+# MSSV_REQUIREMENTS: REQ-0003; REQ-0014; REQ-0035; REQ-0045; REQ-0065; REQ-0066; REQ-0069
 # COMPONENT_ID_AND_RESPONSIBILITY: PRIME-AVERITEC-EVALUATION-ADAPTER — Item012; offline evaluation only; no claim-verdict authority
 # IMPLEMENTATION_SCOPE: EVALUATION_ONLY; no production runtime writes, VERIFIED1 promotion, network retrieval or external model calls
 # INPUTS/OUTPUTS: Synthetic temporary JSON fixtures; no real dataset or network access.
