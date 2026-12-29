@@ -152,14 +152,18 @@ try {
             throw "Selected Drive item has no extractable file ID: $($selected.path)"
         }
 
-        & $gdown.Source $selected.url -O $tempData --quiet --retries 3
-        if ($LASTEXITCODE -ne 0) {
-            throw "gdown file download failed with exit code $LASTEXITCODE."
+        $downloadOutput = & $gdown.Source $selected.file_id -O $tempData --no-cookies --retries 3 2>&1
+        $downloadExitCode = $LASTEXITCODE
+        if ($downloadExitCode -ne 0) {
+            $diagnostic = ($downloadOutput | Select-Object -Last 20) -join [Environment]::NewLine
+            throw "gdown file download failed with exit code $downloadExitCode. $diagnostic"
         }
-        if (-not (Test-Path -LiteralPath $tempData -PathType Leaf)) {
-            throw 'gdown reported success but did not create the temporary dataset file.'
+        $downloadFile = [System.IO.FileInfo]::new($tempData)
+        if (-not $downloadFile.Exists) {
+            $diagnostic = ($downloadOutput | Select-Object -Last 20) -join [Environment]::NewLine
+            throw "gdown returned exit code 0 but did not create the temporary dataset file. $diagnostic"
         }
-        $downloadSize = (Get-Item -LiteralPath $tempData).Length
+        $downloadSize = $downloadFile.Length
         if ($downloadSize -le 0 -or $downloadSize -gt $MaximumBytes) {
             throw "Downloaded test file size is outside the permitted range: $downloadSize bytes."
         }
