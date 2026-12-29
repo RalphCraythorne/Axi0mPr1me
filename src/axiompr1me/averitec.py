@@ -598,6 +598,14 @@ def load_dataset(path: str | Path) -> Dataset:
         raise AVeriTeCError(
             "dataset must either provide claim_id for every claim or omit it for every claim"
         )
+    label_presence = [
+        "label" in item and item.get("label") not in (None, "")
+        for item in raw_claims
+    ]
+    if any(label_presence) and not all(label_presence):
+        raise AVeriTeCError(
+            "dataset must either provide labels for every claim or omit labels for every claim"
+        )
 
     claims: list[dict[str, Any]] = []
     claim_ids: list[str] = []
@@ -605,7 +613,8 @@ def load_dataset(path: str | Path) -> Dataset:
         claim_text = item.get("claim")
         if not isinstance(claim_text, str) or not claim_text.strip():
             raise AVeriTeCError(f"claim at index {index} has no non-empty 'claim' text")
-        canonical_label(item.get("label"))
+        if label_presence[index]:
+            canonical_label(item.get("label"))
 
         questions = item.get("questions", [])
         if questions is None:
@@ -918,3 +927,24 @@ def write_fever2025_submission(
             pass
         raise
     return target
+
+
+_evaluate_labelled_reference_dataset = evaluate
+
+
+def evaluate(
+    dataset: Dataset,
+    predictions: list[dict[str, Any]],
+    predictions_hash: str,
+    manifest: dict[str, Any],
+) -> tuple[dict[str, Any], list[dict[str, Any]]]:
+    if not all(
+        "label" in claim and claim.get("label") not in (None, "")
+        for claim in dataset.claims
+    ):
+        raise AVeriTeCError(
+            "reference dataset is unlabelled; use export-2025 to create a submission, not evaluate to calculate accuracy"
+        )
+    return _evaluate_labelled_reference_dataset(
+        dataset, predictions, predictions_hash, manifest
+    )
