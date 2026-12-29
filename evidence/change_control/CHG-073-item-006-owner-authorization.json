@@ -1,0 +1,145 @@
+{
+  "schema_id": "AXIOMPRIME-PR-CHANGE-MANIFEST",
+  "schema_version": "1.0.0",
+  "pr_manifest": true,
+  "change_id": "CHG-073",
+  "project_id": "AXIOMPRIME",
+  "title": "Record owner authorization for Stage H AVeriTeC execution",
+  "working_branch": "item/006-completion-and-capability",
+  "base_commit": "2e07ef97afaff63ce16815c047791e742b01d752",
+  "declared_changed_paths": [
+    "006_COMPLETION_AND_CAPABILITY/006.05_PROJECT_REGISTER.json",
+    "006_COMPLETION_AND_CAPABILITY/006.07_MASTER_TODO_LIST.md",
+    "evidence/change_control/CHG-073-item-006-owner-authorization.json"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by this Item006 owner-authorization update."
+    },
+    "001": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Item001 master file-register allocation is being recorded in linked PR #197."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by this Item006 owner-authorization update."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by this Item006 owner-authorization update."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by this Item006 owner-authorization update."
+    },
+    "005": {
+      "status": "OWNER_DECISION_PENDING",
+      "reason": "Central CHG-073 allocation and Item005 change register are in open PR #189."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Records the owner's explicit Stage H execution authorization and rights-evidence boundary in the Item006 master TODO."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by this Item006 owner-authorization update."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by this Item006 owner-authorization update."
+    },
+    "009": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by this Item006 owner-authorization update."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by this Item006 owner-authorization update."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by this Item006 owner-authorization update."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by this Item006 owner-authorization update."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by this Item006 owner-authorization update."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by this Item006 owner-authorization update."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by this Item006 owner-authorization update."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file or normative requirement owned by this item is changed by this Item006 owner-authorization update."
+    }
+  },
+  "register_followups": {},
+  "fixed_path_companion_items": [],
+  "mssv_traceability": {
+    "specification_path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+    "specification_ref": "main",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "specification_version": "V2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "implementation_scope": "GOVERNANCE_AUTHORIZATION_RECORD",
+    "requirement_map": []
+  },
+  "validation": {
+    "status": "PARTIAL",
+    "checks": [
+      {
+        "name": "owner instruction",
+        "status": "PASS",
+        "detail": "Owner explicitly authorized AVeriTeC execution, download, testing, implementation and iteration on 2026-12-29."
+      },
+      {
+        "name": "Stage H OWNER-0004 TODO state",
+        "status": "UPDATED",
+        "detail": "OWNER-0004 changed from OPEN to APPROVED_FOR_EXECUTION on the Item006 branch."
+      },
+      {
+        "name": "rights-holder permission instrument",
+        "status": "NOT_AVAILABLE",
+        "detail": "Owner states separate licence permissions have been granted; the instrument and scope are not present in the repository and have not been independently inspected."
+      },
+      {
+        "name": "published dataset licence",
+        "status": "PASS",
+        "detail": "Official AVeriTeC repository identifies CC BY-NC 4.0; adapter continues to require non-commercial acceptance pending separate rights verification."
+      },
+      {
+        "name": "VERIFIED1/production",
+        "status": "NOT_QUALIFIED",
+        "detail": "Owner authorized this as the objective. Seven gates, production signed artefacts, independent verification and release qualification remain mandatory."
+      }
+    ]
+  },
+  "side_effects": [
+    "Updated only Item006 owner TODO and Item006 project register on item/006-completion-and-capability.",
+    "No dataset was downloaded by this governance-only PR.",
+    "No runtime, canonical ledger, MODE 1 record, VERIFIED1 status or production release was created.",
+    "No main-branch change, merge, force-push, branch deletion or tag movement."
+  ],
+  "limitations": [
+    "This records the owner's statement; it is not itself a rights-holder licence instrument.",
+    "Commercial-use permission remains unverified until the instrument and scope are inspected.",
+    "Stage H execution may proceed under the published non-commercial licence with explicit acceptance and external data isolation.",
+    "Owner authorization does not waive the MSSV seven-gate promotion protocol or independent production qualification."
+  ],
+  "owner_authorization": {
+    "date": "2026-12-29",
+    "statement": "Owner authorized execution, reading, testing, downloading, building, implementation, improvement and repeated iteration; owner stated separate licence permissions had been granted; owner authorized VERIFIED1 promotion and production qualification as objectives to be achieved.",
+    "stage_h_owner_0004": "APPROVED_FOR_EXECUTION",
+    "separate_permission_instrument": "NOT_SUPPLIED_OR_INDEPENDENTLY_INSPECTED",
+    "runtime_use": "NON_COMMERCIAL_ONLY_UNDER_PUBLISHED_CC_BY_NC_4_0_UNTIL_SEPARATE_PERMISSION_SCOPE_IS_VERIFIED"
+  }
+}
