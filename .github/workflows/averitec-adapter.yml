@@ -91,7 +91,7 @@ jobs:
           $ErrorActionPreference = 'Stop'
           $scripts = @(
             '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1',
-            '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1',
+            '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1'
             '.averitec-item012/031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1'
           )
           foreach ($relative in $scripts) {
@@ -201,31 +201,7 @@ jobs:
           $download = Get-Content -LiteralPath $downloadReceipt -Raw | ConvertFrom-Json
           if ($download.execution -ne 'DATA_DOWNLOAD_ONLY; NO_PRIME_CLAIM_INFERENCE_OR_PREDICTION') { throw 'FEVER 2025 receipt execution scope is incorrect.' }
           if ($download.commercial_use -ne 'NOT_CLEARED_BY_THIS_RECEIPT') { throw 'FEVER 2025 receipt must not imply commercial-use clearance.' }
-          if ($download.source_revision -notmatch '^[0-9a-f]{40}        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: averitec-2023-2025-verification-receipts-${{ matrix.os }}
-          path: |
-            ${{ runner.temp }}/averitec-dev.json.manifest.json
-            ${{ runner.temp }}/averitec-dev.adapter-manifest.json
-            ${{ runner.temp }}/averitec-train.json.manifest.json
-            ${{ runner.temp }}/averitec-train.adapter-manifest.json
-            ${{ runner.temp }}/averitec-test-2025.json.manifest.json
-            ${{ runner.temp }}/averitec-test-2025.adapter-manifest.json
-          if-no-files-found: warn
-          retention-days: 30
-
-      - name: Remove ephemeral licensed dataset copy
-        if: always()
-        shell: pwsh
-        run: |
-          foreach ($name in @('averitec-dev.json', 'averitec-train.json', 'averitec-test-2025.json')) {
-            $datasetPath = Join-Path $env:RUNNER_TEMP $name
-            if (Test-Path -LiteralPath $datasetPath) {
-              Remove-Item -LiteralPath $datasetPath -Force
-            }
-          }
-) { throw 'FEVER 2025 source revision is not pinned to a full commit.' }
+          if ($download.source_revision -notmatch '^[0-9a-f]{40}$') { throw 'FEVER 2025 source revision is not pinned to a full commit.' }
           $env:AVERITEC_2025_DATASET = $datasetPath
           $env:AVERITEC_2025_RECEIPT = $downloadReceipt
           $env:AVERITEC_2025_ADAPTER_RECEIPT = $adapterReceipt
@@ -294,12 +270,14 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: averitec-2023-train-dev-verification-receipts-${{ matrix.os }}
+          name: averitec-2023-2025-verification-receipts-${{ matrix.os }}
           path: |
             ${{ runner.temp }}/averitec-dev.json.manifest.json
             ${{ runner.temp }}/averitec-dev.adapter-manifest.json
             ${{ runner.temp }}/averitec-train.json.manifest.json
             ${{ runner.temp }}/averitec-train.adapter-manifest.json
+            ${{ runner.temp }}/averitec-test-2025.json.manifest.json
+            ${{ runner.temp }}/averitec-test-2025.adapter-manifest.json
           if-no-files-found: warn
           retention-days: 30
 
@@ -307,7 +285,7 @@ jobs:
         if: always()
         shell: pwsh
         run: |
-          foreach ($name in @('averitec-dev.json', 'averitec-train.json')) {
+          foreach ($name in @('averitec-dev.json', 'averitec-train.json', 'averitec-test-2025.json')) {
             $datasetPath = Join-Path $env:RUNNER_TEMP $name
             if (Test-Path -LiteralPath $datasetPath) {
               Remove-Item -LiteralPath $datasetPath -Force
