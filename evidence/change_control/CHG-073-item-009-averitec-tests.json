@@ -148,13 +148,8 @@
     ]
   },
   "validation": {
-    "status": "PASS_FOR_32_TESTS_AND_REAL_2023_TRAIN_DEV_DATA_INTEGRITY",
+    "status": "PASS_FOR_50_TESTS_DATASET_INTEGRITY_AND_BUNDLE_STRUCTURE",
     "checks": [
-      {
-        "name": "32 synthetic tests",
-        "status": "PASS",
-        "detail": "32/32 passed on Ubuntu and Windows in run 52431863560; tested PR head 641d0312005e9a597a749203fcb0e67accbe0820."
-      },
       {
         "name": "Python compile",
         "status": "PASS",
@@ -191,21 +186,79 @@
         "detail": "Ubuntu artifact 18108220436 and Windows artifact 18108045260; dataset files removed from ephemeral runners."
       },
       {
-        "name": "PRIME runtime",
-        "status": "NOT_TESTED",
-        "detail": "Current main has no PRIME.py or 39-engine runtime."
-      },
-      {
-        "name": "ten-field PRIME record bundle",
-        "status": "NOT_IMPLEMENTED",
-        "detail": "No ten-field record bundle supplied or validated."
-      },
-      {
         "name": "official benchmark score",
         "status": "NOT_CALCULATED",
         "detail": "No PRIME predictions or official scorer execution."
+      },
+      {
+        "name": "50 synthetic tests",
+        "status": "PASS",
+        "detail": "50/50 passed on Ubuntu and Windows in workflow run 52432977002; tested PR head 5a5f35d295a889e16177c83f103840fba24ad510; zero failures and zero skips."
+      },
+      {
+        "name": "CLI PRIME record bundle integration",
+        "status": "PASS",
+        "detail": "Evaluate and export-2025 accept --prime-record-bundle; CLI integration tests confirm PASS_STRUCTURAL_ONLY output and VERIFIED1 remains NOT_QUALIFIED."
+      },
+      {
+        "name": "PRIME ten-field record bundle",
+        "status": "PASS_STRUCTURAL_ONLY",
+        "detail": "Strict schema, ten-field order, sequence, MODE0-only, earlier CAUSE, claim/prediction coverage, unique SHA-256 record hashes, evidence receipt/hash binding, registry metadata and UTC timestamps are tested. Record generation, hash recomputation, signatures, registry resolution and independent source readback remain NOT_TESTED."
+      },
+      {
+        "name": "Python compile and CLI help",
+        "status": "PASS",
+        "detail": "Python 3.11 compile, top-level CLI help, evaluate help and export-2025 help passed on Ubuntu and Windows."
+      },
+      {
+        "name": "PowerShell 7 parser and downloader WhatIf",
+        "status": "PASS",
+        "detail": "Both Item012 PowerShell scripts parsed and the downloader no-network WhatIf smoke passed on both operating systems."
+      },
+      {
+        "name": "AVeriTeC 2023 dev split",
+        "status": "PASS",
+        "detail": "500 claims; SHA-256 499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300; zero data-quality warnings; identical across OS."
+      },
+      {
+        "name": "AVeriTeC 2023 train split",
+        "status": "PASS_WITH_TWO_PRESERVED_SOURCE_WARNINGS",
+        "detail": "3,068 claims; SHA-256 ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c; blank question at claim 438/question 2 and blank claim at 1948; both preserved and reported."
+      },
+      {
+        "name": "receipt-only artifacts",
+        "status": "PASS",
+        "detail": "Ubuntu artifact 18107591693, ZIP SHA-256 9644c3a6dc642dbb3e4c73b20b8c01c4a5fb1873287009d0286308fd11bde54e; Windows artifact 18107578405, ZIP SHA-256 ddee3966d196870b337774504b1b83224db0a467a3c582b533b80807c8da4a5a. Each contains receipt/manifest JSON only; dataset files removed from runners."
+      },
+      {
+        "name": "PRIME runtime prediction generation",
+        "status": "NOT_TESTED",
+        "detail": "Current main has no PRIME.py or implemented 39-engine runtime; adapter consumes caller-supplied predictions."
+      },
+      {
+        "name": "official AVeriTeC 2023 score",
+        "status": "NOT_CALCULATED",
+        "detail": "No PRIME predictions or official evaluator result."
+      },
+      {
+        "name": "official FEVER 2025 Ev2R",
+        "status": "NOT_CALCULATED",
+        "detail": "No 2025 benchmark execution; official evaluator was not run."
       }
-    ]
+    ],
+    "latest_run": {
+      "id": 52432977002,
+      "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432977002",
+      "head_sha": "5a5f35d295a889e16177c83f103840fba24ad510",
+      "item012_dependency_commit": "5c5013b51122362a2ca7a6bed2f3954fa68ff3e2",
+      "test_file_blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
+      "workflow_blob_sha": "b3ce05ec552d18adce2d109fe7731909c43ac150",
+      "tests": 50,
+      "platforms": {
+        "ubuntu": "PASS",
+        "windows": "PASS"
+      }
+    }
   },
   "side_effects": [
     "Added 29 synthetic unit and negative test methods for the Item012 adapter.",
@@ -216,10 +269,11 @@
   "limitations": [
     "The tests and data integrity validation do not establish PRIME runtime correctness or official AVeriTeC score.",
     "The current main tree contains no PRIME.py entry point or implemented 39-engine runtime; Phase2 remains TEST_ONLY.",
-    "The canonical ten-field PRIME record bundle is not integrated into the prediction/evidence path.",
     "Evidence semantic adequacy is NOT_ASSESSED.",
     "Official AVeriTeC 2023 score and FEVER 2025 Ev2R score remain NOT_CALCULATED.",
-    "VERIFIED1 and production qualification remain NOT_QUALIFIED."
+    "VERIFIED1 and production qualification remain NOT_QUALIFIED.",
+    "The optional PRIME ten-field record-bundle validator is structural only. It does not generate records, recompute canonical record hashes, verify signatures, resolve registries, independently read source artifacts, or authorize MODE 1/VERIFIED1.",
+    "The current main tree contains no PRIME.py entry point or implemented 39-engine runtime; PRIME prediction generation remains NOT_TESTED."
   ],
   "file_id": "009.35",
   "owner_item": "009",
