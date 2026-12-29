@@ -214,8 +214,11 @@
     "main_parent_sha": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
     "source_branch_parent_sha": "45d071942d4cef1d25e0aa255cd8d7746068e7ef",
     "pre_merge_candidate_source_blob_sha": "bb8f99b360f393877c3515cf85b28a5a9cf7bfb0",
-    "final_branch_head_sha": "RECORDED_IN_PR_BODY_AFTER_PUSH",
-    "qualification": "NOT_IMPLIED_BY_BRANCH_SYNC"
+    "final_branch_head_sha": "b81ef509da5de1235b4d86ea2e7b2e1ce13c77a2",
+    "qualification": "NOT_IMPLIED_BY_BRANCH_SYNC",
+    "merge_commit_sha": "b81ef509da5de1235b4d86ea2e7b2e1ce13c77a2",
+    "candidate_source_blob_sha": "bb8f99b360f393877c3515cf85b28a5a9cf7bfb0",
+    "exact_head_test_status": "PENDING"
   },
   "last_change_summary": "Merged current main into the Item012 candidate branch with a normal non-force merge. Stage I remediation source remains the exact candidate blob; exact-head retesting is pending."
 }
