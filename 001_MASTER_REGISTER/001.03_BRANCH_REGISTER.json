@@ -29,7 +29,7 @@
     {
       "item": "001",
       "name": "item/001-master-register",
-      "head_sha": "e0109992eec7416f3d1e8e1f25af7f08a716a3c6",
+      "head_sha": "520a9f0ac91c9e14fb4252614c507bd05ef0ccc5",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Global numbering, file/branch registers and old-to-new crosswalk",
@@ -455,7 +455,7 @@
     "owner_written_approval_required_for_history_rewrite": true
   },
   "current_snapshot": {
-    "captured_at_utc": "2026-12-29T02:20:09.227Z",
+    "captured_at_utc": "2026-12-29T02:20:23.196Z",
     "main_head_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
     "total_current_branches": 102,
     "target_item_branch_count": 17,
@@ -500,7 +500,7 @@
         "tag": "archive/main--0cb9250"
       }
     ],
-    "self_reference_note": "Item001 branch head is parent of this refresh; final Item001 head must be read back after commit.",
+    "self_reference_note": "Item001 branch head recorded is the parent of this self-register refresh; final Item001 head is read back from GitHub after commit.",
     "live_unique_head_commit_count": 88,
     "live_readback_scope": "Exact current Item005/006/009/012 owner branch heads read back from GitHub API; full branch census not repeated.",
     "stage_b_comparison_note": "Stage B receipt and tag-comparison fields retained as historical 2026-12-28 evidence; archive-tag reassessment is not performed by this PR."
@@ -565,7 +565,7 @@
     },
     {
       "name": "item/001-master-register",
-      "head_sha": "e0109992eec7416f3d1e8e1f25af7f08a716a3c6",
+      "head_sha": "520a9f0ac91c9e14fb4252614c507bd05ef0ccc5",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -14051,7 +14051,10 @@
       "item/009-semantic-tester": "615c67a469655066c8b0fcab14755b4c992f0179",
       "item/012-input-reasoning-workbench": "33fc5d44f861eeaff58ebc2b54a5a512fd166a0b"
     },
-    "exact_owner_branch_readback": true
+    "exact_owner_branch_readback": true,
+    "item001_parent_head_sha": "520a9f0ac91c9e14fb4252614c507bd05ef0ccc5",
+    "self_register_refresh_utc": "2026-12-29T02:20:23.196Z",
+    "exact_parent_head_readback": true
   },
   "pr_a_branch_readback_note": "The 99-ref current snapshot is the base-main readback before creating this PR A work branch. The new PR A branch is listed separately under temporary_item_correction_branches to avoid a self-referential branch-head SHA."
 }
