@@ -6,17 +6,17 @@
   "owner_item": "010",
   "status": "FAIL_PARTIAL_EXECUTION",
   "execution": {
-    "workflow_run_id": 52537999352,
-    "workflow_run_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52537999352",
-    "artifact_id": 18151732790,
-    "artifact_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52537999352/artifacts/18151732790",
-    "artifact_zip_sha256": "8517808d13e0f2b678724fc1ede21bf844e2b343e6e0f56393d30276b7651222",
-    "receipt_sha256": "f23a2742d596cdcb822f52aeae36657812575fe57fb328c7fa79bc36952117bb",
-    "raw_log_sha256": "5ccaa72624b14dae45e20ba67bd34cff2ec39708ee03e68baff83303efca7ef2",
-    "tested_source_commit": "a1e68fbe1d2cfe53dcad5c13398b7bd84a28053d",
+    "workflow_run_id": 52540345309,
+    "workflow_run_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52540345309",
+    "artifact_id": 18153530799,
+    "artifact_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52540345309/artifacts/18153530799",
+    "artifact_zip_sha256": "ac023971e301dffa63254ddfd2e7ac7855f841a1cb7342e94a45cdd12fcdd356",
+    "receipt_sha256": "c9590d0e4b2442a19264413a2f032ba4e8e68bc943a9dc4fdc844e8732c21a6d",
+    "raw_log_sha256": "f1c306d1c798dbf30b37756dcea0ff706dcc982317efc7bda7703f4656196750",
+    "tested_source_commit": "7f7c713b938f30502c4832855cf20e6f4f625bd8",
     "adapter_blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
     "existing_adapter_test_blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
-    "stage1_test_harness_blob_sha": "a48f90f0db9f7588d7126463672a07d74095a16f"
+    "stage1_test_harness_blob_sha": "c8ae1c8abd7494a6b88a2cdce73d47c6cb5449e6"
   },
   "environment": {
     "runner_os": "ubuntu-latest",
@@ -135,5 +135,21 @@
     "No official benchmark score was calculated.",
     "No real AVeriTeC or FEVER dataset files were used.",
     "No VERIFIED1 or production qualification is established."
-  ]
+  ],
+  "previous_executions": [
+    {
+      "workflow_run_id": 52537999352,
+      "workflow_run_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52537999352",
+      "artifact_id": 18151732790,
+      "artifact_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52537999352/artifacts/18151732790",
+      "artifact_zip_sha256": "8517808d13e0f2b678724fc1ede21bf844e2b343e6e0f56393d30276b7651222",
+      "receipt_sha256": "f23a2742d596cdcb822f52aeae36657812575fe57fb328c7fa79bc36952117bb",
+      "raw_log_sha256": "5ccaa72624b14dae45e20ba67bd34cff2ec39708ee03e68baff83303efca7ef2",
+      "tested_source_commit": "a1e68fbe1d2cfe53dcad5c13398b7bd84a28053d",
+      "adapter_blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
+      "existing_adapter_test_blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
+      "stage1_test_harness_blob_sha": "a48f90f0db9f7588d7126463672a07d74095a16f"
+    }
+  ],
+  "latest_matrix_confirmation": "Same three failures reproduced after correcting STG1-013 to inject at the os.rename publication boundary."
 }

@@ -148,7 +148,7 @@
     ]
   },
   "validation": {
-    "status": "STAGE_I_BASELINE_FAIL_RECORDED; BASE_HARNESS_FALLBACK_ADDED",
+    "status": "STAGE_I_EXECUTED_FAIL_PARTIAL; REPRODUCED_ON_UPDATED_HARNESS",
     "checks": [
       {
         "name": "Threat model",
@@ -179,6 +179,11 @@
         "name": "Stage I synthetic red-team run 52537999352",
         "status": "FAIL",
         "detail": "64 tests: 60 passed, 3 failed, 1 skipped. Network isolation proven by Docker network-none container; synthetic fixtures only. See 010.08 and retained artifact."
+      },
+      {
+        "name": "Stage I reproduction run 52540345309",
+        "status": "FAIL",
+        "detail": "Exact source commit 7f7c713b938f30502c4832855cf20e6f4f625bd8; 64 tests, 60 passed, 3 failed, 1 skipped. STG1-007/012/013 reproduced; STG1-014 NOT_TESTED."
       }
     ],
     "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE",
@@ -210,18 +215,18 @@
     "change_id": "CHG-076"
   },
   "test_execution": {
-    "status": "FAIL_PARTIAL_EXECUTION",
-    "workflow_run_id": 52537999352,
-    "artifact_id": 18151732790,
-    "artifact_zip_sha256": "8517808d13e0f2b678724fc1ede21bf844e2b343e6e0f56393d30276b7651222",
-    "receipt_sha256": "f23a2742d596cdcb822f52aeae36657812575fe57fb328c7fa79bc36952117bb",
-    "raw_log_sha256": "5ccaa72624b14dae45e20ba67bd34cff2ec39708ee03e68baff83303efca7ef2",
-    "source_commit": "a1e68fbe1d2cfe53dcad5c13398b7bd84a28053d",
+    "status": "FAIL_PARTIAL_EXECUTION_REPRODUCED",
+    "workflow_run_id": 52540345309,
+    "artifact_id": 18153530799,
+    "artifact_zip_sha256": "ac023971e301dffa63254ddfd2e7ac7855f841a1cb7342e94a45cdd12fcdd356",
+    "receipt_sha256": "c9590d0e4b2442a19264413a2f032ba4e8e68bc943a9dc4fdc844e8732c21a6d",
+    "raw_log_sha256": "f1c306d1c798dbf30b37756dcea0ff706dcc982317efc7bda7703f4656196750",
+    "source_commit": "7f7c713b938f30502c4832855cf20e6f4f625bd8",
     "adapter_blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
-    "stage1_test_blob_sha": "a48f90f0db9f7588d7126463672a07d74095a16f",
+    "existing_test_blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
+    "stage1_test_blob_sha": "c8ae1c8abd7494a6b88a2cdce73d47c6cb5449e6",
     "network": "DOCKER_NETWORK_NONE_PROVED",
     "fixtures": "SYNTHETIC_ONLY",
-    "real_dataset_files": "NONE",
     "results": {
       "tests_run": 64,
       "passed": 60,

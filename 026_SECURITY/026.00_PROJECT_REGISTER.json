@@ -47,5 +47,16 @@
   ],
   "status": "STAGE_I_EXECUTED_FAIL_PARTIAL; REMEDIATION_REQUIRED; VERIFIED1_NOT_QUALIFIED",
   "last_change_id": "CHG-076",
-  "last_change_summary": "Recorded Stage I synthetic red-team run 52537999352: 64 tests, 60 pass, 3 fail, 1 skipped; network isolation proven; three adapter control gaps retained as evidence."
+  "last_change_summary": "Stage I baseline and reproduction run 52540345309: 64 tests, 60 pass, 3 fail, 1 skipped. Network isolation proven. Three adapter control gaps reproduced; remediation PR #215 opened, candidate retest pending.",
+  "stage_i_execution": {
+    "latest_run_id": 52540345309,
+    "latest_source_commit": "7f7c713b938f30502c4832855cf20e6f4f625bd8",
+    "latest_result": "FAIL_3; 60_PASS; 1_SKIP; 64_TOTAL",
+    "artifact_id": 18153530799,
+    "artifact_zip_sha256": "ac023971e301dffa63254ddfd2e7ac7855f841a1cb7342e94a45cdd12fcdd356",
+    "receipt_sha256": "c9590d0e4b2442a19264413a2f032ba4e8e68bc943a9dc4fdc844e8732c21a6d",
+    "raw_log_sha256": "f1c306d1c798dbf30b37756dcea0ff706dcc982317efc7bda7703f4656196750",
+    "remediation_pr": 215,
+    "remediation_status": "CANDIDATE_NOT_TESTED"
+  }
 }
