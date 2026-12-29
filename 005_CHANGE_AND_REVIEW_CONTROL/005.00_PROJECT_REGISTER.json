@@ -54,7 +54,7 @@
       "status": "ACTIVE_PR_CHANGE_CONTROL_MANIFEST"
     }
   ],
-  "status": "CHG-073_ACTIVE_PR_MANIFEST_AND_APPEND_ONLY_WHY_LOG_ADDED; CHG_ALLOCATOR_AND_OWNER_DECISION_REGISTER_PRESENT; ITEM001_GLOBAL_ID_RECONCILIATION_RECORDED; POST_MERGE_READBACK_PENDING",
+  "status": "CHG-073_POST_MERGE_WHY_AND_APPEND_ONLY_LOG_RECONCILED; PR203_OPEN_DRAFT; REPOSITORY_CHANGE_CONTROL_PASS_ON_PRECEDING_HEAD; POST_MERGE_READBACK_PENDING",
   "legacy_source_files": [
     {
       "file_id": "005.12",
@@ -88,5 +88,16 @@
     "prime_runtime": "NOT_TESTED",
     "official_scores": "NOT_CALCULATED",
     "verified1": "NOT_QUALIFIED"
+  },
+  "active_change_control_pr": {
+    "number": 203,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/203",
+    "state": "OPEN_DRAFT",
+    "base": "main",
+    "base_sha": "2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
+    "branch": "item/005-change-and-review-control",
+    "change_id": "CHG-073",
+    "independent_review": "PENDING",
+    "merge": "NOT_MERGED"
   }
 }
