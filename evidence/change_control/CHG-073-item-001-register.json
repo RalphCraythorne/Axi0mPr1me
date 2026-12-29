@@ -34,12 +34,12 @@
       "reason": "No file or normative requirement owned by this item is changed in this PR."
     },
     "005": {
-      "status": "OWNER_DECISION_PENDING",
-      "reason": "Central Item005 CHG-073 record and owner-branch reconciliation remain pending; do not merge until recorded."
+      "status": "UPDATED",
+      "reason": "Item005 PR #189 is merged on main; CHG-073 central allocation is recorded."
     },
     "006": {
-      "status": "OWNER_DECISION_PENDING",
-      "reason": "Add the implementation and verification status to the master TODO after owner PR disposition."
+      "status": "UPDATED",
+      "reason": "Item006 owner-authorization PR #200 is merged on main; this records permission to execute, not a third-party rights instrument or production qualification."
     },
     "007": {
       "status": "NOT_AFFECTED",
@@ -62,8 +62,8 @@
       "reason": "No file or normative requirement owned by this item is changed in this PR."
     },
     "012": {
-      "status": "OWNER_DECISION_PENDING",
-      "reason": "Separate Item012 implementation PR #198 is open; it is not part of this Item001 register PR."
+      "status": "UPDATED",
+      "reason": "Item012 adapter PR #198 is merged on main; PRIME runtime integration and official scores remain untested."
     },
     "013": {
       "status": "NOT_AFFECTED",
@@ -94,7 +94,7 @@
     "requirement_map": []
   },
   "validation": {
-    "status": "PARTIAL",
+    "status": "PASS",
     "checks": [
       {
         "name": "live branch API inventory",
@@ -118,8 +118,8 @@
       },
       {
         "name": "Item005 central change register",
-        "status": "PENDING_PR_189",
-        "detail": "CHG-073 and prior 064–071 allocations are recorded on the Item005 owner branch; PR #189 remains open."
+        "status": "PASS",
+        "detail": "Item005 PR #189 merged on main as 79387d2f3d11d2b7719cd8093f9a8f5bdd881a7c; CHG-073 central allocation is present."
       }
     ]
   },
@@ -135,5 +135,13 @@
   ],
   "file_id": "001.17",
   "owner_item": "001",
-  "owner_branch": "item/001-master-register"
+  "owner_branch": "item/001-master-register",
+  "follow_up": "Item009 PR #199 remains open. Its 50-test and 2023 dataset checks pass on a prior exact source pin; current 2025 blind-test acquisition is blocked by upstream Hugging Face HTTP 401 and is not counted as PASS.",
+  "source_blob_readback": {
+    "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json": "4ad21f1b81936ce7b0add4e4364098422d3600d4",
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json": "d53c3155d1002188cb6994b089aba51e65bb9742"
+  },
+  "manifest_parent_commit": "e02516ee4bca6aa6185232493781286ac12c1a63",
+  "candidate_branch_head": "e02516ee4bca6aa6185232493781286ac12c1a63",
+  "manifest_self_reference_note": "The manifest parent commit is the Item001 branch head immediately before this manifest update. The final branch head is read back after commit."
 }
