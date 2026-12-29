@@ -146,52 +146,67 @@
     ]
   },
   "validation": {
-    "status": "PARTIAL",
+    "status": "PASS_FOR_ADAPTER_AND_DATASET_INTEGRITY; PRIME_RUNTIME_NOT_TESTED",
     "checks": [
       {
-        "name": "prior exact-head synthetic suite",
-        "status": "FAIL",
-        "detail": "Windows and Ubuntu CI at Item012 dependency ba2d029417dc557ec114c61be1ee73d5c9bc4930: 30/31 passed; one NameError caused by missing data_quality_warnings initialization."
-      },
-      {
-        "name": "source remediation",
-        "status": "IMPLEMENTED_UNVERIFIED",
-        "detail": "Removed the shadowed duplicate load_dataset definition; retained the JSONL-aware implementation with explicit data_quality_warnings initialization. Exact source commit fd5d56a1005ed869a87aebebb93b800d7d460ae7."
-      },
-      {
-        "name": "repository change-control",
+        "name": "32 synthetic tests",
         "status": "PASS",
-        "detail": "Item012 exact-head change-control workflow passed at prior commit 40849d1eda4909a4088407e3f012a08331c1c0b4; latest manifest update is awaiting its own exact-head check."
+        "detail": "32/32 passed on Ubuntu and Windows in workflow run 52431863560; exact test blob 97dd4ee3858da8ec7e7aff7e0b6baeb57c473629."
       },
       {
-        "name": "current synthetic suite",
+        "name": "Python compile",
+        "status": "PASS",
+        "detail": "Exact Item012 source commit 4724dca9841863e748fa856aa6b1942ef4e2a738 compiled on Ubuntu and Windows."
+      },
+      {
+        "name": "CLI smoke",
+        "status": "PASS",
+        "detail": "CLI --help executed successfully on Ubuntu and Windows."
+      },
+      {
+        "name": "PowerShell 7 parser",
+        "status": "PASS",
+        "detail": "Evaluation runner and pinned dataset downloader parsed successfully on Ubuntu and Windows."
+      },
+      {
+        "name": "Downloader WhatIf",
+        "status": "PASS",
+        "detail": "No-network -WhatIf smoke passed on Ubuntu and Windows."
+      },
+      {
+        "name": "AVeriTeC 2023 dev data",
+        "status": "PASS",
+        "detail": "500 claims; Git blob SHA-1 40974243267f395dc583d805d10f043812419249; SHA-256 499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300; 0 quality warnings; both OS hashes matched."
+      },
+      {
+        "name": "AVeriTeC 2023 train data",
+        "status": "PASS_WITH_SOURCE_WARNINGS",
+        "detail": "3,068 claims; Git blob SHA-1 0f190e115cf2ee23416e8a539c8d6ac043d7cc83; SHA-256 ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c; two preserved source warnings; both OS hashes matched."
+      },
+      {
+        "name": "dataset receipts",
+        "status": "PASS",
+        "detail": "Ubuntu artifact 18108220436 and Windows artifact 18108045260 contain receipt/manifests only; dataset files were deleted from both ephemeral runners."
+      },
+      {
+        "name": "PRIME runtime prediction generation",
         "status": "NOT_TESTED",
-        "detail": "31 test methods; workflow now pins exact Item012 source commit fd5d56a1005ed869a87aebebb93b800d7d460ae7 and will rerun on the updated PR."
+        "detail": "Current main has no PRIME.py or 39-engine runtime; adapter consumes externally supplied predictions."
       },
       {
-        "name": "PowerShell 7 parser and downloader WhatIf",
-        "status": "NOT_TESTED",
-        "detail": "Will run in the updated cross-platform workflow."
+        "name": "ten-field PRIME record bundle",
+        "status": "NOT_IMPLEMENTED",
+        "detail": "No ten-field record bundle is currently attached to the AVeriTeC prediction path."
       },
       {
-        "name": "official 2023 train/dev data",
-        "status": "NOT_TESTED",
-        "detail": "Workflow is configured to download pinned official train/dev JSON to ephemeral runner storage, verify Git blob SHA-1 and SHA-256, validate claim counts, retain receipts only, and remove dataset copies."
-      },
-      {
-        "name": "FEVER 2025 official Ev2R",
+        "name": "official AVeriTeC 2023 score",
         "status": "NOT_CALCULATED",
-        "detail": "No official evaluator run; inspected evaluator revision contains embedded credential and was not copied or executed."
+        "detail": "No PRIME predictions or official evaluator result."
       },
       {
-        "name": "semantic evidence adequacy",
-        "status": "NOT_ASSESSED",
-        "detail": "Adapter structural checks cannot establish semantic adequacy, authenticity, independence or temporal validity."
-      },
-      {
-        "name": "VERIFIED1 / production",
-        "status": "NOT_QUALIFIED",
-        "detail": "AVeriTeC adapter is evaluation-only; seven production promotion gates and independent runtime qualification remain unfulfilled."
+        "name": "official FEVER 2025 Ev2R",
+        "status": "NOT_CALCULATED",
+        "detail": "No 2025 benchmark execution; inspected evaluator source contains an embedded credential and is not run."
       }
     ]
   },
@@ -203,13 +218,13 @@
     "Owner has now expressly authorized Stage H execution; no production PRIME ledger mutation or VERIFIED1 promotion is performed by the adapter."
   ],
   "limitations": [
-    "The adapter does not run PRIME or decide claim truth; it validates externally produced predictions.",
-    "Evidence checks are structural only; semantic adequacy, authenticity, relevance, sufficiency and temporal validity are NOT_ASSESSED.",
-    "The official 2023 score is NOT_CALCULATED; the official FEVER 2025 Ev2R score is NOT_CALCULATED.",
-    "No external model, web retrieval or official grader is invoked.",
-    "The rights-holder permission instrument is not in the repository; published CC BY-NC 4.0 restrictions remain the default.",
-    "Dataset downloader has not been executed; no dataset file is present locally or in Git.",
-    "Unlabelled blind test splits can be exported but cannot be scored locally; gold labels are required for accuracy."
+    "This adapter validates datasets and externally supplied predictions; it does not generate PRIME predictions or determine claim truth.",
+    "The current main tree contains no PRIME.py entry point or implemented 39-engine runtime; Phase2 remains TEST_ONLY.",
+    "The canonical ten-field PRIME record bundle is not yet integrated with the prediction/evidence path.",
+    "Evidence semantic adequacy, source authenticity, relevance, sufficiency and temporal validity are NOT_ASSESSED.",
+    "The official AVeriTeC 2023 score and FEVER 2025 Ev2R score are NOT_CALCULATED.",
+    "The published CC BY-NC 4.0 licence remains the default; separate owner-asserted rights-holder permission instrument is not independently inspected.",
+    "VERIFIED1 and production qualification remain NOT_QUALIFIED."
   ],
   "rights_authority": {
     "owner_statement": "Owner explicitly authorized execution, download, testing and use on 2026-12-29, and stated that separate licence permissions have been granted.",
@@ -243,18 +258,41 @@
       "size_bytes": 10184813
     },
     "license": "CC-BY-NC-4.0",
-    "download_execution": "NOT_TESTED",
+    "download_execution": "PASS_ON_UBUNTU_AND_WINDOWS",
     "no_dataset_file_in_git": true,
-    "receipt": "Downloader computes Git blob SHA-1 and SHA-256, then writes sidecar receipt outside repository."
+    "receipt": "Downloader computes Git blob SHA-1 and SHA-256, then writes sidecar receipt outside repository.",
+    "dev_sha256": "499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300",
+    "train_sha256": "ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c",
+    "train_claim_count": 3068,
+    "train_quality_warnings": [
+      "BLANK_QUESTION_TEXT:claim_index=438:question_index=2",
+      "BLANK_CLAIM_TEXT:claim_index=1948"
+    ],
+    "ci_run_id": 52431863560,
+    "ci_run_url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52431863560",
+    "receipt_artifact_ids": {
+      "ubuntu": 18108220436,
+      "windows": 18108045260
+    },
+    "dataset_files_retained": "NO; removed from ephemeral runners"
   },
-  "candidate_branch_head": "fd5d56a1005ed869a87aebebb93b800d7d460ae7",
+  "candidate_branch_head": "cba3a1bf40fc3065d24d6beb348bb6d6e02ffc0f",
   "source_blob_readback": {
-    "src/axiompr1me/averitec.py": "ba503836ee8b3c8a455f4d1a8d6e6cc085d5396e",
+    "src/axiompr1me/averitec.py": "b55a9a06bdaf84881ff250a458680b4efe05287a",
     "src/axiompr1me/averitec_cli.py": "871257d97c576971c20372e96a7a3b3630df89b4",
     "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1": "cb37b6600b398e192f66d092f8de803423d89b17",
-    "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md": "369178eecc0dce63d4040082e5d57959857f2633",
+    "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md": "8d62f7647fec9caa8f69153df858b3b829512822",
     "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1": "ed1cc24b10e4993b2bce199086a66d10a2d05f3a",
     "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json": "1e65be9c25830237e5c5538fdf3ea2a12067af82"
   },
-  "manifest_self_reference_note": "candidate_branch_head is the exact Item012 source commit used for validation; this manifest update is a later metadata-only commit and is not substituted for the source-under-test commit."
+  "manifest_self_reference_note": "candidate_branch_head is the exact Item012 source commit used for validation; this manifest update is a later metadata-only commit and is not substituted for the source-under-test commit.",
+  "tested_source_commit": "4724dca9841863e748fa856aa6b1942ef4e2a738",
+  "runtime_integration_status": {
+    "canonical_prime_entrypoint": "NOT_FOUND_IN_CURRENT_MAIN_TREE",
+    "canonical_39_engine_runtime": "NOT_IMPLEMENTED_IN_CURRENT_MAIN_TREE",
+    "phase2_runtime": "TEST_ONLY",
+    "prime_predictions_generated": "NOT_TESTED",
+    "ten_field_record_bundle": "NOT_IMPLEMENTED",
+    "legacy_traxiom_ollama_verifier": "NOT_REUSED; external LLM stance generation conflicts with PRIME truth-authority boundary"
+  }
 }
