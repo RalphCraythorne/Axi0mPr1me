@@ -74,7 +74,7 @@
     {
       "item": "006",
       "name": "item/006-completion-and-capability",
-      "head_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
+      "head_sha": "3355f8bd78199a41dd16541d32ea1c0012af7043",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Capability assessment, TODO, missing inputs and release gates",
@@ -455,7 +455,7 @@
     "owner_written_approval_required_for_history_rewrite": true
   },
   "current_snapshot": {
-    "captured_at_utc": "2026-12-29T02:02:23.755Z",
+    "captured_at_utc": "2026-12-29T02:16:15.358Z",
     "main_head_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
     "total_current_branches": 102,
     "target_item_branch_count": 17,
@@ -500,9 +500,9 @@
         "tag": "archive/main--0cb9250"
       }
     ],
-    "self_reference_note": "Item001 branch head recorded here is the parent commit of this 001.03 refresh; final Item001 branch head is read back from GitHub after this commit.",
+    "self_reference_note": "Item001 branch head is parent of this update; final Item001 head must be read back after commit.",
     "live_unique_head_commit_count": 88,
-    "live_readback_scope": "FULL_BRANCH_LIST_API_PAGES_1_AND_2; ALL_CURRENT_BRANCH_HEADS_READ_BACK",
+    "live_readback_scope": "Item006 owner branch head refreshed from GitHub API; full branch census unchanged and not re-run by this update.",
     "stage_b_comparison_note": "Stage B receipt and tag-comparison fields retained as historical 2026-12-28 evidence; archive-tag reassessment is not performed by this PR."
   },
   "current_branches": [
@@ -717,7 +717,7 @@
     },
     {
       "name": "item/006-completion-and-capability",
-      "head_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
+      "head_sha": "3355f8bd78199a41dd16541d32ea1c0012af7043",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -14041,7 +14041,10 @@
     "removed_branch_count": 0,
     "captured_at_utc": "2026-12-29T02:02:23.755Z",
     "exact_live_api_readback": true,
-    "stage_b_tag_reassessment": "NOT_PERFORMED; prior Stage B tag evidence retained as historical"
+    "stage_b_tag_reassessment": "NOT_PERFORMED; prior tag evidence remains historical",
+    "item006_head_sha": "3355f8bd78199a41dd16541d32ea1c0012af7043",
+    "item006_refreshed_at_utc": "2026-12-29T02:16:15.361Z",
+    "exact_item006_branch_readback": true
   },
   "pr_a_branch_readback_note": "The 99-ref current snapshot is the base-main readback before creating this PR A work branch. The new PR A branch is listed separately under temporary_item_correction_branches to avoid a self-referential branch-head SHA."
 }
