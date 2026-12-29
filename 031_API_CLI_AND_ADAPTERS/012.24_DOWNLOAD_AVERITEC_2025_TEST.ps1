@@ -75,15 +75,15 @@ foreach ($pathToCheck in @($manifestPath, $listingPath)) {
     }
 }
 
+$action = if ($PSCmdlet.ParameterSetName -eq 'List') { 'List official FEVER 2025 Drive folder contents without downloading data' } else { 'Download exactly one selected FEVER 2025 blind-test JSON/JSONL file' }
+if (-not $PSCmdlet.ShouldProcess($targetFull, $action)) {
+    return
+}
+
 $gdown = Get-Command gdown -ErrorAction Stop
 $versionOutput = & $gdown.Source --version
 if ($LASTEXITCODE -ne 0 -or (($versionOutput -join ' ') -notmatch [regex]::Escape($requiredGdownVersion))) {
     throw "gdown $requiredGdownVersion is required; received: $($versionOutput -join ' ')"
-}
-
-$action = if ($PSCmdlet.ParameterSetName -eq 'List') { 'List official FEVER 2025 Drive folder contents without downloading data' } else { 'Download exactly one selected FEVER 2025 blind-test JSON/JSONL file' }
-if (-not $PSCmdlet.ShouldProcess($targetFull, $action)) {
-    return
 }
 
 $tempListing = Join-Path $resolvedParent ('.averitec-2025-folder-' + [guid]::NewGuid().ToString('N') + '.json.tmp')
