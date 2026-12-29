@@ -1,7 +1,7 @@
 # FILE ID: 009.34 — workflow path allocation pending Item001 register.
 # OWNER: Item 009 — item/009-semantic-tester
 # PURPOSE: Reproducible synthetic tests and PowerShell parser check for the AVeriTeC adapter.
-# SECURITY: No external dataset, credentials, network calls or package installation.
+# SECURITY: Downloads only the pinned official 2023 train/dev JSON splits; no credentials, model calls or package installation. Dataset copies are ephemeral and receipts only are retained.
 name: AVeriTeC adapter conformance
 
 on:
@@ -105,7 +105,7 @@ jobs:
           }
           Write-Output 'AVERITEC_DOWNLOADER_WHATIF=PASS'
 
-      - name: Download and validate pinned official AVeriTeC 2023 train/dev splits
+      - name: Download and validate pinned official AVeriTeC 2023 train/dev splits (non-commercial)
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
