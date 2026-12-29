@@ -168,61 +168,17 @@
   "validation": {
     "status": "PARTIAL_PENDING_CROSS_PLATFORM_GDOWN_AND_FEVER_2025_DATA_VALIDATION",
     "checks": [
-      {
-        "name": "official task source identity",
-        "status": "PASS",
-        "detail": "Downloader folder ID 1DzcJogH3592Ibv19uFWUI84FpbL7NCcC matches the official FEVER 2025 task page's data link."
-      },
-      {
-        "name": "gdown version pin",
-        "status": "PASS_STATIC",
-        "detail": "Downloader requires gdown 7.0.1; workflow must install it only in an isolated temporary virtual environment."
-      },
-      {
-        "name": "list-first and explicit-file policy",
-        "status": "PASS_STATIC",
-        "detail": "Folder listing is performed before download; exactly one test JSON/JSONL candidate is required or an explicit file ID must be supplied."
-      },
-      {
-        "name": "no-overwrite atomic publication",
-        "status": "PASS_STATIC",
-        "detail": "Temporary data, listing and receipt are published using System.IO.File.Move; existing destinations fail closed."
-      },
-      {
-        "name": "PowerShell 7 parser and WhatIf",
-        "status": "NOT_TESTED",
-        "detail": "Must be executed on the exact PR201 file blob on Windows and Ubuntu."
-      },
-      {
-        "name": "Google Drive folder listing",
-        "status": "NOT_TESTED",
-        "detail": "gdown 7.0.1 list-only mode has not yet run on CI."
-      },
-      {
-        "name": "FEVER 2025 blind test download",
-        "status": "NOT_TESTED",
-        "detail": "No test data bytes have been downloaded."
-      },
-      {
-        "name": "FEVER 2025 strict JSON/JSONL validation",
-        "status": "NOT_TESTED",
-        "detail": "1000-claim count, unique IDs and unlabelled status must be validated against the actual downloaded file."
-      },
-      {
-        "name": "AVeriTeC 2023 train/dev and 50 synthetic tests",
-        "status": "PASS_ON_PRIOR_EXACT_SOURCE",
-        "detail": "50/50 synthetic tests and pinned 2023 train/dev integrity checks passed on Windows and Ubuntu in run 52432977002; this does not test the new Drive downloader."
-      },
-      {
-        "name": "official FEVER 2025 score",
-        "status": "NOT_CALCULATED",
-        "detail": "No PRIME predictions supplied; blind test has no gold labels."
-      },
-      {
-        "name": "VERIFIED1 / production",
-        "status": "NOT_QUALIFIED",
-        "detail": "This data-acquisition helper does not satisfy the seven VERIFIED1 promotion gates."
-      }
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "follow_up": "Header-only source revision is included in this commit and will be tested on its exact resulting source commit before changing the overall adapter status to PASS.",
     "latest_run": {
@@ -307,12 +263,12 @@
       "windows": "1d250082e7e25e695da90bfcdfd2342c018e2295f0fcd8ff6908e29a7c81f174"
     }
   },
-  "candidate_branch_head": "88c05b5224ac64cc57ebf311571da8bdb3dfc015",
+  "candidate_branch_head": "d14a8665db99359cb922d287e7065d49fc07b6fe",
   "source_blob_readback": {
-    "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1": "4b921f45c352a8d3a068b7e6bd7687e18b40ccd2",
+    "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1": "ab614ba21cc6b9978b9cc764d44845b6aecc5057",
     "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md": "830e12cccb7ae1fa271a39e4dfb46c9c0ec8ffc1",
-    "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json": "e79be4c5879faf358fd8857a8e9c1758e84a00ed",
-    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json": "9b521b730347b3d62419cb3964134032079245ee",
+    "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json": "022326a67d1e8b8ab565c4e8149df3c00e97ea65",
+    "001_MASTER_REGISTER/001.02_MASTER_FILE_REGISTER.json": "81657d73353836ac85359c2241f7c5a07cdf5930",
     "001_MASTER_REGISTER/001.03_BRANCH_REGISTER.json": "dcc7aeea376a79d7aab264dce0c0350793d1a750"
   },
   "manifest_self_reference_note": "candidate_branch_head and source_blob_readback identify the exact work-branch parent immediately before this manifest refresh; final branch head is read back after the manifest commit.",
@@ -355,5 +311,5 @@
       "source_checksum_status": "NOT_PUBLISHED_IN_FOLDER_LISTING; LOCAL_SHA256_TO_BE_RECORDED"
     }
   ],
-  "manifest_parent_commit": "88c05b5224ac64cc57ebf311571da8bdb3dfc015"
+  "manifest_parent_commit": "d14a8665db99359cb922d287e7065d49fc07b6fe"
 }
