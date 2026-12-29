@@ -33,6 +33,7 @@ import json
 import os
 import re
 from dataclasses import dataclass
+from decimal import Decimal
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Iterable
@@ -937,3 +938,304 @@ def evaluate(
     report["dataset_quality_warning_count"] = len(dataset.data_quality_warnings)
     report["dataset_quality_warnings"] = list(dataset.data_quality_warnings)
     return report, rows
+
+
+PRIME_RECORD_FIELDS = (
+    "SEQUENCE",
+    "LOCATION",
+    "MODE",
+    "SOURCE",
+    "RELATION",
+    "TARGET",
+    "QUANTITY",
+    "RESULT",
+    "OBSERVATION",
+    "CAUSE",
+)
+_PRIME_SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
+_PRIME_LINK_REQUIRED = (
+    "link_id",
+    "source_record_sequence",
+    "source_record_hash",
+    "target_evidence_receipt_id",
+    "source_artifact_hash",
+    "link_kind",
+    "direction",
+    "relationship_semantics",
+    "creator_principal",
+    "created_at_utc",
+    "authenticated_signature",
+    "schema_version",
+    "registry_version",
+    "verification_status",
+    "verification_evidence",
+    "revocation_state",
+)
+_PRIME_VERIFICATION_STATES = {"TRUE", "FALSE", "UNKNOWN", "CONFLICT", "NOT_TESTED"}
+
+
+def validate_prime_record_bundle(
+    bundle_path: str | Path,
+    dataset: Dataset,
+    predictions: list[dict[str, Any]],
+) -> dict[str, Any]:
+    """Validate a separate MSSV V2.0.0 ten-field record/evidence-link bundle.
+
+    This is structural validation only. It does not recompute the canonical
+    record hash, verify signatures, resolve controlled registries, independently
+    read source artifacts, or authorize MODE 1/VERIFIED1 promotion.
+    """
+    bundle_file = Path(bundle_path)
+    try:
+        before = bundle_file.stat().st_size
+        if before <= 0 or before > MAX_PREDICTIONS_BYTES:
+            raise AVeriTeCError("PRIME record bundle has an invalid size")
+        raw = bundle_file.read_bytes()
+        after = bundle_file.stat().st_size
+        if len(raw) != before or after != len(raw):
+            raise AVeriTeCError("PRIME record bundle changed while being read")
+        document = json.loads(
+            raw.decode("utf-8", errors="strict"),
+            object_pairs_hook=_unique_object,
+            parse_constant=_reject_constant,
+            parse_float=Decimal,
+        )
+    except AVeriTeCError:
+        raise
+    except (OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
+        raise AVeriTeCError(f"cannot read strict PRIME record bundle: {bundle_file}") from exc
+
+    if not isinstance(document, dict):
+        raise AVeriTeCError("PRIME record bundle root must be an object")
+    if document.get("schema_id") != "AXIOMPRIME-PRIME-RECORD-BUNDLE":
+        raise AVeriTeCError("unsupported PRIME record bundle schema_id")
+    if document.get("schema_version") != "1.0.0":
+        raise AVeriTeCError("unsupported PRIME record bundle schema_version")
+    if document.get("mssv_version") != "V2.0.0":
+        raise AVeriTeCError("PRIME record bundle must identify ratified MSSV V2.0.0")
+    records = document.get("records")
+    if not isinstance(records, list) or not records:
+        raise AVeriTeCError("PRIME record bundle requires a non-empty records array")
+
+    prediction_evidence: dict[str, dict[str, str]] = {}
+    prediction_ids: set[str] = set()
+    for prediction in predictions:
+        if not isinstance(prediction, dict):
+            raise AVeriTeCError("prediction collection contains a non-object")
+        claim_id = str(prediction.get("claim_id", ""))
+        if not claim_id or claim_id in prediction_ids:
+            raise AVeriTeCError("predictions require unique claim_id values for PRIME record binding")
+        prediction_ids.add(claim_id)
+        evidence = prediction.get("evidence")
+        if not isinstance(evidence, list) or not evidence:
+            raise AVeriTeCError(
+                f"prediction {claim_id} requires receipt-bound evidence for PRIME record validation"
+            )
+        receipt_map: dict[str, str] = {}
+        for evidence_index, item in enumerate(evidence):
+            if not isinstance(item, dict):
+                raise AVeriTeCError(
+                    f"prediction {claim_id} evidence {evidence_index} must be an object"
+                )
+            receipt_id = item.get("evidence_receipt_id")
+            artifact_hash = item.get("source_artifact_sha256")
+            if not isinstance(receipt_id, str) or not receipt_id.strip():
+                raise AVeriTeCError(
+                    f"prediction {claim_id} evidence {evidence_index} has no evidence_receipt_id"
+                )
+            if not isinstance(artifact_hash, str) or not _PRIME_SHA256_RE.fullmatch(artifact_hash):
+                raise AVeriTeCError(
+                    f"prediction {claim_id} evidence {evidence_index} has invalid source_artifact_sha256"
+                )
+            if receipt_id in receipt_map:
+                raise AVeriTeCError(f"prediction {claim_id} has duplicate evidence receipt IDs")
+            receipt_map[receipt_id] = artifact_hash
+        prediction_evidence[claim_id] = receipt_map
+
+    dataset_ids = set(dataset.claim_ids)
+    if prediction_ids != dataset_ids:
+        raise AVeriTeCError("PRIME record validation predictions do not exactly cover dataset claim IDs")
+
+    seen_sequences: set[int] = set()
+    seen_link_ids: set[str] = set()
+    covered_claims: set[str] = set()
+    mode1_count = 0
+    record_hashes: set[str] = set()
+
+    for index, entry in enumerate(records):
+        if not isinstance(entry, dict):
+            raise AVeriTeCError(f"PRIME record entry {index} must be an object")
+        record = entry.get("record")
+        metadata = entry.get("metadata")
+        if not isinstance(record, dict) or not isinstance(metadata, dict):
+            raise AVeriTeCError(f"PRIME record entry {index} requires separate record and metadata objects")
+        if tuple(record.keys()) != PRIME_RECORD_FIELDS:
+            raise AVeriTeCError(
+                f"PRIME record entry {index} must contain exactly ten fields in canonical order"
+            )
+
+        sequence = record["SEQUENCE"]
+        if isinstance(sequence, bool) or not isinstance(sequence, int) or sequence <= 0:
+            raise AVeriTeCError(f"PRIME record entry {index} has invalid SEQUENCE")
+        if seen_sequences and sequence <= max(seen_sequences):
+            raise AVeriTeCError("PRIME SEQUENCE values must be strictly increasing within the bundle")
+        mode = record["MODE"]
+        if isinstance(mode, bool) or not isinstance(mode, int) or mode not in (0, 1):
+            raise AVeriTeCError(f"PRIME record {sequence} has invalid MODE")
+        if mode == 1:
+            mode1_count += 1
+            raise AVeriTeCError(
+                f"PRIME record {sequence} is MODE 1; adapter cannot admit reality/promotion without seven-gate verification"
+            )
+
+        for field in ("LOCATION", "SOURCE", "RELATION", "TARGET", "RESULT"):
+            value = record[field]
+            if not isinstance(value, str) or not value.strip():
+                raise AVeriTeCError(f"PRIME record {sequence} field {field} must be a non-empty string")
+
+        quantity = record["QUANTITY"]
+        if quantity != "NOT_APPLICABLE":
+            if isinstance(quantity, bool) or not isinstance(quantity, (int, Decimal)):
+                raise AVeriTeCError(
+                    f"PRIME record {sequence} QUANTITY must be integer, canonical decimal or NOT_APPLICABLE"
+                )
+            if isinstance(quantity, Decimal) and not quantity.is_finite():
+                raise AVeriTeCError(f"PRIME record {sequence} QUANTITY must be finite")
+            quantity_metadata = metadata.get("quantity_metadata")
+            if not isinstance(quantity_metadata, dict):
+                raise AVeriTeCError(
+                    f"PRIME record {sequence} numeric QUANTITY requires external quantity_metadata"
+                )
+            for key in ("quantity_kind", "unit_id", "policy_version"):
+                if not isinstance(quantity_metadata.get(key), str) or not quantity_metadata[key].strip():
+                    raise AVeriTeCError(
+                        f"PRIME record {sequence} quantity_metadata requires {key}"
+                    )
+
+        observation = record["OBSERVATION"]
+        if not isinstance(observation, str) or (
+            observation != "UNOBSERVED" and not observation.strip()
+        ):
+            raise AVeriTeCError(
+                f"PRIME record {sequence} OBSERVATION must be a value or exact UNOBSERVED sentinel"
+            )
+
+        cause = record["CAUSE"]
+        if cause != "NONE":
+            if isinstance(cause, bool) or not isinstance(cause, int):
+                raise AVeriTeCError(f"PRIME record {sequence} CAUSE must be NONE or an earlier SEQUENCE")
+            if cause >= sequence or cause not in seen_sequences:
+                raise AVeriTeCError(
+                    f"PRIME record {sequence} CAUSE must resolve to an earlier record in this bundle"
+                )
+
+        claim_id = metadata.get("claim_id")
+        if not isinstance(claim_id, str) or claim_id not in dataset_ids:
+            raise AVeriTeCError(f"PRIME record {sequence} metadata.claim_id is not in the dataset")
+        if claim_id not in prediction_evidence:
+            raise AVeriTeCError(f"PRIME record {sequence} has no matching prediction")
+        record_hash = metadata.get("record_hash")
+        if not isinstance(record_hash, str) or not _PRIME_SHA256_RE.fullmatch(record_hash):
+            raise AVeriTeCError(f"PRIME record {sequence} metadata.record_hash must be SHA-256 hex")
+        if metadata.get("schema_version") != "V2.0.0":
+            raise AVeriTeCError(f"PRIME record {sequence} metadata schema_version must be V2.0.0")
+
+        registry_versions = metadata.get("registry_versions")
+        if not isinstance(registry_versions, dict):
+            raise AVeriTeCError(f"PRIME record {sequence} requires external registry_versions")
+        for registry_name in ("location", "relation", "link_kind"):
+            version = registry_versions.get(registry_name)
+            if not isinstance(version, str) or not version.strip():
+                raise AVeriTeCError(
+                    f"PRIME record {sequence} registry_versions requires {registry_name}"
+                )
+
+        links = metadata.get("evidence_links")
+        if not isinstance(links, list) or not links:
+            raise AVeriTeCError(f"PRIME record {sequence} requires separate evidence_links")
+        receipt_map = prediction_evidence[claim_id]
+        for link_index, link in enumerate(links):
+            if not isinstance(link, dict):
+                raise AVeriTeCError(
+                    f"PRIME record {sequence} evidence link {link_index} must be an object"
+                )
+            missing = [key for key in _PRIME_LINK_REQUIRED if key not in link]
+            if missing:
+                raise AVeriTeCError(
+                    f"PRIME record {sequence} evidence link {link_index} missing fields: {', '.join(missing)}"
+                )
+            link_id = link["link_id"]
+            if not isinstance(link_id, str) or not link_id.strip() or link_id in seen_link_ids:
+                raise AVeriTeCError(f"PRIME record {sequence} evidence link has invalid/duplicate link_id")
+            seen_link_ids.add(link_id)
+            if link["source_record_sequence"] != sequence:
+                raise AVeriTeCError(f"PRIME evidence link {link_id} source sequence mismatch")
+            if link["source_record_hash"] != record_hash:
+                raise AVeriTeCError(f"PRIME evidence link {link_id} source record hash mismatch")
+            receipt_id = link["target_evidence_receipt_id"]
+            artifact_hash = link["source_artifact_hash"]
+            if not isinstance(receipt_id, str) or receipt_id not in receipt_map:
+                raise AVeriTeCError(f"PRIME evidence link {link_id} target receipt is not bound to prediction")
+            if not isinstance(artifact_hash, str) or not _PRIME_SHA256_RE.fullmatch(artifact_hash):
+                raise AVeriTeCError(f"PRIME evidence link {link_id} source artifact hash is invalid")
+            if receipt_map[receipt_id] != artifact_hash:
+                raise AVeriTeCError(f"PRIME evidence link {link_id} source artifact hash mismatch")
+
+            for key in (
+                "link_kind",
+                "direction",
+                "relationship_semantics",
+                "creator_principal",
+                "authenticated_signature",
+                "schema_version",
+                "registry_version",
+                "revocation_state",
+            ):
+                if not isinstance(link[key], str) or not link[key].strip():
+                    raise AVeriTeCError(f"PRIME evidence link {link_id} requires non-empty {key}")
+            if link["verification_status"] not in _PRIME_VERIFICATION_STATES:
+                raise AVeriTeCError(f"PRIME evidence link {link_id} has invalid verification_status")
+            verification_evidence = link["verification_evidence"]
+            if not (
+                isinstance(verification_evidence, str) and verification_evidence.strip()
+                or isinstance(verification_evidence, (list, dict)) and verification_evidence
+            ):
+                raise AVeriTeCError(f"PRIME evidence link {link_id} requires verification_evidence")
+            if not isinstance(link["created_at_utc"], str):
+                raise AVeriTeCError(f"PRIME evidence link {link_id} created_at_utc must be a string")
+            try:
+                created_at = datetime.fromisoformat(link["created_at_utc"].replace("Z", "+00:00"))
+            except ValueError as exc:
+                raise AVeriTeCError(
+                    f"PRIME evidence link {link_id} created_at_utc is not ISO-8601"
+                ) from exc
+            if created_at.tzinfo is None:
+                raise AVeriTeCError(
+                    f"PRIME evidence link {link_id} created_at_utc must include a timezone"
+                )
+
+        seen_sequences.add(sequence)
+        covered_claims.add(claim_id)
+        record_hashes.add(record_hash)
+
+    missing_claims = sorted(dataset_ids - covered_claims)
+    if missing_claims:
+        raise AVeriTeCError(
+            "PRIME record bundle does not cover every dataset claim_id: " + ", ".join(missing_claims[:10])
+        )
+
+    return {
+        "status": "PASS_STRUCTURAL_ONLY",
+        "record_count": len(records),
+        "claim_count": len(covered_claims),
+        "mode1_record_count": mode1_count,
+        "unique_record_hash_count": len(record_hashes),
+        "relation_registry_verification": "NOT_TESTED",
+        "link_kind_registry_verification": "NOT_TESTED",
+        "record_hash_recomputation": "NOT_TESTED",
+        "signature_verification": "NOT_TESTED",
+        "source_artifact_independent_readback": "NOT_TESTED",
+        "mode1_promotion": "BLOCKED",
+        "verified1": "NOT_QUALIFIED",
+        "production_qualification": "NOT_QUALIFIED",
+    }
