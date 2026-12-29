@@ -49,7 +49,7 @@ if (-not $AcceptNonCommercialLicense) {
 
 $folderId = '1DzcJogH3592Ibv19uFWUI84FpbL7NCcC'
 $folderUrl = "https://drive.google.com/drive/folders/$folderId"
-$reportedTerms = 'CC-BY-NC-4.0'
+$reportedTerms = 'CC-BY-NC-4.0_REPORTED_NOT_VERIFIED'
 $datasetTermsVerification = 'NOT_VERIFIED'
 $requiredGdownVersion = '7.0.1'
 $repoRoot = [System.IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
