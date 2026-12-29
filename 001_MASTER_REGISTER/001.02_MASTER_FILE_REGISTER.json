@@ -4787,6 +4787,19 @@
       "pull_request_number": 199,
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/199",
       "blob_sha": "d6880eecfd9f518dc7c63db3fca5a80301b46ee7"
+    },
+    {
+      "file_id": "003.05",
+      "path": "evidence/change_control/CHG-074-item-003-requirement-owner-crosswalk.json",
+      "owning_item": "003",
+      "owning_branch": "item/003-master-system-specification",
+      "source_branch_commit": "ecb81905b77d8b48154331201a37e04bcec724d4",
+      "candidate_blob_sha": "cb70bd3391508e7cd873c721c753f4c45dfc8cd9",
+      "size_bytes": 7460,
+      "old_main_blob_sha": null,
+      "status": "PR_OPEN_DRAFT",
+      "pull_request_number": 201,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/201"
     }
   ],
   "reserved_file_allocations": [
@@ -5091,7 +5104,12 @@
       "purpose": "Change-control manifest for reconciling the 003.03 requirements register owner column to the current 17-item owner mapping in 001.01.",
       "path_exception": true,
       "change_id": "CHG-074",
-      "status": "RESERVED_PENDING_PR"
+      "status": "PR_OPEN_DRAFT",
+      "source_branch_commit": "ecb81905b77d8b48154331201a37e04bcec724d4",
+      "blob_sha": "cb70bd3391508e7cd873c721c753f4c45dfc8cd9",
+      "size_bytes": 7460,
+      "pull_request_number": 201,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/201"
     }
   ],
   "pending_merge_files": [
@@ -5284,5 +5302,5 @@
     }
   ],
   "last_change_id": "CHG-074",
-  "last_change_summary": "Reserve Item003.05 before publishing the requirements-owner crosswalk manifest."
+  "last_change_summary": "Record the updated 003.03 owner-crosswalk blob and reserve the CHG-074 Item003 manifest."
 }
