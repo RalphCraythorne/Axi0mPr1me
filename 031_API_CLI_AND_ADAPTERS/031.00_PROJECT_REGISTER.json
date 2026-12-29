@@ -186,10 +186,12 @@
       "file_id": "012.24",
       "path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
       "purpose": "PowerShell 7 downloader/listing for the official FEVER 2025 AVeriTeC Google Drive folder; gdown 7.0.1; list-first and explicit single-file selection; downloads only the blind test JSON/JSONL; knowledge-store archives remain inventory-only.",
-      "status": "IMPLEMENTATION_CANDIDATE_PENDING_GDOWN_FOLDER_LISTING_CI",
+      "status": "PR_OPEN_DRAFT_206",
       "path_exception": false,
       "blob_sha": "ab614ba21cc6b9978b9cc764d44845b6aecc5057",
-      "size_bytes": 12719
+      "size_bytes": 12719,
+      "pull_request_number": 206,
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/206"
     }
   ],
   "cross_item_tests": [
