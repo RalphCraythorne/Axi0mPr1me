@@ -43,19 +43,26 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Checkout exact Item012 implementation dependency
+        uses: actions/checkout@v4
+        with:
+          ref: fcc5f3c2c24a98aee213a2d1e7d69c843fa0913a
+          path: .averitec-item012
+          persist-credentials: false
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
-      - name: Compile Python source and tests
-        run: python -B -m compileall -q src tests
+      - name: Compile exact Item012 source and Item009 tests
+        run: python -B -m compileall -q .averitec-item012/src tests
 
       - name: Run isolated synthetic unit tests
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
-          $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE 'src')
+          $env:PYTHONPATH = (Join-Path $env:GITHUB_WORKSPACE '.averitec-item012/src')
           $env:PYTHONDONTWRITEBYTECODE = '1'
           $env:PYTHONNOUSERSITE = '1'
           python -B -m unittest discover -s tests -p test_averitec_adapter.py -v
