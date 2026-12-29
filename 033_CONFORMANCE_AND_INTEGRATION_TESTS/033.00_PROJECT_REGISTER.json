@@ -40,6 +40,12 @@
       "path": "evidence/change_control/CHG-073-item-009-averitec-tests.json",
       "purpose": "CHG-073 Item009 change-control manifest for AVeriTeC synthetic tests and CI workflow.",
       "status": "CHANGE_CONTROL_MANIFEST_PENDING_PR"
+    },
+    {
+      "file_id": "009.36",
+      "path": "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json",
+      "purpose": "Durable receipt for 32-test cross-platform pass and pinned official 2023 train/dev dataset integrity validation; stores hashes and metadata only, no dataset content.",
+      "status": "EVIDENCE_RECORDED"
     }
   ],
   "related_registered_files": [
@@ -72,5 +78,5 @@
     "The FEVER 2025 official leaderboard requires CSV columns id,claim,evi,label; the source JSONL remains the full provenance record.",
     "The official Ev2R metric is not reproduced locally; do not run a published scorer containing embedded credentials."
   ],
-  "status": "PARTIAL — 009.33 synthetic tests and 009.34 CI workflow are candidates; exact-source CI, independent review and benchmark evaluation remain open."
+  "status": "PARTIAL — 32 synthetic tests and official AVeriTeC 2023 train/dev integrity validation pass on Windows and Ubuntu. PRIME runtime integration, ten-field record bundle and official benchmark scoring remain open."
 }
