@@ -114,7 +114,8 @@
   "side_effects": [
     "Historical Ubuntu/Windows/macOS CI and run results remain unchanged.",
     "Existing Item001 register snapshot at fa0dbd remains recorded as historical evidence.",
-    "No files deleted."
+    "No files deleted.",
+    "Item001.02 records 009.42 as a removal candidate; the file remains present and no deletion is authorized."
   ],
   "limitations": [
     "001.02 and 001.03 still require a complete refresh against main 1a2ea8f before this PR is merge-eligible.",

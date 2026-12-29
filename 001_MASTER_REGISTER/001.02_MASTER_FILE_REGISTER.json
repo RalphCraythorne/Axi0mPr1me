@@ -3207,9 +3207,9 @@
       "purpose": "Ubuntu menu runner.",
       "blob_sha": "fe0dcd30fbabae6abc2b43ff722f746ac0e9c256",
       "size_bytes": 13800,
-      "status": "CANONICAL_REGISTERED",
+      "status": "REMOVAL_CANDIDATE_OWNER_APPROVAL_PENDING",
       "path_exception": false,
-      "next_action": "Exact path, Git blob SHA and size read back from main."
+      "next_action": "Retain file during this sweep. Owner approval is required before deletion; if approved, update Item001 current_tree_files, blob count and register snapshot in the deletion PR."
     },
     {
       "path": "menu_router_tests/menu/test_menu.py",
@@ -6432,5 +6432,16 @@
     }
   ],
   "last_change_id": "CHG-078",
-  "last_change_summary": "Reserve owner-specific manifest IDs CHG-077–084. Item012 manifest CHG-080 now belongs to permanent Item012 branch and PR #223. Current-main register refresh remains pending."
+  "last_change_summary": "Reserve owner-specific manifest IDs and record legacy Ubuntu runner 009.42 as a removal candidate pending owner approval; no file deletion. Current-main register snapshot refresh remains pending.",
+  "removal_candidates": [
+    {
+      "file_id": "009.42",
+      "path": "menu_router_tests/menu/009.42_RUN_MENU_TESTS.sh",
+      "owning_item": "009",
+      "status": "REMOVAL_CANDIDATE_OWNER_APPROVAL_PENDING",
+      "reason": "Legacy Ubuntu TEST_ONLY runner; Ubuntu: NOT_SUPPORTED by owner decision, not tested.",
+      "deletion": "NOT_AUTHORIZED; retain until explicit owner approval.",
+      "item001_register_impact": "File remains in current_tree_files and current blob count. Any future deletion requires an Item001 register refresh and owner-specific Item009 deletion PR."
+    }
+  ]
 }
