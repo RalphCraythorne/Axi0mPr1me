@@ -34,6 +34,7 @@ from axiompr1me.averitec import (
     load_dataset,
     load_predictions,
     validate_manifest,
+    validate_prime_record_bundle,
     write_evaluation,
     write_fever2025_submission,
 )
@@ -59,6 +60,84 @@ class AVeriTeCAdapterTests(unittest.TestCase):
             source_commit=SOURCE_COMMIT,
         )
         self.manifest_path.write_text(json.dumps(self.manifest), encoding="utf-8")
+
+
+    def _prime_record_bundle_fixture(self):
+        predictions_path = self.root / "prime-record-predictions.json"
+        prediction_rows = []
+        records = []
+        for index, claim in enumerate(self.dataset.claims):
+            claim_id = self.dataset.claim_ids[index]
+            receipt_id = f"receipt-{claim_id}"
+            artifact_hash = (("b" if index == 0 else "d") * 64)
+            prediction_rows.append({
+                "claim_id": claim_id,
+                "claim": claim["claim"],
+                "pred_label": claim["label"],
+                "evidence": [{
+                    "question": "What source supports this?",
+                    "answer": "A synthetic source answer.",
+                    "url": "https://example.org/source",
+                    "scraped_text": "Synthetic source page text.",
+                    "evidence_receipt_id": receipt_id,
+                    "source_artifact_sha256": artifact_hash,
+                }],
+            })
+            sequence = index + 1
+            record_hash = ("a" if index == 0 else "c") * 64
+            record = {
+                "SEQUENCE": sequence,
+                "LOCATION": "UNRESOLVED",
+                "MODE": 0,
+                "SOURCE": f"Subject {index}",
+                "RELATION": "RELATION_CANDIDATE",
+                "TARGET": f"Target {index}",
+                "QUANTITY": "NOT_APPLICABLE",
+                "RESULT": f"Candidate result {index}",
+                "OBSERVATION": "UNOBSERVED",
+                "CAUSE": "NONE" if index == 0 else 1,
+            }
+            link = {
+                "link_id": f"link-{claim_id}",
+                "source_record_sequence": sequence,
+                "source_record_hash": record_hash,
+                "target_evidence_receipt_id": receipt_id,
+                "source_artifact_hash": artifact_hash,
+                "link_kind": "EVIDENCE",
+                "direction": "RECORD_TO_EVIDENCE",
+                "relationship_semantics": "SUPPORTS",
+                "creator_principal": "synthetic-test-owner",
+                "created_at_utc": "2026-12-29T00:00:00Z",
+                "authenticated_signature": "synthetic-placeholder-not-verified",
+                "schema_version": "V2.0.0",
+                "registry_version": "link-reg-v1",
+                "verification_status": "NOT_TESTED",
+                "verification_evidence": "synthetic fixture only",
+                "revocation_state": "ACTIVE",
+            }
+            metadata = {
+                "claim_id": claim_id,
+                "record_hash": record_hash,
+                "schema_version": "V2.0.0",
+                "registry_versions": {
+                    "location": "location-reg-v1",
+                    "relation": "relation-reg-v1",
+                    "link_kind": "link-reg-v1",
+                },
+                "evidence_links": [link],
+            }
+            records.append({"record": record, "metadata": metadata})
+        predictions_path.write_text(json.dumps(prediction_rows), encoding="utf-8")
+        predictions, _ = load_predictions(predictions_path, self.dataset)
+        bundle_path = self.root / "prime-record-bundle.json"
+        bundle = {
+            "schema_id": "AXIOMPRIME-PRIME-RECORD-BUNDLE",
+            "schema_version": "1.0.0",
+            "mssv_version": "V2.0.0",
+            "records": records,
+        }
+        bundle_path.write_text(json.dumps(bundle), encoding="utf-8")
+        return bundle_path, bundle, predictions
 
     def tearDown(self):
         self.temp.cleanup()
@@ -547,6 +626,55 @@ class AVeriTeCAdapterTests(unittest.TestCase):
             )
         with self.assertRaisesRegex(AVeriTeCError, "blank claim"):
             evaluate(dataset, predictions, predictions_hash, manifest)
+
+
+
+
+    def test_prime_ten_field_bundle_passes_structural_only_validation(self):
+        bundle_path, _, predictions = self._prime_record_bundle_fixture()
+        result = validate_prime_record_bundle(bundle_path, self.dataset, predictions)
+        self.assertEqual(result["status"], "PASS_STRUCTURAL_ONLY")
+        self.assertEqual(result["record_count"], 2)
+        self.assertEqual(result["claim_count"], 2)
+        self.assertEqual(result["mode1_promotion"], "BLOCKED")
+        self.assertEqual(result["signature_verification"], "NOT_TESTED")
+        self.assertEqual(result["record_hash_recomputation"], "NOT_TESTED")
+        self.assertEqual(result["verified1"], "NOT_QUALIFIED")
+
+    def test_prime_record_mode_one_is_rejected_without_seven_gates(self):
+        bundle_path, bundle, predictions = self._prime_record_bundle_fixture()
+        bundle["records"][0]["record"]["MODE"] = 1
+        bundle_path.write_text(json.dumps(bundle), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "MODE 1"):
+            validate_prime_record_bundle(bundle_path, self.dataset, predictions)
+
+    def test_prime_record_extra_field_is_rejected(self):
+        bundle_path, bundle, predictions = self._prime_record_bundle_fixture()
+        bundle["records"][0]["record"]["EXTRA"] = "forbidden"
+        bundle_path.write_text(json.dumps(bundle), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "exactly ten fields"):
+            validate_prime_record_bundle(bundle_path, self.dataset, predictions)
+
+    def test_prime_record_forward_cause_is_rejected(self):
+        bundle_path, bundle, predictions = self._prime_record_bundle_fixture()
+        bundle["records"][0]["record"]["CAUSE"] = 2
+        bundle_path.write_text(json.dumps(bundle), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "earlier record"):
+            validate_prime_record_bundle(bundle_path, self.dataset, predictions)
+
+    def test_prime_record_link_must_match_prediction_receipt_and_hash(self):
+        bundle_path, bundle, predictions = self._prime_record_bundle_fixture()
+        bundle["records"][0]["metadata"]["evidence_links"][0]["source_artifact_hash"] = "f" * 64
+        bundle_path.write_text(json.dumps(bundle), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "source artifact hash mismatch"):
+            validate_prime_record_bundle(bundle_path, self.dataset, predictions)
+
+    def test_prime_record_signature_and_registry_versions_are_required_but_not_verified(self):
+        bundle_path, bundle, predictions = self._prime_record_bundle_fixture()
+        del bundle["records"][0]["metadata"]["evidence_links"][0]["authenticated_signature"]
+        bundle_path.write_text(json.dumps(bundle), encoding="utf-8")
+        with self.assertRaisesRegex(AVeriTeCError, "missing fields"):
+            validate_prime_record_bundle(bundle_path, self.dataset, predictions)
 
 
 
