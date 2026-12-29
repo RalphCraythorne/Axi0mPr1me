@@ -54,7 +54,7 @@
       "status": "ACTIVE_PR_CHANGE_CONTROL_MANIFEST; CHG-075"
     }
   ],
-  "status": "CHG-075_ITEM005_POST_MERGE_WHY_AND_ALLOCATOR_RECONCILIATION; PR207_OPEN_DRAFT; EXACT_HEAD_CHANGE_CONTROL_PENDING; INDEPENDENT_REVIEW_PENDING",
+  "status": "CHG-075_ITEM005_POST_MERGE_WHY_AND_ALLOCATOR_RECONCILIATION; PR207_MERGED; MERGE_COMMIT_2991b2da6749e9cf8bbac728f358f254d65ed411; EXACT_HEAD_CHANGE_CONTROL_PASS_RUN_52525084488; POST_MERGE_READBACK_CORRECTION_PENDING",
   "legacy_source_files": [
     {
       "file_id": "005.12",
@@ -76,7 +76,7 @@
     "legacy_decision_source_path": "docs/phase2/OPEN_DECISION_REGISTER.csv",
     "legacy_decision_source_file_id": "005.12",
     "chg050_manifest_file_id": "005.07",
-    "note": "The historical filename 005.01_CHANGE_AND_WHY_REGISTER.md is retained; the current global file ID is 005.04. The Item001 master register is authoritative for IDs. CHG-075 is the Item005 follow-up; CHG-073 remains allocated to Item012/PR #198, with PR #206 as a sub-PR.",
+    "note": "The historical filename 005.01_CHANGE_AND_WHY_REGISTER.md is retained; the current global file ID is 005.04. The Item001 master register is authoritative for IDs. CHG-075 is the Item005 follow-up; CHG-073 remains allocated to Item012/PR #198, with PR #206 as a sub-PR. Original PR #207 merged 2026-12-29T12:56:18Z as 2991b2da6749e9cf8bbac728f358f254d65ed411; post-merge state correction is being recorded under the same CHG-075.",
     "chg075_manifest_file_id": "005.34"
   },
   "execution_evidence": {

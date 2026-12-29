@@ -6,16 +6,15 @@
   "repository": "RalphCraythorne/Axi0mPr1me",
   "target_branch": "main",
   "working_branch": "item/005-change-and-review-control",
-  "base_commit": "840884f3b46695c1ffa51502e351a5079d1212f4",
+  "base_commit": "2991b2da6749e9cf8bbac728f358f254d65ed411",
   "declared_changed_paths": [
     "005_CHANGE_AND_REVIEW_CONTROL/005.00_PROJECT_REGISTER.json",
     "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
     "005_CHANGE_AND_REVIEW_CONTROL/005.05_CHANGE_ID_ALLOCATION.csv",
     "006_CHANGE_AND_WHY_REGISTER.md",
-    "evidence/change_control/CHG-050-item-005-owner-decisions.json",
     "evidence/change_control/CHG-075-item-005-why-register.json"
   ],
-  "change_summary": "Allocate CHG-072 to Item015/PR196 and CHG-074 to Item003/PR202; retain CHG-073 under Item012/PR198 with Item012 PR #206 recorded as a sub-PR; allocate CHG-075 to this Item005 PR #207; reconcile Item005 WHY and append-only change log without upgrading any failed, waived, or untested status.",
+  "change_summary": "Post-merge read-back correction for CHG-075: record that PR #207 merged successfully, its exact-head repository change-control run passed, and the original CHG-075 allocator row remains with Item005/PR #207; preserve all non-qualification statuses.",
   "files_read": [
     "Item001 001.02 master file register",
     "Item001 001.03 branch register",
@@ -111,9 +110,9 @@
     "semantic_evidence_adequacy": "NOT_ASSESSED",
     "verified1": "NOT_QUALIFIED",
     "production": "NOT_QUALIFIED",
-    "repository_change_control": "PENDING_PR207_EXACT_HEAD_CI",
+    "repository_change_control": "PASS; WORKFLOW_RUN_52525084488; EXACT_HEAD_EE4C63B6FC2F5DFB004129C8C5C4A06FCAC36538",
     "independent_review": "NOT_RECORDED",
-    "merge": "NOT_MERGED",
+    "merge": "MERGED_MAIN; MERGE_COMMIT_2991b2da6749e9cf8bbac728f358f254d65ed411; MERGED_AT_2026-12-29T12:56:18Z",
     "base_alignment": {
       "main_head_merged": "840884f3b46695c1ffa51502e351a5079d1212f4",
       "previous_base": "858b70f250e1da731d749a8a1cbddb606412c673",
@@ -127,7 +126,7 @@
       "cause": "The branch had diverged from current main after PR #189 merged; push workflow used merge-base 5e1594 while the manifest still declared the older PR base f03d2.",
       "correction": "Merge current main into the Item005 branch, then pin base_commit to current main and declare the exact six-path post-merge diff."
     },
-    "follow_up_pr": "207_OPEN_DRAFT_PENDING_EXACT_HEAD_CHANGE_CONTROL_AND_INDEPENDENT_REVIEW; CHG-075",
+    "follow_up_pr": "POST_MERGE_READBACK_CORRECTION_UNDER_CHG075; THIS_PR_PENDING_CREATION",
     "pr189": "MERGED_2026-12-29T02:26:48Z",
     "previous_pr203_failure": {
       "run_id": 52434368237,
@@ -141,7 +140,7 @@
     "pr206": "OPEN_DRAFT_ITEM012_CHG073_SUB_PR",
     "pr204": "CLOSED_UNMERGED_REPLACED_BY_PR206",
     "pr205": "OPEN_DRAFT_ITEM009_CONFORMANCE",
-    "pr207": "OPEN_DRAFT_ITEM005_CHG075_WHY_LOG",
+    "pr207": "MERGED_MAIN; HEAD_EE4C63B6FC2F5DFB004129C8C5C4A06FCAC36538; MERGE_COMMIT_2991b2da6749e9cf8bbac728f358f254d65ed411",
     "pr198": "MERGED_2026-12-29T02:29:44Z; MERGE_COMMIT_2b4359d13ac64f39e4ad36d1cbe711374e88f30b",
     "pr196": "MERGED_2026-12-29T12:26:08Z; MERGE_COMMIT_e44576d3159736eb286b806119ea71b6e657bc31; CHANGE_CONTROL_FAIL_RETAINED_OWNER_WAIVED; UBUNTU_NOT_TESTED; PHASE2_NOT_TESTED",
     "pr202": "OPEN_DRAFT_ITEM003_CHG074",
@@ -159,7 +158,8 @@
     "Refreshes the Item005 branch to current main after PR #197 merge; no main-branch mutation and no force-push.",
     "PR #203 closed unmerged after stale-base validation; PR #207 is the Item005 CHG-075 successor; PR #206 is the Item012 CHG-073 source sub-PR.",
     "Current active follow-up PRs are #205 (Item009), #206 (Item012) and #207 (Item005); earlier #199, #203 and #204 are closed unmerged.",
-    "Allocates CHG-072 to Item015/PR196, retains CHG-073 for Item012/PR198 and links #206 as its sub-PR, and allocates CHG-074 to Item003/PR202."
+    "Allocates CHG-072 to Item015/PR196, retains CHG-073 for Item012/PR198 and links #206 as its sub-PR, and allocates CHG-074 to Item003/PR202.",
+    "Post-merge read-back verified PR #207 closed/merged with merge commit 2991b2da6749e9cf8bbac728f358f254d65ed411 at 2026-12-29T12:56:18Z; exact-head repository change-control workflow run 52525084488 concluded success."
   ],
   "limitations": [
     "The owner states separate dataset permission has been granted; the rights-holder instrument and scope are not present in the repository and have not been independently inspected. CI use was non-commercial under the published CC BY-NC 4.0 terms.",
@@ -167,9 +167,9 @@
     "The optional ten-field bundle validator is structural only and does not generate records, recompute canonical hashes, verify signatures, resolve registries or independently read source artifacts.",
     "Official benchmark scores are NOT_CALCULATED; semantic evidence adequacy is NOT_ASSESSED.",
     "VERIFIED1 and production qualification remain NOT_QUALIFIED.",
-    "PRs #197, #198 and #200 are merged; PRs #199, #203 and #204 are closed unmerged; PRs #205, #206 and #207 are open draft. Independent review and post-merge read-back remain outstanding where required.",
+    "PR #207 is merged; PRs #205 and #206 remain open draft. Independent review and post-merge read-back remain outstanding where applicable.",
     "Item012 PR #206 is an open-draft CHG-073 sub-PR; exact-head change-control and independent review are pending.",
-    "Item009 PR #205 and Item012 PR #206 remain open draft; Item005 PR #207 is a separate CHG-075 follow-up. Exact-head CI and independent review remain pending."
+    "Item009 PR #205 and Item012 PR #206 remain open draft; Item005 PR #207 is merged under CHG-075 and this change records its post-merge state."
   ],
   "file_ids": {
     "005.04": {
@@ -207,15 +207,29 @@
   "pull_request": {
     "number": 207,
     "url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/207",
-    "state": "OPEN",
-    "draft": true,
+    "state": "CLOSED",
+    "draft": false,
     "base": "main",
     "base_sha": "840884f3b46695c1ffa51502e351a5079d1212f4",
     "branch": "item/005-change-and-review-control",
     "replaces_pr": 203,
     "change_id": "CHG-075",
     "title": "CHG-075: Item005 post-merge WHY and allocator reconciliation",
-    "prior_head": "6e02c56e5e687b3d25f69700fc7844da391f136b"
+    "prior_head": "6e02c56e5e687b3d25f69700fc7844da391f136b",
+    "merged": true,
+    "merged_at": "2026-12-29T12:56:18Z",
+    "merge_commit_sha": "2991b2da6749e9cf8bbac728f358f254d65ed411",
+    "head_sha": "ee4c63b6fc2f5dfb004129c8c5c4a06fcac36538",
+    "merge_base_sha": "840884f3b46695c1ffa51502e351a5079d1212f4"
   },
-  "title": "Item005 post-merge WHY, allocator and append-only log reconciliation"
+  "title": "Item005 post-merge WHY, allocator and append-only log reconciliation",
+  "post_merge_readback": {
+    "status": "PR207_MERGED; REGISTER_READBACK_CORRECTION_PENDING",
+    "merge_sha": "2991b2da6749e9cf8bbac728f358f254d65ed411",
+    "merged_at": "2026-12-29T12:56:18Z",
+    "change_control_run": 52525084488,
+    "change_control_conclusion": "success",
+    "current_main_sha_before_this_correction": "2991b2da6749e9cf8bbac728f358f254d65ed411",
+    "change_id_remains": "CHG-075"
+  }
 }
