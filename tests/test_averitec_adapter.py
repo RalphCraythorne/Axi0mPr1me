@@ -326,11 +326,12 @@ class AVeriTeCAdapterTests(unittest.TestCase):
         )
 
     def test_averitec_2025_jsonl_claim_and_prediction_format(self):
-        self.dataset_path.write_text(
+        jsonl_dataset_path = self.root / "dataset.jsonl"
+        jsonl_dataset_path.write_text(
             '{"claim_id":"c-1","claim":"A claim","label":"Not Enough Info"}\n',
             encoding="utf-8",
         )
-        dataset = load_dataset(self.dataset_path)
+        dataset = load_dataset(jsonl_dataset_path)
         self.assertEqual(dataset.claim_ids, ("c-1",))
         self.assertEqual(dataset.claims[0]["label"], "Not Enough Info")
         manifest = create_manifest(
