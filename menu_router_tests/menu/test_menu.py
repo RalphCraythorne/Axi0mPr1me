@@ -227,7 +227,7 @@ def test_self_check_inner_verdict_is_preserved(monkeypatch):
     result = router.dispatch(
         RUN_SELF_CHECK, target="Axi0mPr1me", revision=__version__
     )
-    assert result.status is Status.PASS
+    assert result.status is Status.NOT_TESTED
     assert result.value["report"]["overall"] == "NOT_TESTED"
 
 
@@ -362,6 +362,7 @@ def test_self_check_status_follows_inner_verdict(monkeypatch, overall, expected)
         "run_self_check",
         lambda _config: {"overall": overall, "checks": []},
     )
+    monkeypatch.setattr(_program_menu_module, "load_config", lambda **_kwargs: object())
     router = build_menu_router(env={})
     result = router.dispatch(RUN_SELF_CHECK, target="Axi0mPr1me", revision=__version__)
     assert result.status is expected
@@ -370,6 +371,7 @@ def test_self_check_status_follows_inner_verdict(monkeypatch, overall, expected)
 @pytest.mark.parametrize("bad_report", [{}, {"overall": "WEIRD"}, {"overall": None}])
 def test_self_check_unknown_inner_verdict_is_never_pass(monkeypatch, bad_report):
     monkeypatch.setattr(_program_menu_module, "run_self_check", lambda _config: bad_report)
+    monkeypatch.setattr(_program_menu_module, "load_config", lambda **_kwargs: object())
     router = build_menu_router(env={})
     result = router.dispatch(RUN_SELF_CHECK, target="Axi0mPr1me", revision=__version__)
     assert result.status is not Status.PASS
