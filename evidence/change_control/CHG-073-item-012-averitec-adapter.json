@@ -163,7 +163,7 @@
     ]
   },
   "validation": {
-    "status": "PARTIAL_PENDING_OFFICIAL_DRIVE_FOLDER_LISTING",
+    "status": "PARTIAL_PENDING_OFFICIAL_DRIVE_FOLDER_LISTING_AND_DATA_VALIDATION",
     "checks": [
       {
         "name": "Python compile",
@@ -287,23 +287,23 @@
       },
       {
         "name": "FEVER 2025 blind test download",
-        "status": "BLOCKED_AUTH_REQUIRED",
-        "detail": "GitHub Actions run 52433445135 attempted the official baseline source but Hugging Face returned authentication denial. No dataset bytes were retained. Downloader now accepts a protected read-only HF_TOKEN; workflow must skip this step when the secret is absent and record the block."
-      },
-      {
-        "name": "HF_TOKEN secret handling",
-        "status": "IMPLEMENTED_STATIC_REVIEW; CI_NOT_YET_RUN",
-        "detail": "Downloader reads HF_TOKEN from process environment, uses Authorization bearer headers for Hugging Face API/file requests, suppresses response bodies on auth errors, never writes or prints token, and refuses non-WhatIf execution without token."
-      },
-      {
-        "name": "2025 download workflow gate",
-        "status": "PENDING",
-        "detail": "Item009 workflow must require both protected HF_TOKEN secret and AVERITEC_2025_DATASET_DOWNLOAD_ENABLED=true; without either, it must record BLOCKED_AUTH_REQUIRED and continue 2023/synthetic checks."
+        "status": "SUPERSEDED_SOURCE_SWITCH",
+        "detail": "The Hugging Face mirror attempt returned HTTP 401 in run 52433445135. The downloader now uses the official FEVER 8 task-linked Google Drive folder; Drive listing and data validation remain NOT_TESTED."
       },
       {
         "name": "Official FEVER 2025 Drive folder listing",
         "status": "NOT_TESTED",
-        "detail": "HF mirror did not contain data/test_2025.json at the pinned revision. The official task-page Drive folder is now the source of record; gdown 7.0.1 list-only acquisition pending cross-platform CI."
+        "detail": "Official task-linked Drive folder ID 1DzcJogH3592Ibv19uFWUI84FpbL7NCcC; gdown 7.0.1 list-only run pending on Windows and Ubuntu."
+      },
+      {
+        "name": "gdown 7.0.1 CLI",
+        "status": "NOT_TESTED",
+        "detail": "Pinned CLI parser/version and folder-listing runtime validation pending in Item009 PR #199."
+      },
+      {
+        "name": "FEVER 2025 blind-test download and JSONL validation",
+        "status": "NOT_TESTED",
+        "detail": "No 2025 dataset bytes downloaded; workflow must list first, select exactly one candidate or require explicit FileId, validate schema/hash, and remove temporary bytes."
       }
     ],
     "follow_up": "Header-only source revision is included in this commit and will be tested on its exact resulting source commit before changing the overall adapter status to PASS.",
@@ -397,17 +397,17 @@
       "windows": "1d250082e7e25e695da90bfcdfd2342c018e2295f0fcd8ff6908e29a7c81f174"
     }
   },
-  "candidate_branch_head": "6a15dd01c39e23390b30210b03533adc6d0e58c1",
+  "candidate_branch_head": "6cb663025ea123a500dda89176c11bb2da052771",
   "source_blob_readback": {
     "src/axiompr1me/averitec.py": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
     "src/axiompr1me/averitec_cli.py": "e36a12a0aa9f3e17a98ce36f22c5c9fd192557b6",
     "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1": "cb37b6600b398e192f66d092f8de803423d89b17",
-    "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md": "19968b5855c33f45f70c19d5aa91ce7b4cfd6bf7",
+    "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md": "830e12cccb7ae1fa271a39e4dfb46c9c0ec8ffc1",
     "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1": "ed1cc24b10e4993b2bce199086a66d10a2d05f3a",
-    "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json": "dff90f5303fd77ecb5c6e6f6c2ec2f430d943938",
-    "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1": "8f51390c32ac5087b8ed32084469d313fb071fb6"
+    "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json": "5efea66a01b6f8af2d20efb6c6409db9a5ee38eb",
+    "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1": "9a95669bdeb5fdc37c614e610885a835b59e1afd"
   },
-  "manifest_self_reference_note": "candidate_branch_head identifies the exact Item012 source commit before this manifest-only correction. This manifest update is metadata-only; final branch head must be read back after commit. Token-enabled real dataset download remains NOT_TESTED without protected HF_TOKEN.",
+  "manifest_self_reference_note": "candidate_branch_head identifies the exact source code commit before metadata-only README/register/manifest refreshes. The Drive downloader is not yet executed on this exact source; final branch head is read back after commit.",
   "tested_source_commit": "NOT_TESTED_ON_EXACT_CURRENT_HEAD",
   "runtime_integration_status": {
     "canonical_prime_entrypoint": "NOT_FOUND_IN_CURRENT_MAIN_TREE",
@@ -417,25 +417,25 @@
     "ten_field_record_bundle": "NOT_IMPLEMENTED",
     "legacy_traxiom_ollama_verifier": "NOT_REUSED; external LLM stance generation conflicts with PRIME truth-authority boundary"
   },
-  "tested_source_blob_sha": "NOT_TESTED_ON_EXACT_CURRENT_HEAD",
-  "last_change_summary": "Correct the FEVER 2025 source-of-record to the official task-linked Google Drive folder after confirming the Hugging Face mirror path is absent.",
+  "tested_source_blob_sha": "NOT_TESTED",
+  "last_change_summary": "Switch FEVER 2025 acquisition to official task-linked Google Drive folder, pin gdown 7.0.1, require list-only and explicit file selection, and record all real download checks as NOT_TESTED pending cross-platform CI.",
   "dataset_2025_download": {
     "script_file_id": "012.24",
     "script_path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
-    "source_repository": "chenxwh/AVeriTeC",
-    "source_path": "data/test_2025.json",
-    "source_commit": "NOT_RESOLVED_IN_SUCCESSFUL_RUN",
-    "authentication": "READ_ONLY_HF_TOKEN_FROM_PROCESS_ENVIRONMENT",
-    "token_storage": "NEVER_LOGGED_OR_PERSISTED",
-    "status": "BLOCKED_AUTH_REQUIRED",
-    "knowledge_store": "INVENTORY_METADATA_ONLY; NO_SHARD_DOWNLOAD_OR_EXTRACTION",
+    "source": "FEVER 8 Shared Task 2025 official AVeriTeC test-data Google Drive folder",
+    "source_folder_id": "1DzcJogH3592Ibv19uFWUI84FpbL7NCcC",
+    "source_folder_url": "https://drive.google.com/drive/folders/1DzcJogH3592Ibv19uFWUI84FpbL7NCcC",
+    "authentication": "PUBLIC_LINK; NO_CREDENTIALS",
+    "gdown_version": "7.0.1",
+    "selection_policy": "LIST_ONLY_FIRST; DOWNLOAD_ONLY_EXACTLY_ONE_JSON_OR_JSONL_CANDIDATE; OTHERWISE REQUIRE_EXPLICIT_FILE_ID",
+    "status": "NOT_TESTED",
+    "knowledge_store": "INVENTORY_METADATA_ONLY; NO_ARCHIVE_DOWNLOAD_OR_EXTRACTION",
     "dataset_bytes_downloaded": false,
     "noncommercial_license_acceptance_required": true,
     "commercial_use": "NOT_CLEARED",
-    "owner_separate_permission": "ASSERTED; INSTRUMENT_NOT_INDEPENDENTLY_INSPECTED",
-    "enable_switch": "AVERITEC_2025_DATASET_DOWNLOAD_ENABLED=true AND HF_TOKEN secret present"
+    "owner_separate_permission": "ASSERTED; INSTRUMENT_NOT_INDEPENDENTLY_INSPECTED"
   },
-  "follow_up": "Item009 PR #199 must pin the exact merged Item012 commit, pass the protected HF_TOKEN only to the FEVER 2025 download step, gate the step on both HF_TOKEN and AVERITEC_2025_DATASET_DOWNLOAD_ENABLED=true, and record BLOCKED_AUTH_REQUIRED/NOT_ENABLED when either is absent. Real 2025 data acquisition remains NOT_TESTED until a valid token and account access are configured.",
+  "follow_up": "Item009 PR #199 must pin the exact merged Item012 commit, install gdown==7.0.1, run -ListOnly against the official Drive folder on Windows and Ubuntu, download only when exactly one test JSON/JSONL candidate exists (otherwise require an explicit FileId), validate SHA-256/size/claim IDs/unlabelled status, retain metadata-only receipts and remove dataset bytes. The knowledge store remains inventory-only.",
   "external_data_sources": [
     {
       "dataset": "FEVER 8 Shared Task 2025 AVeriTeC blind test data",
