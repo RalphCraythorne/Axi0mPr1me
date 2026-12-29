@@ -24,15 +24,15 @@
     {
       "file_id": "009.33",
       "path": "tests/test_averitec_adapter.py",
-      "purpose": "Synthetic unit and negative tests for Item012 AVeriTeC evaluation adapter",
-      "status": "IMPLEMENTATION_CANDIDATE_PENDING_PR",
+      "purpose": "50 synthetic tests including AVeriTeC 2023/2025 formats, data-quality anomalies, strict PRIME ten-field bundle validation, negative cases and CLI evaluate/export bundle integration.",
+      "status": "CI_VERIFIED_PENDING_PR_MERGE",
       "path_exception": true
     },
     {
       "file_id": "009.34",
       "path": ".github/workflows/averitec-adapter.yml",
-      "purpose": "Cross-platform synthetic test, CLI smoke and PowerShell parser workflow for the AVeriTeC adapter",
-      "status": "IMPLEMENTATION_CANDIDATE_PENDING_PR",
+      "purpose": "Cross-platform 50-test synthetic suite, CLI flag/integration smoke, PowerShell 7 parser/WhatIf and pinned official train/dev dataset integrity workflow.",
+      "status": "CI_VERIFIED_PENDING_PR_MERGE",
       "path_exception": true
     },
     {
@@ -44,7 +44,7 @@
     {
       "file_id": "009.36",
       "path": "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json",
-      "purpose": "Durable receipt for 32-test cross-platform pass and pinned official 2023 train/dev dataset integrity validation; stores hashes and metadata only, no dataset content.",
+      "purpose": "Durable receipt for 50-test Windows/Ubuntu pass, PRIME record bundle structural tests and pinned official 2023 train/dev integrity validation; metadata and hashes only, no dataset content.",
       "status": "EVIDENCE_RECORDED"
     }
   ],
@@ -78,5 +78,17 @@
     "The FEVER 2025 official leaderboard requires CSV columns id,claim,evi,label; the source JSONL remains the full provenance record.",
     "The official Ev2R metric is not reproduced locally; do not run a published scorer containing embedded credentials."
   ],
-  "status": "PARTIAL — 32 synthetic tests and official AVeriTeC 2023 train/dev integrity validation pass on Windows and Ubuntu. PRIME runtime integration, ten-field record bundle and official benchmark scoring remain open."
+  "status": "PASS — 50 synthetic tests, optional PRIME ten-field bundle structural validation, CLI bundle integration, and official AVeriTeC 2023 train/dev integrity validation passed on Windows and Ubuntu. PRIME runtime and official scoring remain open.",
+  "latest_verification": {
+    "workflow_run": 52432977002,
+    "url": "https://github.com/RalphCraythorne/Axi0mPr1me/actions/runs/52432977002",
+    "result": "PASS",
+    "platforms": [
+      "ubuntu-latest",
+      "windows-latest"
+    ],
+    "synthetic_tests": "50/50 each; zero failures; zero skips",
+    "dataset_validation": "PASS; 500 dev and 3,068 train claims; two preserved train source anomalies",
+    "prime_bundle": "PASS_STRUCTURAL_ONLY; no hash recomputation, signature verification, registry resolution, independent source readback, record generation or MODE1 promotion"
+  }
 }
