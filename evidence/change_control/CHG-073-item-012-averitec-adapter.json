@@ -8,14 +8,10 @@
   "working_branch": "item/012-input-reasoning-workbench",
   "base_commit": "858b70f250e1da731d749a8a1cbddb606412c673",
   "declared_changed_paths": [
-    "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1",
     "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md",
-    "031_API_CLI_AND_ADAPTERS/012.23_DOWNLOAD_AVERITEC_DATASET.ps1",
+    "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
     "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json",
-    "evidence/change_control/CHG-073-item-012-averitec-adapter.json",
-    "src/axiompr1me/averitec.py",
-    "src/axiompr1me/averitec_cli.py",
-    "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1"
+    "evidence/change_control/CHG-073-item-012-averitec-adapter.json"
   ],
   "companion_record_matrix": {
     "000": {
@@ -23,8 +19,8 @@
       "reason": "No file or normative requirement owned by this item is changed in this PR."
     },
     "001": {
-      "status": "OWNER_DECISION_PENDING",
-      "reason": "Item001 file-ID allocation and register PR #197 must merge before this implementation PR."
+      "status": "UPDATED",
+      "reason": "Item001 PR #197 is merged on main as 858b70f250e1da731d749a8a1cbddb606412c673; file ID 012.24 is allocated."
     },
     "002": {
       "status": "NOT_AFFECTED",
@@ -39,12 +35,12 @@
       "reason": "No file or normative requirement owned by this item is changed in this PR."
     },
     "005": {
-      "status": "OWNER_DECISION_PENDING",
-      "reason": "Central Item005 CHG-073 record and owner-branch reconciliation remain pending; do not merge until recorded."
+      "status": "UPDATED",
+      "reason": "Item005 PR #189 is merged on main as 79387d2f3d11d2b7719cd8093f9a8f5bdd881a7c."
     },
     "006": {
-      "status": "OWNER_DECISION_PENDING",
-      "reason": "Update the master TODO after the owner implementation/test PRs are dispositioned."
+      "status": "UPDATED",
+      "reason": "Item006 owner-authorization PR #200 is merged on main as b741d2a0814ad4f27b70da37e26ef33cffc49612."
     },
     "007": {
       "status": "NOT_AFFECTED",
@@ -56,7 +52,7 @@
     },
     "009": {
       "status": "OWNER_DECISION_PENDING",
-      "reason": "Separate Item009 test PR #199 is open and must follow this implementation."
+      "reason": "Item009 PR #199 remains open and must pin the merged Item012 token-aware downloader, pass HF_TOKEN only to the download step, and gate the step on both the protected secret and explicit repository variable."
     },
     "010": {
       "status": "NOT_AFFECTED",
@@ -393,7 +389,7 @@
       "windows": "1d250082e7e25e695da90bfcdfd2342c018e2295f0fcd8ff6908e29a7c81f174"
     }
   },
-  "candidate_branch_head": "2ccabb75d6d50c72b9582a232cc5aa63e86bfa45",
+  "candidate_branch_head": "6a15dd01c39e23390b30210b03533adc6d0e58c1",
   "source_blob_readback": {
     "src/axiompr1me/averitec.py": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
     "src/axiompr1me/averitec_cli.py": "e36a12a0aa9f3e17a98ce36f22c5c9fd192557b6",
@@ -403,8 +399,8 @@
     "031_API_CLI_AND_ADAPTERS/031.00_PROJECT_REGISTER.json": "dff90f5303fd77ecb5c6e6f6c2ec2f430d943938",
     "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1": "8f51390c32ac5087b8ed32084469d313fb071fb6"
   },
-  "manifest_self_reference_note": "candidate_branch_head is the exact Item012 source commit used for validation; this manifest update is a later metadata-only commit and is not substituted for the source-under-test commit.",
-  "tested_source_commit": "ee00cc6a8737eac1a19b3cbd8c9fe326105a171b",
+  "manifest_self_reference_note": "candidate_branch_head identifies the exact Item012 source commit before this manifest-only correction. This manifest update is metadata-only; final branch head must be read back after commit. Token-enabled real dataset download remains NOT_TESTED without protected HF_TOKEN.",
+  "tested_source_commit": "NOT_TESTED_ON_EXACT_CURRENT_HEAD",
   "runtime_integration_status": {
     "canonical_prime_entrypoint": "NOT_FOUND_IN_CURRENT_MAIN_TREE",
     "canonical_39_engine_runtime": "NOT_IMPLEMENTED_IN_CURRENT_MAIN_TREE",
@@ -413,8 +409,8 @@
     "ten_field_record_bundle": "NOT_IMPLEMENTED",
     "legacy_traxiom_ollama_verifier": "NOT_REUSED; external LLM stance generation conflicts with PRIME truth-authority boundary"
   },
-  "tested_source_blob_sha": "b55a9a06bdaf84881ff250a458680b4efe05287a",
-  "last_change_summary": "Record current main base and candidate branch head for protected FEVER 2025 authentication PR.",
+  "tested_source_blob_sha": "NOT_TESTED_ON_EXACT_CURRENT_HEAD",
+  "last_change_summary": "Corrected CHG-073 declared paths to the exact four-file follow-up diff and reconciled merged companion PRs.",
   "dataset_2025_download": {
     "script_file_id": "012.24",
     "script_path": "031_API_CLI_AND_ADAPTERS/012.24_DOWNLOAD_AVERITEC_2025_TEST.ps1",
@@ -430,5 +426,6 @@
     "commercial_use": "NOT_CLEARED",
     "owner_separate_permission": "ASSERTED; INSTRUMENT_NOT_INDEPENDENTLY_INSPECTED",
     "enable_switch": "AVERITEC_2025_DATASET_DOWNLOAD_ENABLED=true AND HF_TOKEN secret present"
-  }
+  },
+  "follow_up": "Item009 PR #199 must pin the exact merged Item012 commit, pass the protected HF_TOKEN only to the FEVER 2025 download step, gate the step on both HF_TOKEN and AVERITEC_2025_DATASET_DOWNLOAD_ENABLED=true, and record BLOCKED_AUTH_REQUIRED/NOT_ENABLED when either is absent. Real 2025 data acquisition remains NOT_TESTED until a valid token and account access are configured."
 }
