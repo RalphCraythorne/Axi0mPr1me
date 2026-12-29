@@ -3398,6 +3398,24 @@
       "path": "evidence/change_control/CHG-071-item-007-prime-menu-router.json",
       "owning_item": "007",
       "reason": "Fixed-path PR1 change-control manifest."
+    },
+    {
+      "file_id": "012.18",
+      "path": "src/axiompr1me/averitec.py",
+      "owning_item": "012",
+      "reason": "Python importable application module."
+    },
+    {
+      "file_id": "012.19",
+      "path": "src/axiompr1me/averitec_cli.py",
+      "owning_item": "012",
+      "reason": "Python module CLI entry point invoked with python -m."
+    },
+    {
+      "file_id": "009.33",
+      "path": "tests/test_averitec_adapter.py",
+      "owning_item": "009",
+      "reason": "Pytest/unittest test discovery fixed path."
     }
   ],
   "canonical_and_source_file_ids_assigned": false,
@@ -4669,6 +4687,56 @@
       "change_id": "CHG-071",
       "path_exception": true,
       "status": "RESERVED_PENDING_PR1_MERGE; CHG_ALLOCATION_PENDING_IN_PR189"
+    },
+    {
+      "file_id": "012.18",
+      "path": "src/axiompr1me/averitec.py",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "purpose": "Offline AVeriTeC dataset, rights-manifest, prediction and evaluation library.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "RESERVED_PENDING_OWNER_PR"
+    },
+    {
+      "file_id": "012.19",
+      "path": "src/axiompr1me/averitec_cli.py",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "purpose": "CLI for AVeriTeC manifest creation, validation and evaluation.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "RESERVED_PENDING_OWNER_PR"
+    },
+    {
+      "file_id": "012.20",
+      "path": "031_API_CLI_AND_ADAPTERS/012.20_RUN_AVERITEC_EVALUATION.ps1",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "purpose": "PowerShell 7 fail-closed offline AVeriTeC evaluation runner.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "RESERVED_PENDING_OWNER_PR"
+    },
+    {
+      "file_id": "012.21",
+      "path": "031_API_CLI_AND_ADAPTERS/012.21_AVERITEC_EVALUATION_ADAPTER_README.md",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "purpose": "Operator instructions, dataset rights and evaluation boundary for AVeriTeC adapter.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "RESERVED_PENDING_OWNER_PR"
+    },
+    {
+      "file_id": "009.33",
+      "path": "tests/test_averitec_adapter.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Synthetic unit and negative tests for Item012 AVeriTeC evaluation adapter.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "RESERVED_PENDING_OWNER_PR"
     }
   ],
   "pending_merge_files": [
@@ -4860,6 +4928,6 @@
       "merged_main_commit": "e1c31035b8af897f33ab5953052f0c086e1020a4"
     }
   ],
-  "last_change_id": "CHG-071",
-  "last_change_summary": "PR1 shared PRIME operation router with fail-closed independent prerequisite evidence authenticity verification; CHG-071 remains provisional pending PR189."
+  "last_change_id": "CHG-073",
+  "last_change_summary": "Reserve Item012 AVeriTeC adapter/runner/documentation IDs and Item009 synthetic test ID before publication; implementation remains candidate pending owner PRs."
 }
