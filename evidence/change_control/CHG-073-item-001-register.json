@@ -99,38 +99,38 @@
       {
         "name": "live branch API inventory",
         "status": "PASS",
-        "detail": "102 live branch refs read back from API pages 1 and 2."
+        "detail": "102 live branch refs read back from GitHub API pages 1 and 2."
       },
       {
         "name": "permanent item branch readback",
         "status": "PASS",
-        "detail": "All 17 target item branches present; updated head SHAs recorded."
+        "detail": "All 17 target item branches present; current heads refreshed."
       },
       {
         "name": "file identity allocation",
         "status": "PASS",
-        "detail": "012.18–012.21 and 009.33 reserved before owner PR publication."
+        "detail": "012.18–012.21 and 009.33–009.34 reserved before their owner PR set is merged."
       },
       {
         "name": "candidate blob readback",
         "status": "PASS",
-        "detail": "Candidate branch blob SHAs and sizes recorded in pending PR mappings."
+        "detail": "Final candidate blob identities and byte sizes read back from owner branches and mapped to PRs #198/#199."
       },
       {
         "name": "Item005 central change register",
-        "status": "NOT_TESTED",
-        "detail": "Item005 owner branch is divergent; central CHG-073 record not yet reconciled."
+        "status": "PENDING_PR_189",
+        "detail": "CHG-073 and prior 064–071 allocations are recorded on the Item005 owner branch; PR #189 remains open."
       }
     ]
   },
   "side_effects": [
-    "Fast-forwarded item/001, item/006, item/009 and item/012 from their verified ancestor heads to the current main SHA without force.",
-    "Committed register-only changes on item/001; main was not modified.",
-    "No branch was deleted, force-pushed, retagged or merged."
+    "Updated Item001.02 reserved file IDs and pending PR mappings for the Item012 and Item009 AVeriTeC work.",
+    "Updated Item001.03 live branch-head snapshot from all 102 refs.",
+    "No main-branch changes; no branch deletion, force-push, tag movement or merge."
   ],
   "limitations": [
-    "This PR records candidate file allocations and live refs; it does not merge or qualify the implementation.",
-    "The central Item005 CHG-073 register record remains pending.",
-    "Item012 implementation and Item009 test owner PRs remain separate and open."
+    "This PR records candidate file allocations and live refs; it does not merge or qualify implementation.",
+    "Item005 central change-register PR #189 remains open.",
+    "Item012 implementation PR #198 and Item009 tests/CI PR #199 remain separate and open."
   ]
 }
