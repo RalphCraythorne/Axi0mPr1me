@@ -144,7 +144,7 @@
     ]
   },
   "validation": {
-    "status": "NOT_TESTED_PENDING_EXACT_HEAD_STAGE_I_RERUN",
+    "status": "CANDIDATE_NOT_TESTED; BASELINE_ONLY_CI_PASS",
     "checks": [
       {
         "name": "Stage I baseline evidence",
@@ -165,9 +165,28 @@
         "name": "Atomic output publication",
         "status": "NOT_TESTED",
         "detail": "Stage both files in a sibling temp directory and publish with one rename."
+      },
+      {
+        "name": "Repository change-control",
+        "status": "PASS",
+        "run_id": 52540518166,
+        "detail": "Passed on exact PR215 head 6190995362dce1b62de57dabbdb8f8d0b0c28211."
+      },
+      {
+        "name": "AVeriTeC adapter conformance",
+        "status": "PASS_BASELINE_ONLY_NOT_CANDIDATE",
+        "run_id": 52540518178,
+        "detail": "Ubuntu and Windows jobs passed but checked out pinned baseline ddffce0ad00c321d88ae9f982ec90e98a09c2b2c / blob d438b832a965e0a600ecee85e3d532804bcc02cb. Candidate source blob bb8f99b360f393877c3515cf85b28a5a9cf7bfb0 was not tested."
+      },
+      {
+        "name": "Stage I baseline",
+        "status": "FAIL",
+        "run_id": 52540776682,
+        "detail": "Current main adapter blob 435a6ae295d0c2ed539e0881db90d4309c4499d5; 64 tests, 60 passed, 3 failed, 1 skipped."
       }
     ],
-    "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE"
+    "merge": "OWNER_ONLY; NO_AUTOMATIC_MERGE",
+    "candidate_test_status": "NOT_TESTED"
   },
   "side_effects": [
     "No network or dataset access is added.",
@@ -178,7 +197,8 @@
     "DNS resolution and redirects are not performed; URL validation is structural only.",
     "Semantic evidence adequacy and source authenticity remain NOT_TESTED.",
     "Stateful retry/recovery idempotency STG1-014 remains NOT_TESTED.",
-    "Exact-head tests have not yet run on this candidate."
+    "Exact-head tests have not yet run on this candidate.",
+    "The existing conformance workflow on main is pinned to ddffce0; exact candidate testing requires owner merge of PR #212. Stage I exact-head retest requires owner merge of PR #213."
   ],
   "pull_request": {
     "number": 215,

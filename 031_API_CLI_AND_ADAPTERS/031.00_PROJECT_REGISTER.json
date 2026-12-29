@@ -265,11 +265,11 @@
     "production_qualification": "NOT_QUALIFIED"
   },
   "stage_i_remediation": {
-    "baseline_run_id": 52537999352,
-    "baseline_source_commit": "a1e68fbe1d2cfe53dcad5c13398b7bd84a28053d",
+    "baseline_run_id": 52540776682,
+    "baseline_source_commit": "6edd4842718e8148b055ce65147a830f3a76fc25",
     "baseline_adapter_blob": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
     "baseline_result": "FAIL_3; 60_PASS; 1_SKIP; 64_TOTAL",
-    "remediation_status": "OPEN_DRAFT_PR_215; CANDIDATE_NOT_TESTED",
+    "remediation_status": "OPEN_DRAFT_PR_215; CANDIDATE_NOT_TESTED; BASELINE_ONLY_CI_PASS",
     "planned_controls": [
       "HTTPS only; reject loopback/private/reserved IPs and local-only hostnames.",
       "Reject scoring when manifest split is test/blind, regardless of label presence.",
