@@ -101,7 +101,7 @@
     {
       "item": "009",
       "name": "item/009-semantic-tester",
-      "head_sha": "90257d399d65b0902e49347cb57a77ed660e574f",
+      "head_sha": "59443798fc2b8ccae881e687e56a72ca6894c113",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Contracts, conformance, integration, STEST, security/recovery tests, traceability and qualification",
@@ -128,7 +128,7 @@
     {
       "item": "012",
       "name": "item/012-input-reasoning-workbench",
-      "head_sha": "fcc5f3c2c24a98aee213a2d1e7d69c843fa0913a",
+      "head_sha": "4724dca9841863e748fa856aa6b1942ef4e2a738",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "API, CLI, adapters, observability, packaging and deployment",
@@ -455,7 +455,7 @@
     "owner_written_approval_required_for_history_rewrite": true
   },
   "current_snapshot": {
-    "captured_at_utc": "2026-12-29T02:16:15.358Z",
+    "captured_at_utc": "2026-12-29T02:17:05.997Z",
     "main_head_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
     "total_current_branches": 102,
     "target_item_branch_count": 17,
@@ -500,9 +500,9 @@
         "tag": "archive/main--0cb9250"
       }
     ],
-    "self_reference_note": "Item001 branch head is parent of this update; final Item001 head must be read back after commit.",
+    "self_reference_note": "Item001 branch head is parent of this register update; final Item001 head is read back after commit.",
     "live_unique_head_commit_count": 88,
-    "live_readback_scope": "Item006 owner branch head refreshed from GitHub API; full branch census unchanged and not re-run by this update.",
+    "live_readback_scope": "Exact current head SHAs read back for Item006, Item009 and Item012 owner branches; full branch census not repeated.",
     "stage_b_comparison_note": "Stage B receipt and tag-comparison fields retained as historical 2026-12-28 evidence; archive-tag reassessment is not performed by this PR."
   },
   "current_branches": [
@@ -869,7 +869,7 @@
     },
     {
       "name": "item/009-semantic-tester",
-      "head_sha": "90257d399d65b0902e49347cb57a77ed660e574f",
+      "head_sha": "59443798fc2b8ccae881e687e56a72ca6894c113",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -983,7 +983,7 @@
     },
     {
       "name": "item/012-input-reasoning-workbench",
-      "head_sha": "fcc5f3c2c24a98aee213a2d1e7d69c843fa0913a",
+      "head_sha": "4724dca9841863e748fa856aa6b1942ef4e2a738",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -14039,12 +14039,18 @@
       "work/item-015/project-program-menus-20261229"
     ],
     "removed_branch_count": 0,
-    "captured_at_utc": "2026-12-29T02:02:23.755Z",
+    "captured_at_utc": "2026-12-29T02:17:05.997Z",
     "exact_live_api_readback": true,
-    "stage_b_tag_reassessment": "NOT_PERFORMED; prior tag evidence remains historical",
+    "stage_b_tag_reassessment": "NOT_PERFORMED; previous tag evidence retained as historical",
     "item006_head_sha": "3355f8bd78199a41dd16541d32ea1c0012af7043",
     "item006_refreshed_at_utc": "2026-12-29T02:16:15.361Z",
-    "exact_item006_branch_readback": true
+    "exact_item006_branch_readback": true,
+    "refreshed_owner_heads": {
+      "item/006-completion-and-capability": "3355f8bd78199a41dd16541d32ea1c0012af7043",
+      "item/009-semantic-tester": "59443798fc2b8ccae881e687e56a72ca6894c113",
+      "item/012-input-reasoning-workbench": "4724dca9841863e748fa856aa6b1942ef4e2a738"
+    },
+    "exact_owner_branch_readback": true
   },
   "pr_a_branch_readback_note": "The 99-ref current snapshot is the base-main readback before creating this PR A work branch. The new PR A branch is listed separately under temporary_item_correction_branches to avoid a self-referential branch-head SHA."
 }
