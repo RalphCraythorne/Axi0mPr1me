@@ -29,7 +29,7 @@
     {
       "item": "001",
       "name": "item/001-master-register",
-      "head_sha": "b1b045f81601242bbd03b8823a6526fcd5c369d5",
+      "head_sha": "e0109992eec7416f3d1e8e1f25af7f08a716a3c6",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Global numbering, file/branch registers and old-to-new crosswalk",
@@ -65,7 +65,7 @@
     {
       "item": "005",
       "name": "item/005-change-and-review-control",
-      "head_sha": "8037c9e1420f96b33bc9c5bce4a3b091a3dbfe60",
+      "head_sha": "28a3ff8598fcc65877927829add7097d1ebe5ab5",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "WHY/change register, decisions, review and change evidence",
@@ -101,7 +101,7 @@
     {
       "item": "009",
       "name": "item/009-semantic-tester",
-      "head_sha": "df70719dc53414c20e2d8df9ee91972aba0367aa",
+      "head_sha": "90257d399d65b0902e49347cb57a77ed660e574f",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Contracts, conformance, integration, STEST, security/recovery tests, traceability and qualification",
@@ -128,7 +128,7 @@
     {
       "item": "012",
       "name": "item/012-input-reasoning-workbench",
-      "head_sha": "3a110ffd0f95bb145800c67b5fa601cbbd0ce1a0",
+      "head_sha": "fcc5f3c2c24a98aee213a2d1e7d69c843fa0913a",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "API, CLI, adapters, observability, packaging and deployment",
@@ -455,7 +455,7 @@
     "owner_written_approval_required_for_history_rewrite": true
   },
   "current_snapshot": {
-    "captured_at_utc": "2026-12-29T02:00:02.379Z",
+    "captured_at_utc": "2026-12-29T02:02:23.755Z",
     "main_head_sha": "2e07ef97afaff63ce16815c047791e742b01d752",
     "total_current_branches": 102,
     "target_item_branch_count": 17,
@@ -565,7 +565,7 @@
     },
     {
       "name": "item/001-master-register",
-      "head_sha": "b1b045f81601242bbd03b8823a6526fcd5c369d5",
+      "head_sha": "e0109992eec7416f3d1e8e1f25af7f08a716a3c6",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -679,7 +679,7 @@
     },
     {
       "name": "item/005-change-and-review-control",
-      "head_sha": "8037c9e1420f96b33bc9c5bce4a3b091a3dbfe60",
+      "head_sha": "28a3ff8598fcc65877927829add7097d1ebe5ab5",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -694,7 +694,7 @@
       "stage_b_tag_target_sha": "800a515d8ee460490eedec6fb9a2d114dc7c86b7",
       "stage_b_tag_readback": "PASS",
       "current_head_archive_tag": "archive/item/005-change-and-review-control--8037c9e",
-      "current_head_archive_tag_status": "PENDING_NEW_SHA_BOUND_TAG_AND_READBACK"
+      "current_head_archive_tag_status": "NOT_RECHECKED_AFTER_HEAD_CHANGE"
     },
     {
       "name": "item/005-change-and-review-control-correction",
@@ -869,7 +869,7 @@
     },
     {
       "name": "item/009-semantic-tester",
-      "head_sha": "df70719dc53414c20e2d8df9ee91972aba0367aa",
+      "head_sha": "90257d399d65b0902e49347cb57a77ed660e574f",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -983,7 +983,7 @@
     },
     {
       "name": "item/012-input-reasoning-workbench",
-      "head_sha": "3a110ffd0f95bb145800c67b5fa601cbbd0ce1a0",
+      "head_sha": "fcc5f3c2c24a98aee213a2d1e7d69c843fa0913a",
       "protected": false,
       "classification": "PERMANENT_TARGET_ITEM_BRANCH",
       "new_owner": [
@@ -14025,9 +14025,10 @@
     "branch_count": 102,
     "permanent_item_branch_count": 17,
     "non_target_branch_count": 84,
-    "changed_branch_head_count": 3,
+    "changed_branch_head_count": 4,
     "changed_branch_names": [
       "item/001-master-register",
+      "item/005-change-and-review-control",
       "item/009-semantic-tester",
       "item/012-input-reasoning-workbench"
     ],
@@ -14038,7 +14039,7 @@
       "work/item-015/project-program-menus-20261229"
     ],
     "removed_branch_count": 0,
-    "captured_at_utc": "2026-12-29T02:00:02.383Z",
+    "captured_at_utc": "2026-12-29T02:02:23.755Z",
     "exact_live_api_readback": true,
     "stage_b_tag_reassessment": "NOT_PERFORMED; prior Stage B tag evidence retained as historical"
   },
