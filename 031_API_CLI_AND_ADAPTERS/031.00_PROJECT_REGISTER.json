@@ -188,7 +188,7 @@
       "purpose": "PowerShell 7 downloader/listing for the official FEVER 2025 AVeriTeC Google Drive folder; pinned gdown 7.0.1; optionally downloads only a selected blind-test JSON/JSONL file; knowledge-store archives remain inventory-only.",
       "status": "IMPLEMENTATION_CANDIDATE_PENDING_GDOWN_FOLDER_LISTING_CI",
       "path_exception": false,
-      "blob_sha": "8f51390c32ac5087b8ed32084469d313fb071fb6"
+      "blob_sha": "9a95669bdeb5fdc37c614e610885a835b59e1afd"
     }
   ],
   "cross_item_tests": [
@@ -207,9 +207,9 @@
     "AVeriTeC dataset use is CC BY-NC 4.0 non-commercial only unless separate permission is obtained.",
     "Dataset, manifest, predictions and receipts must remain outside the Git working tree."
   ],
-  "status": "PARTIAL — 50 tests and 2023 train/dev integrity pass; 2025 blind-test download requires protected HF_TOKEN and explicit enable flag; PRIME runtime not implemented.",
+  "status": "PARTIAL — 50 tests and 2023 train/dev integrity pass; official FEVER 2025 Drive listing/download/JSONL validation remain NOT_TESTED; PRIME runtime not implemented.",
   "last_change_id": "CHG-073",
-  "last_change_summary": "Switch FEVER 2025 source from an unavailable Hugging Face mirror path to the official task-linked Google Drive folder; gdown 7.0.1 pinned, list-only first.",
+  "last_change_summary": "Use the official FEVER 2025 task-linked Google Drive folder; gdown 7.0.1 pinned; list-only first; no HF credentials or knowledge-store download.",
   "integration_capabilities": {
     "dataset_adapter": "PASS",
     "prediction_input": "PASS",
