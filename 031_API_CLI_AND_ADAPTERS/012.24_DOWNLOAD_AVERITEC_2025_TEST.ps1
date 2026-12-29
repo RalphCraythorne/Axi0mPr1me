@@ -152,7 +152,8 @@ try {
             throw "Selected Drive item has no extractable file ID: $($selected.path)"
         }
 
-        $downloadOutput = & $gdown.Source $selected.file_id -O $tempData --no-cookies --retries 3 2>&1
+        $downloadUrl = "https://drive.google.com/uc?id=$($selected.file_id)"
+        $downloadOutput = & $gdown.Source $downloadUrl -O $tempData --no-cookies --retries 3 2>&1
         $downloadExitCode = $LASTEXITCODE
         if ($downloadExitCode -ne 0) {
             $diagnostic = ($downloadOutput | Select-Object -Last 20) -join [Environment]::NewLine
