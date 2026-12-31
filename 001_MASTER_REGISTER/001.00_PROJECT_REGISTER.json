@@ -14,12 +14,12 @@
     {
       "file_id": "001.02",
       "filename": "001.02_MASTER_FILE_REGISTER.json",
-      "status": "CANONICAL_REGISTERED; BASE_MAIN_FA0DBD; 234_BLOBS"
+      "status": "CANONICAL_REGISTERED; BASE_MAIN_1A2EA8; 235_BLOBS"
     },
     {
       "file_id": "001.03",
       "filename": "001.03_BRANCH_REGISTER.json",
-      "status": "CANONICAL_REGISTERED; BASE_MAIN_FA0DBD; 106_REFS"
+      "status": "CANONICAL_REGISTERED; BASE_MAIN_1A2EA8; 106_REFS"
     },
     {
       "file_id": "001.04",
@@ -90,7 +90,7 @@
       "status": "CANONICAL_REGISTERED; THIS_PR"
     }
   ],
-  "status": "17_ITEM_LAYOUT; MAIN fa0dbd25131459b09900f4fa41e2bf349cedbfb1; 234 LIVE BLOBS; 106 BRANCH REFS; 50 LEGACY FILES PENDING",
+  "status": "17_ITEM_LAYOUT; MAIN_1A2EA8; 235_BLOBS; 106_REFS; 50_LEGACY_FILES_PENDING",
   "owner_authority_date": "2026-12-29",
   "target_layout": {
     "main_items": 17,
@@ -101,16 +101,16 @@
     "old_interim_43_item_ids": "Retired as live owner IDs; retained in crosswalk only."
   },
   "last_change": "CHG-073",
-  "last_change_summary": "Add Item001 owner-decision platform-test disposition and reserve owner-specific manifest IDs; Item001 register snapshot at fa0dbd remains historical and requires refresh to current main 1a2ea8f.",
+  "last_change_summary": "Refresh 001.02 and 001.03 against main 1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0 (tree cb6c6552d240aec760a9a050abd218cb30f0c509; 235 blobs; 106 refs; 100 unique branch tips). All 234 non-self main blobs match path, blob SHA and size. Physical migration and 50 legacy source dispositions remain pending.",
   "file_id": "001.00",
   "current_main_baseline": {
-    "commit": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
-    "tree_sha": "af38349ed0e6c8cf2baa84867b981d757bc50969",
-    "blob_count": 234,
-    "tree_entry_count": 304,
+    "commit": "1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0",
+    "tree_sha": "cb6c6552d240aec760a9a050abd218cb30f0c509",
+    "blob_count": 235,
+    "tree_entry_count": 305,
     "branch_ref_count": 106,
-    "unique_branch_tip_count": 97,
-    "readback": "GITHUB_COMMIT_TREE_AND_BRANCH_REF_READBACK"
+    "unique_branch_tip_count": 100,
+    "readback": "GITHUB_CURRENT_MAIN_COMMIT_RECURSIVE_TREE_AND_BRANCH_REF_READBACK"
   },
   "file_id_dispositions": [
     {
