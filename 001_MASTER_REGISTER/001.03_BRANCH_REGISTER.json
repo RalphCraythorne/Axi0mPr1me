@@ -3,7 +3,7 @@
   "register_file_id": "001.03",
   "rule": "Exactly main plus the seventeen permanent item branches item/000 through item/016. All other refs are source inventory only until every unique file/blob has a final disposition. UNIQUE_WORK branches are never retired.",
   "snapshot": {
-    "captured_at": "2026-12-31T10:06:12Z",
+    "captured_at": "2026-12-31T10:07:47Z",
     "observed_branch_count": 106,
     "old_layout_permanent_branch_count": 43,
     "target_permanent_item_branch_count": 17,
@@ -29,7 +29,7 @@
     {
       "item": "001",
       "name": "item/001-master-register",
-      "head_sha": "3c155d6d6b5fc9c4c860309cc07e41d35ecf942d",
+      "head_sha": "b01be27b22750d6ebce7090194439318ac9c28e2",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Global numbering, file/branch registers and old-to-new crosswalk",
@@ -83,7 +83,7 @@
     {
       "item": "007",
       "name": "item/007-prime-runtime-core",
-      "head_sha": "eedfc7511b726408680c5146295b4c133970f0ec",
+      "head_sha": "be25e4e5c281499bff07b08a30506f067562e91c",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Ten-field record model, canonical serialization, dispatcher and engines",
@@ -14109,9 +14109,9 @@
     "permanent_item_branch_count": 17,
     "non_target_branch_count": 89,
     "unique_head_commit_count": 101,
-    "captured_at_utc": "2026-12-31T10:06:12Z",
+    "captured_at_utc": "2026-12-31T10:07:47Z",
     "exact_live_api_readback": true,
-    "self_parent_sha": "3c155d6d6b5fc9c4c860309cc07e41d35ecf942d",
+    "self_parent_sha": "b01be27b22750d6ebce7090194439318ac9c28e2",
     "ref_names_and_heads": [
       {
         "name": "archive/source-corpus",
@@ -14127,7 +14127,7 @@
       },
       {
         "name": "item/001-master-register",
-        "head_sha": "3c155d6d6b5fc9c4c860309cc07e41d35ecf942d"
+        "head_sha": "b01be27b22750d6ebce7090194439318ac9c28e2"
       },
       {
         "name": "item/001-master-register-correction",
@@ -14175,7 +14175,7 @@
       },
       {
         "name": "item/007-prime-runtime-core",
-        "head_sha": "eedfc7511b726408680c5146295b4c133970f0ec"
+        "head_sha": "be25e4e5c281499bff07b08a30506f067562e91c"
       },
       {
         "name": "item/008-arc-orchestrator",
