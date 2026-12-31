@@ -5549,6 +5549,50 @@
       "candidate_blob_sha": null,
       "size_bytes": null,
       "status": "RESERVED_PENDING_RECEIPT_PR"
+    },
+    {
+      "file_id": "007.00",
+      "path": "007_PRIME_RUNTIME_CORE/007.00_PROJECT_REGISTER.json",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "source_branch": "item/007-prime-runtime-core",
+      "old_main_path": "007_APPLICATION_CORE/007.00_PROJECT_REGISTER.json",
+      "old_main_blob_sha": "55db2ac6abb5d80e526a724d6591674390f98652",
+      "candidate_blob_sha": "9f6425a12df07de90e00a7a8cb6529f4531382f1",
+      "size_bytes": 16782,
+      "status": "PENDING_CHG085_ITEM007_PR_MOVE"
+    },
+    {
+      "file_id": "007.03",
+      "path": "007_PRIME_RUNTIME_CORE/007.03_ENGINES_PROJECT_REGISTER.json",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "source_branch": "item/007-prime-runtime-core",
+      "old_main_path": "011_ENGINES/011.00_PROJECT_REGISTER.json",
+      "old_main_blob_sha": "3229f593d9c447406675fc78b54d46856600a8b6",
+      "candidate_blob_sha": "2d7ccc6651882e7408e1937d2f5101c7600a84ac",
+      "size_bytes": 15308,
+      "status": "PENDING_CHG085_ITEM007_PR_MOVE"
+    },
+    {
+      "file_id": "007.49",
+      "path": "evidence/change_control/CHG-085-item-007-39-engine-plan.json",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "source_branch": "item/007-prime-runtime-core",
+      "candidate_blob_sha": "a80f5d4b82e187fadc9cf0bf7bc2c5d2babfa1f0",
+      "size_bytes": 7592,
+      "status": "PENDING_CHG085_ITEM007_PR"
+    },
+    {
+      "file_id": "007.50",
+      "path": "007_PRIME_RUNTIME_CORE/007.50_39_ENGINE_IMPLEMENTATION_PLAN.md",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "source_branch": "item/007-prime-runtime-core",
+      "candidate_blob_sha": "83dd134a6e0a1c5d70f0eebf708fea5525622ab0",
+      "size_bytes": 5533,
+      "status": "PENDING_CHG085_ITEM007_PR"
     }
   ],
   "reserved_file_allocations": [
@@ -6674,7 +6718,10 @@
       "purpose": "Item007 CHG-085 owner change-control manifest.",
       "path_exception": true,
       "change_id": "CHG-085",
-      "status": "RESERVED_PENDING_ITEM007_PR"
+      "status": "PENDING_CHG085_ITEM007_PR",
+      "candidate_blob_sha": "a80f5d4b82e187fadc9cf0bf7bc2c5d2babfa1f0",
+      "size_bytes": 7592,
+      "source_branch": "item/007-prime-runtime-core"
     },
     {
       "file_id": "007.50",
@@ -6684,7 +6731,10 @@
       "purpose": "Normative implementation plan for the 39 separately identified PRIME engine modules.",
       "path_exception": false,
       "change_id": "CHG-085",
-      "status": "RESERVED_PENDING_ITEM007_PR"
+      "status": "PENDING_CHG085_ITEM007_PR",
+      "candidate_blob_sha": "83dd134a6e0a1c5d70f0eebf708fea5525622ab0",
+      "size_bytes": 5533,
+      "source_branch": "item/007-prime-runtime-core"
     }
   ],
   "pending_merge_files": [
