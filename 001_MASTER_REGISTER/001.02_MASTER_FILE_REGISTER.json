@@ -6275,6 +6275,416 @@
       "path_exception": true,
       "change_id": "CHG-073",
       "status": "RESERVED_PENDING_OWNER_PR_009"
+    },
+    {
+      "file_id": "007.10",
+      "path": "007_PRIME_RUNTIME_CORE/007.10_POS01_RECEIVE_RCV.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 01 RECEIVE; canonical engine ID 001; SPINE; acronym RCV is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.11",
+      "path": "007_PRIME_RUNTIME_CORE/007.11_POS02_REGISTER_REG.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 02 REGISTER; canonical engine ID 002; SPINE; acronym REG is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.12",
+      "path": "007_PRIME_RUNTIME_CORE/007.12_POS03_CONVERT_CNV.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 03 CONVERT; canonical engine ID 003; SPINE; acronym CNV is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.13",
+      "path": "007_PRIME_RUNTIME_CORE/007.13_POS04_SPLIT_SPL.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 04 SPLIT; canonical engine ID 004; SPINE; acronym SPL is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.14",
+      "path": "007_PRIME_RUNTIME_CORE/007.14_POS05_READ_REA.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 05 READ; canonical engine ID 009; SKILL; acronym REA is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.15",
+      "path": "007_PRIME_RUNTIME_CORE/007.15_POS06_WORD_WRD.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 06 WORD; canonical engine ID 013; SKILL; acronym WRD is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.16",
+      "path": "007_PRIME_RUNTIME_CORE/007.16_POS07_DEFINE_DEF.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 07 DEFINE; canonical engine ID 011; SKILL; acronym DEF is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.17",
+      "path": "007_PRIME_RUNTIME_CORE/007.17_POS08_NAME_NAM.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 08 NAME; canonical engine ID 015; SKILL; acronym NAM is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.18",
+      "path": "007_PRIME_RUNTIME_CORE/007.18_POS09_PLACE_PLC.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 09 PLACE; canonical engine ID 010; SKILL; acronym PLC is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.19",
+      "path": "007_PRIME_RUNTIME_CORE/007.19_POS10_PACK_PCK.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 10 PACK; canonical engine ID 014; SPINE; acronym PCK is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.20",
+      "path": "007_PRIME_RUNTIME_CORE/007.20_POS11_ORDER_ORD.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 11 ORDER; canonical engine ID 020; SKILL; acronym ORD is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.21",
+      "path": "007_PRIME_RUNTIME_CORE/007.21_POS12_MAP_MAP.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 12 MAP; canonical engine ID 022; SKILL; acronym MAP is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.22",
+      "path": "007_PRIME_RUNTIME_CORE/007.22_POS13_GRID_GRD.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 13 GRID; canonical engine ID 021; SKILL; acronym GRD is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.23",
+      "path": "007_PRIME_RUNTIME_CORE/007.23_POS14_SEE_SEE.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 14 SEE; canonical engine ID 035; SKILL; acronym SEE is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.24",
+      "path": "007_PRIME_RUNTIME_CORE/007.24_POS15_STATE_STA.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 15 STATE; canonical engine ID 036; SKILL; acronym STA is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.25",
+      "path": "007_PRIME_RUNTIME_CORE/007.25_POS16_ACT_ACT.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 16 ACT; canonical engine ID 037; SKILL; acronym ACT is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.26",
+      "path": "007_PRIME_RUNTIME_CORE/007.26_POS17_TRACE_TRC.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 17 TRACE; canonical engine ID 006; SKILL; acronym TRC is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.27",
+      "path": "007_PRIME_RUNTIME_CORE/007.27_POS18_LINK_LNK.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 18 LINK; canonical engine ID 007; SKILL; acronym LNK is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.28",
+      "path": "007_PRIME_RUNTIME_CORE/007.28_POS19_CHANGE_CHG.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 19 CHANGE; canonical engine ID 005; SKILL; acronym CHG is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.29",
+      "path": "007_PRIME_RUNTIME_CORE/007.29_POS20_SORT_SRT.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 20 SORT; canonical engine ID 016; SKILL; acronym SRT is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.30",
+      "path": "007_PRIME_RUNTIME_CORE/007.30_POS21_COMPARE_CMP.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 21 COMPARE; canonical engine ID 023; SKILL; acronym CMP is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.31",
+      "path": "007_PRIME_RUNTIME_CORE/007.31_POS22_DIFFER_DIF.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 22 DIFFER; canonical engine ID 024; SKILL; acronym DIF is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.32",
+      "path": "007_PRIME_RUNTIME_CORE/007.32_POS23_OPERATE_OPR.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 23 OPERATE; canonical engine ID 012; SKILL; acronym OPR is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.33",
+      "path": "007_PRIME_RUNTIME_CORE/007.33_POS24_CALCULATE_CAL.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 24 CALCULATE; canonical engine ID 027; SKILL; acronym CAL is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.34",
+      "path": "007_PRIME_RUNTIME_CORE/007.34_POS25_DEDUCE_DED.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 25 DEDUCE; canonical engine ID 025; SKILL; acronym DED is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.35",
+      "path": "007_PRIME_RUNTIME_CORE/007.35_POS26_INFER_INF.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 26 INFER; canonical engine ID 026; SKILL; acronym INF is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.36",
+      "path": "007_PRIME_RUNTIME_CORE/007.36_POS27_PREDICT_PRD.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 27 PREDICT; canonical engine ID 028; SKILL; acronym PRD is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.37",
+      "path": "007_PRIME_RUNTIME_CORE/007.37_POS28_WHY_WHY.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 28 WHY; canonical engine ID 029; SKILL; acronym WHY is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.38",
+      "path": "007_PRIME_RUNTIME_CORE/007.38_POS29_CONCLUDE_CCL.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 29 CONCLUDE; canonical engine ID 030; SKILL; acronym CCL is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.39",
+      "path": "007_PRIME_RUNTIME_CORE/007.39_POS30_PROVE_PRV.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 30 PROVE; canonical engine ID 008; SKILL; acronym PRV is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.40",
+      "path": "007_PRIME_RUNTIME_CORE/007.40_POS31_RULE_RUL.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 31 RULE; canonical engine ID 031; SKILL; acronym RUL is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.41",
+      "path": "007_PRIME_RUNTIME_CORE/007.41_POS32_CHECK_CHK.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 32 CHECK; canonical engine ID 032; SKILL; acronym CHK is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.42",
+      "path": "007_PRIME_RUNTIME_CORE/007.42_POS33_AGREE_AGR.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 33 AGREE; canonical engine ID 033; SKILL; acronym AGR is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.43",
+      "path": "007_PRIME_RUNTIME_CORE/007.43_POS34_CLASH_CLS.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 34 CLASH; canonical engine ID 034; SKILL; acronym CLS is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.44",
+      "path": "007_PRIME_RUNTIME_CORE/007.44_POS35_LOG_LOG.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 35 LOG; canonical engine ID 038; SPINE; acronym LOG is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.45",
+      "path": "007_PRIME_RUNTIME_CORE/007.45_POS36_GROUP_GRP.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 36 GROUP; canonical engine ID 017; ORC; acronym GRP is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.46",
+      "path": "007_PRIME_RUNTIME_CORE/007.46_POS37_INDEX_IDX.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 37 INDEX; canonical engine ID 018; ORC; acronym IDX is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.47",
+      "path": "007_PRIME_RUNTIME_CORE/007.47_POS38_ARRANGE_ARN.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 38 ARRANGE; canonical engine ID 019; ORC; acronym ARN is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.48",
+      "path": "007_PRIME_RUNTIME_CORE/007.48_POS39_KNOW_KNW.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 39 KNOW; canonical engine ID 039; ORC; acronym KNW is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.49",
+      "path": "evidence/change_control/CHG-085-item-007-39-engine-plan.json",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Item007 CHG-085 owner change-control manifest.",
+      "path_exception": true,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.50",
+      "path": "007_PRIME_RUNTIME_CORE/007.50_39_ENGINE_IMPLEMENTATION_PLAN.md",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Normative implementation plan for the 39 separately identified PRIME engine modules.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
     }
   ],
   "pending_merge_files": [
@@ -6478,8 +6888,8 @@
       "merged_main_commit": "79387d2f3d11d2b7719cd8093f9a8f5bdd881a7c"
     }
   ],
-  "last_change_id": "CHG-073",
-  "last_change_summary": "Refresh Item001 master file inventory against the exact current main tree; add the previously merged 012.25 manifest; reconcile six stale blob/size rows; reserve 012.27/012.28 and 009.43 for the AVeriTeC gold-blind benchmark sub-PR.",
+  "last_change_id": "CHG-085",
+  "last_change_summary": "Reserve Item007 file IDs 007.10–007.48 for the 39 PRIME engine modules, 007.49 for the CHG-085 manifest and 007.50 for the implementation plan; no implementation files created.",
   "removal_candidates": [
     {
       "file_id": "009.42",
