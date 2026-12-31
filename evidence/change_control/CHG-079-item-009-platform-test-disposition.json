@@ -92,7 +92,9 @@
   },
   "fixed_path_companion_items": [
     "005",
-    "006"
+    "006",
+    "033",
+    "034"
   ],
   "mssv_traceability": {
     "specification_path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
@@ -182,8 +184,15 @@
     "Legacy Ubuntu menu runner 009.42 is retained as a removal candidate; no deletion or behavior change is made."
   ],
   "limitations": [
-    "No Ubuntu/Linux test evidence is produced or required.",
-    "G-19 remains unchanged and is not marked PASS."
+    "The existing Item009 branch contains six unique CHG-077/CHG-079 commits beyond main; preserve them and do not rewrite history.",
+    "PR #218 was closed unmerged; this branch retains the unique changes for reconciliation.",
+    "Ubuntu/Linux remains NOT_SUPPORTED by owner decision, not tested."
   ],
-  "owner_exception": "Owner exception to Item002 sections 2/6.1 for WHY/TODO companions only, granted 2026-12-29."
+  "owner_exception": "Owner exception to Item002 sections 2/6.1 for WHY/TODO companions only, granted 2026-12-29.",
+  "fixed_path_companion_item_notes": {
+    "005": "005.01_CHANGE_AND_WHY_REGISTER.md is a fixed companion path owned by Item005 under the documented Item002 cross-item exception.",
+    "006": "006.07_MASTER_TODO_LIST.md is a fixed companion path owned by Item006 under the documented Item002 cross-item exception.",
+    "033": "033_CONFORMANCE_AND_INTEGRATION_TESTS/033.00_PROJECT_REGISTER.json is a legacy fixed folder/file prefix; the current Item001 register assigns this content to Item009 file ID 009.09.",
+    "034": "034_PRIME_STEST_SUITE_README_MSSV2.md is a legacy fixed folder/file prefix; the current Item001 register assigns this content to Item009 file ID 009.11."
+  }
 }
