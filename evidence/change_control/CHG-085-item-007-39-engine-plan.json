@@ -79,6 +79,14 @@
     "016": {
       "status": "NOT_AFFECTED",
       "reason": "No ACTION change."
+    },
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item000-owned file or foundation content changed; only Item007 runtime registers and the 39-engine plan changed."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No Item004 matrix image, transcription or provenance artefact changed."
     }
   },
   "mssv_traceability": {
@@ -126,7 +134,7 @@
     "finding": "REASON's large candidate describes ten parent authorities and 39 child capability positions, while explicitly leaving parent-to-child ownership unresolved; it is not proof of conformance to the current canonical 39-engine map."
   },
   "validation": {
-    "status": "PARTIAL_OWNER_REGISTER_AND_PLAN; EXACT_HEAD_CHANGE_CONTROL_PENDING",
+    "status": "PARTIAL_OWNER_REGISTER_AND_PLAN; FIRST_CHANGE_CONTROL_RUN_FAILED_ON_TWO_MISSING_COMPANION_ROWS; CORRECTED_PENDING_RETEST",
     "checks": [
       {
         "name": "39-name/ID/position mapping",
@@ -169,6 +177,11 @@
       {
         "name": "Production qualification",
         "status": "NOT_QUALIFIED"
+      },
+      {
+        "name": "CHG-085 companion matrix completeness",
+        "status": "CORRECTED_PENDING_RETEST",
+        "detail": "Added explicit NOT_AFFECTED status and reason for Items 000 and 004 after exact-head workflow 52945096486 identified the omissions."
       }
     ]
   },
