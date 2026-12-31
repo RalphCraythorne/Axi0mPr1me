@@ -29,7 +29,7 @@
     {
       "item": "001",
       "name": "item/001-master-register",
-      "head_sha": "517f37a225189a90ac42e650b1d41f97f609878b",
+      "head_sha": "dbff38d3f8a42b045e5bdf85fd6fc8f35148efb1",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Global numbering, file/branch registers and old-to-new crosswalk",
@@ -83,7 +83,7 @@
     {
       "item": "007",
       "name": "item/007-prime-runtime-core",
-      "head_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+      "head_sha": "1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Ten-field record model, canonical serialization, dispatcher and engines",
@@ -14109,9 +14109,9 @@
     "permanent_item_branch_count": 17,
     "non_target_branch_count": 89,
     "unique_head_commit_count": 100,
-    "captured_at_utc": "2026-12-31T08:29:20.995Z",
+    "captured_at_utc": "2026-12-31T10:03:13Z",
     "exact_live_api_readback": true,
-    "self_parent_sha": "517f37a225189a90ac42e650b1d41f97f609878b",
+    "self_parent_sha": "dbff38d3f8a42b045e5bdf85fd6fc8f35148efb1",
     "ref_names_and_heads": [
       {
         "name": "archive/source-corpus",
@@ -14127,7 +14127,7 @@
       },
       {
         "name": "item/001-master-register",
-        "head_sha": "517f37a225189a90ac42e650b1d41f97f609878b"
+        "head_sha": "dbff38d3f8a42b045e5bdf85fd6fc8f35148efb1"
       },
       {
         "name": "item/001-master-register-correction",
@@ -14175,7 +14175,7 @@
       },
       {
         "name": "item/007-prime-runtime-core",
-        "head_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91"
+        "head_sha": "1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0"
       },
       {
         "name": "item/008-arc-orchestrator",
@@ -14538,7 +14538,8 @@
         "head_sha": "fd714e00351197486b73926b6ef4952f20c0d4ad"
       }
     ],
-    "archive_tag_reassessment": "NOT_PERFORMED; historical tags preserved; current head archive tags marked NOT_RECHECKED where branch heads changed"
+    "archive_tag_reassessment": "NOT_PERFORMED; historical tags preserved; current head archive tags marked NOT_RECHECKED where branch heads changed",
+    "exact_owner_branch_readback": true
   },
   "pr_a_branch_readback_note": "Item001 register refresh is on permanent owner branch after normal non-force merge of main; final branch head read back after push.",
   "live_unique_head_commit_count": 100
