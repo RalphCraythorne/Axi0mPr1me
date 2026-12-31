@@ -83,7 +83,7 @@
       "status": "CHANGE_CONTROL_MANIFEST_PENDING_PR"
     }
   ],
-  "status": "PARTIAL — owner-reported Engine002 baseline and current 39-engine implementation/contract/test allocation states recorded; implementations, conformance evidence, ARC integration and production qualification remain open.",
+  "status": "PARTIAL — owner-reported Engine002 baseline and four proposed Item009 engine contracts recorded; implementation, test, ARC and production qualification remain open.",
   "last_change_id": "CHG-085",
   "execution_evidence": {
     "change_id": "CHG-073",
@@ -101,7 +101,7 @@
     "verified1": "NOT_QUALIFIED",
     "production": "NOT_QUALIFIED"
   },
-  "last_change_summary": "Record user-reported REGISTER baseline and reconcile Item007/Item009 39-engine allocation and CONVERT position-03 proposal without status promotion.",
+  "last_change_summary": "Expand the 39-engine progress record to include SPLIT position 04, TRACE position 17 and CHANGE position 19 contract drafts; preserve Engine002 owner-reported evidence status.",
   "engine_status_source": {
     "evidence_class": "USER_REPORTED_NOT_INDEPENDENTLY_VERIFIED",
     "received_date": "2026-12-31",
@@ -112,5 +112,35 @@
     "python_3_11": "NOT_TESTED",
     "windows": "NOT_TESTED",
     "production_qualification": "NOT_QUALIFIED"
-  }
+  },
+  "contract_draft_status": [
+    {
+      "engine_id": "003",
+      "position": 3,
+      "name": "CONVERT",
+      "contract_file_id": "009.46",
+      "status": "PROPOSED_NOT_RATIFIED"
+    },
+    {
+      "engine_id": "004",
+      "position": 4,
+      "name": "SPLIT",
+      "contract_file_id": "009.47",
+      "status": "PROPOSED_NOT_RATIFIED"
+    },
+    {
+      "engine_id": "006",
+      "position": 17,
+      "name": "TRACE",
+      "contract_file_id": "009.60",
+      "status": "PROPOSED_NOT_RATIFIED"
+    },
+    {
+      "engine_id": "005",
+      "position": 19,
+      "name": "CHANGE",
+      "contract_file_id": "009.62",
+      "status": "PROPOSED_NOT_RATIFIED_BLOCKED_SEQUENCE_HANDOFF"
+    }
+  ]
 }
