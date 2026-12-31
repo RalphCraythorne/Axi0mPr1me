@@ -1045,7 +1045,7 @@
       "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
     }
   ],
-  "register_state": "CURRENT_MAIN_REFRESHED_1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0; 235_BLOBS; 106_REFS; 012.27_012.28_009.43_RESERVED_PENDING_OWNER_UPLOAD",
+  "register_state": "CURRENT_MAIN_REFRESHED_1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0; 235_BLOBS; 106_REFS; 012.27_012.28_009.43_RESERVED_PENDING_OWNER_UPLOAD; CHG085_ITEM009_39_CONTRACTS_AND_39_TESTS_RESERVED_PENDING_ITEM009_PR",
   "live_main_snapshot": {
     "branch": "main",
     "commit": "1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0",
@@ -6735,6 +6735,806 @@
       "candidate_blob_sha": "83dd134a6e0a1c5d70f0eebf708fea5525622ab0",
       "size_bytes": 5533,
       "source_branch": "item/007-prime-runtime-core"
+    },
+    {
+      "file_id": "009.00",
+      "path": "009_SEMANTIC_TESTER/009.00_PROJECT_REGISTER.json",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Canonical Item009 Semantic Tester project register.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.44",
+      "path": "009_SEMANTIC_TESTER/contracts/009.44_POS01_RECEIVE_RCV_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 01 RECEIVE; canonical engine ID 001; SPINE; acronym RCV is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.45",
+      "path": "009_SEMANTIC_TESTER/contracts/009.45_POS02_REGISTER_REG_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 02 REGISTER; canonical engine ID 002; SPINE; acronym REG is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.46",
+      "path": "009_SEMANTIC_TESTER/contracts/009.46_POS03_CONVERT_CNV_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 03 CONVERT; canonical engine ID 003; SPINE; acronym CNV is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.47",
+      "path": "009_SEMANTIC_TESTER/contracts/009.47_POS04_SPLIT_SPL_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 04 SPLIT; canonical engine ID 004; SPINE; acronym SPL is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.48",
+      "path": "009_SEMANTIC_TESTER/contracts/009.48_POS05_READ_REA_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 05 READ; canonical engine ID 009; SKILL; acronym REA is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.49",
+      "path": "009_SEMANTIC_TESTER/contracts/009.49_POS06_WORD_WRD_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 06 WORD; canonical engine ID 013; SKILL; acronym WRD is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.50",
+      "path": "009_SEMANTIC_TESTER/contracts/009.50_POS07_DEFINE_DEF_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 07 DEFINE; canonical engine ID 011; SKILL; acronym DEF is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.51",
+      "path": "009_SEMANTIC_TESTER/contracts/009.51_POS08_NAME_NAM_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 08 NAME; canonical engine ID 015; SKILL; acronym NAM is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.52",
+      "path": "009_SEMANTIC_TESTER/contracts/009.52_POS09_PLACE_PLC_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 09 PLACE; canonical engine ID 010; SKILL; acronym PLC is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.53",
+      "path": "009_SEMANTIC_TESTER/contracts/009.53_POS10_PACK_PCK_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 10 PACK; canonical engine ID 014; SPINE; acronym PCK is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.54",
+      "path": "009_SEMANTIC_TESTER/contracts/009.54_POS11_ORDER_ORD_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 11 ORDER; canonical engine ID 020; SKILL; acronym ORD is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.55",
+      "path": "009_SEMANTIC_TESTER/contracts/009.55_POS12_MAP_MAP_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 12 MAP; canonical engine ID 022; SKILL; acronym MAP is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.56",
+      "path": "009_SEMANTIC_TESTER/contracts/009.56_POS13_GRID_GRD_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 13 GRID; canonical engine ID 021; SKILL; acronym GRD is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.57",
+      "path": "009_SEMANTIC_TESTER/contracts/009.57_POS14_SEE_SEE_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 14 SEE; canonical engine ID 035; SKILL; acronym SEE is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.58",
+      "path": "009_SEMANTIC_TESTER/contracts/009.58_POS15_STATE_STA_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 15 STATE; canonical engine ID 036; SKILL; acronym STA is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.59",
+      "path": "009_SEMANTIC_TESTER/contracts/009.59_POS16_ACT_ACT_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 16 ACT; canonical engine ID 037; SKILL; acronym ACT is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.60",
+      "path": "009_SEMANTIC_TESTER/contracts/009.60_POS17_TRACE_TRC_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 17 TRACE; canonical engine ID 006; SKILL; acronym TRC is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.61",
+      "path": "009_SEMANTIC_TESTER/contracts/009.61_POS18_LINK_LNK_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 18 LINK; canonical engine ID 007; SKILL; acronym LNK is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.62",
+      "path": "009_SEMANTIC_TESTER/contracts/009.62_POS19_CHANGE_CHG_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 19 CHANGE; canonical engine ID 005; SKILL; acronym CHG is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.63",
+      "path": "009_SEMANTIC_TESTER/contracts/009.63_POS20_SORT_SRT_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 20 SORT; canonical engine ID 016; SKILL; acronym SRT is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.64",
+      "path": "009_SEMANTIC_TESTER/contracts/009.64_POS21_COMPARE_CMP_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 21 COMPARE; canonical engine ID 023; SKILL; acronym CMP is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.65",
+      "path": "009_SEMANTIC_TESTER/contracts/009.65_POS22_DIFFER_DIF_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 22 DIFFER; canonical engine ID 024; SKILL; acronym DIF is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.66",
+      "path": "009_SEMANTIC_TESTER/contracts/009.66_POS23_OPERATE_OPR_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 23 OPERATE; canonical engine ID 012; SKILL; acronym OPR is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.67",
+      "path": "009_SEMANTIC_TESTER/contracts/009.67_POS24_CALCULATE_CAL_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 24 CALCULATE; canonical engine ID 027; SKILL; acronym CAL is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.68",
+      "path": "009_SEMANTIC_TESTER/contracts/009.68_POS25_DEDUCE_DED_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 25 DEDUCE; canonical engine ID 025; SKILL; acronym DED is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.69",
+      "path": "009_SEMANTIC_TESTER/contracts/009.69_POS26_INFER_INF_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 26 INFER; canonical engine ID 026; SKILL; acronym INF is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.70",
+      "path": "009_SEMANTIC_TESTER/contracts/009.70_POS27_PREDICT_PRD_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 27 PREDICT; canonical engine ID 028; SKILL; acronym PRD is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.71",
+      "path": "009_SEMANTIC_TESTER/contracts/009.71_POS28_WHY_WHY_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 28 WHY; canonical engine ID 029; SKILL; acronym WHY is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.72",
+      "path": "009_SEMANTIC_TESTER/contracts/009.72_POS29_CONCLUDE_CCL_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 29 CONCLUDE; canonical engine ID 030; SKILL; acronym CCL is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.73",
+      "path": "009_SEMANTIC_TESTER/contracts/009.73_POS30_PROVE_PRV_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 30 PROVE; canonical engine ID 008; SKILL; acronym PRV is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.74",
+      "path": "009_SEMANTIC_TESTER/contracts/009.74_POS31_RULE_RUL_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 31 RULE; canonical engine ID 031; SKILL; acronym RUL is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.75",
+      "path": "009_SEMANTIC_TESTER/contracts/009.75_POS32_CHECK_CHK_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 32 CHECK; canonical engine ID 032; SKILL; acronym CHK is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.76",
+      "path": "009_SEMANTIC_TESTER/contracts/009.76_POS33_AGREE_AGR_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 33 AGREE; canonical engine ID 033; SKILL; acronym AGR is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.77",
+      "path": "009_SEMANTIC_TESTER/contracts/009.77_POS34_CLASH_CLS_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 34 CLASH; canonical engine ID 034; SKILL; acronym CLS is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.78",
+      "path": "009_SEMANTIC_TESTER/contracts/009.78_POS35_LOG_LOG_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 35 LOG; canonical engine ID 038; SPINE; acronym LOG is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.79",
+      "path": "009_SEMANTIC_TESTER/contracts/009.79_POS36_GROUP_GRP_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 36 GROUP; canonical engine ID 017; ORC; acronym GRP is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.80",
+      "path": "009_SEMANTIC_TESTER/contracts/009.80_POS37_INDEX_IDX_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 37 INDEX; canonical engine ID 018; ORC; acronym IDX is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.81",
+      "path": "009_SEMANTIC_TESTER/contracts/009.81_POS38_ARRANGE_ARN_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 38 ARRANGE; canonical engine ID 019; ORC; acronym ARN is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.82",
+      "path": "009_SEMANTIC_TESTER/contracts/009.82_POS39_KNOW_KNW_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 39 KNOW; canonical engine ID 039; ORC; acronym KNW is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.83",
+      "path": "009_SEMANTIC_TESTER/conformance/009.83_POS01_RECEIVE_RCV_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 01 RECEIVE; canonical engine ID 001; SPINE.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.84",
+      "path": "009_SEMANTIC_TESTER/conformance/009.84_POS02_REGISTER_REG_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 02 REGISTER; canonical engine ID 002; SPINE.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.85",
+      "path": "009_SEMANTIC_TESTER/conformance/009.85_POS03_CONVERT_CNV_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 03 CONVERT; canonical engine ID 003; SPINE.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.86",
+      "path": "009_SEMANTIC_TESTER/conformance/009.86_POS04_SPLIT_SPL_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 04 SPLIT; canonical engine ID 004; SPINE.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.87",
+      "path": "009_SEMANTIC_TESTER/conformance/009.87_POS05_READ_REA_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 05 READ; canonical engine ID 009; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.88",
+      "path": "009_SEMANTIC_TESTER/conformance/009.88_POS06_WORD_WRD_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 06 WORD; canonical engine ID 013; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.89",
+      "path": "009_SEMANTIC_TESTER/conformance/009.89_POS07_DEFINE_DEF_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 07 DEFINE; canonical engine ID 011; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.90",
+      "path": "009_SEMANTIC_TESTER/conformance/009.90_POS08_NAME_NAM_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 08 NAME; canonical engine ID 015; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.91",
+      "path": "009_SEMANTIC_TESTER/conformance/009.91_POS09_PLACE_PLC_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 09 PLACE; canonical engine ID 010; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.92",
+      "path": "009_SEMANTIC_TESTER/conformance/009.92_POS10_PACK_PCK_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 10 PACK; canonical engine ID 014; SPINE.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.93",
+      "path": "009_SEMANTIC_TESTER/conformance/009.93_POS11_ORDER_ORD_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 11 ORDER; canonical engine ID 020; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.94",
+      "path": "009_SEMANTIC_TESTER/conformance/009.94_POS12_MAP_MAP_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 12 MAP; canonical engine ID 022; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.95",
+      "path": "009_SEMANTIC_TESTER/conformance/009.95_POS13_GRID_GRD_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 13 GRID; canonical engine ID 021; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.96",
+      "path": "009_SEMANTIC_TESTER/conformance/009.96_POS14_SEE_SEE_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 14 SEE; canonical engine ID 035; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.97",
+      "path": "009_SEMANTIC_TESTER/conformance/009.97_POS15_STATE_STA_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 15 STATE; canonical engine ID 036; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.98",
+      "path": "009_SEMANTIC_TESTER/conformance/009.98_POS16_ACT_ACT_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 16 ACT; canonical engine ID 037; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.99",
+      "path": "009_SEMANTIC_TESTER/conformance/009.99_POS17_TRACE_TRC_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 17 TRACE; canonical engine ID 006; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.100",
+      "path": "009_SEMANTIC_TESTER/conformance/009.100_POS18_LINK_LNK_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 18 LINK; canonical engine ID 007; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.101",
+      "path": "009_SEMANTIC_TESTER/conformance/009.101_POS19_CHANGE_CHG_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 19 CHANGE; canonical engine ID 005; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.102",
+      "path": "009_SEMANTIC_TESTER/conformance/009.102_POS20_SORT_SRT_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 20 SORT; canonical engine ID 016; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.103",
+      "path": "009_SEMANTIC_TESTER/conformance/009.103_POS21_COMPARE_CMP_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 21 COMPARE; canonical engine ID 023; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.104",
+      "path": "009_SEMANTIC_TESTER/conformance/009.104_POS22_DIFFER_DIF_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 22 DIFFER; canonical engine ID 024; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.105",
+      "path": "009_SEMANTIC_TESTER/conformance/009.105_POS23_OPERATE_OPR_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 23 OPERATE; canonical engine ID 012; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.106",
+      "path": "009_SEMANTIC_TESTER/conformance/009.106_POS24_CALCULATE_CAL_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 24 CALCULATE; canonical engine ID 027; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.107",
+      "path": "009_SEMANTIC_TESTER/conformance/009.107_POS25_DEDUCE_DED_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 25 DEDUCE; canonical engine ID 025; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.108",
+      "path": "009_SEMANTIC_TESTER/conformance/009.108_POS26_INFER_INF_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 26 INFER; canonical engine ID 026; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.109",
+      "path": "009_SEMANTIC_TESTER/conformance/009.109_POS27_PREDICT_PRD_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 27 PREDICT; canonical engine ID 028; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.110",
+      "path": "009_SEMANTIC_TESTER/conformance/009.110_POS28_WHY_WHY_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 28 WHY; canonical engine ID 029; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.111",
+      "path": "009_SEMANTIC_TESTER/conformance/009.111_POS29_CONCLUDE_CCL_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 29 CONCLUDE; canonical engine ID 030; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.112",
+      "path": "009_SEMANTIC_TESTER/conformance/009.112_POS30_PROVE_PRV_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 30 PROVE; canonical engine ID 008; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.113",
+      "path": "009_SEMANTIC_TESTER/conformance/009.113_POS31_RULE_RUL_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 31 RULE; canonical engine ID 031; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.114",
+      "path": "009_SEMANTIC_TESTER/conformance/009.114_POS32_CHECK_CHK_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 32 CHECK; canonical engine ID 032; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.115",
+      "path": "009_SEMANTIC_TESTER/conformance/009.115_POS33_AGREE_AGR_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 33 AGREE; canonical engine ID 033; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.116",
+      "path": "009_SEMANTIC_TESTER/conformance/009.116_POS34_CLASH_CLS_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 34 CLASH; canonical engine ID 034; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.117",
+      "path": "009_SEMANTIC_TESTER/conformance/009.117_POS35_LOG_LOG_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 35 LOG; canonical engine ID 038; SPINE.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.118",
+      "path": "009_SEMANTIC_TESTER/conformance/009.118_POS36_GROUP_GRP_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 36 GROUP; canonical engine ID 017; ORC.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.119",
+      "path": "009_SEMANTIC_TESTER/conformance/009.119_POS37_INDEX_IDX_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 37 INDEX; canonical engine ID 018; ORC.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.120",
+      "path": "009_SEMANTIC_TESTER/conformance/009.120_POS38_ARRANGE_ARN_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 38 ARRANGE; canonical engine ID 019; ORC.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.121",
+      "path": "009_SEMANTIC_TESTER/conformance/009.121_POS39_KNOW_KNW_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 39 KNOW; canonical engine ID 039; ORC.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.122",
+      "path": "evidence/change_control/CHG-085-item-009-engine-contracts.json",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 CHG-085 owner change-control manifest for the 39 contract and 39 test allocations.",
+      "path_exception": true,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
     }
   ],
   "pending_merge_files": [
