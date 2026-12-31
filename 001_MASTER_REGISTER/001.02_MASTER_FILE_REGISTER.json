@@ -1045,7 +1045,7 @@
       "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
     }
   ],
-  "register_state": "CURRENT_MAIN_REFRESHED_1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0; 235_BLOBS; 106_REFS; 012.27_012.28_009.43_RESERVED_PENDING_OWNER_UPLOAD; CHG085_ITEM009_39_CONTRACTS_AND_39_TESTS_RESERVED_PENDING_ITEM009_PR",
+  "register_state": "CURRENT_MAIN_REFRESHED_1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0; 235_BLOBS; 106_REFS; 012.27_012.28_009.43_RESERVED_PENDING_OWNER_UPLOAD; CHG085_ITEM009_39_CONTRACTS_AND_39_TESTS_RESERVED_PENDING_ITEM009_PR; CHG085_ITEM006_ENGINE_STATUS_COMPANION_006.16_RESERVED_PENDING_OWNER_PR",
   "live_main_snapshot": {
     "branch": "main",
     "commit": "1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0",
@@ -7535,6 +7535,16 @@
       "path_exception": true,
       "change_id": "CHG-085",
       "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "006.16",
+      "path": "evidence/change_control/CHG-085-item-006-engine-progress.json",
+      "owning_item": "006",
+      "owning_branch": "item/006-completion-and-capability",
+      "purpose": "Item006 owner companion: incorporate the user-reported REGISTER baseline and reconcile status of the 39-engine contracts, tests and implementation work.",
+      "path_exception": true,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM006_PR"
     }
   ],
   "pending_merge_files": [
