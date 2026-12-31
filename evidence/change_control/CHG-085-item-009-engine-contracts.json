@@ -52,8 +52,8 @@
       "reason": "No Item005 file is changed by the three-path CHG-085 Item009 tranche; the pre-existing CHG-079 WHY companion is declared in its own active manifest."
     },
     "006": {
-      "status": "NOT_AFFECTED",
-      "reason": "No Item006 file is changed by the three-path CHG-085 Item009 tranche; the pre-existing CHG-079 TODO companion is declared in its own active manifest. The Engine002 report is retained as USER_REPORTED in 009.00."
+      "status": "FOLLOW_UP_PR_REQUIRED",
+      "reason": "Item006 PR #226 records the Engine002 owner-reported baseline, four contract-draft states and remaining 39-engine TODOs; merge/read-back pending."
     },
     "007": {
       "status": "FOLLOW_UP_PR_REQUIRED",
@@ -373,6 +373,12 @@
       "branch": "item/007-prime-runtime-core",
       "head_sha": "630e8a1fecbaa57c509fb9e1a984ed4bab3c0602",
       "purpose": "Merge and read back canonical Item007 project register, engine module IDs 007.10–007.48 and the 39-engine plan."
+    },
+    "006": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/226",
+      "branch": "item/006-completion-and-capability",
+      "head_sha": "a7f7d754c6983c30ec330d39cdc293ba31ded499",
+      "purpose": "Review and merge Item006 project register/master TODO status update, including owner-reported Engine002 baseline and four Item009 draft contracts."
     }
   },
   "fixed_path_companion_items": [],
@@ -389,5 +395,5 @@
     "Implementation files 007.13, 007.26 and 007.28 are planned, not created; conformance test files 009.86, 009.99 and 009.101 are planned, not created.",
     "All user-provided engine design texts were treated as source input, not independently verified local files."
   ],
-  "manifest_readback_note": "Updated the Item001 link to the live branch head at manifest revision time; allocation remains pending PR #216 merge and main read-back."
+  "manifest_readback_note": "Item006 owner-specific follow-up is now PR #226, current branch head a7f7d754c6983c30ec330d39cdc293ba31ded499. Item006 update is separate from this Item009 PR; linked follow-up remains pending merge/read-back."
 }
