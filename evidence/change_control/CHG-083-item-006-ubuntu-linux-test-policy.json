@@ -11,9 +11,7 @@
   "base_commit": "1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0",
   "file_id": "006.15",
   "declared_changed_paths": [
-    "006_COMPLETION_AND_CAPABILITY/006.07_MASTER_TODO_LIST.md",
     "006_COMPLETION_AND_CAPABILITY/006.09_MISSING_INPUTS_REGISTER.csv",
-    "006_COMPLETION_AND_CAPABILITY/006.05_PROJECT_REGISTER.json",
     "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
     "evidence/change_control/CHG-083-item-006-ubuntu-linux-test-policy.json"
   ],
@@ -107,7 +105,9 @@
   ],
   "limitations": [
     "G-19 remains unchanged and is not marked PASS.",
-    "Live GitHub ruleset settings still require owner/admin read-back."
+    "Live GitHub ruleset settings still require owner/admin read-back.",
+    "The later Item006 project-register and master-TODO changes are separately covered by CHG-085; their paths are excluded from this manifest partition to prevent overlapping active manifest coverage.",
+    "The original CHG-083 policy and missing-input changes remain preserved; no source change or historical evidence has been discarded."
   ],
   "owner_exception": "Owner exception to Item002 sections 2/6.1 for WHY/TODO companions only, granted 2026-12-29."
 }

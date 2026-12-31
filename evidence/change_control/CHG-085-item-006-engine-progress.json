@@ -197,5 +197,7 @@
     "Updated engine TODO statuses without promoting any test or production status.",
     "No engine code was created or executed."
   ],
-  "status": "PARTIAL; ITEM006 OWNER COMPANION COMMITTED_PENDING_PR_REVIEW"
+  "status": "PARTIAL; ITEM006 OWNER COMPANION COMMITTED_PENDING_PR_REVIEW",
+  "fixed_path_companion_items": [],
+  "manifest_partition_note": "CHG-083 exclusively covers the CHG-083 policy/missing-input and Item005 WHY companion paths. CHG-085 exclusively covers the current Item006 project-register and master-TODO updates plus this manifest. The two active manifests are disjoint and together cover the exact Item006 branch diff."
 }
