@@ -3,7 +3,7 @@
   "register_file_id": "001.03",
   "rule": "Exactly main plus the seventeen permanent item branches item/000 through item/016. All other refs are source inventory only until every unique file/blob has a final disposition. UNIQUE_WORK branches are never retired.",
   "snapshot": {
-    "captured_at": "2026-12-29T15:28:16.101Z",
+    "captured_at": "2026-12-31T10:06:12Z",
     "observed_branch_count": 106,
     "old_layout_permanent_branch_count": 43,
     "target_permanent_item_branch_count": 17,
@@ -29,7 +29,7 @@
     {
       "item": "001",
       "name": "item/001-master-register",
-      "head_sha": "dbff38d3f8a42b045e5bdf85fd6fc8f35148efb1",
+      "head_sha": "3c155d6d6b5fc9c4c860309cc07e41d35ecf942d",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Global numbering, file/branch registers and old-to-new crosswalk",
@@ -65,7 +65,7 @@
     {
       "item": "005",
       "name": "item/005-change-and-review-control",
-      "head_sha": "69e606c8b1f59795e0df1a3178291fb2a915552c",
+      "head_sha": "81b244950100d8035d0092c240a82fd3c55ee1a1",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "WHY/change register, decisions, review and change evidence",
@@ -83,7 +83,7 @@
     {
       "item": "007",
       "name": "item/007-prime-runtime-core",
-      "head_sha": "1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0",
+      "head_sha": "eedfc7511b726408680c5146295b4c133970f0ec",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Ten-field record model, canonical serialization, dispatcher and engines",
@@ -14108,10 +14108,10 @@
     "branch_count": 106,
     "permanent_item_branch_count": 17,
     "non_target_branch_count": 89,
-    "unique_head_commit_count": 100,
-    "captured_at_utc": "2026-12-31T10:03:13Z",
+    "unique_head_commit_count": 101,
+    "captured_at_utc": "2026-12-31T10:06:12Z",
     "exact_live_api_readback": true,
-    "self_parent_sha": "dbff38d3f8a42b045e5bdf85fd6fc8f35148efb1",
+    "self_parent_sha": "3c155d6d6b5fc9c4c860309cc07e41d35ecf942d",
     "ref_names_and_heads": [
       {
         "name": "archive/source-corpus",
@@ -14127,7 +14127,7 @@
       },
       {
         "name": "item/001-master-register",
-        "head_sha": "dbff38d3f8a42b045e5bdf85fd6fc8f35148efb1"
+        "head_sha": "3c155d6d6b5fc9c4c860309cc07e41d35ecf942d"
       },
       {
         "name": "item/001-master-register-correction",
@@ -14151,7 +14151,7 @@
       },
       {
         "name": "item/005-change-and-review-control",
-        "head_sha": "69e606c8b1f59795e0df1a3178291fb2a915552c"
+        "head_sha": "81b244950100d8035d0092c240a82fd3c55ee1a1"
       },
       {
         "name": "item/005-change-and-review-control-correction",
@@ -14175,7 +14175,7 @@
       },
       {
         "name": "item/007-prime-runtime-core",
-        "head_sha": "1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0"
+        "head_sha": "eedfc7511b726408680c5146295b4c133970f0ec"
       },
       {
         "name": "item/008-arc-orchestrator",
@@ -14542,5 +14542,5 @@
     "exact_owner_branch_readback": true
   },
   "pr_a_branch_readback_note": "Item001 register refresh is on permanent owner branch after normal non-force merge of main; final branch head read back after push.",
-  "live_unique_head_commit_count": 100
+  "live_unique_head_commit_count": 101
 }
