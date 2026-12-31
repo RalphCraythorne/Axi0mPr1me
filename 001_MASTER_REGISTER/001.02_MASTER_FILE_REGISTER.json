@@ -4,13 +4,13 @@
   "version_state": "single canonical target register; no parallel versioned documents",
   "baseline": {
     "branch": "main",
-    "commit": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
-    "tree": "af38349ed0e6c8cf2baa84867b981d757bc50969",
+    "commit": "1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0",
+    "tree": "cb6c6552d240aec760a9a050abd218cb30f0c509",
     "recursive_tree_complete": true,
-    "tree_entry_count": 304,
-    "blob_count": 234,
+    "tree_entry_count": 305,
+    "blob_count": 235,
     "branch_ref_count": 106,
-    "unique_branch_tip_count": 97
+    "unique_branch_tip_count": 100
   },
   "numbering": {
     "main_item": "NNN (000–016)",
@@ -34,7 +34,7 @@
     "fail_on_invalid_owner": true,
     "fail_on_file_path_mismatch": true
   },
-  "source_inventory_status": "Exact main snapshot cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91: 215 blobs; every live blob has a unique target-owner file ID. Physical folder moves, phase2-testonly removal, __init__.py removal and source disposition remain open.",
+  "source_inventory_status": "Current main snapshot 1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0: 235 blobs; all live paths have unique file IDs and current Git blob SHA/size readback. Physical migration, source reconciliation and PRIME runtime qualification remain open.",
   "source_inventory": [
     {
       "source_path": ".github/workflows/phase2-testonly.yml",
@@ -1045,19 +1045,19 @@
       "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
     }
   ],
-  "register_state": "PR1_CANDIDATE_REGISTER_REFRESH; MAIN_CEE6D1_BASELINE_215_BLOBS_AND_104_REFS; MANIFEST_001.18_READBACK; 009.37_RECEIPT_RESERVED; PHASE2_SOURCE_MIGRATION_OPEN",
+  "register_state": "CURRENT_MAIN_REFRESHED_1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0; 235_BLOBS; 106_REFS; 012.27_012.28_009.43_RESERVED_PENDING_OWNER_UPLOAD",
   "live_main_snapshot": {
     "branch": "main",
-    "commit": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
-    "tree_sha": "af38349ed0e6c8cf2baa84867b981d757bc50969",
+    "commit": "1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0",
+    "tree_sha": "cb6c6552d240aec760a9a050abd218cb30f0c509",
     "recursive_tree_complete": true,
-    "tree_entry_count": 304,
-    "blob_count": 234,
-    "main_head_sha": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
+    "tree_entry_count": 305,
+    "blob_count": 235,
+    "main_head_sha": "1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0",
     "branch_ref_count": 106,
-    "unique_branch_tip_count": 97,
-    "captured_at_utc": "2026-12-29T15:28:16.101Z",
-    "readback": "GITHUB TREE AND BRANCH REF READBACK; 234/234 LIVE BLOBS REGISTERED; 001.02 SELF HASH EXCLUDED"
+    "unique_branch_tip_count": 100,
+    "captured_at_utc": "2026-12-31T08:29:20.995Z",
+    "readback": "GITHUB MAIN COMMIT, RECURSIVE TREE AND 106 BRANCH REF READBACK; ALL CURRENT BLOB PATHS/SHA/SIZES RECONCILED; SELF-HASH EXCLUDED"
   },
   "current_tree_files": [
     {
@@ -1625,8 +1625,8 @@
       "file_id": "005.04",
       "owning_item": "005",
       "owning_branch": "item/005-change-and-review-control",
-      "blob_sha": "b6fdda6edad253c4468aec6b2e1bc223c6b5e3b6",
-      "size_bytes": 45722,
+      "blob_sha": "055c4dafc9e960217972d98553a45188f505980c",
+      "size_bytes": 46976,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
@@ -1685,8 +1685,8 @@
     {
       "file_id": "006.07",
       "path": "006_COMPLETION_AND_CAPABILITY/006.07_MASTER_TODO_LIST.md",
-      "blob_sha": "2e59ccd474ab8c8850e2e4f02e152f0318eea553",
-      "size_bytes": 38680,
+      "blob_sha": "8817caebab914da0c4af5a3a4effd5764e356c28",
+      "size_bytes": 39311,
       "owning_item": "006",
       "owning_branch": "item/006-completion-and-capability",
       "status": "CANONICAL_REGISTERED",
@@ -2021,8 +2021,8 @@
       "owning_item": "010",
       "owning_branch": "item/010-evidence-trust-security",
       "purpose": "Synthetic Stage I red-team harness.",
-      "blob_sha": "c8ae1c8abd7494a6b88a2cdce73d47c6cb5449e6",
-      "size_bytes": 13328,
+      "blob_sha": "1c2392d194a1a08d3f4c8193d76e714cb207ca95",
+      "size_bytes": 13351,
       "status": "CANONICAL_REGISTERED",
       "path_exception": false,
       "next_action": "Exact path, Git blob SHA and size read back from main."
@@ -2180,8 +2180,8 @@
       "file_id": "012.13",
       "owning_item": "012",
       "owning_branch": "item/012-input-reasoning-workbench",
-      "blob_sha": "1d5b4a7312bbc809e584438c87c6b9eb0b811f52",
-      "size_bytes": 10842,
+      "blob_sha": "9a28962fbe213d0b82b425b46ff86829502dd50a",
+      "size_bytes": 12070,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "previous_target_file_id": "012.01"
@@ -3042,6 +3042,17 @@
       "path_exception": true
     },
     {
+      "path": "evidence/change_control/CHG-073-item-012.25-stage1-adapter-hardening.json",
+      "file_id": "012.25",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "blob_sha": "f6a63693110c72223cd77accdce37bc6ec05fdf9",
+      "size_bytes": 9900,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path, blob SHA and size read back.",
+      "path_exception": true
+    },
+    {
       "path": "evidence/change_control/CHG-075-item-005-why-register.json",
       "file_id": "005.34",
       "owning_item": "005",
@@ -3394,8 +3405,8 @@
       "file_id": "012.18",
       "owning_item": "012",
       "owning_branch": "item/012-input-reasoning-workbench",
-      "blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
-      "size_bytes": 56389,
+      "blob_sha": "bb8f99b360f393877c3515cf85b28a5a9cf7bfb0",
+      "size_bytes": 58778,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
@@ -3506,8 +3517,8 @@
       "file_id": "009.33",
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
-      "blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
-      "size_bytes": 36508,
+      "blob_sha": "abe24f0649ec68f49391666770972afafa1aa966",
+      "size_bytes": 36510,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
@@ -3524,7 +3535,7 @@
       "path_exception": true
     }
   ],
-  "canonical_file_count": 234,
+  "canonical_file_count": 235,
   "legacy_source_file_count": 162,
   "all_live_blobs_accounted": true,
   "validation": {
@@ -3548,7 +3559,7 @@
     "source_content_reconciliation": "NOT_DONE",
     "init_py_removal": "NOT_DONE",
     "final_ref_readback": "PENDING_PR_BRANCH_COMMIT_READBACK",
-    "next_action": "Merge the Item001 current-main register refresh. Then migrate legacy owner folders and phase2-testonly source, remove all __init__.py files, and implement the Item007 record model under CHG-075.",
+    "next_action": "Upload the reserved benchmark module, Item012 change manifest and Item009 synthetic tests to their permanent owner branches; then record exact blob SHAs and pending PR mappings. The PRIME 39-engine runtime remains NOT_IMPLEMENTED/NOT_TESTED.",
     "fixed_path_ids_match": "PARTIAL; WORKFLOW HEADER AND ITEM015 LEGACY FILENAME UPDATES PENDING",
     "collision_corrections": [
       {
@@ -3624,7 +3635,7 @@
     ],
     "register_self_hash": "EXCLUDED_AND_VERIFIED_BY_GITHUB_TREE_READBACK",
     "target_owner_model": "17_ITEMS_000_TO_016",
-    "pending_register_updates": 0,
+    "pending_register_updates": 3,
     "pending_manifest_file_id": "001.18",
     "item004_pending_pure_move": {
       "old_folder": "004_SOURCE_IMAGE_EVIDENCE",
@@ -3636,10 +3647,10 @@
     "item004_pending_file_map_count": 5,
     "item004_pending_file_map_status": "PENDING_ITEM004_PR_AND_MAIN_READBACK",
     "chg062_manifest_id": "001.12",
-    "snapshot_main_sha": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
-    "snapshot_tree_sha": "af38349ed0e6c8cf2baa84867b981d757bc50969",
-    "snapshot_blob_count": 234,
-    "current_file_records": 234,
+    "snapshot_main_sha": "1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0",
+    "snapshot_tree_sha": "cb6c6552d240aec760a9a050abd218cb30f0c509",
+    "snapshot_blob_count": 235,
+    "current_file_records": 235,
     "unregistered_main_blob_count": 0,
     "stale_current_file_records": 0,
     "stage": "POST_OWNER_MERGES_211_212_213_214; ITEM001_REFRESH_PR_PENDING",
@@ -3661,7 +3672,7 @@
     },
     "candidate_branch_tree_entry_count": 284,
     "branch_ref_count": 106,
-    "unique_branch_tip_count": 97,
+    "unique_branch_tip_count": 100,
     "candidate_branch_ref_count": 104,
     "candidate_branch_unique_tip_count": 92,
     "pr194_post_merge_readback": {
@@ -3709,7 +3720,13 @@
       "item005_modified": true
     },
     "base_main_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
-    "merge_commit": "72491af100e852e8b507f23532000ea15c21794b"
+    "merge_commit": "72491af100e852e8b507f23532000ea15c21794b",
+    "canonical_file_count": 235,
+    "new_reserved_file_ids": [
+      "012.27",
+      "012.28",
+      "009.43"
+    ]
   },
   "fixed_path_exceptions": [
     {
@@ -6228,6 +6245,36 @@
       "change_id": "CHG-084",
       "path_exception": true,
       "status": "RESERVED_PENDING_OWNER_PR"
+    },
+    {
+      "file_id": "012.27",
+      "path": "src/axiompr1me/averitec_blind.py",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "purpose": "Gold-blind AVeriTeC 2023 benchmark boundary: claims-only blind packet, independent prediction/retrieval receipt binding, PRIME MODE 0 ten-field/39-position/41-lifecycle trace validation and pinned official 2023 scorer invocation.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "RESERVED_PENDING_OWNER_PR_012"
+    },
+    {
+      "file_id": "012.28",
+      "path": "evidence/change_control/CHG-073-item-012-averitec-blind-benchmark.json",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "purpose": "Item012 sub-PR change-control manifest for the AVeriTeC gold-blind benchmark boundary.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "RESERVED_PENDING_OWNER_PR_012"
+    },
+    {
+      "file_id": "009.43",
+      "path": "tests/test_averitec_blind_benchmark.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Dedicated synthetic test suite for Item012's gold-blind AVeriTeC benchmark boundary and PRIME MODE 0/39-position evidence contracts.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "RESERVED_PENDING_OWNER_PR_009"
     }
   ],
   "pending_merge_files": [
@@ -6431,8 +6478,8 @@
       "merged_main_commit": "79387d2f3d11d2b7719cd8093f9a8f5bdd881a7c"
     }
   ],
-  "last_change_id": "CHG-078",
-  "last_change_summary": "Reserve owner-specific manifest IDs and record legacy Ubuntu runner 009.42 as a removal candidate pending owner approval; no file deletion. Current-main register snapshot refresh remains pending.",
+  "last_change_id": "CHG-073",
+  "last_change_summary": "Refresh Item001 master file inventory against the exact current main tree; add the previously merged 012.25 manifest; reconcile six stale blob/size rows; reserve 012.27/012.28 and 009.43 for the AVeriTeC gold-blind benchmark sub-PR.",
   "removal_candidates": [
     {
       "file_id": "009.42",
