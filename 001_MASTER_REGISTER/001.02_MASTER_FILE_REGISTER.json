@@ -4,13 +4,13 @@
   "version_state": "single canonical target register; no parallel versioned documents",
   "baseline": {
     "branch": "main",
-    "commit": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
-    "tree": "468ee19e14b6cb7f3ec5d63e9af4a2a5d1721973",
+    "commit": "1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0",
+    "tree": "cb6c6552d240aec760a9a050abd218cb30f0c509",
     "recursive_tree_complete": true,
-    "tree_entry_count": 283,
-    "blob_count": 215,
-    "branch_ref_count": 104,
-    "unique_branch_tip_count": 92
+    "tree_entry_count": 305,
+    "blob_count": 235,
+    "branch_ref_count": 106,
+    "unique_branch_tip_count": 100
   },
   "numbering": {
     "main_item": "NNN (000–016)",
@@ -34,7 +34,7 @@
     "fail_on_invalid_owner": true,
     "fail_on_file_path_mismatch": true
   },
-  "source_inventory_status": "Exact main snapshot cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91: 215 blobs; every live blob has a unique target-owner file ID. Physical folder moves, phase2-testonly removal, __init__.py removal and source disposition remain open.",
+  "source_inventory_status": "Current main snapshot 1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0: 235 blobs; all live paths have unique file IDs and current Git blob SHA/size readback. Physical migration, source reconciliation and PRIME runtime qualification remain open.",
   "source_inventory": [
     {
       "source_path": ".github/workflows/phase2-testonly.yml",
@@ -1045,19 +1045,19 @@
       "source_commit": "d2e1a8eec28e50d6cb8eae6b4d3d1e583f22609a"
     }
   ],
-  "register_state": "PR1_CANDIDATE_REGISTER_REFRESH; MAIN_CEE6D1_BASELINE_215_BLOBS_AND_104_REFS; MANIFEST_001.18_READBACK; 009.37_RECEIPT_RESERVED; PHASE2_SOURCE_MIGRATION_OPEN",
+  "register_state": "CURRENT_MAIN_REFRESHED_1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0; 235_BLOBS; 106_REFS; 012.27_012.28_009.43_RESERVED_PENDING_OWNER_UPLOAD; CHG085_ITEM009_39_CONTRACTS_AND_39_TESTS_RESERVED_PENDING_ITEM009_PR; CHG085_ITEM006_ENGINE_STATUS_COMPANION_006.16_RESERVED_PENDING_OWNER_PR",
   "live_main_snapshot": {
     "branch": "main",
-    "commit": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
-    "tree_sha": "468ee19e14b6cb7f3ec5d63e9af4a2a5d1721973",
+    "commit": "1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0",
+    "tree_sha": "cb6c6552d240aec760a9a050abd218cb30f0c509",
     "recursive_tree_complete": true,
-    "tree_entry_count": 283,
-    "blob_count": 215,
-    "main_head_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
-    "branch_ref_count": 104,
-    "unique_branch_tip_count": 92,
-    "captured_at_utc": "2026-12-29T02:59:57.686Z",
-    "readback": "GITHUB_COMMIT_TREE_AND_RECURSIVE_TREE_READBACK; ALL_215_REGISTER_ROWS_MATCH_PATH_BLOB_SHA_AND_SIZE; SELF_HASH_EXCLUDED"
+    "tree_entry_count": 305,
+    "blob_count": 235,
+    "main_head_sha": "1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0",
+    "branch_ref_count": 106,
+    "unique_branch_tip_count": 100,
+    "captured_at_utc": "2026-12-31T08:29:20.995Z",
+    "readback": "GITHUB MAIN COMMIT, RECURSIVE TREE AND 106 BRANCH REF READBACK; ALL CURRENT BLOB PATHS/SHA/SIZES RECONCILED; SELF-HASH EXCLUDED"
   },
   "current_tree_files": [
     {
@@ -1065,8 +1065,8 @@
       "file_id": "002.09",
       "owning_item": "002",
       "owning_branch": "item/002-project-instructions",
-      "blob_sha": "c40d747dbaa90c44c9c164dc6bbab0f1448679ea",
-      "size_bytes": 3956,
+      "blob_sha": "92874ca71e8a2a91c5d512c0f23e56eee50cb787",
+      "size_bytes": 12169,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
@@ -1094,45 +1094,59 @@
       "path_exception": true
     },
     {
+      "path": ".github/workflows/010.07_STAGE_I_REDTEAM.yml",
+      "file_id": "010.07",
+      "owning_item": "010",
+      "owning_branch": "item/010-evidence-trust-security",
+      "purpose": "Stage I synthetic red-team Actions workflow.",
+      "blob_sha": "53b9a4241792dcd6030b82e52a5a29ca6d0d4859",
+      "size_bytes": 4983,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
       "path": ".github/workflows/averitec-adapter.yml",
       "file_id": "009.34",
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
-      "blob_sha": "a72c4283d8b589c9a06895b87d55c984388e7629",
-      "size_bytes": 22046,
+      "blob_sha": "c8a398ae41b8083afb96647c46a3c389b70e9369",
+      "size_bytes": 24692,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
     },
     {
       "path": ".github/workflows/phase2-testonly.yml",
-      "file_id": "002.29",
+      "file_id": "002.57",
       "owning_item": "002",
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "16532d2874d035dc51eaf5d3d9959bb3adbd3278",
       "size_bytes": 8599,
-      "status": "CANONICAL_REGISTERED",
+      "status": "LIVE_FIXED_PATH_ID_REASSIGNMENT; EMBEDDED_HEADER_UPDATE_PENDING",
       "next_action": "Exact current-main path and Git blob SHA read back.",
-      "path_exception": true
+      "path_exception": true,
+      "legacy_file_id": "002.29"
     },
     {
       "path": ".github/workflows/prime-stest-cross-platform.yml",
-      "file_id": "002.30",
+      "file_id": "002.58",
       "owning_item": "002",
       "owning_branch": "item/002-project-instructions",
       "blob_sha": "5d4c5c9b38a21befa23cdcff99a6dce8cd96d849",
       "size_bytes": 3150,
-      "status": "CANONICAL_REGISTERED",
+      "status": "LIVE_FIXED_PATH_ID_REASSIGNMENT; EMBEDDED_HEADER_UPDATE_PENDING",
       "next_action": "Exact current-main path and Git blob SHA read back.",
-      "path_exception": true
+      "path_exception": true,
+      "legacy_file_id": "002.30"
     },
     {
       "path": ".github/workflows/repository-change-control.yml",
       "file_id": "002.31",
       "owning_item": "002",
       "owning_branch": "item/002-project-instructions",
-      "blob_sha": "0a541e65ba68723702c935546fe67c5115798e75",
-      "size_bytes": 7902,
+      "blob_sha": "d4d3d6df002be4409b3e5ee7ab76f02ce82abcbb",
+      "size_bytes": 9083,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
@@ -1214,8 +1228,8 @@
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
       "blob_sha": null,
-      "size_bytes": 209745,
-      "status": "CANONICAL_REGISTERED",
+      "size_bytes": 226797,
+      "status": "CANONICAL_REGISTERED; SELF_HASH_EXCLUDED",
       "next_action": "Self-reference excluded; verified by remote Git tree.",
       "blob_sha_status": "SELF_HASH_EXCLUDED"
     },
@@ -1224,8 +1238,8 @@
       "file_id": "001.03",
       "owning_item": "001",
       "owning_branch": "item/001-master-register",
-      "blob_sha": "4ad21f1b81936ce7b0add4e4364098422d3600d4",
-      "size_bytes": 618374,
+      "blob_sha": "5b38cb49bf28fc0b70892e8ea9fbd8a01380ac58",
+      "size_bytes": 619198,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
@@ -1254,8 +1268,8 @@
       "file_id": "002.07",
       "owning_item": "002",
       "owning_branch": "item/002-project-instructions",
-      "blob_sha": "f254152b4ef4cb9f5f9db7cf7abd1583e43745db",
-      "size_bytes": 4845,
+      "blob_sha": "8c952d197aa0abdbea7d9350b5933d6af3f77c9a",
+      "size_bytes": 6366,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
@@ -1483,6 +1497,30 @@
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
+      "path": "002_PROJECT_INSTRUCTIONS/002.29_CURRENT_REF_ARCHIVE_SNAPSHOT.json",
+      "file_id": "002.29",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Current branch-head archive snapshot.",
+      "blob_sha": "ae970732e3c165391f4e08d8984fa8e643549aa8",
+      "size_bytes": 25915,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": false,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
+      "path": "002_PROJECT_INSTRUCTIONS/002.30_CURRENT_REF_ARCHIVE_READBACK.json",
+      "file_id": "002.30",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Annotated archive-tag readback.",
+      "blob_sha": "868b1cd74003c448f7ee1f27c8f153d377ca676b",
+      "size_bytes": 28242,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": false,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
       "path": "003_MASTER_SYSTEM_SPECIFICATION/003.00_PROJECT_REGISTER.json",
       "file_id": "003.04",
       "owning_item": "003",
@@ -1577,8 +1615,8 @@
       "file_id": "005.03",
       "owning_item": "005",
       "owning_branch": "item/005-change-and-review-control",
-      "blob_sha": "fe5659b58cd144e27fc5b5e363aaa4771b138a3c",
-      "size_bytes": 1915,
+      "blob_sha": "5bd6bd274d961605856a427c379e6c985acefc12",
+      "size_bytes": 6411,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
@@ -1587,8 +1625,8 @@
       "file_id": "005.04",
       "owning_item": "005",
       "owning_branch": "item/005-change-and-review-control",
-      "blob_sha": "d3ecb991b9f90a1fed8463be1cee7cafefd95ecd",
-      "size_bytes": 40292,
+      "blob_sha": "055c4dafc9e960217972d98553a45188f505980c",
+      "size_bytes": 46976,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
@@ -1597,8 +1635,8 @@
       "file_id": "005.05",
       "owning_item": "005",
       "owning_branch": "item/005-change-and-review-control",
-      "blob_sha": "17af038ae3d2fb05d6ad028fa0c037cf101cbd7f",
-      "size_bytes": 7607,
+      "blob_sha": "980c723168a838c1c4c4bb25d6382063f87a652b",
+      "size_bytes": 9601,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": false
@@ -1619,8 +1657,8 @@
       "file_id": "005.08",
       "owning_item": "005",
       "owning_branch": "item/005-change-and-review-control",
-      "blob_sha": "012daa563e24b3d97424043de679a27df4631cd9",
-      "size_bytes": 140185,
+      "blob_sha": "6abc12e6e16899b887addbfa69b56c018a9808ad",
+      "size_bytes": 148038,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
@@ -1647,8 +1685,8 @@
     {
       "file_id": "006.07",
       "path": "006_COMPLETION_AND_CAPABILITY/006.07_MASTER_TODO_LIST.md",
-      "blob_sha": "2e59ccd474ab8c8850e2e4f02e152f0318eea553",
-      "size_bytes": 38680,
+      "blob_sha": "8817caebab914da0c4af5a3a4effd5764e356c28",
+      "size_bytes": 39311,
       "owning_item": "006",
       "owning_branch": "item/006-completion-and-capability",
       "status": "CANONICAL_REGISTERED",
@@ -1966,12 +2004,48 @@
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
+      "path": "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md",
+      "file_id": "010.04",
+      "owning_item": "010",
+      "owning_branch": "item/010-evidence-trust-security",
+      "purpose": "Stage I threat model and test matrix.",
+      "blob_sha": "eb43bd078ebabcec173384ea94f531666671645d",
+      "size_bytes": 14733,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": false,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
+      "path": "026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py",
+      "file_id": "010.06",
+      "owning_item": "010",
+      "owning_branch": "item/010-evidence-trust-security",
+      "purpose": "Synthetic Stage I red-team harness.",
+      "blob_sha": "1c2392d194a1a08d3f4c8193d76e714cb207ca95",
+      "size_bytes": 13351,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": false,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
+      "path": "026_SECURITY/010.08_STAGE_I_RUN_RECEIPT_INDEX.json",
+      "file_id": "010.08",
+      "owning_item": "010",
+      "owning_branch": "item/010-evidence-trust-security",
+      "purpose": "Stage I run receipt index.",
+      "blob_sha": "f278da64778ead5758ef34eee529dda424bd09d7",
+      "size_bytes": 7612,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": false,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
       "path": "026_SECURITY/026.00_PROJECT_REGISTER.json",
       "file_id": "010.03",
       "owning_item": "010",
       "owning_branch": "item/010-evidence-trust-security",
-      "blob_sha": "c44b7790d71706b8132f39f41b0a6d650c7a6499",
-      "size_bytes": 1235,
+      "blob_sha": "496706f6a0dc61402ccb76523233dc9cc10f49b3",
+      "size_bytes": 3004,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
@@ -2030,10 +2104,22 @@
       "file_id": "015.01",
       "owning_item": "015",
       "owning_branch": "item/015-prime-menu-and-control",
-      "blob_sha": "b7896c20b8a0465782d0b23bae822950e0377ac0",
-      "size_bytes": 1573,
+      "blob_sha": "640954e04f7ff805b24beac3f48da95791b9bd8a",
+      "size_bytes": 2380,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
+    },
+    {
+      "path": "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md",
+      "file_id": "015.06",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "Expanded PRIME menu/ACC/DAGRE standard; legacy 030.01 filename pending normalization.",
+      "blob_sha": "f9daa57f8ff3ade34ed997ffac38e269e2d25a9d",
+      "size_bytes": 58725,
+      "status": "LEGACY_ID_AND_FILENAME_NORMALISATION_PENDING",
+      "path_exception": true,
+      "next_action": "Item015 owner must normalize ID/name without changing the retained content blob."
     },
     {
       "path": "030_PRIME_STEST_SUITE_BOOTSTRAP.ps1",
@@ -2094,8 +2180,8 @@
       "file_id": "012.13",
       "owning_item": "012",
       "owning_branch": "item/012-input-reasoning-workbench",
-      "blob_sha": "1d5b4a7312bbc809e584438c87c6b9eb0b811f52",
-      "size_bytes": 10842,
+      "blob_sha": "9a28962fbe213d0b82b425b46ff86829502dd50a",
+      "size_bytes": 12070,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "previous_target_file_id": "012.01"
@@ -2444,16 +2530,6 @@
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
-      "path": "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
-      "file_id": "015.02",
-      "owning_item": "015",
-      "owning_branch": "item/015-prime-menu-and-control",
-      "blob_sha": "cad52b47952eee3de7b931b66afbe076b30a84a5",
-      "size_bytes": 29947,
-      "status": "CANONICAL_REGISTERED",
-      "next_action": "Exact current-main path and Git blob SHA read back."
-    },
-    {
       "path": "AGENTS.md",
       "file_id": "000.03",
       "owning_item": "000",
@@ -2705,11 +2781,23 @@
       "file_id": "005.07",
       "owning_item": "005",
       "owning_branch": "item/005-change-and-review-control",
-      "blob_sha": "00de2703ec6530e8d602551773bc18c4c91f353f",
-      "size_bytes": 9098,
+      "blob_sha": "1749e78df6093a87f228bcf1e783a8b9e9a6995f",
+      "size_bytes": 10113,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
+    },
+    {
+      "path": "evidence/change_control/CHG-053-item-030-menu-acc-dagre-reconciliation.json",
+      "file_id": "015.07",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "Item015 CHG-053 consolidation manifest.",
+      "blob_sha": "1541a7d4fe336c0cefdc51d4ee12836883e585f1",
+      "size_bytes": 9679,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
     },
     {
       "path": "evidence/change_control/CHG-054-item-002-common-control-consolidation.json",
@@ -2797,6 +2885,18 @@
       "next_action": "Exact current-main path and Git blob SHA read back."
     },
     {
+      "path": "evidence/change_control/CHG-064-item-002-current-ref-archive.json",
+      "file_id": "002.56",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Item002 CHG-064 archive manifest.",
+      "blob_sha": "6d495bf9299fcf9e5d7176f19dcc91583123edf9",
+      "size_bytes": 8598,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
       "file_id": "001.13",
       "path": "evidence/change_control/CHG-065-item-001-live-register-refresh.json",
       "owning_item": "001",
@@ -2862,6 +2962,30 @@
       "path_exception": true
     },
     {
+      "path": "evidence/change_control/CHG-072-item-015-project-program-menus.json",
+      "file_id": "015.05",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "Item015 CHG-072 menu implementation manifest.",
+      "blob_sha": "5a79c4981ea3fcc95612188507601201a69d622d",
+      "size_bytes": 15671,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
+      "path": "evidence/change_control/CHG-073-item-001-register-refresh.json",
+      "file_id": "001.18",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "purpose": "Item001 register refresh manifest.",
+      "blob_sha": "66912656c3e10fb82b3f92dfd1a46c4cc66feb2a",
+      "size_bytes": 8983,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
       "path": "evidence/change_control/CHG-073-item-001-register.json",
       "file_id": "001.17",
       "owning_item": "001",
@@ -2871,6 +2995,18 @@
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
+    },
+    {
+      "path": "evidence/change_control/CHG-073-item-002.55-live-base-validator.json",
+      "file_id": "002.55",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Item002 live-base validator manifest.",
+      "blob_sha": "f56dcba337acc8949f20f04744a647267ebb11a3",
+      "size_bytes": 5838,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
     },
     {
       "path": "evidence/change_control/CHG-073-item-006-owner-authorization.json",
@@ -2888,8 +3024,8 @@
       "file_id": "009.35",
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
-      "blob_sha": "46afa2201cd785e630cd06e2bfa1f6adeac07015",
-      "size_bytes": 16647,
+      "blob_sha": "6332a0a4c2ac00ddc53543e51ac49665f185d6cc",
+      "size_bytes": 18830,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
@@ -2904,6 +3040,53 @@
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
+    },
+    {
+      "path": "evidence/change_control/CHG-073-item-012.25-stage1-adapter-hardening.json",
+      "file_id": "012.25",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "blob_sha": "f6a63693110c72223cd77accdce37bc6ec05fdf9",
+      "size_bytes": 9900,
+      "status": "CANONICAL_REGISTERED",
+      "next_action": "Exact current-main path, blob SHA and size read back.",
+      "path_exception": true
+    },
+    {
+      "path": "evidence/change_control/CHG-075-item-005-why-register.json",
+      "file_id": "005.34",
+      "owning_item": "005",
+      "owning_branch": "item/005-change-and-review-control",
+      "purpose": "Item005 CHG-075 post-merge manifest.",
+      "blob_sha": "92f2406c17ce427e08bd6a4950562958d9ba1951",
+      "size_bytes": 12882,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
+      "path": "evidence/change_control/CHG-076-item-005-allocator-update.json",
+      "file_id": "005.35",
+      "owning_item": "005",
+      "owning_branch": "item/005-change-and-review-control",
+      "purpose": "Item005 CHG-076 allocator manifest.",
+      "blob_sha": "72806fd054989915df41e9a59a7040e75387fe87",
+      "size_bytes": 5395,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
+      "path": "evidence/change_control/CHG-076-item-010-stage-i-plan.json",
+      "file_id": "010.05",
+      "owning_item": "010",
+      "owning_branch": "item/010-evidence-trust-security",
+      "purpose": "Item010 Stage I plan manifest.",
+      "blob_sha": "ae4ab0089c9d544dc8056f4caf62add941e31203",
+      "size_bytes": 11629,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
     },
     {
       "path": "evidence/phase1/PHASE1_PYTEST_LOG.txt",
@@ -3014,6 +3197,42 @@
       "size_bytes": 13832,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back."
+    },
+    {
+      "path": "menu_router_tests/menu/009.41_RUN_MENU_TESTS.ps1",
+      "file_id": "009.41",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Windows menu runner.",
+      "blob_sha": "9e126a2d3f4c35c573c9c70f3b4b1a11c0508204",
+      "size_bytes": 18421,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": false,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
+      "path": "menu_router_tests/menu/009.42_RUN_MENU_TESTS.sh",
+      "file_id": "009.42",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Ubuntu menu runner.",
+      "blob_sha": "fe0dcd30fbabae6abc2b43ff722f746ac0e9c256",
+      "size_bytes": 13800,
+      "status": "REMOVAL_CANDIDATE_OWNER_APPROVAL_PENDING",
+      "path_exception": false,
+      "next_action": "Retain file during this sweep. Owner approval is required before deletion; if approved, update Item001 current_tree_files, blob count and register snapshot in the deletion PR."
+    },
+    {
+      "path": "menu_router_tests/menu/test_menu.py",
+      "file_id": "009.40",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Menu conformance test module.",
+      "blob_sha": "b8e21a686806c2d501fef1e40e7b141d355c6d7e",
+      "size_bytes": 13306,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
     },
     {
       "path": "menu_router_tests/router/test_router.py",
@@ -3186,8 +3405,8 @@
       "file_id": "012.18",
       "owning_item": "012",
       "owning_branch": "item/012-input-reasoning-workbench",
-      "blob_sha": "435a6ae295d0c2ed539e0881db90d4309c4499d5",
-      "size_bytes": 56389,
+      "blob_sha": "bb8f99b360f393877c3515cf85b28a5a9cf7bfb0",
+      "size_bytes": 58778,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
@@ -3197,8 +3416,8 @@
       "file_id": "012.04",
       "owning_item": "012",
       "owning_branch": "item/012-input-reasoning-workbench",
-      "blob_sha": "1085a1bd2f8848716f65d000ee6c2b5dd8d98729",
-      "size_bytes": 3460,
+      "blob_sha": "0525dfd68cada77b15b6ac2b60775e65e9e4cc0b",
+      "size_bytes": 5257,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
@@ -3235,6 +3454,30 @@
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
+    },
+    {
+      "path": "src/axiompr1me/menus/program_menu.py",
+      "file_id": "015.04",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "Program Menu Python module.",
+      "blob_sha": "971968bacf15d9d3d313b1b1045ffdcddd0007c5",
+      "size_bytes": 8659,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
+    },
+    {
+      "path": "src/axiompr1me/menus/project_menu.py",
+      "file_id": "015.03",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "Project Menu Python module.",
+      "blob_sha": "4a6f65a71252861691fdda3a99ef46f3a5a68448",
+      "size_bytes": 2413,
+      "status": "CANONICAL_REGISTERED",
+      "path_exception": true,
+      "next_action": "Exact path, Git blob SHA and size read back from main."
     },
     {
       "path": "src/axiompr1me/profile.py",
@@ -3274,8 +3517,8 @@
       "file_id": "009.33",
       "owning_item": "009",
       "owning_branch": "item/009-semantic-tester",
-      "blob_sha": "8557193622a4400d405e72173c5cfb7149bf2fee",
-      "size_bytes": 36508,
+      "blob_sha": "abe24f0649ec68f49391666770972afafa1aa966",
+      "size_bytes": 36510,
       "status": "CANONICAL_REGISTERED",
       "next_action": "Exact current-main path and Git blob SHA read back.",
       "path_exception": true
@@ -3292,7 +3535,7 @@
       "path_exception": true
     }
   ],
-  "canonical_file_count": 215,
+  "canonical_file_count": 235,
   "legacy_source_file_count": 162,
   "all_live_blobs_accounted": true,
   "validation": {
@@ -3315,9 +3558,9 @@
     "physical_filename_normalisation": "NOT_DONE",
     "source_content_reconciliation": "NOT_DONE",
     "init_py_removal": "NOT_DONE",
-    "final_ref_readback": "NOT_DONE",
-    "next_action": "Merge the Item001 current-main register refresh. Then migrate legacy owner folders and phase2-testonly source, remove all __init__.py files, and implement the Item007 record model under CHG-075.",
-    "fixed_path_ids_match": true,
+    "final_ref_readback": "PENDING_PR_BRANCH_COMMIT_READBACK",
+    "next_action": "Upload the reserved benchmark module, Item012 change manifest and Item009 synthetic tests to their permanent owner branches; then record exact blob SHAs and pending PR mappings. The PRIME 39-engine runtime remains NOT_IMPLEMENTED/NOT_TESTED.",
+    "fixed_path_ids_match": "PARTIAL; WORKFLOW HEADER AND ITEM015 LEGACY FILENAME UPDATES PENDING",
     "collision_corrections": [
       {
         "path": "002_PROJECT_INSTRUCTIONS/002.02_WINDOWS_EXECUTION_RULES.md",
@@ -3373,11 +3616,26 @@
         "path": "phase2-testonly/tests/test_phase2.py",
         "from": "009.02",
         "to": "009.29"
+      },
+      {
+        "path": ".github/workflows/phase2-testonly.yml",
+        "from": "002.29",
+        "to": "002.57"
+      },
+      {
+        "path": ".github/workflows/prime-stest-cross-platform.yml",
+        "from": "002.30",
+        "to": "002.58"
+      },
+      {
+        "path": "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md",
+        "from": "030.01",
+        "to": "015.06"
       }
     ],
-    "register_self_hash": "EXCLUDED_AND_VERIFIED_BY_REMOTE_TREE",
+    "register_self_hash": "EXCLUDED_AND_VERIFIED_BY_GITHUB_TREE_READBACK",
     "target_owner_model": "17_ITEMS_000_TO_016",
-    "pending_register_updates": 1,
+    "pending_register_updates": 3,
     "pending_manifest_file_id": "001.18",
     "item004_pending_pure_move": {
       "old_folder": "004_SOURCE_IMAGE_EVIDENCE",
@@ -3389,23 +3647,23 @@
     "item004_pending_file_map_count": 5,
     "item004_pending_file_map_status": "PENDING_ITEM004_PR_AND_MAIN_READBACK",
     "chg062_manifest_id": "001.12",
-    "snapshot_main_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
-    "snapshot_tree_sha": "468ee19e14b6cb7f3ec5d63e9af4a2a5d1721973",
-    "snapshot_blob_count": 215,
-    "current_file_records": 215,
+    "snapshot_main_sha": "1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0",
+    "snapshot_tree_sha": "cb6c6552d240aec760a9a050abd218cb30f0c509",
+    "snapshot_blob_count": 235,
+    "current_file_records": 235,
     "unregistered_main_blob_count": 0,
     "stale_current_file_records": 0,
-    "stage": "POST_CHG073_MAIN_REGISTER_REFRESH_PENDING_PR206",
-    "pending_new_manifest": "CHG-073 / 001.18; Item001 current-main register refresh",
+    "stage": "POST_OWNER_MERGES_211_212_213_214; ITEM001_REFRESH_PR_PENDING",
+    "pending_new_manifest": "CHG-073 / 001.18",
     "pending_merge_file_count": 0,
-    "live_main_baseline": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+    "live_main_baseline": "fa0dbd25131459b09900f4fa41e2bf349cedbfb1",
     "pending_item001_manifest_blob_sha": "66912656c3e10fb82b3f92dfd1a46c4cc66feb2a",
     "pending_item001_manifest_size_bytes": 8983,
     "main_baseline": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
     "baseline_main_sha": "e1c31035b8af897f33ab5953052f0c086e1020a4",
-    "base_main_blob_count": 215,
+    "base_main_blob_count": 234,
     "candidate_branch_blob_count": 216,
-    "item005": "UNCHANGED",
+    "item005": "UNCHANGED_IN_THIS_PR",
     "change_id_allocation": {
       "PR_A": "CHG-069",
       "PR_B": "CHG-070",
@@ -3413,8 +3671,8 @@
       "allocator_pr": 189
     },
     "candidate_branch_tree_entry_count": 284,
-    "branch_ref_count": 104,
-    "unique_branch_tip_count": 92,
+    "branch_ref_count": 106,
+    "unique_branch_tip_count": 100,
     "candidate_branch_ref_count": 104,
     "candidate_branch_unique_tip_count": 92,
     "pr194_post_merge_readback": {
@@ -3461,7 +3719,14 @@
       "allocator_pr": 189,
       "item005_modified": true
     },
-    "base_main_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91"
+    "base_main_sha": "cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91",
+    "merge_commit": "72491af100e852e8b507f23532000ea15c21794b",
+    "canonical_file_count": 235,
+    "new_reserved_file_ids": [
+      "012.27",
+      "012.28",
+      "009.43"
+    ]
   },
   "fixed_path_exceptions": [
     {
@@ -3507,16 +3772,16 @@
       "reason": "GitHub Actions fixed path"
     },
     {
-      "file_id": "002.29",
+      "file_id": "002.57",
       "path": ".github/workflows/phase2-testonly.yml",
       "owning_item": "002",
-      "reason": "GitHub Actions fixed path"
+      "reason": "GitHub Actions fixed path; owner header update pending after ID collision correction."
     },
     {
-      "file_id": "002.30",
+      "file_id": "002.58",
       "path": ".github/workflows/prime-stest-cross-platform.yml",
       "owning_item": "002",
-      "reason": "GitHub Actions fixed path"
+      "reason": "GitHub Actions fixed path; owner header update pending after ID collision correction."
     },
     {
       "file_id": "002.31",
@@ -3666,7 +3931,73 @@
       "file_id": "001.18",
       "path": "evidence/change_control/CHG-073-item-001-register-refresh.json",
       "owning_item": "001",
-      "reason": "Fixed-path change-control manifest."
+      "reason": "Item001 fixed-path manifest."
+    },
+    {
+      "file_id": "010.07",
+      "path": ".github/workflows/010.07_STAGE_I_REDTEAM.yml",
+      "owning_item": "010",
+      "reason": "GitHub Actions fixed path."
+    },
+    {
+      "file_id": "015.07",
+      "path": "evidence/change_control/CHG-053-item-030-menu-acc-dagre-reconciliation.json",
+      "owning_item": "015",
+      "reason": "Item015 fixed-path manifest."
+    },
+    {
+      "file_id": "002.56",
+      "path": "evidence/change_control/CHG-064-item-002-current-ref-archive.json",
+      "owning_item": "002",
+      "reason": "Item002 fixed-path manifest."
+    },
+    {
+      "file_id": "015.05",
+      "path": "evidence/change_control/CHG-072-item-015-project-program-menus.json",
+      "owning_item": "015",
+      "reason": "Item015 fixed-path manifest."
+    },
+    {
+      "file_id": "002.55",
+      "path": "evidence/change_control/CHG-073-item-002.55-live-base-validator.json",
+      "owning_item": "002",
+      "reason": "Item002 fixed-path manifest."
+    },
+    {
+      "file_id": "005.34",
+      "path": "evidence/change_control/CHG-075-item-005-why-register.json",
+      "owning_item": "005",
+      "reason": "Item005 fixed-path manifest."
+    },
+    {
+      "file_id": "005.35",
+      "path": "evidence/change_control/CHG-076-item-005-allocator-update.json",
+      "owning_item": "005",
+      "reason": "Item005 fixed-path manifest."
+    },
+    {
+      "file_id": "010.05",
+      "path": "evidence/change_control/CHG-076-item-010-stage-i-plan.json",
+      "owning_item": "010",
+      "reason": "Item010 fixed-path manifest."
+    },
+    {
+      "file_id": "015.04",
+      "path": "src/axiompr1me/menus/program_menu.py",
+      "owning_item": "015",
+      "reason": "Importable module."
+    },
+    {
+      "file_id": "015.03",
+      "path": "src/axiompr1me/menus/project_menu.py",
+      "owning_item": "015",
+      "reason": "Importable module."
+    },
+    {
+      "file_id": "009.40",
+      "path": "menu_router_tests/menu/test_menu.py",
+      "owning_item": "009",
+      "reason": "Explicit test module."
     }
   ],
   "canonical_and_source_file_ids_assigned": false,
@@ -3734,6 +4065,13 @@
       "change_id": "CHG-050",
       "retired_in_pr": 189,
       "status": "RETIRED_MAIN_READBACK_VERIFIED"
+    },
+    {
+      "file_id": "015.02",
+      "old_path": "051_PRIME_MENU_ARCHITECTURE_AND_ROUTING_STANDARD.md",
+      "old_blob_sha": "cad52b47952eee3de7b931b66afbe076b30a84a5",
+      "disposition": "RETIRED_NEVER_REUSE; CHG-053 removed superseded root-level standard after exact line comparison; current expanded standard is separately registered as Item015.06.",
+      "retired_in_change": "CHG-053"
     }
   ],
   "file_id_owner_reassignments": [
@@ -4808,6 +5146,30 @@
       "new_file_id": "009.01",
       "old_owner": "033",
       "new_owner": "009"
+    },
+    {
+      "path": ".github/workflows/phase2-testonly.yml",
+      "old_file_id": "002.29",
+      "new_file_id": "002.57",
+      "old_owner": "002",
+      "new_owner": "002",
+      "reason": "002.29 now identifies Item002 archive snapshot JSON; workflow allocated next free Item002 ID; header update remains pending."
+    },
+    {
+      "path": ".github/workflows/prime-stest-cross-platform.yml",
+      "old_file_id": "002.30",
+      "new_file_id": "002.58",
+      "old_owner": "002",
+      "new_owner": "002",
+      "reason": "002.30 now identifies Item002 archive readback JSON; workflow allocated next free Item002 ID; header update remains pending."
+    },
+    {
+      "path": "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md",
+      "old_file_id": "030.01",
+      "new_file_id": "015.06",
+      "old_owner": "030",
+      "new_owner": "015",
+      "reason": "Old Item030 mapped to new Item015; 015.02 retired, 015.03-.05 assigned; 015.06 allocated to expanded standard pending filename/header normalization."
     }
   ],
   "pending_merge_updates": [
@@ -5187,6 +5549,50 @@
       "candidate_blob_sha": null,
       "size_bytes": null,
       "status": "RESERVED_PENDING_RECEIPT_PR"
+    },
+    {
+      "file_id": "007.00",
+      "path": "007_PRIME_RUNTIME_CORE/007.00_PROJECT_REGISTER.json",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "source_branch": "item/007-prime-runtime-core",
+      "old_main_path": "007_APPLICATION_CORE/007.00_PROJECT_REGISTER.json",
+      "old_main_blob_sha": "55db2ac6abb5d80e526a724d6591674390f98652",
+      "candidate_blob_sha": "9f6425a12df07de90e00a7a8cb6529f4531382f1",
+      "size_bytes": 16782,
+      "status": "PENDING_CHG085_ITEM007_PR_MOVE"
+    },
+    {
+      "file_id": "007.03",
+      "path": "007_PRIME_RUNTIME_CORE/007.03_ENGINES_PROJECT_REGISTER.json",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "source_branch": "item/007-prime-runtime-core",
+      "old_main_path": "011_ENGINES/011.00_PROJECT_REGISTER.json",
+      "old_main_blob_sha": "3229f593d9c447406675fc78b54d46856600a8b6",
+      "candidate_blob_sha": "2d7ccc6651882e7408e1937d2f5101c7600a84ac",
+      "size_bytes": 15308,
+      "status": "PENDING_CHG085_ITEM007_PR_MOVE"
+    },
+    {
+      "file_id": "007.49",
+      "path": "evidence/change_control/CHG-085-item-007-39-engine-plan.json",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "source_branch": "item/007-prime-runtime-core",
+      "candidate_blob_sha": "793e4489cdd7581691fc6a557387b8d27b9784fe",
+      "size_bytes": 9175,
+      "status": "PENDING_CHG085_ITEM007_PR"
+    },
+    {
+      "file_id": "007.50",
+      "path": "007_PRIME_RUNTIME_CORE/007.50_39_ENGINE_IMPLEMENTATION_PLAN.md",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "source_branch": "item/007-prime-runtime-core",
+      "candidate_blob_sha": "83dd134a6e0a1c5d70f0eebf708fea5525622ab0",
+      "size_bytes": 5533,
+      "status": "PENDING_CHG085_ITEM007_PR"
     }
   ],
   "reserved_file_allocations": [
@@ -5575,6 +5981,1570 @@
       "path_exception": true,
       "change_id": "CHG-073",
       "status": "RESERVED_PENDING_RECEIPT_PR"
+    },
+    {
+      "file_id": "010.07",
+      "path": ".github/workflows/010.07_STAGE_I_REDTEAM.yml",
+      "owning_item": "010",
+      "owning_branch": "item/010-evidence-trust-security",
+      "purpose": "Stage I synthetic red-team Actions workflow.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "53b9a4241792dcd6030b82e52a5a29ca6d0d4859",
+      "size_bytes": 4983
+    },
+    {
+      "file_id": "002.29",
+      "path": "002_PROJECT_INSTRUCTIONS/002.29_CURRENT_REF_ARCHIVE_SNAPSHOT.json",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Current branch-head archive snapshot.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "ae970732e3c165391f4e08d8984fa8e643549aa8",
+      "size_bytes": 25915
+    },
+    {
+      "file_id": "002.30",
+      "path": "002_PROJECT_INSTRUCTIONS/002.30_CURRENT_REF_ARCHIVE_READBACK.json",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Annotated archive-tag readback.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "868b1cd74003c448f7ee1f27c8f153d377ca676b",
+      "size_bytes": 28242
+    },
+    {
+      "file_id": "010.04",
+      "path": "026_SECURITY/010.04_STAGE_I_THREAT_MODEL_AND_TEST_MATRIX.md",
+      "owning_item": "010",
+      "owning_branch": "item/010-evidence-trust-security",
+      "purpose": "Stage I threat model and test matrix.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "eb43bd078ebabcec173384ea94f531666671645d",
+      "size_bytes": 14733
+    },
+    {
+      "file_id": "010.06",
+      "path": "026_SECURITY/010.06_STAGE_I_REDTEAM_TESTS.py",
+      "owning_item": "010",
+      "owning_branch": "item/010-evidence-trust-security",
+      "purpose": "Synthetic Stage I red-team harness.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "c8ae1c8abd7494a6b88a2cdce73d47c6cb5449e6",
+      "size_bytes": 13328
+    },
+    {
+      "file_id": "010.08",
+      "path": "026_SECURITY/010.08_STAGE_I_RUN_RECEIPT_INDEX.json",
+      "owning_item": "010",
+      "owning_branch": "item/010-evidence-trust-security",
+      "purpose": "Stage I run receipt index.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "f278da64778ead5758ef34eee529dda424bd09d7",
+      "size_bytes": 7612
+    },
+    {
+      "file_id": "015.06",
+      "path": "030_MENU_ACC_AND_DAGRE/030.01_MENU_ROUTING_AND_ACC_DAGRE_STANDARD.md",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "Expanded PRIME menu/ACC/DAGRE standard; legacy 030.01 filename pending normalization.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "f9daa57f8ff3ade34ed997ffac38e269e2d25a9d",
+      "size_bytes": 58725
+    },
+    {
+      "file_id": "015.07",
+      "path": "evidence/change_control/CHG-053-item-030-menu-acc-dagre-reconciliation.json",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "Item015 CHG-053 consolidation manifest.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "1541a7d4fe336c0cefdc51d4ee12836883e585f1",
+      "size_bytes": 9679
+    },
+    {
+      "file_id": "002.56",
+      "path": "evidence/change_control/CHG-064-item-002-current-ref-archive.json",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Item002 CHG-064 archive manifest.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "6d495bf9299fcf9e5d7176f19dcc91583123edf9",
+      "size_bytes": 8598
+    },
+    {
+      "file_id": "015.05",
+      "path": "evidence/change_control/CHG-072-item-015-project-program-menus.json",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "Item015 CHG-072 menu implementation manifest.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "5a79c4981ea3fcc95612188507601201a69d622d",
+      "size_bytes": 15671
+    },
+    {
+      "file_id": "002.55",
+      "path": "evidence/change_control/CHG-073-item-002.55-live-base-validator.json",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Item002 live-base validator manifest.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "f56dcba337acc8949f20f04744a647267ebb11a3",
+      "size_bytes": 5838
+    },
+    {
+      "file_id": "005.34",
+      "path": "evidence/change_control/CHG-075-item-005-why-register.json",
+      "owning_item": "005",
+      "owning_branch": "item/005-change-and-review-control",
+      "purpose": "Item005 CHG-075 post-merge manifest.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "92f2406c17ce427e08bd6a4950562958d9ba1951",
+      "size_bytes": 12882
+    },
+    {
+      "file_id": "005.35",
+      "path": "evidence/change_control/CHG-076-item-005-allocator-update.json",
+      "owning_item": "005",
+      "owning_branch": "item/005-change-and-review-control",
+      "purpose": "Item005 CHG-076 allocator manifest.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "72806fd054989915df41e9a59a7040e75387fe87",
+      "size_bytes": 5395
+    },
+    {
+      "file_id": "010.05",
+      "path": "evidence/change_control/CHG-076-item-010-stage-i-plan.json",
+      "owning_item": "010",
+      "owning_branch": "item/010-evidence-trust-security",
+      "purpose": "Item010 Stage I plan manifest.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "ae4ab0089c9d544dc8056f4caf62add941e31203",
+      "size_bytes": 11629
+    },
+    {
+      "file_id": "009.41",
+      "path": "menu_router_tests/menu/009.41_RUN_MENU_TESTS.ps1",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Windows menu runner.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "9e126a2d3f4c35c573c9c70f3b4b1a11c0508204",
+      "size_bytes": 18421
+    },
+    {
+      "file_id": "009.42",
+      "path": "menu_router_tests/menu/009.42_RUN_MENU_TESTS.sh",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Ubuntu menu runner.",
+      "path_exception": false,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "fe0dcd30fbabae6abc2b43ff722f746ac0e9c256",
+      "size_bytes": 13800
+    },
+    {
+      "file_id": "009.40",
+      "path": "menu_router_tests/menu/test_menu.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Menu conformance test module.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "b8e21a686806c2d501fef1e40e7b141d355c6d7e",
+      "size_bytes": 13306
+    },
+    {
+      "file_id": "015.04",
+      "path": "src/axiompr1me/menus/program_menu.py",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "Program Menu Python module.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "971968bacf15d9d3d313b1b1045ffdcddd0007c5",
+      "size_bytes": 8659
+    },
+    {
+      "file_id": "015.03",
+      "path": "src/axiompr1me/menus/project_menu.py",
+      "owning_item": "015",
+      "owning_branch": "item/015-prime-menu-and-control",
+      "purpose": "Project Menu Python module.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "CURRENT_MAIN_READBACK_VERIFIED",
+      "blob_sha": "4a6f65a71252861691fdda3a99ef46f3a5a68448",
+      "size_bytes": 2413
+    },
+    {
+      "file_id": "005.36",
+      "path": "evidence/change_control/CHG-077-item-005-ubuntu-linux-test-disposition.json",
+      "owning_item": "005",
+      "owning_branch": "item/005-change-and-review-control",
+      "purpose": "Owner-specific change manifest for CHG-077.",
+      "change_id": "CHG-077",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_OWNER_PR"
+    },
+    {
+      "file_id": "001.19",
+      "path": "evidence/change_control/CHG-078-item-001-platform-test-disposition.json",
+      "owning_item": "001",
+      "owning_branch": "item/001-master-register",
+      "purpose": "Owner-specific change manifest for CHG-078.",
+      "change_id": "CHG-078",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_OWNER_PR"
+    },
+    {
+      "file_id": "009.38",
+      "path": "evidence/change_control/CHG-079-item-009-platform-test-disposition.json",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Owner-specific change manifest for CHG-079.",
+      "change_id": "CHG-079",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_OWNER_PR"
+    },
+    {
+      "file_id": "012.26",
+      "path": "evidence/change_control/CHG-080-item-012-downloader-platform-disposition.json",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "purpose": "CHG-080 owner-specific Item012 platform-disposition manifest; PR #223.",
+      "change_id": "CHG-080",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_OWNER_PR_223"
+    },
+    {
+      "file_id": "002.57",
+      "path": "evidence/change_control/CHG-081-item-002-windows-only-test-runners.json",
+      "owning_item": "002",
+      "owning_branch": "item/002-project-instructions",
+      "purpose": "Owner-specific change manifest for CHG-081.",
+      "change_id": "CHG-081",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_OWNER_PR"
+    },
+    {
+      "file_id": "000.07",
+      "path": "evidence/change_control/CHG-082-item-000-platform-test-disposition.json",
+      "owning_item": "000",
+      "owning_branch": "item/000-project-foundation",
+      "purpose": "Owner-specific change manifest for CHG-082.",
+      "change_id": "CHG-082",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_OWNER_PR"
+    },
+    {
+      "file_id": "006.15",
+      "path": "evidence/change_control/CHG-083-item-006-ubuntu-linux-test-policy.json",
+      "owning_item": "006",
+      "owning_branch": "item/006-completion-and-capability",
+      "purpose": "Owner-specific change manifest for CHG-083.",
+      "change_id": "CHG-083",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_OWNER_PR"
+    },
+    {
+      "file_id": "014.08",
+      "path": "evidence/change_control/CHG-084-item-014-platform-test-plan.json",
+      "owning_item": "014",
+      "owning_branch": "item/014-source-integration-and-migration",
+      "purpose": "Owner-specific change manifest for CHG-084.",
+      "change_id": "CHG-084",
+      "path_exception": true,
+      "status": "RESERVED_PENDING_OWNER_PR"
+    },
+    {
+      "file_id": "012.27",
+      "path": "src/axiompr1me/averitec_blind.py",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "purpose": "Gold-blind AVeriTeC 2023 benchmark boundary: claims-only blind packet, independent prediction/retrieval receipt binding, PRIME MODE 0 ten-field/39-position/41-lifecycle trace validation and pinned official 2023 scorer invocation.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "RESERVED_PENDING_OWNER_PR_012"
+    },
+    {
+      "file_id": "012.28",
+      "path": "evidence/change_control/CHG-073-item-012-averitec-blind-benchmark.json",
+      "owning_item": "012",
+      "owning_branch": "item/012-input-reasoning-workbench",
+      "purpose": "Item012 sub-PR change-control manifest for the AVeriTeC gold-blind benchmark boundary.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "RESERVED_PENDING_OWNER_PR_012"
+    },
+    {
+      "file_id": "009.43",
+      "path": "tests/test_averitec_blind_benchmark.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Dedicated synthetic test suite for Item012's gold-blind AVeriTeC benchmark boundary and PRIME MODE 0/39-position evidence contracts.",
+      "path_exception": true,
+      "change_id": "CHG-073",
+      "status": "RESERVED_PENDING_OWNER_PR_009"
+    },
+    {
+      "file_id": "007.10",
+      "path": "007_PRIME_RUNTIME_CORE/007.10_POS01_RECEIVE_RCV.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 01 RECEIVE; canonical engine ID 001; SPINE; acronym RCV is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.11",
+      "path": "007_PRIME_RUNTIME_CORE/007.11_POS02_REGISTER_REG.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 02 REGISTER; canonical engine ID 002; SPINE; acronym REG is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.12",
+      "path": "007_PRIME_RUNTIME_CORE/007.12_POS03_CONVERT_CNV.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 03 CONVERT; canonical engine ID 003; SPINE; acronym CNV is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.13",
+      "path": "007_PRIME_RUNTIME_CORE/007.13_POS04_SPLIT_SPL.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 04 SPLIT; canonical engine ID 004; SPINE; acronym SPL is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.14",
+      "path": "007_PRIME_RUNTIME_CORE/007.14_POS05_READ_REA.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 05 READ; canonical engine ID 009; SKILL; acronym REA is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.15",
+      "path": "007_PRIME_RUNTIME_CORE/007.15_POS06_WORD_WRD.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 06 WORD; canonical engine ID 013; SKILL; acronym WRD is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.16",
+      "path": "007_PRIME_RUNTIME_CORE/007.16_POS07_DEFINE_DEF.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 07 DEFINE; canonical engine ID 011; SKILL; acronym DEF is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.17",
+      "path": "007_PRIME_RUNTIME_CORE/007.17_POS08_NAME_NAM.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 08 NAME; canonical engine ID 015; SKILL; acronym NAM is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.18",
+      "path": "007_PRIME_RUNTIME_CORE/007.18_POS09_PLACE_PLC.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 09 PLACE; canonical engine ID 010; SKILL; acronym PLC is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.19",
+      "path": "007_PRIME_RUNTIME_CORE/007.19_POS10_PACK_PCK.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 10 PACK; canonical engine ID 014; SPINE; acronym PCK is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.20",
+      "path": "007_PRIME_RUNTIME_CORE/007.20_POS11_ORDER_ORD.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 11 ORDER; canonical engine ID 020; SKILL; acronym ORD is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.21",
+      "path": "007_PRIME_RUNTIME_CORE/007.21_POS12_MAP_MAP.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 12 MAP; canonical engine ID 022; SKILL; acronym MAP is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.22",
+      "path": "007_PRIME_RUNTIME_CORE/007.22_POS13_GRID_GRD.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 13 GRID; canonical engine ID 021; SKILL; acronym GRD is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.23",
+      "path": "007_PRIME_RUNTIME_CORE/007.23_POS14_SEE_SEE.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 14 SEE; canonical engine ID 035; SKILL; acronym SEE is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.24",
+      "path": "007_PRIME_RUNTIME_CORE/007.24_POS15_STATE_STA.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 15 STATE; canonical engine ID 036; SKILL; acronym STA is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.25",
+      "path": "007_PRIME_RUNTIME_CORE/007.25_POS16_ACT_ACT.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 16 ACT; canonical engine ID 037; SKILL; acronym ACT is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.26",
+      "path": "007_PRIME_RUNTIME_CORE/007.26_POS17_TRACE_TRC.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 17 TRACE; canonical engine ID 006; SKILL; acronym TRC is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.27",
+      "path": "007_PRIME_RUNTIME_CORE/007.27_POS18_LINK_LNK.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 18 LINK; canonical engine ID 007; SKILL; acronym LNK is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.28",
+      "path": "007_PRIME_RUNTIME_CORE/007.28_POS19_CHANGE_CHG.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 19 CHANGE; canonical engine ID 005; SKILL; acronym CHG is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.29",
+      "path": "007_PRIME_RUNTIME_CORE/007.29_POS20_SORT_SRT.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 20 SORT; canonical engine ID 016; SKILL; acronym SRT is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.30",
+      "path": "007_PRIME_RUNTIME_CORE/007.30_POS21_COMPARE_CMP.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 21 COMPARE; canonical engine ID 023; SKILL; acronym CMP is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.31",
+      "path": "007_PRIME_RUNTIME_CORE/007.31_POS22_DIFFER_DIF.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 22 DIFFER; canonical engine ID 024; SKILL; acronym DIF is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.32",
+      "path": "007_PRIME_RUNTIME_CORE/007.32_POS23_OPERATE_OPR.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 23 OPERATE; canonical engine ID 012; SKILL; acronym OPR is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.33",
+      "path": "007_PRIME_RUNTIME_CORE/007.33_POS24_CALCULATE_CAL.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 24 CALCULATE; canonical engine ID 027; SKILL; acronym CAL is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.34",
+      "path": "007_PRIME_RUNTIME_CORE/007.34_POS25_DEDUCE_DED.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 25 DEDUCE; canonical engine ID 025; SKILL; acronym DED is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.35",
+      "path": "007_PRIME_RUNTIME_CORE/007.35_POS26_INFER_INF.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 26 INFER; canonical engine ID 026; SKILL; acronym INF is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.36",
+      "path": "007_PRIME_RUNTIME_CORE/007.36_POS27_PREDICT_PRD.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 27 PREDICT; canonical engine ID 028; SKILL; acronym PRD is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.37",
+      "path": "007_PRIME_RUNTIME_CORE/007.37_POS28_WHY_WHY.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 28 WHY; canonical engine ID 029; SKILL; acronym WHY is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.38",
+      "path": "007_PRIME_RUNTIME_CORE/007.38_POS29_CONCLUDE_CCL.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 29 CONCLUDE; canonical engine ID 030; SKILL; acronym CCL is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.39",
+      "path": "007_PRIME_RUNTIME_CORE/007.39_POS30_PROVE_PRV.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 30 PROVE; canonical engine ID 008; SKILL; acronym PRV is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.40",
+      "path": "007_PRIME_RUNTIME_CORE/007.40_POS31_RULE_RUL.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 31 RULE; canonical engine ID 031; SKILL; acronym RUL is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.41",
+      "path": "007_PRIME_RUNTIME_CORE/007.41_POS32_CHECK_CHK.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 32 CHECK; canonical engine ID 032; SKILL; acronym CHK is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.42",
+      "path": "007_PRIME_RUNTIME_CORE/007.42_POS33_AGREE_AGR.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 33 AGREE; canonical engine ID 033; SKILL; acronym AGR is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.43",
+      "path": "007_PRIME_RUNTIME_CORE/007.43_POS34_CLASH_CLS.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 34 CLASH; canonical engine ID 034; SKILL; acronym CLS is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.44",
+      "path": "007_PRIME_RUNTIME_CORE/007.44_POS35_LOG_LOG.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 35 LOG; canonical engine ID 038; SPINE; acronym LOG is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.45",
+      "path": "007_PRIME_RUNTIME_CORE/007.45_POS36_GROUP_GRP.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 36 GROUP; canonical engine ID 017; ORC; acronym GRP is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.46",
+      "path": "007_PRIME_RUNTIME_CORE/007.46_POS37_INDEX_IDX.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 37 INDEX; canonical engine ID 018; ORC; acronym IDX is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.47",
+      "path": "007_PRIME_RUNTIME_CORE/007.47_POS38_ARRANGE_ARN.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 38 ARRANGE; canonical engine ID 019; ORC; acronym ARN is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.48",
+      "path": "007_PRIME_RUNTIME_CORE/007.48_POS39_KNOW_KNW.py",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Position 39 KNOW; canonical engine ID 039; ORC; acronym KNW is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM007_PR"
+    },
+    {
+      "file_id": "007.49",
+      "path": "evidence/change_control/CHG-085-item-007-39-engine-plan.json",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Item007 CHG-085 owner change-control manifest.",
+      "path_exception": true,
+      "change_id": "CHG-085",
+      "status": "PENDING_CHG085_ITEM007_PR",
+      "candidate_blob_sha": "793e4489cdd7581691fc6a557387b8d27b9784fe",
+      "size_bytes": 9175,
+      "source_branch": "item/007-prime-runtime-core"
+    },
+    {
+      "file_id": "007.50",
+      "path": "007_PRIME_RUNTIME_CORE/007.50_39_ENGINE_IMPLEMENTATION_PLAN.md",
+      "owning_item": "007",
+      "owning_branch": "item/007-prime-runtime-core",
+      "purpose": "Normative implementation plan for the 39 separately identified PRIME engine modules.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "PENDING_CHG085_ITEM007_PR",
+      "candidate_blob_sha": "83dd134a6e0a1c5d70f0eebf708fea5525622ab0",
+      "size_bytes": 5533,
+      "source_branch": "item/007-prime-runtime-core"
+    },
+    {
+      "file_id": "009.00",
+      "path": "009_SEMANTIC_TESTER/009.00_PROJECT_REGISTER.json",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Canonical Item009 Semantic Tester project register.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.44",
+      "path": "009_SEMANTIC_TESTER/contracts/009.44_POS01_RECEIVE_RCV_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 01 RECEIVE; canonical engine ID 001; SPINE; acronym RCV is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.45",
+      "path": "009_SEMANTIC_TESTER/contracts/009.45_POS02_REGISTER_REG_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 02 REGISTER; canonical engine ID 002; SPINE; acronym REG is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.46",
+      "path": "009_SEMANTIC_TESTER/contracts/009.46_POS03_CONVERT_CNV_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 03 CONVERT; canonical engine ID 003; SPINE; acronym CNV is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.47",
+      "path": "009_SEMANTIC_TESTER/contracts/009.47_POS04_SPLIT_SPL_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 04 SPLIT; canonical engine ID 004; SPINE; acronym SPL is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.48",
+      "path": "009_SEMANTIC_TESTER/contracts/009.48_POS05_READ_REA_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 05 READ; canonical engine ID 009; SKILL; acronym REA is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.49",
+      "path": "009_SEMANTIC_TESTER/contracts/009.49_POS06_WORD_WRD_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 06 WORD; canonical engine ID 013; SKILL; acronym WRD is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.50",
+      "path": "009_SEMANTIC_TESTER/contracts/009.50_POS07_DEFINE_DEF_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 07 DEFINE; canonical engine ID 011; SKILL; acronym DEF is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.51",
+      "path": "009_SEMANTIC_TESTER/contracts/009.51_POS08_NAME_NAM_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 08 NAME; canonical engine ID 015; SKILL; acronym NAM is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.52",
+      "path": "009_SEMANTIC_TESTER/contracts/009.52_POS09_PLACE_PLC_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 09 PLACE; canonical engine ID 010; SKILL; acronym PLC is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.53",
+      "path": "009_SEMANTIC_TESTER/contracts/009.53_POS10_PACK_PCK_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 10 PACK; canonical engine ID 014; SPINE; acronym PCK is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.54",
+      "path": "009_SEMANTIC_TESTER/contracts/009.54_POS11_ORDER_ORD_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 11 ORDER; canonical engine ID 020; SKILL; acronym ORD is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.55",
+      "path": "009_SEMANTIC_TESTER/contracts/009.55_POS12_MAP_MAP_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 12 MAP; canonical engine ID 022; SKILL; acronym MAP is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.56",
+      "path": "009_SEMANTIC_TESTER/contracts/009.56_POS13_GRID_GRD_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 13 GRID; canonical engine ID 021; SKILL; acronym GRD is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.57",
+      "path": "009_SEMANTIC_TESTER/contracts/009.57_POS14_SEE_SEE_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 14 SEE; canonical engine ID 035; SKILL; acronym SEE is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.58",
+      "path": "009_SEMANTIC_TESTER/contracts/009.58_POS15_STATE_STA_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 15 STATE; canonical engine ID 036; SKILL; acronym STA is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.59",
+      "path": "009_SEMANTIC_TESTER/contracts/009.59_POS16_ACT_ACT_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 16 ACT; canonical engine ID 037; SKILL; acronym ACT is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.60",
+      "path": "009_SEMANTIC_TESTER/contracts/009.60_POS17_TRACE_TRC_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 17 TRACE; canonical engine ID 006; SKILL; acronym TRC is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.61",
+      "path": "009_SEMANTIC_TESTER/contracts/009.61_POS18_LINK_LNK_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 18 LINK; canonical engine ID 007; SKILL; acronym LNK is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.62",
+      "path": "009_SEMANTIC_TESTER/contracts/009.62_POS19_CHANGE_CHG_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 19 CHANGE; canonical engine ID 005; SKILL; acronym CHG is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.63",
+      "path": "009_SEMANTIC_TESTER/contracts/009.63_POS20_SORT_SRT_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 20 SORT; canonical engine ID 016; SKILL; acronym SRT is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.64",
+      "path": "009_SEMANTIC_TESTER/contracts/009.64_POS21_COMPARE_CMP_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 21 COMPARE; canonical engine ID 023; SKILL; acronym CMP is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.65",
+      "path": "009_SEMANTIC_TESTER/contracts/009.65_POS22_DIFFER_DIF_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 22 DIFFER; canonical engine ID 024; SKILL; acronym DIF is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.66",
+      "path": "009_SEMANTIC_TESTER/contracts/009.66_POS23_OPERATE_OPR_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 23 OPERATE; canonical engine ID 012; SKILL; acronym OPR is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.67",
+      "path": "009_SEMANTIC_TESTER/contracts/009.67_POS24_CALCULATE_CAL_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 24 CALCULATE; canonical engine ID 027; SKILL; acronym CAL is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.68",
+      "path": "009_SEMANTIC_TESTER/contracts/009.68_POS25_DEDUCE_DED_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 25 DEDUCE; canonical engine ID 025; SKILL; acronym DED is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.69",
+      "path": "009_SEMANTIC_TESTER/contracts/009.69_POS26_INFER_INF_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 26 INFER; canonical engine ID 026; SKILL; acronym INF is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.70",
+      "path": "009_SEMANTIC_TESTER/contracts/009.70_POS27_PREDICT_PRD_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 27 PREDICT; canonical engine ID 028; SKILL; acronym PRD is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.71",
+      "path": "009_SEMANTIC_TESTER/contracts/009.71_POS28_WHY_WHY_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 28 WHY; canonical engine ID 029; SKILL; acronym WHY is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.72",
+      "path": "009_SEMANTIC_TESTER/contracts/009.72_POS29_CONCLUDE_CCL_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 29 CONCLUDE; canonical engine ID 030; SKILL; acronym CCL is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.73",
+      "path": "009_SEMANTIC_TESTER/contracts/009.73_POS30_PROVE_PRV_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 30 PROVE; canonical engine ID 008; SKILL; acronym PRV is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.74",
+      "path": "009_SEMANTIC_TESTER/contracts/009.74_POS31_RULE_RUL_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 31 RULE; canonical engine ID 031; SKILL; acronym RUL is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.75",
+      "path": "009_SEMANTIC_TESTER/contracts/009.75_POS32_CHECK_CHK_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 32 CHECK; canonical engine ID 032; SKILL; acronym CHK is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.76",
+      "path": "009_SEMANTIC_TESTER/contracts/009.76_POS33_AGREE_AGR_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 33 AGREE; canonical engine ID 033; SKILL; acronym AGR is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.77",
+      "path": "009_SEMANTIC_TESTER/contracts/009.77_POS34_CLASH_CLS_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 34 CLASH; canonical engine ID 034; SKILL; acronym CLS is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.78",
+      "path": "009_SEMANTIC_TESTER/contracts/009.78_POS35_LOG_LOG_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 35 LOG; canonical engine ID 038; SPINE; acronym LOG is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.79",
+      "path": "009_SEMANTIC_TESTER/contracts/009.79_POS36_GROUP_GRP_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 36 GROUP; canonical engine ID 017; ORC; acronym GRP is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.80",
+      "path": "009_SEMANTIC_TESTER/contracts/009.80_POS37_INDEX_IDX_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 37 INDEX; canonical engine ID 018; ORC; acronym IDX is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.81",
+      "path": "009_SEMANTIC_TESTER/contracts/009.81_POS38_ARRANGE_ARN_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 38 ARRANGE; canonical engine ID 019; ORC; acronym ARN is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.82",
+      "path": "009_SEMANTIC_TESTER/contracts/009.82_POS39_KNOW_KNW_CONTRACT.md",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 normative contract for position 39 KNOW; canonical engine ID 039; ORC; acronym KNW is filename alias only.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.83",
+      "path": "009_SEMANTIC_TESTER/conformance/009.83_POS01_RECEIVE_RCV_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 01 RECEIVE; canonical engine ID 001; SPINE.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.84",
+      "path": "009_SEMANTIC_TESTER/conformance/009.84_POS02_REGISTER_REG_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 02 REGISTER; canonical engine ID 002; SPINE.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.85",
+      "path": "009_SEMANTIC_TESTER/conformance/009.85_POS03_CONVERT_CNV_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 03 CONVERT; canonical engine ID 003; SPINE.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.86",
+      "path": "009_SEMANTIC_TESTER/conformance/009.86_POS04_SPLIT_SPL_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 04 SPLIT; canonical engine ID 004; SPINE.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.87",
+      "path": "009_SEMANTIC_TESTER/conformance/009.87_POS05_READ_REA_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 05 READ; canonical engine ID 009; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.88",
+      "path": "009_SEMANTIC_TESTER/conformance/009.88_POS06_WORD_WRD_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 06 WORD; canonical engine ID 013; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.89",
+      "path": "009_SEMANTIC_TESTER/conformance/009.89_POS07_DEFINE_DEF_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 07 DEFINE; canonical engine ID 011; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.90",
+      "path": "009_SEMANTIC_TESTER/conformance/009.90_POS08_NAME_NAM_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 08 NAME; canonical engine ID 015; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.91",
+      "path": "009_SEMANTIC_TESTER/conformance/009.91_POS09_PLACE_PLC_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 09 PLACE; canonical engine ID 010; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.92",
+      "path": "009_SEMANTIC_TESTER/conformance/009.92_POS10_PACK_PCK_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 10 PACK; canonical engine ID 014; SPINE.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.93",
+      "path": "009_SEMANTIC_TESTER/conformance/009.93_POS11_ORDER_ORD_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 11 ORDER; canonical engine ID 020; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.94",
+      "path": "009_SEMANTIC_TESTER/conformance/009.94_POS12_MAP_MAP_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 12 MAP; canonical engine ID 022; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.95",
+      "path": "009_SEMANTIC_TESTER/conformance/009.95_POS13_GRID_GRD_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 13 GRID; canonical engine ID 021; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.96",
+      "path": "009_SEMANTIC_TESTER/conformance/009.96_POS14_SEE_SEE_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 14 SEE; canonical engine ID 035; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.97",
+      "path": "009_SEMANTIC_TESTER/conformance/009.97_POS15_STATE_STA_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 15 STATE; canonical engine ID 036; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.98",
+      "path": "009_SEMANTIC_TESTER/conformance/009.98_POS16_ACT_ACT_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 16 ACT; canonical engine ID 037; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.99",
+      "path": "009_SEMANTIC_TESTER/conformance/009.99_POS17_TRACE_TRC_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 17 TRACE; canonical engine ID 006; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.100",
+      "path": "009_SEMANTIC_TESTER/conformance/009.100_POS18_LINK_LNK_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 18 LINK; canonical engine ID 007; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.101",
+      "path": "009_SEMANTIC_TESTER/conformance/009.101_POS19_CHANGE_CHG_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 19 CHANGE; canonical engine ID 005; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.102",
+      "path": "009_SEMANTIC_TESTER/conformance/009.102_POS20_SORT_SRT_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 20 SORT; canonical engine ID 016; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.103",
+      "path": "009_SEMANTIC_TESTER/conformance/009.103_POS21_COMPARE_CMP_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 21 COMPARE; canonical engine ID 023; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.104",
+      "path": "009_SEMANTIC_TESTER/conformance/009.104_POS22_DIFFER_DIF_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 22 DIFFER; canonical engine ID 024; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.105",
+      "path": "009_SEMANTIC_TESTER/conformance/009.105_POS23_OPERATE_OPR_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 23 OPERATE; canonical engine ID 012; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.106",
+      "path": "009_SEMANTIC_TESTER/conformance/009.106_POS24_CALCULATE_CAL_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 24 CALCULATE; canonical engine ID 027; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.107",
+      "path": "009_SEMANTIC_TESTER/conformance/009.107_POS25_DEDUCE_DED_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 25 DEDUCE; canonical engine ID 025; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.108",
+      "path": "009_SEMANTIC_TESTER/conformance/009.108_POS26_INFER_INF_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 26 INFER; canonical engine ID 026; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.109",
+      "path": "009_SEMANTIC_TESTER/conformance/009.109_POS27_PREDICT_PRD_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 27 PREDICT; canonical engine ID 028; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.110",
+      "path": "009_SEMANTIC_TESTER/conformance/009.110_POS28_WHY_WHY_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 28 WHY; canonical engine ID 029; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.111",
+      "path": "009_SEMANTIC_TESTER/conformance/009.111_POS29_CONCLUDE_CCL_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 29 CONCLUDE; canonical engine ID 030; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.112",
+      "path": "009_SEMANTIC_TESTER/conformance/009.112_POS30_PROVE_PRV_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 30 PROVE; canonical engine ID 008; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.113",
+      "path": "009_SEMANTIC_TESTER/conformance/009.113_POS31_RULE_RUL_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 31 RULE; canonical engine ID 031; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.114",
+      "path": "009_SEMANTIC_TESTER/conformance/009.114_POS32_CHECK_CHK_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 32 CHECK; canonical engine ID 032; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.115",
+      "path": "009_SEMANTIC_TESTER/conformance/009.115_POS33_AGREE_AGR_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 33 AGREE; canonical engine ID 033; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.116",
+      "path": "009_SEMANTIC_TESTER/conformance/009.116_POS34_CLASH_CLS_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 34 CLASH; canonical engine ID 034; SKILL.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.117",
+      "path": "009_SEMANTIC_TESTER/conformance/009.117_POS35_LOG_LOG_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 35 LOG; canonical engine ID 038; SPINE.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.118",
+      "path": "009_SEMANTIC_TESTER/conformance/009.118_POS36_GROUP_GRP_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 36 GROUP; canonical engine ID 017; ORC.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.119",
+      "path": "009_SEMANTIC_TESTER/conformance/009.119_POS37_INDEX_IDX_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 37 INDEX; canonical engine ID 018; ORC.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.120",
+      "path": "009_SEMANTIC_TESTER/conformance/009.120_POS38_ARRANGE_ARN_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 38 ARRANGE; canonical engine ID 019; ORC.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.121",
+      "path": "009_SEMANTIC_TESTER/conformance/009.121_POS39_KNOW_KNW_TEST.py",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 independent conformance test for position 39 KNOW; canonical engine ID 039; ORC.",
+      "path_exception": false,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "009.122",
+      "path": "evidence/change_control/CHG-085-item-009-engine-contracts.json",
+      "owning_item": "009",
+      "owning_branch": "item/009-semantic-tester",
+      "purpose": "Item009 CHG-085 owner change-control manifest for the 39 contract and 39 test allocations.",
+      "path_exception": true,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM009_PR"
+    },
+    {
+      "file_id": "006.16",
+      "path": "evidence/change_control/CHG-085-item-006-engine-progress.json",
+      "owning_item": "006",
+      "owning_branch": "item/006-completion-and-capability",
+      "purpose": "Item006 owner companion: incorporate the user-reported REGISTER baseline and reconcile status of the 39-engine contracts, tests and implementation work.",
+      "path_exception": true,
+      "change_id": "CHG-085",
+      "status": "RESERVED_PENDING_ITEM006_PR"
     }
   ],
   "pending_merge_files": [
@@ -5778,6 +7748,17 @@
       "merged_main_commit": "79387d2f3d11d2b7719cd8093f9a8f5bdd881a7c"
     }
   ],
-  "last_change_id": "CHG-073",
-  "last_change_summary": "Update manifest 001.18 read-back after removing unrelated future follow-ups."
+  "last_change_id": "CHG-085",
+  "last_change_summary": "Reserve Item007 file IDs 007.10–007.48 for the 39 PRIME engine modules, 007.49 for the CHG-085 manifest and 007.50 for the implementation plan; no implementation files created.",
+  "removal_candidates": [
+    {
+      "file_id": "009.42",
+      "path": "menu_router_tests/menu/009.42_RUN_MENU_TESTS.sh",
+      "owning_item": "009",
+      "status": "REMOVAL_CANDIDATE_OWNER_APPROVAL_PENDING",
+      "reason": "Legacy Ubuntu TEST_ONLY runner; Ubuntu: NOT_SUPPORTED by owner decision, not tested.",
+      "deletion": "NOT_AUTHORIZED; retain until explicit owner approval.",
+      "item001_register_impact": "File remains in current_tree_files and current blob count. Any future deletion requires an Item001 register refresh and owner-specific Item009 deletion PR."
+    }
+  ]
 }

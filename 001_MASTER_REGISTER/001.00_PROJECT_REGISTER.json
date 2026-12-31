@@ -14,12 +14,12 @@
     {
       "file_id": "001.02",
       "filename": "001.02_MASTER_FILE_REGISTER.json",
-      "status": "CANDIDATE_PR_A_REGISTER_REFRESH; BASE_MAIN_196_BLOBS"
+      "status": "CANONICAL_REGISTERED; BASE_MAIN_1A2EA8; 235_BLOBS"
     },
     {
       "file_id": "001.03",
       "filename": "001.03_BRANCH_REGISTER.json",
-      "status": "CANDIDATE_PR_A_REGISTER_REFRESH; BASE_MAIN_99_REFS"
+      "status": "CANONICAL_REGISTERED; BASE_MAIN_1A2EA8; 106_REFS"
     },
     {
       "file_id": "001.04",
@@ -67,9 +67,30 @@
       "path": "evidence/change_control/CHG-069-item-001-post-merge-register-reconciliation.json",
       "path_exception": true,
       "status": "PR_A_PENDING_MERGE; CHG_ALLOCATION_PENDING_IN_PR_189"
+    },
+    {
+      "file_id": "001.17",
+      "filename": "CHG-073-item-001-register.json",
+      "path": "evidence/change_control/CHG-073-item-001-register.json",
+      "path_exception": true,
+      "status": "CANONICAL_REGISTERED"
+    },
+    {
+      "file_id": "001.18",
+      "filename": "CHG-073-item-001-register-refresh.json",
+      "path": "evidence/change_control/CHG-073-item-001-register-refresh.json",
+      "path_exception": true,
+      "status": "CANONICAL_REGISTERED; THIS_PR"
+    },
+    {
+      "file_id": "001.19",
+      "filename": "CHG-078-item-001-platform-test-disposition.json",
+      "path": "evidence/change_control/CHG-078-item-001-platform-test-disposition.json",
+      "path_exception": true,
+      "status": "CANONICAL_REGISTERED; THIS_PR"
     }
   ],
-  "status": "17_ITEM_LAYOUT_RETAINED; 196 LIVE BLOBS ON BASE MAIN; 99 BASE MAIN BRANCH REFS; PR_A_REGISTER_REFRESH_CANDIDATE; SOURCE_RECONCILIATION_AND_PHYSICAL_MIGRATION_PENDING",
+  "status": "17_ITEM_LAYOUT; MAIN_1A2EA8; 235_BLOBS; 106_REFS; 50_LEGACY_FILES_PENDING",
   "owner_authority_date": "2026-12-29",
   "target_layout": {
     "main_items": 17,
@@ -79,15 +100,17 @@
     "total_branches_in_final_state": 18,
     "old_interim_43_item_ids": "Retired as live owner IDs; retained in crosswalk only."
   },
-  "last_change": "CHG-069",
-  "last_change_summary": "Reconcile Item001 registers against main after PRs #192/#193; restore project register 001.00, retain numbering standard 001.01, retain CHG-049 as 001.11, retire 001.05 and 001.06 with recorded redirects, correct CHG-062 to 001.12, register CHG-068 as 001.15, and add PR A manifest 001.16. CHG-069/070 allocations remain pending in PR #189; no Item005 file is changed.",
+  "last_change": "CHG-073",
+  "last_change_summary": "Refresh 001.02 and 001.03 against main 1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0 (tree cb6c6552d240aec760a9a050abd218cb30f0c509; 235 blobs; 106 refs; 100 unique branch tips). All 234 non-self main blobs match path, blob SHA and size. Physical migration and 50 legacy source dispositions remain pending.",
   "file_id": "001.00",
   "current_main_baseline": {
-    "commit": "942aedb58c54f0d38fab7de98890c2d73ebfcf72",
-    "tree_sha": "76c8f932eeee6e12504ed795ec2745abb5fa22fa",
-    "blob_count": 196,
-    "branch_ref_count": 99,
-    "readback": "GITHUB_TREE_AND_BRANCH_REF_READBACK"
+    "commit": "1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0",
+    "tree_sha": "cb6c6552d240aec760a9a050abd218cb30f0c509",
+    "blob_count": 235,
+    "tree_entry_count": 305,
+    "branch_ref_count": 106,
+    "unique_branch_tip_count": 100,
+    "readback": "GITHUB_CURRENT_MAIN_COMMIT_RECURSIVE_TREE_AND_BRANCH_REF_READBACK"
   },
   "file_id_dispositions": [
     {
@@ -103,5 +126,5 @@
       "reason": "Owner confirmed the numbering-standard file and filename remain 001.01. References to the prior 001.06 assignment exist; they redirect to the canonical 001.01 record. The earlier 001.01-to-001.06 reassignment is withdrawn."
     }
   ],
-  "last_change_allocation_status": "PENDING_ITEM005_ALLOCATION_IN_PR_189"
+  "last_change_allocation_status": "CHG-073_RETAINED_FROM_PARENT_ITEM012_SET; NO_NEW_CHG_ALLOCATED"
 }
