@@ -29,7 +29,7 @@
     {
       "item": "001",
       "name": "item/001-master-register",
-      "head_sha": "5efee28d931e343e083dd1a56c32bb3166e41335",
+      "head_sha": "5e9a05f9c2a062ead7f39e8833555d3089688e37",
       "protected": false,
       "status": "PERMANENT_TARGET_BRANCH",
       "responsibility": "Global numbering, file/branch registers and old-to-new crosswalk",
@@ -14109,9 +14109,9 @@
     "permanent_item_branch_count": 17,
     "non_target_branch_count": 89,
     "unique_head_commit_count": 101,
-    "captured_at_utc": "2026-12-31T10:08:46Z",
+    "captured_at_utc": "2026-12-31T10:14:59.244Z",
     "exact_live_api_readback": true,
-    "self_parent_sha": "5efee28d931e343e083dd1a56c32bb3166e41335",
+    "self_parent_sha": "5e9a05f9c2a062ead7f39e8833555d3089688e37",
     "ref_names_and_heads": [
       {
         "name": "archive/source-corpus",
@@ -14127,7 +14127,7 @@
       },
       {
         "name": "item/001-master-register",
-        "head_sha": "5efee28d931e343e083dd1a56c32bb3166e41335"
+        "head_sha": "5e9a05f9c2a062ead7f39e8833555d3089688e37"
       },
       {
         "name": "item/001-master-register-correction",
@@ -14541,6 +14541,6 @@
     "archive_tag_reassessment": "NOT_PERFORMED; historical tags preserved; current head archive tags marked NOT_RECHECKED where branch heads changed",
     "exact_owner_branch_readback": true
   },
-  "pr_a_branch_readback_note": "Item001 register refresh is on permanent owner branch after normal non-force merge of main; final branch head read back after push.",
+  "pr_a_branch_readback_note": "Item001 permanent branch head was read back after adding CHG-085 Item009 allocations. This branch-register commit records its parent SHA as the self-head anchor; re-read the resulting remote commit and exact files after update.",
   "live_unique_head_commit_count": 101
 }
