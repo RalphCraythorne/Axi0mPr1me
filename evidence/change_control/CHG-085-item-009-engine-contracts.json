@@ -234,7 +234,7 @@
   },
   "allocation_reconciliation": {
     "item001_branch": "item/001-master-register",
-    "item001_branch_head": "5e9a05f9c2a062ead7f39e8833555d3089688e37",
+    "item001_branch_head": "1dc2d5700dde2967f450fa8527ad76f4cba2597f",
     "item001_pr": 216,
     "item001_pr_state": "OPEN_DRAFT",
     "reserved_ids": {
@@ -365,8 +365,8 @@
     "001": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/216",
       "branch": "item/001-master-register",
-      "head_sha": "9c530508cb06cf8c408a7a720d5af699ff2254b1",
-      "purpose": "Merge and read back Item001 allocation reservations for 009.00 and 009.44–009.122."
+      "head_sha": "1dc2d5700dde2967f450fa8527ad76f4cba2597f",
+      "purpose": "Current live read-back of Item001 permanent branch; contains the pending reservations for 007.10–007.50, 009.00 and 009.44–009.122."
     },
     "007": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/224",
@@ -388,5 +388,6 @@
     "CHANGE position-19 contract remains a proposal and production-blocked because MSSV assigns sequence/order enforcement to ORDER at position 11, while CHANGE creates a candidate at position 19; no approved hand-off exists.",
     "Implementation files 007.13, 007.26 and 007.28 are planned, not created; conformance test files 009.86, 009.99 and 009.101 are planned, not created.",
     "All user-provided engine design texts were treated as source input, not independently verified local files."
-  ]
+  ],
+  "manifest_readback_note": "Updated the Item001 link to the live branch head at manifest revision time; allocation remains pending PR #216 merge and main read-back."
 }
