@@ -97,22 +97,22 @@
     "requirement_map": []
   },
   "validation": {
-    "status": "PARTIAL_MAIN_MOVED_AFTER_REGISTER_SNAPSHOT",
+    "status": "CURRENT_MAIN_REGISTER_READBACK_COMPLETE; EXACT_HEAD_CHANGE_CONTROL_RETEST_PENDING",
     "checks": [
       {
         "name": "main tree",
-        "status": "PARTIAL",
-        "detail": "Historical snapshot fa0dbd25131459b09900f4fa41e2bf349cedbfb1 remains recorded; current main is 1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0 and the register tree refresh is still pending."
+        "status": "PASS",
+        "detail": "Live GitHub read-back: main 1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0; tree cb6c6552d240aec760a9a050abd218cb30f0c509; 305 tree entries; 235 blobs; 106 branch refs; 100 unique branch tips."
       },
       {
         "name": "branch census",
         "status": "PASS",
-        "detail": "106 branch names, 97 unique tips, 17 permanent owner branches."
+        "detail": "Live GitHub read-back: 106 branch refs; 17 permanent target branches; 89 non-target refs; 100 unique branch tips. Exact snapshot and self-parent semantics are recorded in 001.03."
       },
       {
         "name": "file register",
         "status": "PASS",
-        "detail": "234/234 live paths have exact blob SHA/size; Item001.02 self-hash excluded."
+        "detail": "Exact current-main reconciliation: all 234 non-self blob paths match path, Git blob SHA and size; zero missing, stale or mismatched non-self rows. The 001.02 self-reference is excluded from its own blob-SHA comparison."
       },
       {
         "name": "file ID uniqueness",
