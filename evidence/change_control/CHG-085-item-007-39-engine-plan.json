@@ -21,8 +21,8 @@
   ],
   "companion_record_matrix": {
     "001": {
-      "status": "UPDATED_PENDING_PR216_MERGE",
-      "reason": "Reserved 007.10–007.50 on Item001 branch; candidate register merge/read-back remains pending."
+      "status": "FOLLOW_UP_PR_REQUIRED",
+      "reason": "Item001 PR #216 carries the formal 007.10–007.50 reservations and pending file-move mappings."
     },
     "002": {
       "status": "NOT_AFFECTED",
@@ -33,12 +33,12 @@
       "reason": "Ratified MSSV V2.0.0 is referenced byte-for-byte and is not edited."
     },
     "005": {
-      "status": "UPDATED_PENDING_ITEM005_PR",
-      "reason": "CHG-085 allocation and WHY entry added on Item005 permanent branch; main read-back/PR remains pending."
+      "status": "NOT_AFFECTED",
+      "reason": "Item005 allocated CHG-085 on its own permanent branch; no Item005-owned path is changed in this Item007 PR."
     },
     "006": {
-      "status": "FOLLOWUP_REQUIRED",
-      "reason": "Master TODO should be updated by its Item006 owner branch after Item007 PR is established."
+      "status": "NOT_AFFECTED",
+      "reason": "No Item006-owned path or TODO file is changed in this Item007 PR; completion TODO follow-up is separate."
     },
     "007": {
       "status": "UPDATED",
@@ -49,8 +49,8 @@
       "reason": "ARC ORC remains controller above the 39; no ARC implementation changed."
     },
     "009": {
-      "status": "FOLLOWUP_REQUIRED",
-      "reason": "Item009 must reconcile the 39 normative contracts and independent conformance tests to the new 17-item ownership structure."
+      "status": "NOT_AFFECTED",
+      "reason": "Item009 contract/test ownership is identified but no Item009-owned path is changed in this Item007 PR; its register reconciliation is separate."
     },
     "010": {
       "status": "NOT_AFFECTED",
@@ -58,7 +58,7 @@
     },
     "011": {
       "status": "NOT_AFFECTED",
-      "reason": "No data/memory/provenance implementation changed."
+      "reason": "The removed legacy path 011_ENGINES/011.00_PROJECT_REGISTER.json is registered in Item001.02 as file ID 007.03 owned by Item007; the 011 filename prefix is historical, not current ownership."
     },
     "012": {
       "status": "NOT_AFFECTED",
@@ -134,7 +134,7 @@
     "finding": "REASON's large candidate describes ten parent authorities and 39 child capability positions, while explicitly leaving parent-to-child ownership unresolved; it is not proof of conformance to the current canonical 39-engine map."
   },
   "validation": {
-    "status": "PARTIAL_OWNER_REGISTER_AND_PLAN; FIRST_CHANGE_CONTROL_RUN_FAILED_ON_TWO_MISSING_COMPANION_ROWS; CORRECTED_PENDING_RETEST",
+    "status": "PARTIAL_OWNER_REGISTER_AND_PLAN; FIRST_CHANGE_CONTROL_RUNS_FAILED; MANIFEST_MATRIX_AND_LEGACY_IDENTITY_EXCEPTION_CORRECTED_PENDING_RETEST",
     "checks": [
       {
         "name": "39-name/ID/position mapping",
@@ -182,6 +182,11 @@
         "name": "CHG-085 companion matrix completeness",
         "status": "CORRECTED_PENDING_RETEST",
         "detail": "Added explicit NOT_AFFECTED status and reason for Items 000 and 004 after exact-head workflow 52945096486 identified the omissions."
+      },
+      {
+        "name": "Change-control manifest matrix and legacy filename identity",
+        "status": "CORRECTED_PENDING_RETEST",
+        "detail": "Exact-head run 52945229198 identified unsupported pending statuses and legacy filename prefix 011 on the removed path. Statuses now use the validator vocabulary; Item001 is a linked follow-up; legacy 011 prefix is explicitly declared as a fixed-path owner exception because 001.02 assigns the file ID to Item007."
       }
     ]
   },
@@ -196,5 +201,15 @@
     "The Item007 folder migration is partial: legacy register .01, .02 and .04 remain in their old paths; .02 requires Item009 ownership reconciliation.",
     "The Item001 and Item005 register changes are still on their owner branches/PR candidates and have not been merged to main.",
     "No tests were executed; documentation and Git identity checks do not qualify runtime behaviour."
-  ]
+  ],
+  "fixed_path_companion_items": [
+    "011"
+  ],
+  "register_followups": {
+    "001": {
+      "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/216",
+      "branch": "item/001-master-register",
+      "head_sha": "9002ddbda85c4649d5e7529657d0f46063897df5"
+    }
+  }
 }
