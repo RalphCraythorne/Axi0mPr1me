@@ -74,10 +74,17 @@
       "path": "evidence/change_control/CHG-083-item-006-ubuntu-linux-test-policy.json",
       "path_exception": true,
       "status": "CHANGE_CONTROL_MANIFEST"
+    },
+    {
+      "file_id": "006.16",
+      "filename": "CHG-085-item-006-engine-progress.json",
+      "path": "evidence/change_control/CHG-085-item-006-engine-progress.json",
+      "path_exception": true,
+      "status": "CHANGE_CONTROL_MANIFEST_PENDING_PR"
     }
   ],
-  "status": "PARTIAL — OWNER-0004 authorization and current Item001 ownership crosswalk recorded; linked PR and downstream Item007/008 implementation/register work remain open.",
-  "last_change_id": "CHG-073",
+  "status": "PARTIAL — owner-reported Engine002 baseline and current 39-engine implementation/contract/test allocation states recorded; implementations, conformance evidence, ARC integration and production qualification remain open.",
+  "last_change_id": "CHG-085",
   "execution_evidence": {
     "change_id": "CHG-073",
     "workflow_run": 52432101448,
@@ -94,5 +101,16 @@
     "verified1": "NOT_QUALIFIED",
     "production": "NOT_QUALIFIED"
   },
-  "last_change_summary": "Record owner authorization for Stage H and correct runtime/ARC ownership references to the current 17-item register."
+  "last_change_summary": "Record user-reported REGISTER baseline and reconcile Item007/Item009 39-engine allocation and CONVERT position-03 proposal without status promotion.",
+  "engine_status_source": {
+    "evidence_class": "USER_REPORTED_NOT_INDEPENDENTLY_VERIFIED",
+    "received_date": "2026-12-31",
+    "register_implementation": "USER_REPORTED_CREATED",
+    "register_tests": "34/34 PASS USER_REPORTED",
+    "combined_receive_register_tests": "50/50 PASS USER_REPORTED",
+    "runtime_python": "3.13.5 USER_REPORTED",
+    "python_3_11": "NOT_TESTED",
+    "windows": "NOT_TESTED",
+    "production_qualification": "NOT_QUALIFIED"
+  }
 }
