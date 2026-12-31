@@ -1,0 +1,1031 @@
+{
+  "SAY": {
+    "purpose": "Canonical Item009 register for the 39 PRIME position contracts, independent conformance tests and qualification evidence.",
+    "authority": "Axi0mPr1me Item001 numbering standard; ratified MSSV V2.0.0 blob 8a8092832c03beede824cbdabad4cafe354cb560; linked CHG-085 Item007 engine plan.",
+    "mode": 0,
+    "status": "PARTIAL; first position contract proposed; ratification, implementations and independent test execution remain pending.",
+    "do": "Own the normative contract and real-implementation conformance test for each canonical firing position; preserve provenance and qualification status.",
+    "non_goals": "Does not implement engines, dispatch runs, approve production, modify the ratified MSSV or turn user-reported tests into verified evidence."
+  },
+  "item": "009",
+  "file_id": "009.00",
+  "name": "SEMANTIC_TESTER",
+  "branch": "item/009-semantic-tester",
+  "folder": "009_SEMANTIC_TESTER",
+  "canonical_target_path": "009_SEMANTIC_TESTER/009.00_PROJECT_REGISTER.json",
+  "ownership_rule": "Item009 owns normative contracts, independent conformance/integration/security/recovery tests, test harnesses, test evidence, receipts, requirement-to-test traceability and qualification. Item007 owns implementations and dispatcher. Item008 owns ARC lifecycle.",
+  "file_identifier_rule": "009.FF; identities are stable and never reused. Contract/test suffixes identify firing position, not canonical engine ID.",
+  "authority": {
+    "ratified_specification": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+    "specification_version": "V2.0.0",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "normative_sections": [
+      "§2.4",
+      "§3",
+      "§4",
+      "§15",
+      "§17",
+      "§18",
+      "§23"
+    ],
+    "specification_modified": false
+  },
+  "architecture": {
+    "canonical_engine_count": 39,
+    "canonical_positions": "01–39",
+    "groups": {
+      "SPINE": 6,
+      "SKILL": 29,
+      "ORC": 4
+    },
+    "identity_rule": "canonical_engine_id is the permanent engine identity; canonical_step_no is its separate immutable firing position; filename acronym is an alias only.",
+    "lifecycle": "ARC_OPEN + 39 ordered position outcomes + ARC_CLOSE_AND_VERIFY = 41 top-level lifecycle positions for a validly sealed run.",
+    "arc_orc": "Controller above the 39; not a 40th engine."
+  },
+  "canonical_files": [
+    {
+      "file_id": "009.00",
+      "path": "009_SEMANTIC_TESTER/009.00_PROJECT_REGISTER.json",
+      "status": "THIS_CHANGE"
+    },
+    {
+      "file_id": "009.46",
+      "path": "009_SEMANTIC_TESTER/contracts/009.46_POS03_CONVERT_CNV_CONTRACT.md",
+      "status": "PROPOSED_NOT_RATIFIED"
+    },
+    {
+      "file_id": "009.122",
+      "path": "evidence/change_control/CHG-085-item-009-engine-contracts.json",
+      "status": "THIS_CHANGE"
+    }
+  ],
+  "allocation_source": {
+    "repository": "RalphCraythorne/Axi0mPr1me",
+    "item001_branch": "item/001-master-register",
+    "item001_branch_head_at_readback": "5e9a05f9c2a062ead7f39e8833555d3089688e37",
+    "item001_pr": 216,
+    "item001_pr_state": "OPEN_DRAFT",
+    "allocation_status": "PRESENT_ON_ITEM001_PR_BRANCH; NOT_YET_MERGED_TO_MAIN",
+    "contract_range": "009.44–009.82",
+    "test_range": "009.83–009.121",
+    "item009_register": "009.00",
+    "change_manifest": "009.122"
+  },
+  "implementation_owner": "Item007",
+  "contract_inventory": [
+    {
+      "file_id": "009.44",
+      "path": "009_SEMANTIC_TESTER/contracts/009.44_POS01_RECEIVE_RCV_CONTRACT.md",
+      "canonical_step_no": 1,
+      "canonical_engine_id": "001",
+      "engine_name": "RECEIVE",
+      "filename_acronym": "RCV",
+      "group": "SPINE",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.45",
+      "path": "009_SEMANTIC_TESTER/contracts/009.45_POS02_REGISTER_REG_CONTRACT.md",
+      "canonical_step_no": 2,
+      "canonical_engine_id": "002",
+      "engine_name": "REGISTER",
+      "filename_acronym": "REG",
+      "group": "SPINE",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.46",
+      "path": "009_SEMANTIC_TESTER/contracts/009.46_POS03_CONVERT_CNV_CONTRACT.md",
+      "canonical_step_no": 3,
+      "canonical_engine_id": "003",
+      "engine_name": "CONVERT",
+      "filename_acronym": "CNV",
+      "group": "SPINE",
+      "status": "PROPOSED_NOT_RATIFIED"
+    },
+    {
+      "file_id": "009.47",
+      "path": "009_SEMANTIC_TESTER/contracts/009.47_POS04_SPLIT_SPL_CONTRACT.md",
+      "canonical_step_no": 4,
+      "canonical_engine_id": "004",
+      "engine_name": "SPLIT",
+      "filename_acronym": "SPL",
+      "group": "SPINE",
+      "status": "PROPOSED_DRAFT_COMMITTED_PENDING_REVIEW"
+    },
+    {
+      "file_id": "009.48",
+      "path": "009_SEMANTIC_TESTER/contracts/009.48_POS05_READ_REA_CONTRACT.md",
+      "canonical_step_no": 5,
+      "canonical_engine_id": "009",
+      "engine_name": "READ",
+      "filename_acronym": "REA",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.49",
+      "path": "009_SEMANTIC_TESTER/contracts/009.49_POS06_WORD_WRD_CONTRACT.md",
+      "canonical_step_no": 6,
+      "canonical_engine_id": "013",
+      "engine_name": "WORD",
+      "filename_acronym": "WRD",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.50",
+      "path": "009_SEMANTIC_TESTER/contracts/009.50_POS07_DEFINE_DEF_CONTRACT.md",
+      "canonical_step_no": 7,
+      "canonical_engine_id": "011",
+      "engine_name": "DEFINE",
+      "filename_acronym": "DEF",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.51",
+      "path": "009_SEMANTIC_TESTER/contracts/009.51_POS08_NAME_NAM_CONTRACT.md",
+      "canonical_step_no": 8,
+      "canonical_engine_id": "015",
+      "engine_name": "NAME",
+      "filename_acronym": "NAM",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.52",
+      "path": "009_SEMANTIC_TESTER/contracts/009.52_POS09_PLACE_PLC_CONTRACT.md",
+      "canonical_step_no": 9,
+      "canonical_engine_id": "010",
+      "engine_name": "PLACE",
+      "filename_acronym": "PLC",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.53",
+      "path": "009_SEMANTIC_TESTER/contracts/009.53_POS10_PACK_PCK_CONTRACT.md",
+      "canonical_step_no": 10,
+      "canonical_engine_id": "014",
+      "engine_name": "PACK",
+      "filename_acronym": "PCK",
+      "group": "SPINE",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.54",
+      "path": "009_SEMANTIC_TESTER/contracts/009.54_POS11_ORDER_ORD_CONTRACT.md",
+      "canonical_step_no": 11,
+      "canonical_engine_id": "020",
+      "engine_name": "ORDER",
+      "filename_acronym": "ORD",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.55",
+      "path": "009_SEMANTIC_TESTER/contracts/009.55_POS12_MAP_MAP_CONTRACT.md",
+      "canonical_step_no": 12,
+      "canonical_engine_id": "022",
+      "engine_name": "MAP",
+      "filename_acronym": "MAP",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.56",
+      "path": "009_SEMANTIC_TESTER/contracts/009.56_POS13_GRID_GRD_CONTRACT.md",
+      "canonical_step_no": 13,
+      "canonical_engine_id": "021",
+      "engine_name": "GRID",
+      "filename_acronym": "GRD",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.57",
+      "path": "009_SEMANTIC_TESTER/contracts/009.57_POS14_SEE_SEE_CONTRACT.md",
+      "canonical_step_no": 14,
+      "canonical_engine_id": "035",
+      "engine_name": "SEE",
+      "filename_acronym": "SEE",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.58",
+      "path": "009_SEMANTIC_TESTER/contracts/009.58_POS15_STATE_STA_CONTRACT.md",
+      "canonical_step_no": 15,
+      "canonical_engine_id": "036",
+      "engine_name": "STATE",
+      "filename_acronym": "STA",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.59",
+      "path": "009_SEMANTIC_TESTER/contracts/009.59_POS16_ACT_ACT_CONTRACT.md",
+      "canonical_step_no": 16,
+      "canonical_engine_id": "037",
+      "engine_name": "ACT",
+      "filename_acronym": "ACT",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.60",
+      "path": "009_SEMANTIC_TESTER/contracts/009.60_POS17_TRACE_TRC_CONTRACT.md",
+      "canonical_step_no": 17,
+      "canonical_engine_id": "006",
+      "engine_name": "TRACE",
+      "filename_acronym": "TRC",
+      "group": "SKILL",
+      "status": "PROPOSED_DRAFT_COMMITTED_PENDING_REVIEW"
+    },
+    {
+      "file_id": "009.61",
+      "path": "009_SEMANTIC_TESTER/contracts/009.61_POS18_LINK_LNK_CONTRACT.md",
+      "canonical_step_no": 18,
+      "canonical_engine_id": "007",
+      "engine_name": "LINK",
+      "filename_acronym": "LNK",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.62",
+      "path": "009_SEMANTIC_TESTER/contracts/009.62_POS19_CHANGE_CHG_CONTRACT.md",
+      "canonical_step_no": 19,
+      "canonical_engine_id": "005",
+      "engine_name": "CHANGE",
+      "filename_acronym": "CHG",
+      "group": "SKILL",
+      "status": "PROPOSED_DRAFT_COMMITTED_PENDING_REVIEW"
+    },
+    {
+      "file_id": "009.63",
+      "path": "009_SEMANTIC_TESTER/contracts/009.63_POS20_SORT_SRT_CONTRACT.md",
+      "canonical_step_no": 20,
+      "canonical_engine_id": "016",
+      "engine_name": "SORT",
+      "filename_acronym": "SRT",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.64",
+      "path": "009_SEMANTIC_TESTER/contracts/009.64_POS21_COMPARE_CMP_CONTRACT.md",
+      "canonical_step_no": 21,
+      "canonical_engine_id": "023",
+      "engine_name": "COMPARE",
+      "filename_acronym": "CMP",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.65",
+      "path": "009_SEMANTIC_TESTER/contracts/009.65_POS22_DIFFER_DIF_CONTRACT.md",
+      "canonical_step_no": 22,
+      "canonical_engine_id": "024",
+      "engine_name": "DIFFER",
+      "filename_acronym": "DIF",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.66",
+      "path": "009_SEMANTIC_TESTER/contracts/009.66_POS23_OPERATE_OPR_CONTRACT.md",
+      "canonical_step_no": 23,
+      "canonical_engine_id": "012",
+      "engine_name": "OPERATE",
+      "filename_acronym": "OPR",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.67",
+      "path": "009_SEMANTIC_TESTER/contracts/009.67_POS24_CALCULATE_CAL_CONTRACT.md",
+      "canonical_step_no": 24,
+      "canonical_engine_id": "027",
+      "engine_name": "CALCULATE",
+      "filename_acronym": "CAL",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.68",
+      "path": "009_SEMANTIC_TESTER/contracts/009.68_POS25_DEDUCE_DED_CONTRACT.md",
+      "canonical_step_no": 25,
+      "canonical_engine_id": "025",
+      "engine_name": "DEDUCE",
+      "filename_acronym": "DED",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.69",
+      "path": "009_SEMANTIC_TESTER/contracts/009.69_POS26_INFER_INF_CONTRACT.md",
+      "canonical_step_no": 26,
+      "canonical_engine_id": "026",
+      "engine_name": "INFER",
+      "filename_acronym": "INF",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.70",
+      "path": "009_SEMANTIC_TESTER/contracts/009.70_POS27_PREDICT_PRD_CONTRACT.md",
+      "canonical_step_no": 27,
+      "canonical_engine_id": "028",
+      "engine_name": "PREDICT",
+      "filename_acronym": "PRD",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.71",
+      "path": "009_SEMANTIC_TESTER/contracts/009.71_POS28_WHY_WHY_CONTRACT.md",
+      "canonical_step_no": 28,
+      "canonical_engine_id": "029",
+      "engine_name": "WHY",
+      "filename_acronym": "WHY",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.72",
+      "path": "009_SEMANTIC_TESTER/contracts/009.72_POS29_CONCLUDE_CCL_CONTRACT.md",
+      "canonical_step_no": 29,
+      "canonical_engine_id": "030",
+      "engine_name": "CONCLUDE",
+      "filename_acronym": "CCL",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.73",
+      "path": "009_SEMANTIC_TESTER/contracts/009.73_POS30_PROVE_PRV_CONTRACT.md",
+      "canonical_step_no": 30,
+      "canonical_engine_id": "008",
+      "engine_name": "PROVE",
+      "filename_acronym": "PRV",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.74",
+      "path": "009_SEMANTIC_TESTER/contracts/009.74_POS31_RULE_RUL_CONTRACT.md",
+      "canonical_step_no": 31,
+      "canonical_engine_id": "031",
+      "engine_name": "RULE",
+      "filename_acronym": "RUL",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.75",
+      "path": "009_SEMANTIC_TESTER/contracts/009.75_POS32_CHECK_CHK_CONTRACT.md",
+      "canonical_step_no": 32,
+      "canonical_engine_id": "032",
+      "engine_name": "CHECK",
+      "filename_acronym": "CHK",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.76",
+      "path": "009_SEMANTIC_TESTER/contracts/009.76_POS33_AGREE_AGR_CONTRACT.md",
+      "canonical_step_no": 33,
+      "canonical_engine_id": "033",
+      "engine_name": "AGREE",
+      "filename_acronym": "AGR",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.77",
+      "path": "009_SEMANTIC_TESTER/contracts/009.77_POS34_CLASH_CLS_CONTRACT.md",
+      "canonical_step_no": 34,
+      "canonical_engine_id": "034",
+      "engine_name": "CLASH",
+      "filename_acronym": "CLS",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.78",
+      "path": "009_SEMANTIC_TESTER/contracts/009.78_POS35_LOG_LOG_CONTRACT.md",
+      "canonical_step_no": 35,
+      "canonical_engine_id": "038",
+      "engine_name": "LOG",
+      "filename_acronym": "LOG",
+      "group": "SPINE",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.79",
+      "path": "009_SEMANTIC_TESTER/contracts/009.79_POS36_GROUP_GRP_CONTRACT.md",
+      "canonical_step_no": 36,
+      "canonical_engine_id": "017",
+      "engine_name": "GROUP",
+      "filename_acronym": "GRP",
+      "group": "ORC",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.80",
+      "path": "009_SEMANTIC_TESTER/contracts/009.80_POS37_INDEX_IDX_CONTRACT.md",
+      "canonical_step_no": 37,
+      "canonical_engine_id": "018",
+      "engine_name": "INDEX",
+      "filename_acronym": "IDX",
+      "group": "ORC",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.81",
+      "path": "009_SEMANTIC_TESTER/contracts/009.81_POS38_ARRANGE_ARN_CONTRACT.md",
+      "canonical_step_no": 38,
+      "canonical_engine_id": "019",
+      "engine_name": "ARRANGE",
+      "filename_acronym": "ARN",
+      "group": "ORC",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.82",
+      "path": "009_SEMANTIC_TESTER/contracts/009.82_POS39_KNOW_KNW_CONTRACT.md",
+      "canonical_step_no": 39,
+      "canonical_engine_id": "039",
+      "engine_name": "KNOW",
+      "filename_acronym": "KNW",
+      "group": "ORC",
+      "status": "PLANNED_NOT_CREATED"
+    }
+  ],
+  "conformance_test_inventory": [
+    {
+      "file_id": "009.83",
+      "path": "009_SEMANTIC_TESTER/conformance/009.83_POS01_RECEIVE_RCV_TEST.py",
+      "canonical_step_no": 1,
+      "canonical_engine_id": "001",
+      "engine_name": "RECEIVE",
+      "filename_acronym": "RCV",
+      "group": "SPINE",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.84",
+      "path": "009_SEMANTIC_TESTER/conformance/009.84_POS02_REGISTER_REG_TEST.py",
+      "canonical_step_no": 2,
+      "canonical_engine_id": "002",
+      "engine_name": "REGISTER",
+      "filename_acronym": "REG",
+      "group": "SPINE",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.85",
+      "path": "009_SEMANTIC_TESTER/conformance/009.85_POS03_CONVERT_CNV_TEST.py",
+      "canonical_step_no": 3,
+      "canonical_engine_id": "003",
+      "engine_name": "CONVERT",
+      "filename_acronym": "CNV",
+      "group": "SPINE",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.86",
+      "path": "009_SEMANTIC_TESTER/conformance/009.86_POS04_SPLIT_SPL_TEST.py",
+      "canonical_step_no": 4,
+      "canonical_engine_id": "004",
+      "engine_name": "SPLIT",
+      "filename_acronym": "SPL",
+      "group": "SPINE",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.87",
+      "path": "009_SEMANTIC_TESTER/conformance/009.87_POS05_READ_REA_TEST.py",
+      "canonical_step_no": 5,
+      "canonical_engine_id": "009",
+      "engine_name": "READ",
+      "filename_acronym": "REA",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.88",
+      "path": "009_SEMANTIC_TESTER/conformance/009.88_POS06_WORD_WRD_TEST.py",
+      "canonical_step_no": 6,
+      "canonical_engine_id": "013",
+      "engine_name": "WORD",
+      "filename_acronym": "WRD",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.89",
+      "path": "009_SEMANTIC_TESTER/conformance/009.89_POS07_DEFINE_DEF_TEST.py",
+      "canonical_step_no": 7,
+      "canonical_engine_id": "011",
+      "engine_name": "DEFINE",
+      "filename_acronym": "DEF",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.90",
+      "path": "009_SEMANTIC_TESTER/conformance/009.90_POS08_NAME_NAM_TEST.py",
+      "canonical_step_no": 8,
+      "canonical_engine_id": "015",
+      "engine_name": "NAME",
+      "filename_acronym": "NAM",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.91",
+      "path": "009_SEMANTIC_TESTER/conformance/009.91_POS09_PLACE_PLC_TEST.py",
+      "canonical_step_no": 9,
+      "canonical_engine_id": "010",
+      "engine_name": "PLACE",
+      "filename_acronym": "PLC",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.92",
+      "path": "009_SEMANTIC_TESTER/conformance/009.92_POS10_PACK_PCK_TEST.py",
+      "canonical_step_no": 10,
+      "canonical_engine_id": "014",
+      "engine_name": "PACK",
+      "filename_acronym": "PCK",
+      "group": "SPINE",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.93",
+      "path": "009_SEMANTIC_TESTER/conformance/009.93_POS11_ORDER_ORD_TEST.py",
+      "canonical_step_no": 11,
+      "canonical_engine_id": "020",
+      "engine_name": "ORDER",
+      "filename_acronym": "ORD",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.94",
+      "path": "009_SEMANTIC_TESTER/conformance/009.94_POS12_MAP_MAP_TEST.py",
+      "canonical_step_no": 12,
+      "canonical_engine_id": "022",
+      "engine_name": "MAP",
+      "filename_acronym": "MAP",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.95",
+      "path": "009_SEMANTIC_TESTER/conformance/009.95_POS13_GRID_GRD_TEST.py",
+      "canonical_step_no": 13,
+      "canonical_engine_id": "021",
+      "engine_name": "GRID",
+      "filename_acronym": "GRD",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.96",
+      "path": "009_SEMANTIC_TESTER/conformance/009.96_POS14_SEE_SEE_TEST.py",
+      "canonical_step_no": 14,
+      "canonical_engine_id": "035",
+      "engine_name": "SEE",
+      "filename_acronym": "SEE",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.97",
+      "path": "009_SEMANTIC_TESTER/conformance/009.97_POS15_STATE_STA_TEST.py",
+      "canonical_step_no": 15,
+      "canonical_engine_id": "036",
+      "engine_name": "STATE",
+      "filename_acronym": "STA",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.98",
+      "path": "009_SEMANTIC_TESTER/conformance/009.98_POS16_ACT_ACT_TEST.py",
+      "canonical_step_no": 16,
+      "canonical_engine_id": "037",
+      "engine_name": "ACT",
+      "filename_acronym": "ACT",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.99",
+      "path": "009_SEMANTIC_TESTER/conformance/009.99_POS17_TRACE_TRC_TEST.py",
+      "canonical_step_no": 17,
+      "canonical_engine_id": "006",
+      "engine_name": "TRACE",
+      "filename_acronym": "TRC",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.100",
+      "path": "009_SEMANTIC_TESTER/conformance/009.100_POS18_LINK_LNK_TEST.py",
+      "canonical_step_no": 18,
+      "canonical_engine_id": "007",
+      "engine_name": "LINK",
+      "filename_acronym": "LNK",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.101",
+      "path": "009_SEMANTIC_TESTER/conformance/009.101_POS19_CHANGE_CHG_TEST.py",
+      "canonical_step_no": 19,
+      "canonical_engine_id": "005",
+      "engine_name": "CHANGE",
+      "filename_acronym": "CHG",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.102",
+      "path": "009_SEMANTIC_TESTER/conformance/009.102_POS20_SORT_SRT_TEST.py",
+      "canonical_step_no": 20,
+      "canonical_engine_id": "016",
+      "engine_name": "SORT",
+      "filename_acronym": "SRT",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.103",
+      "path": "009_SEMANTIC_TESTER/conformance/009.103_POS21_COMPARE_CMP_TEST.py",
+      "canonical_step_no": 21,
+      "canonical_engine_id": "023",
+      "engine_name": "COMPARE",
+      "filename_acronym": "CMP",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.104",
+      "path": "009_SEMANTIC_TESTER/conformance/009.104_POS22_DIFFER_DIF_TEST.py",
+      "canonical_step_no": 22,
+      "canonical_engine_id": "024",
+      "engine_name": "DIFFER",
+      "filename_acronym": "DIF",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.105",
+      "path": "009_SEMANTIC_TESTER/conformance/009.105_POS23_OPERATE_OPR_TEST.py",
+      "canonical_step_no": 23,
+      "canonical_engine_id": "012",
+      "engine_name": "OPERATE",
+      "filename_acronym": "OPR",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.106",
+      "path": "009_SEMANTIC_TESTER/conformance/009.106_POS24_CALCULATE_CAL_TEST.py",
+      "canonical_step_no": 24,
+      "canonical_engine_id": "027",
+      "engine_name": "CALCULATE",
+      "filename_acronym": "CAL",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.107",
+      "path": "009_SEMANTIC_TESTER/conformance/009.107_POS25_DEDUCE_DED_TEST.py",
+      "canonical_step_no": 25,
+      "canonical_engine_id": "025",
+      "engine_name": "DEDUCE",
+      "filename_acronym": "DED",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.108",
+      "path": "009_SEMANTIC_TESTER/conformance/009.108_POS26_INFER_INF_TEST.py",
+      "canonical_step_no": 26,
+      "canonical_engine_id": "026",
+      "engine_name": "INFER",
+      "filename_acronym": "INF",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.109",
+      "path": "009_SEMANTIC_TESTER/conformance/009.109_POS27_PREDICT_PRD_TEST.py",
+      "canonical_step_no": 27,
+      "canonical_engine_id": "028",
+      "engine_name": "PREDICT",
+      "filename_acronym": "PRD",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.110",
+      "path": "009_SEMANTIC_TESTER/conformance/009.110_POS28_WHY_WHY_TEST.py",
+      "canonical_step_no": 28,
+      "canonical_engine_id": "029",
+      "engine_name": "WHY",
+      "filename_acronym": "WHY",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.111",
+      "path": "009_SEMANTIC_TESTER/conformance/009.111_POS29_CONCLUDE_CCL_TEST.py",
+      "canonical_step_no": 29,
+      "canonical_engine_id": "030",
+      "engine_name": "CONCLUDE",
+      "filename_acronym": "CCL",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.112",
+      "path": "009_SEMANTIC_TESTER/conformance/009.112_POS30_PROVE_PRV_TEST.py",
+      "canonical_step_no": 30,
+      "canonical_engine_id": "008",
+      "engine_name": "PROVE",
+      "filename_acronym": "PRV",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.113",
+      "path": "009_SEMANTIC_TESTER/conformance/009.113_POS31_RULE_RUL_TEST.py",
+      "canonical_step_no": 31,
+      "canonical_engine_id": "031",
+      "engine_name": "RULE",
+      "filename_acronym": "RUL",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.114",
+      "path": "009_SEMANTIC_TESTER/conformance/009.114_POS32_CHECK_CHK_TEST.py",
+      "canonical_step_no": 32,
+      "canonical_engine_id": "032",
+      "engine_name": "CHECK",
+      "filename_acronym": "CHK",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.115",
+      "path": "009_SEMANTIC_TESTER/conformance/009.115_POS33_AGREE_AGR_TEST.py",
+      "canonical_step_no": 33,
+      "canonical_engine_id": "033",
+      "engine_name": "AGREE",
+      "filename_acronym": "AGR",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.116",
+      "path": "009_SEMANTIC_TESTER/conformance/009.116_POS34_CLASH_CLS_TEST.py",
+      "canonical_step_no": 34,
+      "canonical_engine_id": "034",
+      "engine_name": "CLASH",
+      "filename_acronym": "CLS",
+      "group": "SKILL",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.117",
+      "path": "009_SEMANTIC_TESTER/conformance/009.117_POS35_LOG_LOG_TEST.py",
+      "canonical_step_no": 35,
+      "canonical_engine_id": "038",
+      "engine_name": "LOG",
+      "filename_acronym": "LOG",
+      "group": "SPINE",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.118",
+      "path": "009_SEMANTIC_TESTER/conformance/009.118_POS36_GROUP_GRP_TEST.py",
+      "canonical_step_no": 36,
+      "canonical_engine_id": "017",
+      "engine_name": "GROUP",
+      "filename_acronym": "GRP",
+      "group": "ORC",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.119",
+      "path": "009_SEMANTIC_TESTER/conformance/009.119_POS37_INDEX_IDX_TEST.py",
+      "canonical_step_no": 37,
+      "canonical_engine_id": "018",
+      "engine_name": "INDEX",
+      "filename_acronym": "IDX",
+      "group": "ORC",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.120",
+      "path": "009_SEMANTIC_TESTER/conformance/009.120_POS38_ARRANGE_ARN_TEST.py",
+      "canonical_step_no": 38,
+      "canonical_engine_id": "019",
+      "engine_name": "ARRANGE",
+      "filename_acronym": "ARN",
+      "group": "ORC",
+      "status": "PLANNED_NOT_CREATED"
+    },
+    {
+      "file_id": "009.121",
+      "path": "009_SEMANTIC_TESTER/conformance/009.121_POS39_KNOW_KNW_TEST.py",
+      "canonical_step_no": 39,
+      "canonical_engine_id": "039",
+      "engine_name": "KNOW",
+      "filename_acronym": "KNW",
+      "group": "ORC",
+      "status": "PLANNED_NOT_CREATED"
+    }
+  ],
+  "reported_engine_baselines": [
+    {
+      "canonical_engine_id": "001",
+      "canonical_step_no": 1,
+      "engine_name": "RECEIVE",
+      "implementation_version": "0.1.1",
+      "implementation_status": "USER_REPORTED_UPDATED",
+      "evidence_class": "USER_REPORTED_NOT_INDEPENDENTLY_VERIFIED",
+      "source": "Owner report supplied 2026-12-31",
+      "notes": "No source blob or executable test artifact was independently read back for this report."
+    },
+    {
+      "canonical_engine_id": "002",
+      "canonical_step_no": 2,
+      "engine_name": "REGISTER",
+      "implementation_status": "USER_REPORTED_CREATED",
+      "evidence_class": "USER_REPORTED_NOT_INDEPENDENTLY_VERIFIED",
+      "reported_tests": {
+        "register": "34/34 PASS",
+        "combined_receive_register": "50/50 PASS"
+      },
+      "reported_runtime": {
+        "python": "3.13.5",
+        "python_3_11": "NOT_TESTED",
+        "windows": "NOT_TESTED"
+      },
+      "ratification": {
+        "item009_contract": "NOT_DONE"
+      },
+      "integration": {
+        "canonical_arc_event_store": "NOT_TESTED"
+      },
+      "production": {
+        "authentication_identity": "NOT_QUALIFIED",
+        "dispatch": "NOT_QUALIFIED"
+      },
+      "source": "Owner report supplied 2026-12-31",
+      "evidence_artifact": "NOT_SUPPLIED_IN_THIS_REPORT",
+      "qualification_effect": "NONE; counts remain USER_REPORTED and do not establish Item009 contract ratification, independent reproduction, ARC integration or production qualification."
+    }
+  ],
+  "current_position_03": {
+    "canonical_step_no": 3,
+    "canonical_engine_id": "003",
+    "engine_name": "CONVERT",
+    "filename_acronym": "CNV",
+    "group": "SPINE",
+    "implementation_file_id": "007.12",
+    "implementation_path": "007_PRIME_RUNTIME_CORE/007.12_POS03_CONVERT_CNV.py",
+    "contract_file_id": "009.46",
+    "contract_path": "009_SEMANTIC_TESTER/contracts/009.46_POS03_CONVERT_CNV_CONTRACT.md",
+    "conformance_test_file_id": "009.85",
+    "conformance_test_path": "009_SEMANTIC_TESTER/conformance/009.85_POS03_CONVERT_CNV_TEST.py",
+    "implementation_status": "NOT_VERIFIED_IN_GIT_READBACK",
+    "contract_status": "PROPOSED_NOT_RATIFIED",
+    "test_status": "PLANNED_NOT_CREATED"
+  },
+  "legacy_source_preservation": [
+    {
+      "source_path": "009_ENGINE_CONTRACTS/009.00_PROJECT_REGISTER.json",
+      "source_file_id_in_current_item001_register": "007.02",
+      "disposition": "PRESERVE_AS_LEGACY_SOURCE; NEW_ITEM009_REGISTER_IS_009.00; NO_OVERWRITE_OR_DELETE"
+    },
+    {
+      "source_path": "010_ENGINE_CONTRACT_TESTS/010.00_PROJECT_REGISTER.json",
+      "source_file_id_in_current_item001_register": "009.03",
+      "disposition": "PRESERVE_AS_LEGACY_SOURCE; TEST_MATERIAL_REQUIRES_ITEM009_RECONCILIATION"
+    }
+  ],
+  "platform_policy": {
+    "windows": "SUPPORTED_TEST_PLATFORM",
+    "ubuntu": "NOT_SUPPORTED_BY_OWNER_DECISION_NOT_TESTED",
+    "historical_results": "PRESERVE_AS_HISTORICAL_EVIDENCE; do not relabel."
+  },
+  "status": "PARTIAL — CONVERT, SPLIT, TRACE and CHANGE contracts drafted on Item009 branch; all remain unratified; implementations and conformance tests are not created; CHANGE sequence hand-off is production-blocking.",
+  "last_change_id": "CHG-085",
+  "engine_contract_reviews": [
+    {
+      "canonical_engine_id": "004",
+      "canonical_step_no": 4,
+      "engine_name": "SPLIT",
+      "group": "SPINE",
+      "implementation_file_id": "007.13",
+      "contract_file_id": "009.47",
+      "conformance_test_file_id": "009.86",
+      "contract_status": "PROPOSED_NOT_RATIFIED",
+      "implementation_status": "PLANNED_NOT_CREATED",
+      "test_status": "PLANNED_NOT_CREATED",
+      "blocking_decisions": [
+        "Supported format/profile registry",
+        "Atomicity and held-to-READ policy",
+        "Exact segment manifest and identifiers"
+      ],
+      "mssv_sections": [
+        "§2.4",
+        "§3.1",
+        "§4.2",
+        "§4.3",
+        "§4.4",
+        "§12.1",
+        "§12.2",
+        "§15",
+        "§18.3",
+        "§18.5",
+        "§18.6"
+      ]
+    },
+    {
+      "canonical_engine_id": "006",
+      "canonical_step_no": 17,
+      "engine_name": "TRACE",
+      "group": "SKILL",
+      "implementation_file_id": "007.26",
+      "contract_file_id": "009.60",
+      "conformance_test_file_id": "009.99",
+      "contract_status": "PROPOSED_NOT_RATIFIED",
+      "implementation_status": "PLANNED_NOT_CREATED",
+      "test_status": "PLANNED_NOT_CREATED",
+      "blocking_decisions": [
+        "Provenance link registry and traversable ancestry types",
+        "Trust/signature and source-authentication policy",
+        "Snapshot, conflict and retention policy"
+      ],
+      "mssv_sections": [
+        "§2.6",
+        "§3.2",
+        "§4.2",
+        "§4.3",
+        "§4.4",
+        "§12",
+        "§13",
+        "§15",
+        "§17",
+        "§18",
+        "§19"
+      ]
+    },
+    {
+      "canonical_engine_id": "005",
+      "canonical_step_no": 19,
+      "engine_name": "CHANGE",
+      "group": "SKILL",
+      "implementation_file_id": "007.28",
+      "contract_file_id": "009.62",
+      "conformance_test_file_id": "009.101",
+      "contract_status": "PROPOSED_NOT_RATIFIED_BLOCKED_SEQUENCE_HANDOFF",
+      "implementation_status": "PLANNED_NOT_CREATED",
+      "test_status": "PLANNED_NOT_CREATED",
+      "blocking_decisions": [
+        "Post-ORDER position-11 sequence allocation hand-off",
+        "Approved change/relation types and field scope",
+        "Concurrency and supersession resolution"
+      ],
+      "mssv_sections": [
+        "§2.4",
+        "§2.5",
+        "§2.6",
+        "§3.2",
+        "§4.2",
+        "§4.3",
+        "§4.4",
+        "§8",
+        "§9",
+        "§15",
+        "§16",
+        "§17",
+        "§18",
+        "§20"
+      ]
+    }
+  ],
+  "last_change_summary": "Add proposed contracts for SPLIT position 04, TRACE position 17 and CHANGE position 19 using registered Item009 IDs and ratified MSSV V2.0.0 crosswalk."
+}

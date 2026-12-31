@@ -1,0 +1,198 @@
+{
+  "schema_id": "AXIOMPRIME-PR-CHANGE-MANIFEST",
+  "schema_version": "1.0.0",
+  "pr_manifest": true,
+  "change_id": "CHG-079",
+  "project_id": "AXIOMPRIME",
+  "title": "Remove forward-looking Ubuntu/Linux test targets from Item009 AVeriTeC and STEST surfaces",
+  "owner_item": "009",
+  "owner_branch": "item/009-semantic-tester",
+  "working_branch": "item/009-semantic-tester",
+  "base_commit": "1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0",
+  "file_id": "009.38",
+  "declared_changed_paths": [
+    "tests/test_averitec_adapter.py",
+    "033_CONFORMANCE_AND_INTEGRATION_TESTS/033.00_PROJECT_REGISTER.json",
+    "034_PRIME_STEST_SUITE_README_MSSV2.md",
+    "005_CHANGE_AND_REVIEW_CONTROL/005.01_CHANGE_AND_WHY_REGISTER.md",
+    "006_COMPLETION_AND_CAPABILITY/006.07_MASTER_TODO_LIST.md",
+    ".github/workflows/averitec-adapter.yml",
+    "evidence/change_control/CHG-079-item-009-platform-test-disposition.json",
+    "menu_router_tests/menu/009.42_RUN_MENU_TESTS.sh"
+  ],
+  "companion_record_matrix": {
+    "000": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file owned by this item changed."
+    },
+    "001": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file owned by this item changed."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file owned by this item changed."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file owned by this item changed."
+    },
+    "004": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file owned by this item changed."
+    },
+    "005": {
+      "status": "UPDATED",
+      "reason": "Item009 test/docs/register or required WHY/TODO companion changed."
+    },
+    "006": {
+      "status": "UPDATED",
+      "reason": "Item009 test/docs/register or required WHY/TODO companion changed."
+    },
+    "007": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file owned by this item changed."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file owned by this item changed."
+    },
+    "009": {
+      "status": "UPDATED",
+      "reason": "Item009 test/docs/register or required WHY/TODO companion changed."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file owned by this item changed."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file owned by this item changed."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file owned by this item changed."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file owned by this item changed."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file owned by this item changed."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file owned by this item changed."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No file owned by this item changed."
+    }
+  },
+  "fixed_path_companion_items": [
+    "005",
+    "006",
+    "033",
+    "034"
+  ],
+  "mssv_traceability": {
+    "specification_path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+    "specification_ref": "main",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "specification_version": "V2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "implementation_scope": "EVALUATION_TESTS_ONLY",
+    "requirement_map": [
+      {
+        "requirement_id": "REQ-0003",
+        "files": [
+          "tests/test_averitec_adapter.py"
+        ],
+        "mapping_status": "The adapter test remains Windows-only for exact-head CI; Ubuntu is explicitly unsupported for testing."
+      },
+      {
+        "requirement_id": "REQ-0014",
+        "files": [
+          "tests/test_averitec_adapter.py"
+        ],
+        "mapping_status": "The adapter test remains Windows-only for exact-head CI; Ubuntu is explicitly unsupported for testing."
+      },
+      {
+        "requirement_id": "REQ-0035",
+        "files": [
+          "tests/test_averitec_adapter.py"
+        ],
+        "mapping_status": "The adapter test remains Windows-only for exact-head CI; Ubuntu is explicitly unsupported for testing."
+      },
+      {
+        "requirement_id": "REQ-0045",
+        "files": [
+          "tests/test_averitec_adapter.py"
+        ],
+        "mapping_status": "The adapter test remains Windows-only for exact-head CI; Ubuntu is explicitly unsupported for testing."
+      },
+      {
+        "requirement_id": "REQ-0065",
+        "files": [
+          "tests/test_averitec_adapter.py"
+        ],
+        "mapping_status": "The adapter test remains Windows-only for exact-head CI; Ubuntu is explicitly unsupported for testing."
+      },
+      {
+        "requirement_id": "REQ-0066",
+        "files": [
+          "tests/test_averitec_adapter.py"
+        ],
+        "mapping_status": "The adapter test remains Windows-only for exact-head CI; Ubuntu is explicitly unsupported for testing."
+      },
+      {
+        "requirement_id": "REQ-0069",
+        "files": [
+          "tests/test_averitec_adapter.py"
+        ],
+        "mapping_status": "The adapter test remains Windows-only for exact-head CI; Ubuntu is explicitly unsupported for testing."
+      },
+      {
+        "requirement_id": "REQ-0063",
+        "files": [
+          "menu_router_tests/menu/009.42_RUN_MENU_TESTS.sh"
+        ],
+        "mapping_status": "Legacy Ubuntu runner is retained as a removal candidate only; no Ubuntu test execution is required or claimed."
+      }
+    ]
+  },
+  "validation": {
+    "status": "NOT_TESTED_PENDING_WINDOWS_EXACT_HEAD",
+    "checks": [
+      {
+        "name": "AVeriTeC adapter conformance Windows",
+        "status": "NOT_TESTED"
+      },
+      {
+        "name": "Repository change-control",
+        "status": "NOT_TESTED"
+      }
+    ]
+  },
+  "side_effects": [
+    "Historical Ubuntu/Windows test receipts and register rows remain unchanged.",
+    "The #206 Ubuntu downloader defect remains KNOWN_ISSUE and unfixed.",
+    "Stage I Linux Docker --network none sandbox and Ubuntu runner remain unchanged.",
+    "Linux host detection remains a runtime display capability; no Linux test is claimed.",
+    "No files deleted.",
+    "Legacy Ubuntu menu runner 009.42 is retained as a removal candidate; no deletion or behavior change is made."
+  ],
+  "limitations": [
+    "The existing Item009 branch contains six unique CHG-077/CHG-079 commits beyond main; preserve them and do not rewrite history.",
+    "PR #218 was closed unmerged; this branch retains the unique changes for reconciliation.",
+    "Ubuntu/Linux remains NOT_SUPPORTED by owner decision, not tested."
+  ],
+  "owner_exception": "Owner exception to Item002 sections 2/6.1 for WHY/TODO companions only, granted 2026-12-29.",
+  "fixed_path_companion_item_notes": {
+    "005": "005.01_CHANGE_AND_WHY_REGISTER.md is a fixed companion path owned by Item005 under the documented Item002 cross-item exception.",
+    "006": "006.07_MASTER_TODO_LIST.md is a fixed companion path owned by Item006 under the documented Item002 cross-item exception.",
+    "033": "033_CONFORMANCE_AND_INTEGRATION_TESTS/033.00_PROJECT_REGISTER.json is a legacy fixed folder/file prefix; the current Item001 register assigns this content to Item009 file ID 009.09.",
+    "034": "034_PRIME_STEST_SUITE_README_MSSV2.md is a legacy fixed folder/file prefix; the current Item001 register assigns this content to Item009 file ID 009.11."
+  }
+}

@@ -9,7 +9,9 @@
 # MSSV_SOURCE_REF: main
 # MSSV_SOURCE_BLOB: 8a8092832c03beede824cbdabad4cafe354cb560
 # MSSV_REQUIREMENTS: REQ-0063
-# COMPONENT_ID_AND_RESPONSIBILITY: Item 009 Ubuntu TEST_ONLY runner; exact-head evidence and installed-package verification
+# COMPONENT_ID_AND_RESPONSIBILITY: Legacy Item 009 Ubuntu TEST_ONLY runner retained pending owner removal decision; do not execute as a test target.
+# PLATFORM_DISPOSITION: Ubuntu: NOT_SUPPORTED by owner decision, not tested.
+# REMOVAL_CANDIDATE: Retain this file during the current sweep; owner approval is required before deletion.
 # IMPLEMENTATION_SCOPE: TEST_ONLY
 set -uo pipefail
 

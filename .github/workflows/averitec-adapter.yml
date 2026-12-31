@@ -50,8 +50,13 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest]
+        # Ubuntu: NOT_SUPPORTED by owner decision, not tested
+        os: [windows-latest]
     steps:
+      - name: Record unsupported platform disposition
+        shell: pwsh
+        run: Write-Output 'Ubuntu: NOT_SUPPORTED by owner decision, not tested'
+
       - name: Checkout exact pull-request head under test
         uses: actions/checkout@v4
         with:

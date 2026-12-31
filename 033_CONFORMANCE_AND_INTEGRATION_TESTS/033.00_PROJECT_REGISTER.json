@@ -31,7 +31,7 @@
     {
       "file_id": "009.34",
       "path": ".github/workflows/averitec-adapter.yml",
-      "purpose": "Ubuntu/Windows 50-test conformance workflow; PowerShell 7 parser/WhatIf; pinned 2023 train/dev integrity; official 2025 Drive download and strict schema validation; receipt-only artifacts and cleanup.",
+      "purpose": "Windows-only AVeriTeC downloader/adapter-conformance workflow; Ubuntu: NOT_SUPPORTED by owner decision, not tested.",
       "status": "CI_VERIFIED_PENDING_PR_MERGE",
       "path_exception": true
     },
@@ -46,6 +46,12 @@
       "path": "evidence/averitec/AVERITEC_2023_TRAIN_DEV_CI_RECEIPT.json",
       "purpose": "Metadata-only receipts for 50-test, 2023 train/dev and FEVER 2025 dataset validation; no dataset content committed.",
       "status": "EVIDENCE_RECORDED"
+    },
+    {
+      "file_id": "009.38",
+      "path": "evidence/change_control/CHG-079-item-009-platform-test-disposition.json",
+      "path_exception": true,
+      "status": "CHANGE_CONTROL_MANIFEST_OPEN_DRAFT_PR_218"
     }
   ],
   "related_registered_files": [
@@ -136,5 +142,7 @@
       "item": "009",
       "head": "f552e7add16ada0f862d69372e00ae6cbaf3c106"
     }
-  ]
+  ],
+  "last_change_id": "CHG-079",
+  "last_change_summary": "Windows-only AVeriTeC and STEST test scope. Legacy Ubuntu menu runner retained as a removal candidate pending owner approval; historical Ubuntu/Windows results unchanged."
 }
