@@ -1,0 +1,187 @@
+{
+  "schema_id": "AXIOMPRIME-PR-CHANGE-MANIFEST",
+  "schema_version": "1.0.0",
+  "pr_manifest": true,
+  "file_id": "007.49",
+  "change_id": "CHG-085",
+  "project_id": "AXIOMPRIME",
+  "title": "Reconcile Item007 PRIME runtime identity and register the 39-engine implementation plan",
+  "owner_item": "007",
+  "owner_branch": "item/007-prime-runtime-core",
+  "working_branch": "item/007-prime-runtime-core",
+  "base_commit": "1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0",
+  "branch_head_at_manifest_creation": "707b050d7afa61ef2132ddd2ff5f39a45e794063",
+  "declared_changed_paths": [
+    "007_APPLICATION_CORE/007.00_PROJECT_REGISTER.json",
+    "011_ENGINES/011.00_PROJECT_REGISTER.json",
+    "007_PRIME_RUNTIME_CORE/007.00_PROJECT_REGISTER.json",
+    "007_PRIME_RUNTIME_CORE/007.03_ENGINES_PROJECT_REGISTER.json",
+    "007_PRIME_RUNTIME_CORE/007.50_39_ENGINE_IMPLEMENTATION_PLAN.md",
+    "evidence/change_control/CHG-085-item-007-39-engine-plan.json"
+  ],
+  "companion_record_matrix": {
+    "001": {
+      "status": "UPDATED_PENDING_PR216_MERGE",
+      "reason": "Reserved 007.10–007.50 on Item001 branch; candidate register merge/read-back remains pending."
+    },
+    "002": {
+      "status": "NOT_AFFECTED",
+      "reason": "No operating rule or validator changed."
+    },
+    "003": {
+      "status": "NOT_AFFECTED",
+      "reason": "Ratified MSSV V2.0.0 is referenced byte-for-byte and is not edited."
+    },
+    "005": {
+      "status": "UPDATED_PENDING_ITEM005_PR",
+      "reason": "CHG-085 allocation and WHY entry added on Item005 permanent branch; main read-back/PR remains pending."
+    },
+    "006": {
+      "status": "FOLLOWUP_REQUIRED",
+      "reason": "Master TODO should be updated by its Item006 owner branch after Item007 PR is established."
+    },
+    "007": {
+      "status": "UPDATED",
+      "reason": "Canonical Item007 project register and engine register moved into canonical folder; 39 implementation modules allocated as planned; plan document added."
+    },
+    "008": {
+      "status": "NOT_AFFECTED",
+      "reason": "ARC ORC remains controller above the 39; no ARC implementation changed."
+    },
+    "009": {
+      "status": "FOLLOWUP_REQUIRED",
+      "reason": "Item009 must reconcile the 39 normative contracts and independent conformance tests to the new 17-item ownership structure."
+    },
+    "010": {
+      "status": "NOT_AFFECTED",
+      "reason": "No evidence/security implementation changed."
+    },
+    "011": {
+      "status": "NOT_AFFECTED",
+      "reason": "No data/memory/provenance implementation changed."
+    },
+    "012": {
+      "status": "NOT_AFFECTED",
+      "reason": "No input/reasoning workbench implementation changed."
+    },
+    "013": {
+      "status": "NOT_AFFECTED",
+      "reason": "No controlled artefact was changed."
+    },
+    "014": {
+      "status": "NOT_AFFECTED",
+      "reason": "REASON candidates were inspected but not migrated or accepted."
+    },
+    "015": {
+      "status": "NOT_AFFECTED",
+      "reason": "No menu/control change."
+    },
+    "016": {
+      "status": "NOT_AFFECTED",
+      "reason": "No ACTION change."
+    }
+  },
+  "mssv_traceability": {
+    "specification_path": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+    "specification_ref": "main",
+    "specification_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "specification_version": "V2.0.0",
+    "specification_status": "OWNER-RATIFIED",
+    "implementation_scope": "RUNTIME_ARCHITECTURE_AND_FILE_ALLOCATION_ONLY",
+    "relevant_sections": [
+      "§17",
+      "§23"
+    ],
+    "requirement_map": [
+      "39 canonical engine identities and positions",
+      "ten-field record invariance",
+      "MODE 0/MODE 1 separation",
+      "41-event ARC lifecycle",
+      "controlled dispatcher and promotion gates"
+    ]
+  },
+  "source_reconciliation": {
+    "reason_repository": "RalphCraythorne/REASON",
+    "source_tree_commit": "80b06ea49afc258492d9e36f60eb248522522f05",
+    "candidates": [
+      {
+        "path": "_incoming/4ec92136e98e_04_ENGINE_REGISTRY_AND_PRIME10.py",
+        "blob_sha": "567604cddd904b08bd9eb039f988f44cacebecee",
+        "size_bytes": 163510,
+        "disposition": "REVIEW_ONLY_NOT_ACCEPTED"
+      },
+      {
+        "path": "_incoming/6cb0bc1721b3_04_ENGINE_REGISTRY_AND_PRIME10.py",
+        "blob_sha": "b375ea68756cd8020afa491e5f0fa8e705d51f83",
+        "size_bytes": 8229,
+        "disposition": "REVIEW_ONLY_NOT_ACCEPTED"
+      },
+      {
+        "path": "_incoming/cd15e8266002_S0009_TRAXIOM_SEMANTIC_REASONING_ENGINE.py",
+        "blob_sha": "0dd4ba4da2bf7502b4b421901dc01f4df3d6a3f1",
+        "size_bytes": 42555,
+        "disposition": "REVIEW_ONLY_NOT_ACCEPTED"
+      }
+    ],
+    "finding": "REASON's large candidate describes ten parent authorities and 39 child capability positions, while explicitly leaving parent-to-child ownership unresolved; it is not proof of conformance to the current canonical 39-engine map."
+  },
+  "validation": {
+    "status": "PARTIAL_OWNER_REGISTER_AND_PLAN; EXACT_HEAD_CHANGE_CONTROL_PENDING",
+    "checks": [
+      {
+        "name": "39-name/ID/position mapping",
+        "status": "PASS",
+        "detail": "Matches the current 040.04_ENGINES.md and 040.05_FIRING_ORDER.md mapping."
+      },
+      {
+        "name": "Item007 permanent branch ancestry",
+        "status": "PASS",
+        "detail": "Old head cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91 had no unique commits and was an ancestor of main; branch was fast-forwarded to 1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0."
+      },
+      {
+        "name": "Item001 file-ID reservations",
+        "status": "PENDING_MERGE",
+        "detail": "007.10–007.50 reservation rows are on the open Item001 PR branch; not yet merged to main."
+      },
+      {
+        "name": "Item007 canonical project and engine registers",
+        "status": "WRITTEN_PENDING_PR",
+        "detail": "Registers and plan added on the Item007 permanent branch; no main merge."
+      },
+      {
+        "name": "Engine implementations",
+        "status": "NOT_TESTED",
+        "detail": "No engine implementation module created."
+      },
+      {
+        "name": "Item009 contracts and tests",
+        "status": "NOT_TESTED",
+        "detail": "No contract or conformance test created or executed by this change."
+      },
+      {
+        "name": "Dispatcher execution and 41-event ARC",
+        "status": "NOT_TESTED"
+      },
+      {
+        "name": "REASON source candidate conformance",
+        "status": "NOT_TESTED"
+      },
+      {
+        "name": "Production qualification",
+        "status": "NOT_QUALIFIED"
+      }
+    ]
+  },
+  "side_effects": [
+    "Fast-forwarded item/007-prime-runtime-core from cee6d1bd058e42a32cd6f0dc395f9a39c2c87b91 to main 1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0 without force.",
+    "Moved Item007 project register 007.00 and engine project register 007.03 into 007_PRIME_RUNTIME_CORE while preserving their file IDs.",
+    "Added 007.50 implementation plan and 007.49 change manifest.",
+    "No 39 engine implementation files were created.",
+    "Legacy .01 record-model, .02 engine-contract and .04 dispatcher register paths remain pending owner-specific reconciliation."
+  ],
+  "limitations": [
+    "The Item007 folder migration is partial: legacy register .01, .02 and .04 remain in their old paths; .02 requires Item009 ownership reconciliation.",
+    "The Item001 and Item005 register changes are still on their owner branches/PR candidates and have not been merged to main.",
+    "No tests were executed; documentation and Git identity checks do not qualify runtime behaviour."
+  ]
+}
