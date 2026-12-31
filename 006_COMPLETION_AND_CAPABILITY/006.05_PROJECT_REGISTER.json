@@ -67,10 +67,24 @@
       "path": "evidence/change_control/CHG-073-item-006-owner-authorization.json",
       "path_exception": true,
       "status": "CHANGE_CONTROL_MANIFEST"
+    },
+    {
+      "file_id": "006.15",
+      "filename": "CHG-083-item-006-ubuntu-linux-test-policy.json",
+      "path": "evidence/change_control/CHG-083-item-006-ubuntu-linux-test-policy.json",
+      "path_exception": true,
+      "status": "CHANGE_CONTROL_MANIFEST"
+    },
+    {
+      "file_id": "006.16",
+      "filename": "CHG-085-item-006-engine-progress.json",
+      "path": "evidence/change_control/CHG-085-item-006-engine-progress.json",
+      "path_exception": true,
+      "status": "CHANGE_CONTROL_MANIFEST_PENDING_PR"
     }
   ],
-  "status": "PARTIAL — OWNER-0004 authorization and current Item001 ownership crosswalk recorded; linked PR and downstream Item007/008 implementation/register work remain open.",
-  "last_change_id": "CHG-073",
+  "status": "PARTIAL — owner-reported Engine002 baseline and four proposed Item009 engine contracts recorded; implementation, test, ARC and production qualification remain open.",
+  "last_change_id": "CHG-085",
   "execution_evidence": {
     "change_id": "CHG-073",
     "workflow_run": 52432101448,
@@ -87,5 +101,46 @@
     "verified1": "NOT_QUALIFIED",
     "production": "NOT_QUALIFIED"
   },
-  "last_change_summary": "Record owner authorization for Stage H and correct runtime/ARC ownership references to the current 17-item register."
+  "last_change_summary": "Expand the 39-engine progress record to include SPLIT position 04, TRACE position 17 and CHANGE position 19 contract drafts; preserve Engine002 owner-reported evidence status.",
+  "engine_status_source": {
+    "evidence_class": "USER_REPORTED_NOT_INDEPENDENTLY_VERIFIED",
+    "received_date": "2026-12-31",
+    "register_implementation": "USER_REPORTED_CREATED",
+    "register_tests": "34/34 PASS USER_REPORTED",
+    "combined_receive_register_tests": "50/50 PASS USER_REPORTED",
+    "runtime_python": "3.13.5 USER_REPORTED",
+    "python_3_11": "NOT_TESTED",
+    "windows": "NOT_TESTED",
+    "production_qualification": "NOT_QUALIFIED"
+  },
+  "contract_draft_status": [
+    {
+      "engine_id": "003",
+      "position": 3,
+      "name": "CONVERT",
+      "contract_file_id": "009.46",
+      "status": "PROPOSED_NOT_RATIFIED"
+    },
+    {
+      "engine_id": "004",
+      "position": 4,
+      "name": "SPLIT",
+      "contract_file_id": "009.47",
+      "status": "PROPOSED_NOT_RATIFIED"
+    },
+    {
+      "engine_id": "006",
+      "position": 17,
+      "name": "TRACE",
+      "contract_file_id": "009.60",
+      "status": "PROPOSED_NOT_RATIFIED"
+    },
+    {
+      "engine_id": "005",
+      "position": 19,
+      "name": "CHANGE",
+      "contract_file_id": "009.62",
+      "status": "PROPOSED_NOT_RATIFIED_BLOCKED_SEQUENCE_HANDOFF"
+    }
+  ]
 }
