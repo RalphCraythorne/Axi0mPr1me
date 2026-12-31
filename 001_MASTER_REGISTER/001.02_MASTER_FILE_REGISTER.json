@@ -5580,8 +5580,8 @@
       "owning_item": "007",
       "owning_branch": "item/007-prime-runtime-core",
       "source_branch": "item/007-prime-runtime-core",
-      "candidate_blob_sha": "b04daadaae02396e43b72a588532c16f6ce44ebc",
-      "size_bytes": 8245,
+      "candidate_blob_sha": "793e4489cdd7581691fc6a557387b8d27b9784fe",
+      "size_bytes": 9175,
       "status": "PENDING_CHG085_ITEM007_PR"
     },
     {
@@ -6719,8 +6719,8 @@
       "path_exception": true,
       "change_id": "CHG-085",
       "status": "PENDING_CHG085_ITEM007_PR",
-      "candidate_blob_sha": "b04daadaae02396e43b72a588532c16f6ce44ebc",
-      "size_bytes": 8245,
+      "candidate_blob_sha": "793e4489cdd7581691fc6a557387b8d27b9784fe",
+      "size_bytes": 9175,
       "source_branch": "item/007-prime-runtime-core"
     },
     {
