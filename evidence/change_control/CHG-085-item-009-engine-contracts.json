@@ -21,6 +21,9 @@
   "declared_changed_paths": [
     "009_SEMANTIC_TESTER/009.00_PROJECT_REGISTER.json",
     "009_SEMANTIC_TESTER/contracts/009.46_POS03_CONVERT_CNV_CONTRACT.md",
+    "009_SEMANTIC_TESTER/contracts/009.47_POS04_SPLIT_SPL_CONTRACT.md",
+    "009_SEMANTIC_TESTER/contracts/009.60_POS17_TRACE_TRC_CONTRACT.md",
+    "009_SEMANTIC_TESTER/contracts/009.62_POS19_CHANGE_CHG_CONTRACT.md",
     "evidence/change_control/CHG-085-item-009-engine-contracts.json"
   ],
   "companion_record_matrix": {
@@ -124,30 +127,108 @@
       {
         "requirement_id": "MSSV-2.4",
         "files": [
-          "009_SEMANTIC_TESTER/contracts/009.46_POS03_CONVERT_CNV_CONTRACT.md"
+          "009_SEMANTIC_TESTER/contracts/009.46_POS03_CONVERT_CNV_CONTRACT.md",
+          "009_SEMANTIC_TESTER/contracts/009.47_POS04_SPLIT_SPL_CONTRACT.md",
+          "009_SEMANTIC_TESTER/contracts/009.62_POS19_CHANGE_CHG_CONTRACT.md"
         ],
-        "mapping_status": "Preserves raw bytes and original code-point sequence; derives UTF-8 NFC representation only under a declared pinned profile."
+        "mapping_status": "Raw/derived representation integrity, exact byte spans, deterministic serialization and preservation of historical records."
+      },
+      {
+        "requirement_id": "MSSV-2.5",
+        "files": [
+          "009_SEMANTIC_TESTER/contracts/009.62_POS19_CHANGE_CHG_CONTRACT.md"
+        ],
+        "mapping_status": "Correction creates a new record and supersession/relation event; prior record never modified in place."
+      },
+      {
+        "requirement_id": "MSSV-2.6",
+        "files": [
+          "009_SEMANTIC_TESTER/contracts/009.60_POS17_TRACE_TRC_CONTRACT.md",
+          "009_SEMANTIC_TESTER/contracts/009.62_POS19_CHANGE_CHG_CONTRACT.md"
+        ],
+        "mapping_status": "Provenance/relation links are separate immutable objects; both endpoints independently resolve and hash-check."
       },
       {
         "requirement_id": "MSSV-3.1",
         "files": [
-          "009_SEMANTIC_TESTER/contracts/009.46_POS03_CONVERT_CNV_CONTRACT.md"
+          "009_SEMANTIC_TESTER/contracts/009.47_POS04_SPLIT_SPL_CONTRACT.md"
         ],
-        "mapping_status": "Defines canonical engine ID 003 / firing position 03 CONVERT responsibility."
+        "mapping_status": "Canonical Engine ID 004 is SPLIT."
+      },
+      {
+        "requirement_id": "MSSV-3.2",
+        "files": [
+          "009_SEMANTIC_TESTER/contracts/009.60_POS17_TRACE_TRC_CONTRACT.md",
+          "009_SEMANTIC_TESTER/contracts/009.62_POS19_CHANGE_CHG_CONTRACT.md"
+        ],
+        "mapping_status": "Canonical Engine IDs 006 TRACE and 005 CHANGE, respectively."
       },
       {
         "requirement_id": "MSSV-4.2",
         "files": [
-          "009_SEMANTIC_TESTER/contracts/009.46_POS03_CONVERT_CNV_CONTRACT.md"
+          "009_SEMANTIC_TESTER/contracts/009.47_POS04_SPLIT_SPL_CONTRACT.md",
+          "009_SEMANTIC_TESTER/contracts/009.60_POS17_TRACE_TRC_CONTRACT.md",
+          "009_SEMANTIC_TESTER/contracts/009.62_POS19_CHANGE_CHG_CONTRACT.md"
         ],
-        "mapping_status": "Position 03 mandatory; explicit no-op is FIRED, not SKIPPED."
+        "mapping_status": "SPLIT is mandatory; TRACE conditional; CHANGE optional; all retain fixed positions and reasoned slot outcomes."
       },
       {
-        "requirement_id": "MSSV-17",
+        "requirement_id": "MSSV-4.3-4.4",
         "files": [
-          "009_SEMANTIC_TESTER/contracts/009.46_POS03_CONVERT_CNV_CONTRACT.md"
+          "009_SEMANTIC_TESTER/contracts/009.47_POS04_SPLIT_SPL_CONTRACT.md",
+          "009_SEMANTIC_TESTER/contracts/009.60_POS17_TRACE_TRC_CONTRACT.md",
+          "009_SEMANTIC_TESTER/contracts/009.62_POS19_CHANGE_CHG_CONTRACT.md"
         ],
-        "mapping_status": "Defines byte/text round-trip proof and retention of original."
+        "mapping_status": "One canonical binding and one run-level outcome per position; skip/failure/abort behavior remains ARC-controlled."
+      },
+      {
+        "requirement_id": "MSSV-12",
+        "files": [
+          "009_SEMANTIC_TESTER/contracts/009.47_POS04_SPLIT_SPL_CONTRACT.md",
+          "009_SEMANTIC_TESTER/contracts/009.60_POS17_TRACE_TRC_CONTRACT.md"
+        ],
+        "mapping_status": "Raw bytes, spans, character integrity and event/provenance linkage."
+      },
+      {
+        "requirement_id": "MSSV-13",
+        "files": [
+          "009_SEMANTIC_TESTER/contracts/009.60_POS17_TRACE_TRC_CONTRACT.md"
+        ],
+        "mapping_status": "Evidence/trust and source authenticity distinctions."
+      },
+      {
+        "requirement_id": "MSSV-15",
+        "files": [
+          "009_SEMANTIC_TESTER/contracts/009.47_POS04_SPLIT_SPL_CONTRACT.md",
+          "009_SEMANTIC_TESTER/contracts/009.60_POS17_TRACE_TRC_CONTRACT.md",
+          "009_SEMANTIC_TESTER/contracts/009.62_POS19_CHANGE_CHG_CONTRACT.md"
+        ],
+        "mapping_status": "ARC ORC remains the single lifecycle/dispatch controller."
+      },
+      {
+        "requirement_id": "MSSV-18.3/18.5/18.6",
+        "files": [
+          "009_SEMANTIC_TESTER/contracts/009.47_POS04_SPLIT_SPL_CONTRACT.md",
+          "009_SEMANTIC_TESTER/contracts/009.60_POS17_TRACE_TRC_CONTRACT.md",
+          "009_SEMANTIC_TESTER/contracts/009.62_POS19_CHANGE_CHG_CONTRACT.md"
+        ],
+        "mapping_status": "Exact record/source reconstruction, event provenance, held-claim and history immutability tests."
+      },
+      {
+        "requirement_id": "MSSV-19",
+        "files": [
+          "009_SEMANTIC_TESTER/contracts/009.47_POS04_SPLIT_SPL_CONTRACT.md",
+          "009_SEMANTIC_TESTER/contracts/009.60_POS17_TRACE_TRC_CONTRACT.md",
+          "009_SEMANTIC_TESTER/contracts/009.62_POS19_CHANGE_CHG_CONTRACT.md"
+        ],
+        "mapping_status": "Inventory, source classification and implementation evidence boundary; no migration or qualification claim."
+      },
+      {
+        "requirement_id": "MSSV-20",
+        "files": [
+          "009_SEMANTIC_TESTER/contracts/009.62_POS19_CHANGE_CHG_CONTRACT.md"
+        ],
+        "mapping_status": "Controlled changes to canonical behavior/registry require versioned change control."
       }
     ]
   },
@@ -198,7 +279,7 @@
     "disposition": "Keep REASON as a secondary source/migration repository. Axi0mPr1me remains the canonical implementation repository; no REASON file was imported."
   },
   "validation": {
-    "status": "PARTIAL_DOCUMENTATION_AND_ALLOCATION; EXACT_HEAD_CHANGE_CONTROL_PENDING",
+    "status": "PARTIAL_CONTRACT_DRAFTS; RATIFICATION_AND_IMPLEMENTATION_NOT_DONE",
     "checks": [
       {
         "name": "39-engine name/ID/position crosswalk",
@@ -245,6 +326,21 @@
       {
         "name": "Production qualification",
         "status": "NOT_QUALIFIED"
+      },
+      {
+        "name": "SPLIT position-04 contract",
+        "status": "PROPOSED_NOT_RATIFIED",
+        "detail": "Drafted against MSSV V2.0.0; test 009.86 and implementation 007.13 not created."
+      },
+      {
+        "name": "TRACE position-17 contract",
+        "status": "PROPOSED_NOT_RATIFIED",
+        "detail": "Drafted against MSSV V2.0.0; test 009.99 and implementation 007.26 not created."
+      },
+      {
+        "name": "CHANGE position-19 contract",
+        "status": "PROPOSED_NOT_RATIFIED_BLOCKED_SEQUENCE_HANDOFF",
+        "detail": "Drafted against MSSV V2.0.0; sequence allocation conflict after ORDER position 11 is explicit and unresolved; test 009.101 and implementation 007.28 not created."
       }
     ]
   },
@@ -256,10 +352,15 @@
     "No engine implementation or test code was created or executed.",
     "No REASON repository files were changed.",
     "No ratified MSSV file was changed.",
-    "No existing Item009 branch commit was reset, rewritten or deleted."
+    "No existing Item009 branch commit was reset, rewritten or deleted.",
+    "Added proposed Item009 contracts 009.47 SPLIT, 009.60 TRACE and 009.62 CHANGE.",
+    "Updated Item009 project register contract review states for positions 04, 17 and 19.",
+    "No Item007 implementation files or Item009 conformance test modules were created.",
+    "No new error codes or controlled relation/segmentation registry values were registered.",
+    "No ratified MSSV document was modified."
   ],
   "manifest_self_reference_note": "branch_head_at_manifest_creation identifies the Item009 branch parent before this three-file commit. The resulting commit and final blob IDs are to be recorded by exact Git read-back after commit.",
-  "status": "PROPOSED_ITEM009_COMPANION_PENDING_EXACT_HEAD_REVIEW",
+  "status": "PARTIAL_ITEM009_CONTRACT_DRAFTS_COMMITTED; RATIFICATION_PENDING",
   "register_followups": {
     "001": {
       "pull_request_url": "https://github.com/RalphCraythorne/Axi0mPr1me/pull/216",
@@ -281,6 +382,11 @@
     "The Item009 branch retains six unique prior CHG-077/CHG-079 commits; closed PR #218 has not been reopened or replaced.",
     "No new Item009 pull request has been opened in this batch pending reconciliation of the existing closed PR and its unique branch content.",
     "The Engine002 REGISTER test counts and Python 3.13.5 runtime are owner-reported only, not independently reproduced.",
-    "CONVERT contract is a proposal, not ratified; test 009.85 is planned and not created."
+    "CONVERT contract is a proposal, not ratified; test 009.85 is planned and not created.",
+    "SPLIT position-04 contract remains a proposal; format/profile registry, held-result hand-off to READ and exact segment manifest decisions remain open.",
+    "TRACE position-17 contract remains a proposal; relationship registry, trust/source-authentication policy, traversal and snapshot decisions remain open.",
+    "CHANGE position-19 contract remains a proposal and production-blocked because MSSV assigns sequence/order enforcement to ORDER at position 11, while CHANGE creates a candidate at position 19; no approved hand-off exists.",
+    "Implementation files 007.13, 007.26 and 007.28 are planned, not created; conformance test files 009.86, 009.99 and 009.101 are planned, not created.",
+    "All user-provided engine design texts were treated as source input, not independently verified local files."
   ]
 }

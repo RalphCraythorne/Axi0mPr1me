@@ -111,7 +111,7 @@
       "engine_name": "SPLIT",
       "filename_acronym": "SPL",
       "group": "SPINE",
-      "status": "PLANNED_NOT_CREATED"
+      "status": "PROPOSED_DRAFT_COMMITTED_PENDING_REVIEW"
     },
     {
       "file_id": "009.48",
@@ -241,7 +241,7 @@
       "engine_name": "TRACE",
       "filename_acronym": "TRC",
       "group": "SKILL",
-      "status": "PLANNED_NOT_CREATED"
+      "status": "PROPOSED_DRAFT_COMMITTED_PENDING_REVIEW"
     },
     {
       "file_id": "009.61",
@@ -261,7 +261,7 @@
       "engine_name": "CHANGE",
       "filename_acronym": "CHG",
       "group": "SKILL",
-      "status": "PLANNED_NOT_CREATED"
+      "status": "PROPOSED_DRAFT_COMMITTED_PENDING_REVIEW"
     },
     {
       "file_id": "009.63",
@@ -930,6 +930,102 @@
     "ubuntu": "NOT_SUPPORTED_BY_OWNER_DECISION_NOT_TESTED",
     "historical_results": "PRESERVE_AS_HISTORICAL_EVIDENCE; do not relabel."
   },
-  "status": "PARTIAL — Item009 canonical register and CONVERT position-03 proposed contract added on the permanent Item009 branch; 39-contract and 39-test allocations await Item001 PR #216 merge; remaining contracts/tests are planned; implementations and production qualification are not established.",
-  "last_change_id": "CHG-085"
+  "status": "PARTIAL — CONVERT, SPLIT, TRACE and CHANGE contracts drafted on Item009 branch; all remain unratified; implementations and conformance tests are not created; CHANGE sequence hand-off is production-blocking.",
+  "last_change_id": "CHG-085",
+  "engine_contract_reviews": [
+    {
+      "canonical_engine_id": "004",
+      "canonical_step_no": 4,
+      "engine_name": "SPLIT",
+      "group": "SPINE",
+      "implementation_file_id": "007.13",
+      "contract_file_id": "009.47",
+      "conformance_test_file_id": "009.86",
+      "contract_status": "PROPOSED_NOT_RATIFIED",
+      "implementation_status": "PLANNED_NOT_CREATED",
+      "test_status": "PLANNED_NOT_CREATED",
+      "blocking_decisions": [
+        "Supported format/profile registry",
+        "Atomicity and held-to-READ policy",
+        "Exact segment manifest and identifiers"
+      ],
+      "mssv_sections": [
+        "§2.4",
+        "§3.1",
+        "§4.2",
+        "§4.3",
+        "§4.4",
+        "§12.1",
+        "§12.2",
+        "§15",
+        "§18.3",
+        "§18.5",
+        "§18.6"
+      ]
+    },
+    {
+      "canonical_engine_id": "006",
+      "canonical_step_no": 17,
+      "engine_name": "TRACE",
+      "group": "SKILL",
+      "implementation_file_id": "007.26",
+      "contract_file_id": "009.60",
+      "conformance_test_file_id": "009.99",
+      "contract_status": "PROPOSED_NOT_RATIFIED",
+      "implementation_status": "PLANNED_NOT_CREATED",
+      "test_status": "PLANNED_NOT_CREATED",
+      "blocking_decisions": [
+        "Provenance link registry and traversable ancestry types",
+        "Trust/signature and source-authentication policy",
+        "Snapshot, conflict and retention policy"
+      ],
+      "mssv_sections": [
+        "§2.6",
+        "§3.2",
+        "§4.2",
+        "§4.3",
+        "§4.4",
+        "§12",
+        "§13",
+        "§15",
+        "§17",
+        "§18",
+        "§19"
+      ]
+    },
+    {
+      "canonical_engine_id": "005",
+      "canonical_step_no": 19,
+      "engine_name": "CHANGE",
+      "group": "SKILL",
+      "implementation_file_id": "007.28",
+      "contract_file_id": "009.62",
+      "conformance_test_file_id": "009.101",
+      "contract_status": "PROPOSED_NOT_RATIFIED_BLOCKED_SEQUENCE_HANDOFF",
+      "implementation_status": "PLANNED_NOT_CREATED",
+      "test_status": "PLANNED_NOT_CREATED",
+      "blocking_decisions": [
+        "Post-ORDER position-11 sequence allocation hand-off",
+        "Approved change/relation types and field scope",
+        "Concurrency and supersession resolution"
+      ],
+      "mssv_sections": [
+        "§2.4",
+        "§2.5",
+        "§2.6",
+        "§3.2",
+        "§4.2",
+        "§4.3",
+        "§4.4",
+        "§8",
+        "§9",
+        "§15",
+        "§16",
+        "§17",
+        "§18",
+        "§20"
+      ]
+    }
+  ],
+  "last_change_summary": "Add proposed contracts for SPLIT position 04, TRACE position 17 and CHANGE position 19 using registered Item009 IDs and ratified MSSV V2.0.0 crosswalk."
 }
