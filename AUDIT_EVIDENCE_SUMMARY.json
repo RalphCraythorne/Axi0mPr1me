@@ -1,0 +1,695 @@
+{
+  "audit_date": "2026-12-31",
+  "environment": "Python 3.13.5 / Linux x86_64 sandbox",
+  "z_drive_access": "NOT_ACCESSIBLE",
+  "archive_integrity": [
+    {
+      "archive": "CONVERT_003_TEST_EVIDENCE_20261231.zip",
+      "size_bytes": 6575,
+      "sha256": "59607c25044f00789da6608a96ca03b238e3f6e9baa0140f016363bd02a7abb5",
+      "entries": 10,
+      "crc_status": "PASS"
+    },
+    {
+      "archive": "PRIME_AVERITEC_BLIND_INPUT_TESTONLY.zip",
+      "size_bytes": 12167,
+      "sha256": "aca551a34723f37ef016cc6f55f723746fcadb4233e84d626b7c0ae88412e61f",
+      "entries": 6,
+      "crc_status": "PASS"
+    },
+    {
+      "archive": "PRIME_CHANGE_ENGINE_005_TEST_ONLY.zip",
+      "size_bytes": 25101,
+      "sha256": "070384ecdee8e6695b0070424960ded9af6746aa66133b8fa06dc75143b85338",
+      "entries": 10,
+      "crc_status": "PASS"
+    },
+    {
+      "archive": "PRIME_DEFINE_ENGINE_011_TEST_ONLY.zip",
+      "size_bytes": 17884,
+      "sha256": "48341b398cb1a5afa8d5698959d483a04f81a7dfa0ec12485064f24275b319a3",
+      "entries": 9,
+      "crc_status": "PASS"
+    },
+    {
+      "archive": "PRIME_ENGINES_001_003_TEST_ONLY.zip",
+      "size_bytes": 44339,
+      "sha256": "9b65c9f234c2c55c609baf9bf6c55f039f45a0e18406c2a5823ffa680bdf5bf7",
+      "entries": 12,
+      "crc_status": "PASS"
+    },
+    {
+      "archive": "PRIME_ENGINE_008_PROVE_TEST_ONLY_v0.1.1.zip",
+      "size_bytes": 25275,
+      "sha256": "7e20c1950d42822ed1eef7f04e7592e52439032152c443965239d2442936ae6d",
+      "entries": 8,
+      "crc_status": "PASS"
+    },
+    {
+      "archive": "PRIME_NAME_ENGINE_015_TEST_ONLY.zip",
+      "size_bytes": 19963,
+      "sha256": "b7d97f13bc6231aaa16d7d7af48a3eee764327772c062e24a0deddb3bcca77cf",
+      "entries": 8,
+      "crc_status": "PASS"
+    },
+    {
+      "archive": "PRIME_OPERATE_ENGINE_012_TEST_ONLY.zip",
+      "size_bytes": 24339,
+      "sha256": "456f29ef33fc30c58c5e98b62d1f39bce696d5c477db50ff839e0789ce3e89c5",
+      "entries": 9,
+      "crc_status": "PASS"
+    },
+    {
+      "archive": "PRIME_PACK_ENGINE_014_TEST_ONLY.zip",
+      "size_bytes": 16655,
+      "sha256": "f02ae13a1027ae72d7fc6f8b2a8a0ba695686fc96d04df2436aeda3c32c799be",
+      "entries": 5,
+      "crc_status": "PASS"
+    },
+    {
+      "archive": "PRIME_PROVE_TESTONLY_PACKAGE.zip",
+      "size_bytes": 31786,
+      "sha256": "a81c3623e34a936c023f24457fc1e347f93db7afd12fcdef5dc6a92a46ad93a3",
+      "entries": 8,
+      "crc_status": "PASS"
+    },
+    {
+      "archive": "PRIME_RECEIVE_ENGINE_001_TEST_ONLY.zip",
+      "size_bytes": 8274,
+      "sha256": "f29be5c9babeb66572bb0fc3ba44b0dd1104a97930d50d5a7e387ef9274947f3",
+      "entries": 3,
+      "crc_status": "PASS"
+    },
+    {
+      "archive": "PRIME_RECEIVE_ENGINE_001_TEST_ONLY_v0.1.1.zip",
+      "size_bytes": 8625,
+      "sha256": "eab59ecc024f0a3ffe87060b98753d181334b092a2714a1757f22db061351f8d",
+      "entries": 4,
+      "crc_status": "PASS"
+    },
+    {
+      "archive": "PRIME_REGISTER_ENGINE_002_TEST_ONLY.zip",
+      "size_bytes": 27430,
+      "sha256": "0506b9457310c20d7ba2007e64a0c1d49af1cea1d933b63a6749ed918e4392bb",
+      "entries": 10,
+      "crc_status": "PASS"
+    },
+    {
+      "archive": "PRIME_SPLIT_ENGINE_004_TEST_ONLY(1).zip",
+      "size_bytes": 15696,
+      "sha256": "753ac2fb14c8dab1b8b8996d590d50045471d0c11d28c233e1d7417766acd6ec",
+      "entries": 10,
+      "crc_status": "PASS"
+    },
+    {
+      "archive": "PRIME_SPLIT_ENGINE_004_TEST_ONLY(2).zip",
+      "size_bytes": 87624,
+      "sha256": "b3c00fd58f0331376b643ac4033aee4ed5296f24134da06f2f9fe2f4d515d8f2",
+      "entries": 27,
+      "crc_status": "PASS"
+    },
+    {
+      "archive": "PRIME_SPLIT_ENGINE_004_TEST_ONLY.zip",
+      "size_bytes": 66241,
+      "sha256": "fee2c5d3d5801bd65441ca0e6d6d82c434b72b2c3eb5cea4dc79a03ee71dd7cb",
+      "entries": 21,
+      "crc_status": "PASS"
+    },
+    {
+      "archive": "PRIME_TRACE_ENGINE_006_TEST_ONLY.zip",
+      "size_bytes": 22322,
+      "sha256": "c5919185a5fc0d110486344d4d7fbc44a6792504b0d2859abe5e67e276c8ae93",
+      "entries": 11,
+      "crc_status": "PASS"
+    },
+    {
+      "archive": "PRIME_WORD_ENGINE_013_TEST_ONLY.zip",
+      "size_bytes": 25216,
+      "sha256": "07ac9ddee7ac4004cb362a1bc17928ab7e495f466361ae923a7be125a4309395",
+      "entries": 8,
+      "crc_status": "PASS"
+    },
+    {
+      "archive": "SPLIT_004_CANDIDATE_TEST_EVIDENCE_20261231.zip",
+      "size_bytes": 45305,
+      "sha256": "24c86b396ddfc53753e345a77b933ae3aecebf4e5bbf8cb72524d54885b15e52",
+      "entries": 42,
+      "crc_status": "PASS"
+    }
+  ],
+  "python_syntax": {
+    "files": 53,
+    "passed": 53,
+    "failed": 0
+  },
+  "manifest_checks": [
+    {
+      "manifest": "PRIME_REGISTER_ENGINE_002_TEST_ONLY/SHA256SUMS_001_002.txt",
+      "entries_checked": 9,
+      "entries_match": 9,
+      "missing": [],
+      "mismatches": [],
+      "ignored_lines": []
+    },
+    {
+      "manifest": "PRIME_AVERITEC_BLIND_INPUT_TESTONLY/SHA256SUMS.txt",
+      "entries_checked": 5,
+      "entries_match": 5,
+      "missing": [],
+      "mismatches": [],
+      "ignored_lines": []
+    },
+    {
+      "manifest": "PRIME_PROVE_TESTONLY_PACKAGE/SHA256SUMS.txt",
+      "entries_checked": 7,
+      "entries_match": 7,
+      "missing": [],
+      "mismatches": [],
+      "ignored_lines": []
+    },
+    {
+      "manifest": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/SHA256SUMS_SPLIT_004.txt",
+      "entries_checked": 20,
+      "entries_match": 20,
+      "missing": [],
+      "mismatches": [],
+      "ignored_lines": []
+    },
+    {
+      "manifest": "PRIME_CHANGE_ENGINE_005_TEST_ONLY/PRIME_CHANGE_ENGINE_005_TEST_ONLY/SHA256SUMS.txt",
+      "entries_checked": 9,
+      "entries_match": 9,
+      "missing": [],
+      "mismatches": [],
+      "ignored_lines": []
+    },
+    {
+      "manifest": "PRIME_OPERATE_ENGINE_012_TEST_ONLY/PRIME_OPERATE_ENGINE_012_TEST_ONLY/SHA256SUMS.txt",
+      "entries_checked": 8,
+      "entries_match": 8,
+      "missing": [],
+      "mismatches": [],
+      "ignored_lines": []
+    },
+    {
+      "manifest": "PRIME_SPLIT_ENGINE_004_TEST_ONLY(2)/PRIME_SPLIT_ENGINE_004_TEST_ONLY/SHA256SUMS_PACKAGE.txt",
+      "entries_checked": 26,
+      "entries_match": 26,
+      "missing": [],
+      "mismatches": [],
+      "ignored_lines": []
+    },
+    {
+      "manifest": "PRIME_NAME_ENGINE_015_TEST_ONLY/PRIME_NAME_ENGINE_015_TEST_ONLY/SHA256SUMS.txt",
+      "entries_checked": 6,
+      "entries_match": 6,
+      "missing": [],
+      "mismatches": [],
+      "ignored_lines": []
+    },
+    {
+      "manifest": "SPLIT_004_CANDIDATE_TEST_EVIDENCE_20261231/SPLIT_004_REVIEW_20261231/SHA256SUMS.txt",
+      "entries_checked": 41,
+      "entries_match": 41,
+      "missing": [],
+      "mismatches": [],
+      "ignored_lines": []
+    },
+    {
+      "manifest": "SPLIT_004_CANDIDATE_TEST_EVIDENCE_20261231/SPLIT_004_REVIEW_20261231/candidate_B_persisted/SHA256SUMS_SPLIT_004.txt",
+      "entries_checked": 8,
+      "entries_match": 8,
+      "missing": [
+        "007.10_POS01_RECEIVE_RCV.py",
+        "007.11_POS02_REGISTER_REG.py",
+        "007.12_POS03_CONVERT_CNV.py",
+        "007.13_POS04_SPLIT_SPL.py",
+        "009.86_POS04_SPLIT_SPL_TEST.py",
+        "test_007_10_POS01_RECEIVE_RCV.py",
+        "test_007_11_POS02_REGISTER_REG.py",
+        "test_007_12_POS03_CONVERT_CNV.py",
+        "README_CONVERT_003.md",
+        "README_REGISTER_002.md",
+        "README_SPLIT_004.md",
+        "RUN_SPLIT_TEST_ONLY.ps1"
+      ],
+      "mismatches": [],
+      "ignored_lines": []
+    },
+    {
+      "manifest": "SPLIT_004_CANDIDATE_TEST_EVIDENCE_20261231/SPLIT_004_REVIEW_20261231/candidate_C_delivery/SHA256SUMS_PACKAGE.txt",
+      "entries_checked": 9,
+      "entries_match": 9,
+      "missing": [
+        "007.10_POS01_RECEIVE_RCV.py",
+        "007.11_POS02_REGISTER_REG.py",
+        "007.12_POS03_CONVERT_CNV.py",
+        "007.13_POS04_SPLIT_SPL.py",
+        "009.86_POS04_SPLIT_SPL_TEST.py",
+        "README_CONVERT_003.md",
+        "README_REGISTER_002.md",
+        "README_SPLIT_004.md",
+        "README_SPLIT_004_DELIVERY.md",
+        "REPO_STATUS_20261231.md",
+        "RERUN_EVIDENCE_20261231.md",
+        "RUN_PRIME_TEST_ONLY_SUITES.ps1",
+        "RUN_PRIME_TEST_ONLY_SUITES_ISOLATED.ps1",
+        "RUN_SPLIT_004_TEST_ONLY.ps1",
+        "test_007_10_POS01_RECEIVE_RCV.py",
+        "test_007_11_POS02_REGISTER_REG.py",
+        "test_007_12_POS03_CONVERT_CNV.py"
+      ],
+      "mismatches": [],
+      "ignored_lines": []
+    },
+    {
+      "manifest": "SPLIT_004_CANDIDATE_TEST_EVIDENCE_20261231/SPLIT_004_REVIEW_20261231/candidate_A_legacy/SHA256SUMS.txt",
+      "entries_checked": 4,
+      "entries_match": 4,
+      "missing": [
+        "007.13_POS04_SPLIT_SPL.py",
+        "009.86_POS04_SPLIT_SPL_TEST.py",
+        "README.md",
+        "README_SPLIT_004_TESTONLY.md"
+      ],
+      "mismatches": [],
+      "ignored_lines": []
+    },
+    {
+      "manifest": "PRIME_DEFINE_ENGINE_011_TEST_ONLY/PRIME_DEFINE_ENGINE_011_TEST_ONLY/SHA256SUMS.txt",
+      "entries_checked": 8,
+      "entries_match": 8,
+      "missing": [],
+      "mismatches": [],
+      "ignored_lines": []
+    },
+    {
+      "manifest": "PRIME_TRACE_ENGINE_006_TEST_ONLY/PRIME_TRACE_ENGINE_006_TEST_ONLY/SHA256SUMS.txt",
+      "entries_checked": 8,
+      "entries_match": 8,
+      "missing": [],
+      "mismatches": [],
+      "ignored_lines": []
+    },
+    {
+      "manifest": "PRIME_WORD_ENGINE_013_TEST_ONLY/PRIME_WORD_ENGINE_013_TEST_ONLY/SHA256SUMS.txt",
+      "entries_checked": 6,
+      "entries_match": 6,
+      "missing": [],
+      "mismatches": [],
+      "ignored_lines": []
+    },
+    {
+      "manifest": "PRIME_ENGINE_008_PROVE_TEST_ONLY_v0.1.1/PRIME_ENGINE_008_PROVE_TEST_ONLY_v0.1.1/SHA256SUMS.txt",
+      "entries_checked": 6,
+      "entries_match": 6,
+      "missing": [],
+      "mismatches": [],
+      "ignored_lines": []
+    },
+    {
+      "manifest": "PRIME_SPLIT_ENGINE_004_TEST_ONLY(1)/PRIME_SPLIT_ENGINE_004_TEST_ONLY/SHA256SUMS.txt",
+      "entries_checked": 8,
+      "entries_match": 8,
+      "missing": [],
+      "mismatches": [],
+      "ignored_lines": []
+    }
+  ],
+  "test_runs": [
+    {
+      "engine": "001 RECEIVE",
+      "candidate": "standalone RECEIVE archive",
+      "source_sha256": "8d68ce26495889c4232e92a395e845f7cfc308cccda3015a050125870d2c1b0d",
+      "test_sha256": "e403b7771626932dfba58367838803bceaa9e367ad4e99c0dc20bd3bdc162c0e",
+      "archive": "PRIME_RECEIVE_ENGINE_001_TEST_ONLY.zip",
+      "archive_sha256": "f29be5c9babeb66572bb0fc3ba44b0dd1104a97930d50d5a7e387ef9274947f3",
+      "tests": 16,
+      "passed": 16,
+      "failed": 0,
+      "status": "PASS",
+      "log": "RECEIVE_001_STANDALONE_ZIP.log",
+      "notes": "Standalone archive candidate; do not assume same source revision as combined 001\u2013003 archive.",
+      "log_sha256": "ee1d312aca49530726217c0259422b659e29109fc56d39d60c18c07a7491e0df",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    },
+    {
+      "engine": "002 REGISTER",
+      "candidate": "standalone REGISTER archive",
+      "source_sha256": "4b7382ce514e1e2e28342f3c1deec0b5beaddcfbe905121c5a33b9f977751caf",
+      "test_sha256": "20ed90e9e18a6e4aacfd648167008d9a0e3d6eda670349c0f44cdf94e2552eb9",
+      "archive": "PRIME_REGISTER_ENGINE_002_TEST_ONLY.zip",
+      "archive_sha256": "0506b9457310c20d7ba2007e64a0c1d49af1cea1d933b63a6749ed918e4392bb",
+      "tests": 34,
+      "passed": 34,
+      "failed": 0,
+      "status": "PASS",
+      "log": "REGISTER_002_STANDALONE_ZIP.log",
+      "notes": "Standalone archive suite; includes RECEIVE dependency source.",
+      "log_sha256": "6736bd8f9eaa808df34f30a48c9a0f9c43e155db678e8b2fada1ee989e4e9e3d",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    },
+    {
+      "engine": "001 RECEIVE",
+      "candidate": "combined 001\u2013003 archive RECEIVE variant",
+      "source_sha256": "224c6840c0a20d1283ac6603369b2ceaf2332e33a153a4eda696d826bfbb2b66",
+      "test_sha256": "6a61d8be45d604c4e42a75cafba83829247ec6b39ac9192e4aed07f0f9f93c55",
+      "archive": "PRIME_ENGINES_001_003_TEST_ONLY.zip",
+      "archive_sha256": "9b65c9f234c2c55c609baf9bf6c55f039f45a0e18406c2a5823ffa680bdf5bf7",
+      "tests": 16,
+      "passed": 16,
+      "failed": 0,
+      "status": "PASS",
+      "log": "COMBINED_RECEIVE_001.log",
+      "notes": "Distinct from standalone RECEIVE source/test hashes.",
+      "log_sha256": "a1d0495607f4dcde25d4e3cb9f91ffa010603c637c008c2046ca52812677d705",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    },
+    {
+      "engine": "002 REGISTER",
+      "candidate": "combined 001\u2013003 archive REGISTER variant",
+      "source_sha256": "4b7382ce514e1e2e28342f3c1deec0b5beaddcfbe905121c5a33b9f977751caf",
+      "test_sha256": "e038eec954bba714fdbb52356d2d725548fee9aa90ecb0f530b5af2e343ecb35",
+      "archive": "PRIME_ENGINES_001_003_TEST_ONLY.zip",
+      "archive_sha256": "9b65c9f234c2c55c609baf9bf6c55f039f45a0e18406c2a5823ffa680bdf5bf7",
+      "tests": 34,
+      "passed": 34,
+      "failed": 0,
+      "status": "PASS",
+      "log": "COMBINED_REGISTER_002.log",
+      "notes": "Test file differs from standalone REGISTER test file.",
+      "log_sha256": "b33653e8a338ead9b7613933f3e6edfc6bf19155fb907bda3ea5342d6d2be2c1",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    },
+    {
+      "engine": "003 CONVERT",
+      "candidate": "combined 001\u2013003 archive",
+      "source_sha256": "1c17ae03870ef10fa185842494bc4130a8fdcd8603e628b02a80578f9cda776f",
+      "test_sha256": "171cc969e4f970e0ec056e8f3352f847cec817df5fd2819af4ed773ec756e68b",
+      "archive": "PRIME_ENGINES_001_003_TEST_ONLY.zip",
+      "archive_sha256": "9b65c9f234c2c55c609baf9bf6c55f039f45a0e18406c2a5823ffa680bdf5bf7",
+      "tests": 37,
+      "passed": 37,
+      "failed": 0,
+      "status": "PASS",
+      "log": "COMBINED_CONVERT_003.log",
+      "notes": "Separate CONVERT evidence ZIP contains receipts/logs, not executable source/test.",
+      "log_sha256": "82ed955b45f7a8767edf2be716e844ceb892bb4a1cfe516feb1ec072c0ac8c32",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    },
+    {
+      "engine": "004 SPLIT",
+      "candidate": "A \u2014 legacy in-memory",
+      "source_sha256": "f5e7dbf260f3657a8c87b3a80e17a3d47e2b9267bfef6ac133abc4ce65681ba3",
+      "test_sha256": "0e46b3f2affaba08868079ba2638ade082b0d5954b64b94b8d0064e968237779",
+      "archive": "PRIME_SPLIT_ENGINE_004_TEST_ONLY(1).zip",
+      "archive_sha256": "753ac2fb14c8dab1b8b8996d590d50045471d0c11d28c233e1d7417766acd6ec",
+      "tests": 34,
+      "passed": 34,
+      "failed": 0,
+      "status": "PASS",
+      "log": "SPLIT_004_candidate_A_legacy.log",
+      "notes": "Requires upstream 001\u2013003 test dependencies staged into isolated copy. Historical candidate; not selected as authoritative.",
+      "log_sha256": "69481c9a23ad320059b8736abcdc22ef280b1340d636e8b9a78fb7fa5fedfd5d",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    },
+    {
+      "engine": "004 SPLIT",
+      "candidate": "B \u2014 persisted-store package",
+      "source_sha256": "d98ae9692f77831ac95ca525a2b871dead92df37bffb27d56fd17d9fd198a46a",
+      "test_sha256": "9e755a565c8ce52a276b8366982b7dae1edd04304a210d9ccf3174a0d696bd59",
+      "archive": "PRIME_SPLIT_ENGINE_004_TEST_ONLY.zip",
+      "archive_sha256": "fee2c5d3d5801bd65441ca0e6d6d82c434b72b2c3eb5cea4dc79a03ee71dd7cb",
+      "tests": 29,
+      "passed": 29,
+      "failed": 0,
+      "status": "PASS",
+      "log": "SPLIT_004_candidate_B_persisted.log",
+      "notes": "Source/test bytes identical to candidate C; package contents and archive identity differ.",
+      "log_sha256": "c812b34d3e1b6082b82e3b3bc6856768a7fe19a4ab008cebbca14246ba6d5877",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    },
+    {
+      "engine": "004 SPLIT",
+      "candidate": "C \u2014 persisted delivery bundle",
+      "source_sha256": "d98ae9692f77831ac95ca525a2b871dead92df37bffb27d56fd17d9fd198a46a",
+      "test_sha256": "9e755a565c8ce52a276b8366982b7dae1edd04304a210d9ccf3174a0d696bd59",
+      "archive": "PRIME_SPLIT_ENGINE_004_TEST_ONLY(2).zip",
+      "archive_sha256": "b3c00fd58f0331376b643ac4033aee4ed5296f24134da06f2f9fe2f4d515d8f2",
+      "tests": 29,
+      "passed": 29,
+      "failed": 0,
+      "status": "PASS",
+      "log": "SPLIT_004_candidate_C_delivery.log",
+      "notes": "Source/test execution set identical to B; additional delivery/evidence files retained.",
+      "log_sha256": "9c225326b74ac99fe16ca144705f1edc32d5e855859430b38ade4fd27b0b84b1",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    },
+    {
+      "engine": "005 CHANGE",
+      "candidate": "official named ZIP package candidate",
+      "source_sha256": "0c205cc449133e97d21e35697aa7405cebf8d36a318a967727a20cf7d6059b7d",
+      "test_sha256": "28638146812953ed7024a328ee06180a98910aca780fb866374a28b4accc2caf",
+      "archive": "PRIME_CHANGE_ENGINE_005_TEST_ONLY.zip",
+      "archive_sha256": "070384ecdee8e6695b0070424960ded9af6746aa66133b8fa06dc75143b85338",
+      "tests": 54,
+      "passed": 54,
+      "failed": 0,
+      "status": "PASS",
+      "log": "CHANGE_005_ZIP.log",
+      "notes": "Source hash is the 22,607-byte package source.",
+      "log_sha256": "589809aa5fec18f5e4a6f8f989dcab5923fc8b2fd612d14645e1f8a5984623bd",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    },
+    {
+      "engine": "006 TRACE",
+      "candidate": "TRACE package ZIP candidate",
+      "source_sha256": "a1fdb844bdcbd0026463b65f2bc52f77c922ddf0d81557308d1de5026266a780",
+      "test_sha256": "eb2d10bcfbf3be2eed760278b38ffda9df7da53c35496e1824954b204e28b0a2",
+      "archive": "PRIME_TRACE_ENGINE_006_TEST_ONLY.zip",
+      "archive_sha256": "c5919185a5fc0d110486344d4d7fbc44a6792504b0d2859abe5e67e276c8ae93",
+      "tests": 46,
+      "passed": 46,
+      "failed": 0,
+      "status": "PASS",
+      "log": "TRACE_006_ZIP.log",
+      "notes": "This is the 17,193-byte source variant and passes the exact bundled 46-test suite.",
+      "log_sha256": "fec308ba9093537cbd59010dc2a86f8b357e4ea35f0488cd3650eaaad899beed",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    },
+    {
+      "engine": "008 PROVE",
+      "candidate": "PRIME_PROVE_TESTONLY_PACKAGE ZIP",
+      "source_sha256": "5e85a20fbc843e9c2fe117986bf40c48207ea28962312012e97cbae7b9ac0346",
+      "test_sha256": "0b8047d61c2168cd461ba7b4753a235883363b726550f9b22838e71bae1126fb",
+      "archive": "PRIME_PROVE_TESTONLY_PACKAGE.zip",
+      "archive_sha256": "a81c3623e34a936c023f24457fc1e347f93db7afd12fcdef5dc6a92a46ad93a3",
+      "tests": 24,
+      "passed": 24,
+      "failed": 0,
+      "status": "PASS",
+      "log": "extracted_RUN.log",
+      "notes": "Source/test are byte-identical to v0.1.1 ZIP; contract and package-status documents differ.",
+      "log_sha256": "5529549186e28b1266aaebd8421b0c16c659ebd7f4421c95bfb8c7de2a701335",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    },
+    {
+      "engine": "008 PROVE",
+      "candidate": "v0.1.1 ZIP package",
+      "source_sha256": "5e85a20fbc843e9c2fe117986bf40c48207ea28962312012e97cbae7b9ac0346",
+      "test_sha256": "0b8047d61c2168cd461ba7b4753a235883363b726550f9b22838e71bae1126fb",
+      "archive": "PRIME_ENGINE_008_PROVE_TEST_ONLY_v0.1.1.zip",
+      "archive_sha256": "7e20c1950d42822ed1eef7f04e7592e52439032152c443965239d2442936ae6d",
+      "tests": 24,
+      "passed": 24,
+      "failed": 0,
+      "status": "PASS",
+      "log": "PRIME_ENGINE_008_PROVE_TEST_ONLY_v0.1.1_RUN.log",
+      "notes": "Same implementation/test bytes as other PROVE ZIP; contract and status metadata are different.",
+      "log_sha256": "3b4f749705849b1657674c76989f269b064956a6cdc7c8e3268e0d6ec943bdac",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    },
+    {
+      "engine": "011 DEFINE",
+      "candidate": "DEFINE package ZIP",
+      "source_sha256": "ddfed4bb8e7b93df1497c7726ed5405c82495ba73aebdc11affe883d79b5a474",
+      "test_sha256": "c53441efd5bfe659afaccc7baf56a8a2bad3bca8aa6ef1c6ccd122853b160ca3",
+      "archive": "PRIME_DEFINE_ENGINE_011_TEST_ONLY.zip",
+      "archive_sha256": "48341b398cb1a5afa8d5698959d483a04f81a7dfa0ec12485064f24275b319a3",
+      "tests": 40,
+      "passed": 40,
+      "failed": 0,
+      "status": "PASS",
+      "log": "DEFINE_011_ZIP.log",
+      "notes": "Local package conformance harness; Item 007 / Item 009 allocation status remains unconfirmed.",
+      "log_sha256": "d09f533ff4adaab156e94e7289560f33dfda0271fba11792d4f378a7ba3deea3",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    },
+    {
+      "engine": "012 OPERATE",
+      "candidate": "OPERATE package ZIP",
+      "source_sha256": "b86d33f9b978372a3191f07665783c407bf8be39a864ca6b06e261e70f5e28c0",
+      "test_sha256": "8ce5258b4590d35c258cd2481cb7ba38c48630c9b023b02a14c2088af467a3c5",
+      "archive": "PRIME_OPERATE_ENGINE_012_TEST_ONLY.zip",
+      "archive_sha256": "456f29ef33fc30c58c5e98b62d1f39bce696d5c477db50ff839e0789ce3e89c5",
+      "tests": 59,
+      "passed": 59,
+      "failed": 0,
+      "status": "PASS",
+      "log": "OPERATE_012_ZIP.log",
+      "notes": "The Item 007 source filename is 007.32_POS23_OPERATE_OPR.py.",
+      "log_sha256": "7cc37c29a93238ac0eff21181be00c568c27a203a9d2a7ac1303ad5ffe5170e0",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    },
+    {
+      "engine": "013 WORD",
+      "candidate": "WORD package ZIP",
+      "source_sha256": "0c6a61e386000d807c03c549a240771c45415b4d8e342373f5e6a1c583823d9f",
+      "test_sha256": "650d9941396a44ff248934a9a230b3d3614bb951b2047f62c5c8effc07f5ad89",
+      "archive": "PRIME_WORD_ENGINE_013_TEST_ONLY.zip",
+      "archive_sha256": "07ac9ddee7ac4004cb362a1bc17928ab7e495f466361ae923a7be125a4309395",
+      "tests": 55,
+      "passed": 55,
+      "failed": 0,
+      "status": "PASS",
+      "log": "WORD_013_ZIP.log",
+      "notes": "Candidate package; proposed/not ratified/not production-qualified.",
+      "log_sha256": "bc56c2644caa6b6b5133c27fd51be26db8e8e4694c4db23ab4378f8684f83535",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    },
+    {
+      "engine": "014 PACK",
+      "candidate": "PACK package ZIP",
+      "source_sha256": "5f6adf78f6c4c6086a7f58602821f1a88be051ada8750313648d360edcd29c5e",
+      "test_sha256": "74ba55f8bf63bc6c5dce2fbb5762a337566423ea67cbef9bb9cdb4563cb9b47a",
+      "archive": "PRIME_PACK_ENGINE_014_TEST_ONLY.zip",
+      "archive_sha256": "f02ae13a1027ae72d7fc6f8b2a8a0ba695686fc96d04df2436aeda3c32c799be",
+      "tests": 49,
+      "passed": 49,
+      "failed": 0,
+      "status": "PASS",
+      "log": "PACK_014_ZIP.log",
+      "notes": "Item 007 proposed source is 007.19_POS10_PACK_PCK.py; contract/test allocation not verified.",
+      "log_sha256": "b467998a33717a0e9295b10c3914679bf241089f354ab109ab9d2fb7b497c385",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    },
+    {
+      "engine": "015 NAME",
+      "candidate": "NAME package ZIP",
+      "source_sha256": "68cae66dd7adf5bb5280031cb738405fb407d0cf2347bf57eb4a21ed2c2834e4",
+      "test_sha256": "7484ece4d6a3a8aca5915de651bd1c9971c653b45415aea574f6226978a3b0d6",
+      "archive": "PRIME_NAME_ENGINE_015_TEST_ONLY.zip",
+      "archive_sha256": "b7d97f13bc6231aaa16d7d7af48a3eee764327772c062e24a0deddb3bcca77cf",
+      "tests": 41,
+      "passed": 41,
+      "failed": 0,
+      "status": "PASS",
+      "log": "NAME_015_ZIP.log",
+      "notes": "Local TEST_ONLY candidate; formal Item 007 / Item 009 allocation not confirmed.",
+      "log_sha256": "b8cf23c78d3201d10672b468053b65dcef45141fdd3e9f937f4bd4c7d7af3d02",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    },
+    {
+      "engine": "AVeriTeC blind-input adapter",
+      "candidate": "synthetic blind-input test ZIP",
+      "source_sha256": "282b316486c24bfd59d2c4af4a6d2d80ac91f5a0eada8396be9bbc19803cc690",
+      "test_sha256": "5c307f6c9231b6fcb37f5606dc9b56e9ab3f74d48ceb66a75d1afc08b0bad6c1",
+      "archive": "PRIME_AVERITEC_BLIND_INPUT_TESTONLY.zip",
+      "archive_sha256": "aca551a34723f37ef016cc6f55f723746fcadb4233e84d626b7c0ae88412e61f",
+      "tests": 9,
+      "passed": 9,
+      "failed": 0,
+      "status": "PASS",
+      "log": "AVERITEC_BLIND_INPUT.log",
+      "notes": "Separate external-adapter utility, not one of canonical engines 001\u2013039; synthetic fixtures only.",
+      "log_sha256": "a9ca40362f88b1f4001068d32336cf3dcee9572cd76e0f966610e9fd2cd0bf06",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    },
+    {
+      "engine": "009 READ",
+      "candidate": "Library source/test pair; absent from supplied Z list",
+      "source_sha256": "8b058338335f389fc04459cc10325915f62bdf5a494279d018ccc498478f6638",
+      "test_sha256": "c42729926603348d483e936538a323a7fac7844062727d6db0438b01278c1041",
+      "tests": 21,
+      "passed": 21,
+      "failed": 0,
+      "status": "PASS_LIBRARY_COPY_ONLY",
+      "log": "READ_009.log",
+      "notes": "Source 007.14_POS05_READ_REA.py and test_007_14_POS05_READ_REA.py; no READ package folder/ZIP in supplied Z path list.",
+      "log_sha256": "23fec5983d6de33619e2a51d3f1589b28df74dfeba43c0b0f75414dcdccb1082",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    },
+    {
+      "engine": "010 PLACE",
+      "candidate": "Library source/test pair; absent from supplied Z list",
+      "source_sha256": "0691f41b4577c89e374bf648e8ff786c9380d479c08578f3c20aa36693198894",
+      "test_sha256": "5a5cb8f79c8f0697a0f2b7061eee77b53bb339f7791def60d8425bf0052f070c",
+      "tests": 53,
+      "passed": 53,
+      "failed": 0,
+      "status": "PASS_LIBRARY_COPY_ONLY",
+      "log": "PLACE_010.log",
+      "notes": "Source 007.18_POS09_PLACE_PLC.py and test_007_18_POS09_PLACE_PLC.py; README says 50 but current test file executes 53.",
+      "log_sha256": "a824485867e4c5786449a3c1c25f3798092e402d0d00bc4d10c4f96288462d3c",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    },
+    {
+      "engine": "006 TRACE",
+      "candidate": "alternate loose Library source variant; not archive source",
+      "source_sha256": "3eaa24101aff7bd3b0c256d1f1618df72668b3316fe187ffe4939d31dbde98ac",
+      "test_sha256": "eb2d10bcfbf3be2eed760278b38ffda9df7da53c35496e1824954b204e28b0a2",
+      "tests": 46,
+      "passed": 43,
+      "failed": 3,
+      "status": "FAIL_LIBRARY_COPY_ONLY",
+      "log": "TRACE_006_A.log",
+      "notes": "Recursive depth traversal raises RecursionError; manifest omits lineage_link_refs and lineage_node_refs. This differs from the 17,193-byte ZIP source, which passes.",
+      "log_sha256": "bec7716ed743762c909c816e2cae99be08f2e19819081caf04cac04a77c9b6be",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    },
+    {
+      "engine": "005 CHANGE",
+      "candidate": "alternate loose Library source variant; not archive source",
+      "source_sha256": "161ca8ca49d579bee0b1bf39fe243a73eb952ffa7b9782f4f45dd71449048f80",
+      "test_sha256": "28638146812953ed7024a328ee06180a98910aca780fb866374a28b4accc2caf",
+      "tests": 0,
+      "passed": 0,
+      "failed": 1,
+      "status": "FAIL_IMPORT",
+      "log": "CHANGE_005_B.log",
+      "notes": "Test discovery fails: imported source has no ChangeRequest attribute. No test cases executed.",
+      "log_sha256": "2b13062b9f6d8a9ce859c2d6cc0d40375b9f814fce6b24a6534ebaf4b084f31f",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    },
+    {
+      "engine": "008 PROVE",
+      "candidate": "legacy loose Library source/test candidate; not user ZIP payload",
+      "source_sha256": "8cfe24667e7f4b781324aa7a27190454158c2217b8905b309ab96b5972a57575",
+      "test_sha256": "4024a835cded2b1a72fcbb0f5a7961d4684871b8b2ea1c12066242552f84095d",
+      "tests": 15,
+      "passed": 15,
+      "failed": 0,
+      "status": "PASS_LIBRARY_COPY_ONLY",
+      "log": "PROVE_008_LEGACY.log",
+      "notes": "Older candidate pair; do not merge with v0.1.1 package identity.",
+      "log_sha256": "b40176e3bd95625047530b3c06b6947d92c9a359503d3c3ab713b6442463480d",
+      "environment": "Python 3.13.5 / Linux x86_64 sandbox"
+    }
+  ],
+  "prove_same_execution_files": {
+    "007.39_POS30_PROVE_PRV.py": {
+      "identical": true,
+      "sha256": "5e85a20fbc843e9c2fe117986bf40c48207ea28962312012e97cbae7b9ac0346"
+    },
+    "009.112_POS30_PROVE_PRV_TEST.py": {
+      "identical": true,
+      "sha256": "0b8047d61c2168cd461ba7b4753a235883363b726550f9b22838e71bae1126fb"
+    },
+    "contract": {
+      "identical": false,
+      "sha256_package": "87ebbb8532a9c2f09cacb176877914401a204af8d7d503acca1d56b56e9e92d2",
+      "sha256_v0_1_1": "8f085ff926fbee0f87ebd9f243c48736faac6db6618af86e5c96c790e229eda7"
+    }
+  },
+  "renames_executed": false
+}

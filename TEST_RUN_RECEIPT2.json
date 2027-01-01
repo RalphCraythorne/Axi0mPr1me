@@ -1,0 +1,71 @@
+{
+  "schema": "PRIME-PACK-014-TESTONLY-RUN-RECEIPT",
+  "schema_version": "1.0.0",
+  "run_id": "PRIME-PACK-014-TESTONLY-20261231T142045+0200",
+  "recorded_at": "2026-12-31T14:20:45+02:00",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "system": "Linux",
+    "python_version": "3.13.5",
+    "python_implementation": "CPython"
+  },
+  "commands": [
+    "python -W error::ResourceWarning -m unittest discover -s tests -v",
+    "python -W error::ResourceWarning -m py_compile 007_PRIME_RUNTIME_CORE/007.19_POS10_PACK_PCK.py tests/test_pack_engine_014.py"
+  ],
+  "results": {
+    "unittest": {
+      "status": "PASS",
+      "tests_run": 49,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "process_exit_code": 0
+    },
+    "py_compile": {
+      "status": "PASS",
+      "process_exit_code": 0
+    },
+    "resource_warnings": {
+      "policy": "treated as errors",
+      "observed": "none"
+    }
+  },
+  "scope": "Local container TEST_ONLY authoring checks on the final implementation and bundled authoring tests; not Windows-host, repository, Item009 formal conformance, integration, ARC, production, or MSSV qualification evidence.",
+  "authority": {
+    "mssv": "V2.0.0",
+    "status": "OWNER-RATIFIED",
+    "item005_modified": false
+  },
+  "non_claims": [
+    "No Git operation, commit, push, pull request or repository read-back was performed.",
+    "No Item001 implementation reservation or Item009 contract/test allocation is asserted.",
+    "No ORDER allocator, canonical serializer binding, production vocabulary/sentinel registry, canonical ledger, ARC dispatcher, or LOG integration is implemented.",
+    "No production MODE 1 record, VERIFIED1 verdict, or production qualification is established."
+  ],
+  "archive_verification_run": {
+    "run_id": "PRIME-PACK-014-ARCHIVE-VERIFY-20261231T142108+0200",
+    "recorded_at": "2026-12-31T14:21:08+02:00",
+    "tested_artifact": "PRIME_PACK_ENGINE_014_TEST_ONLY.zip — extracted package copy",
+    "environment": {
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python_version": "3.13.5"
+    },
+    "results": {
+      "unittest": {
+        "status": "PASS",
+        "tests_run": 49,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "process_exit_code": 0
+      },
+      "py_compile": {
+        "status": "PASS",
+        "process_exit_code": 0
+      },
+      "zip_crc_before_extraction": "PASS"
+    },
+    "scope": "The archive-extracted source and test files passed the same TEST_ONLY authoring checks; this is not host Windows, repository, Item009 formal conformance, integration, ARC, production, or MSSV qualification."
+  }
+}

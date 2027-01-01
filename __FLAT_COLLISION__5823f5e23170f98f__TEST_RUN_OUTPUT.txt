@@ -1,0 +1,19 @@
+test_all_defeated (test_026_26_01_INFER_INF.TestInfer.test_all_defeated) ... ok
+test_bad_conclusion (test_026_26_01_INFER_INF.TestInfer.test_bad_conclusion) ... ok
+test_bad_premise_type (test_026_26_01_INFER_INF.TestInfer.test_bad_premise_type) ... ok
+test_bad_shape_rejected (test_026_26_01_INFER_INF.TestInfer.test_bad_shape_rejected) ... ok
+test_conflicting_rules_retained (test_026_26_01_INFER_INF.TestInfer.test_conflicting_rules_retained) ... ok
+test_defeater (test_026_26_01_INFER_INF.TestInfer.test_defeater) ... ok
+test_defeater_recorded (test_026_26_01_INFER_INF.TestInfer.test_defeater_recorded) ... ok
+test_duplicate_rule_rejected (test_026_26_01_INFER_INF.TestInfer.test_duplicate_rule_rejected) ... ok
+test_empty_rules (test_026_26_01_INFER_INF.TestInfer.test_empty_rules) ... ok
+test_mode0 (test_026_26_01_INFER_INF.TestInfer.test_mode0) ... ok
+test_no_priority_guess (test_026_26_01_INFER_INF.TestInfer.test_no_priority_guess) ... ok
+test_one_rule (test_026_26_01_INFER_INF.TestInfer.test_one_rule) ... ok
+test_rule_not_triggered (test_026_26_01_INFER_INF.TestInfer.test_rule_not_triggered) ... ok
+test_rules_sorted (test_026_26_01_INFER_INF.TestInfer.test_rules_sorted) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.006s
+
+OK

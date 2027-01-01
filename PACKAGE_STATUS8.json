@@ -1,0 +1,120 @@
+{
+  "schema": "PRIME-WORD-ENGINE-013-TESTONLY-PACKAGE-STATUS",
+  "schema_version": "1.0.0",
+  "created_date": "2026-12-31",
+  "created_timezone": "Africa/Johannesburg",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "canonical_engine": {
+    "id": "013",
+    "name": "WORD",
+    "acronym": "WRD",
+    "position": 6,
+    "class": "SKILL",
+    "proposed_implementation_class": "LexiconResolver"
+  },
+  "authority": {
+    "mssv": "003.01 MSSV V2.0.0",
+    "mssv_status": "OWNER-RATIFIED",
+    "mssv_source_blob": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "mssv_modified": false,
+    "v2_1_0": "UNRATIFIED_CANDIDATE_NOT_OPERATIVE",
+    "repository_head_read_in_this_task": "NOT_VERIFIED",
+    "working_branch_read_in_this_task": "NOT_VERIFIED"
+  },
+  "library_review": {
+    "user_machine_paths_under_Z_39_ENGINES": "NOT_DIRECTLY_ACCESSIBLE_FROM_THIS_SESSION",
+    "library_intake_manifest": "INTAKE_FILE_MANIFEST_20261231.csv",
+    "library_manifest_read": "PASS",
+    "reviewed_source_groups": [
+      "SPLIT_004 package variants 01-03 and implementation/test candidates",
+      "RECEIVE_001, REGISTER_002, CONVERT_003, PROVE_030 source packages/evidence",
+      "AVeriTeC blind-input package and adapter",
+      "PRIME39_ENGINE_BINDING_CROSSWALK.csv",
+      "historical WORD/LexiconResolver binding inventory"
+    ],
+    "historical_word_source_disposition": "NOT_REUSED; static audit recorded NFKC/casefold, unpinned lexicon and offsets into normalized rather than original source; runtime NOT_TESTED"
+  },
+  "allocations": {
+    "item001_register_readback": "NOT_VERIFIED",
+    "item007_implementation_file_id": "NOT_ALLOCATED_OR_VERIFIED",
+    "item007_implementation_canonical_path": "NOT_ALLOCATED_OR_VERIFIED",
+    "item009_contract_file_id": "NOT_ALLOCATED_OR_VERIFIED",
+    "item009_test_file_id": "NOT_ALLOCATED_OR_VERIFIED",
+    "no_suffix_inferred_from_firing_position": true
+  },
+  "candidate_scope": {
+    "profile": "TEST_ONLY",
+    "class": "LexiconResolver",
+    "inputs": "READ 009 / position 05 source bytes, pinned spans, token scope, MODE, pinned lexicon and policy",
+    "matching": "Exact canonical or explicitly registered aliases; case-sensitive; no normalization",
+    "ambiguity": "AMBIGUOUS; sorted candidate entry IDs; no chosen entry",
+    "unknown": "UNRESOLVED; no default vocabulary value",
+    "source_preservation": "Original bytes SHA-256 and exact UTF-8 byte/code-point span cross-check",
+    "registry": "Synthetic TEST_ONLY_FIXTURE only; separate registry_version and lexicon_version",
+    "canonicalization": "WORD_TEST_ONLY_JSON_CANON_V1; package-local only, not production JCS claim",
+    "phrase_policy": "Single-token mode or explicit whitespace-contiguous longest-match mode; punctuation breaks phrases",
+    "mode": "Passed through unchanged; no inference or promotion",
+    "record_mutation": "NONE",
+    "ledger_or_arc_writes": "NONE",
+    "network": "NOT_USED",
+    "production_registry_authentication": "NOT_IMPLEMENTED",
+    "production_signature_or_key_validation": "NOT_IMPLEMENTED"
+  },
+  "tests": {
+    "compile": "PASS",
+    "compile_command": "python -m py_compile WORD_ENGINE_013_TEST_ONLY.py test_word_engine_013_testonly.py",
+    "unittest": "55/55 PASS",
+    "unittest_command": "python -m unittest -v test_word_engine_013_testonly.py",
+    "passed": 55,
+    "failed": 0,
+    "skipped": 0,
+    "environment": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "windows": "NOT_TESTED",
+    "python_3_11": "NOT_TESTED",
+    "user_Z_drive_packages": "NOT_TESTED_IN_USER_ENVIRONMENT",
+    "live_dispatcher": "NOT_TESTED",
+    "canonical_arc_integration": "NOT_TESTED",
+    "production_registry_and_signature_validation": "NOT_TESTED",
+    "independent_conformance_verification": "NOT_TESTED",
+    "averitec_500_claim_benchmark": "NOT_RUN"
+  },
+  "qualification": {
+    "specification": "PROPOSED_NOT_RATIFIED",
+    "implementation": "TEST_ONLY_CANDIDATE_BUILT",
+    "binding_manifest": "NOT_PROVED",
+    "repository_registration": "NOT_DONE",
+    "production_qualification": "NOT_QUALIFIED"
+  },
+  "side_effects": {
+    "package_files_created_under": "/mnt/data/PRIME_WORD_ENGINE_013_TEST_ONLY",
+    "repository_writes": "NONE",
+    "git_commits": "NONE",
+    "git_pushes": "NONE",
+    "user_machine_writes": "NONE",
+    "package_installs": "NONE"
+  },
+  "files": {
+    "WORD_ENGINE_013_TEST_ONLY.py": {
+      "bytes": 31845,
+      "sha256": "0c6a61e386000d807c03c549a240771c45415b4d8e342373f5e6a1c583823d9f"
+    },
+    "test_word_engine_013_testonly.py": {
+      "bytes": 25871,
+      "sha256": "650d9941396a44ff248934a9a230b3d3614bb951b2047f62c5c8effc07f5ad89"
+    },
+    "WORD_ENGINE_013_CONTRACT_PROPOSAL.md": {
+      "bytes": 15791,
+      "sha256": "3071135e4d25b2971cc4f2141d612888978c176b6a537d9d7500546bb5eb64d0"
+    },
+    "README.md": {
+      "bytes": 2948,
+      "sha256": "a70fc8facf6a8f43fc74a6a58c58fe1248f39c9fcc66cd2dd57c0f33e56d074b"
+    },
+    "TEST_RUN.txt": {
+      "bytes": 8761,
+      "sha256": "95ccb4aa37c5ca7cd3fa1ef0fb60315a527cda7e4658fa27d9560c3ef9fe7166"
+    }
+  },
+  "overall_status": "TEST_ONLY_CANDIDATE_BUILT; COMPILE_PASS; 55_OF_55_LOCAL_TESTS_PASS; NOT_RATIFIED; NOT_BOUND; NOT_PRODUCTION_QUALIFIED"
+}

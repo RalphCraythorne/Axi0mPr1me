@@ -1,0 +1,61 @@
+{
+  "schema_id": "prime-engine-build-test-receipt",
+  "schema_version": "1.0.0",
+  "build_scope": "ENGINE_007_SPEC_PROPOSAL_AND_ENGINE_005_006_TEST_ONLY_CANDIDATES",
+  "created_at_utc": "2026-12-31T12:22:19Z",
+  "runtime": {
+    "python_version": "3.13.5",
+    "python_implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python_3_11_available_in_build_environment": false,
+    "windows_runtime_tested": false
+  },
+  "commands": [
+    {
+      "command": "python -m py_compile 007.26_POS17_TRACE_TRC.py 007.28_POS19_CHANGE_CHG.py tests/test_007_26_POS17_TRACE_TRC.py tests/test_007_28_POS19_CHANGE_CHG.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "claim_scope": "syntax/bytecode compilation only"
+    },
+    {
+      "command": "python -m unittest -v tests.test_007_26_POS17_TRACE_TRC",
+      "exit_code": 0,
+      "tests_run": 20,
+      "tests_passed": 20,
+      "tests_failed": 0,
+      "status": "PASS"
+    },
+    {
+      "command": "python -m unittest -v tests.test_007_28_POS19_CHANGE_CHG",
+      "exit_code": 0,
+      "tests_run": 22,
+      "tests_passed": 22,
+      "tests_failed": 0,
+      "status": "PASS"
+    },
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "tests_run": 42,
+      "tests_passed": 42,
+      "tests_failed": 0,
+      "status": "PASS"
+    }
+  ],
+  "not_tested": [
+    "Python 3.11 runtime (interpreter unavailable in build environment)",
+    "Windows runtime",
+    "live PRIME 39-position dispatcher integration",
+    "canonical ARC event-store persistence and independent read-back",
+    "production authentication, authorization, signature verification and identity policy",
+    "production dispatch and end-to-end qualification"
+  ],
+  "qualification": {
+    "engine_005_change": "IMPLEMENTED_CANDIDATE / TEST_ONLY / NOT_PRODUCTION_QUALIFIED",
+    "engine_006_trace": "IMPLEMENTED_CANDIDATE / TEST_ONLY / NOT_PRODUCTION_QUALIFIED",
+    "engine_007_link_spec": "PROPOSED_NOT_RATIFIED",
+    "item_009_formal_contract_ratification": "NOT_DONE"
+  },
+  "raw_output_file": "TEST_RUN_LOG.txt",
+  "git_or_repository_mutations": "NONE"
+}

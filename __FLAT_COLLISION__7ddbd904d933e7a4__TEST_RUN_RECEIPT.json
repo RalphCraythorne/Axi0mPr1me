@@ -1,0 +1,15 @@
+{
+  "class": "ORC",
+  "command": "python -B -m unittest discover -s tests -p 'test_*.py' -v",
+  "engine_id": "017",
+  "engine_name": "GROUP",
+  "execution_profile": "TEST_ONLY",
+  "exit_code": 0,
+  "note": "Local fixture suite only; not ARC or production qualification.",
+  "platform": "linux",
+  "position": 36,
+  "result": "PASS",
+  "runtime": "3.13.5",
+  "test_output_sha256": "5c756a0ad4bbb30d1bdfd15044d8d27f6b565173ce6890572d030dfef905e514",
+  "tests_run": 50
+}

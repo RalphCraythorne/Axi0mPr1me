@@ -1,0 +1,54 @@
+{
+  "artifact_hashes": {
+    "README.md": {
+      "sha256": "210ae775ae88dc204bf520d4f26710c962184d096e2be8a70fe96eec4b683688",
+      "size_bytes": 4041
+    },
+    "RUN_AVERITEC_BLIND_INPUT.ps1": {
+      "sha256": "ff1f6332af436e3ada5af96b324b87dfe188095bb831a01f13550f2eaa055798",
+      "size_bytes": 3464
+    },
+    "averitec_blind_input.py": {
+      "sha256": "282b316486c24bfd59d2c4af4a6d2d80ac91f5a0eada8396be9bbc19803cc690",
+      "size_bytes": 14329
+    },
+    "test_averitec_blind_input.py": {
+      "sha256": "5c307f6c9231b6fcb37f5606dc9b56e9ab3f74d48ceb66a75d1afc08b0bad6c1",
+      "size_bytes": 5881
+    }
+  },
+  "commands": [
+    "python -m py_compile averitec_blind_input.py test_averitec_blind_input.py",
+    "python -m unittest discover -v"
+  ],
+  "created_at_utc": "2026-12-31T08:39:45.333843+00:00",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]"
+  },
+  "not_tested": [
+    "real pinned dev.json projection",
+    "PRIME inference/runtime",
+    "39-slot dispatcher",
+    "41-position ARC lifecycle",
+    "retrieval",
+    "human verdict comparison",
+    "official AVeriTeC scorer",
+    "MODE 1 promotion",
+    "VERIFIED1",
+    "production qualification"
+  ],
+  "powershell_runner_parser": "NOT_TESTED",
+  "real_pinned_dev_json_projection": "NOT_TESTED",
+  "results": {
+    "failed": 0,
+    "passed": 9,
+    "skipped": 0,
+    "test_data": "synthetic fixtures only",
+    "unit_tests_run": 9
+  },
+  "schema_id": "AXIOMPRIME-AVERITEC-BLIND-INPUT-CANDIDATE-TEST-RECEIPT",
+  "schema_version": "1.0.0",
+  "source_status": "PROPOSED 012.27; NOT_REGISTERED_IN_MAIN_001.02; NOT_COMMITTED; NOT_MERGED",
+  "status": "PASS_SYNTHETIC_TESTS_ONLY"
+}

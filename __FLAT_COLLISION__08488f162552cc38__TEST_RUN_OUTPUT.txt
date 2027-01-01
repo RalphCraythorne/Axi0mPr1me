@@ -1,0 +1,55 @@
+test_001_canonical_engine_id (test_017_36_01_GROUP_GRP.Group017Tests.test_001_canonical_engine_id) ... ok
+test_002_canonical_name (test_017_36_01_GROUP_GRP.Group017Tests.test_002_canonical_name) ... ok
+test_003_canonical_acronym (test_017_36_01_GROUP_GRP.Group017Tests.test_003_canonical_acronym) ... ok
+test_004_canonical_position (test_017_36_01_GROUP_GRP.Group017Tests.test_004_canonical_position) ... ok
+test_005_class_is_orc (test_017_36_01_GROUP_GRP.Group017Tests.test_005_class_is_orc) ... ok
+test_006_wrong_engine_rejected (test_017_36_01_GROUP_GRP.Group017Tests.test_006_wrong_engine_rejected) ... ok
+test_007_wrong_position_rejected (test_017_36_01_GROUP_GRP.Group017Tests.test_007_wrong_position_rejected) ... ok
+test_008_only_test_profile (test_017_36_01_GROUP_GRP.Group017Tests.test_008_only_test_profile) ... ok
+test_009_policy_id_pinned (test_017_36_01_GROUP_GRP.Group017Tests.test_009_policy_id_pinned) ... ok
+test_010_policy_version_pinned (test_017_36_01_GROUP_GRP.Group017Tests.test_010_policy_version_pinned) ... ok
+test_011_request_schema_exact (test_017_36_01_GROUP_GRP.Group017Tests.test_011_request_schema_exact) ... ok
+test_012_group_by_nonempty (test_017_36_01_GROUP_GRP.Group017Tests.test_012_group_by_nonempty) ... ok
+test_013_unknown_group_field_rejected (test_017_36_01_GROUP_GRP.Group017Tests.test_013_unknown_group_field_rejected) ... ok
+test_014_duplicate_group_field_rejected (test_017_36_01_GROUP_GRP.Group017Tests.test_014_duplicate_group_field_rejected) ... ok
+test_015_non_list_records_rejected (test_017_36_01_GROUP_GRP.Group017Tests.test_015_non_list_records_rejected) ... ok
+test_016_record_hash_checked (test_017_36_01_GROUP_GRP.Group017Tests.test_016_record_hash_checked) ... ok
+test_017_exact_ten_fields_required (test_017_36_01_GROUP_GRP.Group017Tests.test_017_exact_ten_fields_required) ... ok
+test_018_record_field_order_required (test_017_36_01_GROUP_GRP.Group017Tests.test_018_record_field_order_required) ... ok
+test_019_duplicate_sequences_rejected (test_017_36_01_GROUP_GRP.Group017Tests.test_019_duplicate_sequences_rejected) ... ok
+test_020_duplicate_record_refs_rejected (test_017_36_01_GROUP_GRP.Group017Tests.test_020_duplicate_record_refs_rejected) ... ok
+test_021_same_target_grouped (test_017_36_01_GROUP_GRP.Group017Tests.test_021_same_target_grouped) ... ok
+test_022_different_targets_separate (test_017_36_01_GROUP_GRP.Group017Tests.test_022_different_targets_separate) ... ok
+test_023_every_input_member_retained_once (test_017_36_01_GROUP_GRP.Group017Tests.test_023_every_input_member_retained_once) ... ok
+test_024_membership_provenance_retained (test_017_36_01_GROUP_GRP.Group017Tests.test_024_membership_provenance_retained) ... ok
+test_025_input_ordinal_is_original_position (test_017_36_01_GROUP_GRP.Group017Tests.test_025_input_ordinal_is_original_position) ... ok
+test_026_member_order_sequence_stable (test_017_36_01_GROUP_GRP.Group017Tests.test_026_member_order_sequence_stable) ... ok
+test_027_group_ids_deterministic (test_017_36_01_GROUP_GRP.Group017Tests.test_027_group_ids_deterministic) ... ok
+test_028_result_digest_deterministic (test_017_36_01_GROUP_GRP.Group017Tests.test_028_result_digest_deterministic) ... ok
+test_029_verify_result_passes (test_017_36_01_GROUP_GRP.Group017Tests.test_029_verify_result_passes) ... ok
+test_030_tampered_result_rejected (test_017_36_01_GROUP_GRP.Group017Tests.test_030_tampered_result_rejected) ... ok
+test_031_tampered_result_digest_rejected (test_017_36_01_GROUP_GRP.Group017Tests.test_031_tampered_result_digest_rejected) ... ok
+test_032_empty_snapshot_yields_zero_groups (test_017_36_01_GROUP_GRP.Group017Tests.test_032_empty_snapshot_yields_zero_groups) ... ok
+test_033_singleton_preserved (test_017_36_01_GROUP_GRP.Group017Tests.test_033_singleton_preserved) ... ok
+test_034_composite_group_key (test_017_36_01_GROUP_GRP.Group017Tests.test_034_composite_group_key) ... ok
+test_035_source_snapshot_is_bound (test_017_36_01_GROUP_GRP.Group017Tests.test_035_source_snapshot_is_bound) ... ok
+test_036_membership_id_deterministic (test_017_36_01_GROUP_GRP.Group017Tests.test_036_membership_id_deterministic) ... ok
+test_037_same_value_type_and_exact_value_are_respected (test_017_36_01_GROUP_GRP.Group017Tests.test_037_same_value_type_and_exact_value_are_respected) ... ok
+test_038_no_input_mutation (test_017_36_01_GROUP_GRP.Group017Tests.test_038_no_input_mutation) ... ok
+test_039_record_still_has_ten_fields (test_017_36_01_GROUP_GRP.Group017Tests.test_039_record_still_has_ten_fields) ... ok
+test_040_no_persistence_claim (test_017_36_01_GROUP_GRP.Group017Tests.test_040_no_persistence_claim) ... ok
+test_041_bool_sequence_rejected (test_017_36_01_GROUP_GRP.Group017Tests.test_041_bool_sequence_rejected) ... ok
+test_042_bool_mode_rejected (test_017_36_01_GROUP_GRP.Group017Tests.test_042_bool_mode_rejected) ... ok
+test_043_cause_must_be_earlier (test_017_36_01_GROUP_GRP.Group017Tests.test_043_cause_must_be_earlier) ... ok
+test_044_floating_point_not_in_canonical_subset (test_017_36_01_GROUP_GRP.Group017Tests.test_044_floating_point_not_in_canonical_subset) ... ok
+test_045_result_schema_identity (test_017_36_01_GROUP_GRP.Group017Tests.test_045_result_schema_identity) ... ok
+test_046_grouping_does_not_assign_truth_or_mode (test_017_36_01_GROUP_GRP.Group017Tests.test_046_grouping_does_not_assign_truth_or_mode) ... ok
+test_047_untrusted_source_snapshot_is_only_reference (test_017_36_01_GROUP_GRP.Group017Tests.test_047_untrusted_source_snapshot_is_only_reference) ... ok
+test_048_verify_rejects_wrong_engine_identity (test_017_36_01_GROUP_GRP.Group017Tests.test_048_verify_rejects_wrong_engine_identity) ... ok
+test_049_verify_rejects_member_count_change (test_017_36_01_GROUP_GRP.Group017Tests.test_049_verify_rejects_member_count_change) ... ok
+test_050_group_keys_ordered_by_canonical_key_bytes (test_017_36_01_GROUP_GRP.Group017Tests.test_050_group_keys_ordered_by_canonical_key_bytes) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 0.049s
+
+OK

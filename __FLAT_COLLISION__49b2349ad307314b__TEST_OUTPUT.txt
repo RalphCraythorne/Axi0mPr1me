@@ -1,0 +1,15 @@
+test_action_not_allowed (__main__.T.test_action_not_allowed) ... ok
+test_execution_mode_blocked (__main__.T.test_execution_mode_blocked) ... ok
+test_expired (__main__.T.test_expired) ... ok
+test_idempotency_conflict (__main__.T.test_idempotency_conflict) ... ok
+test_idempotent (__main__.T.test_idempotent) ... ok
+test_identity (__main__.T.test_identity) ... ok
+test_no_execution (__main__.T.test_no_execution) ... ok
+test_offset_required (__main__.T.test_offset_required) ... ok
+test_plan_only (__main__.T.test_plan_only) ... ok
+test_scope_blocked (__main__.T.test_scope_blocked) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK

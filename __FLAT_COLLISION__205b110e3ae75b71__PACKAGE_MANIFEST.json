@@ -1,0 +1,74 @@
+{
+  "manifest_schema": "prime-engine-package-manifest/1.0",
+  "package": "PRIME_PLACE_ENGINE_010_TEST_ONLY",
+  "engine_id": "010",
+  "engine": "PLACE",
+  "position": "09",
+  "profile": "TEST_ONLY",
+  "candidate_identity": {
+    "implementation_file": "007.18_POS09_PLACE_PLC.py",
+    "implementation_sha256": "0691f41b4577c89e374bf648e8ff786c9380d479c08578f3c20aa36693198894",
+    "test_file": "test_007_18_POS09_PLACE_PLC.py",
+    "test_sha256": "5a5cb8f79c8f0697a0f2b7061eee77b53bb339f7791def60d8425bf0052f070c"
+  },
+  "files": [
+    {
+      "path": "PACKAGE_STATUS.json",
+      "bytes": 1127,
+      "sha256": "ba71cd31a33739db2284a120b4ab9096b706fb9367ce3bc6dfa6fbee9240ea1c"
+    },
+    {
+      "path": "README_PLACE_010_TEST_ONLY.md",
+      "bytes": 1582,
+      "sha256": "c85af534bf353a04ddb5fb0da9f619fad8060638681b76304adeb24f9a676261"
+    },
+    {
+      "path": "candidate/007.18_POS09_PLACE_PLC.py",
+      "bytes": 26350,
+      "sha256": "0691f41b4577c89e374bf648e8ff786c9380d479c08578f3c20aa36693198894"
+    },
+    {
+      "path": "candidate/test_007_18_POS09_PLACE_PLC.py",
+      "bytes": 19685,
+      "sha256": "5a5cb8f79c8f0697a0f2b7061eee77b53bb339f7791def60d8425bf0052f070c"
+    },
+    {
+      "path": "evidence/LIBRARY_TEST_RECEIPT.json",
+      "bytes": 1845,
+      "sha256": "f470c1bc505f2009b62ba2b0ce9fb7196515c9e27c7bbe6f633611eeb5bf8190"
+    },
+    {
+      "path": "evidence/TEST_RUN_OUTPUT.txt",
+      "bytes": 7778,
+      "sha256": "affe3c50a868f2300af726a3d6adb436db872def0333f1f3ee48d6e6538c567c"
+    },
+    {
+      "path": "evidence/TEST_RUN_RECEIPT.json",
+      "bytes": 1694,
+      "sha256": "fec69e3659435da11c6025ebf6480e8ffb5d22b359a501d0a58ae35a22c73e8e"
+    },
+    {
+      "path": "evidence/UPSTREAM_SHA256SUMS.txt",
+      "bytes": 617,
+      "sha256": "e1621b192cd6d93980e084ba79a154e0cc2677780abe7d7dfde88470ada3036a"
+    },
+    {
+      "path": "spec/BUILD_README.md",
+      "bytes": 6778,
+      "sha256": "c6c90ab76a250d7b89781703479c38b7b84f1baca04c66c90ff2ce37d54818c1"
+    },
+    {
+      "path": "spec/PLACE_BUILD_TRACEABILITY.md",
+      "bytes": 3627,
+      "sha256": "88332c27e6778007a280880a01f6696d8a3933b08199018038fd36f7c6c1d4f3"
+    },
+    {
+      "path": "spec/PLACE_ENGINE_010_TEST_ONLY_BUILD_SPEC.md",
+      "bytes": 10678,
+      "sha256": "29fad6796cf48a049b0177ef26ca400e587fd55b86fc694d8fd20ef9c96bf356"
+    }
+  ],
+  "winner_selection": "NONE",
+  "formal_allocation": "NOT_VERIFIED",
+  "production": "NOT_QUALIFIED"
+}

@@ -1,0 +1,35 @@
+{
+  "package": "PRIME_SPLIT_ENGINE_004_TEST_ONLY",
+  "package_version": "0.1.0-TEST_ONLY",
+  "canonical_engine_id": "004",
+  "canonical_firing_position": "04",
+  "engine": "SPLIT",
+  "acronym": "SPL",
+  "class": "SPINE",
+  "files": {
+    "contract": {
+      "path": "009.47_POS04_SPLIT_SPL_CONTRACT.md",
+      "status": "EXISTS_PROPOSED_NOT_RATIFIED",
+      "repository_commit": "87903317c9ec516265572a5c0e8aab161d40943d",
+      "blob_sha1": "760e775399f31c6e31aaa971ae21834ad0c8baa3"
+    },
+    "implementation": {
+      "path": "007.13_POS04_SPLIT_SPL.py",
+      "status": "CREATED_IN_DOWNLOAD_TEST_ONLY_NOT_IN_REPOSITORY"
+    },
+    "conformance_test": {
+      "path": "009.86_POS04_SPLIT_SPL_TEST.py",
+      "status": "CREATED_IN_DOWNLOAD_TEST_ONLY_NOT_IN_REPOSITORY"
+    }
+  },
+  "execution": {
+    "unittest": "PASS_34_OF_34_PYTHON_3.13.5_LINUX",
+    "pytest": "PASS_34_OF_34_PYTHON_3.13.5_LINUX",
+    "windows_python_3_11": "NOT_TESTED",
+    "windows_powershell_runner": "NOT_TESTED",
+    "local_Z_drive_packages": "NOT_TESTED",
+    "production_qualification": "NOT_QUALIFIED"
+  },
+  "git_changed": false,
+  "production_ready": false
+}

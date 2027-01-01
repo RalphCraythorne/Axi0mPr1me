@@ -1,0 +1,49 @@
+{
+  "package": "PRIME_SORT_ENGINE_016_TEST_ONLY",
+  "engine_id": "016",
+  "position": 20,
+  "candidate_only": true,
+  "canonical_winner": false,
+  "entries": [
+    {
+      "path": "PACKAGE_STATUS.json",
+      "bytes": 1075,
+      "sha256": "b8ccf072ed11a6f4a7f80dd886e30c844104a47bbea1f6213886cc81de81cc89"
+    },
+    {
+      "path": "README_SORT_016_TEST_ONLY.md",
+      "bytes": 698,
+      "sha256": "92e355038cf2ee12b95fb0bf2295ca583d9c799deeafc5011d9c929dac0fb176"
+    },
+    {
+      "path": "candidate/007.29_POS20_SORT_SRT.py",
+      "bytes": 18911,
+      "sha256": "b844a4fc8b7a58fa0a859537b2ff7cdd3c82cbb86b8915047303083d3ad7c257"
+    },
+    {
+      "path": "evidence/TEST_RUN_OUTPUT.txt",
+      "bytes": 5291,
+      "sha256": "f94ea2839160d8069a665971b9b3ae28b73a68290ff946451ac183bbed12aee5"
+    },
+    {
+      "path": "evidence/TEST_RUN_RECEIPT.json",
+      "bytes": 976,
+      "sha256": "278006a84ee0cc3b7591c65726014863164ba5ed52dcf7be10126b2d76cb8b14"
+    },
+    {
+      "path": "spec/016_SORT_ENGINE_SPEC_PROPOSED.md",
+      "bytes": 30236,
+      "sha256": "d8dc27a4844efe545b5ed793eea6a05d852009f15f290c567904413fc67b0a5d"
+    },
+    {
+      "path": "spec/SORT_ENGINE_016_TEST_ONLY_BUILD_SPEC.md",
+      "bytes": 5123,
+      "sha256": "e3e10f0d615f2b23261bd271d67e341f73fca91ddf6413e86e5d3d30340b5dfa"
+    },
+    {
+      "path": "tests/test_sort_engine_016_testonly.py",
+      "bytes": 14965,
+      "sha256": "45500b2ca59e0565a0aaa6f2d9948700a3e3430288814bf5454d67e029bb15ec"
+    }
+  ]
+}

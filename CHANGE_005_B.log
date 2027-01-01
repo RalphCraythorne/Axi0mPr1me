@@ -1,0 +1,31 @@
+RUNTIME=Python 3.13.5
+SOURCE_SHA256=161ca8ca49d579bee0b1bf39fe243a73eb952ffa7b9782f4f45dd71449048f80
+TEST_SHA256=28638146812953ed7024a328ee06180a98910aca780fb866374a28b4accc2caf
+COMPILE_EXIT=0
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/usr/lib/python3.13/unittest/__main__.py", line 18, in <module>
+    main(module=None)
+    ~~~~^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/unittest/main.py", line 103, in __init__
+    self.parseArgs(argv)
+    ~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/unittest/main.py", line 142, in parseArgs
+    self.createTests()
+    ~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/unittest/main.py", line 153, in createTests
+    self.test = self.testLoader.loadTestsFromNames(self.testNames,
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+                                                   self.module)
+                                                   ^^^^^^^^^^^^
+  File "/usr/lib/python3.13/unittest/loader.py", line 207, in loadTestsFromNames
+    suites = [self.loadTestsFromName(name, module) for name in names]
+              ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/unittest/loader.py", line 137, in loadTestsFromName
+    module = __import__(module_name)
+  File "/mnt/data/prime_engine_audit/005_CHANGE/candidate_b/test_change_005_testonly.py", line 25, in <module>
+    ChangeRequest = _MODULE.ChangeRequest
+                    ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'prime_change_005_testonly' has no attribute 'ChangeRequest'
+TEST_EXIT=1

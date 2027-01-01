@@ -1,0 +1,17 @@
+{
+  "items": [
+    {
+      "record_ref": "r1",
+      "value": 1
+    },
+    {
+      "record_ref": "r2",
+      "value": 2
+    }
+  ],
+  "policy": {
+    "policy_id": "EXACT_TYPED",
+    "version": "1",
+    "method": "EXACT_TYPED"
+  }
+}

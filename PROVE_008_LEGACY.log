@@ -1,0 +1,25 @@
+RUNTIME=Python 3.13.5
+SOURCE_SHA256=8cfe24667e7f4b781324aa7a27190454158c2217b8905b309ab96b5972a57575
+TEST_SHA256=4024a835cded2b1a72fcbb0f5a7961d4684871b8b2ea1c12066242552f84095d
+COMPILE_EXIT=0
+test_artifact_size_limit_is_enforced (__main__.ProveTestOnlyTests.test_artifact_size_limit_is_enforced) ... ok
+test_claim_hash_must_match_supplied_canonical_bytes (__main__.ProveTestOnlyTests.test_claim_hash_must_match_supplied_canonical_bytes) ... ok
+test_claim_sequence_and_mode_must_match_claim_fields (__main__.ProveTestOnlyTests.test_claim_sequence_and_mode_must_match_claim_fields) ... ok
+test_content_addressed_artifact_does_not_overwrite (__main__.ProveTestOnlyTests.test_content_addressed_artifact_does_not_overwrite) ... ok
+test_exact_raw_bytes_are_preserved_without_decoding (__main__.ProveTestOnlyTests.test_exact_raw_bytes_are_preserved_without_decoding) ... ok
+test_exact_ten_fields_and_order_are_required (__main__.ProveTestOnlyTests.test_exact_ten_fields_and_order_are_required) ... ok
+test_expected_artifact_hash_mismatch_fails (__main__.ProveTestOnlyTests.test_expected_artifact_hash_mismatch_fails) ... ok
+test_hash_is_computed_from_artifact_bytes (__main__.ProveTestOnlyTests.test_hash_is_computed_from_artifact_bytes) ... ok
+test_idempotent_replay_returns_same_receipt (__main__.ProveTestOnlyTests.test_idempotent_replay_returns_same_receipt) ... ok
+test_identity_is_engine_008_position_30_skill (__main__.ProveTestOnlyTests.test_identity_is_engine_008_position_30_skill) ... ok
+test_missing_artifact_fails (__main__.ProveTestOnlyTests.test_missing_artifact_fails) ... ok
+test_production_profile_is_rejected (__main__.ProveTestOnlyTests.test_production_profile_is_rejected) ... ok
+test_same_idempotency_key_with_changed_artifact_is_rejected (__main__.ProveTestOnlyTests.test_same_idempotency_key_with_changed_artifact_is_rejected) ... ok
+test_unregistered_method_is_insufficient_not_support (__main__.ProveTestOnlyTests.test_unregistered_method_is_insufficient_not_support) ... ok
+test_unsigned_unverified_receipt_never_passes_gate_one (__main__.ProveTestOnlyTests.test_unsigned_unverified_receipt_never_passes_gate_one) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.063s
+
+OK
+TEST_EXIT=0

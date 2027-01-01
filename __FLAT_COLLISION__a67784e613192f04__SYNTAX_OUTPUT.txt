@@ -1,0 +1,2 @@
+command: /opt/pyvenv/bin/python -m py_compile 007.039.001_KNOW_KNW.py TEST_039_KNOW_KNW.py
+exit_code: 0

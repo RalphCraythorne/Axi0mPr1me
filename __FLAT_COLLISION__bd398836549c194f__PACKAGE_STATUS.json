@@ -1,0 +1,71 @@
+{
+  "schema_id": "PRIME-LINK-PACKAGE-STATUS",
+  "schema_version": "1.0.0",
+  "package": "PRIME_LINK_ENGINE_007_TEST_ONLY",
+  "engine": {
+    "canonical_engine_id": "007",
+    "name": "LINK",
+    "acronym": "LNK",
+    "firing_position": 18,
+    "class": "SKILL",
+    "criticality": "CONDITIONAL"
+  },
+  "authority": {
+    "mssv": "V2.0.0",
+    "status": "OWNER_RATIFIED",
+    "proposal": "LINK_POS18_ENGINE_007_SPEC_PROPOSAL.md",
+    "proposal_status": "PROPOSED_NOT_RATIFIED"
+  },
+  "allocations": {
+    "implementation": {
+      "proposed_filename": "007.27_POS18_LINK_LNK.py",
+      "file_id": "007.27",
+      "status": "ID_PENDING_ITEM001_ALLOCATION_READBACK"
+    },
+    "item009_contract": {
+      "file_id": "ID_PENDING",
+      "status": "NOT_ALLOCATED_OR_VERIFIED"
+    },
+    "item009_conformance_test": {
+      "file_id": "ID_PENDING",
+      "status": "NOT_ALLOCATED_OR_VERIFIED"
+    }
+  },
+  "implementation": {
+    "class": "DependencyTracker",
+    "version": "0.1.0-test-only",
+    "status": "TEST_ONLY_CANDIDATE",
+    "controlled_binding": "NOT_PROVED"
+  },
+  "tests": {
+    "local_unittest": "62/62 PASS",
+    "py_compile": "PASS",
+    "environment": "Linux container / CPython 3.13.5",
+    "windows_python_3_11": "NOT_TESTED"
+  },
+  "scope": {
+    "source_records_mutated": false,
+    "links_mutated": false,
+    "ledger_writes": false,
+    "sequence_allocated": false,
+    "arc_integration": "NOT_TESTED",
+    "log_integration": "NOT_TESTED",
+    "signature_authentication": "NOT_IMPLEMENTED",
+    "production_trust_registry": "NOT_IMPLEMENTED",
+    "causal_support": "NOT_IMPLEMENTED",
+    "gate5_eligible": false
+  },
+  "git": {
+    "commit": "NOT_DONE",
+    "push": "NOT_DONE",
+    "repository_changes": "NONE"
+  },
+  "owner_z_drive": {
+    "copy": "NOT_DONE",
+    "rename": "NOT_DONE",
+    "deduplication": "NOT_DONE",
+    "canonical_variant_selection": "NOT_DONE"
+  },
+  "contract_ratification": "NOT_DONE",
+  "production_qualification": "NOT_QUALIFIED"
+}

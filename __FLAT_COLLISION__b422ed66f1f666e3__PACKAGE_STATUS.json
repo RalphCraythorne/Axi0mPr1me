@@ -1,0 +1,69 @@
+{
+  "canonical_identity": {
+    "acronym": "GRP",
+    "authority": "OWNER_RATIFIED_MASTER_SPECIFICATION_V1.0.0",
+    "class": "ORC",
+    "engine_id": "017",
+    "name": "GROUP",
+    "position": 36
+  },
+  "contract": {
+    "global_contract_test_ids": "NOT_ALLOCATED",
+    "item_009": "NOT_FOUND_OR_NOT_RATIFIED"
+  },
+  "implementation": {
+    "filename": "017.36.01_GROUP_GRP.py",
+    "filename_components": {
+      "01": "package_local_candidate_artifact_ordinal_not_global_allocation",
+      "017": "canonical_engine_id",
+      "36": "canonical_firing_position"
+    },
+    "path": "candidate/017.36.01_GROUP_GRP.py",
+    "proposed_binding_class": "GroupingStore"
+  },
+  "implementation_scope": {
+    "arc_control": false,
+    "deterministic_ids_and_ordering": true,
+    "exact_declared_field_grouping": true,
+    "membership_provenance": true,
+    "persistence": "NONE_IN_MEMORY_RESULT_ONLY",
+    "ten_field_record_mutation": false,
+    "truth_or_mode_promotion": false
+  },
+  "mutation_statement": {
+    "commit": false,
+    "git": "NOT_ACCESSED_OR_MODIFIED",
+    "push": false,
+    "rename_existing_files": false,
+    "z_drive": "NOT_ACCESSED_OR_MODIFIED"
+  },
+  "package": "PRIME_GROUP_ENGINE_017_TEST_ONLY",
+  "qualification": {
+    "arc_dispatch_integration": "NOT_TESTED",
+    "durable_persistence": "NOT_IMPLEMENTED",
+    "item_001_filename_allocation": "NOT_VERIFIED",
+    "item_009_contract_ratification": "NOT_DONE",
+    "production": "NOT_QUALIFIED",
+    "windows_python_3_11": "NOT_TESTED"
+  },
+  "status": "TEST_ONLY_CANDIDATE_BUILT",
+  "upstream_source_candidate": {
+    "byte_comparison": "NOT_PERFORMED",
+    "canonical_winner_selected": false,
+    "commit": "8b194457e9c9490051bfd49d0d757320cb4fafb17c4865d039c5b3825e2076e9",
+    "manifest_reported_git_blob_sha": "69f9062b33408f9af5d6642e29c568f8f1ab54b2931709cb177e9b7b42b2b932",
+    "module_body_retrieved": false,
+    "path": "prime39/engines/groupingstore/engine.py",
+    "repository": "RalphCraythorne/10-PRIME-39",
+    "runtime_import": "NOT_TESTED"
+  },
+  "verification": {
+    "extracted_zip_tests": "50/50 PASS",
+    "manifest": "PASS",
+    "sha256_manifest": "PASS",
+    "syntax_compile": "PASS",
+    "unit_tests": "50/50 PASS",
+    "zip_crc": "PASS",
+    "zip_member_count": 11
+  }
+}

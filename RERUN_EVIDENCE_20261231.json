@@ -1,0 +1,149 @@
+{
+  "schema": "PRIME_TEST_ONLY_RERUN_EVIDENCE_V1",
+  "run_created_utc": "2026-12-31T11:01:39.110786+00:00",
+  "environment": {
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "python_version": "3.13.5"
+  },
+  "source_origin": "ChatGPT Library materialized copies; NOT the contents read directly from Z:\\39_ENGINES",
+  "syntax_check": {
+    "status": "PASS",
+    "method": "python -m py_compile",
+    "files": [
+      "007.10_POS01_RECEIVE_RCV.py",
+      "007.11_POS02_REGISTER_REG.py",
+      "007.12_POS03_CONVERT_CNV.py",
+      "007.13_POS04_SPLIT_SPL.py",
+      "test_007_10_POS01_RECEIVE_RCV.py",
+      "test_007_11_POS02_REGISTER_REG.py",
+      "test_007_12_POS03_CONVERT_CNV.py",
+      "009.86_POS04_SPLIT_SPL_TEST.py"
+    ],
+    "note": "Completed after all eight files were present."
+  },
+  "results": {
+    "SPLIT_004": {
+      "status": "PASS",
+      "tests_run": 29,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "resource_warning_lines": 2,
+      "log_file": "SPLIT_TEST_RERUN_OUTPUT.txt",
+      "log_sha256": "ffd3fb9e2eca4a7bf956b70efe4cbff0359ebfb7dcb52000866f980ae3d2d5d2"
+    },
+    "CONVERT_003": {
+      "status": "PASS",
+      "tests_run": 37,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "resource_warning_lines": 0,
+      "log_file": "CONVERT_TEST_RERUN_OUTPUT.txt",
+      "log_sha256": "9f966454677b253608b9bbd7fa7f5f4b8883ede4eca0c3049e6c355a630db4f6"
+    },
+    "RECEIVE_001": {
+      "status": "PASS",
+      "tests_run": 16,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "resource_warning_lines": 0,
+      "log_file": "RECEIVE_TEST_RERUN_OUTPUT.txt",
+      "log_sha256": "62d29417d2c397ac22cb80fe6100253770c27eac405720482b3f577aa1f2f1c1"
+    },
+    "REGISTER_002": {
+      "status": "PASS",
+      "tests_run": 34,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "resource_warning_lines": 6,
+      "log_file": "REGISTER_ONLY_TEST_RERUN_OUTPUT.txt",
+      "log_sha256": "eb2c4be3e258600e53bd1aed57c8da132ffdd0d73fb91845106e074b23e9aded"
+    },
+    "RECEIVE_REGISTER_001_002": {
+      "status": "PASS",
+      "tests_run": 50,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "resource_warning_lines": 0,
+      "log_file": "RECEIVE_REGISTER_TEST_RERUN_OUTPUT.txt",
+      "log_sha256": "3eb8207055ca353b2493fd762437f29cbcc89a0a0cb09dba8880c2283c9ab2bb"
+    },
+    "ENGINES_001_003": {
+      "status": "PASS",
+      "tests_run": 87,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "resource_warning_lines": 22,
+      "log_file": "ENGINES_001_003_TEST_RERUN_OUTPUT.txt",
+      "log_sha256": "e564966853dc000f6c2b2d53ce0a722ede98cd40c588fbe5673f500c168eeeec"
+    }
+  },
+  "source_sha256": {
+    "007.10_POS01_RECEIVE_RCV.py": "8d68ce26495889c4232e92a395e845f7cfc308cccda3015a050125870d2c1b0d",
+    "test_007_10_POS01_RECEIVE_RCV.py": "e403b7771626932dfba58367838803bceaa9e367ad4e99c0dc20bd3bdc162c0e",
+    "007.11_POS02_REGISTER_REG.py": "4b7382ce514e1e2e28342f3c1deec0b5beaddcfbe905121c5a33b9f977751caf",
+    "test_007_11_POS02_REGISTER_REG.py": "20ed90e9e18a6e4aacfd648167008d9a0e3d6eda670349c0f44cdf94e2552eb9",
+    "007.12_POS03_CONVERT_CNV.py": "1c17ae03870ef10fa185842494bc4130a8fdcd8603e628b02a80578f9cda776f",
+    "test_007_12_POS03_CONVERT_CNV.py": "171cc969e4f970e0ec056e8f3352f847cec817df5fd2819af4ed773ec756e68b",
+    "007.13_POS04_SPLIT_SPL.py": "d98ae9692f77831ac95ca525a2b871dead92df37bffb27d56fd17d9fd198a46a",
+    "009.86_POS04_SPLIT_SPL_TEST.py": "9e755a565c8ce52a276b8366982b7dae1edd04304a210d9ccf3174a0d696bd59"
+  },
+  "historical_receipt_comparison": {
+    "CONVERT_TEST_RECEIPT.json": {
+      "007.10_POS01_RECEIVE_RCV.py": {
+        "expected": "224c6840c0a20d1283ac6603369b2ceaf2332e33a153a4eda696d826bfbb2b66",
+        "actual": "8d68ce26495889c4232e92a395e845f7cfc308cccda3015a050125870d2c1b0d",
+        "matches": false
+      },
+      "test_007_10_POS01_RECEIVE_RCV.py": {
+        "expected": "6a61d8be45d604c4e42a75cafba83829247ec6b39ac9192e4aed07f0f9f93c55",
+        "actual": "e403b7771626932dfba58367838803bceaa9e367ad4e99c0dc20bd3bdc162c0e",
+        "matches": false
+      },
+      "test_007_11_POS02_REGISTER_REG.py": {
+        "expected": "e038eec954bba714fdbb52356d2d725548fee9aa90ecb0f530b5af2e343ecb35",
+        "actual": "20ed90e9e18a6e4aacfd648167008d9a0e3d6eda670349c0f44cdf94e2552eb9",
+        "matches": false
+      },
+      "007.11_POS02_REGISTER_REG.py": {
+        "expected": "4b7382ce514e1e2e28342f3c1deec0b5beaddcfbe905121c5a33b9f977751caf",
+        "actual": "4b7382ce514e1e2e28342f3c1deec0b5beaddcfbe905121c5a33b9f977751caf",
+        "matches": true
+      },
+      "007.12_POS03_CONVERT_CNV.py": {
+        "expected": "1c17ae03870ef10fa185842494bc4130a8fdcd8603e628b02a80578f9cda776f",
+        "actual": "1c17ae03870ef10fa185842494bc4130a8fdcd8603e628b02a80578f9cda776f",
+        "matches": true
+      },
+      "test_007_12_POS03_CONVERT_CNV.py": {
+        "expected": "171cc969e4f970e0ec056e8f3352f847cec817df5fd2819af4ed773ec756e68b",
+        "actual": "171cc969e4f970e0ec056e8f3352f847cec817df5fd2819af4ed773ec756e68b",
+        "matches": true
+      }
+    },
+    "baseline_note": "The executed set is the exact set pinned by SPLIT_TEST_RECEIPT.json. The older CONVERT receipt belongs to a different RECEIVE/test baseline and remains unreconciled."
+  },
+  "not_tested_or_blocked": {
+    "windows_execution": "NOT_TESTED",
+    "Z_drive_original_archives_and_directories": "NOT_TESTED; not accessible to this session",
+    "AVeriTeC_blind_input_tests": "NOT_TESTED; test_averitec_blind_input.py was not retrievable in the Library materials available here",
+    "audit_checksum_failure": "BLOCKED; CHECKSUM_VERIFICATION.csv failed row not available",
+    "source_migration": "NOT_DONE",
+    "git_publication": "NOT_DONE",
+    "production_qualification": "NOT_QUALIFIED"
+  },
+  "qualification_boundary": {
+    "execution_profile": "TEST_ONLY",
+    "split_contract": "PROPOSED_NOT_RATIFIED",
+    "semantic_atomicity": "NOT_PROVED",
+    "canonical_arc_integration": "NOT_TESTED",
+    "mode1_promotion": "NOT_TESTED",
+    "verified1": "NOT_TESTED"
+  }
+}

@@ -1,0 +1,16 @@
+test_digest (__main__.T.test_digest) ... ok
+test_dimensions (__main__.T.test_dimensions) ... ok
+test_duplicate_ids (__main__.T.test_duplicate_ids) ... ok
+test_empty (__main__.T.test_empty) ... ok
+test_float_nan (__main__.T.test_float_nan) ... ok
+test_header_count (__main__.T.test_header_count) ... ok
+test_identity (__main__.T.test_identity) ... ok
+test_ragged (__main__.T.test_ragged) ... ok
+test_tamper (__main__.T.test_tamper) ... ok
+test_transpose (__main__.T.test_transpose) ... ok
+test_zero_is_cell (__main__.T.test_zero_is_cell) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.007s
+
+OK

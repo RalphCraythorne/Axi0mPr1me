@@ -1,0 +1,28 @@
+{
+  "engine_id": "025",
+  "engine_name": "DEDUCE",
+  "acronym": "DDC",
+  "firing_position": 25,
+  "class": "SKILL",
+  "implementation_class_proposal": "SoundDeduction",
+  "profile": "TEST_ONLY",
+  "version": "0.1.0-test-only",
+  "implementation_filename": "007.025.001_DEDUCE_DDC.py",
+  "implementation_file_id_status": "PROPOSED_NOT_FORMALLY_ALLOCATED",
+  "item009_contract_test_status": "NOT_ALLOCATED_OR_NOT_VERIFIED",
+  "contract_status": "PROPOSED_NOT_RATIFIED",
+  "tests_status": "PASS",
+  "production_qualification": "NOT_QUALIFIED",
+  "arc_dispatch_integration": "NOT_TESTED",
+  "windows_python311": "NOT_TESTED",
+  "powerShell7_runner": "NOT_TESTED",
+  "non_claims": [
+    "No Item 001/007/009 registration asserted",
+    "No live ARC/dispatcher or production ledger integration",
+    "No MODE promotion or VERIFIED1",
+    "Hashes are not signatures or truth evidence"
+  ],
+  "test_count": 11,
+  "test_environment": "CPython 3.13.5 / Linux-6.18.64-x86_64-with-glibc2.41",
+  "syntax_status": "PASS"
+}

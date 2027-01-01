@@ -1,0 +1,174 @@
+[
+  {
+    "manifest": "PRIME_REGISTER_ENGINE_002_TEST_ONLY/SHA256SUMS_001_002.txt",
+    "entries_checked": 9,
+    "entries_match": 9,
+    "missing": [],
+    "mismatches": [],
+    "ignored_lines": []
+  },
+  {
+    "manifest": "PRIME_AVERITEC_BLIND_INPUT_TESTONLY/SHA256SUMS.txt",
+    "entries_checked": 5,
+    "entries_match": 5,
+    "missing": [],
+    "mismatches": [],
+    "ignored_lines": []
+  },
+  {
+    "manifest": "PRIME_PROVE_TESTONLY_PACKAGE/SHA256SUMS.txt",
+    "entries_checked": 7,
+    "entries_match": 7,
+    "missing": [],
+    "mismatches": [],
+    "ignored_lines": []
+  },
+  {
+    "manifest": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/SHA256SUMS_SPLIT_004.txt",
+    "entries_checked": 20,
+    "entries_match": 20,
+    "missing": [],
+    "mismatches": [],
+    "ignored_lines": []
+  },
+  {
+    "manifest": "PRIME_CHANGE_ENGINE_005_TEST_ONLY/PRIME_CHANGE_ENGINE_005_TEST_ONLY/SHA256SUMS.txt",
+    "entries_checked": 9,
+    "entries_match": 9,
+    "missing": [],
+    "mismatches": [],
+    "ignored_lines": []
+  },
+  {
+    "manifest": "PRIME_OPERATE_ENGINE_012_TEST_ONLY/PRIME_OPERATE_ENGINE_012_TEST_ONLY/SHA256SUMS.txt",
+    "entries_checked": 8,
+    "entries_match": 8,
+    "missing": [],
+    "mismatches": [],
+    "ignored_lines": []
+  },
+  {
+    "manifest": "PRIME_SPLIT_ENGINE_004_TEST_ONLY(2)/PRIME_SPLIT_ENGINE_004_TEST_ONLY/SHA256SUMS_PACKAGE.txt",
+    "entries_checked": 26,
+    "entries_match": 26,
+    "missing": [],
+    "mismatches": [],
+    "ignored_lines": []
+  },
+  {
+    "manifest": "PRIME_NAME_ENGINE_015_TEST_ONLY/PRIME_NAME_ENGINE_015_TEST_ONLY/SHA256SUMS.txt",
+    "entries_checked": 6,
+    "entries_match": 6,
+    "missing": [],
+    "mismatches": [],
+    "ignored_lines": []
+  },
+  {
+    "manifest": "SPLIT_004_CANDIDATE_TEST_EVIDENCE_20261231/SPLIT_004_REVIEW_20261231/SHA256SUMS.txt",
+    "entries_checked": 41,
+    "entries_match": 41,
+    "missing": [],
+    "mismatches": [],
+    "ignored_lines": []
+  },
+  {
+    "manifest": "SPLIT_004_CANDIDATE_TEST_EVIDENCE_20261231/SPLIT_004_REVIEW_20261231/candidate_B_persisted/SHA256SUMS_SPLIT_004.txt",
+    "entries_checked": 8,
+    "entries_match": 8,
+    "missing": [
+      "007.10_POS01_RECEIVE_RCV.py",
+      "007.11_POS02_REGISTER_REG.py",
+      "007.12_POS03_CONVERT_CNV.py",
+      "007.13_POS04_SPLIT_SPL.py",
+      "009.86_POS04_SPLIT_SPL_TEST.py",
+      "test_007_10_POS01_RECEIVE_RCV.py",
+      "test_007_11_POS02_REGISTER_REG.py",
+      "test_007_12_POS03_CONVERT_CNV.py",
+      "README_CONVERT_003.md",
+      "README_REGISTER_002.md",
+      "README_SPLIT_004.md",
+      "RUN_SPLIT_TEST_ONLY.ps1"
+    ],
+    "mismatches": [],
+    "ignored_lines": []
+  },
+  {
+    "manifest": "SPLIT_004_CANDIDATE_TEST_EVIDENCE_20261231/SPLIT_004_REVIEW_20261231/candidate_C_delivery/SHA256SUMS_PACKAGE.txt",
+    "entries_checked": 9,
+    "entries_match": 9,
+    "missing": [
+      "007.10_POS01_RECEIVE_RCV.py",
+      "007.11_POS02_REGISTER_REG.py",
+      "007.12_POS03_CONVERT_CNV.py",
+      "007.13_POS04_SPLIT_SPL.py",
+      "009.86_POS04_SPLIT_SPL_TEST.py",
+      "README_CONVERT_003.md",
+      "README_REGISTER_002.md",
+      "README_SPLIT_004.md",
+      "README_SPLIT_004_DELIVERY.md",
+      "REPO_STATUS_20261231.md",
+      "RERUN_EVIDENCE_20261231.md",
+      "RUN_PRIME_TEST_ONLY_SUITES.ps1",
+      "RUN_PRIME_TEST_ONLY_SUITES_ISOLATED.ps1",
+      "RUN_SPLIT_004_TEST_ONLY.ps1",
+      "test_007_10_POS01_RECEIVE_RCV.py",
+      "test_007_11_POS02_REGISTER_REG.py",
+      "test_007_12_POS03_CONVERT_CNV.py"
+    ],
+    "mismatches": [],
+    "ignored_lines": []
+  },
+  {
+    "manifest": "SPLIT_004_CANDIDATE_TEST_EVIDENCE_20261231/SPLIT_004_REVIEW_20261231/candidate_A_legacy/SHA256SUMS.txt",
+    "entries_checked": 4,
+    "entries_match": 4,
+    "missing": [
+      "007.13_POS04_SPLIT_SPL.py",
+      "009.86_POS04_SPLIT_SPL_TEST.py",
+      "README.md",
+      "README_SPLIT_004_TESTONLY.md"
+    ],
+    "mismatches": [],
+    "ignored_lines": []
+  },
+  {
+    "manifest": "PRIME_DEFINE_ENGINE_011_TEST_ONLY/PRIME_DEFINE_ENGINE_011_TEST_ONLY/SHA256SUMS.txt",
+    "entries_checked": 8,
+    "entries_match": 8,
+    "missing": [],
+    "mismatches": [],
+    "ignored_lines": []
+  },
+  {
+    "manifest": "PRIME_TRACE_ENGINE_006_TEST_ONLY/PRIME_TRACE_ENGINE_006_TEST_ONLY/SHA256SUMS.txt",
+    "entries_checked": 8,
+    "entries_match": 8,
+    "missing": [],
+    "mismatches": [],
+    "ignored_lines": []
+  },
+  {
+    "manifest": "PRIME_WORD_ENGINE_013_TEST_ONLY/PRIME_WORD_ENGINE_013_TEST_ONLY/SHA256SUMS.txt",
+    "entries_checked": 6,
+    "entries_match": 6,
+    "missing": [],
+    "mismatches": [],
+    "ignored_lines": []
+  },
+  {
+    "manifest": "PRIME_ENGINE_008_PROVE_TEST_ONLY_v0.1.1/PRIME_ENGINE_008_PROVE_TEST_ONLY_v0.1.1/SHA256SUMS.txt",
+    "entries_checked": 6,
+    "entries_match": 6,
+    "missing": [],
+    "mismatches": [],
+    "ignored_lines": []
+  },
+  {
+    "manifest": "PRIME_SPLIT_ENGINE_004_TEST_ONLY(1)/PRIME_SPLIT_ENGINE_004_TEST_ONLY/SHA256SUMS.txt",
+    "entries_checked": 8,
+    "entries_match": 8,
+    "missing": [],
+    "mismatches": [],
+    "ignored_lines": []
+  }
+]

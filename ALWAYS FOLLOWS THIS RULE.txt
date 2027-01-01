@@ -1,0 +1,1 @@
+Before anything else: read Items 001 and 002 and the repository tree from Git on the current branch, quote the commit ID, and confirm you will follow Item 002 section 3 for every script. If you cannot read Git, stop.

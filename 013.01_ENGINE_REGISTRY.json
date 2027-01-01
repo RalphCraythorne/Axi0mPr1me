@@ -1,0 +1,245 @@
+{
+  "schema_id": "AXI-REGISTRY-ENVELOPE",
+  "schema_version": "0.1",
+  "registry_id": "ENGINE-REGISTRY",
+  "registry_version": "0.1.0-testonly",
+  "canonicalization_id": "JSON-SORTED-COMPACT-UTF8",
+  "approval_state": "UNSIGNED_TEST_ONLY",
+  "entries": [
+    {
+      "entry_id": "ENG-001",
+      "engine_id": "001",
+      "name": "RECEIVE",
+      "class": "SPINE"
+    },
+    {
+      "entry_id": "ENG-002",
+      "engine_id": "002",
+      "name": "REGISTER",
+      "class": "SPINE"
+    },
+    {
+      "entry_id": "ENG-003",
+      "engine_id": "003",
+      "name": "CONVERT",
+      "class": "SPINE"
+    },
+    {
+      "entry_id": "ENG-004",
+      "engine_id": "004",
+      "name": "SPLIT",
+      "class": "SPINE"
+    },
+    {
+      "entry_id": "ENG-005",
+      "engine_id": "005",
+      "name": "CHANGE",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-006",
+      "engine_id": "006",
+      "name": "TRACE",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-007",
+      "engine_id": "007",
+      "name": "LINK",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-008",
+      "engine_id": "008",
+      "name": "PROVE",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-009",
+      "engine_id": "009",
+      "name": "READ",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-010",
+      "engine_id": "010",
+      "name": "PLACE",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-011",
+      "engine_id": "011",
+      "name": "DEFINE",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-012",
+      "engine_id": "012",
+      "name": "OPERATE",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-013",
+      "engine_id": "013",
+      "name": "WORD",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-014",
+      "engine_id": "014",
+      "name": "PACK",
+      "class": "SPINE"
+    },
+    {
+      "entry_id": "ENG-015",
+      "engine_id": "015",
+      "name": "NAME",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-016",
+      "engine_id": "016",
+      "name": "SORT",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-017",
+      "engine_id": "017",
+      "name": "GROUP",
+      "class": "ORC"
+    },
+    {
+      "entry_id": "ENG-018",
+      "engine_id": "018",
+      "name": "INDEX",
+      "class": "ORC"
+    },
+    {
+      "entry_id": "ENG-019",
+      "engine_id": "019",
+      "name": "ARRANGE",
+      "class": "ORC"
+    },
+    {
+      "entry_id": "ENG-020",
+      "engine_id": "020",
+      "name": "ORDER",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-021",
+      "engine_id": "021",
+      "name": "GRID",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-022",
+      "engine_id": "022",
+      "name": "MAP",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-023",
+      "engine_id": "023",
+      "name": "COMPARE",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-024",
+      "engine_id": "024",
+      "name": "DIFFER",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-025",
+      "engine_id": "025",
+      "name": "DEDUCE",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-026",
+      "engine_id": "026",
+      "name": "INFER",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-027",
+      "engine_id": "027",
+      "name": "CALCULATE",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-028",
+      "engine_id": "028",
+      "name": "PREDICT",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-029",
+      "engine_id": "029",
+      "name": "WHY",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-030",
+      "engine_id": "030",
+      "name": "CONCLUDE",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-031",
+      "engine_id": "031",
+      "name": "RULE",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-032",
+      "engine_id": "032",
+      "name": "CHECK",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-033",
+      "engine_id": "033",
+      "name": "AGREE",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-034",
+      "engine_id": "034",
+      "name": "CLASH",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-035",
+      "engine_id": "035",
+      "name": "SEE",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-036",
+      "engine_id": "036",
+      "name": "STATE",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-037",
+      "engine_id": "037",
+      "name": "ACT",
+      "class": "SKILL"
+    },
+    {
+      "entry_id": "ENG-038",
+      "engine_id": "038",
+      "name": "LOG",
+      "class": "SPINE"
+    },
+    {
+      "entry_id": "ENG-039",
+      "engine_id": "039",
+      "name": "KNOW",
+      "class": "ORC"
+    }
+  ],
+  "content_digest": "42c4acac07cd16a0d618ee7449e480564de29cf7ce1b951046e500688490d31e"
+}

@@ -1,0 +1,23 @@
+test_append (test_038_35_01_LOG_LOG.TestLog.test_append) ... ok
+test_chain (test_038_35_01_LOG_LOG.TestLog.test_chain) ... ok
+test_checkpoint_append_only (test_038_35_01_LOG_LOG.TestLog.test_checkpoint_append_only) ... ok
+test_checkpoint_digest (test_038_35_01_LOG_LOG.TestLog.test_checkpoint_digest) ... ok
+test_checkpoint_external_anchor_absent (test_038_35_01_LOG_LOG.TestLog.test_checkpoint_external_anchor_absent) ... ok
+test_checkpoint_unsigned (test_038_35_01_LOG_LOG.TestLog.test_checkpoint_unsigned) ... ok
+test_checkpoint_written (test_038_35_01_LOG_LOG.TestLog.test_checkpoint_written) ... ok
+test_concurrent_threads (test_038_35_01_LOG_LOG.TestLog.test_concurrent_threads) ... ok
+test_duplicate_append_sequence_no (test_038_35_01_LOG_LOG.TestLog.test_duplicate_append_sequence_no) ... ok
+test_empty_verify (test_038_35_01_LOG_LOG.TestLog.test_empty_verify) ... ok
+test_event_type_validation (test_038_35_01_LOG_LOG.TestLog.test_event_type_validation) ... ok
+test_json_validation (test_038_35_01_LOG_LOG.TestLog.test_json_validation) ... ok
+test_merkle_root_present (test_038_35_01_LOG_LOG.TestLog.test_merkle_root_present) ... ok
+test_partial_line_detected (test_038_35_01_LOG_LOG.TestLog.test_partial_line_detected) ... ok
+test_payload_immutable_external (test_038_35_01_LOG_LOG.TestLog.test_payload_immutable_external) ... ok
+test_prev_hash (test_038_35_01_LOG_LOG.TestLog.test_prev_hash) ... ok
+test_readback (test_038_35_01_LOG_LOG.TestLog.test_readback) ... ok
+test_tamper_detected (test_038_35_01_LOG_LOG.TestLog.test_tamper_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.114s
+
+OK

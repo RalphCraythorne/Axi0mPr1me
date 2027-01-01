@@ -1,0 +1,51 @@
+test_cycle_is_rejected (test_007_26_POS17_TRACE_TRC.TraceGraphTests.test_cycle_is_rejected) ... ok
+test_deep_graph_is_iterative_and_respects_declared_depth (test_007_26_POS17_TRACE_TRC.TraceGraphTests.test_deep_graph_is_iterative_and_respects_declared_depth) ... ok
+test_dependency_edge_is_not_followed (test_007_26_POS17_TRACE_TRC.TraceGraphTests.test_dependency_edge_is_not_followed) ... ok
+test_deterministic_order_independent_of_input_edge_order (test_007_26_POS17_TRACE_TRC.TraceGraphTests.test_deterministic_order_independent_of_input_edge_order) ... ok
+test_empty_edge_set_is_valid (test_007_26_POS17_TRACE_TRC.TraceGraphTests.test_empty_edge_set_is_valid) ... ok
+test_non_provenance_cycle_does_not_fail_trace (test_007_26_POS17_TRACE_TRC.TraceGraphTests.test_non_provenance_cycle_does_not_fail_trace) ... ok
+test_only_provenance_edges_are_traversed (test_007_26_POS17_TRACE_TRC.TraceGraphTests.test_only_provenance_edges_are_traversed) ... ok
+test_unreachable_nodes_are_not_in_manifest (test_007_26_POS17_TRACE_TRC.TraceGraphTests.test_unreachable_nodes_are_not_in_manifest) ... ok
+test_canonical_identity_and_position (test_007_26_POS17_TRACE_TRC.TraceIdentityTests.test_canonical_identity_and_position) ... ok
+test_execute_aliases_trace (test_007_26_POS17_TRACE_TRC.TraceIdentityTests.test_execute_aliases_trace) ... ok
+test_explicit_non_assessment_boundaries (test_007_26_POS17_TRACE_TRC.TraceIdentityTests.test_explicit_non_assessment_boundaries) ... ok
+test_no_canonical_record_mutation_or_persistence (test_007_26_POS17_TRACE_TRC.TraceIdentityTests.test_no_canonical_record_mutation_or_persistence) ... ok
+test_output_preserves_exact_link_refs_and_hashes (test_007_26_POS17_TRACE_TRC.TraceIdentityTests.test_output_preserves_exact_link_refs_and_hashes) ... ok
+test_output_preserves_exact_node_refs_and_hashes (test_007_26_POS17_TRACE_TRC.TraceIdentityTests.test_output_preserves_exact_node_refs_and_hashes) ... ok
+test_successful_manifest_is_test_only_and_position_17 (test_007_26_POS17_TRACE_TRC.TraceIdentityTests.test_successful_manifest_is_test_only_and_position_17) ... ok
+test_boolean_record_sequence_rejected (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_boolean_record_sequence_rejected) ... ok
+test_depth_limit_enforced (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_depth_limit_enforced) ... ok
+test_disabled_link_kind_rejected (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_disabled_link_kind_rejected) ... ok
+test_duplicate_link_id_rejected (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_duplicate_link_id_rejected) ... ok
+test_duplicate_nodes_rejected (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_duplicate_nodes_rejected) ... ok
+test_duplicate_registry_entry_id_rejected (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_duplicate_registry_entry_id_rejected) ... ok
+test_edge_count_limit_enforced (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_edge_count_limit_enforced) ... ok
+test_edge_endpoint_missing_rejected (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_edge_endpoint_missing_rejected) ... ok
+test_edge_hash_mismatch_rejected (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_edge_hash_mismatch_rejected) ... ok
+test_edge_registry_id_mismatch_rejected (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_edge_registry_id_mismatch_rejected) ... ok
+test_extra_limit_field_rejected (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_extra_limit_field_rejected) ... ok
+test_extra_request_field_rejected (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_extra_request_field_rejected) ... ok
+test_input_request_is_not_mutated (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_input_request_is_not_mutated) ... ok
+test_invalid_limits_rejected (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_invalid_limits_rejected) ... ok
+test_manifest_digest_recomputes (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_manifest_digest_recomputes) ... ok
+test_missing_request_field_rejected (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_missing_request_field_rejected) ... ok
+test_node_count_limit_enforced (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_node_count_limit_enforced) ... ok
+test_node_hash_mismatch_rejected (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_node_hash_mismatch_rejected) ... ok
+test_non_bytes_edge_content_rejected (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_non_bytes_edge_content_rejected) ... ok
+test_non_bytes_node_content_rejected (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_non_bytes_node_content_rejected) ... ok
+test_non_mapping_request_rejected (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_non_mapping_request_rejected) ... ok
+test_record_sequence_required (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_record_sequence_required) ... ok
+test_registry_digest_mismatch_rejected (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_registry_digest_mismatch_rejected) ... ok
+test_registry_enabled_value_must_be_boolean (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_registry_enabled_value_must_be_boolean) ... ok
+test_registry_version_mismatch_rejected (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_registry_version_mismatch_rejected) ... ok
+test_root_not_found_rejected (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_root_not_found_rejected) ... ok
+test_root_only_graph_accepts_zero_max_depth (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_root_only_graph_accepts_zero_max_depth) ... ok
+test_total_bytes_limit_enforced (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_total_bytes_limit_enforced) ... ok
+test_unknown_link_kind_rejected (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_unknown_link_kind_rejected) ... ok
+test_unreachable_node_bytes_still_count_against_total_budget (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_unreachable_node_bytes_still_count_against_total_budget) ... ok
+test_unreachable_provenance_cycle_is_not_in_root_trace (test_007_26_POS17_TRACE_TRC.TraceValidationTests.test_unreachable_provenance_cycle_is_not_in_root_trace) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 0.127s
+
+OK

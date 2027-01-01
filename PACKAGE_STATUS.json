@@ -1,0 +1,87 @@
+{
+  "schema": "PRIME-PROVE-TESTONLY-PACKAGE-STATUS",
+  "schema_version": "1.0.0",
+  "created_at": "2026-12-31",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "authority": {
+    "mssv": "003.01 MSSV V2.0.0",
+    "mssv_blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "main_head": "1a2ea8fb7caa1ae7a455dc1a7f8a09f6df2bbac0",
+    "mssv_modified": false
+  },
+  "allocations": {
+    "item001_branch": "item/001-master-register",
+    "item001_pr": 216,
+    "item001_pr_state": "OPEN_DRAFT",
+    "item001_pr_head": "1dc2d5700dde2967f450fa8527ad76f4cba2597f",
+    "implementation": {
+      "file_id": "007.39",
+      "canonical_path": "007_PRIME_RUNTIME_CORE/007.39_POS30_PROVE_PRV.py",
+      "position": 30,
+      "canonical_engine_id": "008",
+      "status": "RESERVED_PENDING_ITEM001_PR_AND_ITEM007_PR",
+      "owning_branch": "item/007-prime-runtime-core",
+      "owning_branch_head": "630e8a1fecbaa57c509fb9e1a984ed4bab3c0602",
+      "item007_pr": 224,
+      "item007_pr_state": "OPEN_DRAFT"
+    },
+    "contract": {
+      "file_id": "009.73",
+      "canonical_path": "009_SEMANTIC_TESTER/contracts/009.73_POS30_PROVE_PRV_CONTRACT.md",
+      "status": "RESERVED_PENDING_ITEM001_PR_AND_ITEM009_OWNER_REVIEW",
+      "owning_branch": "item/009-semantic-tester",
+      "item009_pr": 225,
+      "item009_pr_state": "OPEN_DRAFT"
+    },
+    "conformance_test": {
+      "file_id": "009.112",
+      "canonical_path": "009_SEMANTIC_TESTER/conformance/009.112_POS30_PROVE_PRV_TEST.py",
+      "status": "RESERVED_PENDING_ITEM001_PR_AND_ITEM009_OWNER_REVIEW",
+      "owning_branch": "item/009-semantic-tester"
+    }
+  },
+  "implementation_class": {
+    "name": "EvidenceAttestor",
+    "status": "PROPOSED_NOT_BOUND",
+    "approved_controlled_binding_manifest": "NOT_PROVED"
+  },
+  "local_candidate_files": {
+    "implementation": "007.39_POS30_PROVE_PRV.py",
+    "contract": "009.73_POS30_PROVE_PRV_CONTRACT.md",
+    "test": "009.112_POS30_PROVE_PRV_TEST.py",
+    "scope": "LOCAL_TEST_ONLY_PACKAGE; NOT_COMMITTED_TO_GIT"
+  },
+  "test_results": {
+    "prove_synthetic_tests": "24/24 PASS",
+    "test_environment": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "windows": "NOT_TESTED",
+    "python_3_11": "NOT_TESTED",
+    "existing_user_supplied_test_packages": "NOT_TESTED",
+    "powershell_runner": "NOT_TESTED",
+    "production_authentication": "NOT_TESTED",
+    "production_signature": "NOT_TESTED",
+    "canonical_claim_serializer_integration": "NOT_TESTED",
+    "arc_integration": "NOT_TESTED",
+    "production_qualification": "NOT_QUALIFIED"
+  },
+  "upstream_audit": {
+    "run_output": "Z:\\\\evidence_local\\\\PRIME_SLICE_0052_20261231_094145",
+    "audit_output": "Z:\\\\scratch_av\\\\_AUDIT_RUNS\\\\AVERI_AUDIT_20261231_124004_800",
+    "status": "COMPLETED_WITHOUT_AUDIT_ERRORS",
+    "files": 641,
+    "zip_entries": 128,
+    "checksum_fails": 1,
+    "git_repositories": 1,
+    "duplicate_groups": 75,
+    "errors": 0,
+    "disposition": "UNRESOLVED_CHECKSUM_FAILURE_RETAINED; full source collection not certified clean"
+  },
+  "side_effects": {
+    "repository_writes": "NONE",
+    "git_commits": "NONE",
+    "git_pushes": "NONE",
+    "user_machine_writes": "NONE",
+    "package_installs": "NONE"
+  }
+}

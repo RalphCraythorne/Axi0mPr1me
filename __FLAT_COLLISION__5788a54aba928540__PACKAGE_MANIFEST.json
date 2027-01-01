@@ -1,0 +1,63 @@
+{
+  "engine_id": "022",
+  "engine_name": "MAP",
+  "firing_position": 12,
+  "file_count": 11,
+  "files": [
+    {
+      "path": "022.12.01_MAP_MAP_README.md",
+      "size_bytes": 452,
+      "sha256": "af8d0ac8798ecc048bec63e070a17f5416c50a15202b1735ea097f0260ca4343"
+    },
+    {
+      "path": "PACKAGE_STATUS.json",
+      "size_bytes": 1311,
+      "sha256": "94f09f4e4e40a50375460138a607b9282fa0a3a03eae7851d05767b0f77656aa"
+    },
+    {
+      "path": "candidate/022.12.01_MAP_MAP.py",
+      "size_bytes": 3247,
+      "sha256": "210a6a3a8c7ba8056a4f4f7c7af73f4710833e705f3d07eb77f804acb63f9ef6"
+    },
+    {
+      "path": "candidate/prime_common.py",
+      "size_bytes": 3035,
+      "sha256": "e2f188882c7644f4ad07b422f617a3f0ef5dfdea3d6e03b38e7a1304d1952c31"
+    },
+    {
+      "path": "evidence/TEST_RUN_OUTPUT.txt",
+      "size_bytes": 1303,
+      "sha256": "c397f5a1b3e05fc0330487d2e50c126430f0ec420d95a37ce45cb1c5d7a13652"
+    },
+    {
+      "path": "evidence/TEST_RUN_RECEIPT.json",
+      "size_bytes": 391,
+      "sha256": "4b8ad3c18149a222f07aa67b0b238b889098e38118e672b405b72379fe2f6a2c"
+    },
+    {
+      "path": "spec/022.12.01_MAP_MAP_SPEC.md",
+      "size_bytes": 2597,
+      "sha256": "265f36a9d32402c3dfb898b938ba37010b58683e2209533e2e21013fed7081e1"
+    },
+    {
+      "path": "spec/022.12.01_MAP_MAP_TRACEABILITY.md",
+      "size_bytes": 1103,
+      "sha256": "628712500771c0f8ed1476b8772c6f4892093c2ce632f513d2efd54627b2fe3b"
+    },
+    {
+      "path": "tests/loader.py",
+      "size_bytes": 571,
+      "sha256": "6fffb8422375eac567a28eb3722eb18979c1f2f735a1af12c672893afc351378"
+    },
+    {
+      "path": "tests/prime_common.py",
+      "size_bytes": 3035,
+      "sha256": "e2f188882c7644f4ad07b422f617a3f0ef5dfdea3d6e03b38e7a1304d1952c31"
+    },
+    {
+      "path": "tests/test_022_12_01_MAP_MAP.py",
+      "size_bytes": 2421,
+      "sha256": "26928b773a9428f3e3ff66a956bc9f495b80807b84ca780c693dfb198a07e00a"
+    }
+  ]
+}

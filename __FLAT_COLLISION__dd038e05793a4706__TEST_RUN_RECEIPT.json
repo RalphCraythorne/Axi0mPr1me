@@ -1,0 +1,30 @@
+{
+  "engine_id": "016",
+  "engine_name": "SORT",
+  "position": 20,
+  "class": "SKILL",
+  "execution_profile": "TEST_ONLY",
+  "test_command": "python -B -m unittest discover -s tests -v",
+  "test_count": 42,
+  "passed": 42,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "exit_code": 0,
+  "summary": "Ran 42 tests in 0.016s",
+  "python_version": "3.13.5",
+  "implementation": "CPython",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "utc_recorded_at": "2026-12-31T13:29:05Z",
+  "source_file": "candidate/007.29_POS20_SORT_SRT.py",
+  "source_file_id_status": "PROPOSED_NOT_ALLOCATED",
+  "test_file": "tests/test_sort_engine_016_testonly.py",
+  "item009_test_id_status": "NOT_ALLOCATED",
+  "limitations": [
+    "TEST_ONLY fixture registry and exact-value rules only",
+    "No ARC dispatcher/activation ownership",
+    "No durable persistence or cross-process idempotency",
+    "No production signatures/revocation/authority",
+    "Not Windows/Python 3.11 tested"
+  ]
+}

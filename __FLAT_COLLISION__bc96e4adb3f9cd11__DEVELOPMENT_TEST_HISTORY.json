@@ -1,0 +1,41 @@
+{
+  "schema_id": "PRIME-LINK-DEVELOPMENT-TEST-HISTORY",
+  "schema_version": "1.0.0",
+  "development_runs": [
+    {
+      "run": "initial harness run",
+      "tests_run": 60,
+      "passed": 58,
+      "failed": 1,
+      "errored": 1,
+      "status": "FAIL",
+      "note": "Boolean SEQUENCE fixture failed during request construction before invocation; CAUSE=NONE test expected request-level rejection instead of per-link invalid result."
+    },
+    {
+      "run": "corrected harness run",
+      "tests_run": 60,
+      "passed": 60,
+      "failed": 0,
+      "errored": 0,
+      "status": "PASS",
+      "note": "Corrected the fixture setup and assertion; limit handling was then tightened."
+    },
+    {
+      "run": "final expanded run",
+      "tests_run": 62,
+      "passed": 62,
+      "failed": 0,
+      "errored": 0,
+      "status": "PASS",
+      "note": "Added explicit tests for unregistered schema version and unsupported supersession resolution."
+    }
+  ],
+  "final_authoritative_local_run": {
+    "tests_run": 62,
+    "passed": 62,
+    "failed": 0,
+    "errored": 0,
+    "status": "PASS",
+    "resource_warning_policy": "error"
+  }
+}

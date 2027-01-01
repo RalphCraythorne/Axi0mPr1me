@@ -1,0 +1,2 @@
+command: /opt/pyvenv/bin/python -m py_compile 007.025.001_DEDUCE_DDC.py TEST_025_DEDUCE_DDC.py
+exit_code: 0

@@ -1,0 +1,75 @@
+{
+  "schema": "PRIME-PROVE-TESTONLY-PACKAGE-STATUS",
+  "schema_version": "1.1.0",
+  "package_version": "0.1.1",
+  "created_at": "2026-12-31",
+  "canonical_engine": {
+    "id": "008",
+    "name": "PROVE",
+    "firing_position": 30,
+    "class": "SKILL",
+    "implementation_class": "EvidenceAttestor",
+    "implementation_class_status": "PROPOSED_NOT_BOUND"
+  },
+  "authority": {
+    "mssv": "Owner-ratified V2.0.0",
+    "mssv_blob_sha_from_prior_package": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "source_package_sha256": "a81c3623e34a936c023f24457fc1e347f93db7afd12fcdef5dc6a92a46ad93a3",
+    "git_state": "NOT_REFRESHED_BY_THIS_BUILD"
+  },
+  "allocations": {
+    "implementation": {
+      "file_id": "007.39",
+      "path": "007_PRIME_RUNTIME_CORE/007.39_POS30_PROVE_PRV.py",
+      "status": "PRIOR_PACKAGE_REPORTED_RESERVED_PENDING_REGISTER_AND_OWNER_APPROVAL"
+    },
+    "contract": {
+      "file_id": "009.73",
+      "path": "009_SEMANTIC_TESTER/contracts/009.73_POS30_PROVE_PRV_CONTRACT.md",
+      "status": "PRIOR_PACKAGE_REPORTED_RESERVED_PENDING_REGISTER_AND_OWNER_REVIEW"
+    },
+    "conformance_test": {
+      "file_id": "009.112",
+      "path": "009_SEMANTIC_TESTER/conformance/009.112_POS30_PROVE_PRV_TEST.py",
+      "status": "PRIOR_PACKAGE_REPORTED_RESERVED_PENDING_REGISTER_AND_OWNER_REVIEW"
+    },
+    "current_allocation_readback": "NOT_TESTED"
+  },
+  "included_files": [
+    "007.39_POS30_PROVE_PRV.py",
+    "009.73_POS30_PROVE_PRV_CONTRACT.md",
+    "009.112_POS30_PROVE_PRV_TEST.py",
+    "README.md",
+    "PACKAGE_STATUS.json",
+    "VERIFICATION_RECORD.md",
+    "SHA256SUMS.txt"
+  ],
+  "verification": {
+    "source_archive_internal_checksums": "7/7 PASS",
+    "python_compile": "PASS",
+    "test_command": "python -W error::ResourceWarning 009.112_POS30_PROVE_PRV_TEST.py",
+    "test_result": "24/24 PASS",
+    "python": "3.13.5",
+    "platform": "Linux x86_64",
+    "resource_warning_as_error": true,
+    "windows": "NOT_TESTED",
+    "python_3_11": "NOT_TESTED",
+    "powershell": "NOT_TESTED",
+    "production_authentication": "NOT_IMPLEMENTED",
+    "production_signature": "NOT_IMPLEMENTED",
+    "production_registry_validation": "NOT_TESTED",
+    "production_merkle_checkpoint": "NOT_IMPLEMENTED",
+    "canonical_claim_serializer_integration": "NOT_TESTED",
+    "arc_integration": "NOT_TESTED",
+    "production_gate1": "NOT_QUALIFIED",
+    "production_qualification": "NOT_QUALIFIED"
+  },
+  "side_effects": {
+    "user_machine_writes": "NONE",
+    "repository_writes": "NONE",
+    "git_commits": "NONE",
+    "git_pushes": "NONE",
+    "package_installs": "NONE"
+  },
+  "disposition": "TEST_ONLY_CANDIDATE; NOT_RATIFIED; NOT_PRODUCTION_QUALIFIED"
+}

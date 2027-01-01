@@ -1,0 +1,16 @@
+{
+  "request_id": "fixture-1",
+  "operator": "+",
+  "left": "1.25",
+  "right": "2.75",
+  "left_unit": "m",
+  "right_unit": "m",
+  "rounding": {
+    "mode": "NONE",
+    "precision": "EXACT"
+  },
+  "arithmetic_model": {
+    "id": "EXACT_RATIONAL",
+    "version": "1"
+  }
+}

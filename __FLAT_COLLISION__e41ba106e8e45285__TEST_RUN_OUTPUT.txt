@@ -1,0 +1,20 @@
+test_claim_mismatch (test_030_29_01_CONCLUDE_CON.TestConclude.test_claim_mismatch) ... ok
+test_duplicate_basis (test_030_29_01_CONCLUDE_CON.TestConclude.test_duplicate_basis) ... ok
+test_explicit_conflict (test_030_29_01_CONCLUDE_CON.TestConclude.test_explicit_conflict) ... ok
+test_held_unresolved (test_030_29_01_CONCLUDE_CON.TestConclude.test_held_unresolved) ... ok
+test_mixed_conflict (test_030_29_01_CONCLUDE_CON.TestConclude.test_mixed_conflict) ... ok
+test_mode0 (test_030_29_01_CONCLUDE_CON.TestConclude.test_mode0) ... ok
+test_no_bases_unresolved (test_030_29_01_CONCLUDE_CON.TestConclude.test_no_bases_unresolved) ... ok
+test_no_verdict (test_030_29_01_CONCLUDE_CON.TestConclude.test_no_verdict) ... ok
+test_no_verified1 (test_030_29_01_CONCLUDE_CON.TestConclude.test_no_verified1) ... ok
+test_not_tested_unresolved (test_030_29_01_CONCLUDE_CON.TestConclude.test_not_tested_unresolved) ... ok
+test_refute (test_030_29_01_CONCLUDE_CON.TestConclude.test_refute) ... ok
+test_sorted_bases (test_030_29_01_CONCLUDE_CON.TestConclude.test_sorted_bases) ... ok
+test_support (test_030_29_01_CONCLUDE_CON.TestConclude.test_support) ... ok
+test_unknown_status (test_030_29_01_CONCLUDE_CON.TestConclude.test_unknown_status) ... ok
+test_unknown_unresolved (test_030_29_01_CONCLUDE_CON.TestConclude.test_unknown_unresolved) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.004s
+
+OK

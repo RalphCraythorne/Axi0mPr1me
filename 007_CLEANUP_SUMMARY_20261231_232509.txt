@@ -1,0 +1,21 @@
+﻿007 PRIME RUNTIME CORE REGISTER CLEANUP
+Run ID: 20261231_232509
+Root: Z:\007_000_PRIME_RUNTIME_CORE_REGISTER
+Mode: APPLY
+
+Canonical engine folders preserved: 39
+Empty directories deleted: 2
+Files moved: 62
+Move/delete errors: 0
+ZIP archive: Z:\007_000_PRIME_RUNTIME_CORE_REGISTER\007_040_000_ZIP_ARCHIVE
+Audit/evidence folder: Z:\007_000_PRIME_RUNTIME_CORE_REGISTER\007_041_000_AUDIT_AND_CROSS_ENGINE_EVIDENCE
+
+Report scope classifications:
+ALL_39_REFERENCED_NOT_CONTENT_VALIDATED: 1
+NOT_PROVED_FULL_SCOPE: 4
+PARTIAL_SCOPE: 3
+
+
+No source variants, engine packages, nested ZIPs or unclassified root files were deleted.
+No report was deleted on the basis of age or partial scope.
+No Git operation was performed.

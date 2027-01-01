@@ -1,0 +1,56 @@
+{
+  "schema": "PRIME-OPERATE-012-DEVELOPMENT-TEST-HISTORY",
+  "schema_version": "1.0.0",
+  "status": "PRESERVED_DEVELOPMENT_HISTORY",
+  "runs": [
+    {
+      "run": 1,
+      "scope": "Initial authoring attempt",
+      "tests_discovered": 54,
+      "status": "FAIL",
+      "summary": "All tests errored during fixture construction because UnitDefinition.__post_init__ was accidentally decorated as a classmethod.",
+      "disposition": "Corrected; retained as failed development evidence."
+    },
+    {
+      "run": 2,
+      "scope": "After UnitDefinition constructor correction",
+      "tests_discovered": 54,
+      "status": "FAIL",
+      "summary": "53 tests passed; one missing-operand test raised the generic schema error instead of the required typed MissingOperandError.",
+      "disposition": "Corrected; retained as failed development evidence."
+    },
+    {
+      "run": 3,
+      "scope": "After missing-operand and RELATION/QUANTITY binding corrections",
+      "tests_discovered": 57,
+      "status": "PASS",
+      "summary": "57/57 passed.",
+      "disposition": "Superseded by expanded final test suite."
+    },
+    {
+      "run": 4,
+      "scope": "Final working-tree source and test files",
+      "tests_discovered": 59,
+      "passed": 59,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "status": "PASS",
+      "command": "python -W error::ResourceWarning -m unittest discover -s tests -p 'test_*.py' -v",
+      "exit_code": 0
+    },
+    {
+      "run": 5,
+      "scope": "Extracted source-bundle ZIP copy",
+      "tests_discovered": 59,
+      "passed": 59,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "status": "PASS",
+      "command": "python -W error::ResourceWarning -m unittest discover -s tests -p 'test_*.py' -v",
+      "exit_code": 0,
+      "zip_integrity": "PASS"
+    }
+  ]
+}

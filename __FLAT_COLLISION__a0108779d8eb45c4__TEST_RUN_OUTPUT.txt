@@ -1,0 +1,20 @@
+test_all_sequences_retained (test_034_34_01_CLASH_CLS.TestClash.test_all_sequences_retained) ... ok
+test_bad_record_rejected (test_034_34_01_CLASH_CLS.TestClash.test_bad_record_rejected) ... ok
+test_case_sensitive_key (test_034_34_01_CLASH_CLS.TestClash.test_case_sensitive_key) ... ok
+test_claim_key_in_output (test_034_34_01_CLASH_CLS.TestClash.test_claim_key_in_output) ... ok
+test_different_result (test_034_34_01_CLASH_CLS.TestClash.test_different_result) ... ok
+test_duplicate_seq_rejected (test_034_34_01_CLASH_CLS.TestClash.test_duplicate_seq_rejected) ... ok
+test_empty (test_034_34_01_CLASH_CLS.TestClash.test_empty) ... ok
+test_key_source_difference (test_034_34_01_CLASH_CLS.TestClash.test_key_source_difference) ... ok
+test_mode0_excluded (test_034_34_01_CLASH_CLS.TestClash.test_mode0_excluded) ... ok
+test_mode1_included (test_034_34_01_CLASH_CLS.TestClash.test_mode1_included) ... ok
+test_no_discard (test_034_34_01_CLASH_CLS.TestClash.test_no_discard) ... ok
+test_no_resolution (test_034_34_01_CLASH_CLS.TestClash.test_no_resolution) ... ok
+test_non_mode1_not_conflict (test_034_34_01_CLASH_CLS.TestClash.test_non_mode1_not_conflict) ... ok
+test_obs_difference (test_034_34_01_CLASH_CLS.TestClash.test_obs_difference) ... ok
+test_same_result (test_034_34_01_CLASH_CLS.TestClash.test_same_result) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.003s
+
+OK

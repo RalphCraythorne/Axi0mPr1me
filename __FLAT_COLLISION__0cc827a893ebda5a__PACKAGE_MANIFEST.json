@@ -1,0 +1,63 @@
+{
+  "engine_id": "032",
+  "engine_name": "CHECK",
+  "firing_position": 32,
+  "file_count": 11,
+  "files": [
+    {
+      "path": "032.32.01_CHECK_CHK_README.md",
+      "size_bytes": 462,
+      "sha256": "b536e3f1af3790fd00ab547b1193b58640a27ff96e1fee48186838cbe10d8f92"
+    },
+    {
+      "path": "PACKAGE_STATUS.json",
+      "size_bytes": 1325,
+      "sha256": "fbf4e6d946f66bf0445103f03edcae57a9087d68e0ae58fc0547e8182b4fbfaf"
+    },
+    {
+      "path": "candidate/032.32.01_CHECK_CHK.py",
+      "size_bytes": 4264,
+      "sha256": "44808f943887f5c4d199c62356fc9b4934417d5dc9eab49d8162343db2241643"
+    },
+    {
+      "path": "candidate/prime_common.py",
+      "size_bytes": 3035,
+      "sha256": "e2f188882c7644f4ad07b422f617a3f0ef5dfdea3d6e03b38e7a1304d1952c31"
+    },
+    {
+      "path": "evidence/TEST_RUN_OUTPUT.txt",
+      "size_bytes": 1661,
+      "sha256": "3f7ec903a8daa9ce0c6c869858e4fb134c3299a28e6119d6e0e3e54ba7cd11cb"
+    },
+    {
+      "path": "evidence/TEST_RUN_RECEIPT.json",
+      "size_bytes": 393,
+      "sha256": "fb05778b756361fcbb0207798884bae099df51a444433ac751d0a18ec5d4b9fd"
+    },
+    {
+      "path": "spec/032.32.01_CHECK_CHK_SPEC.md",
+      "size_bytes": 2668,
+      "sha256": "0ffe68d300c464ba5079a80ef7d85229232d8ab334c34cbf7ffdef63b57df5b4"
+    },
+    {
+      "path": "spec/032.32.01_CHECK_CHK_TRACEABILITY.md",
+      "size_bytes": 1119,
+      "sha256": "c179f0e36ba2f262bd3834812f262e41e821f5a8dcc44fc56021986a356eb8f9"
+    },
+    {
+      "path": "tests/loader.py",
+      "size_bytes": 571,
+      "sha256": "6fffb8422375eac567a28eb3722eb18979c1f2f735a1af12c672893afc351378"
+    },
+    {
+      "path": "tests/prime_common.py",
+      "size_bytes": 3035,
+      "sha256": "e2f188882c7644f4ad07b422f617a3f0ef5dfdea3d6e03b38e7a1304d1952c31"
+    },
+    {
+      "path": "tests/test_032_32_01_CHECK_CHK.py",
+      "size_bytes": 3675,
+      "sha256": "454dffbe139ee140a7bc06c4027bec24c478a5aed0c8035fa249da70066427d0"
+    }
+  ]
+}

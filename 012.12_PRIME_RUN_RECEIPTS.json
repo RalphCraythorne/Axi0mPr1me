@@ -1,0 +1,96 @@
+{
+  "receipts": [
+    {
+      "claim_id": 1,
+      "run_id": "RUN-1bc22f0b499a132b",
+      "status": "COMPLETED",
+      "assessment": "SUPPORTS",
+      "mode": 0,
+      "test_only": true,
+      "record_hash": "1c1186f9bc1281aec0a5fce11c09f634fd5be1dcfaa0056d4e1508637840fe39",
+      "hold_reason": null,
+      "errors": []
+    },
+    {
+      "claim_id": 2,
+      "run_id": "RUN-b0ae5330fa18d160",
+      "status": "COMPLETED",
+      "assessment": "REFUTES",
+      "mode": 0,
+      "test_only": true,
+      "record_hash": "ce4bb6706bac05e0fa1bba21e55e15083d65121f67fac36c12a4a578a0baa698",
+      "hold_reason": null,
+      "errors": []
+    },
+    {
+      "claim_id": 3,
+      "run_id": "RUN-f790254c5a04e3ca",
+      "status": "COMPLETED",
+      "assessment": "SUPPORTS",
+      "mode": 0,
+      "test_only": true,
+      "record_hash": "ce2050e6e7113d67bc1c4dae6465f31e8355d220f44d074efa9a7e902b38682e",
+      "hold_reason": null,
+      "errors": []
+    },
+    {
+      "claim_id": 4,
+      "run_id": "RUN-fe39275531d2190f",
+      "status": "COMPLETED",
+      "assessment": "REFUTES",
+      "mode": 0,
+      "test_only": true,
+      "record_hash": "7119366e86c4498e676a069d491b8b821eff2b2541a75fc8ed800ef6520b972c",
+      "hold_reason": null,
+      "errors": []
+    },
+    {
+      "claim_id": 5,
+      "run_id": "RUN-59243a6f898c191a",
+      "status": "COMPLETED",
+      "assessment": "INSUFFICIENT",
+      "mode": 0,
+      "test_only": true,
+      "record_hash": "cbb070a2f579fa067962487ad956feca232a4ce034ebdc107507777c9a42bc83",
+      "hold_reason": null,
+      "errors": []
+    },
+    {
+      "claim_id": 6,
+      "run_id": "RUN-0f385bf8681d80b2",
+      "status": "COMPLETED",
+      "assessment": "CONFLICT",
+      "mode": 0,
+      "test_only": true,
+      "record_hash": "585e2b5a222aa058fd56401fbbb84207e8e75bbf64efe16e5f20f99c99130b34",
+      "hold_reason": null,
+      "errors": []
+    },
+    {
+      "claim_id": 7,
+      "run_id": "RUN-10768041cde52ea8",
+      "status": "COMPLETED",
+      "assessment": "HELD",
+      "mode": 0,
+      "test_only": true,
+      "record_hash": "4ecc944fa56f16f7ad0eb5acb1e85ca33f6436003978390ef8cbc4ab6eef5347",
+      "hold_reason": "MULTI_CLAIM_RUN_NOT_IMPLEMENTED",
+      "errors": []
+    },
+    {
+      "claim_id": 8,
+      "run_id": "RUN-a4837ddb2f0a270b",
+      "status": "COMPLETED",
+      "assessment": "INSUFFICIENT",
+      "mode": 0,
+      "test_only": true,
+      "record_hash": "4df52dc9f21c74b1c18c7de293b3026355b3dc8febfd84f4a7e7259a5caedd89",
+      "hold_reason": null,
+      "errors": []
+    }
+  ],
+  "failures": [],
+  "mode": 0,
+  "test_only": true,
+  "benchmark_score": "NOT_CALCULATED"
+}

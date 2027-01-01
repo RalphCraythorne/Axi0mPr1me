@@ -1,0 +1,63 @@
+{
+  "engine_id": "028",
+  "engine_name": "PREDICT",
+  "firing_position": 27,
+  "file_count": 11,
+  "files": [
+    {
+      "path": "028.27.01_PREDICT_PRD_README.md",
+      "size_bytes": 461,
+      "sha256": "8c5633d3f0e7d264750ecd178458e4698b9df3e4449de8b68aff26adfa798f8c"
+    },
+    {
+      "path": "PACKAGE_STATUS.json",
+      "size_bytes": 1334,
+      "sha256": "d2f09fd99c318a1b3385401a3e5bb77bc503c00b80a28c7cd806569bd594c66c"
+    },
+    {
+      "path": "candidate/028.27.01_PREDICT_PRD.py",
+      "size_bytes": 1710,
+      "sha256": "f3ccb51d336540f1f1875543b8c0f7049e1031af566659af39aeda5bf0172a25"
+    },
+    {
+      "path": "candidate/prime_common.py",
+      "size_bytes": 3035,
+      "sha256": "e2f188882c7644f4ad07b422f617a3f0ef5dfdea3d6e03b38e7a1304d1952c31"
+    },
+    {
+      "path": "evidence/TEST_RUN_OUTPUT.txt",
+      "size_bytes": 1419,
+      "sha256": "7b1973abcc3178c736c8f517e409d0ba17adabdfa7459c83efd646dac82bb451"
+    },
+    {
+      "path": "evidence/TEST_RUN_RECEIPT.json",
+      "size_bytes": 395,
+      "sha256": "5a7f1a180e875d37b16569c607191a532f1df971c0616c438112efae44f21c50"
+    },
+    {
+      "path": "spec/028.27.01_PREDICT_PRD_SPEC.md",
+      "size_bytes": 2646,
+      "sha256": "0ca2195f3ac94052c757cc7a738914a05ee55596fcf741703d915819ac33eb7c"
+    },
+    {
+      "path": "spec/028.27.01_PREDICT_PRD_TRACEABILITY.md",
+      "size_bytes": 1113,
+      "sha256": "7c1925c632e1320cb48556cf79461e08bc505530c4e8ca71cfc5428f98c5645c"
+    },
+    {
+      "path": "tests/loader.py",
+      "size_bytes": 571,
+      "sha256": "6fffb8422375eac567a28eb3722eb18979c1f2f735a1af12c672893afc351378"
+    },
+    {
+      "path": "tests/prime_common.py",
+      "size_bytes": 3035,
+      "sha256": "e2f188882c7644f4ad07b422f617a3f0ef5dfdea3d6e03b38e7a1304d1952c31"
+    },
+    {
+      "path": "tests/test_028_27_01_PREDICT_PRD.py",
+      "size_bytes": 1836,
+      "sha256": "37777a5f114cd529d1881983f0d77011319026c7f5433b912574cab0b592b808"
+    }
+  ]
+}

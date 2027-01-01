@@ -1,0 +1,9 @@
+{
+  "knowledge_id": "k1",
+  "content": {
+    "claim": "fixture only"
+  },
+  "source_ref": "fixture://source/1",
+  "qualification_ref": "fixture://qualification/1",
+  "input_status": "QUALIFIED_TEST_FIXTURE"
+}

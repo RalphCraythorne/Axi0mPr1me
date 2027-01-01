@@ -1,0 +1,47 @@
+test_01_canonical_engine_id (test_sort_engine_016_testonly.SortTests.test_01_canonical_engine_id) ... ok
+test_02_canonical_position (test_sort_engine_016_testonly.SortTests.test_02_canonical_position) ... ok
+test_03_canonical_class (test_sort_engine_016_testonly.SortTests.test_03_canonical_class) ... ok
+test_04_proposed_file_id_not_allocated (test_sort_engine_016_testonly.SortTests.test_04_proposed_file_id_not_allocated) ... ok
+test_05_exact_target_classifies (test_sort_engine_016_testonly.SortTests.test_05_exact_target_classifies) ... ok
+test_06_result_binds_record_hash (test_sort_engine_016_testonly.SortTests.test_06_result_binds_record_hash) ... ok
+test_07_result_binds_target_field (test_sort_engine_016_testonly.SortTests.test_07_result_binds_target_field) ... ok
+test_08_record_hash_mismatch_rejected (test_sort_engine_016_testonly.SortTests.test_08_record_hash_mismatch_rejected) ... ok
+test_09_target_mismatch_rejected (test_sort_engine_016_testonly.SortTests.test_09_target_mismatch_rejected) ... ok
+test_10_reordered_fields_rejected (test_sort_engine_016_testonly.SortTests.test_10_reordered_fields_rejected) ... ok
+test_11_extra_field_rejected (test_sort_engine_016_testonly.SortTests.test_11_extra_field_rejected) ... ok
+test_12_missing_field_rejected (test_sort_engine_016_testonly.SortTests.test_12_missing_field_rejected) ... ok
+test_13_sequence_must_be_positive_integer (test_sort_engine_016_testonly.SortTests.test_13_sequence_must_be_positive_integer) ... ok
+test_14_mode_must_be_zero_or_one (test_sort_engine_016_testonly.SortTests.test_14_mode_must_be_zero_or_one) ... ok
+test_15_wrong_engine_activation_rejected (test_sort_engine_016_testonly.SortTests.test_15_wrong_engine_activation_rejected) ... ok
+test_16_wrong_position_activation_rejected (test_sort_engine_016_testonly.SortTests.test_16_wrong_position_activation_rejected) ... ok
+test_17_non_fire_activation_rejected (test_sort_engine_016_testonly.SortTests.test_17_non_fire_activation_rejected) ... ok
+test_18_unknown_target_is_unresolved (test_sort_engine_016_testonly.SortTests.test_18_unknown_target_is_unresolved) ... ok
+test_19_multiple_classes_are_ambiguous (test_sort_engine_016_testonly.SortTests.test_19_multiple_classes_are_ambiguous) ... ok
+test_20_domain_conflict_is_held (test_sort_engine_016_testonly.SortTests.test_20_domain_conflict_is_held) ... ok
+test_21_domain_assignment_is_not_mutated (test_sort_engine_016_testonly.SortTests.test_21_domain_assignment_is_not_mutated) ... ok
+test_22_record_is_not_mutated (test_sort_engine_016_testonly.SortTests.test_22_record_is_not_mutated) ... ok
+test_23_no_eleventh_class_field_added (test_sort_engine_016_testonly.SortTests.test_23_no_eleventh_class_field_added) ... ok
+test_24_mode_is_not_changed (test_sort_engine_016_testonly.SortTests.test_24_mode_is_not_changed) ... ok
+test_25_deterministic_result_digest (test_sort_engine_016_testonly.SortTests.test_25_deterministic_result_digest) ... ok
+test_26_idempotent_replay_returns_same_result (test_sort_engine_016_testonly.SortTests.test_26_idempotent_replay_returns_same_result) ... ok
+test_27_idempotency_key_changed_content_rejected (test_sort_engine_016_testonly.SortTests.test_27_idempotency_key_changed_content_rejected) ... ok
+test_28_wrong_registry_digest_rejected (test_sort_engine_016_testonly.SortTests.test_28_wrong_registry_digest_rejected) ... ok
+test_29_wrong_scheme_version_rejected (test_sort_engine_016_testonly.SortTests.test_29_wrong_scheme_version_rejected) ... ok
+test_30_wrong_classifier_version_rejected (test_sort_engine_016_testonly.SortTests.test_30_wrong_classifier_version_rejected) ... ok
+test_31_wrong_ruleset_version_rejected (test_sort_engine_016_testonly.SortTests.test_31_wrong_ruleset_version_rejected) ... ok
+test_32_production_profile_rejected (test_sort_engine_016_testonly.SortTests.test_32_production_profile_rejected) ... ok
+test_33_result_digest_verifies (test_sort_engine_016_testonly.SortTests.test_33_result_digest_verifies) ... ok
+test_34_tampered_result_digest_fails (test_sort_engine_016_testonly.SortTests.test_34_tampered_result_digest_fails) ... ok
+test_35_context_condition_must_match (test_sort_engine_016_testonly.SortTests.test_35_context_condition_must_match) ... ok
+test_36_context_condition_match_classifies (test_sort_engine_016_testonly.SortTests.test_36_context_condition_match_classifies) ... ok
+test_37_duplicate_class_id_in_registry_rejected (test_sort_engine_016_testonly.SortTests.test_37_duplicate_class_id_in_registry_rejected) ... ok
+test_38_class_hierarchy_cycle_rejected (test_sort_engine_016_testonly.SortTests.test_38_class_hierarchy_cycle_rejected) ... ok
+test_39_unknown_class_reference_in_rules_rejected (test_sort_engine_016_testonly.SortTests.test_39_unknown_class_reference_in_rules_rejected) ... ok
+test_40_unapproved_registry_rejected (test_sort_engine_016_testonly.SortTests.test_40_unapproved_registry_rejected) ... ok
+test_41_result_contains_no_truth_or_mode_promotion (test_sort_engine_016_testonly.SortTests.test_41_result_contains_no_truth_or_mode_promotion) ... ok
+test_42_canonical_result_is_json_serializable (test_sort_engine_016_testonly.SortTests.test_42_canonical_result_is_json_serializable) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.016s
+
+OK

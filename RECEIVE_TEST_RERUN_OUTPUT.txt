@@ -1,0 +1,21 @@
+test_binary_stream_capture (test_007_10_POS01_RECEIVE_RCV.ReceiveEngineTests.test_binary_stream_capture) ... ok
+test_canonical_identity_and_fired_outcome (test_007_10_POS01_RECEIVE_RCV.ReceiveEngineTests.test_canonical_identity_and_fired_outcome) ... ok
+test_character_chain_is_deterministic_and_bound_to_ids (test_007_10_POS01_RECEIVE_RCV.ReceiveEngineTests.test_character_chain_is_deterministic_and_bound_to_ids) ... ok
+test_character_chain_never_uses_replacement_decoding (test_007_10_POS01_RECEIVE_RCV.ReceiveEngineTests.test_character_chain_never_uses_replacement_decoding) ... ok
+test_character_chain_requires_declared_encoding (test_007_10_POS01_RECEIVE_RCV.ReceiveEngineTests.test_character_chain_requires_declared_encoding) ... ok
+test_empty_byte_input_is_valid_and_preserved (test_007_10_POS01_RECEIVE_RCV.ReceiveEngineTests.test_empty_byte_input_is_valid_and_preserved) ... ok
+test_exact_bytes_and_sha256_are_preserved (test_007_10_POS01_RECEIVE_RCV.ReceiveEngineTests.test_exact_bytes_and_sha256_are_preserved) ... ok
+test_file_capture_uses_binary_read (test_007_10_POS01_RECEIVE_RCV.ReceiveEngineTests.test_file_capture_uses_binary_read) ... ok
+test_idempotency_survives_store_reopen (test_007_10_POS01_RECEIVE_RCV.ReceiveEngineTests.test_idempotency_survives_store_reopen) ... ok
+test_invalid_utf8_is_preserved_without_replacement (test_007_10_POS01_RECEIVE_RCV.ReceiveEngineTests.test_invalid_utf8_is_preserved_without_replacement) ... ok
+test_line_endings_are_not_normalized (test_007_10_POS01_RECEIVE_RCV.ReceiveEngineTests.test_line_endings_are_not_normalized) ... ok
+test_readback_detects_tampered_raw_artifact (test_007_10_POS01_RECEIVE_RCV.ReceiveEngineTests.test_readback_detects_tampered_raw_artifact) ... ok
+test_reused_idempotency_key_with_different_bytes_fails (test_007_10_POS01_RECEIVE_RCV.ReceiveEngineTests.test_reused_idempotency_key_with_different_bytes_fails) ... ok
+test_same_idempotency_key_and_bytes_returns_original_result (test_007_10_POS01_RECEIVE_RCV.ReceiveEngineTests.test_same_idempotency_key_and_bytes_returns_original_result) ... ok
+test_size_limit_fails_before_capture (test_007_10_POS01_RECEIVE_RCV.ReceiveEngineTests.test_size_limit_fails_before_capture) ... ok
+test_text_input_is_rejected_without_implicit_encoding (test_007_10_POS01_RECEIVE_RCV.ReceiveEngineTests.test_text_input_is_rejected_without_implicit_encoding) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.310s
+
+OK

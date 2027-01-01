@@ -1,0 +1,19 @@
+{
+  "Root": "Z:\\007_000_PRIME_RUNTIME_CORE_REGISTER",
+  "Output": "Z:\\007_000_PRIME_RUNTIME_CORE_REGISTER\\_RECONCILIATION_REPORT_20270101_220702",
+  "GeneratedUtc": "2027-01-01T20:07:09.0899878Z",
+  "SourceFilesScanned": 1845,
+  "ArchiveEntriesScanned": 1719,
+  "ExactDuplicateHashGroups": 471,
+  "ExactDuplicateFiles": 1703,
+  "NormalizedTextMatchGroups": 437,
+  "NormalizedTextMatchFiles": 1632,
+  "SameNormalizedNameGroups": 278,
+  "SameNormalizedNameFiles": 1122,
+  "CandidateGroupRows": 2148,
+  "SourceFilesModified": 0,
+  "SourceFilesMoved": 0,
+  "SourceFilesDeleted": 0,
+  "AutomaticCanonicalSelections": 0,
+  "Result": "INVENTORY_ONLY; HUMAN_RECONCILIATION_REQUIRED"
+}

@@ -1,0 +1,75 @@
+{
+  "schema_id": "prime-engine-build-test-receipt",
+  "schema_version": "1.0.0",
+  "build_scope": "ENGINE_006_TRACE_TEST_ONLY_CANDIDATE",
+  "created_at_utc": "2026-12-31T12:33:49Z",
+  "canonical_identity": {
+    "engine_id": "006",
+    "name": "TRACE",
+    "position": 17,
+    "class": "SKILL"
+  },
+  "runtime": {
+    "python_version": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "python_implementation": "cpython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python_3_11_runtime_available": false,
+    "windows_runtime_tested": false
+  },
+  "commands": [
+    {
+      "command": "python -m py_compile 007.26_POS17_TRACE_TRC.py tests/test_007_26_POS17_TRACE_TRC.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "scope": "syntax/bytecode compilation"
+    },
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "tests_run": 46,
+      "tests_passed": 46,
+      "tests_failed": 0,
+      "tests_skipped": 0,
+      "status": "PASS"
+    },
+    {
+      "command": "ast.parse(..., feature_version=(3, 11)) on implementation and test sources",
+      "exit_code": 0,
+      "status": "PASS",
+      "scope": "Python 3.11 grammar compatibility only; not Python 3.11 runtime execution"
+    }
+  ],
+  "coverage_groups": [
+    "identity and position",
+    "node and link hash validation",
+    "registry pin/digest/entry checks",
+    "source and link reference/hash output",
+    "provenance-only traversal",
+    "deterministic ordering",
+    "cycle detection",
+    "iterative deep traversal",
+    "node/edge/depth/byte limits",
+    "strict input schema",
+    "endpoint checks",
+    "input immutability",
+    "non-assessment boundaries",
+    "no-write boundary"
+  ],
+  "not_tested": [
+    "Python 3.11 runtime",
+    "Windows runtime",
+    "live 39-position dispatch",
+    "canonical ARC event persistence and read-back",
+    "external source-log reference resolution",
+    "source authenticity and signatures",
+    "trusted registry approval/revocation",
+    "LINK integration",
+    "production end-to-end qualification"
+  ],
+  "qualification": {
+    "engine_006_trace": "IMPLEMENTED_CANDIDATE / TEST_ONLY / NOT_PRODUCTION_QUALIFIED",
+    "item_009_formal_contract": "NOT_DONE",
+    "binding_manifest_update": "NOT_DONE"
+  },
+  "git_or_repository_mutations": "NONE"
+}

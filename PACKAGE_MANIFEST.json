@@ -1,0 +1,50 @@
+{
+  "canonical_engine": {
+    "class": "SKILL",
+    "id": "011",
+    "implementation_class": "DefinitionRegistry",
+    "name": "DEFINE",
+    "position": 7
+  },
+  "disposition": "TEST_ONLY_CANDIDATE_NOT_REGISTERED_NOT_BOUND_NOT_PRODUCTION_QUALIFIED",
+  "files": [
+    {
+      "bytes": 2016,
+      "path": "BUILD_REPORT.md",
+      "sha256": "b86e78c56f95b6f3f9a13adc6df36c8ff90126c72543ce33c64fa7dfa9376f8e"
+    },
+    {
+      "bytes": 23030,
+      "path": "DEFINE_ENGINE_011_TEST_ONLY.py",
+      "sha256": "ddfed4bb8e7b93df1497c7726ed5405c82495ba73aebdc11affe883d79b5a474"
+    },
+    {
+      "bytes": 2346,
+      "path": "PACKAGE_STATUS.json",
+      "sha256": "9fdcd80d86aa4d64339344a13af0e26b825b43fefa77d333c2f729c2a8892b49"
+    },
+    {
+      "bytes": 5133,
+      "path": "README_DEFINE_011_TEST_ONLY.md",
+      "sha256": "ac9bcc846f78c0142de3a0aede91b79bf113215195eb7b91f501b56b61f0d6ab"
+    },
+    {
+      "bytes": 2465,
+      "path": "SPEC_CONFORMANCE_NOTES.md",
+      "sha256": "292b473c426485dae19cb118b368c1560eb1ad12d888b5e9db9b4290461d98dd"
+    },
+    {
+      "bytes": 1356,
+      "path": "TEST_RUN_RECEIPT.json",
+      "sha256": "42080df180c7e4d1778073e339448bcfb7ce10121f85ebf3b2088aef2e1c60a4"
+    },
+    {
+      "bytes": 13239,
+      "path": "tests/test_define_engine_011.py",
+      "sha256": "c53441efd5bfe659afaccc7baf56a8a2bad3bca8aa6ef1c6ccd122853b160ca3"
+    }
+  ],
+  "package": "PRIME_DEFINE_ENGINE_011_TEST_ONLY",
+  "schema": "PRIME-DEFINE-ENGINE-011-TESTONLY-PACKAGE-MANIFEST",
+  "schema_version": "1.0.0"
+}

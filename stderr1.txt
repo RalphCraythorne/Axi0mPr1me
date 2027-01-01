@@ -1,0 +1,39 @@
+test_013_atomic_pass_through_is_one_part (__main__.TestSplitByteCoverage.test_013_atomic_pass_through_is_one_part) ... ok
+test_014_delimiter_split_preserves_delimiter (__main__.TestSplitByteCoverage.test_014_delimiter_split_preserves_delimiter) ... ok
+test_015_leading_trailing_repeated_delimiters_preserved (__main__.TestSplitByteCoverage.test_015_leading_trailing_repeated_delimiters_preserved) ... ok
+test_016_punctuation_is_not_removed (__main__.TestSplitByteCoverage.test_016_punctuation_is_not_removed) ... ok
+test_017_crlf_line_endings_are_preserved (__main__.TestSplitByteCoverage.test_017_crlf_line_endings_are_preserved) ... ok
+test_018_utf8_multibyte_and_combining_marks_are_unchanged (__main__.TestSplitByteCoverage.test_018_utf8_multibyte_and_combining_marks_are_unchanged) ... ok
+test_019_invalid_utf8_is_held_without_replacement (__main__.TestSplitByteCoverage.test_019_invalid_utf8_is_held_without_replacement) ... ok
+test_020_explicit_hold_profile_does_not_emit_part (__main__.TestSplitByteCoverage.test_020_explicit_hold_profile_does_not_emit_part) ... ok
+test_021_empty_parent_requires_explicit_profile (__main__.TestSplitByteCoverage.test_021_empty_parent_requires_explicit_profile) ... ok
+test_022_empty_parent_without_profile_rule_rejected (__main__.TestSplitByteCoverage.test_022_empty_parent_without_profile_rule_rejected) ... ok
+test_023_binary_structural_profile_is_explicit (__main__.TestSplitByteCoverage.test_023_binary_structural_profile_is_explicit) ... ok
+test_024_no_delimiter_means_one_part_under_explicit_profile (__main__.TestSplitByteCoverage.test_024_no_delimiter_means_one_part_under_explicit_profile) ... ok
+test_025_parent_bytes_are_not_mutated (__main__.TestSplitByteCoverage.test_025_parent_bytes_are_not_mutated) ... ok
+test_001_canonical_identity (__main__.TestSplitIdentityAndPreconditions.test_001_canonical_identity) ... ok
+test_002_wrong_engine_id_fails_closed (__main__.TestSplitIdentityAndPreconditions.test_002_wrong_engine_id_fails_closed) ... ok
+test_003_wrong_position_fails_closed (__main__.TestSplitIdentityAndPreconditions.test_003_wrong_position_fails_closed) ... ok
+test_004_wrong_class_fails_closed (__main__.TestSplitIdentityAndPreconditions.test_004_wrong_class_fails_closed) ... ok
+test_005_unpinned_implementation_fails_closed (__main__.TestSplitIdentityAndPreconditions.test_005_unpinned_implementation_fails_closed) ... ok
+test_006_parent_hash_mismatch_fails_closed (__main__.TestSplitIdentityAndPreconditions.test_006_parent_hash_mismatch_fails_closed) ... ok
+test_007_parent_length_mismatch_fails_closed (__main__.TestSplitIdentityAndPreconditions.test_007_parent_length_mismatch_fails_closed) ... ok
+test_008_unapproved_profile_fails_closed (__main__.TestSplitIdentityAndPreconditions.test_008_unapproved_profile_fails_closed) ... ok
+test_009_media_type_mismatch_fails_closed (__main__.TestSplitIdentityAndPreconditions.test_009_media_type_mismatch_fails_closed) ... ok
+test_010_unpinned_delimiter_fails_closed (__main__.TestSplitIdentityAndPreconditions.test_010_unpinned_delimiter_fails_closed) ... ok
+test_011_production_profile_rejected (__main__.TestSplitIdentityAndPreconditions.test_011_production_profile_rejected) ... ok
+test_012_input_size_limit (__main__.TestSplitIdentityAndPreconditions.test_012_input_size_limit) ... ok
+test_026_same_request_replays_same_result (__main__.TestSplitReplayAndEnvelope.test_026_same_request_replays_same_result) ... ok
+test_027_same_key_changed_parent_conflicts (__main__.TestSplitReplayAndEnvelope.test_027_same_key_changed_parent_conflicts) ... ok
+test_028_changed_profile_version_is_distinct_result (__main__.TestSplitReplayAndEnvelope.test_028_changed_profile_version_is_distinct_result) ... ok
+test_029_ten_field_record_is_not_extended (__main__.TestSplitReplayAndEnvelope.test_029_ten_field_record_is_not_extended) ... ok
+test_030_external_lineage_references_are_carried (__main__.TestSplitReplayAndEnvelope.test_030_external_lineage_references_are_carried) ... ok
+test_031_manifest_hash_and_result_hash_are_deterministic (__main__.TestSplitReplayAndEnvelope.test_031_manifest_hash_and_result_hash_are_deterministic) ... ok
+test_032_held_result_is_not_misrepresented_as_part (__main__.TestSplitReplayAndEnvelope.test_032_held_result_is_not_misrepresented_as_part) ... ok
+test_033_result_records_one_canonical_engine_position (__main__.TestSplitReplayAndEnvelope.test_033_result_records_one_canonical_engine_position) ... ok
+test_034_execution_timestamp_is_outside_result_hash_inputs (__main__.TestSplitReplayAndEnvelope.test_034_execution_timestamp_is_outside_result_hash_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.010s
+
+OK

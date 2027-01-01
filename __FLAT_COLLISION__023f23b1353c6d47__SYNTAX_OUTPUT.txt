@@ -1,0 +1,2 @@
+command: /opt/pyvenv/bin/python -m py_compile 007.027.001_CALCULATE_CAL.py TEST_027_CALCULATE_CAL.py
+exit_code: 0

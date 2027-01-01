@@ -1,0 +1,9 @@
+{
+  "mode": 1,
+  "rule_id": "kleene-and-v1",
+  "operator": "AND",
+  "operands": [
+    "UNKNOWN",
+    "TRUE"
+  ]
+}

@@ -1,0 +1,21 @@
+test_add_state (test_036_15_01_STATE_STA.TestState.test_add_state) ... ok
+test_bad_metadata (test_036_15_01_STATE_STA.TestState.test_bad_metadata) ... ok
+test_bad_timestamp (test_036_15_01_STATE_STA.TestState.test_bad_timestamp) ... ok
+test_byte_limit (test_036_15_01_STATE_STA.TestState.test_byte_limit) ... ok
+test_chain_multiple (test_036_15_01_STATE_STA.TestState.test_chain_multiple) ... ok
+test_close (test_036_15_01_STATE_STA.TestState.test_close) ... ok
+test_close_prevents_transition (test_036_15_01_STATE_STA.TestState.test_close_prevents_transition) ... ok
+test_double_close (test_036_15_01_STATE_STA.TestState.test_double_close) ... ok
+test_durable_not_claimed (test_036_15_01_STATE_STA.TestState.test_durable_not_claimed) ... ok
+test_entry_limit (test_036_15_01_STATE_STA.TestState.test_entry_limit) ... ok
+test_event_hash (test_036_15_01_STATE_STA.TestState.test_event_hash) ... ok
+test_events_copy (test_036_15_01_STATE_STA.TestState.test_events_copy) ... ok
+test_initial_empty (test_036_15_01_STATE_STA.TestState.test_initial_empty) ... ok
+test_non_json (test_036_15_01_STATE_STA.TestState.test_non_json) ... ok
+test_state_copy (test_036_15_01_STATE_STA.TestState.test_state_copy) ... ok
+test_transition_limit (test_036_15_01_STATE_STA.TestState.test_transition_limit) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.003s
+
+OK

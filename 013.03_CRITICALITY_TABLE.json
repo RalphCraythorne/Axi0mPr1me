@@ -1,0 +1,245 @@
+{
+  "schema_id": "AXI-REGISTRY-ENVELOPE",
+  "schema_version": "0.1",
+  "registry_id": "CRITICALITY-TABLE",
+  "registry_version": "0.1.0-testonly",
+  "canonicalization_id": "JSON-SORTED-COMPACT-UTF8",
+  "approval_state": "UNSIGNED_TEST_ONLY",
+  "entries": [
+    {
+      "entry_id": "CRIT-01",
+      "step": 1,
+      "engine_name": "RECEIVE",
+      "criticality": "MANDATORY"
+    },
+    {
+      "entry_id": "CRIT-02",
+      "step": 2,
+      "engine_name": "REGISTER",
+      "criticality": "MANDATORY"
+    },
+    {
+      "entry_id": "CRIT-03",
+      "step": 3,
+      "engine_name": "CONVERT",
+      "criticality": "MANDATORY"
+    },
+    {
+      "entry_id": "CRIT-04",
+      "step": 4,
+      "engine_name": "SPLIT",
+      "criticality": "MANDATORY"
+    },
+    {
+      "entry_id": "CRIT-05",
+      "step": 5,
+      "engine_name": "READ",
+      "criticality": "MANDATORY"
+    },
+    {
+      "entry_id": "CRIT-06",
+      "step": 6,
+      "engine_name": "WORD",
+      "criticality": "MANDATORY"
+    },
+    {
+      "entry_id": "CRIT-07",
+      "step": 7,
+      "engine_name": "DEFINE",
+      "criticality": "MANDATORY"
+    },
+    {
+      "entry_id": "CRIT-08",
+      "step": 8,
+      "engine_name": "NAME",
+      "criticality": "MANDATORY"
+    },
+    {
+      "entry_id": "CRIT-09",
+      "step": 9,
+      "engine_name": "PLACE",
+      "criticality": "MANDATORY"
+    },
+    {
+      "entry_id": "CRIT-10",
+      "step": 10,
+      "engine_name": "PACK",
+      "criticality": "MANDATORY"
+    },
+    {
+      "entry_id": "CRIT-11",
+      "step": 11,
+      "engine_name": "ORDER",
+      "criticality": "MANDATORY"
+    },
+    {
+      "entry_id": "CRIT-12",
+      "step": 12,
+      "engine_name": "MAP",
+      "criticality": "OPTIONAL"
+    },
+    {
+      "entry_id": "CRIT-13",
+      "step": 13,
+      "engine_name": "GRID",
+      "criticality": "OPTIONAL"
+    },
+    {
+      "entry_id": "CRIT-14",
+      "step": 14,
+      "engine_name": "SEE",
+      "criticality": "CONDITIONAL"
+    },
+    {
+      "entry_id": "CRIT-15",
+      "step": 15,
+      "engine_name": "STATE",
+      "criticality": "MANDATORY"
+    },
+    {
+      "entry_id": "CRIT-16",
+      "step": 16,
+      "engine_name": "ACT",
+      "criticality": "OPTIONAL"
+    },
+    {
+      "entry_id": "CRIT-17",
+      "step": 17,
+      "engine_name": "TRACE",
+      "criticality": "CONDITIONAL"
+    },
+    {
+      "entry_id": "CRIT-18",
+      "step": 18,
+      "engine_name": "LINK",
+      "criticality": "CONDITIONAL"
+    },
+    {
+      "entry_id": "CRIT-19",
+      "step": 19,
+      "engine_name": "CHANGE",
+      "criticality": "OPTIONAL"
+    },
+    {
+      "entry_id": "CRIT-20",
+      "step": 20,
+      "engine_name": "SORT",
+      "criticality": "CONDITIONAL"
+    },
+    {
+      "entry_id": "CRIT-21",
+      "step": 21,
+      "engine_name": "COMPARE",
+      "criticality": "CONDITIONAL"
+    },
+    {
+      "entry_id": "CRIT-22",
+      "step": 22,
+      "engine_name": "DIFFER",
+      "criticality": "CONDITIONAL"
+    },
+    {
+      "entry_id": "CRIT-23",
+      "step": 23,
+      "engine_name": "OPERATE",
+      "criticality": "CONDITIONAL"
+    },
+    {
+      "entry_id": "CRIT-24",
+      "step": 24,
+      "engine_name": "CALCULATE",
+      "criticality": "CONDITIONAL"
+    },
+    {
+      "entry_id": "CRIT-25",
+      "step": 25,
+      "engine_name": "DEDUCE",
+      "criticality": "CONDITIONAL"
+    },
+    {
+      "entry_id": "CRIT-26",
+      "step": 26,
+      "engine_name": "INFER",
+      "criticality": "OPTIONAL"
+    },
+    {
+      "entry_id": "CRIT-27",
+      "step": 27,
+      "engine_name": "PREDICT",
+      "criticality": "OPTIONAL"
+    },
+    {
+      "entry_id": "CRIT-28",
+      "step": 28,
+      "engine_name": "WHY",
+      "criticality": "OPTIONAL"
+    },
+    {
+      "entry_id": "CRIT-29",
+      "step": 29,
+      "engine_name": "CONCLUDE",
+      "criticality": "CONDITIONAL"
+    },
+    {
+      "entry_id": "CRIT-30",
+      "step": 30,
+      "engine_name": "PROVE",
+      "criticality": "CONDITIONAL"
+    },
+    {
+      "entry_id": "CRIT-31",
+      "step": 31,
+      "engine_name": "RULE",
+      "criticality": "MANDATORY"
+    },
+    {
+      "entry_id": "CRIT-32",
+      "step": 32,
+      "engine_name": "CHECK",
+      "criticality": "MANDATORY"
+    },
+    {
+      "entry_id": "CRIT-33",
+      "step": 33,
+      "engine_name": "AGREE",
+      "criticality": "CONDITIONAL"
+    },
+    {
+      "entry_id": "CRIT-34",
+      "step": 34,
+      "engine_name": "CLASH",
+      "criticality": "CONDITIONAL"
+    },
+    {
+      "entry_id": "CRIT-35",
+      "step": 35,
+      "engine_name": "LOG",
+      "criticality": "MANDATORY"
+    },
+    {
+      "entry_id": "CRIT-36",
+      "step": 36,
+      "engine_name": "GROUP",
+      "criticality": "OPTIONAL"
+    },
+    {
+      "entry_id": "CRIT-37",
+      "step": 37,
+      "engine_name": "INDEX",
+      "criticality": "OPTIONAL"
+    },
+    {
+      "entry_id": "CRIT-38",
+      "step": 38,
+      "engine_name": "ARRANGE",
+      "criticality": "OPTIONAL"
+    },
+    {
+      "entry_id": "CRIT-39",
+      "step": 39,
+      "engine_name": "KNOW",
+      "criticality": "CONDITIONAL"
+    }
+  ],
+  "content_digest": "6cfeffc239d3c5ee598ab4bc5acf99618c620e61c328a067f547caf0c9171371"
+}

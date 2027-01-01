@@ -1,0 +1,18 @@
+{
+  "premises": [
+    {
+      "premise_id": "p1",
+      "atom": "A",
+      "source_ref": "fixture://p1"
+    }
+  ],
+  "rules": [
+    {
+      "rule_id": "r1",
+      "if": [
+        "A"
+      ],
+      "then": "B"
+    }
+  ]
+}

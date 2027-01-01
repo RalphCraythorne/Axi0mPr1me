@@ -1,0 +1,20 @@
+{
+  "artifact": "PRIME READ engine 009 TEST_ONLY package build",
+  "run_timestamp_utc": "2026-12-31T13:22:28Z",
+  "command": "python -B -W error::ResourceWarning -m unittest -v test_007_14_POS05_READ_REA.py",
+  "working_directory": "candidate/",
+  "result": "PASS",
+  "tests_run": 21,
+  "tests_passed": 21,
+  "tests_failed": 0,
+  "tests_skipped": 0,
+  "exit_code": 0,
+  "python_version": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "bytecode_writes_disabled": true,
+  "resource_warning_treated_as_error": true,
+  "source_sha256": "8b058338335f389fc04459cc10325915f62bdf5a494279d018ccc498478f6638",
+  "test_sha256": "c42729926603348d483e936538a323a7fac7844062727d6db0438b01278c1041",
+  "compilation": "PASS (in-memory compile; no .pyc written)",
+  "qualification": "TEST_ONLY; formal Item 007 allocation NOT_VERIFIED; Item 009 contract NOT_RATIFIED; Windows/Python 3.11/integration NOT_TESTED; production NOT_QUALIFIED"
+}

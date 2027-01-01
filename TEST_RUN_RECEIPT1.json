@@ -1,0 +1,77 @@
+{
+  "schema": "PRIME-OPERATE-012-TEST-RUN-RECEIPT",
+  "schema_version": "1.0.0",
+  "created_at": "2026-12-31T14:32:37.382516+02:00",
+  "engine": {
+    "canonical_engine_id": "012",
+    "name": "OPERATE",
+    "position": 23,
+    "class": "SKILL"
+  },
+  "profile": "TEST_ONLY",
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "executable": "/opt/pyvenv/bin/python",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python_311": "NOT_TESTED — python3.11 is not installed in the build container",
+    "windows": "NOT_TESTED"
+  },
+  "final_working_tree_run": {
+    "command": "python -W error::ResourceWarning -m unittest discover -s tests -p 'test_*.py' -v",
+    "tests": 59,
+    "passed": 59,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "status": "PASS",
+    "exit_code": 0,
+    "resource_warnings": "NONE_OBSERVED; ResourceWarning treated as error"
+  },
+  "extracted_zip_run": {
+    "tests": 59,
+    "passed": 59,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "status": "PASS",
+    "exit_code": 0,
+    "zip_integrity": "PASS",
+    "resource_warnings": "NONE_OBSERVED; ResourceWarning treated as error"
+  },
+  "static_compilation": {
+    "status": "PASS",
+    "command": "python -m py_compile <implementation.py> <test_file.py>"
+  },
+  "source_files": {
+    "implementation": {
+      "path": "007_PRIME_RUNTIME_CORE/007.32_POS23_OPERATE_OPR.py",
+      "bytes": 30574,
+      "sha256": "b86d33f9b978372a3191f07665783c407bf8be39a864ca6b06e261e70f5e28c0"
+    },
+    "tests": {
+      "path": "tests/test_007_32_POS23_OPERATE_OPR.py",
+      "bytes": 18663,
+      "sha256": "8ce5258b4590d35c258cd2481cb7ba38c48630c9b023b02a14c2088af467a3c5"
+    },
+    "readme": {
+      "path": "README_OPERATE_012_TEST_ONLY.md",
+      "bytes": 11270,
+      "sha256": "379f9f200d70dcf529f09ea34c5b6655731d0423111f4491230b6b8c48b3e0d2"
+    }
+  },
+  "development_history": "DEVELOPMENT_TEST_HISTORY.json; preliminary failed runs preserved and corrected; final status uses only the final 59/59 run",
+  "qualification_boundary": {
+    "item001_implementation_allocation": "NOT_VERIFIED",
+    "item009_contract_and_test_allocations": "NOT_ALLOCATED_OR_NOT_VERIFIED",
+    "item009_contract_ratification": "NOT_DONE",
+    "source_record_resolution_authentication": "NOT_IMPLEMENTED",
+    "production_unit_registry_and_conversion_table": "NOT_PROVED",
+    "calculate_engine_integration": "NOT_TESTED",
+    "arc_ledger_dispatcher_integration": "NOT_TESTED",
+    "production_binding": "NOT_PROVED",
+    "production_qualification": "NOT_QUALIFIED"
+  },
+  "git_operations": "NONE",
+  "repository_changes": "NONE"
+}

@@ -1,0 +1,41 @@
+{
+  "schema_id": "AXI-REGISTRY-ENVELOPE",
+  "schema_version": "0.1",
+  "registry_id": "MANIFEST",
+  "registry_version": "0.1.0-testonly",
+  "canonicalization_id": "JSON-SORTED-COMPACT-UTF8",
+  "approval_state": "UNSIGNED_TEST_ONLY",
+  "entries": [
+    {
+      "entry_id": "ART-013.01",
+      "file": "013.01_ENGINE_REGISTRY.json",
+      "sha256": "d1b05ddb0820e0a7ddb3126b1dd6fe3f84ff158f045296294ca9e3b4ac20f25d"
+    },
+    {
+      "entry_id": "ART-013.02",
+      "file": "013.02_FIRING_ORDER.json",
+      "sha256": "387470a695a124e3fe2cd39ff0719ff4d841d4ef4dd5144af9383f7f08c2afec"
+    },
+    {
+      "entry_id": "ART-013.03",
+      "file": "013.03_CRITICALITY_TABLE.json",
+      "sha256": "01b4605010211cc226f9349b3aec1a2af2bcb6a7a9ffe8255f2076217eeefd71"
+    },
+    {
+      "entry_id": "ART-013.04",
+      "file": "013.04_SKIP_REASONS.json",
+      "sha256": "7b04e9733e6617ea258ffd96c619fb9f424edd1b1dd49db0d7e5c254012f52e4"
+    },
+    {
+      "entry_id": "ART-013.05",
+      "file": "013.05_LEXICON.json",
+      "sha256": "b434c11676c75ec7638005d41a27175a4fcea4063ca22cdc8e67290fa93f3ddc"
+    },
+    {
+      "entry_id": "ART-013.06",
+      "file": "013.06_RULES.json",
+      "sha256": "1e8bd4f84d602c62371c8d2c8be5699b9383ae895506f3f96370ff85f8c3abdf"
+    }
+  ],
+  "content_digest": "51b547a9f5f66937542dedb58d1ec6b6a984032d765bc005df66122cd3892077"
+}

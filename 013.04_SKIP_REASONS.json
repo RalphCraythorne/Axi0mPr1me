@@ -1,0 +1,27 @@
+{
+  "schema_id": "AXI-REGISTRY-ENVELOPE",
+  "schema_version": "0.1",
+  "registry_id": "SKIP-REASONS",
+  "registry_version": "0.1.0-testonly",
+  "canonicalization_id": "JSON-SORTED-COMPACT-UTF8",
+  "approval_state": "UNSIGNED_TEST_ONLY",
+  "entries": [
+    {
+      "entry_id": "SKIP-TRIGGER-FALSE",
+      "meaning": "Conditional trigger was false."
+    },
+    {
+      "entry_id": "SKIP-NOT-REQUESTED",
+      "meaning": "Optional operation was not requested."
+    },
+    {
+      "entry_id": "SKIP-NOT-ELIGIBLE-MODE0",
+      "meaning": "MODE 0 record is not eligible for the knowledge store."
+    },
+    {
+      "entry_id": "ABORT-PRIOR-FAILURE",
+      "meaning": "An earlier mandatory or triggered operation failed."
+    }
+  ],
+  "content_digest": "50daafccf2626cd471c5e4fef389321d4338e3e7a55ece94a3385475a2287df7"
+}

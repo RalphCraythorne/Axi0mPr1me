@@ -1,0 +1,245 @@
+{
+  "schema_id": "AXI-REGISTRY-ENVELOPE",
+  "schema_version": "0.1",
+  "registry_id": "FIRING-ORDER",
+  "registry_version": "0.1.0-testonly",
+  "canonicalization_id": "JSON-SORTED-COMPACT-UTF8",
+  "approval_state": "UNSIGNED_TEST_ONLY",
+  "entries": [
+    {
+      "entry_id": "POS-01",
+      "step": 1,
+      "engine_id": "001",
+      "engine_name": "RECEIVE"
+    },
+    {
+      "entry_id": "POS-02",
+      "step": 2,
+      "engine_id": "002",
+      "engine_name": "REGISTER"
+    },
+    {
+      "entry_id": "POS-03",
+      "step": 3,
+      "engine_id": "003",
+      "engine_name": "CONVERT"
+    },
+    {
+      "entry_id": "POS-04",
+      "step": 4,
+      "engine_id": "004",
+      "engine_name": "SPLIT"
+    },
+    {
+      "entry_id": "POS-05",
+      "step": 5,
+      "engine_id": "009",
+      "engine_name": "READ"
+    },
+    {
+      "entry_id": "POS-06",
+      "step": 6,
+      "engine_id": "013",
+      "engine_name": "WORD"
+    },
+    {
+      "entry_id": "POS-07",
+      "step": 7,
+      "engine_id": "011",
+      "engine_name": "DEFINE"
+    },
+    {
+      "entry_id": "POS-08",
+      "step": 8,
+      "engine_id": "015",
+      "engine_name": "NAME"
+    },
+    {
+      "entry_id": "POS-09",
+      "step": 9,
+      "engine_id": "010",
+      "engine_name": "PLACE"
+    },
+    {
+      "entry_id": "POS-10",
+      "step": 10,
+      "engine_id": "014",
+      "engine_name": "PACK"
+    },
+    {
+      "entry_id": "POS-11",
+      "step": 11,
+      "engine_id": "020",
+      "engine_name": "ORDER"
+    },
+    {
+      "entry_id": "POS-12",
+      "step": 12,
+      "engine_id": "022",
+      "engine_name": "MAP"
+    },
+    {
+      "entry_id": "POS-13",
+      "step": 13,
+      "engine_id": "021",
+      "engine_name": "GRID"
+    },
+    {
+      "entry_id": "POS-14",
+      "step": 14,
+      "engine_id": "035",
+      "engine_name": "SEE"
+    },
+    {
+      "entry_id": "POS-15",
+      "step": 15,
+      "engine_id": "036",
+      "engine_name": "STATE"
+    },
+    {
+      "entry_id": "POS-16",
+      "step": 16,
+      "engine_id": "037",
+      "engine_name": "ACT"
+    },
+    {
+      "entry_id": "POS-17",
+      "step": 17,
+      "engine_id": "006",
+      "engine_name": "TRACE"
+    },
+    {
+      "entry_id": "POS-18",
+      "step": 18,
+      "engine_id": "007",
+      "engine_name": "LINK"
+    },
+    {
+      "entry_id": "POS-19",
+      "step": 19,
+      "engine_id": "005",
+      "engine_name": "CHANGE"
+    },
+    {
+      "entry_id": "POS-20",
+      "step": 20,
+      "engine_id": "016",
+      "engine_name": "SORT"
+    },
+    {
+      "entry_id": "POS-21",
+      "step": 21,
+      "engine_id": "023",
+      "engine_name": "COMPARE"
+    },
+    {
+      "entry_id": "POS-22",
+      "step": 22,
+      "engine_id": "024",
+      "engine_name": "DIFFER"
+    },
+    {
+      "entry_id": "POS-23",
+      "step": 23,
+      "engine_id": "012",
+      "engine_name": "OPERATE"
+    },
+    {
+      "entry_id": "POS-24",
+      "step": 24,
+      "engine_id": "027",
+      "engine_name": "CALCULATE"
+    },
+    {
+      "entry_id": "POS-25",
+      "step": 25,
+      "engine_id": "025",
+      "engine_name": "DEDUCE"
+    },
+    {
+      "entry_id": "POS-26",
+      "step": 26,
+      "engine_id": "026",
+      "engine_name": "INFER"
+    },
+    {
+      "entry_id": "POS-27",
+      "step": 27,
+      "engine_id": "028",
+      "engine_name": "PREDICT"
+    },
+    {
+      "entry_id": "POS-28",
+      "step": 28,
+      "engine_id": "029",
+      "engine_name": "WHY"
+    },
+    {
+      "entry_id": "POS-29",
+      "step": 29,
+      "engine_id": "030",
+      "engine_name": "CONCLUDE"
+    },
+    {
+      "entry_id": "POS-30",
+      "step": 30,
+      "engine_id": "008",
+      "engine_name": "PROVE"
+    },
+    {
+      "entry_id": "POS-31",
+      "step": 31,
+      "engine_id": "031",
+      "engine_name": "RULE"
+    },
+    {
+      "entry_id": "POS-32",
+      "step": 32,
+      "engine_id": "032",
+      "engine_name": "CHECK"
+    },
+    {
+      "entry_id": "POS-33",
+      "step": 33,
+      "engine_id": "033",
+      "engine_name": "AGREE"
+    },
+    {
+      "entry_id": "POS-34",
+      "step": 34,
+      "engine_id": "034",
+      "engine_name": "CLASH"
+    },
+    {
+      "entry_id": "POS-35",
+      "step": 35,
+      "engine_id": "038",
+      "engine_name": "LOG"
+    },
+    {
+      "entry_id": "POS-36",
+      "step": 36,
+      "engine_id": "017",
+      "engine_name": "GROUP"
+    },
+    {
+      "entry_id": "POS-37",
+      "step": 37,
+      "engine_id": "018",
+      "engine_name": "INDEX"
+    },
+    {
+      "entry_id": "POS-38",
+      "step": 38,
+      "engine_id": "019",
+      "engine_name": "ARRANGE"
+    },
+    {
+      "entry_id": "POS-39",
+      "step": 39,
+      "engine_id": "039",
+      "engine_name": "KNOW"
+    }
+  ],
+  "content_digest": "502854bef2ad8c388a851daf2eba7c6c87497b2df9e74f2acfddac9078a25d72"
+}

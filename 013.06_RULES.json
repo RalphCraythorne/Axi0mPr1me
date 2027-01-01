@@ -1,0 +1,22 @@
+{
+  "schema_id": "AXI-REGISTRY-ENVELOPE",
+  "schema_version": "0.1",
+  "registry_id": "RULES",
+  "registry_version": "0.1.0-testonly",
+  "canonicalization_id": "JSON-SORTED-COMPACT-UTF8",
+  "approval_state": "UNSIGNED_TEST_ONLY",
+  "entries": [
+    {
+      "entry_id": "RULE-1",
+      "rules": {
+        "rule_id": "RULE-AVERITEC-TESTONLY-1",
+        "overlap_min_num": 1,
+        "overlap_min_den": 2,
+        "top_k": 5,
+        "min_evidence": 1,
+        "note": "TEST_ONLY lexical baseline. Not ratified, not signed, not benchmarked."
+      }
+    }
+  ],
+  "content_digest": "75ba2869ef28b2b83d4f9a5026f0676e891718b0b0f06126ebf64c0879b8a8d2"
+}

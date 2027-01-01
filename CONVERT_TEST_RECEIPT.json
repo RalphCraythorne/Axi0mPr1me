@@ -1,0 +1,59 @@
+{
+  "averitec_benchmark": "NOT_RUN",
+  "canonical_arc_integration": "NOT_TESTED",
+  "dependencies": [
+    {
+      "canonical_engine_id": "001",
+      "implementation_version": "0.1.1",
+      "name": "RECEIVE"
+    },
+    {
+      "canonical_engine_id": "002",
+      "implementation_version": "0.1.0",
+      "name": "REGISTER"
+    }
+  ],
+  "engine": {
+    "canonical_engine_id": "003",
+    "canonical_step_no": 3,
+    "class": "SPINE",
+    "implementation_file_id": "007.12",
+    "implementation_version": "0.1.0",
+    "name": "CONVERT"
+  },
+  "environment": {
+    "os": "Linux",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "formal_item_009_contract": "NOT_DONE",
+  "production_qualification": "NOT_QUALIFIED",
+  "profile": "TEST_ONLY",
+  "python_3_11": "NOT_TESTED",
+  "receipt_type": "PRIME_ENGINE_TEST_RECEIPT",
+  "source_sha256": {
+    "007.10_POS01_RECEIVE_RCV.py": "224c6840c0a20d1283ac6603369b2ceaf2332e33a153a4eda696d826bfbb2b66",
+    "007.11_POS02_REGISTER_REG.py": "4b7382ce514e1e2e28342f3c1deec0b5beaddcfbe905121c5a33b9f977751caf",
+    "007.12_POS03_CONVERT_CNV.py": "1c17ae03870ef10fa185842494bc4130a8fdcd8603e628b02a80578f9cda776f",
+    "README_CONVERT_003.md": "d068047b31fb646867253cb3ab9f21bee264d0dc1f19dfda50ba77193e6b6e0f",
+    "test_007_10_POS01_RECEIVE_RCV.py": "6a61d8be45d604c4e42a75cafba83829247ec6b39ac9192e4aed07f0f9f93c55",
+    "test_007_11_POS02_REGISTER_REG.py": "e038eec954bba714fdbb52356d2d725548fee9aa90ecb0f530b5af2e343ecb35",
+    "test_007_12_POS03_CONVERT_CNV.py": "171cc969e4f970e0ec056e8f3352f847cec817df5fd2819af4ed773ec756e68b"
+  },
+  "tests": {
+    "convert": {
+      "failed": 0,
+      "passed": 37,
+      "skipped": 0,
+      "status": "PASS"
+    },
+    "receive_register_convert_combined": {
+      "failed": 0,
+      "passed": 87,
+      "skipped": 0,
+      "status": "PASS"
+    }
+  },
+  "warnings_treated_as_errors": true,
+  "windows": "NOT_TESTED"
+}

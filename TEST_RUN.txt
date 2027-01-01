@@ -1,0 +1,71 @@
+PRIME WORD ENGINE 013 — LOCAL TEST_ONLY BUILD RECEIPT
+RUN_DATE: 2026-12-31 (Africa/Johannesburg)
+PLATFORM: Linux-6.18.64-x86_64-with-glibc2.41
+PYTHON: 3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+PROFILE: TEST_ONLY
+COMPILE_COMMAND: python -m py_compile WORD_ENGINE_013_TEST_ONLY.py test_word_engine_013_testonly.py
+COMPILE_RESULT: PASS (exit 0; no output)
+UNITTEST_COMMAND: python -m unittest -v test_word_engine_013_testonly.py
+UNITTEST_RESULT: 55/55 PASS (exit 0)
+SCOPE: package-local synthetic lexicon fixtures; no Windows, user workstation, live registry, Git dispatcher, canonical ARC, production signatures, or AVeriTeC benchmark execution
+--- unittest output ---
+test_canonical_identity_position_class_and_binding (test_word_engine_013_testonly.WordEngineIdentityTests.test_canonical_identity_position_class_and_binding) ... ok
+test_relation_entry_does_not_match_term_scope (test_word_engine_013_testonly.WordEngineIdentityTests.test_relation_entry_does_not_match_term_scope) ... ok
+test_relation_field_scope_is_word_eligible (test_word_engine_013_testonly.WordEngineIdentityTests.test_relation_field_scope_is_word_eligible) ... ok
+test_term_scope_is_resolved_only_against_term_entries (test_word_engine_013_testonly.WordEngineIdentityTests.test_term_scope_is_resolved_only_against_term_entries) ... ok
+test_unknown_relation_is_unresolved_not_defaulted (test_word_engine_013_testonly.WordEngineIdentityTests.test_unknown_relation_is_unresolved_not_defaulted) ... ok
+test_case_mismatch_does_not_casefold (test_word_engine_013_testonly.WordExactMatchingTests.test_case_mismatch_does_not_casefold) ... ok
+test_exact_canonical_relation (test_word_engine_013_testonly.WordExactMatchingTests.test_exact_canonical_relation) ... ok
+test_explicit_alias_relation (test_word_engine_013_testonly.WordExactMatchingTests.test_explicit_alias_relation) ... ok
+test_identical_run_is_deterministic (test_word_engine_013_testonly.WordExactMatchingTests.test_identical_run_is_deterministic) ... ok
+test_mode_one_is_passed_through_without_promotion (test_word_engine_013_testonly.WordExactMatchingTests.test_mode_one_is_passed_through_without_promotion) ... ok
+test_mode_zero_is_passed_through (test_word_engine_013_testonly.WordExactMatchingTests.test_mode_zero_is_passed_through) ... ok
+test_no_fuzzy_or_substring_matching (test_word_engine_013_testonly.WordExactMatchingTests.test_no_fuzzy_or_substring_matching) ... ok
+test_no_unicode_normalization_or_deaccenting (test_word_engine_013_testonly.WordExactMatchingTests.test_no_unicode_normalization_or_deaccenting) ... ok
+test_record_is_not_modified_or_returned (test_word_engine_013_testonly.WordExactMatchingTests.test_record_is_not_modified_or_returned) ... ok
+test_result_contains_registry_and_policy_pins (test_word_engine_013_testonly.WordExactMatchingTests.test_result_contains_registry_and_policy_pins) ... ok
+test_result_digest_recomputes (test_word_engine_013_testonly.WordExactMatchingTests.test_result_digest_recomputes) ... ok
+test_unicode_source_is_preserved_exactly (test_word_engine_013_testonly.WordExactMatchingTests.test_unicode_source_is_preserved_exactly) ... ok
+test_whitespace_is_not_trimmed (test_word_engine_013_testonly.WordExactMatchingTests.test_whitespace_is_not_trimmed) ... ok
+test_different_scope_breaks_phrase_match (test_word_engine_013_testonly.WordPhraseMatchingTests.test_different_scope_breaks_phrase_match) ... ok
+test_longest_registered_phrase_is_selected (test_word_engine_013_testonly.WordPhraseMatchingTests.test_longest_registered_phrase_is_selected) ... ok
+test_phrase_ambiguity_is_preserved (test_word_engine_013_testonly.WordPhraseMatchingTests.test_phrase_ambiguity_is_preserved) ... ok
+test_punctuation_breaks_phrase_match (test_word_engine_013_testonly.WordPhraseMatchingTests.test_punctuation_breaks_phrase_match) ... ok
+test_single_token_policy_does_not_match_phrases (test_word_engine_013_testonly.WordPhraseMatchingTests.test_single_token_policy_does_not_match_phrases) ... ok
+test_boolean_phrase_limit_rejected (test_word_engine_013_testonly.WordRegistryAndPolicyTests.test_boolean_phrase_limit_rejected) ... ok
+test_case_insensitive_policy_rejected (test_word_engine_013_testonly.WordRegistryAndPolicyTests.test_case_insensitive_policy_rejected) ... ok
+test_conflicting_surface_across_entries_is_ambiguous (test_word_engine_013_testonly.WordRegistryAndPolicyTests.test_conflicting_surface_across_entries_is_ambiguous) ... ok
+test_duplicate_alias_within_entry_rejected (test_word_engine_013_testonly.WordRegistryAndPolicyTests.test_duplicate_alias_within_entry_rejected) ... ok
+test_non_test_only_profile_rejected (test_word_engine_013_testonly.WordRegistryAndPolicyTests.test_non_test_only_profile_rejected) ... ok
+test_normalization_policy_rejected (test_word_engine_013_testonly.WordRegistryAndPolicyTests.test_normalization_policy_rejected) ... ok
+test_registry_aliases_must_be_array_not_string (test_word_engine_013_testonly.WordRegistryAndPolicyTests.test_registry_aliases_must_be_array_not_string) ... ok
+test_registry_digest_mismatch_rejected (test_word_engine_013_testonly.WordRegistryAndPolicyTests.test_registry_digest_mismatch_rejected) ... ok
+test_registry_duplicate_entry_ids_rejected (test_word_engine_013_testonly.WordRegistryAndPolicyTests.test_registry_duplicate_entry_ids_rejected) ... ok
+test_registry_entry_order_does_not_change_content_digest (test_word_engine_013_testonly.WordRegistryAndPolicyTests.test_registry_entry_order_does_not_change_content_digest) ... ok
+test_registry_entry_rejects_implicit_extra_fields (test_word_engine_013_testonly.WordRegistryAndPolicyTests.test_registry_entry_rejects_implicit_extra_fields) ... ok
+test_registry_order_does_not_change_resolution (test_word_engine_013_testonly.WordRegistryAndPolicyTests.test_registry_order_does_not_change_resolution) ... ok
+test_registry_requires_distinct_lexicon_version (test_word_engine_013_testonly.WordRegistryAndPolicyTests.test_registry_requires_distinct_lexicon_version) ... ok
+test_registry_unknown_top_level_field_rejected (test_word_engine_013_testonly.WordRegistryAndPolicyTests.test_registry_unknown_top_level_field_rejected) ... ok
+test_unsupported_canonicalizer_rejected (test_word_engine_013_testonly.WordRegistryAndPolicyTests.test_unsupported_canonicalizer_rejected) ... ok
+test_unsupported_punctuation_policy_rejected (test_word_engine_013_testonly.WordRegistryAndPolicyTests.test_unsupported_punctuation_policy_rejected) ... ok
+test_untrusted_registry_state_rejected (test_word_engine_013_testonly.WordRegistryAndPolicyTests.test_untrusted_registry_state_rejected) ... ok
+test_wrong_engine_id_rejected (test_word_engine_013_testonly.WordRegistryAndPolicyTests.test_wrong_engine_id_rejected) ... ok
+test_wrong_firing_position_rejected (test_word_engine_013_testonly.WordRegistryAndPolicyTests.test_wrong_firing_position_rejected) ... ok
+test_boolean_mode_rejected (test_word_engine_013_testonly.WordSourceSpanAndInputTests.test_boolean_mode_rejected) ... ok
+test_duplicate_token_id_rejected (test_word_engine_013_testonly.WordSourceSpanAndInputTests.test_duplicate_token_id_rejected) ... ok
+test_empty_read_token_batch_rejected (test_word_engine_013_testonly.WordSourceSpanAndInputTests.test_empty_read_token_batch_rejected) ... ok
+test_invalid_utf8_rejected (test_word_engine_013_testonly.WordSourceSpanAndInputTests.test_invalid_utf8_rejected) ... ok
+test_missing_read_parser_version_rejected (test_word_engine_013_testonly.WordSourceSpanAndInputTests.test_missing_read_parser_version_rejected) ... ok
+test_mode_outside_zero_or_one_rejected (test_word_engine_013_testonly.WordSourceSpanAndInputTests.test_mode_outside_zero_or_one_rejected) ... ok
+test_multibyte_prefix_byte_span_maps_to_original (test_word_engine_013_testonly.WordSourceSpanAndInputTests.test_multibyte_prefix_byte_span_maps_to_original) ... ok
+test_overlapping_tokens_rejected (test_word_engine_013_testonly.WordSourceSpanAndInputTests.test_overlapping_tokens_rejected) ... ok
+test_source_hash_mismatch_rejected (test_word_engine_013_testonly.WordSourceSpanAndInputTests.test_source_hash_mismatch_rejected) ... ok
+test_wrong_byte_span_rejected (test_word_engine_013_testonly.WordSourceSpanAndInputTests.test_wrong_byte_span_rejected) ... ok
+test_wrong_character_span_or_surface_rejected (test_word_engine_013_testonly.WordSourceSpanAndInputTests.test_wrong_character_span_or_surface_rejected) ... ok
+test_wrong_upstream_engine_rejected (test_word_engine_013_testonly.WordSourceSpanAndInputTests.test_wrong_upstream_engine_rejected) ... ok
+test_wrong_upstream_position_rejected (test_word_engine_013_testonly.WordSourceSpanAndInputTests.test_wrong_upstream_position_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 55 tests in 0.010s
+
+OK

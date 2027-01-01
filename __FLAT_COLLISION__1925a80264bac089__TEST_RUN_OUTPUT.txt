@@ -1,0 +1,20 @@
+test_bad_cause (test_020_11_01_ORDER_ORD.TestOrder.test_bad_cause) ... ok
+test_boolean_rejected (test_020_11_01_ORDER_ORD.TestOrder.test_boolean_rejected) ... ok
+test_descending (test_020_11_01_ORDER_ORD.TestOrder.test_descending) ... ok
+test_duplicate (test_020_11_01_ORDER_ORD.TestOrder.test_duplicate) ... ok
+test_empty (test_020_11_01_ORDER_ORD.TestOrder.test_empty) ... ok
+test_gap_allowed (test_020_11_01_ORDER_ORD.TestOrder.test_gap_allowed) ... ok
+test_gap_rejected_contiguous (test_020_11_01_ORDER_ORD.TestOrder.test_gap_rejected_contiguous) ... ok
+test_increasing (test_020_11_01_ORDER_ORD.TestOrder.test_increasing) ... ok
+test_not_allocate (test_020_11_01_ORDER_ORD.TestOrder.test_not_allocate) ... ok
+test_prior_boundary (test_020_11_01_ORDER_ORD.TestOrder.test_prior_boundary) ... ok
+test_prior_reject (test_020_11_01_ORDER_ORD.TestOrder.test_prior_reject) ... ok
+test_record_input_unchanged (test_020_11_01_ORDER_ORD.TestOrder.test_record_input_unchanged) ... ok
+test_record_ordering (test_020_11_01_ORDER_ORD.TestOrder.test_record_ordering) ... ok
+test_wrong_fields (test_020_11_01_ORDER_ORD.TestOrder.test_wrong_fields) ... ok
+test_zero_rejected (test_020_11_01_ORDER_ORD.TestOrder.test_zero_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.003s
+
+OK

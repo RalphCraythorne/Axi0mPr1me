@@ -1,0 +1,16 @@
+test_append_and_verify (__main__.T.test_append_and_verify) ... ok
+test_append_only_duplicate_rejected (__main__.T.test_append_only_duplicate_rejected) ... ok
+test_event_chain (__main__.T.test_event_chain) ... ok
+test_identity (__main__.T.test_identity) ... ok
+test_old_version_preserved (__main__.T.test_old_version_preserved) ... ok
+test_requires_qualified_fixture (__main__.T.test_requires_qualified_fixture) ... ok
+test_retrieval_copy_isolated (__main__.T.test_retrieval_copy_isolated) ... ok
+test_snapshot_digest (__main__.T.test_snapshot_digest) ... ok
+test_supersession_history (__main__.T.test_supersession_history) ... ok
+test_unknown_supersedes_rejected (__main__.T.test_unknown_supersedes_rejected) ... ok
+test_untrusted_nonfinite_rejected (__main__.T.test_untrusted_nonfinite_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.002s
+
+OK

@@ -1,0 +1,15 @@
+{
+  "left": {
+    "SEQUENCE": 1,
+    "RESULT": true
+  },
+  "right": {
+    "SEQUENCE": 2,
+    "RESULT": 1
+  },
+  "policy": {
+    "policy_id": "EXACT_TYPED_TEST",
+    "version": "1",
+    "method": "EXACT_TYPED"
+  }
+}

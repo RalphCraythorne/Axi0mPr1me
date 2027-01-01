@@ -1,0 +1,29 @@
+test_001_identity_is_engine_008_position_30_skill (__main__.ProveTestOnlyConformance.test_001_identity_is_engine_008_position_30_skill) ... ok
+test_002_test_only_profile_is_mandatory (__main__.ProveTestOnlyConformance.test_002_test_only_profile_is_mandatory) ... ok
+test_003_missing_artifact_hash_blocks_receipt (__main__.ProveTestOnlyConformance.test_003_missing_artifact_hash_blocks_receipt) ... ok
+test_004_source_hash_is_recomputed_from_exact_bytes (__main__.ProveTestOnlyConformance.test_004_source_hash_is_recomputed_from_exact_bytes) ... ok
+test_005_claim_hash_is_recomputed_from_exact_claim_bytes (__main__.ProveTestOnlyConformance.test_005_claim_hash_is_recomputed_from_exact_claim_bytes) ... ok
+test_006_unknown_source_identity_fails_closed (__main__.ProveTestOnlyConformance.test_006_unknown_source_identity_fails_closed) ... ok
+test_007_unregistered_method_is_rejected (__main__.ProveTestOnlyConformance.test_007_unregistered_method_is_rejected) ... ok
+test_008_exact_span_is_byte_checked_but_not_treated_as_truth (__main__.ProveTestOnlyConformance.test_008_exact_span_is_byte_checked_but_not_treated_as_truth) ... ok
+test_009_exact_span_mismatch_does_not_fabricate_support (__main__.ProveTestOnlyConformance.test_009_exact_span_mismatch_does_not_fabricate_support) ... ok
+test_010_structured_field_is_narrow_and_returns_insufficient (__main__.ProveTestOnlyConformance.test_010_structured_field_is_narrow_and_returns_insufficient) ... ok
+test_011_invalid_utf8_bytes_are_preserved_without_replacement (__main__.ProveTestOnlyConformance.test_011_invalid_utf8_bytes_are_preserved_without_replacement) ... ok
+test_012_receipt_and_artifact_survive_independent_readback (__main__.ProveTestOnlyConformance.test_012_receipt_and_artifact_survive_independent_readback) ... ok
+test_013_receipt_is_signed_with_test_only_hmac_and_clearly_labelled (__main__.ProveTestOnlyConformance.test_013_receipt_is_signed_with_test_only_hmac_and_clearly_labelled) ... ok
+test_014_signature_algorithm_tampering_is_detected (__main__.ProveTestOnlyConformance.test_014_signature_algorithm_tampering_is_detected) ... ok
+test_015_authority_context_cannot_be_claimed_as_production (__main__.ProveTestOnlyConformance.test_015_authority_context_cannot_be_claimed_as_production) ... ok
+test_016_receipt_tampering_is_detected (__main__.ProveTestOnlyConformance.test_016_receipt_tampering_is_detected) ... ok
+test_017_artifact_storage_tampering_is_detected (__main__.ProveTestOnlyConformance.test_017_artifact_storage_tampering_is_detected) ... ok
+test_018_same_idempotency_key_and_same_request_returns_existing_receipt (__main__.ProveTestOnlyConformance.test_018_same_idempotency_key_and_same_request_returns_existing_receipt) ... ok
+test_019_same_idempotency_key_with_changed_claim_is_rejected (__main__.ProveTestOnlyConformance.test_019_same_idempotency_key_with_changed_claim_is_rejected) ... ok
+test_020_locator_must_match_registered_test_source (__main__.ProveTestOnlyConformance.test_020_locator_must_match_registered_test_source) ... ok
+test_021_invalid_mode_fails_closed (__main__.ProveTestOnlyConformance.test_021_invalid_mode_fails_closed) ... ok
+test_022_arc_event_is_not_fabricated (__main__.ProveTestOnlyConformance.test_022_arc_event_is_not_fabricated) ... ok
+test_023_claim_and_artifact_hashes_are_separate (__main__.ProveTestOnlyConformance.test_023_claim_and_artifact_hashes_are_separate) ... ok
+test_024_concurrent_same_request_returns_one_receipt_identity (__main__.ProveTestOnlyConformance.test_024_concurrent_same_request_returns_one_receipt_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.250s
+
+OK

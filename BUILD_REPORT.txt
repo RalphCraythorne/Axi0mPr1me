@@ -1,0 +1,28 @@
+PRIME CHANGE ENGINE 005 — LOCAL TEST_ONLY BUILD REPORT
+
+Canonical identity: ID 005 / CHANGE / firing position 19 / SKILL
+Authority: MSSV V2.0.0 owner-ratified; blob 8a8092832c03beede824cbdabad4cafe354cb560
+Host: Linux x86_64
+Python: 3.13.5
+Date: 2026-12-31
+
+CHECKS EXECUTED
+- Python syntax compilation: PASS (implementation + test file)
+- Standard-library unittest: PASS (54 tests, 54 passed, 0 failed)
+- Third-party dependencies: none
+
+NOT TESTED
+- PowerShell runner on Windows
+- Windows Python 3.11.9 execution
+- Python 3.11 execution in this build environment
+- Canonical Item007 binding/dispatch
+- Production sequence allocator / ORDER reservation signature
+- Production registries, authentication, signatures, durable idempotency and concurrency
+- ARC / LOG / ledger integration and independent read-back
+
+QUALIFICATION
+- TEST_ONLY candidate only
+- Contract ratification: NOT_DONE
+- Production qualification: NOT_QUALIFIED
+
+The package uses a local deterministic fixture serializer/digest. It is not the production MSSV canonical serializer or a signature. The supersession relation is an unregistered proposal only. No Git files or repository branches were changed.

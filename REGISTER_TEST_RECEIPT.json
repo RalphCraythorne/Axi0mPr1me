@@ -1,0 +1,25 @@
+{
+  "artifact": "PRIME engines 001 RECEIVE + 002 REGISTER",
+  "canonical_arc_event_store": "NOT_TESTED",
+  "command": "python -W error::ResourceWarning -m unittest -v test_007_10_POS01_RECEIVE_RCV.py test_007_11_POS02_REGISTER_REG.py",
+  "compile": "PASS",
+  "execution_profile": "TEST_ONLY",
+  "item_009_contract_ratification": "PLANNED_NOT_DONE",
+  "mssv_version": "2.0.0",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "production_binding": "NOT_QUALIFIED",
+  "python_3_11": "NOT_TESTED_RUNTIME_NOT_AVAILABLE_IN_BUILD_CONTAINER",
+  "recorded_at_utc": "2026-12-31T09:15:52Z",
+  "resource_warnings": "ERROR_FILTER_ENABLED_NONE_REPORTED",
+  "result": "PASS",
+  "runtime": "3.13.5",
+  "test_counts": {
+    "RECEIVE": 16,
+    "REGISTER": 34,
+    "combined": 50,
+    "failed": 0,
+    "passed": 50,
+    "skipped": 0
+  },
+  "windows_powershell": "NOT_TESTED"
+}

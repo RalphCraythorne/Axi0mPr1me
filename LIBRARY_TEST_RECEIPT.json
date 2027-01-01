@@ -1,0 +1,46 @@
+{
+  "receipt_schema": "prime-engine-build-receipt/1.0",
+  "receipt_id": "PLACE-010-POS09-TESTONLY-20261231",
+  "canonical_engine_id": 10,
+  "canonical_step_no": 9,
+  "canonical_name": "PLACE",
+  "implementation_class": "LocationResolver",
+  "implementation_version": "0.1.0",
+  "implementation_file": "007.18_POS09_PLACE_PLC.py",
+  "test_file": "test_007_18_POS09_PLACE_PLC.py",
+  "profile": "TEST_ONLY",
+  "runtime": {
+    "implementation": "CPython",
+    "version": "3.13.5",
+    "platform": "Linux x86_64 authoring container",
+    "python_311": "NOT_TESTED",
+    "windows": "NOT_TESTED"
+  },
+  "checks": {
+    "unittest": {
+      "command": "python3.13 -W error::ResourceWarning -m unittest -v test_007_18_POS09_PLACE_PLC.py",
+      "status": "PASS",
+      "tests_run": 53,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exit_code": 0
+    },
+    "syntax_compile": {
+      "command": "python3.13 -W error::ResourceWarning -m py_compile 007.18_POS09_PLACE_PLC.py test_007_18_POS09_PLACE_PLC.py",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "production_registry_authentication": "NOT_IMPLEMENTED",
+    "canonical_dispatch": "NOT_TESTED",
+    "arc_integration": "NOT_TESTED",
+    "production": "NOT_QUALIFIED"
+  },
+  "limitations": [
+    "No dedicated PLACE-specific Item 009 contract file was found in the accessible Library; the build is based on ratified MSSV V2.0.0 and the retrievable PLACE requirements/binding evidence.",
+    "The candidate accepts only synthetic TEST_ONLY_FIXTURE location registries.",
+    "Registry/output SHA-256 digests establish content integrity only and are not signatures or authenticity evidence.",
+    "No network, geocoder, filesystem, canonical ledger, SEQUENCE allocator, ARC event store or production registry was used.",
+    "Windows and Python 3.11 were not tested."
+  ]
+}

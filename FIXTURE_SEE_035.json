@@ -1,0 +1,8 @@
+{
+  "observation_id": "obs-1",
+  "source_ref": "fixture://source/1",
+  "method_id": "visual-count",
+  "method_version": "1",
+  "observed_value": 0,
+  "evidence_bytes": "test fixture bytes; hash computed from exact bytes at invocation"
+}

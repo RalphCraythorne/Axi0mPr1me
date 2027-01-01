@@ -1,0 +1,37 @@
+CLI SMOKE TEST — TEST_ONLY SAMPLE FIXTURE
+Command: build / verify / lookup engine_id=018
+BUILD:
+{
+  "event_count": 3,
+  "generation": "8cb9d28767e912a22c83265495a7f398e45eafbcd74994f489f77eb39138c4c6",
+  "index_path": "/tmp/tmp.ky4dKGMjzK/sample-index.json",
+  "index_sha256": "af9dad8efeb6daedec32f4bbf0dd0c9bdac394ce70f55ba3a7c3c89665a4a19c",
+  "merkle_root": "e7aa1d09f672828e53a57886f1d923da1e5ff383985c8b72270ec165cd244f99",
+  "source_sha256": "aa244cde7bb9ae3d39e2f8b934c5693c42dac5b7f1ef5b52138d45e380f58221",
+  "status": "BUILT_TEST_ONLY"
+}
+VERIFY:
+{
+  "canonical_engine_id": "018",
+  "canonical_step_no": "037",
+  "event_count": 3,
+  "generation": "8cb9d28767e912a22c83265495a7f398e45eafbcd74994f489f77eb39138c4c6",
+  "index_document_sha256": "7434071cb5031829e57fe696c8756f6939667790c761fd3bf3a876f58013d63c",
+  "merkle_root": "e7aa1d09f672828e53a57886f1d923da1e5ff383985c8b72270ec165cd244f99",
+  "source_sha256": "aa244cde7bb9ae3d39e2f8b934c5693c42dac5b7f1ef5b52138d45e380f58221",
+  "status": "VERIFIED_TEST_ONLY"
+}
+LOOKUP:
+{
+  "results": [
+    {
+      "byte_length": 267,
+      "byte_offset": 269,
+      "event_id": "evt-0002",
+      "event_sha256": "283e8dc481e164c7e5e69c893ea9fe2a955d72cd86452c60bc122b2431567524",
+      "line_number": 2,
+      "sequence": 2
+    }
+  ],
+  "status": "VERIFIED_TEST_ONLY"
+}

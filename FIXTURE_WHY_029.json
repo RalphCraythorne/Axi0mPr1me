@@ -1,0 +1,19 @@
+{
+  "model": {
+    "model_id": "demo",
+    "version": "1",
+    "variables": [
+      {
+        "id": "B",
+        "intercept": "1",
+        "parents": {
+          "A": "2"
+        }
+      }
+    ]
+  },
+  "exogenous": {
+    "A": "2"
+  },
+  "interventions": {}
+}

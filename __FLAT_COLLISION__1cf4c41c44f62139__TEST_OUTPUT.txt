@@ -1,0 +1,15 @@
+test_cycle (__main__.T.test_cycle) ... ok
+test_deterministic (__main__.T.test_deterministic) ... ok
+test_float_rejected (__main__.T.test_float_rejected) ... ok
+test_identity (__main__.T.test_identity) ... ok
+test_intervention (__main__.T.test_intervention) ... ok
+test_intervention_breaks_cycle_path (__main__.T.test_intervention_breaks_cycle_path) ... ok
+test_order_and_values (__main__.T.test_order_and_values) ... ok
+test_simulation_nonclaim (__main__.T.test_simulation_nonclaim) ... ok
+test_unknown_intervention (__main__.T.test_unknown_intervention) ... ok
+test_unknown_parent (__main__.T.test_unknown_parent) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.007s
+
+OK

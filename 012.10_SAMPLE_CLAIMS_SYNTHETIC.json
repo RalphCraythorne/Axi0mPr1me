@@ -1,0 +1,78 @@
+[
+  {
+    "claim_id": 1,
+    "claim": "The Eiffel Tower is 330 metres tall.",
+    "location_ISO_code": "FR",
+    "evidence_docs": [
+      {
+        "url": "https://example.org/eiffel",
+        "text": "The Eiffel Tower is 330 metres tall including its antennas. It stands in Paris."
+      }
+    ]
+  },
+  {
+    "claim_id": 2,
+    "claim": "The Eiffel Tower is 500 metres tall.",
+    "location_ISO_code": "FR",
+    "evidence_docs": [
+      {
+        "url": "https://example.org/eiffel",
+        "text": "The Eiffel Tower is 330 metres tall including its antennas. It stands in Paris."
+      }
+    ]
+  },
+  {
+    "claim_id": 3,
+    "claim": "Water boils at 100 degrees Celsius at sea level.",
+    "evidence_docs": [
+      {
+        "url": "https://example.org/water",
+        "text": "At sea level, water boils at 100 degrees Celsius."
+      }
+    ]
+  },
+  {
+    "claim_id": 4,
+    "claim": "The city council banned all cars in 2020.",
+    "evidence_docs": [
+      {
+        "url": "https://example.org/council",
+        "text": "The claim that the city council banned all cars in 2020 is false."
+      }
+    ]
+  },
+  {
+    "claim_id": 5,
+    "claim": "The mayor owns a yacht in Monaco.",
+    "evidence_docs": [
+      {
+        "url": "https://example.org/festival",
+        "text": "The annual flower festival begins in spring."
+      }
+    ]
+  },
+  {
+    "claim_id": 6,
+    "claim": "The vaccine reduces hospital admissions.",
+    "evidence_docs": [
+      {
+        "url": "https://example.org/trial",
+        "text": "The vaccine reduces hospital admissions by half in trials."
+      },
+      {
+        "url": "https://example.org/elderly",
+        "text": "The vaccine does not reduce hospital admissions in older adults."
+      }
+    ]
+  },
+  {
+    "claim_id": 7,
+    "claim": "The moon is made of cheese. The sun is a star.",
+    "evidence_docs": []
+  },
+  {
+    "claim_id": 8,
+    "claim": "The river flooded the old town in 1999.",
+    "evidence_docs": []
+  }
+]

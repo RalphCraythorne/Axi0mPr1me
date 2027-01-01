@@ -1,0 +1,425 @@
+{
+  "schema": "PRIME_ENGINE_CANDIDATE_COMPARISON_AND_TEST_RECEIPT",
+  "schema_version": "1.0.0-test-only",
+  "created_date": "2026-12-31",
+  "engine": {
+    "canonical_engine_id": "004",
+    "canonical_firing_position": 4,
+    "name": "SPLIT",
+    "class": "SPINE"
+  },
+  "execution_environment": {
+    "os": "Linux",
+    "python_version": "3.13.5",
+    "original_Z_drive_folder": "NOT_ACCESSED",
+    "windows_powershell": "NOT_TESTED"
+  },
+  "package_variants": [
+    {
+      "filename": "PRIME_SPLIT_ENGINE_004_TEST_ONLY(1).zip",
+      "size_bytes": 15696,
+      "sha256": "753ac2fb14c8dab1b8b8996d590d50045471d0c11d28c233e1d7417766acd6ec",
+      "zip_integrity": "PASS",
+      "entries": [
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/009.86_POS04_SPLIT_SPL_TEST.py",
+          "size_bytes": 15543,
+          "sha256": "0e46b3f2affaba08868079ba2638ade082b0d5954b64b94b8d0064e968237779"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/SPLIT_TEST_PYTEST_OUTPUT.txt",
+          "size_bytes": 99,
+          "sha256": "834e8bd17bfbafc1d813ad7193aed49bf0caee6ac273ea62503c95869e87df3f"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/007.13_POS04_SPLIT_SPL.py",
+          "size_bytes": 21409,
+          "sha256": "f5e7dbf260f3657a8c87b3a80e17a3d47e2b9267bfef6ac133abc4ce65681ba3"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/SHA256SUMS.txt",
+          "size_bytes": 726,
+          "sha256": "e7534afe83d8c73cfd528585f19ce66c883be52fcd913db27cc8c6710f2e021d"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/README_SPLIT_004_TESTONLY.md",
+          "size_bytes": 3177,
+          "sha256": "dec5d62d75029fe01eefaa9830bdf710db0a94a599a9d9a134018aa5af6a3654"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/SPLIT_TEST_UNITTEST_OUTPUT.txt",
+          "size_bytes": 4706,
+          "sha256": "8b4b2a6c353d58f7b1f5366b0dd78d4823f04d8abc3678b9b8908e9627537107"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/README.md",
+          "size_bytes": 280,
+          "sha256": "ad508221b4b21a03a98ab7a76f3971f7c29380369c16fb0fa10095a07ced3cb2"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/package_status.json",
+          "size_bytes": 1143,
+          "sha256": "7dae575c39267943f9d0d1fbe72b5d5cef14f8e5c6104c411cd9f071e76e454d"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/SPLIT_TEST_RESULT.txt",
+          "size_bytes": 1267,
+          "sha256": "e795ce7ad77300dcfbfa35d187a3453043844bee2cc56ef32a21b902a86c37ce"
+        }
+      ]
+    },
+    {
+      "filename": "PRIME_SPLIT_ENGINE_004_TEST_ONLY.zip",
+      "size_bytes": 66241,
+      "sha256": "fee2c5d3d5801bd65441ca0e6d6d82c434b72b2c3eb5cea4dc79a03ee71dd7cb",
+      "zip_integrity": "PASS",
+      "entries": [
+        {
+          "path": "007.10_POS01_RECEIVE_RCV.py",
+          "size_bytes": 17793,
+          "sha256": "8d68ce26495889c4232e92a395e845f7cfc308cccda3015a050125870d2c1b0d"
+        },
+        {
+          "path": "007.11_POS02_REGISTER_REG.py",
+          "size_bytes": 41360,
+          "sha256": "4b7382ce514e1e2e28342f3c1deec0b5beaddcfbe905121c5a33b9f977751caf"
+        },
+        {
+          "path": "007.12_POS03_CONVERT_CNV.py",
+          "size_bytes": 52165,
+          "sha256": "1c17ae03870ef10fa185842494bc4130a8fdcd8603e628b02a80578f9cda776f"
+        },
+        {
+          "path": "007.13_POS04_SPLIT_SPL.py",
+          "size_bytes": 39887,
+          "sha256": "d98ae9692f77831ac95ca525a2b871dead92df37bffb27d56fd17d9fd198a46a"
+        },
+        {
+          "path": "009.86_POS04_SPLIT_SPL_TEST.py",
+          "size_bytes": 18538,
+          "sha256": "9e755a565c8ce52a276b8366982b7dae1edd04304a210d9ccf3174a0d696bd59"
+        },
+        {
+          "path": "test_007_10_POS01_RECEIVE_RCV.py",
+          "size_bytes": 6912,
+          "sha256": "e403b7771626932dfba58367838803bceaa9e367ad4e99c0dc20bd3bdc162c0e"
+        },
+        {
+          "path": "test_007_11_POS02_REGISTER_REG.py",
+          "size_bytes": 19855,
+          "sha256": "20ed90e9e18a6e4aacfd648167008d9a0e3d6eda670349c0f44cdf94e2552eb9"
+        },
+        {
+          "path": "test_007_12_POS03_CONVERT_CNV.py",
+          "size_bytes": 24011,
+          "sha256": "171cc969e4f970e0ec056e8f3352f847cec817df5fd2819af4ed773ec756e68b"
+        },
+        {
+          "path": "README_CONVERT_003.md",
+          "size_bytes": 3005,
+          "sha256": "d068047b31fb646867253cb3ab9f21bee264d0dc1f19dfda50ba77193e6b6e0f"
+        },
+        {
+          "path": "README_REGISTER_002.md",
+          "size_bytes": 5535,
+          "sha256": "6bb2af8556b4469286edce4174fc4b8fd4552507d2be75e583514043fc26187a"
+        },
+        {
+          "path": "README_SPLIT_004.md",
+          "size_bytes": 4033,
+          "sha256": "169302b8483661d470e349a821aea0e1affe6254c244b64e48da070dd5dcfc71"
+        },
+        {
+          "path": "CONVERT_TEST_RECEIPT.json",
+          "size_bytes": 1931,
+          "sha256": "0c377e01f98b2db60d1ed3ea5fab1ac3b06fe9b895975e659cd41728281fe6c2"
+        },
+        {
+          "path": "REGISTER_TEST_RECEIPT.json",
+          "size_bytes": 865,
+          "sha256": "9626ae9fd00f622c73b33a9b0f684f51658d10af497a049877ed17a217b9586e"
+        },
+        {
+          "path": "SPLIT_TEST_RECEIPT.json",
+          "size_bytes": 7424,
+          "sha256": "63ca1dde44faec550afda9f12d780f1d16a09593b8141485b7971044bc60150a"
+        },
+        {
+          "path": "SPLIT_TEST_OUTPUT.txt",
+          "size_bytes": 4456,
+          "sha256": "1f212f196754be56c076cff34b33df86fe195a7b86136afdc220dde7926b4a12"
+        },
+        {
+          "path": "SPLIT_COMPILE_OUTPUT.txt",
+          "size_bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "PRIME_ENGINES_001_003_TEST_OUTPUT.txt",
+          "size_bytes": 16401,
+          "sha256": "6fbf5374bee0be1678469e21eed89953febda8df06fe49b2ed685bd964ffedd3"
+        },
+        {
+          "path": "RECEIVE_001_TEST_OUTPUT.txt",
+          "size_bytes": 98,
+          "sha256": "8e88996f70c5fe26d83ac3c45ba917c364617b44310150b9e608bad8b5a9c5c6"
+        },
+        {
+          "path": "RECEIVE_REGISTER_001_002_TEST_OUTPUT.txt",
+          "size_bytes": 98,
+          "sha256": "84c10b66c30289b86a0b6709ceffc2dbbb37c279d061aac133ff3dfb5a4e4d8b"
+        },
+        {
+          "path": "RUN_SPLIT_TEST_ONLY.ps1",
+          "size_bytes": 1501,
+          "sha256": "a884a1f0da569acbc7bd412b68008dc14c2aa496b8e02385fc2edd2527fae837"
+        },
+        {
+          "path": "SHA256SUMS_SPLIT_004.txt",
+          "size_bytes": 1882,
+          "sha256": "9f07b0b387f6e261545c5ba12b8e016b482e2e94d9c713a0c778a6c23378ccad"
+        }
+      ]
+    },
+    {
+      "filename": "PRIME_SPLIT_ENGINE_004_TEST_ONLY(2).zip",
+      "size_bytes": 87624,
+      "sha256": "b3c00fd58f0331376b643ac4033aee4ed5296f24134da06f2f9fe2f4d515d8f2",
+      "zip_integrity": "PASS",
+      "entries": [
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/007.10_POS01_RECEIVE_RCV.py",
+          "size_bytes": 17793,
+          "sha256": "8d68ce26495889c4232e92a395e845f7cfc308cccda3015a050125870d2c1b0d"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/007.11_POS02_REGISTER_REG.py",
+          "size_bytes": 41360,
+          "sha256": "4b7382ce514e1e2e28342f3c1deec0b5beaddcfbe905121c5a33b9f977751caf"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/007.12_POS03_CONVERT_CNV.py",
+          "size_bytes": 52165,
+          "sha256": "1c17ae03870ef10fa185842494bc4130a8fdcd8603e628b02a80578f9cda776f"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/007.13_POS04_SPLIT_SPL.py",
+          "size_bytes": 39887,
+          "sha256": "d98ae9692f77831ac95ca525a2b871dead92df37bffb27d56fd17d9fd198a46a"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/009.86_POS04_SPLIT_SPL_TEST.py",
+          "size_bytes": 18538,
+          "sha256": "9e755a565c8ce52a276b8366982b7dae1edd04304a210d9ccf3174a0d696bd59"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/CONVERT_TEST_RECEIPT.json",
+          "size_bytes": 1931,
+          "sha256": "0c377e01f98b2db60d1ed3ea5fab1ac3b06fe9b895975e659cd41728281fe6c2"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/CONVERT_TEST_RERUN_OUTPUT.txt",
+          "size_bytes": 5903,
+          "sha256": "9f966454677b253608b9bbd7fa7f5f4b8883ede4eca0c3049e6c355a630db4f6"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/ENGINES_001_003_TEST_RERUN_OUTPUT.txt",
+          "size_bytes": 16401,
+          "sha256": "e564966853dc000f6c2b2d53ce0a722ede98cd40c588fbe5673f500c168eeeec"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/README_CONVERT_003.md",
+          "size_bytes": 3005,
+          "sha256": "d068047b31fb646867253cb3ab9f21bee264d0dc1f19dfda50ba77193e6b6e0f"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/README_REGISTER_002.md",
+          "size_bytes": 5535,
+          "sha256": "6bb2af8556b4469286edce4174fc4b8fd4552507d2be75e583514043fc26187a"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/README_SPLIT_004.md",
+          "size_bytes": 4033,
+          "sha256": "169302b8483661d470e349a821aea0e1affe6254c244b64e48da070dd5dcfc71"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/README_SPLIT_004_DELIVERY.md",
+          "size_bytes": 3669,
+          "sha256": "0a59d660757aa7346e508fa0d50cad0310493839364206ef5457deb48619416e"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/RECEIVE_REGISTER_TEST_RERUN_OUTPUT.txt",
+          "size_bytes": 8243,
+          "sha256": "3eb8207055ca353b2493fd762437f29cbcc89a0a0cb09dba8880c2283c9ab2bb"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/RECEIVE_TEST_RERUN_OUTPUT.txt",
+          "size_bytes": 2475,
+          "sha256": "62d29417d2c397ac22cb80fe6100253770c27eac405720482b3f577aa1f2f1c1"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/REGISTER_ONLY_TEST_RERUN_OUTPUT.txt",
+          "size_bytes": 6632,
+          "sha256": "eb2c4be3e258600e53bd1aed57c8da132ffdd0d73fb91845106e074b23e9aded"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/REPO_STATUS_20261231.md",
+          "size_bytes": 2511,
+          "sha256": "44aa1fc45445710e45a72bcc05ff1f5fb9596600b52f9f262b4fca00807c557e"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/RERUN_EVIDENCE_20261231.json",
+          "size_bytes": 6202,
+          "sha256": "507da7c7a962e658966cb3b036331b48d6a470832c7d65471cdb85af4b7d9984"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/RERUN_EVIDENCE_20261231.md",
+          "size_bytes": 2168,
+          "sha256": "9868d34f3c65dba80a9e10ebb20e5373c4929da04827d31e3f7b6f305df6aded"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/RUN_PRIME_TEST_ONLY_SUITES.ps1",
+          "size_bytes": 22159,
+          "sha256": "a65128968ea2100ee8437bf524518f9e9bb6468abcf9e9103213f9966a874247"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/RUN_PRIME_TEST_ONLY_SUITES_ISOLATED.ps1",
+          "size_bytes": 3516,
+          "sha256": "eb3dff7a3a40f71a459e4740efb429f4bc715fd63bc1f0e25de86ceea173a04d"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/RUN_SPLIT_004_TEST_ONLY.ps1",
+          "size_bytes": 5630,
+          "sha256": "dab63f7be2439954f41db78440aeb807900aca65ebf3ab856e97e5bc7eab2d47"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/SHA256SUMS_PACKAGE.txt",
+          "size_bytes": 2482,
+          "sha256": "74b4a110fabd429c85196e92b4b0c9b05735201a29364c2101b3f8fd2f6a442d"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/SPLIT_TEST_RECEIPT.json",
+          "size_bytes": 7424,
+          "sha256": "63ca1dde44faec550afda9f12d780f1d16a09593b8141485b7971044bc60150a"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/SPLIT_TEST_RERUN_OUTPUT.txt",
+          "size_bytes": 4454,
+          "sha256": "ffd3fb9e2eca4a7bf956b70efe4cbff0359ebfb7dcb52000866f980ae3d2d5d2"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/test_007_10_POS01_RECEIVE_RCV.py",
+          "size_bytes": 6912,
+          "sha256": "e403b7771626932dfba58367838803bceaa9e367ad4e99c0dc20bd3bdc162c0e"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/test_007_11_POS02_REGISTER_REG.py",
+          "size_bytes": 19855,
+          "sha256": "20ed90e9e18a6e4aacfd648167008d9a0e3d6eda670349c0f44cdf94e2552eb9"
+        },
+        {
+          "path": "PRIME_SPLIT_ENGINE_004_TEST_ONLY/test_007_12_POS03_CONVERT_CNV.py",
+          "size_bytes": 24011,
+          "sha256": "171cc969e4f970e0ec056e8f3352f847cec817df5fd2819af4ed773ec756e68b"
+        }
+      ]
+    }
+  ],
+  "execution_set_comparison_B_vs_C": {
+    "007.10_POS01_RECEIVE_RCV.py": {
+      "B_sha256": "8d68ce26495889c4232e92a395e845f7cfc308cccda3015a050125870d2c1b0d",
+      "C_sha256": "8d68ce26495889c4232e92a395e845f7cfc308cccda3015a050125870d2c1b0d",
+      "identical": true
+    },
+    "007.11_POS02_REGISTER_REG.py": {
+      "B_sha256": "4b7382ce514e1e2e28342f3c1deec0b5beaddcfbe905121c5a33b9f977751caf",
+      "C_sha256": "4b7382ce514e1e2e28342f3c1deec0b5beaddcfbe905121c5a33b9f977751caf",
+      "identical": true
+    },
+    "007.12_POS03_CONVERT_CNV.py": {
+      "B_sha256": "1c17ae03870ef10fa185842494bc4130a8fdcd8603e628b02a80578f9cda776f",
+      "C_sha256": "1c17ae03870ef10fa185842494bc4130a8fdcd8603e628b02a80578f9cda776f",
+      "identical": true
+    },
+    "007.13_POS04_SPLIT_SPL.py": {
+      "B_sha256": "d98ae9692f77831ac95ca525a2b871dead92df37bffb27d56fd17d9fd198a46a",
+      "C_sha256": "d98ae9692f77831ac95ca525a2b871dead92df37bffb27d56fd17d9fd198a46a",
+      "identical": true
+    },
+    "009.86_POS04_SPLIT_SPL_TEST.py": {
+      "B_sha256": "9e755a565c8ce52a276b8366982b7dae1edd04304a210d9ccf3174a0d696bd59",
+      "C_sha256": "9e755a565c8ce52a276b8366982b7dae1edd04304a210d9ccf3174a0d696bd59",
+      "identical": true
+    }
+  },
+  "test_runs": [
+    {
+      "candidate": "A_legacy_in_memory",
+      "package_sha256": "753ac2fb14c8dab1b8b8996d590d50045471d0c11d28c233e1d7417766acd6ec",
+      "implementation_sha256": "f5e7dbf260f3657a8c87b3a80e17a3d47e2b9267bfef6ac133abc4ce65681ba3",
+      "test_sha256": "0e46b3f2affaba08868079ba2638ade082b0d5954b64b94b8d0064e968237779",
+      "command": "python 009.86_POS04_SPLIT_SPL_TEST.py",
+      "runner": "standard-library unittest via direct script execution",
+      "python": "3.13.5",
+      "tests": 34,
+      "passed": 34,
+      "failed": 0,
+      "skipped": 0,
+      "exit_code": 0,
+      "compile_check": "NOT_RUN_SEPARATELY",
+      "resource_warnings": 0,
+      "status": "PASS_TEST_ONLY"
+    },
+    {
+      "candidate": "B_persisted_store",
+      "package_sha256": "fee2c5d3d5801bd65441ca0e6d6d82c434b72b2c3eb5cea4dc79a03ee71dd7cb",
+      "implementation_sha256": "d98ae9692f77831ac95ca525a2b871dead92df37bffb27d56fd17d9fd198a46a",
+      "test_sha256": "9e755a565c8ce52a276b8366982b7dae1edd04304a210d9ccf3174a0d696bd59",
+      "command": "python 009.86_POS04_SPLIT_SPL_TEST.py",
+      "compile_command": "python -m py_compile 007.10_POS01_RECEIVE_RCV.py 007.11_POS02_REGISTER_REG.py 007.12_POS03_CONVERT_CNV.py 007.13_POS04_SPLIT_SPL.py 009.86_POS04_SPLIT_SPL_TEST.py",
+      "python": "3.13.5",
+      "tests": 29,
+      "passed": 29,
+      "failed": 0,
+      "skipped": 0,
+      "exit_code": 0,
+      "compile_exit_code": 0,
+      "resource_warning_events": 1,
+      "warning_origin": "Upstream REGISTER SQLite connection object; upstream file left unchanged. Captured stderr contains two lines with the ResourceWarning label for the single emitted warning.",
+      "upstream_test_suites_run": false,
+      "status": "PASS_TEST_ONLY_WITH_UPSTREAM_WARNING"
+    },
+    {
+      "candidate": "C_persisted_delivery_bundle",
+      "package_sha256": "b3c00fd58f0331376b643ac4033aee4ed5296f24134da06f2f9fe2f4d515d8f2",
+      "implementation_sha256": "d98ae9692f77831ac95ca525a2b871dead92df37bffb27d56fd17d9fd198a46a",
+      "test_sha256": "9e755a565c8ce52a276b8366982b7dae1edd04304a210d9ccf3174a0d696bd59",
+      "command": "python -B 009.86_POS04_SPLIT_SPL_TEST.py",
+      "python": "3.13.5",
+      "tests": 29,
+      "passed": 29,
+      "failed": 0,
+      "skipped": 0,
+      "exit_code": 0,
+      "resource_warnings": 0,
+      "upstream_test_suites_run": false,
+      "status": "PASS_TEST_ONLY"
+    }
+  ],
+  "disposition": {
+    "candidate_A": "Distinct earlier in-memory implementation and test set. Preserve as a separate historical TEST_ONLY candidate.",
+    "candidate_B": "Persisted-store implementation candidate. Preserve as its own package identity.",
+    "candidate_C": "Separate larger delivery archive, but all five execution-set source/test files are byte-identical to candidate B. Retain its additional delivery records; its fresh test run is evidence for the same execution-set bytes.",
+    "authoritative_candidate": "NOT_SELECTED",
+    "contract_009_47": "PROPOSED_NOT_RATIFIED",
+    "approved_segmentation_profile": "NOT_ESTABLISHED; tests use an unapproved TEST_ONLY fixture profile",
+    "semantic_atomicity": "NOT_PROVED",
+    "READ_held_result_handoff": "NOT_QUALIFIED",
+    "canonical_ARC_and_dispatcher": "NOT_TESTED",
+    "MODE_1": "NOT_QUALIFIED",
+    "VERIFIED1": "NOT_QUALIFIED",
+    "production": "NOT_QUALIFIED",
+    "original_Z_drive_and_Windows_execution": "NOT_TESTED",
+    "upstream_engine_suites": "NOT_RUN_AS_PART_OF_SPLIT_TESTING"
+  }
+}

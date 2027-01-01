@@ -1,0 +1,49 @@
+test_005_rebuild_returns_bound_hashes (__main__.BuildAndLookupTests.test_005_rebuild_returns_bound_hashes) ... ok
+test_006_verify_independently_rebuilds_projection (__main__.BuildAndLookupTests.test_006_verify_independently_rebuilds_projection) ... ok
+test_007_lookup_by_engine_id (__main__.BuildAndLookupTests.test_007_lookup_by_engine_id) ... ok
+test_008_lookup_by_event_type (__main__.BuildAndLookupTests.test_008_lookup_by_event_type) ... ok
+test_009_lookup_by_optional_field (__main__.BuildAndLookupTests.test_009_lookup_by_optional_field) ... ok
+test_010_unknown_lookup_category_rejected (__main__.BuildAndLookupTests.test_010_unknown_lookup_category_rejected) ... ok
+test_011_lookup_requires_string_arguments (__main__.BuildAndLookupTests.test_011_lookup_requires_string_arguments) ... ok
+test_012_source_log_is_not_modified (__main__.BuildAndLookupTests.test_012_source_log_is_not_modified) ... ok
+test_013_source_line_and_byte_offsets (__main__.BuildAndLookupTests.test_013_source_line_and_byte_offsets) ... ok
+test_014_rebuild_is_byte_deterministic (__main__.BuildAndLookupTests.test_014_rebuild_is_byte_deterministic) ... ok
+test_015_rebuild_is_idempotent (__main__.BuildAndLookupTests.test_015_rebuild_is_idempotent) ... ok
+test_016_generation_binds_source_and_merkle_root (__main__.BuildAndLookupTests.test_016_generation_binds_source_and_merkle_root) ... ok
+test_017_source_change_makes_index_stale (__main__.BuildAndLookupTests.test_017_source_change_makes_index_stale) ... ok
+test_018_index_tamper_detected (__main__.BuildAndLookupTests.test_018_index_tamper_detected) ... ok
+test_019_index_document_digest_tamper_detected (__main__.BuildAndLookupTests.test_019_index_document_digest_tamper_detected) ... ok
+test_020_failed_rebuild_does_not_replace_previous_index (__main__.BuildAndLookupTests.test_020_failed_rebuild_does_not_replace_previous_index) ... ok
+test_021_source_and_index_paths_must_differ (__main__.BuildAndLookupTests.test_021_source_and_index_paths_must_differ) ... ok
+test_022_index_envelope_has_only_document_and_digest (__main__.BuildAndLookupTests.test_022_index_envelope_has_only_document_and_digest) ... ok
+test_023_lock_file_created_separately (__main__.BuildAndLookupTests.test_023_lock_file_created_separately) ... ok
+test_043_cli_build_and_verify (__main__.CliTests.test_043_cli_build_and_verify) ... ok
+test_044_cli_rejects_invalid_source_with_nonzero_exit (__main__.CliTests.test_044_cli_rejects_invalid_source_with_nonzero_exit) ... ok
+test_001_canonical_identity (__main__.IndexIdentityTests.test_001_canonical_identity) ... ok
+test_002_position_is_not_engine_id (__main__.IndexIdentityTests.test_002_position_is_not_engine_id) ... ok
+test_003_valid_optional_engine_position_binding (__main__.IndexIdentityTests.test_003_valid_optional_engine_position_binding) ... ok
+test_004_reject_wrong_position_binding (__main__.IndexIdentityTests.test_004_reject_wrong_position_binding) ... ok
+test_024_empty_log_is_valid_empty_projection (__main__.InputValidationTests.test_024_empty_log_is_valid_empty_projection) ... ok
+test_025_missing_required_field_rejected (__main__.InputValidationTests.test_025_missing_required_field_rejected) ... ok
+test_026_non_object_event_rejected (__main__.InputValidationTests.test_026_non_object_event_rejected) ... ok
+test_027_duplicate_event_id_rejected (__main__.InputValidationTests.test_027_duplicate_event_id_rejected) ... ok
+test_028_non_monotonic_sequence_rejected (__main__.InputValidationTests.test_028_non_monotonic_sequence_rejected) ... ok
+test_029_boolean_sequence_rejected (__main__.InputValidationTests.test_029_boolean_sequence_rejected) ... ok
+test_030_negative_sequence_rejected (__main__.InputValidationTests.test_030_negative_sequence_rejected) ... ok
+test_031_unknown_engine_id_rejected (__main__.InputValidationTests.test_031_unknown_engine_id_rejected) ... ok
+test_032_integer_engine_id_rejected (__main__.InputValidationTests.test_032_integer_engine_id_rejected) ... ok
+test_033_blank_line_rejected (__main__.InputValidationTests.test_033_blank_line_rejected) ... ok
+test_034_missing_final_newline_rejected (__main__.InputValidationTests.test_034_missing_final_newline_rejected) ... ok
+test_035_invalid_utf8_rejected (__main__.InputValidationTests.test_035_invalid_utf8_rejected) ... ok
+test_036_duplicate_json_key_rejected (__main__.InputValidationTests.test_036_duplicate_json_key_rejected) ... ok
+test_037_float_rejected (__main__.InputValidationTests.test_037_float_rejected) ... ok
+test_038_wrong_canonical_name_rejected (__main__.InputValidationTests.test_038_wrong_canonical_name_rejected) ... ok
+test_039_indexed_field_type_rejected (__main__.InputValidationTests.test_039_indexed_field_type_rejected) ... ok
+test_040_merkle_empty_root_is_stable (__main__.InputValidationTests.test_040_merkle_empty_root_is_stable) ... ok
+test_041_merkle_root_is_deterministic (__main__.InputValidationTests.test_041_merkle_root_is_deterministic) ... ok
+test_042_merkle_root_changes_when_leaf_changes (__main__.InputValidationTests.test_042_merkle_root_changes_when_leaf_changes) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 5.431s
+
+OK

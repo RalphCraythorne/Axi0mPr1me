@@ -1,0 +1,134 @@
+{
+  "schema_id": "PRIME-TRACE-ENGINE-006-TESTONLY-PACKAGE-STATUS",
+  "schema_version": "1.0.0",
+  "created_date": "2026-12-31",
+  "created_timezone": "Africa/Johannesburg",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "canonical_engine": {
+    "id": "006",
+    "name": "TRACE",
+    "acronym": "TRC",
+    "position": 17,
+    "class": "SKILL",
+    "proposed_implementation_class": "ProvenanceRecorder"
+  },
+  "authority": {
+    "governing_mssv": "V2.0.0",
+    "mssv_status": "OWNER_RATIFIED",
+    "v2_1_0": "UNRATIFIED_CANDIDATE_NOT_OPERATIVE",
+    "mssv_modified": false,
+    "master_spec_reference": "AXI0MPR1ME_MASTER_SPECIFICATION_v1_0_1_CORRECTED.md",
+    "current_repository_HEAD": "NOT_READ_IN_THIS_BUILD",
+    "current_working_branch": "NOT_READ_IN_THIS_BUILD"
+  },
+  "library_source": {
+    "source_file": "007.26_POS17_TRACE_TRC.py",
+    "source_library_file_id": "file_00000000c9e09212a6d0c0b1a7754f76",
+    "source_library_sha256_before_hardening": "3eaa24101aff7bd3b0c256d1f1618df72668b3316fe187ffe4939d31dbde98ac",
+    "candidate_changes": [
+      "iterative deterministic DFS replacing recursive DFS",
+      "explicit lineage_node_refs and lineage_link_refs in manifest",
+      "explicit source/provenance reference/hash disposition in checks"
+    ],
+    "historical_10_prime_39_binding_class": "ProvenanceRecorder",
+    "historical_legacy_git_blob": "a6abc65176adca6763b3bf2ba79531c2af86fd61516dcbff856e85f6f752a18e",
+    "historical_legacy_raw_sha256": "a76eb7dbe3ecddf9000aa52ca64162b89969b1eb3dadf5334e8a4705e7188d39",
+    "legacy_candidate_reuse": "NOT_CLAIMED; this package hardens the separate Library TEST_ONLY candidate, not the historical legacy module bytes"
+  },
+  "allocations": {
+    "proposed_item007_file": "007.26_POS17_TRACE_TRC.py",
+    "item001_allocation_readback": "NOT_VERIFIED",
+    "permanent_item007_branch_readback": "NOT_VERIFIED",
+    "item009_contract_id": "NOT_ALLOCATED_OR_VERIFIED",
+    "item009_test_id": "NOT_ALLOCATED_OR_VERIFIED",
+    "item007_filename_rule": "position-based name as used by prior Library candidate; reservation not re-established here"
+  },
+  "candidate_scope": {
+    "profile": "TEST_ONLY",
+    "implementation_class": "ProvenanceRecorder",
+    "function": "deterministic, bounded traversal of provenance-classified graph edges from explicit root node",
+    "node_identity": "stable node_id reference plus exact content_bytes SHA-256",
+    "link_identity": "stable link_id/endpoints/kind plus exact link_bytes SHA-256",
+    "registry": "pinned registry_id/registry_version/content_digest; registry authenticity and signatures not checked",
+    "traversal": "iterative DFS; outgoing provenance edges sorted by link_id; cycles rejected",
+    "limits": [
+      "max_nodes",
+      "max_edges",
+      "max_depth",
+      "max_total_bytes"
+    ],
+    "canonicalization": "package-local sorted-key compact UTF-8 JSON; not claimed as production JCS/RFC 8785",
+    "record_mutation": "NONE",
+    "ledger_write": "NONE",
+    "event_persistence": "NONE",
+    "promotion": "NONE",
+    "network": "NOT_USED"
+  },
+  "tests": {
+    "compile": "PASS",
+    "compile_command": "python -m py_compile 007.26_POS17_TRACE_TRC.py tests/test_007_26_POS17_TRACE_TRC.py",
+    "unit_tests": "46/46 PASS",
+    "unit_test_command": "python -m unittest discover -s tests -v",
+    "tests_passed": 46,
+    "tests_failed": 0,
+    "tests_skipped": 0,
+    "runtime_python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python_3_11_runtime": "NOT_TESTED; interpreter unavailable in build container",
+    "python_3_11_grammar_parse": "PASS (AST grammar check only; not a runtime test)",
+    "windows_runtime": "NOT_TESTED",
+    "user_Z_drive": "NOT_TESTED",
+    "live_dispatcher": "NOT_TESTED",
+    "canonical_arc_integration": "NOT_TESTED",
+    "external_store_resolution": "NOT_TESTED",
+    "signature_and_trust_validation": "NOT_TESTED",
+    "production_persistence_readback": "NOT_TESTED",
+    "independent_conformance_verification": "NOT_TESTED"
+  },
+  "qualification": {
+    "specification": "PROPOSED_NOT_RATIFIED",
+    "implementation": "TEST_ONLY_CANDIDATE_BUILT",
+    "contract_ratification": "NOT_DONE",
+    "implementation_binding": "NOT_PROVED",
+    "production_qualification": "NOT_QUALIFIED"
+  },
+  "side_effects": {
+    "output_directory": "/mnt/data/PRIME_TRACE_ENGINE_006_TEST_ONLY",
+    "git_repository_writes": "NONE",
+    "git_commits": "NONE",
+    "git_pushes": "NONE",
+    "user_machine_writes": "NONE",
+    "production_store_writes": "NONE",
+    "package_installs": "NONE"
+  },
+  "files": {
+    "007.26_POS17_TRACE_TRC.py": {
+      "bytes": 17193,
+      "sha256": "a1fdb844bdcbd0026463b65f2bc52f77c922ddf0d81557308d1de5026266a780"
+    },
+    "TRACE_POS17_ENGINE_006_SPEC_PROPOSAL.md": {
+      "bytes": 14044,
+      "sha256": "69f231ee780d383230af12329cb544433020d4b2db9242b67b21e1e7086f36b1"
+    },
+    "README.md": {
+      "bytes": 3606,
+      "sha256": "c359899fd232b76cbd36dff3fc521a42148e86d73366bb527d981aaa45153683"
+    },
+    "tests/__init__.py": {
+      "bytes": 62,
+      "sha256": "a897efc8956edcd50cffe23142b0d0787edd557ea06c2c6346e05cc6b9db43d5"
+    },
+    "tests/test_007_26_POS17_TRACE_TRC.py": {
+      "bytes": 17399,
+      "sha256": "eb2d10bcfbf3be2eed760278b38ffda9df7da53c35496e1824954b204e28b0a2"
+    },
+    "TEST_RUN_LOG.txt": {
+      "bytes": 6221,
+      "sha256": "90bd13aa523b703dbb5319065c1724dbd0e0bb01c0917a07ddab6792a29d5e7d"
+    },
+    "TEST_RECEIPT.json": {
+      "bytes": 2326,
+      "sha256": "e742dec37f786815245314df6abc8c350a5d15fc82fbafda42a052e456514504"
+    }
+  }
+}

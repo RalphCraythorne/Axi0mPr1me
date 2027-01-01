@@ -1,0 +1,15 @@
+test_bad_policy (__main__.T.test_bad_policy) ... ok
+test_bool_not_int (__main__.T.test_bool_not_int) ... ok
+test_digest (__main__.T.test_digest) ... ok
+test_equal (__main__.T.test_equal) ... ok
+test_fields (__main__.T.test_fields) ... ok
+test_float_rejected (__main__.T.test_float_rejected) ... ok
+test_identity (__main__.T.test_identity) ... ok
+test_missing (__main__.T.test_missing) ... ok
+test_tolerance (__main__.T.test_tolerance) ... ok
+test_tolerance_required (__main__.T.test_tolerance_required) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.004s
+
+OK

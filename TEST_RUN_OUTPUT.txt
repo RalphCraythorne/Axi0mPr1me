@@ -1,0 +1,26 @@
+test_bad_source_hash_rejected (test_007_14_POS05_READ_REA.ReadEngineTests.test_bad_source_hash_rejected) ... ok
+test_deterministic (test_007_14_POS05_READ_REA.ReadEngineTests.test_deterministic) ... ok
+test_empty_input (test_007_14_POS05_READ_REA.ReadEngineTests.test_empty_input) ... ok
+test_invalid_utf8_rejected (test_007_14_POS05_READ_REA.ReadEngineTests.test_invalid_utf8_rejected) ... ok
+test_json_roundtrip_shape (test_007_14_POS05_READ_REA.ReadEngineTests.test_json_roundtrip_shape) ... ok
+test_metadata_identity (test_007_14_POS05_READ_REA.ReadEngineTests.test_metadata_identity) ... ok
+test_non_bytes_rejected (test_007_14_POS05_READ_REA.ReadEngineTests.test_non_bytes_rejected) ... ok
+test_non_nfc_rejected (test_007_14_POS05_READ_REA.ReadEngineTests.test_non_nfc_rejected) ... ok
+test_nul_rejected (test_007_14_POS05_READ_REA.ReadEngineTests.test_nul_rejected) ... ok
+test_reads_words_numbers_and_punctuation (test_007_14_POS05_READ_REA.ReadEngineTests.test_reads_words_numbers_and_punctuation) ... ok
+test_result_tamper_detected (test_007_14_POS05_READ_REA.ReadEngineTests.test_result_tamper_detected) ... ok
+test_result_verifies (test_007_14_POS05_READ_REA.ReadEngineTests.test_result_verifies) ... ok
+test_source_hash_bound_into_result (test_007_14_POS05_READ_REA.ReadEngineTests.test_source_hash_bound_into_result) ... ok
+test_text_hash_is_actual_input_hash (test_007_14_POS05_READ_REA.ReadEngineTests.test_text_hash_is_actual_input_hash) ... ok
+test_token_numbers_monotonic (test_007_14_POS05_READ_REA.ReadEngineTests.test_token_numbers_monotonic) ... ok
+test_token_offsets_are_contiguous (test_007_14_POS05_READ_REA.ReadEngineTests.test_token_offsets_are_contiguous) ... ok
+test_underscores_and_apostrophes_in_words (test_007_14_POS05_READ_REA.ReadEngineTests.test_underscores_and_apostrophes_in_words) ... ok
+test_unicode_byte_and_codepoint_offsets (test_007_14_POS05_READ_REA.ReadEngineTests.test_unicode_byte_and_codepoint_offsets) ... ok
+test_unknown_parser_profile_rejected (test_007_14_POS05_READ_REA.ReadEngineTests.test_unknown_parser_profile_rejected) ... ok
+test_whitespace_preserved_as_tokens (test_007_14_POS05_READ_REA.ReadEngineTests.test_whitespace_preserved_as_tokens) ... ok
+test_whole_punctuation_tokens (test_007_14_POS05_READ_REA.ReadEngineTests.test_whole_punctuation_tokens) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.005s
+
+OK

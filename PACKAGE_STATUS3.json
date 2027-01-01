@@ -1,0 +1,86 @@
+{
+  "schema": "PRIME-NAME-ENGINE-015-TESTONLY-PACKAGE-STATUS",
+  "schema_version": "1.0.0",
+  "created_local": "2026-12-31T14:17:52.465109+02:00",
+  "repository": "RalphCraythorne/Axi0mPr1me",
+  "canonical_engine": {
+    "id": "015",
+    "name": "NAME",
+    "acronym": "NME",
+    "position": 8,
+    "class": "SKILL"
+  },
+  "proposed_binding": {
+    "class": "EntityIdentifier",
+    "status": "PROPOSED_NOT_BOUND"
+  },
+  "authority": {
+    "mssv": "Item 005 / MSSV V2.0.0",
+    "mssv_status": "OWNER-RATIFIED",
+    "mssv_blob_sha1": "8a8092832c03beede824cbdabad4cafe354cb560",
+    "mssv_v2_1_0": "UNRATIFIED_CANDIDATE_NOT_OPERATIVE",
+    "repository_head_read_in_this_task": "NOT_VERIFIED",
+    "working_branch_read_in_this_task": "NOT_VERIFIED"
+  },
+  "allocations": {
+    "item001": "NOT_UPDATED_OR_READ_BACK_FOR_NAME_ALLOCATION",
+    "item007_implementation_file_id": "NOT_ALLOCATED",
+    "item007_implementation_path": "NOT_ALLOCATED",
+    "item009_contract_file_id": "NOT_ALLOCATED",
+    "item009_contract_path": "NOT_ALLOCATED",
+    "item009_test_file_id": "NOT_ALLOCATED",
+    "item009_test_path": "NOT_ALLOCATED"
+  },
+  "candidate_scope": {
+    "profile": "TEST_ONLY",
+    "matching": "exact, case-sensitive canonical name / registered alias only",
+    "registry": "caller-supplied pinned synthetic TEST_ONLY_FIXTURE snapshot",
+    "ambiguous_unknown_conflicting": "held; no entity_id assigned",
+    "entity_creation": "NOT_IMPLEMENTED",
+    "external_network": "NOT_USED",
+    "filesystem_writes_by_engine": "NONE",
+    "canonical_record_mutation": "NONE",
+    "ledger_or_arc_integration": "NOT_IMPLEMENTED",
+    "mode_promotion": "NOT_IMPLEMENTED",
+    "production_registry_authentication": "NOT_IMPLEMENTED"
+  },
+  "tests": {
+    "command_compile": "python3 -m py_compile NAME_ENGINE_015_TEST_ONLY.py test_name_engine_015_testonly.py",
+    "compile": "PASS",
+    "command_unittest": "python3 -m unittest -v test_name_engine_015_testonly.py",
+    "result": "PASS",
+    "passed": 41,
+    "failed": 0,
+    "skipped": 0,
+    "environment": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "windows_python_3_11": "NOT_TESTED",
+    "owner_workstation": "NOT_TESTED",
+    "repo_dispatcher": "NOT_TESTED",
+    "canonical_arc": "NOT_TESTED",
+    "production_entity_registry": "NOT_TESTED"
+  },
+  "files": {
+    "NAME_ENGINE_015_TEST_ONLY.py": {
+      "bytes": 23034,
+      "sha256": "68cae66dd7adf5bb5280031cb738405fb407d0cf2347bf57eb4a21ed2c2834e4"
+    },
+    "test_name_engine_015_testonly.py": {
+      "bytes": 15121,
+      "sha256": "7484ece4d6a3a8aca5915de651bd1c9971c653b45415aea574f6226978a3b0d6"
+    },
+    "NAME_ENGINE_015_CONTRACT_PROPOSAL.md": {
+      "bytes": 12988,
+      "sha256": "9075a0cb7870bcad0022de57a3cc48452dd9274885f6a9e96725ab51d1a66811"
+    },
+    "README.md": {
+      "bytes": 1867,
+      "sha256": "01070693f14b63fcb947547bfd22e13fcf9ab713df10692bbf7cc69608a1cf4a"
+    },
+    "TEST_RUN.txt": {
+      "bytes": 6717,
+      "sha256": "c2083a455db727685f4d1dda2164bb1e6695b2e25011d12bc99b3d884f1cad33"
+    }
+  },
+  "overall_status": "TEST_ONLY_CANDIDATE_BUILT; LOCAL_TESTS_PASS; NOT_RATIFIED; NOT_BOUND; NOT_QUALIFIED"
+}

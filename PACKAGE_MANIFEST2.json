@@ -1,0 +1,33 @@
+{
+  "schema": "PRIME-PACK-014-TESTONLY-PACKAGE-MANIFEST",
+  "schema_version": "1.0.0",
+  "package": "PRIME_PACK_ENGINE_014_TEST_ONLY",
+  "authority": {
+    "mssv": "V2.0.0",
+    "status": "OWNER-RATIFIED",
+    "item005_modified": false
+  },
+  "disposition": "TEST_ONLY_CANDIDATE_NOT_REGISTERED_NOT_RATIFIED_NOT_PRODUCTION_QUALIFIED",
+  "files": [
+    {
+      "path": "007_PRIME_RUNTIME_CORE/007.19_POS10_PACK_PCK.py",
+      "bytes": 34310,
+      "sha256": "5f6adf78f6c4c6086a7f58602821f1a88be051ada8750313648d360edcd29c5e"
+    },
+    {
+      "path": "tests/test_pack_engine_014.py",
+      "bytes": 17552,
+      "sha256": "74ba55f8bf63bc6c5dce2fbb5762a337566423ea67cbef9bb9cdb4563cb9b47a"
+    },
+    {
+      "path": "README_PACK_014_TEST_ONLY.md",
+      "bytes": 5424,
+      "sha256": "dd982ae60a24fb7113ec1540de99abe17c93ea64ee4d0d9bd64203c53fcda87f"
+    },
+    {
+      "path": "TEST_RUN_RECEIPT.json",
+      "bytes": 2669,
+      "sha256": "e2bd9c5bc785252af122e48c45fb2e1175eef8fb2451e8db8b88401406b0d9f4"
+    }
+  ]
+}

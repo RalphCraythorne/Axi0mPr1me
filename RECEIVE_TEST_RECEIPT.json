@@ -1,0 +1,15 @@
+{
+  "canonical_engine_id": "001",
+  "canonical_step_no": 1,
+  "engine": "RECEIVE",
+  "execution_profile": "TEST_ONLY",
+  "failed": 0,
+  "implementation_version": "0.1.1",
+  "passed": 16,
+  "python_runtime": "3.13.5",
+  "recorded_at_utc": "2026-12-31T09:15:54Z",
+  "resource_warnings": "ERROR_FILTER_ENABLED_NONE_REPORTED",
+  "result": "PASS",
+  "skipped": 0,
+  "tests_run": 16
+}

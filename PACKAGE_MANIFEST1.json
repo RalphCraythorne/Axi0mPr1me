@@ -1,0 +1,60 @@
+{
+  "schema": "PRIME-OPERATE-012-PACKAGE-MANIFEST",
+  "schema_version": "1.0.0",
+  "created_at": "2026-12-31T14:32:37.382516+02:00",
+  "package": "PRIME_OPERATE_ENGINE_012_TEST_ONLY",
+  "authority": {
+    "specification": "Item 005 MSSV V2.0.0 OWNER-RATIFIED",
+    "operative_candidate_only": true
+  },
+  "engine": {
+    "canonical_engine_id": "012",
+    "name": "OPERATE",
+    "acronym": "OPR",
+    "position": 23,
+    "class": "SKILL"
+  },
+  "proposed_item007_file_id": "007.32 — PROPOSED; Item 001 reservation NOT_VERIFIED",
+  "item009_allocations": "NOT_ALLOCATED_OR_NOT_VERIFIED",
+  "execution_profile": "TEST_ONLY",
+  "files": [
+    {
+      "path": "007_PRIME_RUNTIME_CORE/007.32_POS23_OPERATE_OPR.py",
+      "bytes": 30574,
+      "sha256": "b86d33f9b978372a3191f07665783c407bf8be39a864ca6b06e261e70f5e28c0"
+    },
+    {
+      "path": "DEVELOPMENT_TEST_HISTORY.json",
+      "bytes": 1836,
+      "sha256": "d895b7c8568c4ffb8b0e69dd6189669e2a56aa78fb6b81f8634914cba1388118"
+    },
+    {
+      "path": "EXTRACTED_ZIP_TEST_RUN_LOG.txt",
+      "bytes": 8974,
+      "sha256": "87beb6c2d36ba5dec6f80665b91db8f2e423e4d3e773c16ca422b4adfd5710d7"
+    },
+    {
+      "path": "README_OPERATE_012_TEST_ONLY.md",
+      "bytes": 11270,
+      "sha256": "379f9f200d70dcf529f09ea34c5b6655731d0423111f4491230b6b8c48b3e0d2"
+    },
+    {
+      "path": "TEST_RUN_LOG.txt",
+      "bytes": 8974,
+      "sha256": "4cc8522d233f79cda8232be6920a5ce7bad4818d9e0a64ec65accdaf677711c1"
+    },
+    {
+      "path": "TEST_RUN_RECEIPT.json",
+      "bytes": 2686,
+      "sha256": "5ddac0dc8a688eac98c4c3a99cf5831ec141ae8b0f8024d389b090a169328c45"
+    },
+    {
+      "path": "tests/test_007_32_POS23_OPERATE_OPR.py",
+      "bytes": 18663,
+      "sha256": "8ce5258b4590d35c258cd2481cb7ba38c48630c9b023b02a14c2088af467a3c5"
+    }
+  ],
+  "test_status": "59/59 PASS on CPython 3.13.5 Linux container; extracted ZIP 59/59 PASS",
+  "production_qualification": "NOT_QUALIFIED",
+  "git_operations": "NONE"
+}

@@ -1,0 +1,63 @@
+{
+  "engine_id": "024",
+  "engine_name": "DIFFER",
+  "firing_position": 22,
+  "file_count": 11,
+  "files": [
+    {
+      "path": "024.22.01_DIFFER_DIF_README.md",
+      "size_bytes": 464,
+      "sha256": "0cbdf6a305d8821b13a23b6316a1065ff257aeff5182f471d3bf59bee2966557"
+    },
+    {
+      "path": "PACKAGE_STATUS.json",
+      "size_bytes": 1318,
+      "sha256": "3eef1862e653b3fa7b1105106c393000cf61b9ea26041e261651302f02533a18"
+    },
+    {
+      "path": "candidate/024.22.01_DIFFER_DIF.py",
+      "size_bytes": 2176,
+      "sha256": "d2be0d1a8f65f3010a648eabd73c6b7f93bf9c5c0e9547bc250737d02424a27c"
+    },
+    {
+      "path": "candidate/prime_common.py",
+      "size_bytes": 3035,
+      "sha256": "e2f188882c7644f4ad07b422f617a3f0ef5dfdea3d6e03b38e7a1304d1952c31"
+    },
+    {
+      "path": "evidence/TEST_RUN_OUTPUT.txt",
+      "size_bytes": 1419,
+      "sha256": "b242142b18ab40fcd70849d703ea490ffa88ec515827ece1adfa1247320f142d"
+    },
+    {
+      "path": "evidence/TEST_RUN_RECEIPT.json",
+      "size_bytes": 394,
+      "sha256": "a2d94c25dd7fa0ad1da4bd48f6c39a12993e7c4c028cc0f74421a53760b5320e"
+    },
+    {
+      "path": "spec/024.22.01_DIFFER_DIF_SPEC.md",
+      "size_bytes": 2636,
+      "sha256": "bd8a0bbc074b300fb6c355b61cdd4fd4c021638a3dd1fbef7b2a25d76563b65f"
+    },
+    {
+      "path": "spec/024.22.01_DIFFER_DIF_TRACEABILITY.md",
+      "size_bytes": 1121,
+      "sha256": "2cd4a785e96cc7d6a30e0712aa1b529e4332c759fa42afbc0228cd0398b12926"
+    },
+    {
+      "path": "tests/loader.py",
+      "size_bytes": 571,
+      "sha256": "6fffb8422375eac567a28eb3722eb18979c1f2f735a1af12c672893afc351378"
+    },
+    {
+      "path": "tests/prime_common.py",
+      "size_bytes": 3035,
+      "sha256": "e2f188882c7644f4ad07b422f617a3f0ef5dfdea3d6e03b38e7a1304d1952c31"
+    },
+    {
+      "path": "tests/test_024_22_01_DIFFER_DIF.py",
+      "size_bytes": 1904,
+      "sha256": "d50cbde9ddd7ef43fce55b7411c5b08d328686a1f7615447c80a000c22585d49"
+    }
+  ]
+}

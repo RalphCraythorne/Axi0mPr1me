@@ -1,0 +1,63 @@
+{
+  "engine_id": "036",
+  "engine_name": "STATE",
+  "firing_position": 15,
+  "file_count": 11,
+  "files": [
+    {
+      "path": "036.15.01_STATE_STA_README.md",
+      "size_bytes": 460,
+      "sha256": "61aad30366682be8544903ab34b8e36b121c43fac5a3f05cb46f38c0b5a22d76"
+    },
+    {
+      "path": "PACKAGE_STATUS.json",
+      "size_bytes": 1329,
+      "sha256": "2cda5b02d0b5a040ece8d62b78e62c2bb75929034052139ea4c6adfd8a3c6f7a"
+    },
+    {
+      "path": "candidate/036.15.01_STATE_STA.py",
+      "size_bytes": 3698,
+      "sha256": "52c2c2285c21418a174def64201dd4c60181b1e5787243253c5450e7aac8d996"
+    },
+    {
+      "path": "candidate/prime_common.py",
+      "size_bytes": 3035,
+      "sha256": "e2f188882c7644f4ad07b422f617a3f0ef5dfdea3d6e03b38e7a1304d1952c31"
+    },
+    {
+      "path": "evidence/TEST_RUN_OUTPUT.txt",
+      "size_bytes": 1391,
+      "sha256": "e306e4754f43a666f29109037e01608e805af634c4f781df9d079daf84a4e6ec"
+    },
+    {
+      "path": "evidence/TEST_RUN_RECEIPT.json",
+      "size_bytes": 393,
+      "sha256": "9f01bf5bd680a6073ca4d6c13a44dd428f35a2543ac5893c6385639e459e465b"
+    },
+    {
+      "path": "spec/036.15.01_STATE_STA_SPEC.md",
+      "size_bytes": 2654,
+      "sha256": "5559e89e2fb0cb6a8dd40c3b0c66fd551489322846ceef8fc15b73af44d605be"
+    },
+    {
+      "path": "spec/036.15.01_STATE_STA_TRACEABILITY.md",
+      "size_bytes": 1115,
+      "sha256": "6afb2617c971eab02dd36338a4c7822824b1889ee7d915b75d1ac11199b16f79"
+    },
+    {
+      "path": "tests/loader.py",
+      "size_bytes": 571,
+      "sha256": "6fffb8422375eac567a28eb3722eb18979c1f2f735a1af12c672893afc351378"
+    },
+    {
+      "path": "tests/prime_common.py",
+      "size_bytes": 3035,
+      "sha256": "e2f188882c7644f4ad07b422f617a3f0ef5dfdea3d6e03b38e7a1304d1952c31"
+    },
+    {
+      "path": "tests/test_036_15_01_STATE_STA.py",
+      "size_bytes": 2385,
+      "sha256": "2a9168b4a429d9ceb7ba8837ba2189616d3150a8f0286fa934f1092d481abc35"
+    }
+  ]
+}

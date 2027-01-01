@@ -1,0 +1,23 @@
+{
+  "artifact": "PRIME READ engine TEST_ONLY candidate",
+  "file_id": "007.14 (PROPOSED; NOT FORMALLY ALLOCATED)",
+  "canonical_step_no": 5,
+  "canonical_engine_id": "009",
+  "engine": "READ",
+  "class": "SKILL",
+  "version": "0.1.0",
+  "test_command": "python -W error::ResourceWarning -m unittest -v",
+  "test_result": "PASS",
+  "tests_run": 21,
+  "tests_failed": 0,
+  "tests_skipped": 0,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "execution_time_utc": "2026-12-31T11:38:10.873052+00:00",
+  "qualification": "TEST_ONLY; not registered; Item 009 contract NOT_DONE; Windows/Python 3.11/integration NOT_TESTED; production NOT_QUALIFIED",
+  "sha256": {
+    "007.14_POS05_READ_REA.py": "8b058338335f389fc04459cc10325915f62bdf5a494279d018ccc498478f6638",
+    "test_007_14_POS05_READ_REA.py": "c42729926603348d483e936538a323a7fac7844062727d6db0438b01278c1041",
+    "README_READ_009.md": "244bd72f7fe26812c6cb38a553c4d6596036c3ff7a701b39e8c6cd42bab8a819"
+  }
+}

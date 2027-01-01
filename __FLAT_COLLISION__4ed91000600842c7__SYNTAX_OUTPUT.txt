@@ -1,0 +1,2 @@
+command: /opt/pyvenv/bin/python -m py_compile 007.023.001_COMPARE_CMP.py TEST_023_COMPARE_CMP.py
+exit_code: 0

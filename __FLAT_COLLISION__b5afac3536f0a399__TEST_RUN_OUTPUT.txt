@@ -1,0 +1,21 @@
+test_add (test_024_22_01_DIFFER_DIF.TestDiffer.test_add) ... ok
+test_array_add (test_024_22_01_DIFFER_DIF.TestDiffer.test_array_add) ... ok
+test_array_order_matters (test_024_22_01_DIFFER_DIF.TestDiffer.test_array_order_matters) ... ok
+test_array_remove (test_024_22_01_DIFFER_DIF.TestDiffer.test_array_remove) ... ok
+test_bool_not_int (test_024_22_01_DIFFER_DIF.TestDiffer.test_bool_not_int) ... ok
+test_equal (test_024_22_01_DIFFER_DIF.TestDiffer.test_equal) ... ok
+test_input_unmodified (test_024_22_01_DIFFER_DIF.TestDiffer.test_input_unmodified) ... ok
+test_missing_vs_null (test_024_22_01_DIFFER_DIF.TestDiffer.test_missing_vs_null) ... ok
+test_nested_path (test_024_22_01_DIFFER_DIF.TestDiffer.test_nested_path) ... ok
+test_nonfinite_rejected (test_024_22_01_DIFFER_DIF.TestDiffer.test_nonfinite_rejected) ... ok
+test_null_vs_value (test_024_22_01_DIFFER_DIF.TestDiffer.test_null_vs_value) ... ok
+test_pointer_escape (test_024_22_01_DIFFER_DIF.TestDiffer.test_pointer_escape) ... ok
+test_remove (test_024_22_01_DIFFER_DIF.TestDiffer.test_remove) ... ok
+test_type_change (test_024_22_01_DIFFER_DIF.TestDiffer.test_type_change) ... ok
+test_unsupported_rejected (test_024_22_01_DIFFER_DIF.TestDiffer.test_unsupported_rejected) ... ok
+test_value_change (test_024_22_01_DIFFER_DIF.TestDiffer.test_value_change) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.005s
+
+OK

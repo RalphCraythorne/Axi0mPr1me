@@ -1,0 +1,2 @@
+command: /opt/pyvenv/bin/python -m py_compile 007.035.001_SEE_OBS.py TEST_035_SEE_OBS.py
+exit_code: 0

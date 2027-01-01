@@ -1,0 +1,19 @@
+{
+  "engine_id": "029",
+  "engine_name": "WHY",
+  "firing_position": 28,
+  "run_utc": "2026-12-31T14:42:36.482560+00:00",
+  "interpreter": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "TEST_029_WHY_CAU.py"
+  ],
+  "exit_code": 0,
+  "tests_run": 10,
+  "result": "PASS",
+  "syntax_exit_code": 0,
+  "windows_python311": "NOT_TESTED",
+  "powershell7": "NOT_TESTED",
+  "scope": "EXACT_PACKAGE_SOURCE_AND_TEST_BYTES_ONLY; TEST_ONLY"
+}

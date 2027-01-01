@@ -1,0 +1,2 @@
+command: /opt/pyvenv/bin/python -m py_compile 007.031.001_RULE_TRT.py TEST_031_RULE_TRT.py
+exit_code: 0

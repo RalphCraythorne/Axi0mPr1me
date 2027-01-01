@@ -1,0 +1,22 @@
+{
+  "engine_id": "019",
+  "engine_name": "ARRANGE",
+  "firing_position": 38,
+  "package_status": "TEST_ONLY",
+  "test_command": "python -m unittest discover -s tests -v",
+  "test_count": 62,
+  "test_result": "PASS",
+  "syntax_compile": "PASS",
+  "zip_crc": "PASS",
+  "extracted_zip_test_count": 62,
+  "extracted_zip_test_result": "PASS",
+  "python": "3.13.5",
+  "platform": "linux",
+  "source_sha256": "6b2d4a263c51fd09a4cc3ba687ba7f956dfc2f9e8ee9299b883c44a09964d238",
+  "test_sha256": "6b8dced2fc6d573f6d0ed7913a54d156a3173639ec17d3dfee2e8ef04aad18fe",
+  "master_spec": "Axi0mPr1me_MASTER_SPECIFICATION.md \u00a73.3, \u00a74, \u00a74.2, \u00a717",
+  "upstream_body_retrieval": "FAILED / NOT_AVAILABLE",
+  "upstream_byte_comparison": "NOT_PERFORMED",
+  "arc_integration": "NOT_TESTED",
+  "production_qualification": "NOT_QUALIFIED"
+}

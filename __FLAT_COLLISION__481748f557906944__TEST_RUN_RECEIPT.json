@@ -1,0 +1,49 @@
+{
+  "schema_id": "PRIME-LINK-TEST-RUN-RECEIPT",
+  "schema_version": "1.0.0",
+  "engine_id": "007",
+  "engine_name": "LINK",
+  "firing_position": 18,
+  "class": "SKILL",
+  "implementation_version": "0.1.0-test-only",
+  "execution_profile": "TEST_ONLY",
+  "run_time_utc": "2026-12-31T13:13:44.327037+00:00",
+  "environment": {
+    "python_version": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "python_executable": "/opt/pyvenv/bin/python",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "commands": [
+    {
+      "command": "compile(source, filename, \"exec\") for implementation and test module",
+      "exit_code": 0,
+      "result": "PASS",
+      "note": "In-memory syntax compilation; no pycache written."
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 python -W error::ResourceWarning -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "result": "PASS",
+      "tests_run": 62,
+      "tests_passed": 62,
+      "tests_failed": 0,
+      "tests_errored": 0
+    }
+  ],
+  "sha256": {
+    "implementation": "20bf6a04b22e7364192458ab30aa69a57a3e00a78982fdf9073161fa102a1a71",
+    "test": "8aeb1a8112d457d155471c617fcd5f349c7c71ae3adfcf42d57569d723c98a73",
+    "original_link_proposal": "4eb0fda38f8c74de7d2432f8941ee11208826eb968bc98ed3df3cbea9d6c35dd",
+    "build_specification": "4faa8a7761d9a092ae53639b29e9926879efa4e3aee54087a3e82e16e4631df3",
+    "test_output": "460526be969e937eeb3c5a2d7063913fd9f9b1f241e499e9f50b12d87fab510b"
+  },
+  "warnings_as_errors": {
+    "ResourceWarning": true
+  },
+  "limitations": [
+    "Linux/container run only; owner Windows/Python 3.11 NOT_TESTED.",
+    "Package-local tests are not an Item 009-allocated conformance suite.",
+    "Signature/creator authentication, production trust/revocation registries, causal sufficiency, durable idempotency/concurrency, ARC/LOG/ledger persistence and independent production read-back are not implemented.",
+    "Gate 5 is always ineligible in this TEST_ONLY implementation."
+  ]
+}

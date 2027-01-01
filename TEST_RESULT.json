@@ -1,0 +1,28 @@
+{
+  "engine": "CONVERT",
+  "canonical_engine_id": "003",
+  "canonical_step_no": 3,
+  "implementation_version": "0.1.0",
+  "package_candidate": "CONVERT_003 standalone source/test + declared upstream dependencies",
+  "execution_profile": "TEST_ONLY",
+  "status": "PASS",
+  "test_framework": "unittest",
+  "documented_requirement": "Python 3.13+",
+  "actual_python": "Python 3.13.5",
+  "actual_platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "executed_command": "python3 -m unittest -v test_007_12_POS03_CONVERT_CNV.py",
+  "tests_run": 37,
+  "exit_code": 0,
+  "source_hashes_sha256": {
+    "convert_source": "1c17ae03870ef10fa185842494bc4130a8fdcd8603e628b02a80578f9cda776f",
+    "convert_test": "171cc969e4f970e0ec056e8f3352f847cec817df5fd2819af4ed773ec756e68b",
+    "receive_dependency": "224c6840c0a20d1283ac6603369b2ceaf2332e33a153a4eda696d826bfbb2b66",
+    "register_dependency": "4b7382ce514e1e2e28342f3c1deec0b5beaddcfbe905121c5a33b9f977751caf"
+  },
+  "readme_sha256": "d068047b31fb646867253cb3ab9f21bee264d0dc1f19dfda50ba77193e6b6e0f",
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "b4db38a513bff3da04b349fb4784bff332b9c4844068a3c04432e9b759e58db4",
+  "resource_warning_occurrences": 0,
+  "recorded_at_utc": "2026-12-31T11:36:50.489126+00:00",
+  "scope_note": "Only CONVERT test module executed. RECEIVE v0.1.1 and REGISTER v0.1.0 source modules were present as declared dependencies; their test suites were not run. Isolated extracted test folder; original packages unchanged. Not a Windows run or production qualification."
+}

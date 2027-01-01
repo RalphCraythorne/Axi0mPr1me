@@ -1,0 +1,72 @@
+{
+  "package": "PRIME_CHANGE_ENGINE_005_TEST_ONLY",
+  "created_at": "2026-12-31T12:15:00Z",
+  "canonical_engine": {
+    "engine_id": "005",
+    "engine_name": "CHANGE",
+    "firing_position": 19,
+    "class": "SKILL",
+    "field_scope": ["QUANTITY"],
+    "criticality": "OPTIONAL",
+    "trigger": "Explicit correction, revision or supersession operation"
+  },
+  "authority": {
+    "document": "003_MASTER_SYSTEM_SPECIFICATION/003.01_MSSV_V2_0_0_RATIFIED.md",
+    "version": "V2.0.0",
+    "status": "OWNER-RATIFIED",
+    "blob_sha": "8a8092832c03beede824cbdabad4cafe354cb560"
+  },
+  "files": {
+    "implementation": {
+      "path": "007.28_POS19_CHANGE_CHG.py",
+      "status": "TEST_ONLY_CANDIDATE; CURRENT_001.02_ALLOCATION_NOT_CONFIRMED"
+    },
+    "contract": {
+      "path": "009.19_19_CHANGE_CONTRACT.md",
+      "file_id": "009.19",
+      "reservation": "PRESENT_IN_ITEM009_ENGINE_CONTRACT_REGISTER",
+      "ratification": "NOT_DONE",
+      "current_canonical_path": "NOT_CONFIRMED_IN_CURRENT_001.02"
+    },
+    "test": {
+      "path": "test_change_005_testonly.py",
+      "status": "PACKAGE_LOCAL_TEST_ONLY_HARNESS",
+      "official_item009_test_file_id": "NOT_ALLOCATED_OR_CONFIRMED"
+    }
+  },
+  "local_validation": {
+    "environment": "Linux x86_64",
+    "python_version": "3.13.5",
+    "python_compile": "PASS",
+    "unittest": "PASS",
+    "test_cases_run": 54,
+    "test_cases_passed": 54,
+    "test_cases_failed": 0,
+    "third_party_dependencies": 0,
+    "powershell_runner": "NOT_TESTED",
+    "windows_python_3_11": "NOT_TESTED"
+  },
+  "design_boundaries": {
+    "changes_only_quantity": true,
+    "sequence_supplied_by_order": true,
+    "historical_record_mutated": false,
+    "mode_changed": false,
+    "cause_changed": false,
+    "canonical_record_field_count": 10,
+    "ledger_write": false,
+    "arc_dispatch": false,
+    "log_commit": false,
+    "production_signature": false,
+    "production_idempotency_store": false,
+    "supersedes_link_is_approved": false,
+    "mode1_promotion": false
+  },
+  "qualification": {
+    "contract_ratification": "NOT_DONE",
+    "production_binding": "NOT_PROVED",
+    "arc_integration": "NOT_TESTED",
+    "durable_persistence_and_readback": "NOT_TESTED",
+    "production_qualification": "NOT_QUALIFIED"
+  },
+  "git_changes": "NONE"
+}

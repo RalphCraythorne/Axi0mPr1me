@@ -1,0 +1,54 @@
+{
+  "package": "PRIME_READ_ENGINE_009_TEST_ONLY",
+  "package_version": "0.1.0-testonly.1",
+  "engine_id": "009",
+  "engine_name": "READ",
+  "firing_position": "05",
+  "engine_class": "SKILL",
+  "candidate_version": "0.1.0",
+  "parser_profile_id": "PRIME-UNICODE-LEXER-1",
+  "implementation": {
+    "filename": "007.14_POS05_READ_REA.py",
+    "proposed_item007_id": "007.14",
+    "allocation_status": "PROPOSED_NOT_FORMALLY_ALLOCATED_NOT_VERIFIED",
+    "sha256": "8b058338335f389fc04459cc10325915f62bdf5a494279d018ccc498478f6638"
+  },
+  "test_harness": {
+    "filename": "test_007_14_POS05_READ_REA.py",
+    "official_item009_test_id": "NOT_ALLOCATED_NOT_VERIFIED",
+    "sha256": "c42729926603348d483e936538a323a7fac7844062727d6db0438b01278c1041"
+  },
+  "item009_contract": {
+    "planned_reference": "009.05 / 05_READ_CONTRACT.md",
+    "status": "PLANNED_NOT_WRITTEN_NOT_RATIFIED"
+  },
+  "tests": {
+    "status": "PASS",
+    "run": 21,
+    "passed": 21,
+    "failed": 0,
+    "skipped": 0,
+    "runtime": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "capability_limits": {
+    "strict_utf8_nfc_lexical_segmentation": "IMPLEMENTED_TEST_ONLY",
+    "item001_formal_file_allocation": "NOT_VERIFIED",
+    "item009_contract": "NOT_RATIFIED",
+    "windows": "NOT_TESTED",
+    "python_3_11": "NOT_TESTED",
+    "full_001_to_005_integration": "NOT_TESTED",
+    "canonical_binding_dispatcher": "NOT_IMPLEMENTED_NOT_TESTED",
+    "arc_lifecycle": "NOT_TESTED",
+    "durable_storage_and_readback": "NOT_IMPLEMENTED_NOT_TESTED",
+    "production_qualification": "NOT_QUALIFIED"
+  },
+  "mutations": {
+    "Z_drive": "NOT_ACCESSED",
+    "git": "NOT_ACCESSED",
+    "rename": "NOT_DONE",
+    "canonical_promotion": "NOT_DONE",
+    "formal_allocation": "NOT_DONE",
+    "production_installation": "NOT_DONE"
+  }
+}

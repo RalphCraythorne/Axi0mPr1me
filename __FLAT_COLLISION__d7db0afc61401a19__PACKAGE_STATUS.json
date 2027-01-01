@@ -1,0 +1,32 @@
+{
+  "engine_id": "016",
+  "engine_name": "SORT",
+  "position": 20,
+  "engine_class": "SKILL",
+  "package_status": "TEST_ONLY_CANDIDATE_BUILT",
+  "canonical_identity": "DEFINED_BY_MASTER_SPECIFICATION",
+  "proposed_implementation_file": "007.29_POS20_SORT_SRT.py",
+  "implementation_file_id_status": "PROPOSED_NOT_ALLOCATED_ITEM001_REQUIRED",
+  "item009_contract_id_status": "NOT_ALLOCATED",
+  "item009_test_id_status": "NOT_ALLOCATED",
+  "specification_status": "PROPOSED_NOT_RATIFIED",
+  "tests": {
+    "status": "PASS",
+    "count": 42,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "runtime": "3.13.5"
+  },
+  "syntax_compile": "PASS_IN_MEMORY",
+  "production_registry": "NOT_IMPLEMENTED",
+  "production_signatures_and_revocation": "NOT_IMPLEMENTED",
+  "arc_dispatch_and_activation": "NOT_TESTED",
+  "durable_persistence": "NOT_IMPLEMENTED",
+  "windows_python311": "NOT_TESTED",
+  "production_qualification": "NOT_QUALIFIED",
+  "canonical_winner_selected": false,
+  "user_z_drive_modified": false,
+  "git_mutations": false,
+  "renames_or_id_allocations": false
+}

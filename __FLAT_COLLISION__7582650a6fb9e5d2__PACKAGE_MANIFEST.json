@@ -1,0 +1,53 @@
+{
+  "schema_id": "PRIME-LINK-PACKAGE-MANIFEST",
+  "schema_version": "1.0.0",
+  "package": "PRIME_LINK_ENGINE_007_TEST_ONLY",
+  "file_count": 9,
+  "files": [
+    {
+      "path": "007_PRIME_RUNTIME_CORE/007.27_POS18_LINK_LNK.py",
+      "size_bytes": 28527,
+      "sha256": "20bf6a04b22e7364192458ab30aa69a57a3e00a78982fdf9073161fa102a1a71"
+    },
+    {
+      "path": "DEVELOPMENT_TEST_HISTORY.json",
+      "size_bytes": 1141,
+      "sha256": "582c60eb4e8ac3cb5f3b5b4544368a8e42db386ca0d0f0709f7790c2d2d4366e"
+    },
+    {
+      "path": "PACKAGE_STATUS.json",
+      "size_bytes": 1975,
+      "sha256": "376aa3f78a091312f2f2dd93188d39ab5be91fc71c54159fcc958d8427b54c2b"
+    },
+    {
+      "path": "README_LINK_007_TEST_ONLY.md",
+      "size_bytes": 3792,
+      "sha256": "f09eee7aa274ea7d103f1d5d06e3297e91930dd992e113cd0a99e662766ed251"
+    },
+    {
+      "path": "TEST_RUN_OUTPUT.txt",
+      "size_bytes": 8663,
+      "sha256": "460526be969e937eeb3c5a2d7063913fd9f9b1f241e499e9f50b12d87fab510b"
+    },
+    {
+      "path": "TEST_RUN_RECEIPT.json",
+      "size_bytes": 2002,
+      "sha256": "20ddb2b5e62959447d604c5250b8584bbe12dbabba0cb5793113f664e254f2e4"
+    },
+    {
+      "path": "spec/LINK_ENGINE_007_TEST_ONLY_BUILD_SPEC.md",
+      "size_bytes": 17974,
+      "sha256": "4faa8a7761d9a092ae53639b29e9926879efa4e3aee54087a3e82e16e4631df3"
+    },
+    {
+      "path": "spec/LINK_POS18_ENGINE_007_SPEC_PROPOSAL.md",
+      "size_bytes": 29861,
+      "sha256": "4eb0fda38f8c74de7d2432f8941ee11208826eb968bc98ed3df3cbea9d6c35dd"
+    },
+    {
+      "path": "tests/test_link_engine_007_testonly.py",
+      "size_bytes": 28377,
+      "sha256": "8aeb1a8112d457d155471c617fcd5f349c7c71ae3adfcf42d57569d723c98a73"
+    }
+  ]
+}

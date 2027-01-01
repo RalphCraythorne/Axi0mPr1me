@@ -1,0 +1,8 @@
+{
+  "action_id": "archive",
+  "target_ref": "fixture://case/1",
+  "payload": {
+    "reason": "test"
+  },
+  "idempotency_key": "fixture-key"
+}

@@ -1,0 +1,57 @@
+{
+  "class": "ORC",
+  "engine": "GROUP",
+  "engine_id": "017",
+  "files": [
+    {
+      "bytes": 2264,
+      "path": "PACKAGE_STATUS.json",
+      "sha256": "1cc60d9f9ea6b4998258326d75947cda1d4f766a03dafc93899c2e5895aea0b8"
+    },
+    {
+      "bytes": 782,
+      "path": "README_GROUP_017_TEST_ONLY.md",
+      "sha256": "00e000a43b1ac4c8bee23a71dcdfe47e0b74e8a437686ec3ec5f460c37915736"
+    },
+    {
+      "bytes": 13540,
+      "path": "candidate/017.36.01_GROUP_GRP.py",
+      "sha256": "c6e3d332170d7b77ff2983169dcc0fdf423e48a9594fe57f5917809c24a3a30d"
+    },
+    {
+      "bytes": 6029,
+      "path": "evidence/TEST_RUN_OUTPUT.txt",
+      "sha256": "5c756a0ad4bbb30d1bdfd15044d8d27f6b565173ce6890572d030dfef905e514"
+    },
+    {
+      "bytes": 468,
+      "path": "evidence/TEST_RUN_RECEIPT.json",
+      "sha256": "e43de6065a2f18edaceada64d617907f35f92682d8e70a3fcc87da544af65e6f"
+    },
+    {
+      "bytes": 6029,
+      "path": "evidence/ZIP_EXTRACTED_TEST_RUN_OUTPUT.txt",
+      "sha256": "40f338f1f625063f71e889822da073c879f12a59704a5dab2cb3d075f7295302"
+    },
+    {
+      "bytes": 8597,
+      "path": "spec/017.36.01_GROUP_GRP_SPEC.md",
+      "sha256": "c52e9c86b04e6880c93afa1b7ebb52b156f62b06e15f4d84b570fff3c3f58754"
+    },
+    {
+      "bytes": 1544,
+      "path": "spec/017.36.01_GROUP_GRP_TRACEABILITY.md",
+      "sha256": "bddf1d928e875f48fbdabe70b3d6622da2b4c36c44c87c2f66f94583273a46a7"
+    },
+    {
+      "bytes": 12133,
+      "path": "tests/test_017_36_01_GROUP_GRP.py",
+      "sha256": "f55a4cdecd3a567f2ceb36f77ae924a2d82b7f305f89c66c6b5a6ed9a59d28b4"
+    }
+  ],
+  "package": "PRIME_GROUP_ENGINE_017_TEST_ONLY",
+  "position": 36,
+  "sha256_sums_file": "SHA256SUMS.txt",
+  "test_receipt": "evidence/TEST_RUN_RECEIPT.json",
+  "verification_summary": "50/50 local tests and 50/50 extracted-ZIP rerun; ZIP CRC PASS"
+}

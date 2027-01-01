@@ -1,0 +1,16 @@
+test_derivation_provenance (__main__.T.test_derivation_provenance) ... ok
+test_duplicate_premise_atom (__main__.T.test_duplicate_premise_atom) ... ok
+test_duplicate_rule_id (__main__.T.test_duplicate_rule_id) ... ok
+test_forward_chain (__main__.T.test_forward_chain) ... ok
+test_identity (__main__.T.test_identity) ... ok
+test_invalid_rule (__main__.T.test_invalid_rule) ... ok
+test_mode_zero_derivation (__main__.T.test_mode_zero_derivation) ... ok
+test_no_premise_provenance (__main__.T.test_no_premise_provenance) ... ok
+test_no_unsupported_conclusion (__main__.T.test_no_unsupported_conclusion) ... ok
+test_saturation (__main__.T.test_saturation) ... ok
+test_step_bound (__main__.T.test_step_bound) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.002s
+
+OK

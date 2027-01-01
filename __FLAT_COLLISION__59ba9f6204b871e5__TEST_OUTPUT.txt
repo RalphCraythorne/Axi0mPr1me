@@ -1,0 +1,15 @@
+test_and (__main__.T.test_and) ... ok
+test_bad_arity (__main__.T.test_bad_arity) ... ok
+test_bool_mode_rejected (__main__.T.test_bool_mode_rejected) ... ok
+test_identity (__main__.T.test_identity) ... ok
+test_implies (__main__.T.test_implies) ... ok
+test_kleene_false_and_unknown (__main__.T.test_kleene_false_and_unknown) ... ok
+test_mode0_unknown_rejected (__main__.T.test_mode0_unknown_rejected) ... ok
+test_mode1_unknown (__main__.T.test_mode1_unknown) ... ok
+test_not (__main__.T.test_not) ... ok
+test_or (__main__.T.test_or) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK

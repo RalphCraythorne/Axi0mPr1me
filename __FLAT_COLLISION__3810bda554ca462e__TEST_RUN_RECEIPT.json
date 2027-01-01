@@ -1,0 +1,12 @@
+{
+  "engine_id": "020",
+  "engine_name": "ORDER",
+  "firing_position": 11,
+  "command": "python -m unittest discover -s tests -p test_*.py -v",
+  "exit_code": 0,
+  "tests_passed": 15,
+  "test_runtime": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "linux",
+  "stdout_stderr_sha256": "819a7836875077696e79c53675c86230b8e2c067b4e59f1114753850bbf1ab90",
+  "status": "PASS"
+}

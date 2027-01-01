@@ -1,0 +1,91 @@
+[
+  {
+    "claim_id": 1,
+    "claim": "The Eiffel Tower is 330 metres tall.",
+    "pred_label": "Supported",
+    "evidence": [
+      {
+        "question": "Evidence sentence selected by PRIME engine 035 SEE",
+        "answer": "The Eiffel Tower is 330 metres tall including its antennas.",
+        "url": "https://example.org/eiffel",
+        "scraped_text": "The Eiffel Tower is 330 metres tall including its antennas. It stands in Paris."
+      }
+    ]
+  },
+  {
+    "claim_id": 2,
+    "claim": "The Eiffel Tower is 500 metres tall.",
+    "pred_label": "Refuted",
+    "evidence": [
+      {
+        "question": "Evidence sentence selected by PRIME engine 035 SEE",
+        "answer": "The Eiffel Tower is 330 metres tall including its antennas.",
+        "url": "https://example.org/eiffel",
+        "scraped_text": "The Eiffel Tower is 330 metres tall including its antennas. It stands in Paris."
+      }
+    ]
+  },
+  {
+    "claim_id": 3,
+    "claim": "Water boils at 100 degrees Celsius at sea level.",
+    "pred_label": "Supported",
+    "evidence": [
+      {
+        "question": "Evidence sentence selected by PRIME engine 035 SEE",
+        "answer": "At sea level, water boils at 100 degrees Celsius.",
+        "url": "https://example.org/water",
+        "scraped_text": "At sea level, water boils at 100 degrees Celsius."
+      }
+    ]
+  },
+  {
+    "claim_id": 4,
+    "claim": "The city council banned all cars in 2020.",
+    "pred_label": "Refuted",
+    "evidence": [
+      {
+        "question": "Evidence sentence selected by PRIME engine 035 SEE",
+        "answer": "The claim that the city council banned all cars in 2020 is false.",
+        "url": "https://example.org/council",
+        "scraped_text": "The claim that the city council banned all cars in 2020 is false."
+      }
+    ]
+  },
+  {
+    "claim_id": 5,
+    "claim": "The mayor owns a yacht in Monaco.",
+    "pred_label": "Not Enough Evidence",
+    "evidence": []
+  },
+  {
+    "claim_id": 6,
+    "claim": "The vaccine reduces hospital admissions.",
+    "pred_label": "Conflicting Evidence/Cherry-picking",
+    "evidence": [
+      {
+        "question": "Evidence sentence selected by PRIME engine 035 SEE",
+        "answer": "The vaccine reduces hospital admissions by half in trials.",
+        "url": "https://example.org/trial",
+        "scraped_text": "The vaccine reduces hospital admissions by half in trials."
+      },
+      {
+        "question": "Evidence sentence selected by PRIME engine 035 SEE",
+        "answer": "The vaccine does not reduce hospital admissions in older adults.",
+        "url": "https://example.org/elderly",
+        "scraped_text": "The vaccine does not reduce hospital admissions in older adults."
+      }
+    ]
+  },
+  {
+    "claim_id": 7,
+    "claim": "The moon is made of cheese. The sun is a star.",
+    "pred_label": "Not Enough Evidence",
+    "evidence": []
+  },
+  {
+    "claim_id": 8,
+    "claim": "The river flooded the old town in 1999.",
+    "pred_label": "Not Enough Evidence",
+    "evidence": []
+  }
+]

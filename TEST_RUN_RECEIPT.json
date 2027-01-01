@@ -1,0 +1,46 @@
+{
+  "archive_validation": {
+    "extracted_python_syntax_compilation": "PASS",
+    "extracted_unittest": {
+      "errors": 0,
+      "failures": 0,
+      "passed": 40,
+      "run": 40,
+      "status": "PASS"
+    },
+    "sha256sum_check": "PASS (8 listed package files verified)",
+    "validated_at": "2026-12-31T12:32:01+00:00",
+    "zip_integrity": "PASS"
+  },
+  "commands": [
+    "python -m py_compile DEFINE_ENGINE_011_TEST_ONLY.py tests/test_define_engine_011.py",
+    "python -W error::ResourceWarning -m unittest discover -s tests -p 'test_*.py' -v"
+  ],
+  "engine": {
+    "class": "SKILL",
+    "id": "011",
+    "name": "DEFINE",
+    "position": 7
+  },
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "executed_at": "2026-12-31T12:31:36+00:00",
+  "limitations": [
+    "Applies only to the exact TEST_ONLY package bytes.",
+    "No Item001 allocation or Item007/Item009 registration was read back.",
+    "No production controlled registry, signature, authority, ARC, dispatcher or ledger was exercised.",
+    "Windows and Python 3.11 were not tested."
+  ],
+  "results": {
+    "errors": 0,
+    "failures": 0,
+    "status": "PASS",
+    "syntax_compilation": "PASS",
+    "tests_passed": 40,
+    "tests_run": 40
+  },
+  "schema": "PRIME-DEFINE-TESTONLY-TEST-RUN-RECEIPT",
+  "schema_version": "1.0.0"
+}

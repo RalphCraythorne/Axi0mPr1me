@@ -1,0 +1,15 @@
+test_bool_int_distinct (__main__.T.test_bool_int_distinct) ... ok
+test_conflict_retained (__main__.T.test_conflict_retained) ... ok
+test_consistent (__main__.T.test_consistent) ... ok
+test_duplicate_refs (__main__.T.test_duplicate_refs) ... ok
+test_identity (__main__.T.test_identity) ... ok
+test_output_nonclaim (__main__.T.test_output_nonclaim) ... ok
+test_requires_two (__main__.T.test_requires_two) ... ok
+test_three_pairwise (__main__.T.test_three_pairwise) ... ok
+test_tolerance (__main__.T.test_tolerance) ... ok
+test_tolerance_missing (__main__.T.test_tolerance_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.002s
+
+OK

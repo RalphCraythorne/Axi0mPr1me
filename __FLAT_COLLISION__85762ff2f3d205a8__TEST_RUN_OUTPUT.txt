@@ -1,0 +1,20 @@
+test_bool_rejected (test_028_27_01_PREDICT_PRD.TestPredict.test_bool_rejected) ... ok
+test_decimal_exact (test_028_27_01_PREDICT_PRD.TestPredict.test_decimal_exact) ... ok
+test_decimal_string_output (test_028_27_01_PREDICT_PRD.TestPredict.test_decimal_string_output) ... ok
+test_infinity_rejected (test_028_27_01_PREDICT_PRD.TestPredict.test_infinity_rejected) ... ok
+test_linear (test_028_27_01_PREDICT_PRD.TestPredict.test_linear) ... ok
+test_mode0 (test_028_27_01_PREDICT_PRD.TestPredict.test_mode0) ... ok
+test_model_version_required (test_028_27_01_PREDICT_PRD.TestPredict.test_model_version_required) ... ok
+test_nan_rejected (test_028_27_01_PREDICT_PRD.TestPredict.test_nan_rejected) ... ok
+test_negative_slope (test_028_27_01_PREDICT_PRD.TestPredict.test_negative_slope) ... ok
+test_no_calibration_claim (test_028_27_01_PREDICT_PRD.TestPredict.test_no_calibration_claim) ... ok
+test_not_trained (test_028_27_01_PREDICT_PRD.TestPredict.test_not_trained) ... ok
+test_snapshot_required (test_028_27_01_PREDICT_PRD.TestPredict.test_snapshot_required) ... ok
+test_truth_promotion_blocked (test_028_27_01_PREDICT_PRD.TestPredict.test_truth_promotion_blocked) ... ok
+test_uncalibrated (test_028_27_01_PREDICT_PRD.TestPredict.test_uncalibrated) ... ok
+test_zero (test_028_27_01_PREDICT_PRD.TestPredict.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.005s
+
+OK

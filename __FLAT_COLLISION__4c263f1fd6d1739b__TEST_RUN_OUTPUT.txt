@@ -1,0 +1,23 @@
+test_bool_mode (test_032_32_01_CHECK_CHK.TestCheck.test_bool_mode) ... ok
+test_candidate_hash_mismatch (test_032_32_01_CHECK_CHK.TestCheck.test_candidate_hash_mismatch) ... ok
+test_cause_known (test_032_32_01_CHECK_CHK.TestCheck.test_cause_known) ... ok
+test_cause_missing (test_032_32_01_CHECK_CHK.TestCheck.test_cause_missing) ... ok
+test_duplicate_receipt (test_032_32_01_CHECK_CHK.TestCheck.test_duplicate_receipt) ... ok
+test_expired_order (test_032_32_01_CHECK_CHK.TestCheck.test_expired_order) ... ok
+test_extra_field (test_032_32_01_CHECK_CHK.TestCheck.test_extra_field) ... ok
+test_naive_timestamp (test_032_32_01_CHECK_CHK.TestCheck.test_naive_timestamp) ... ok
+test_never_authorizes_promotion (test_032_32_01_CHECK_CHK.TestCheck.test_never_authorizes_promotion) ... ok
+test_no_verifier_not_proved (test_032_32_01_CHECK_CHK.TestCheck.test_no_verifier_not_proved) ... ok
+test_revoked (test_032_32_01_CHECK_CHK.TestCheck.test_revoked) ... ok
+test_seven_missing_not_proved (test_032_32_01_CHECK_CHK.TestCheck.test_seven_missing_not_proved) ... ok
+test_valid_record (test_032_32_01_CHECK_CHK.TestCheck.test_valid_record) ... ok
+test_verifier_all_pass (test_032_32_01_CHECK_CHK.TestCheck.test_verifier_all_pass) ... ok
+test_verifier_fail (test_032_32_01_CHECK_CHK.TestCheck.test_verifier_fail) ... ok
+test_wrong_claim (test_032_32_01_CHECK_CHK.TestCheck.test_wrong_claim) ... ok
+test_wrong_field_order (test_032_32_01_CHECK_CHK.TestCheck.test_wrong_field_order) ... ok
+test_wrong_gate_order (test_032_32_01_CHECK_CHK.TestCheck.test_wrong_gate_order) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.006s
+
+OK

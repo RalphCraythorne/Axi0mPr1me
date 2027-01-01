@@ -1,0 +1,25 @@
+PRIME Engine 004 — SPLIT — TEST_ONLY candidate result
+Date: 2026-12-31
+
+LOCAL EXECUTION
+- unittest: PASS — 34 tests, 0 failures, Python 3.13.5, Linux x86_64.
+- pytest: PASS — 34 passed, Python 3.13.5, Linux x86_64.
+- The same 34 test cases were executed by both runners; this is not 68 distinct test cases.
+
+SCOPE
+- These tests target the TEST_ONLY candidate implementation included in this package.
+- They do not target an implementation registered or bound by the repository's approved Item007 binding manifest.
+- The contract itself says mock/local test results do not prove runtime conformance; binding, adapter, ARC event, persistence, restart, and READ hand-off remain unproved or untested.
+
+NOT TESTED
+- User's Windows machine and Z:\39_ENGINES packages.
+- Windows PowerShell runner.
+- User's Python 3.11 environment.
+- Production registry approval/signatures and source authentication.
+- Durable idempotency, persistence, restart recovery and independent storage read-back.
+- ARC dispatcher, ARC lifecycle/event chain, canonical ledger and READ hand-off.
+
+DISPOSITION
+- Candidate implementation and test file: included in this download only; not committed to Git.
+- Item009 contract: proposed, not ratified.
+- Production qualification: NOT_QUALIFIED.

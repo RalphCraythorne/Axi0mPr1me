@@ -1,0 +1,63 @@
+{
+  "engine_id": "034",
+  "engine_name": "CLASH",
+  "firing_position": 34,
+  "file_count": 11,
+  "files": [
+    {
+      "path": "034.34.01_CLASH_CLS_README.md",
+      "size_bytes": 464,
+      "sha256": "5a0509b331b1cabf0b4320fa7c9ab79382d7707e64e8ac859e83117ebfbff774"
+    },
+    {
+      "path": "PACKAGE_STATUS.json",
+      "size_bytes": 1346,
+      "sha256": "f626262da7e2281c807be9e2262c2ba7712480397ae5356401e7c088aa550a81"
+    },
+    {
+      "path": "candidate/034.34.01_CLASH_CLS.py",
+      "size_bytes": 1935,
+      "sha256": "5b94e234213818dc6aaadcd8c0731a1ce29d99e013adbc25927cb6b70d6a7326"
+    },
+    {
+      "path": "candidate/prime_common.py",
+      "size_bytes": 3035,
+      "sha256": "e2f188882c7644f4ad07b422f617a3f0ef5dfdea3d6e03b38e7a1304d1952c31"
+    },
+    {
+      "path": "evidence/TEST_RUN_OUTPUT.txt",
+      "size_bytes": 1419,
+      "sha256": "f8088d09cf0fff2505eaa1c92691fac207343dea1a7202e4c6682d0ba1022b3c"
+    },
+    {
+      "path": "evidence/TEST_RUN_RECEIPT.json",
+      "size_bytes": 393,
+      "sha256": "5e5778af0e2f34c34eb7f0d8e4115447ebb26a554a91d99032c363cdd4f5c645"
+    },
+    {
+      "path": "spec/034.34.01_CLASH_CLS_SPEC.md",
+      "size_bytes": 2670,
+      "sha256": "a0319b796f81b4ae61c66511143d8c83cb5f78c2701a9ffc83dcff7de9a50172"
+    },
+    {
+      "path": "spec/034.34.01_CLASH_CLS_TRACEABILITY.md",
+      "size_bytes": 1123,
+      "sha256": "94dff58bc9625f3dbaaab9847da4df319b099ac2a35418f785a4b363ba37f484"
+    },
+    {
+      "path": "tests/loader.py",
+      "size_bytes": 571,
+      "sha256": "6fffb8422375eac567a28eb3722eb18979c1f2f735a1af12c672893afc351378"
+    },
+    {
+      "path": "tests/prime_common.py",
+      "size_bytes": 3035,
+      "sha256": "e2f188882c7644f4ad07b422f617a3f0ef5dfdea3d6e03b38e7a1304d1952c31"
+    },
+    {
+      "path": "tests/test_034_34_01_CLASH_CLS.py",
+      "size_bytes": 2220,
+      "sha256": "34607bbcbcfcf845e532259173d11a2e72aad060caaeba85a621aa532ba92719"
+    }
+  ]
+}

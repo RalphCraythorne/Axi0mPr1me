@@ -1,0 +1,110 @@
+BUILD VALIDATION LOG
+DATE_UTC=2026-12-31T12:21:58+00:00
+PYTHON=Python 3.13.5
+
+[py_compile exit=0]
+test_authenticity_is_not_claimed (tests.test_007_26_POS17_TRACE_TRC.TraceTests.test_authenticity_is_not_claimed) ... ok
+test_boolean_limit_rejected_as_integer (tests.test_007_26_POS17_TRACE_TRC.TraceTests.test_boolean_limit_rejected_as_integer) ... ok
+test_disabled_link_kind_rejected (tests.test_007_26_POS17_TRACE_TRC.TraceTests.test_disabled_link_kind_rejected) ... ok
+test_duplicate_nodes_rejected (tests.test_007_26_POS17_TRACE_TRC.TraceTests.test_duplicate_nodes_rejected) ... ok
+test_input_not_mutated (tests.test_007_26_POS17_TRACE_TRC.TraceTests.test_input_not_mutated) ... ok
+test_link_hash_is_recomputed (tests.test_007_26_POS17_TRACE_TRC.TraceTests.test_link_hash_is_recomputed) ... ok
+test_missing_endpoint_rejected (tests.test_007_26_POS17_TRACE_TRC.TraceTests.test_missing_endpoint_rejected) ... ok
+test_node_hash_is_recomputed (tests.test_007_26_POS17_TRACE_TRC.TraceTests.test_node_hash_is_recomputed) ... ok
+test_non_provenance_edge_is_not_traversed (tests.test_007_26_POS17_TRACE_TRC.TraceTests.test_non_provenance_edge_is_not_traversed) ... ok
+test_output_digest_is_deterministic_under_input_order (tests.test_007_26_POS17_TRACE_TRC.TraceTests.test_output_digest_is_deterministic_under_input_order) ... ok
+test_provenance_cycle_rejected (tests.test_007_26_POS17_TRACE_TRC.TraceTests.test_provenance_cycle_rejected) ... ok
+test_registry_digest_is_recomputed (tests.test_007_26_POS17_TRACE_TRC.TraceTests.test_registry_digest_is_recomputed) ... ok
+test_registry_version_must_match_link (tests.test_007_26_POS17_TRACE_TRC.TraceTests.test_registry_version_must_match_link) ... ok
+test_root_missing_rejected (tests.test_007_26_POS17_TRACE_TRC.TraceTests.test_root_missing_rejected) ... ok
+test_total_bytes_limit_enforced (tests.test_007_26_POS17_TRACE_TRC.TraceTests.test_total_bytes_limit_enforced) ... ok
+test_trace_performs_no_writes (tests.test_007_26_POS17_TRACE_TRC.TraceTests.test_trace_performs_no_writes) ... ok
+test_unknown_link_kind_rejected (tests.test_007_26_POS17_TRACE_TRC.TraceTests.test_unknown_link_kind_rejected) ... ok
+test_valid_lineage_returns_root_and_source (tests.test_007_26_POS17_TRACE_TRC.TraceTests.test_valid_lineage_returns_root_and_source) ... ok
+test_zero_depth_limit_allows_root_but_rejects_children (tests.test_007_26_POS17_TRACE_TRC.TraceTests.test_zero_depth_limit_allows_root_but_rejects_children) ... ok
+test_zero_edge_limit_allows_no_edges_only (tests.test_007_26_POS17_TRACE_TRC.TraceTests.test_zero_edge_limit_allows_no_edges_only) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.002s
+
+OK
+
+[TRACE tests exit=0]
+test_authority_reference_is_required (tests.test_007_28_POS19_CHANGE_CHG.ChangeTests.test_authority_reference_is_required) ... ok
+test_candidate_hash_recomputed (tests.test_007_28_POS19_CHANGE_CHG.ChangeTests.test_candidate_hash_recomputed) ... ok
+test_candidate_is_a_distinct_ten_field_record (tests.test_007_28_POS19_CHANGE_CHG.ChangeTests.test_candidate_is_a_distinct_ten_field_record) ... ok
+test_candidate_sequence_must_exceed_parent (tests.test_007_28_POS19_CHANGE_CHG.ChangeTests.test_candidate_sequence_must_exceed_parent) ... ok
+test_cause_change_requires_link_receipt_bound_to_candidate (tests.test_007_28_POS19_CHANGE_CHG.ChangeTests.test_cause_change_requires_link_receipt_bound_to_candidate) ... ok
+test_engine_does_not_claim_authority_persistence_or_truth (tests.test_007_28_POS19_CHANGE_CHG.ChangeTests.test_engine_does_not_claim_authority_persistence_or_truth) ... ok
+test_existing_non_none_cause_requires_receipt_bound_to_child_candidate (tests.test_007_28_POS19_CHANGE_CHG.ChangeTests.test_existing_non_none_cause_requires_receipt_bound_to_child_candidate) ... ok
+test_extra_record_field_rejected (tests.test_007_28_POS19_CHANGE_CHG.ChangeTests.test_extra_record_field_rejected) ... ok
+test_mode_change_is_forbidden (tests.test_007_28_POS19_CHANGE_CHG.ChangeTests.test_mode_change_is_forbidden) ... ok
+test_no_effect_revision_rejected (tests.test_007_28_POS19_CHANGE_CHG.ChangeTests.test_no_effect_revision_rejected) ... ok
+test_non_earlier_cause_rejected (tests.test_007_28_POS19_CHANGE_CHG.ChangeTests.test_non_earlier_cause_rejected) ... ok
+test_parent_hash_recomputed (tests.test_007_28_POS19_CHANGE_CHG.ChangeTests.test_parent_hash_recomputed) ... ok
+test_parent_is_preserved (tests.test_007_28_POS19_CHANGE_CHG.ChangeTests.test_parent_is_preserved) ... ok
+test_record_field_order_is_exact (tests.test_007_28_POS19_CHANGE_CHG.ChangeTests.test_record_field_order_is_exact) ... ok
+test_registry_cannot_allow_sequence_or_mode_changes (tests.test_007_28_POS19_CHANGE_CHG.ChangeTests.test_registry_cannot_allow_sequence_or_mode_changes) ... ok
+test_registry_digest_is_recomputed (tests.test_007_28_POS19_CHANGE_CHG.ChangeTests.test_registry_digest_is_recomputed) ... ok
+test_same_request_is_deterministic (tests.test_007_28_POS19_CHANGE_CHG.ChangeTests.test_same_request_is_deterministic) ... ok
+test_unapproved_field_change_rejected (tests.test_007_28_POS19_CHANGE_CHG.ChangeTests.test_unapproved_field_change_rejected) ... ok
+test_unknown_change_kind_rejected (tests.test_007_28_POS19_CHANGE_CHG.ChangeTests.test_unknown_change_kind_rejected) ... ok
+test_valid_revision_candidate_created (tests.test_007_28_POS19_CHANGE_CHG.ChangeTests.test_valid_revision_candidate_created) ... ok
+test_validly_bound_link_receipt_is_referenced_not_cryptographically_verified (tests.test_007_28_POS19_CHANGE_CHG.ChangeTests.test_validly_bound_link_receipt_is_referenced_not_cryptographically_verified) ... ok
+test_wrong_candidate_hash_in_link_receipt_rejected (tests.test_007_28_POS19_CHANGE_CHG.ChangeTests.test_wrong_candidate_hash_in_link_receipt_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.003s
+
+OK
+
+[CHANGE tests exit=0]
+test_authenticity_is_not_claimed (test_007_26_POS17_TRACE_TRC.TraceTests.test_authenticity_is_not_claimed) ... ok
+test_boolean_limit_rejected_as_integer (test_007_26_POS17_TRACE_TRC.TraceTests.test_boolean_limit_rejected_as_integer) ... ok
+test_disabled_link_kind_rejected (test_007_26_POS17_TRACE_TRC.TraceTests.test_disabled_link_kind_rejected) ... ok
+test_duplicate_nodes_rejected (test_007_26_POS17_TRACE_TRC.TraceTests.test_duplicate_nodes_rejected) ... ok
+test_input_not_mutated (test_007_26_POS17_TRACE_TRC.TraceTests.test_input_not_mutated) ... ok
+test_link_hash_is_recomputed (test_007_26_POS17_TRACE_TRC.TraceTests.test_link_hash_is_recomputed) ... ok
+test_missing_endpoint_rejected (test_007_26_POS17_TRACE_TRC.TraceTests.test_missing_endpoint_rejected) ... ok
+test_node_hash_is_recomputed (test_007_26_POS17_TRACE_TRC.TraceTests.test_node_hash_is_recomputed) ... ok
+test_non_provenance_edge_is_not_traversed (test_007_26_POS17_TRACE_TRC.TraceTests.test_non_provenance_edge_is_not_traversed) ... ok
+test_output_digest_is_deterministic_under_input_order (test_007_26_POS17_TRACE_TRC.TraceTests.test_output_digest_is_deterministic_under_input_order) ... ok
+test_provenance_cycle_rejected (test_007_26_POS17_TRACE_TRC.TraceTests.test_provenance_cycle_rejected) ... ok
+test_registry_digest_is_recomputed (test_007_26_POS17_TRACE_TRC.TraceTests.test_registry_digest_is_recomputed) ... ok
+test_registry_version_must_match_link (test_007_26_POS17_TRACE_TRC.TraceTests.test_registry_version_must_match_link) ... ok
+test_root_missing_rejected (test_007_26_POS17_TRACE_TRC.TraceTests.test_root_missing_rejected) ... ok
+test_total_bytes_limit_enforced (test_007_26_POS17_TRACE_TRC.TraceTests.test_total_bytes_limit_enforced) ... ok
+test_trace_performs_no_writes (test_007_26_POS17_TRACE_TRC.TraceTests.test_trace_performs_no_writes) ... ok
+test_unknown_link_kind_rejected (test_007_26_POS17_TRACE_TRC.TraceTests.test_unknown_link_kind_rejected) ... ok
+test_valid_lineage_returns_root_and_source (test_007_26_POS17_TRACE_TRC.TraceTests.test_valid_lineage_returns_root_and_source) ... ok
+test_zero_depth_limit_allows_root_but_rejects_children (test_007_26_POS17_TRACE_TRC.TraceTests.test_zero_depth_limit_allows_root_but_rejects_children) ... ok
+test_zero_edge_limit_allows_no_edges_only (test_007_26_POS17_TRACE_TRC.TraceTests.test_zero_edge_limit_allows_no_edges_only) ... ok
+test_authority_reference_is_required (test_007_28_POS19_CHANGE_CHG.ChangeTests.test_authority_reference_is_required) ... ok
+test_candidate_hash_recomputed (test_007_28_POS19_CHANGE_CHG.ChangeTests.test_candidate_hash_recomputed) ... ok
+test_candidate_is_a_distinct_ten_field_record (test_007_28_POS19_CHANGE_CHG.ChangeTests.test_candidate_is_a_distinct_ten_field_record) ... ok
+test_candidate_sequence_must_exceed_parent (test_007_28_POS19_CHANGE_CHG.ChangeTests.test_candidate_sequence_must_exceed_parent) ... ok
+test_cause_change_requires_link_receipt_bound_to_candidate (test_007_28_POS19_CHANGE_CHG.ChangeTests.test_cause_change_requires_link_receipt_bound_to_candidate) ... ok
+test_engine_does_not_claim_authority_persistence_or_truth (test_007_28_POS19_CHANGE_CHG.ChangeTests.test_engine_does_not_claim_authority_persistence_or_truth) ... ok
+test_existing_non_none_cause_requires_receipt_bound_to_child_candidate (test_007_28_POS19_CHANGE_CHG.ChangeTests.test_existing_non_none_cause_requires_receipt_bound_to_child_candidate) ... ok
+test_extra_record_field_rejected (test_007_28_POS19_CHANGE_CHG.ChangeTests.test_extra_record_field_rejected) ... ok
+test_mode_change_is_forbidden (test_007_28_POS19_CHANGE_CHG.ChangeTests.test_mode_change_is_forbidden) ... ok
+test_no_effect_revision_rejected (test_007_28_POS19_CHANGE_CHG.ChangeTests.test_no_effect_revision_rejected) ... ok
+test_non_earlier_cause_rejected (test_007_28_POS19_CHANGE_CHG.ChangeTests.test_non_earlier_cause_rejected) ... ok
+test_parent_hash_recomputed (test_007_28_POS19_CHANGE_CHG.ChangeTests.test_parent_hash_recomputed) ... ok
+test_parent_is_preserved (test_007_28_POS19_CHANGE_CHG.ChangeTests.test_parent_is_preserved) ... ok
+test_record_field_order_is_exact (test_007_28_POS19_CHANGE_CHG.ChangeTests.test_record_field_order_is_exact) ... ok
+test_registry_cannot_allow_sequence_or_mode_changes (test_007_28_POS19_CHANGE_CHG.ChangeTests.test_registry_cannot_allow_sequence_or_mode_changes) ... ok
+test_registry_digest_is_recomputed (test_007_28_POS19_CHANGE_CHG.ChangeTests.test_registry_digest_is_recomputed) ... ok
+test_same_request_is_deterministic (test_007_28_POS19_CHANGE_CHG.ChangeTests.test_same_request_is_deterministic) ... ok
+test_unapproved_field_change_rejected (test_007_28_POS19_CHANGE_CHG.ChangeTests.test_unapproved_field_change_rejected) ... ok
+test_unknown_change_kind_rejected (test_007_28_POS19_CHANGE_CHG.ChangeTests.test_unknown_change_kind_rejected) ... ok
+test_valid_revision_candidate_created (test_007_28_POS19_CHANGE_CHG.ChangeTests.test_valid_revision_candidate_created) ... ok
+test_validly_bound_link_receipt_is_referenced_not_cryptographically_verified (test_007_28_POS19_CHANGE_CHG.ChangeTests.test_validly_bound_link_receipt_is_referenced_not_cryptographically_verified) ... ok
+test_wrong_candidate_hash_in_link_receipt_rejected (test_007_28_POS19_CHANGE_CHG.ChangeTests.test_wrong_candidate_hash_in_link_receipt_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.005s
+
+OK
+
+[combined tests exit=0]

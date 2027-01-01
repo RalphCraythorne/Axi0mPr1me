@@ -1,0 +1,149 @@
+{
+  "schema": "PRIME_ENGINE_TEST_RECEIPT",
+  "schema_version": "1.0.0-test-only",
+  "receipt_id": "SPLIT-004-TESTONLY-20261231-LINUX-001",
+  "created_at_local": "2026-12-31",
+  "timezone": "Africa/Johannesburg",
+  "environment": {
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "python_version": "3.13.5"
+  },
+  "profile": "TEST_ONLY",
+  "engine": {
+    "canonical_engine_id": "004",
+    "canonical_step_no": 4,
+    "name": "SPLIT",
+    "class": "SPINE",
+    "implementation_file_id": "007.13",
+    "implementation_version": "0.1.0-test-only"
+  },
+  "contract": {
+    "file_id": "009.47",
+    "path": "009_SEMANTIC_TESTER/contracts/009.47_POS04_SPLIT_SPL_CONTRACT.md",
+    "blob_sha1": "760e775399f31c6e31aaa971ae21834ad0c8baa3",
+    "status": "PROPOSED_NOT_RATIFIED"
+  },
+  "test": {
+    "file_id": "009.86",
+    "path": "009_SEMANTIC_TESTER/conformance/009.86_POS04_SPLIT_SPL_TEST.py",
+    "status": "LOCAL_TEST_ONLY_CANDIDATE"
+  },
+  "commands": [
+    "python -m py_compile 007.10_POS01_RECEIVE_RCV.py 007.11_POS02_REGISTER_REG.py 007.12_POS03_CONVERT_CNV.py 007.13_POS04_SPLIT_SPL.py 009.86_POS04_SPLIT_SPL_TEST.py",
+    "python 009.86_POS04_SPLIT_SPL_TEST.py",
+    "python -m unittest -v test_007_10_POS01_RECEIVE_RCV test_007_11_POS02_REGISTER_REG test_007_12_POS03_CONVERT_CNV",
+    "python -m unittest -q test_007_10_POS01_RECEIVE_RCV",
+    "python -m unittest -q test_007_10_POS01_RECEIVE_RCV test_007_11_POS02_REGISTER_REG"
+  ],
+  "results": {
+    "split_004": {
+      "status": "PASS",
+      "passed": 29,
+      "failed": 0,
+      "skipped": 0,
+      "exit_code": 0,
+      "resource_warning_labels": 2,
+      "stdout_stderr_sha256": "1f212f196754be56c076cff34b33df86fe195a7b86136afdc220dde7926b4a12",
+      "log_file": "SPLIT_TEST_OUTPUT.txt"
+    },
+    "engines_001_003_regression": {
+      "status": "PASS",
+      "passed": 87,
+      "failed": 0,
+      "skipped": 0,
+      "exit_code": 0,
+      "resource_warning_labels": 22,
+      "stdout_stderr_sha256": "6fbf5374bee0be1678469e21eed89953febda8df06fe49b2ed685bd964ffedd3",
+      "log_file": "PRIME_ENGINES_001_003_TEST_OUTPUT.txt"
+    },
+    "receive_001_only": {
+      "status": "PASS",
+      "passed": 16,
+      "failed": 0,
+      "skipped": 0,
+      "exit_code": 0,
+      "stdout_stderr_sha256": "8e88996f70c5fe26d83ac3c45ba917c364617b44310150b9e608bad8b5a9c5c6",
+      "log_file": "RECEIVE_001_TEST_OUTPUT.txt"
+    },
+    "receive_register_001_002": {
+      "status": "PASS",
+      "passed": 50,
+      "failed": 0,
+      "skipped": 0,
+      "exit_code": 0,
+      "stdout_stderr_sha256": "84c10b66c30289b86a0b6709ceffc2dbbb37c279d061aac133ff3dfb5a4e4d8b",
+      "log_file": "RECEIVE_REGISTER_001_002_TEST_OUTPUT.txt"
+    }
+  },
+  "source_sha256": {
+    "007.10_POS01_RECEIVE_RCV.py": "8d68ce26495889c4232e92a395e845f7cfc308cccda3015a050125870d2c1b0d",
+    "007.11_POS02_REGISTER_REG.py": "4b7382ce514e1e2e28342f3c1deec0b5beaddcfbe905121c5a33b9f977751caf",
+    "007.12_POS03_CONVERT_CNV.py": "1c17ae03870ef10fa185842494bc4130a8fdcd8603e628b02a80578f9cda776f",
+    "007.13_POS04_SPLIT_SPL.py": "d98ae9692f77831ac95ca525a2b871dead92df37bffb27d56fd17d9fd198a46a",
+    "test_007_10_POS01_RECEIVE_RCV.py": "e403b7771626932dfba58367838803bceaa9e367ad4e99c0dc20bd3bdc162c0e",
+    "test_007_11_POS02_REGISTER_REG.py": "20ed90e9e18a6e4aacfd648167008d9a0e3d6eda670349c0f44cdf94e2552eb9",
+    "test_007_12_POS03_CONVERT_CNV.py": "171cc969e4f970e0ec056e8f3352f847cec817df5fd2819af4ed773ec756e68b",
+    "009.86_POS04_SPLIT_SPL_TEST.py": "9e755a565c8ce52a276b8366982b7dae1edd04304a210d9ccf3174a0d696bd59",
+    "README_SPLIT_004.md": "169302b8483661d470e349a821aea0e1affe6254c244b64e48da070dd5dcfc71",
+    "RUN_SPLIT_TEST_ONLY.ps1": "a884a1f0da569acbc7bd412b68008dc14c2aa496b8e02385fc2edd2527fae837",
+    "README_CONVERT_003.md": "d068047b31fb646867253cb3ab9f21bee264d0dc1f19dfda50ba77193e6b6e0f",
+    "README_REGISTER_002.md": "6bb2af8556b4469286edce4174fc4b8fd4552507d2be75e583514043fc26187a",
+    "CONVERT_TEST_RECEIPT.json": "0c377e01f98b2db60d1ed3ea5fab1ac3b06fe9b895975e659cd41728281fe6c2",
+    "REGISTER_TEST_RECEIPT.json": "9626ae9fd00f622c73b33a9b0f684f51658d10af497a049877ed17a217b9586e"
+  },
+  "historical_convert_receipt_source_comparison": {
+    "007.10_POS01_RECEIVE_RCV.py": {
+      "expected_historical_sha256": "224c6840c0a20d1283ac6603369b2ceaf2332e33a153a4eda696d826bfbb2b66",
+      "current_sha256": "8d68ce26495889c4232e92a395e845f7cfc308cccda3015a050125870d2c1b0d",
+      "matches": false
+    },
+    "007.11_POS02_REGISTER_REG.py": {
+      "expected_historical_sha256": "4b7382ce514e1e2e28342f3c1deec0b5beaddcfbe905121c5a33b9f977751caf",
+      "current_sha256": "4b7382ce514e1e2e28342f3c1deec0b5beaddcfbe905121c5a33b9f977751caf",
+      "matches": true
+    },
+    "007.12_POS03_CONVERT_CNV.py": {
+      "expected_historical_sha256": "1c17ae03870ef10fa185842494bc4130a8fdcd8603e628b02a80578f9cda776f",
+      "current_sha256": "1c17ae03870ef10fa185842494bc4130a8fdcd8603e628b02a80578f9cda776f",
+      "matches": true
+    },
+    "test_007_10_POS01_RECEIVE_RCV.py": {
+      "expected_historical_sha256": "6a61d8be45d604c4e42a75cafba83829247ec6b39ac9192e4aed07f0f9f93c55",
+      "current_sha256": "e403b7771626932dfba58367838803bceaa9e367ad4e99c0dc20bd3bdc162c0e",
+      "matches": false
+    },
+    "test_007_11_POS02_REGISTER_REG.py": {
+      "expected_historical_sha256": "e038eec954bba714fdbb52356d2d725548fee9aa90ecb0f530b5af2e343ecb35",
+      "current_sha256": "20ed90e9e18a6e4aacfd648167008d9a0e3d6eda670349c0f44cdf94e2552eb9",
+      "matches": false
+    },
+    "test_007_12_POS03_CONVERT_CNV.py": {
+      "expected_historical_sha256": "171cc969e4f970e0ec056e8f3352f847cec817df5fd2819af4ed773ec756e68b",
+      "current_sha256": "171cc969e4f970e0ec056e8f3352f847cec817df5fd2819af4ed773ec756e68b",
+      "matches": true
+    }
+  },
+  "limits": {
+    "windows": "NOT_TESTED",
+    "python_3_11": "NOT_TESTED",
+    "supported_production_segmentation_profiles": "NOT_DONE",
+    "semantic_atomicity": "NOT_PROVED; results held under unapproved delimiter fixture",
+    "held_result_read_handoff_to_READ": "OPEN_NOT_QUALIFIED",
+    "canonical_arc_event_store": "NOT_TESTED",
+    "canonical_dispatcher_binding": "NOT_PROVED",
+    "production_authentication_and_authorization": "NOT_TESTED",
+    "mode_1_or_verified1": "NOT_PERFORMED",
+    "averitec_prediction_or_official_scoring": "NOT_RUN",
+    "production_qualification": "NOT_QUALIFIED"
+  },
+  "warning_disposition": "ResourceWarning messages were emitted by upstream RECEIVE/REGISTER SQLite connection objects that are not explicitly closed in those saved upstream modules. The modules were preserved unchanged. Test exit codes were zero and assertions passed; warnings remain in raw logs.",
+  "source_integrity_note": "The current saved-library RECEIVE implementation and RECEIVE/REGISTER test copies do not all match the historical CONVERT_TEST_RECEIPT source hashes. The current hashes are recorded above. Reproduction of the historical receipt is therefore not claimed for those differing source bytes.",
+  "status": "PASS_TEST_ONLY_LINUX_WITH_UPSTREAM_RESOURCE_WARNINGS_IN_COMBINED_RUN; WINDOWS_NOT_TESTED; NOT_PRODUCTION_QUALIFIED",
+  "compile": {
+    "status": "PASS",
+    "exit_code": 0,
+    "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "log_file": "SPLIT_COMPILE_OUTPUT.txt"
+  }
+}
