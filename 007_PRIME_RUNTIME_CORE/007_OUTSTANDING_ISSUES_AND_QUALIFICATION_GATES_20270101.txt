@@ -1,0 +1,236 @@
+ITEM 007 — OUTSTANDING ISSUES AND QUALIFICATION GATES
+Axi0mPr1me / PRIME Runtime Core
+Document date: 2027-01-01
+Document type: Outstanding-issues and qualification-gates record
+Owner: Item 007
+Branch of origin: item/007-prime-runtime-core
+Status: OPEN — NOT QUALIFIED
+
+1. PURPOSE AND SCOPE
+
+This document records the outstanding work required for Item 007 to satisfy its responsibility for the PRIME runtime core.
+
+Item 007 owns:
+- The 39 engine implementation modules.
+- The canonical ten-field runtime and record handling.
+- Canonical serialization as required by the governing specification.
+- The engine registry and identity/position resolution.
+- The fixed-order engine dispatcher.
+- Runtime input/output handling and engine-result capture.
+- Runtime interfaces required by ARC and other owner items.
+
+This document does not transfer ownership of other items' responsibilities to Item 007.
+
+2. ESTABLISHED GIT EVIDENCE
+
+The Item 007 branch contains:
+- 007_PRIME_RUNTIME_CORE/007.00_PROJECT_REGISTER.json
+- 007_PRIME_RUNTIME_CORE/007.03_ENGINES_PROJECT_REGISTER.json
+- 007_PRIME_RUNTIME_CORE/007.50_39_ENGINE_IMPLEMENTATION_PLAN.md
+- evidence/change_control/CHG-085-item-007-39-engine-plan.json
+
+The engine register defines 39 canonical engine identities and firing positions 01–39, with implementation file allocations 007.10 through 007.48.
+
+The register currently records the 39 implementation modules as PLANNED_NOT_CREATED. Therefore the register and allocation are established, but the implementation obligation is not complete.
+
+The CHG-085 manifest records:
+- No 39 engine implementation modules were created by that change.
+- Engine implementation was NOT_TESTED.
+- Item 009 contracts and tests were NOT_TESTED by that change.
+- Dispatcher execution and the 41-event ARC lifecycle were NOT_TESTED.
+- Production qualification was NOT_QUALIFIED.
+- Legacy register paths .01, .02 and .04 remained pending owner-specific reconciliation.
+- Item 001 file-ID reservations 007.10–007.50 were pending merge at the time recorded.
+- The CHG-085 manifest matrix and legacy identity corrections were marked CORRECTED_PENDING_RETEST.
+
+These are recorded historical statuses from CHG-085. They must be rechecked against the current Git heads and subsequent evidence before being treated as current completion states.
+
+3. OUTSTANDING ISSUES
+
+ISSUE 007-OI-01 — 39 ENGINE IMPLEMENTATIONS
+Status: NOT DONE
+Required:
+- Create or migrate one implementation module for each canonical engine position, using the registered file IDs 007.10–007.48.
+- Preserve the canonical engine ID separately from the firing position and filename acronym.
+- Do not create duplicate engine identities or redefine the canonical firing order.
+- Inspect existing prime39 / REASON candidates before implementation; assign each candidate ACCEPTED, REJECTED, or UNMIGRATED with evidence.
+- Do not treat source-file existence as proof of functional conformance.
+
+ISSUE 007-OI-02 — TEN-FIELD RUNTIME AND RECORD MODEL
+Status: PARTIAL / NOT PROVED
+Required:
+- Establish the canonical record representation for SEQUENCE, LOCATION, MODE, SOURCE, RELATION, TARGET, QUANTITY, RESULT, OBSERVATION and CAUSE.
+- Validate required fields, types, permitted values and invariants.
+- Preserve MODE 0 (thought) and MODE 1 (reality) separation.
+- Keep implementation metadata outside the ten canonical fields unless the governing specification explicitly authorises otherwise.
+- Verify deterministic serialization and round-trip behaviour against the ratified specification.
+- Reconcile the legacy 007.01 record-model register and its source path.
+
+ISSUE 007-OI-03 — ENGINE REGISTRY AND POSITION RESOLUTION
+Status: REGISTERED / RUNTIME NOT PROVED
+Required:
+- Resolve all 39 canonical engine IDs to exactly one registered position and implementation.
+- Validate uniqueness, completeness and absence of undeclared engines.
+- Reject unknown, duplicate, missing or conflicting mappings.
+- Ensure filename acronyms are aliases only and never treated as canonical engine identity.
+- Verify the mapping against the controlled engine and firing-order authorities.
+
+ISSUE 007-OI-04 — ENGINE DISPATCHER
+Status: PARTIAL / EXECUTION NOT TESTED
+Required:
+- Reconcile the legacy 007.04 dispatcher register and source path.
+- Implement controlled dispatch using canonical engine identity and position.
+- Enforce the registered firing order and applicable activation/criticality controls.
+- Validate engine inputs and outputs against the Item 009 contracts.
+- Capture success, failure, skipped and blocked outcomes without converting failures into success.
+- Prevent silent reordering, bypass, duplicate execution and unregistered dispatch.
+- Expose the required interfaces to ARC without taking ownership of ARC orchestration.
+
+ISSUE 007-OI-05 — LEGACY REGISTER AND CHANGE-CONTROL RECONCILIATION
+Status: OPEN
+Required:
+- Reconcile 007.01 record-model register.
+- Reconcile 007.02 engine-contract register with Item 009 ownership; Item 009 owns normative contracts and independent conformance tests.
+- Reconcile 007.04 dispatcher register.
+- Confirm Item 001's formal reservations for 007.10–007.50 have merged and are consistent with the live allocator.
+- Re-run CHG-085 change-control validation against current exact branch and main heads.
+- Preserve file IDs and ownership; do not silently renumber or move controlled artefacts.
+
+ISSUE 007-OI-06 — EXISTING SOURCE CANDIDATE MIGRATION
+Status: REVIEW ONLY / NOT ACCEPTED
+Required:
+- Inspect each candidate source file and its full dependency context.
+- Map proposed functionality to one canonical engine ID and position.
+- Compare behaviour and data contracts with ratified MSSV V2.0.0 and current controlled artefacts.
+- Review security, determinism, state mutation, persistence, provenance and error handling.
+- Record exact source repository, commit, path, blob SHA-1, size and review evidence.
+- Assign ACCEPTED, REJECTED or UNMIGRATED; do not infer acceptance from similarity of names.
+- Do not modify Item 005 or the ratified MSSV V2.0.0 as part of this work.
+
+4. OWNERSHIP BOUNDARIES
+
+The following responsibilities remain with their designated owner items:
+
+- Item 007: 39 engine implementations, ten-field runtime, registry and dispatcher.
+- Item 008: ARC orchestration and its 41-event lifecycle.
+- Item 009: normative engine contracts and independent conformance tests.
+- Item 010: evidence trust, attestation and security responsibilities.
+- Item 011: its separately allocated engine, memory and provenance responsibilities.
+- Item 013: controlled implementation-binding manifest, as allocated.
+
+Item 007 must implement and expose the interfaces required by these items. It must not absorb their ownership or duplicate their controlled artefacts.
+
+5. QUALIFICATION GATES FOR ITEM 007
+
+GATE 007-G01 — SOURCE AND IDENTITY COMPLETENESS
+PASS only when:
+- All 39 implementation modules are present at their registered paths.
+- Each module maps to exactly one canonical engine ID and one firing position.
+- All source blobs and the qualifying commit are identified.
+- No required implementation is merely a placeholder or plan.
+
+GATE 007-G02 — TEN-FIELD RECORD CONFORMANCE
+PASS only when:
+- All ten canonical fields are present and correctly validated.
+- Invalid, missing, extra or malformed values are handled according to the contract.
+- MODE 0 and MODE 1 remain separated.
+- Serialization, deserialization and round-trip tests pass against the ratified requirements.
+
+GATE 007-G03 — ENGINE CONTRACT CONFORMANCE
+PASS only when:
+- Every engine satisfies its Item 009 input/output contract.
+- Contract versions and references are explicit.
+- Independent Item 009 conformance tests pass for all 39 engines.
+- Test evidence identifies the exact source commit and test suite.
+
+GATE 007-G04 — REGISTRY AND DISPATCH CONFORMANCE
+PASS only when:
+- The registry contains exactly the 39 canonical identities and positions.
+- The dispatcher enforces the approved sequence and activation controls.
+- Unknown, duplicate, missing, conflicting and out-of-order dispatch is rejected.
+- Failure and blocked states remain explicit and cannot be reported as successful execution.
+
+GATE 007-G05 — STATE, REPLAY AND FAILURE SAFETY
+PASS only when:
+- Engine state transitions are validated.
+- Duplicate/replayed execution is handled according to the approved contract.
+- Interrupted execution and recovery do not create false completion.
+- Concurrency and race conditions are tested where shared state is involved.
+- Persistence and atomicity guarantees are tested where applicable.
+
+GATE 007-G06 — SECURITY AND INPUT BOUNDARIES
+PASS only when:
+- Untrusted inputs are validated before use.
+- Paths, archives, serialized data and external values are handled safely.
+- No engine can bypass the dispatcher or write outside its authorised boundary.
+- Security tests cover malformed, hostile and boundary inputs.
+
+GATE 007-G07 — ARC INTERFACE INTEGRATION
+PASS only when:
+- Item 007 exposes the documented interfaces required by Item 008.
+- ARC can invoke and receive outcomes from all 39 positions.
+- ARC remains the controller and is not represented as a 40th engine.
+- Item 008 independently verifies its 41-event lifecycle.
+- Item 007 does not claim ARC qualification based solely on its own tests.
+
+GATE 007-G08 — MIGRATION AND PROVENANCE
+PASS only when:
+- Every considered prime39 / REASON candidate has a recorded disposition.
+- Accepted source has reproducible provenance and exact blob identity.
+- Rejected and unmigrated candidates remain traceable.
+- No source is silently copied, substituted or promoted.
+
+GATE 007-G09 — INDEPENDENT TEST AND REPRODUCIBILITY
+PASS only when:
+- Item 009's independent test suite passes against the exact candidate commit.
+- Unit, integration, negative, adversarial, replay and concurrency tests are included as applicable.
+- Test commands, environment, dependency versions, timestamps and outputs are retained.
+- Another clean checkout can reproduce the result.
+
+GATE 007-G10 — CHANGE CONTROL AND FINAL READ-BACK
+PASS only when:
+- All required file-ID and ownership records are reconciled.
+- Change-control manifests validate against current live main and branch heads.
+- The final commit and all relevant blob IDs are read back from Git.
+- No unapproved changes or unrelated Item 005 modifications are included.
+- The Item 007 completion record identifies any remaining limitations.
+
+6. REQUIRED EVIDENCE FOR EVERY PASS
+
+A PASS must include, as applicable:
+- Exact repository and branch.
+- Exact commit SHA.
+- Exact path and Git blob SHA.
+- Engine ID and firing position.
+- Contract and specification references.
+- Test command and test-suite identity.
+- Test result, including passed, failed and skipped counts.
+- Runtime and dependency versions.
+- Timestamp and execution environment.
+- Verifier identity.
+- Reproducible receipt or retained output.
+
+A hash proves byte identity, not correctness, authorship, signature validity or behavioural conformance. A test result applies only to the exact source and environment tested.
+
+Use the project evidence vocabulary. Missing evidence is NOT_TESTED or NOT_PROVED, not PASS. Conflicting evidence remains CONFLICT. A failed requirement remains FAILED. Do not silently promote a status.
+
+7. ITEM 007 COMPLETION DECISION
+
+Item 007 may be declared IMPLEMENTED only after its implementation responsibilities are complete and the relevant Item 009 conformance evidence is available.
+
+Item 007 may be declared QUALIFIED only after all applicable gates above have PASS evidence, owner-item interfaces are verified, and the final exact Git state is independently read back.
+
+This document does not declare any gate passed. It is an outstanding-work and acceptance-criteria record.
+
+Current overall disposition:
+- Architecture and allocation: REGISTERED.
+- 39 engine implementations: NOT DONE.
+- Ten-field runtime: PARTIAL / NOT PROVED.
+- Registry and position mapping: REGISTERED / RUNTIME NOT PROVED.
+- Dispatcher: PARTIAL / NOT TESTED.
+- Legacy register reconciliation: OPEN.
+- Candidate migration: REVIEW ONLY / NOT ACCEPTED.
+- Independent conformance: NOT TESTED.
+- Item 007 qualification: NOT QUALIFIED.
+
+END OF DOCUMENT
